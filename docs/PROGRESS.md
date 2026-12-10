@@ -2,7 +2,7 @@
 
 Diperbarui PM setiap malam dari GitHub Project. Status: ⬜ belum · 🟨 jalan · ✅ selesai · 🟥 terhambat. Urutan kerja per orang ada di [`docs/PANDUAN_TIM.md`](PANDUAN_TIM.md).
 
-**Update terakhir:** 10 Des (awal sprint) · **Hambatan:** —
+**Update terakhir:** 10 Des 21:30 WIB (setup repo, 12 label, 20 issue `#1`–`#20`, `STYLE.md`, dan `mockupBacaPagu.pen` siap) · **Hambatan:** `TaKaKun33` masih menunggu accept invite; branch protection dikunci GitHub Free pada repo private (pakai disiplin PR + `CI Gate`)
 
 ## Gate
 | Gate | Batas (WIB) | Status |
@@ -17,13 +17,13 @@ Diperbarui PM setiap malam dari GitHub Project. Status: ⬜ belum · 🟨 jalan 
 | ID | Hari | PIC | Tugas | Ref | Status |
 |---|---|---|---|---|---|
 | T-01 | 10 | PM | Daftar + bayar, cek status verifikasi tiap hari | §4 | ⬜ |
-| T-02 | 10 | PM | Repo, label, board, branch protection | CONTRIBUTING §14 | ⬜ |
+| T-02 | 10 | PM | Repo, label, board, branch protection | CONTRIBUTING §14 | 🟨 |
 | T-03 | 10 | PM | Beli domain | §21 | ⬜ |
 | T-04 | 10 | Data | Unduh OCDS, cek kolom I1–I3, pilih cakupan | §10 | ⬜ |
 | T-05 | 10 | FE | Scaffold Next.js (static export, script `typecheck`), CI hijau | ADR-01 | ⬜ |
 | T-06 | 11 | Data | Ingest + normalisasi nama | §10.3 | ⬜ |
 | T-07 | 11 | FE | Design token, layout, graf dengan data contoh | FR-02 | ⬜ |
-| T-08 | 11 | PM | Desain UI (`mockupBacaPagu.pen`), hardening VPS + Nginx | §13, §15 | ⬜ |
+| T-08 | 11 | PM | Desain UI (`mockupBacaPagu.pen`), hardening VPS + Nginx | §13, §15 | 🟨 |
 | T-09 | 12 | Data | I1–I3, skor, export JSON, tes, audit 20 paket | §9 | ⬜ |
 | T-10 | 12 | FE | `types.ts`, graf memakai data nyata | §10.4 | ⬜ |
 | T-11 | 12 | PM | Staging HTTPS; teks penjelasan temuan | §15, FR-07 | ⬜ |
