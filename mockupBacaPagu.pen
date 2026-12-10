@@ -1,0 +1,15 @@
+{
+  "version": "2.25",
+  "children": [
+    {
+      "type": "rectangle",
+      "id": "N3UVa5",
+      "x": -314,
+      "y": -154,
+      "fill": "#CCCCCC",
+      "width": 159,
+      "height": 252
+    }
+  ],
+  "fileToken": "1fc09d1a-2744-44de-8b67-a6fbfbf9f3e3"
+}

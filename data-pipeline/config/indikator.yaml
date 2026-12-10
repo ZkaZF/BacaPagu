@@ -1,0 +1,6 @@
+# Sumber: docs/PRD.md §9. lo/hi adalah heuristik tim, dikalibrasi di G1.
+konsentrasi:     { n_min: 8,  lo: 0.25, hi: 0.60, bobot: 0.35, aktif: true }
+rasio_hps:       { n_min: 10, lo: 0.20, hi: 0.60, bobot: 0.25, aktif: true }
+peserta_tunggal: { n_min: 10, lo: 0.10, hi: 0.40, bobot: 0.25, aktif: true }
+# T wajib diverifikasi dari regulasi terbaru sebelum diaktifkan.
+bawah_ambang:    { n_min: 15, lo: 0.15, hi: 0.50, bobot: 0.15, aktif: false, T: null }

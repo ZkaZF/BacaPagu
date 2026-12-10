@@ -1,0 +1,132 @@
+"""Validasi web/public/data terhadap kontrak data (docs/PRD.md §10.4).
+
+Pakai: python validate_output.py <folder> [--require]
+Tanpa --require, folder yang belum berisi JSON dianggap lolos (sebelum G1).
+"""
+
+import json
+import sys
+from pathlib import Path
+
+MB = 1024 * 1024
+INDIKATOR = {"konsentrasi", "rasio_hps", "peserta_tunggal", "bawah_ambang"}
+STATUS = {"ok", "sampel_kurang", "data_tidak_tersedia"}
+
+
+def level(skor):
+    if skor is None:
+        return None
+    return "rendah" if skor < 34 else "sedang" if skor < 67 else "tinggi"
+
+
+def need(obj, keys, where, errors):
+    missing = [k for k in keys if k not in obj]
+    errors.extend(f"{where}: field '{k}' tidak ada" for k in missing)
+    return not missing
+
+
+def check_money(value, where, errors):
+    if value is not None and (not isinstance(value, int) or value < 0):
+        errors.append(f"{where}: uang harus integer rupiah >= 0")
+
+
+def check_agency(a, where, errors):
+    base = ["id", "nama", "skor", "tingkat", "n_paket", "total_nilai"]
+    if not need(a, base, where, errors):
+        return
+    check_money(a["total_nilai"], where, errors)
+    skor = a["skor"]
+    if skor is not None and not 0 <= skor <= 100:
+        errors.append(f"{where}: skor di luar 0-100")
+    if a["tingkat"] != level(skor):
+        errors.append(f"{where}: tingkat tidak sesuai skor")
+
+
+def check_detail(a, where, errors):
+    check_agency(a, where, errors)
+    keys = ["indikator", "top_vendor", "per_tahun", "paket_terbesar"]
+    if not need(a, keys, where, errors):
+        return
+    if set(a["indikator"]) != INDIKATOR:
+        errors.append(f"{where}: daftar indikator tidak sesuai kontrak")
+    for name, item in a["indikator"].items():
+        at = f"{where}.{name}"
+        if not need(item, ["nilai", "skor", "n", "status"], at, errors):
+            continue
+        if item["status"] not in STATUS:
+            errors.append(f"{at}: status tidak dikenal")
+        for key in ("nilai", "skor"):
+            value = item[key]
+            if item["status"] == "ok" and (value is None or not 0 <= value <= 1):
+                errors.append(f"{at}: {key} harus 0-1")
+        if item["status"] != "ok" and item["skor"] is not None:
+            errors.append(f"{at}: skor harus null bila status bukan ok")
+
+
+def check_graph(graph, errors):
+    if not need(graph, ["nodes", "edges"], "graph.json", errors):
+        return
+    ids = [n.get("id") for n in graph["nodes"]]
+    if len(ids) != len(set(ids)):
+        errors.append("graph.json: id node ganda")
+    if len(ids) > 400:
+        errors.append("graph.json: lebih dari 400 node")
+    for node in graph["nodes"]:
+        at = f"graph.json node {node.get('id')}"
+        need(node, ["id", "type", "label", "value", "x", "y"], at, errors)
+        if node.get("type") == "vendor" and ("skor" in node or "tingkat" in node):
+            errors.append(f"{at}: vendor tidak boleh punya skor/tingkat")
+    for edge in graph["edges"]:
+        need(edge, ["source", "target", "value", "count", "dominan", "tahun"], "edge", errors)
+        if edge.get("source") not in ids or edge.get("target") not in ids:
+            errors.append("graph.json: edge menunjuk node yang tidak ada")
+
+
+def validate(folder: Path) -> list[str]:
+    errors: list[str] = []
+
+    def load(path):
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            errors.append(f"{path.name}: tidak bisa dibaca ({exc})")
+            return None
+
+    meta = load(folder / "meta.json")
+    if meta is not None:
+        keys = ["versi_data", "sumber", "tahun", "cakupan", "n_paket", "total_nilai"]
+        need(meta, [*keys, "n_instansi", "versi_metodologi"], "meta.json", errors)
+        check_money(meta.get("total_nilai"), "meta.json", errors)
+    for agency in load(folder / "agencies.json") or []:
+        check_agency(agency, f"agencies.json {agency.get('id')}", errors)
+        detail = load(folder / "agency" / f"{agency.get('id')}.json")
+        if detail is not None:
+            check_detail(detail, f"agency/{agency.get('id')}", errors)
+    graph = load(folder / "graph.json")
+    if graph is not None:
+        check_graph(graph, errors)
+        if (folder / "graph.json").stat().st_size > 2 * MB:
+            errors.append("graph.json: lebih dari 2 MB")
+    if sum(p.stat().st_size for p in folder.rglob("*") if p.is_file()) > 15 * MB:
+        errors.append("public/data: lebih dari 15 MB")
+    return errors
+
+
+def main(argv: list[str]) -> int:
+    args = [a for a in argv if a != "--require"]
+    if len(args) != 1:
+        print(__doc__)
+        return 2
+    folder = Path(args[0])
+    if "--require" not in argv and not any(folder.rglob("*.json")):
+        print("::warning::Belum ada data JSON; validasi dilewati")
+        return 0
+    errors = validate(folder)
+    for error in errors:
+        print(f"::error::{error}")
+    print(f"validate_output: {len(errors)} masalah")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
