@@ -1,7 +1,7 @@
 # PRD — Radar Pola Pengadaan
 
 > **Dokumen hidup.** Versi 1.0 — 10 Desember 2026. Perubahan lingkup setelah **Gate G2 (Sen 14 Des 21:00)** harus disetujui PM.
-> Nama produk masih *working title*; boleh diganti sebelum G2 (ide: "Sonar Pengadaan", nyambung dengan tema laut).
+> Nama produk masih *working title*; boleh diganti sebelum G2. Arah visual memakai konsol gelap obsidian dengan aksen sinyal hijau tunggal (*Obsidian Engineering Console*, lihat §13.3).
 
 | | |
 |---|---|
@@ -62,7 +62,7 @@
 |---|---|---|
 | Kesesuaian tema & solusi (25%) | Sub-tema 1, narasi SDG 16, masalah & dampak jelas di beranda dan video | Beranda, Metodologi, video |
 | Fungsionalitas & kinerja (30%) | Static export, data pra-komputasi, tanpa backend → minim bug; graf dengan layout preset | Staging, Lighthouse, 0 bug P0/P1 |
-| UI/UX & estetika (25%) | Tema laut/sonar, design tokens konsisten, navigasi ≤ 3 klik, responsif, a11y | Figma, tokens, screenshot |
+| UI/UX & estetika (25%) | Konsol gelap obsidian (`#132322`) berseling kartu terang (`#edf7f5`), aksen sinyal tunggal `#3ddc91`, komponen pil 56px & radius 20/60px, navigasi ≤ 3 klik, responsif, a11y | Mockup Pencil (`mockupBacaPagu.pen`), tokens, screenshot |
 | Demo video (20%) | Alur masalah → solusi → demo → dampak, subtitle | Video di Google Drive |
 
 ## 4. Kepatuhan rulebook
@@ -73,7 +73,7 @@
 | 2 | Sesuai salah satu sub-tema | Sub-tema 1; SDG 16 eksplisit | PM |
 | 3 | Framework bebas; **dilarang** website builder (Wix/WordPress) | Next.js + kode sendiri | FE |
 | 4 | Ikon, logo, font, aset disediakan peserta | Lucide (ISC), font OFL, logo dan ilustrasi buatan sendiri; daftar lisensi di README | PM |
-| 5 | **Dilarang menggunakan template** | Desain sendiri di Figma; boilerplate `create-next-app` dibersihkan; tidak memakai template dashboard | FE, PM |
+| 5 | **Dilarang menggunakan template** | Desain sendiri di Pencil (`mockupBacaPagu.pen`) / Figma; boilerplate `create-next-app` dibersihkan; tidak memakai template dashboard | FE, PM |
 | 6 | Dilarang SARA, pornografi, promosi; patuh hukum RI | Copy-lint di CI; tanpa iklan; disclaimer; vendor hanya ditampilkan sebagai data publik | Semua |
 | 7 | AI boleh, dengan syarat paham kode dan bertanggung jawab atas keamanan data | Bagian "Transparansi AI" di tiap PR; tidak ada data pengguna; tidak ada secret | Semua |
 | 8 | Kumpulkan: video demo, tautan web publik, tautan GitHub (monorepo jika terpisah) | Lihat §19 | PM |
@@ -279,7 +279,7 @@ Opentender OCDS ──► data-pipeline (Python) ──► web/public/data/*.jso
 | 06 | **Monorepo** | Disyaratkan rulebook bila ada lebih dari satu proyek |
 | 07 | **CI gate wajib hijau** sebelum merge | Menjaga `main` selalu bisa di-deploy |
 
-**Stack:** Next.js (App Router, TypeScript strict) · Tailwind CSS · Cytoscape.js (client component, `dynamic(..., { ssr: false })`) · Recharts (bar/tren) · Lucide · Plus Jakarta Sans via `next/font` · Python 3.12 + pandas + networkx + rapidfuzz + ruff + pytest · GitHub Actions · Nginx + Let's Encrypt.
+**Stack:** Next.js (App Router, TypeScript strict) · Tailwind CSS v4 · Cytoscape.js (client component, `dynamic(..., { ssr: false })`) · Recharts (bar/tren) · Lucide · Inter (substitusi OFL untuk Aeonik & AeonikFono) via `next/font` · Python 3.12 + pandas + networkx + rapidfuzz + ruff + pytest · GitHub Actions · Nginx + Let's Encrypt.
 
 **Batasan static export yang harus diingat:** semua route dinamis wajib `generateStaticParams`; tanpa route handler dinamis, cookies/headers, atau optimisasi gambar bawaan (`images.unoptimized: true`); `useSearchParams` harus dibungkus `Suspense`.
 
@@ -289,25 +289,78 @@ Opentender OCDS ──► data-pipeline (Python) ──► web/public/data/*.jso
 `/` Beranda + graf · `/instansi` Peringkat · `/instansi/[id]` Detail · `/vendor/[id]` Detail vendor · `/metodologi` Metodologi & sumber · `/permohonan` Generator draf PPID · `404`.
 
 ### 13.2 Alur utama
-1. **Temukan:** Beranda → graf → klik node instansi berwarna hangat → panel ringkas → "Lihat detail".
+1. **Temukan:** Beranda → graf → klik node instansi berwarna kuning sinyal (`#ffcd48`) atau mint (`#97ddbc`) → panel ringkas → "Lihat detail".
 2. **Pahami:** Detail instansi → kartu temuan → baca penjelasan alternatif → baca "hal yang bisa ditanyakan".
 3. **Tindak lanjut:** "Buat draf permohonan informasi" → pilih paket → salin/unduh teks.
 
-### 13.3 Design tokens (tema laut dalam; tidak boleh menambah warna di luar daftar tanpa persetujuan PM)
+### 13.3 Design System & Tokens (Obsidian Engineering Console; tidak boleh menambah warna di luar daftar tanpa persetujuan PM)
 
-| Token | Nilai | Fungsi |
-|---|---|---|
-| `--abyss` | `#031024` | Latar utama |
-| `--deep` | `#0A2A5E` | Latar section |
-| `--surface` | `#0E2F5F` | Kartu/panel |
-| `--text` | `#E8F1FF` | Teks utama |
-| `--muted` | `#9DB4D6` | Teks sekunder |
-| `--brand` | `#60A5FA` | Aksen/tautan/fokus |
-| `--level-low` | `#2DD4BF` | Tingkat rendah |
-| `--level-mid` | `#FBBF24` | Tingkat sedang |
-| `--level-high` | `#F43F5E` | Tingkat tinggi |
+**Arah visual:** *Neon-lit command center on obsidian glass* — kanvas gelap `#132322` dengan tipografi putih presisi dan satu aksen hijau elektrik (`#3ddc91`) yang dijatah khusus untuk sinyal interaktif. Halaman berseling antara pita struktural gelap (`#132322`) dan kartu konten terang (`#edf7f5`, radius `60px`) untuk menciptakan ritme lewat kontras luminans, tanpa gradien warna dan tanpa bayangan berat. Rujukan mockup: [`mockupBacaPagu.pen`](../mockupBacaPagu.pen) · Panduan style & komponen lengkap: [`docs/STYLE.md`](STYLE.md).
 
-Penanda tingkat selalu **warna + ikon + teks** (tidak hanya warna). Font: Plus Jakarta Sans (OFL), di-*self-host* lewat `next/font`. Motif: efek *sonar ping* halus pada node terpilih, gelembung dekoratif minimal (jangan mengganggu keterbacaan graf).
+#### Palet Warna
+
+| Nama | Nilai | Token CSS | Peran |
+|---|---|---|---|
+| Obsidian Shell | `#132322` | `--color-obsidian-shell` | Latar halaman utama, navigasi gelap, teks gelap di atas permukaan terang |
+| Pure White | `#ffffff` | `--color-pure-white` | Teks utama di permukaan gelap, panel UI/surat/tabel putih |
+| Mint Frost | `#edf7f5` | `--color-mint-frost` | Permukaan kartu konten terang (`60px` radius) yang memutus pita gelap |
+| Deep Abyss | `#0e1a19` | `--color-deep-abyss` | Permukaan gelap bersarang, kartu KPI, frame konsol/graf |
+| Charcoal | `#070f0f` | `--color-charcoal` | Permukaan terdalam untuk kanvas graf, input gelap, overlay/modal |
+| Fog Border | `#d0d3d3` | `--color-fog-border` | Divider tipis & border kartu terang; teks sekunder ber-kontras tinggi di permukaan gelap |
+| Stone Border | `#b2b6b4` | `--color-stone-border` | Border medium pada input, kartu terang, dan badge netral |
+| Slate Text | `#828786` | `--color-slate-text` | Garis sekunder/non-teks; jangan dipakai untuk teks kecil di atas `#132322` atau `#edf7f5` |
+| Graphite Fill | `#424f4f` | `--color-graphite-fill` | Teks sekunder di atas kartu terang (`#edf7f5`/`#ffffff`), stroke di kanvas gelap |
+| Pure Black | `#000000` | `--color-pure-black` | Aset grafis/ikon kontras tinggi |
+| Neon Pulse | `#3ddc91` | `--color-neon-pulse` | **Dijatah eksklusif** untuk tombol CTA primer, tab aktif, banner pengumuman atas, sorotan angka statistik hero, dan ring seleksi aktif — jangan dipakai untuk dekorasi pasif |
+| Mint Whisper | `#97ddbc` | `--color-mint-whisper` | Latar lembut/penekanan konten, grafik batang sekunder, dan tingkat perhatian Sedang; **jangan** dipromosikan menjadi warna CTA primer |
+| Signal Yellow | `#ffcd48` | `--color-signal-yellow` | Aksentuasi hangat untuk node/badge tingkat perhatian Tinggi dan penanda modul |
+
+#### Pemetaan Tingkat Perhatian & Aturan Kontras
+Penanda tingkat selalu **warna + ikon + teks** (tidak hanya warna), tanpa menambah hue baru di luar 13 token di atas:
+- **Rendah:** Latar `#edf7f5` + border `#b2b6b4` + teks/ikon `#424f4f` (`circle-check`, teks `"Rendah"`). Di graf gelap: isi `#424f4f` + stroke `#b2b6b4`.
+- **Sedang:** Latar `#97ddbc` (`--color-mint-whisper`) + teks/ikon `#132322` (`info`, teks `"Sedang"`).
+- **Tinggi:** Latar `#ffcd48` (`--color-signal-yellow`) + teks/ikon `#132322` (`triangle-alert`, teks `"Tinggi"`).
+- **Kepatuhan kontras (teruji WCAG AA & APCA):** Di atas `#132322`/`#0e1a19` gunakan `#ffffff`, `#d0d3d3`, `#97ddbc`, `#3ddc91`, atau `#ffcd48`. Di atas `#edf7f5`/`#ffffff` gunakan `#132322` atau `#424f4f`.
+
+#### Tipografi
+- **Body & UI (`--font-aeonik`):** `Aeonik` dengan substitusi terbuka **Inter** (OFL, di-*self-host* lewat `next/font`). Bobot **400** (`500` hanya untuk label tombol/penekanan ringkas), tracking `-0.08px` pada `16px`.
+- **Display, Heading & Eyebrow (`--font-aeonikfono`):** `AeonikFono` dengan substitusi terbuka **Inter Display / Inter** (OFL). Bobot **500** untuk display/heading besar (`40–64px`), bobot **400** untuk heading kecil (`14–32px`) dan label *eyebrow* uppercase `9px` (`letter-spacing: 0.45px` / `0.05em`). **Dilarang** memakai bobot di atas `500` pada display atau di atas `400` pada body paragraf.
+- **Skala:** `--text-body-sm` (`14px` / `1.45`), `--text-body` (`16px` / `1.5`), `--text-body-lg` (`18px` / `1.45`), `--text-subheading` (`24px` / `1.4`, tracking `0.96px`), `--text-heading-sm` (`32px` / `1.22`), `--text-heading` (`40px` / `1.2`), `--text-heading-lg` (`48px` / `1.12`), `--text-display` (`64px` / `1.1`).
+
+#### Spasi, Bentuk & Larangan Gaya
+- **Layout & Spasi:** unit dasar `8px` (`--spacing-8` s.d. `--spacing-96`), lebar maks kontainer `1200px`, jarak antar-section `80px`, padding kartu `24px` (`48px` untuk kartu konten besar), jarak elemen `24px`.
+- **Border Radius:** tombol & tab **wajib pil `56px`** (`--radius-buttons`, `--radius-tabs`), kartu konten besar `60px` (`--radius-largecards`), kartu bersarang `20px` (`--radius-cards`), elemen kecil/input/disclaimer `10px` (`--radius-smallelements`).
+- **Elevasi & Ritme:** bayangan maksimal `--shadow-md: rgba(0, 0, 0, 0.04) 1px 0px 9px 2px`. Selalu selingi pita `#132322` dan kartu `#edf7f5` (dilarang menaruh kartu terang langsung bersebelahan tanpa pemisah gelap). Dilarang memakai gradien warna, gelembung dekoratif, atau sudut tombol kotak.
+
+```css
+/* Rujukan token Tailwind v4 (@theme di web/app/globals.css) */
+@theme {
+  --color-obsidian-shell: #132322;
+  --color-pure-white: #ffffff;
+  --color-mint-frost: #edf7f5;
+  --color-deep-abyss: #0e1a19;
+  --color-charcoal: #070f0f;
+  --color-fog-border: #d0d3d3;
+  --color-stone-border: #b2b6b4;
+  --color-slate-text: #828786;
+  --color-graphite-fill: #424f4f;
+  --color-pure-black: #000000;
+  --color-neon-pulse: #3ddc91;
+  --color-mint-whisper: #97ddbc;
+  --color-signal-yellow: #ffcd48;
+
+  --font-aeonik: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-aeonikfono: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-smallelements: 10px;
+  --radius-cards: 20px;
+  --radius-buttons: 56px;
+  --radius-tabs: 56px;
+  --radius-largecards: 60px;
+
+  --shadow-md: rgba(0, 0, 0, 0.04) 1px 0px 9px 2px;
+}
+```
 
 ### 13.4 Aturan teks (copy)
 - Bahasa UI: Indonesia, ramah, tanpa jargon; istilah teknis selalu punya tooltip glosarium.
@@ -327,7 +380,9 @@ Loading (skeleton), kosong ("Tidak ada data untuk filter ini" + tombol reset), e
 - Hindari nama orang perseorangan bila tidak ada di data sumber; jangan menambahkan informasi di luar sumber.
 - Dokumen ini bukan nasihat hukum. Jika ragu soal framing, konsultasikan dengan dosen atau pembimbing sebelum submit.
 
-## 15. Deploy dan operasi (VPS Ubuntu 24.04)
+## 15. Deploy dan operasi (VPS pribadi Ubuntu 24.04)
+
+Aplikasi utama di-deploy ke **VPS Ubuntu 24.04 pribadi milik pemilik proyek / PM** (cadangan statis opsional di Vercel/Netlify):
 
 1. **Domain:** beli, buat A record ke IP VPS, tunggu propagasi. Domain minimal aktif 1 tahun.
 2. **Hardening:** user non-root `deploy`, login SSH hanya kunci, `ufw allow OpenSSH 80 443`, `unattended-upgrades`, opsional `fail2ban`.
@@ -337,6 +392,7 @@ Loading (skeleton), kosong ("Tidak ada data untuk filter ini" + tombol reset), e
 6. **Cadangan:** deploy paralel ke Vercel/Netlify; kirim yang utama (VPS), simpan cadangan di catatan PM.
 7. **Masa aktif:** VPS dan domain harus aktif **sampai ≥ 31 Jan 2027** (penilaian penyisihan 19–28 Des, final 27 Jan).
 8. **Pemantauan:** uji tautan dari data seluler dan perangkat lain tiap hari menjelang submit; opsional uptime monitor gratis.
+9. **Opsi database & backend di VPS (skalabilitas):** Karena berjalan di VPS pribadi, penambahan **database** (mis. PostgreSQL atau SQLite) dan layanan API di VPS **dimungkinkan** bila dibutuhkan untuk query dinamis atau cakupan data lebih besar (mis. pasca-penyisihan/tahap final). Untuk sprint penyisihan saat ini, baseline tetap memakai *static export* + JSON pra-komputasi (ADR-01); perubahan ke mode database harus disepakati PM, Data Lead, dan Frontend Lead beserta pembaruan `ci.yml`.
 
 ## 16. Rencana kerja dan gate
 
@@ -348,13 +404,13 @@ Loading (skeleton), kosong ("Tidak ada data untuk filter ini" + tombol reset), e
 | **G3** Siap rilis | Rab 16 Des 21:00 | Video selesai; 0 bug P0/P1; uji multi-perangkat lolos; status verifikasi tim = terverifikasi |
 | **G4** Code freeze & submit | Kam 17 Des 12:00 / 21:00 | Deploy final; tautan diuji dari incognito; submit sebelum 21:00. **18 Des = buffer, bukan rencana** |
 
-Rincian tugas harian per orang ada di `docs/PROGRESS.md`.
+Rincian tugas harian per orang ada di [`docs/PROGRESS.md`](PROGRESS.md) dan panduan pembagian kerja detail ada di [`docs/PANDUAN_TIM.md`](PANDUAN_TIM.md).
 
 ## 17. Peran dan kepemilikan
 
 | Peran | Tanggung jawab utama | Memiliki folder | Cadangan |
 |---|---|---|---|
-| **PM / Design & Ops** | Koordinasi, pendaftaran, desain Figma, konten Metodologi dan penjelasan, VPS/domain/deploy, video, review akhir, submit | `docs/`, `.github/`, infra | Frontend |
+| **PM / Design & Ops** | Koordinasi, pendaftaran, desain UI (Pencil / Figma), konten Metodologi dan penjelasan, VPS/domain/deploy, video, review akhir, submit | `docs/`, `.github/`, infra | Frontend |
 | **Data Lead** | Pipeline, indikator, skor, kontrak data, tes, audit data | `data-pipeline/` | PM |
 | **Frontend Lead** | Next.js, graf, halaman, performa, aksesibilitas | `web/` | Data Lead (halaman data), PM (desain) |
 

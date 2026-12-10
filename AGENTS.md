@@ -6,6 +6,8 @@ Berlaku untuk semua asisten/agen AI yang membantu proyek **Radar Pola Pengadaan*
 1. `docs/PRD.md` — lingkup, kebutuhan (FR-xx), kontrak data (§10.4), aturan copy (§13.4)
 2. `CONTRIBUTING.md` — alur Git, PR, CI, Definition of Done
 3. `docs/PROGRESS.md` — tugas (T-xx) yang sedang berjalan
+4. `docs/PANDUAN_TIM.md` — urutan pengerjaan dan serah terima per peran
+5. `docs/STYLE.md` — panduan desain UI, token warna/tipografi, dan komponen Tailwind v4
 
 ## Peta repo
 | Folder | Isi | Pemilik |
@@ -33,7 +35,8 @@ Jika sebuah perintah tidak bisa dijalankan, katakan terus terang. Jangan mengaku
 - **Static export** (`output: 'export'`): tanpa API route dinamis, cookies/headers, atau optimisasi gambar (`images.unoptimized: true`).
 - Route dinamis wajib `generateStaticParams`; `useSearchParams` dibungkus `Suspense`.
 - Cytoscape hanya di client component, dimuat `dynamic(..., { ssr: false })`; posisi node dari `x,y` (layout `preset`).
-- Warna hanya dari design token PRD §13.3. Tingkat perhatian = warna + ikon + teks.
+- Warna, tipografi (`Inter` substitusi Aeonik/AeonikFono, bobot maks 500), radius (tombol/tab pil `56px`, kartu `20px`/`60px`), dan ritme gelap/terang (`#132322` berseling `#edf7f5`) wajib mengikuti design token PRD §13.3. Tingkat perhatian = warna + ikon + teks.
+- `#3ddc91` hanya dipakai untuk CTA primer, tab aktif, banner pengumuman, sorotan angka statistik, dan penanda seleksi aktif; tanpa gradien warna dan tanpa bayangan lebih berat dari `--shadow-md`.
 - Cek lebar 360 px dan ≥ 1280 px, keyboard, serta state loading/kosong/error.
 - Tidak ada request pihak ketiga saat runtime, tanpa analytics, tanpa template UI.
 

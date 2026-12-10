@@ -1,6 +1,6 @@
 # Progres Sprint 10–17 Des 2026
 
-Diperbarui PM setiap malam dari GitHub Project. Status: ⬜ belum · 🟨 jalan · ✅ selesai · 🟥 terhambat.
+Diperbarui PM setiap malam dari GitHub Project. Status: ⬜ belum · 🟨 jalan · ✅ selesai · 🟥 terhambat. Urutan kerja per orang ada di [`docs/PANDUAN_TIM.md`](PANDUAN_TIM.md).
 
 **Update terakhir:** 10 Des (awal sprint) · **Hambatan:** —
 
@@ -23,7 +23,7 @@ Diperbarui PM setiap malam dari GitHub Project. Status: ⬜ belum · 🟨 jalan 
 | T-05 | 10 | FE | Scaffold Next.js (static export, script `typecheck`), CI hijau | ADR-01 | ⬜ |
 | T-06 | 11 | Data | Ingest + normalisasi nama | §10.3 | ⬜ |
 | T-07 | 11 | FE | Design token, layout, graf dengan data contoh | FR-02 | ⬜ |
-| T-08 | 11 | PM | Figma, hardening VPS + Nginx | §13, §15 | ⬜ |
+| T-08 | 11 | PM | Desain UI (`mockupBacaPagu.pen`), hardening VPS + Nginx | §13, §15 | ⬜ |
 | T-09 | 12 | Data | I1–I3, skor, export JSON, tes, audit 20 paket | §9 | ⬜ |
 | T-10 | 12 | FE | `types.ts`, graf memakai data nyata | §10.4 | ⬜ |
 | T-11 | 12 | PM | Staging HTTPS; teks penjelasan temuan | §15, FR-07 | ⬜ |

@@ -12,7 +12,7 @@ Panduan ini dibuat agar tiga orang bisa bekerja paralel selama sprint singkat ta
 | **Data Lead** | Pipeline, indikator, skor, kontrak data | `data-pipeline/` |
 | **Frontend Lead** | Next.js, graf, halaman, performa | `web/` |
 
-Boleh membantu di luar folder sendiri, tetapi **PR-nya harus direview oleh pemilik folder tersebut**.
+Boleh membantu di luar folder sendiri, tetapi **PR-nya harus direview oleh pemilik folder tersebut**. Rincian urutan pengerjaan per orang dan jadwal serah terima ada di [`docs/PANDUAN_TIM.md`](docs/PANDUAN_TIM.md).
 
 ## 2. Ritme kerja (sprint 10–17 Des 2026)
 
