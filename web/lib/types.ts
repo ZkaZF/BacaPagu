@@ -1,0 +1,104 @@
+export type TingkatPerhatian = "rendah" | "sedang" | "tinggi";
+
+export type StatusIndikator =
+  | "ok"
+  | "sampel_kurang"
+  | "data_tidak_tersedia";
+
+export interface MetaData {
+  versi_data: string;
+  sumber: string;
+  tahun: number[];
+  cakupan: string;
+  n_paket: number;
+  total_nilai: number;
+  n_instansi: number;
+  versi_metodologi: string;
+}
+
+export interface IndikatorItem {
+  nilai: number | null;
+  skor: number | null;
+  n: number;
+  status: StatusIndikator;
+}
+
+export interface IndikatorMap {
+  konsentrasi: IndikatorItem;
+  rasio_hps: IndikatorItem;
+  peserta_tunggal: IndikatorItem;
+  bawah_ambang: IndikatorItem;
+}
+
+export interface TopVendorItem {
+  vendor_id: string;
+  nilai: number;
+  porsi: number;
+  n: number;
+}
+
+export interface PerTahunItem {
+  tahun: number;
+  n: number;
+  nilai: number;
+}
+
+export interface PaketTerbesarItem {
+  nama: string;
+  vendor_id: string;
+  nilai: number;
+  tahun: number;
+}
+
+export interface AgencySummary {
+  id: string;
+  nama: string;
+  tipe?: string;
+  wilayah?: string;
+  n_paket: number;
+  total_nilai: number;
+  skor: number | null;
+  tingkat: TingkatPerhatian | null;
+}
+
+export interface AgencyDetail extends AgencySummary {
+  indikator: IndikatorMap;
+  top_vendor: TopVendorItem[];
+  per_tahun: PerTahunItem[];
+  paket_terbesar: PaketTerbesarItem[];
+}
+
+export interface AgencyGraphNode {
+  id: string;
+  type: "agency";
+  label: string;
+  value: number;
+  tingkat: TingkatPerhatian | null;
+  x: number;
+  y: number;
+}
+
+export interface VendorGraphNode {
+  id: string;
+  type: "vendor";
+  label: string;
+  value: number;
+  x: number;
+  y: number;
+}
+
+export type GraphNode = AgencyGraphNode | VendorGraphNode;
+
+export interface GraphEdge {
+  source: string;
+  target: string;
+  value: number;
+  count: number;
+  dominan: boolean;
+  tahun: number[];
+}
+
+export interface GraphData {
+  nodes: GraphNode[];
+  edges: GraphEdge[];
+}
