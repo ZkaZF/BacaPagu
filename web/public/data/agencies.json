@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ag-0001",
+    "nama": "Dinas Contoh Pekerjaan Umum",
+    "tipe": "kota",
+    "wilayah": "Contoh Wilayah",
+    "n_paket": 128,
+    "total_nilai": 45200000000,
+    "skor": 58,
+    "tingkat": "sedang"
+  },
+  {
+    "id": "ag-0002",
+    "nama": "Dinas Contoh Kesehatan",
+    "tipe": "kota",
+    "wilayah": "Contoh Wilayah",
+    "n_paket": 54,
+    "total_nilai": 19800000000,
+    "skor": 24,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0003",
+    "nama": "Dinas Contoh Perhubungan",
+    "tipe": "provinsi",
+    "wilayah": "Contoh Wilayah",
+    "n_paket": 32,
+    "total_nilai": 11400000000,
+    "skor": 72,
+    "tingkat": "tinggi"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "id": "ag-0001",
+      "type": "agency",
+      "label": "Dinas Contoh Pekerjaan Umum",
+      "value": 45200000000,
+      "tingkat": "sedang",
+      "x": -180.0,
+      "y": -60.0
+    },
+    {
+      "id": "ag-0002",
+      "type": "agency",
+      "label": "Dinas Contoh Kesehatan",
+      "value": 19800000000,
+      "tingkat": "rendah",
+      "x": 160.0,
+      "y": -80.0
+    },
+    {
+      "id": "ag-0003",
+      "type": "agency",
+      "label": "Dinas Contoh Perhubungan",
+      "value": 11400000000,
+      "tingkat": "tinggi",
+      "x": 0.0,
+      "y": 140.0
+    },
+    {
+      "id": "vd-0001",
+      "type": "vendor",
+      "label": "PT Contoh Karya Nusantara",
+      "value": 20800000000,
+      "x": -260.0,
+      "y": 90.0
+    },
+    {
+      "id": "vd-0002",
+      "type": "vendor",
+      "label": "CV Contoh Medika Utama",
+      "value": 14500000000,
+      "x": 20.0,
+      "y": -140.0
+    },
+    {
+      "id": "vd-0003",
+      "type": "vendor",
+      "label": "PT Contoh Sinar Mandiri",
+      "value": 6150000000,
+      "x": 190.0,
+      "y": 150.0
+    }
+  ],
+  "edges": [
+    {
+      "source": "ag-0001",
+      "target": "vd-0001",
+      "value": 20800000000,
+      "count": 14,
+      "dominan": true,
+      "tahun": [2023, 2024, 2025]
+    },
+    {
+      "source": "ag-0001",
+      "target": "vd-0002",
+      "value": 8400000000,
+      "count": 8,
+      "dominan": false,
+      "tahun": [2024, 2025]
+    },
+    {
+      "source": "ag-0002",
+      "target": "vd-0002",
+      "value": 6100000000,
+      "count": 6,
+      "dominan": false,
+      "tahun": [2023, 2024]
+    },
+    {
+      "source": "ag-0003",
+      "target": "vd-0003",
+      "value": 6150000000,
+      "count": 9,
+      "dominan": true,
+      "tahun": [2023, 2024, 2025]
+    }
+  ]
+}

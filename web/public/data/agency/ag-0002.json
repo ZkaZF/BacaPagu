@@ -1,0 +1,42 @@
+{
+  "id": "ag-0002",
+  "nama": "Dinas Contoh Kesehatan",
+  "tipe": "kota",
+  "wilayah": "Contoh Wilayah",
+  "n_paket": 54,
+  "total_nilai": 19800000000,
+  "skor": 24,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": { "nilai": 0.31, "skor": 0.17, "n": 54, "status": "ok" },
+    "rasio_hps": { "nilai": 0.33, "skor": 0.33, "n": 42, "status": "ok" },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 6,
+      "status": "sampel_kurang"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    { "vendor_id": "vd-0002", "nilai": 6100000000, "porsi": 0.31, "n": 6 }
+  ],
+  "per_tahun": [
+    { "tahun": 2023, "n": 18, "nilai": 6500000000 },
+    { "tahun": 2024, "n": 20, "nilai": 7300000000 },
+    { "tahun": 2025, "n": 16, "nilai": 6000000000 }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket Contoh Pengadaan Alat Laboratorium Puskesmas",
+      "vendor_id": "vd-0002",
+      "nilai": 2400000000,
+      "tahun": 2024
+    }
+  ]
+}
