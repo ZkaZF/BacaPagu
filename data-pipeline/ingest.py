@@ -12,6 +12,8 @@ from rapidfuzz import fuzz
 TOLERANSI_PAGU = 1.001
 # Batas kemiripan nama untuk dicek manual (tidak digabung otomatis)
 BATAS_MIRIP = 92
+# Data OCDS Opentender valid sejak 2008; tanggal lebih awal (mis. 1970-01-01) dianggap janggal
+TAHUN_MINIMAL = 2008
 # Bentuk badan usaha yang dipindahkan ke depan nama
 BENTUK_USAHA = ("PT", "CV", "UD", "PD", "FA")
 
@@ -29,6 +31,12 @@ def daftar_pemda() -> dict[str, tuple[str, str]]:
     for nama in KOTA:
         pemda[f"Pemerintah Daerah Kota {nama}"] = (f"Pemda Kota {nama}", "kota")
     return pemda
+
+
+def tanggal_janggal(teks) -> bool:
+    """Tanggal mulai tender sebelum TAHUN_MINIMAL. Tanggal kosong tidak dianggap janggal."""
+    tanggal = pd.to_datetime(teks, errors="coerce", utc=True)
+    return not pd.isna(tanggal) and tanggal.year < TAHUN_MINIMAL
 
 
 def bulatkan(nilai: float) -> int:
@@ -109,7 +117,9 @@ def bersihkan(
         vendor = daftar_pemasok.get(baris.ocid, [])
 
         alasan = None
-        if pd.isna(hps) or hps <= 0:
+        if tanggal_janggal(getattr(baris, "tender_tenderPeriod_startDate", None)):
+            alasan = "tanggal mulai tender janggal"
+        elif pd.isna(hps) or hps <= 0:
             alasan = "HPS kosong atau nol"
         elif pd.isna(nilai) or nilai <= 0:
             alasan = "nilai kontrak kosong atau nol"

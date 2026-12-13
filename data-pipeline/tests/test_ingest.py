@@ -1,6 +1,6 @@
 import pandas as pd
 
-from ingest import bersihkan, cari_nama_mirip, daftar_pemda, kunci_vendor
+from ingest import bersihkan, cari_nama_mirip, daftar_pemda, kunci_vendor, tanggal_janggal
 
 BATANG = "Pemerintah Daerah Kabupaten Batang"
 
@@ -53,3 +53,10 @@ def test_bersihkan_membuang_dan_membagi():
     assert list(data.kontrak[data.kontrak["ocid"] == "x-2"]["nilai"]) == [51, 50]
     assert data.kontrak["vendor_kunci"].nunique() == 2
     assert data.digabung
+
+
+def test_tanggal_janggal():
+    assert tanggal_janggal("1970-01-01T00:00:00.000000Z")
+    assert not tanggal_janggal("2022-12-22T00:00:00.000000Z")
+    assert not tanggal_janggal(None)  # tanggal kosong tidak dianggap janggal
+    assert not tanggal_janggal(float("nan"))
