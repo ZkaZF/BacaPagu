@@ -1,20 +1,30 @@
 {
   "id": "ag-0002",
-  "nama": "Dinas Contoh Kesehatan",
-  "tipe": "kota",
-  "wilayah": "Contoh Wilayah",
-  "n_paket": 54,
-  "total_nilai": 19800000000,
-  "skor": 24,
+  "nama": "Pemda Kabupaten Banyumas",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 137,
+  "total_nilai": 109892113200,
+  "skor": 16,
   "tingkat": "rendah",
   "indikator": {
-    "konsentrasi": { "nilai": 0.31, "skor": 0.17, "n": 54, "status": "ok" },
-    "rasio_hps": { "nilai": 0.33, "skor": 0.33, "n": 42, "status": "ok" },
+    "konsentrasi": {
+      "nilai": 0.0917,
+      "skor": 0.0,
+      "n": 137,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.3577,
+      "skor": 0.3942,
+      "n": 137,
+      "status": "ok"
+    },
     "peserta_tunggal": {
       "nilai": null,
       "skor": null,
-      "n": 6,
-      "status": "sampel_kurang"
+      "n": 0,
+      "status": "data_tidak_tersedia"
     },
     "bawah_ambang": {
       "nilai": null,
@@ -24,19 +34,74 @@
     }
   },
   "top_vendor": [
-    { "vendor_id": "vd-0002", "nilai": 6100000000, "porsi": 0.31, "n": 6 }
+    {
+      "vendor_id": "vd-1517",
+      "nilai": 10080000000,
+      "porsi": 0.0917,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0955",
+      "nilai": 9902904952,
+      "porsi": 0.0901,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1546",
+      "nilai": 7719300609,
+      "porsi": 0.0702,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0855",
+      "nilai": 6975999217,
+      "porsi": 0.0635,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-1323",
+      "nilai": 3645000000,
+      "porsi": 0.0332,
+      "n": 1
+    }
   ],
   "per_tahun": [
-    { "tahun": 2023, "n": 18, "nilai": 6500000000 },
-    { "tahun": 2024, "n": 20, "nilai": 7300000000 },
-    { "tahun": 2025, "n": 16, "nilai": 6000000000 }
+    {
+      "tahun": 2023,
+      "n": 137,
+      "nilai": 109892113200
+    }
   ],
   "paket_terbesar": [
     {
-      "nama": "Paket Contoh Pengadaan Alat Laboratorium Puskesmas",
-      "vendor_id": "vd-0002",
-      "nilai": 2400000000,
-      "tahun": 2024
+      "nama": "Revitalisasi Pasar Wage Tahap 1",
+      "vendor_id": "vd-0955",
+      "nilai": 9902904952,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Unit Sekolah Baru  SMP Negeri 10 Purwokerto Tahap I",
+      "vendor_id": "vd-1546",
+      "nilai": 7719300609,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen Pembangunan Gedung DPRD Tahap III",
+      "vendor_id": "vd-1517",
+      "nilai": 7680000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Puskesmas Purwokerto Timur I",
+      "vendor_id": "vd-0855",
+      "nilai": 5379999217,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bangunan Gedung Tempat Ibadah Permanen Pembangunan Masjid Agung Tahap III",
+      "vendor_id": "vd-1323",
+      "nilai": 3645000000,
+      "tahun": 2023
     }
   ]
 }

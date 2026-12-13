@@ -1,0 +1,107 @@
+{
+  "id": "ag-0033",
+  "nama": "Pemda Kota Semarang",
+  "tipe": "kota",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 107,
+  "total_nilai": 258666239675,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.1763,
+      "skor": 0.0,
+      "n": 107,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.1495,
+      "skor": 0.0,
+      "n": 107,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1542",
+      "nilai": 45596378073,
+      "porsi": 0.1763,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1454",
+      "nilai": 19111995595,
+      "porsi": 0.0739,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0473",
+      "nilai": 16111517830,
+      "porsi": 0.0623,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-1168",
+      "nilai": 13214851770,
+      "porsi": 0.0511,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-1259",
+      "nilai": 12384886690,
+      "porsi": 0.0479,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 107,
+      "nilai": 258666239675
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Pembangunan Gedung 12 Lantai Tahap 1",
+      "vendor_id": "vd-1542",
+      "nilai": 45596378073,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Jangli - UNDIP",
+      "vendor_id": "vd-1454",
+      "nilai": 19111995595,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung IGD Terpadu Tahap 2",
+      "vendor_id": "vd-1259",
+      "nilai": 12384886690,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jembatan Bendosari",
+      "vendor_id": "vd-0473",
+      "nilai": 11571162923,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Palir - Mangkang",
+      "vendor_id": "vd-1588",
+      "nilai": 10585208470,
+      "tahun": 2023
+    }
+  ]
+}

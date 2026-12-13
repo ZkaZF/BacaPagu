@@ -3,87 +3,8130 @@
     {
       "id": "ag-0001",
       "type": "agency",
-      "label": "Dinas Contoh Pekerjaan Umum",
-      "value": 45200000000,
+      "label": "Pemda Kabupaten Banjarnegara",
+      "value": 68951373711,
       "tingkat": "sedang",
-      "x": -180.0,
-      "y": -60.0
+      "x": 13.5,
+      "y": 141.6
     },
     {
       "id": "ag-0002",
       "type": "agency",
-      "label": "Dinas Contoh Kesehatan",
-      "value": 19800000000,
+      "label": "Pemda Kabupaten Banyumas",
+      "value": 109892113200,
       "tingkat": "rendah",
-      "x": 160.0,
-      "y": -80.0
+      "x": 246.9,
+      "y": -79.8
     },
     {
       "id": "ag-0003",
       "type": "agency",
-      "label": "Dinas Contoh Perhubungan",
-      "value": 11400000000,
+      "label": "Pemda Kabupaten Batang",
+      "value": 42331165557,
+      "tingkat": "rendah",
+      "x": -118.0,
+      "y": -134.0
+    },
+    {
+      "id": "ag-0004",
+      "type": "agency",
+      "label": "Pemda Kabupaten Blora",
+      "value": 126233065004,
+      "tingkat": "rendah",
+      "x": -107.5,
+      "y": 42.4
+    },
+    {
+      "id": "ag-0005",
+      "type": "agency",
+      "label": "Pemda Kabupaten Boyolali",
+      "value": 22725010617,
+      "tingkat": "rendah",
+      "x": 977.8,
+      "y": -48.7
+    },
+    {
+      "id": "ag-0006",
+      "type": "agency",
+      "label": "Pemda Kabupaten Brebes",
+      "value": 106105051680,
+      "tingkat": "rendah",
+      "x": 173.4,
+      "y": -62.0
+    },
+    {
+      "id": "ag-0007",
+      "type": "agency",
+      "label": "Pemda Kabupaten Cilacap",
+      "value": 221980944504,
+      "tingkat": "rendah",
+      "x": 83.2,
+      "y": -74.8
+    },
+    {
+      "id": "ag-0008",
+      "type": "agency",
+      "label": "Pemda Kabupaten Demak",
+      "value": 11864818447,
       "tingkat": "tinggi",
-      "x": 0.0,
-      "y": 140.0
+      "x": -125.9,
+      "y": 72.3
     },
     {
-      "id": "vd-0001",
-      "type": "vendor",
-      "label": "PT Contoh Karya Nusantara",
-      "value": 20800000000,
-      "x": -260.0,
-      "y": 90.0
+      "id": "ag-0009",
+      "type": "agency",
+      "label": "Pemda Kabupaten Grobogan",
+      "value": 169487943195,
+      "tingkat": "rendah",
+      "x": -36.8,
+      "y": -16.4
     },
     {
-      "id": "vd-0002",
-      "type": "vendor",
-      "label": "CV Contoh Medika Utama",
-      "value": 14500000000,
-      "x": 20.0,
-      "y": -140.0
+      "id": "ag-0010",
+      "type": "agency",
+      "label": "Pemda Kabupaten Jepara",
+      "value": 11550620406,
+      "tingkat": "rendah",
+      "x": 3.5,
+      "y": -58.2
     },
     {
-      "id": "vd-0003",
+      "id": "ag-0011",
+      "type": "agency",
+      "label": "Pemda Kabupaten Karanganyar",
+      "value": 84909195732,
+      "tingkat": "rendah",
+      "x": 104.7,
+      "y": 76.0
+    },
+    {
+      "id": "ag-0012",
+      "type": "agency",
+      "label": "Pemda Kabupaten Kebumen",
+      "value": 10671549565,
+      "tingkat": null,
+      "x": -145.1,
+      "y": -153.4
+    },
+    {
+      "id": "ag-0013",
+      "type": "agency",
+      "label": "Pemda Kabupaten Kendal",
+      "value": 191275505780,
+      "tingkat": "rendah",
+      "x": -47.5,
+      "y": 95.1
+    },
+    {
+      "id": "ag-0014",
+      "type": "agency",
+      "label": "Pemda Kabupaten Klaten",
+      "value": 249042621622,
+      "tingkat": "rendah",
+      "x": 87.3,
+      "y": 117.9
+    },
+    {
+      "id": "ag-0015",
+      "type": "agency",
+      "label": "Pemda Kabupaten Kudus",
+      "value": 74472919108,
+      "tingkat": "rendah",
+      "x": 47.9,
+      "y": -20.8
+    },
+    {
+      "id": "ag-0016",
+      "type": "agency",
+      "label": "Pemda Kabupaten Magelang",
+      "value": 144871306266,
+      "tingkat": "rendah",
+      "x": 62.4,
+      "y": -234.8
+    },
+    {
+      "id": "ag-0017",
+      "type": "agency",
+      "label": "Pemda Kabupaten Pati",
+      "value": 27332740106,
+      "tingkat": "rendah",
+      "x": -116.0,
+      "y": 93.1
+    },
+    {
+      "id": "ag-0018",
+      "type": "agency",
+      "label": "Pemda Kabupaten Pekalongan",
+      "value": 150842396408,
+      "tingkat": "sedang",
+      "x": 84.3,
+      "y": 27.3
+    },
+    {
+      "id": "ag-0019",
+      "type": "agency",
+      "label": "Pemda Kabupaten Pemalang",
+      "value": 89663254560,
+      "tingkat": "rendah",
+      "x": 19.6,
+      "y": -155.5
+    },
+    {
+      "id": "ag-0020",
+      "type": "agency",
+      "label": "Pemda Kabupaten Purbalingga",
+      "value": 44996090556,
+      "tingkat": "rendah",
+      "x": 104.1,
+      "y": -2.9
+    },
+    {
+      "id": "ag-0021",
+      "type": "agency",
+      "label": "Pemda Kabupaten Purworejo",
+      "value": 177739726728,
+      "tingkat": "sedang",
+      "x": -28.8,
+      "y": -78.1
+    },
+    {
+      "id": "ag-0022",
+      "type": "agency",
+      "label": "Pemda Kabupaten Rembang",
+      "value": 59408080673,
+      "tingkat": "rendah",
+      "x": -270.7,
+      "y": 96.0
+    },
+    {
+      "id": "ag-0023",
+      "type": "agency",
+      "label": "Pemda Kabupaten Semarang",
+      "value": 78999639981,
+      "tingkat": "rendah",
+      "x": -4.6,
+      "y": -66.1
+    },
+    {
+      "id": "ag-0024",
+      "type": "agency",
+      "label": "Pemda Kabupaten Sragen",
+      "value": 302518827926,
+      "tingkat": "rendah",
+      "x": -134.1,
+      "y": -50.7
+    },
+    {
+      "id": "ag-0025",
+      "type": "agency",
+      "label": "Pemda Kabupaten Sukoharjo",
+      "value": 166193761264,
+      "tingkat": "rendah",
+      "x": 7.3,
+      "y": 88.9
+    },
+    {
+      "id": "ag-0026",
+      "type": "agency",
+      "label": "Pemda Kabupaten Tegal",
+      "value": 96331251731,
+      "tingkat": "rendah",
+      "x": 83.6,
+      "y": -150.0
+    },
+    {
+      "id": "ag-0027",
+      "type": "agency",
+      "label": "Pemda Kabupaten Temanggung",
+      "value": 100241217536,
+      "tingkat": "rendah",
+      "x": -166.3,
+      "y": 222.9
+    },
+    {
+      "id": "ag-0028",
+      "type": "agency",
+      "label": "Pemda Kabupaten Wonogiri",
+      "value": 222881808605,
+      "tingkat": "rendah",
+      "x": -86.9,
+      "y": 169.9
+    },
+    {
+      "id": "ag-0029",
+      "type": "agency",
+      "label": "Pemda Kabupaten Wonosobo",
+      "value": 92303764799,
+      "tingkat": "rendah",
+      "x": -82.0,
+      "y": 106.8
+    },
+    {
+      "id": "ag-0030",
+      "type": "agency",
+      "label": "Pemda Kota Magelang",
+      "value": 49405590347,
+      "tingkat": "rendah",
+      "x": -27.9,
+      "y": -251.7
+    },
+    {
+      "id": "ag-0031",
+      "type": "agency",
+      "label": "Pemda Kota Pekalongan",
+      "value": 61645648228,
+      "tingkat": "rendah",
+      "x": -24.6,
+      "y": 25.5
+    },
+    {
+      "id": "ag-0032",
+      "type": "agency",
+      "label": "Pemda Kota Salatiga",
+      "value": 44727809745,
+      "tingkat": "rendah",
+      "x": -7.0,
+      "y": -105.1
+    },
+    {
+      "id": "ag-0033",
+      "type": "agency",
+      "label": "Pemda Kota Semarang",
+      "value": 258666239675,
+      "tingkat": "rendah",
+      "x": -100.9,
+      "y": 20.2
+    },
+    {
+      "id": "ag-0034",
+      "type": "agency",
+      "label": "Pemda Kota Surakarta",
+      "value": 380923206797,
+      "tingkat": "rendah",
+      "x": -17.0,
+      "y": 67.1
+    },
+    {
+      "id": "ag-0035",
+      "type": "agency",
+      "label": "Pemda Kota Tegal",
+      "value": 40406994253,
+      "tingkat": "sedang",
+      "x": 46.7,
+      "y": -1.8
+    },
+    {
+      "id": "ag-0036",
+      "type": "agency",
+      "label": "Pemda Provinsi Jawa Tengah",
+      "value": 594883392581,
+      "tingkat": "rendah",
+      "x": 20.3,
+      "y": -17.5
+    },
+    {
+      "id": "vd-0009",
       "type": "vendor",
-      "label": "PT Contoh Sinar Mandiri",
-      "value": 6150000000,
-      "x": 190.0,
-      "y": 150.0
+      "label": "AESAR MITRA UTAMA",
+      "value": 3330004800,
+      "x": 56.3,
+      "y": -172.3
+    },
+    {
+      "id": "vd-0015",
+      "type": "vendor",
+      "label": "ALFA KENCANAPURA",
+      "value": 4983345000,
+      "x": -21.5,
+      "y": 94.8
+    },
+    {
+      "id": "vd-0018",
+      "type": "vendor",
+      "label": "ALIN KARYA SAPTA",
+      "value": 3215333000,
+      "x": -148.9,
+      "y": -87.5
+    },
+    {
+      "id": "vd-0020",
+      "type": "vendor",
+      "label": "ALVARENDRA",
+      "value": 4366247071,
+      "x": -43.8,
+      "y": -107.7
+    },
+    {
+      "id": "vd-0034",
+      "type": "vendor",
+      "label": "BAGAS PERKASA",
+      "value": 6278159200,
+      "x": -7.3,
+      "y": -55.0
+    },
+    {
+      "id": "vd-0040",
+      "type": "vendor",
+      "label": "Berkah Bersama",
+      "value": 17246974440,
+      "x": 88.9,
+      "y": -260.3
+    },
+    {
+      "id": "vd-0042",
+      "type": "vendor",
+      "label": "BHUMI MITRA REJEKI",
+      "value": 5340100778,
+      "x": -113.4,
+      "y": 128.4
+    },
+    {
+      "id": "vd-0043",
+      "type": "vendor",
+      "label": "BILQIS BERLIANA CONSTRUCTION",
+      "value": 3165248903,
+      "x": -181.2,
+      "y": 260.9
+    },
+    {
+      "id": "vd-0047",
+      "type": "vendor",
+      "label": "Bintang Toedjoe",
+      "value": 6961850400,
+      "x": -90.0,
+      "y": -36.9
+    },
+    {
+      "id": "vd-0052",
+      "type": "vendor",
+      "label": "BUMI SUKOWATI",
+      "value": 3913277000,
+      "x": -176.7,
+      "y": -53.1
+    },
+    {
+      "id": "vd-0054",
+      "type": "vendor",
+      "label": "cahaya putra baru",
+      "value": 2706662442,
+      "x": -305.6,
+      "y": 113.8
+    },
+    {
+      "id": "vd-0055",
+      "type": "vendor",
+      "label": "CAKRA UTAMA KARSA",
+      "value": 6190335000,
+      "x": 116.4,
+      "y": 135.0
+    },
+    {
+      "id": "vd-0061",
+      "type": "vendor",
+      "label": "CITRA UTAMA SEMESTA",
+      "value": 4073545366,
+      "x": -95.3,
+      "y": 211.6
+    },
+    {
+      "id": "vd-0068",
+      "type": "vendor",
+      "label": "CV. ADHI BERKAH UTAMA",
+      "value": 3944049025,
+      "x": 57.8,
+      "y": -76.1
+    },
+    {
+      "id": "vd-0069",
+      "type": "vendor",
+      "label": "CV. ADHI CIPTA MANDIRI",
+      "value": 3659131775,
+      "x": 27.2,
+      "y": 125.5
+    },
+    {
+      "id": "vd-0073",
+      "type": "vendor",
+      "label": "CV. ADHI KARYA NUGRAHA",
+      "value": 2913913947,
+      "x": -26.7,
+      "y": -289.6
+    },
+    {
+      "id": "vd-0077",
+      "type": "vendor",
+      "label": "CV ADHI SURYA",
+      "value": 7772205432,
+      "x": -9.2,
+      "y": -50.2
+    },
+    {
+      "id": "vd-0079",
+      "type": "vendor",
+      "label": "cv.adi karya perkasa",
+      "value": 1045034000,
+      "x": 1.2,
+      "y": -105.4
+    },
+    {
+      "id": "vd-0080",
+      "type": "vendor",
+      "label": "CV. ADI KARYA PRAJA",
+      "value": 3319351267,
+      "x": -52.4,
+      "y": -107.7
+    },
+    {
+      "id": "vd-0081",
+      "type": "vendor",
+      "label": "CV ADI KARYA SEJAHTERA",
+      "value": 3791246052,
+      "x": 62.0,
+      "y": -276.8
+    },
+    {
+      "id": "vd-0083",
+      "type": "vendor",
+      "label": "CV. ADI MULIA",
+      "value": 5083771395,
+      "x": 124.1,
+      "y": -83.4
+    },
+    {
+      "id": "vd-0088",
+      "type": "vendor",
+      "label": "CV. ADI WIRASTAMA",
+      "value": 10909343439,
+      "x": 85.9,
+      "y": -41.4
+    },
+    {
+      "id": "vd-0092",
+      "type": "vendor",
+      "label": "CV. AFIF",
+      "value": 8109508033,
+      "x": -13.2,
+      "y": -14.6
+    },
+    {
+      "id": "vd-0104",
+      "type": "vendor",
+      "label": "CV. AKBAR",
+      "value": 7064778766,
+      "x": 128.6,
+      "y": 134.2
+    },
+    {
+      "id": "vd-0111",
+      "type": "vendor",
+      "label": "cv.alba mas",
+      "value": 4449625227,
+      "x": -97.0,
+      "y": 144.4
+    },
+    {
+      "id": "vd-0124",
+      "type": "vendor",
+      "label": "CV. AMARTA JAYA SENTOSA",
+      "value": 5286461073,
+      "x": -11.2,
+      "y": -89.7
+    },
+    {
+      "id": "vd-0130",
+      "type": "vendor",
+      "label": "CV. ANDALAN UTAMA",
+      "value": 3772096961,
+      "x": -8.4,
+      "y": -24.5
+    },
+    {
+      "id": "vd-0138",
+      "type": "vendor",
+      "label": "CV ANILO WIJOYO",
+      "value": 7404409551,
+      "x": 209.0,
+      "y": -71.9
+    },
+    {
+      "id": "vd-0139",
+      "type": "vendor",
+      "label": "CV. ANINDYA KARYA KONSULTAN",
+      "value": 858155235,
+      "x": -93.5,
+      "y": -108.4
+    },
+    {
+      "id": "vd-0143",
+      "type": "vendor",
+      "label": "CV. ANTAR DESIGN",
+      "value": 4998241000,
+      "x": 106.2,
+      "y": 144.6
+    },
+    {
+      "id": "vd-0146",
+      "type": "vendor",
+      "label": "cv. anugerah lima utama",
+      "value": 4239413000,
+      "x": -170.4,
+      "y": -83.6
+    },
+    {
+      "id": "vd-0159",
+      "type": "vendor",
+      "label": "CV ARI MULYA",
+      "value": 6916362011,
+      "x": -151.3,
+      "y": 57.0
+    },
+    {
+      "id": "vd-0161",
+      "type": "vendor",
+      "label": "CV Arjuna",
+      "value": 1247608045,
+      "x": 8.5,
+      "y": -104.4
+    },
+    {
+      "id": "vd-0170",
+      "type": "vendor",
+      "label": "CV. ARSHANDY BERKAH MAKMUR",
+      "value": 2399351000,
+      "x": 148.1,
+      "y": -3.3
+    },
+    {
+      "id": "vd-0174",
+      "type": "vendor",
+      "label": "CV. ARTHA GEMILANG ENGINEERING",
+      "value": 5537063190,
+      "x": -23.1,
+      "y": 34.2
+    },
+    {
+      "id": "vd-0176",
+      "type": "vendor",
+      "label": "CV ARTHA SAMUDERA PRATAMA",
+      "value": 16730191254,
+      "x": 17.9,
+      "y": -60.6
+    },
+    {
+      "id": "vd-0190",
+      "type": "vendor",
+      "label": "cv. as-sakha",
+      "value": 10662127000,
+      "x": -165.1,
+      "y": -78.4
+    },
+    {
+      "id": "vd-0191",
+      "type": "vendor",
+      "label": "cv.assalamah walbarokah",
+      "value": 2623200000,
+      "x": -68.9,
+      "y": -61.9
+    },
+    {
+      "id": "vd-0203",
+      "type": "vendor",
+      "label": "CV. AZTRA",
+      "value": 4380988064,
+      "x": 19.8,
+      "y": 184.4
+    },
+    {
+      "id": "vd-0206",
+      "type": "vendor",
+      "label": "CV. AZZURA MAHESWARI",
+      "value": 3269560883,
+      "x": 121.4,
+      "y": 25.2
+    },
+    {
+      "id": "vd-0207",
+      "type": "vendor",
+      "label": "CV. BAGAMAYA CHAKTI",
+      "value": 3669479480,
+      "x": -31.9,
+      "y": 46.6
+    },
+    {
+      "id": "vd-0219",
+      "type": "vendor",
+      "label": "CV. BANGUN CIPTA",
+      "value": 1558270265,
+      "x": -144.7,
+      "y": 122.4
+    },
+    {
+      "id": "vd-0225",
+      "type": "vendor",
+      "label": "CV. BANGUN SEJAHTERA",
+      "value": 5951692601,
+      "x": 21.7,
+      "y": -12.2
+    },
+    {
+      "id": "vd-0228",
+      "type": "vendor",
+      "label": "CV Banowati Enco",
+      "value": 3766338084,
+      "x": -69.7,
+      "y": 40.1
+    },
+    {
+      "id": "vd-0241",
+      "type": "vendor",
+      "label": "CV.BATU INTAN",
+      "value": 7361446000,
+      "x": 32.4,
+      "y": 119.9
+    },
+    {
+      "id": "vd-0246",
+      "type": "vendor",
+      "label": "BEJO LUMINTU, CV",
+      "value": 6688097000,
+      "x": 101.5,
+      "y": 162.4
+    },
+    {
+      "id": "vd-0248",
+      "type": "vendor",
+      "label": "cv. bengawan abadi",
+      "value": 3354120000,
+      "x": -85.2,
+      "y": 204.3
+    },
+    {
+      "id": "vd-0249",
+      "type": "vendor",
+      "label": "CV. BERAMAL",
+      "value": 493904380,
+      "x": -165.5,
+      "y": 94.9
+    },
+    {
+      "id": "vd-0250",
+      "type": "vendor",
+      "label": "CV. BERINGIN INDAH KARYA AGUNG",
+      "value": 3574934559,
+      "x": 114.0,
+      "y": 49.2
+    },
+    {
+      "id": "vd-0251",
+      "type": "vendor",
+      "label": "CV. BERINGIN JAYA",
+      "value": 9933217435,
+      "x": 2.4,
+      "y": 10.3
+    },
+    {
+      "id": "vd-0258",
+      "type": "vendor",
+      "label": "CV. BERKAH LANCAR JAYA",
+      "value": 3759112000,
+      "x": 115.8,
+      "y": -178.1
+    },
+    {
+      "id": "vd-0263",
+      "type": "vendor",
+      "label": "CV BERKAH WIJAYA",
+      "value": 14967732567,
+      "x": 82.4,
+      "y": -271.0
+    },
+    {
+      "id": "vd-0265",
+      "type": "vendor",
+      "label": "CV.Bersaudara",
+      "value": 4180271211,
+      "x": -142.5,
+      "y": 20.3
+    },
+    {
+      "id": "vd-0273",
+      "type": "vendor",
+      "label": "CV. BIMA BAYU SUTA",
+      "value": 1408566039,
+      "x": 32.7,
+      "y": 182.9
+    },
+    {
+      "id": "vd-0278",
+      "type": "vendor",
+      "label": "CV. BINA KARYA UTAMA",
+      "value": 3550651105,
+      "x": -173.8,
+      "y": 260.1
+    },
+    {
+      "id": "vd-0279",
+      "type": "vendor",
+      "label": "CV. BINA PERSADA",
+      "value": 4000000000,
+      "x": 62.1,
+      "y": -25.0
+    },
+    {
+      "id": "vd-0284",
+      "type": "vendor",
+      "label": "CV.BINTANG HARAPAN",
+      "value": 3472133991,
+      "x": 84.0,
+      "y": -202.2
+    },
+    {
+      "id": "vd-0288",
+      "type": "vendor",
+      "label": "CV. BINTANG SAMUDRA",
+      "value": 15181673864,
+      "x": 61.7,
+      "y": 5.9
+    },
+    {
+      "id": "vd-0303",
+      "type": "vendor",
+      "label": "CV. BUDI MULYO TEHNIK",
+      "value": 11392482000,
+      "x": 122.9,
+      "y": 130.1
+    },
+    {
+      "id": "vd-0307",
+      "type": "vendor",
+      "label": "CV. BUMI ABADI PRATAMA",
+      "value": 3816594535,
+      "x": -150.3,
+      "y": 45.8
+    },
+    {
+      "id": "vd-0312",
+      "type": "vendor",
+      "label": "CV. BUMI RANCANG",
+      "value": 10706575341,
+      "x": 10.9,
+      "y": -198.9
+    },
+    {
+      "id": "vd-0316",
+      "type": "vendor",
+      "label": "CV. CAHAYA ASAZA",
+      "value": 7089906414,
+      "x": -66.0,
+      "y": 120.8
+    },
+    {
+      "id": "vd-0317",
+      "type": "vendor",
+      "label": "CV. Cahaya Barokah",
+      "value": 4136116141,
+      "x": -29.1,
+      "y": -1.2
+    },
+    {
+      "id": "vd-0324",
+      "type": "vendor",
+      "label": "CV. CAHAYA TEKNIK",
+      "value": 3085239000,
+      "x": -114.3,
+      "y": 141.6
+    },
+    {
+      "id": "vd-0325",
+      "type": "vendor",
+      "label": "CV. CAHAYA UTAMA",
+      "value": 5478837346,
+      "x": 74.5,
+      "y": 60.0
+    },
+    {
+      "id": "vd-0329",
+      "type": "vendor",
+      "label": "CV. CALIARSA",
+      "value": 4445149792,
+      "x": 56.3,
+      "y": -88.2
+    },
+    {
+      "id": "vd-0334",
+      "type": "vendor",
+      "label": "cv. caraka kalea mandiri",
+      "value": 4076606687,
+      "x": -49.5,
+      "y": 130.3
+    },
+    {
+      "id": "vd-0337",
+      "type": "vendor",
+      "label": "CV. CENDANA",
+      "value": 10251393748,
+      "x": -60.5,
+      "y": -115.1
+    },
+    {
+      "id": "vd-0340",
+      "type": "vendor",
+      "label": "CV.CENTRAL KARYA",
+      "value": 3765666860,
+      "x": 147.4,
+      "y": 85.4
+    },
+    {
+      "id": "vd-0343",
+      "type": "vendor",
+      "label": "CV. CIAGENG SURYA KENCANA",
+      "value": 9095177633,
+      "x": -147.6,
+      "y": 161.4
+    },
+    {
+      "id": "vd-0350",
+      "type": "vendor",
+      "label": "CV.CIPTAMARGA",
+      "value": 2305352658,
+      "x": 36.0,
+      "y": 176.7
+    },
+    {
+      "id": "vd-0356",
+      "type": "vendor",
+      "label": "CV. CIPTA SEJAHTERA",
+      "value": 4295147000,
+      "x": 110.4,
+      "y": 152.2
+    },
+    {
+      "id": "vd-0359",
+      "type": "vendor",
+      "label": "CV CITRA ABIPRAYA",
+      "value": 5094239000,
+      "x": -173.9,
+      "y": -43.8
+    },
+    {
+      "id": "vd-0361",
+      "type": "vendor",
+      "label": "CV.CITRA KARYA AMANAH",
+      "value": 2929491075,
+      "x": 211.0,
+      "y": -64.8
+    },
+    {
+      "id": "vd-0362",
+      "type": "vendor",
+      "label": "CV CITRA MANDIRI",
+      "value": 6105000483,
+      "x": -177.7,
+      "y": -175.1
+    },
+    {
+      "id": "vd-0364",
+      "type": "vendor",
+      "label": "CV.CITRA MANDIRI UTAMA",
+      "value": 10879136310,
+      "x": -75.0,
+      "y": 115.1
+    },
+    {
+      "id": "vd-0365",
+      "type": "vendor",
+      "label": "CV. CITRAMAS KENCANA",
+      "value": 8571517819,
+      "x": -139.0,
+      "y": 13.4
+    },
+    {
+      "id": "vd-0374",
+      "type": "vendor",
+      "label": "CV. DAMAR SEJATI",
+      "value": 5629591162,
+      "x": 125.7,
+      "y": -91.3
+    },
+    {
+      "id": "vd-0376",
+      "type": "vendor",
+      "label": "CV DANADIPA",
+      "value": 9599211175,
+      "x": 213.9,
+      "y": -57.9
+    },
+    {
+      "id": "vd-0378",
+      "type": "vendor",
+      "label": "cv. danan jaya",
+      "value": 10863807193,
+      "x": 10.3,
+      "y": 93.9
+    },
+    {
+      "id": "vd-0379",
+      "type": "vendor",
+      "label": "CV. DANA REJA",
+      "value": 5520481711,
+      "x": -131.7,
+      "y": 35.1
+    },
+    {
+      "id": "vd-0381",
+      "type": "vendor",
+      "label": "CV DANI",
+      "value": 3423800000,
+      "x": -28.1,
+      "y": -25.4
+    },
+    {
+      "id": "vd-0382",
+      "type": "vendor",
+      "label": "CV.DANUSAKTI",
+      "value": 7407881409,
+      "x": 33.9,
+      "y": -52.2
+    },
+    {
+      "id": "vd-0389",
+      "type": "vendor",
+      "label": "cv.deltadengkeng",
+      "value": 5524085934,
+      "x": 60.4,
+      "y": 50.8
+    },
+    {
+      "id": "vd-0399",
+      "type": "vendor",
+      "label": "CV.DIAFRAGMA EL NUSA",
+      "value": 4015365680,
+      "x": 6.3,
+      "y": -18.4
+    },
+    {
+      "id": "vd-0401",
+      "type": "vendor",
+      "label": "CV. DIAN PURNAMA",
+      "value": 7884345024,
+      "x": -11.9,
+      "y": -108.7
+    },
+    {
+      "id": "vd-0410",
+      "type": "vendor",
+      "label": "CV. DIPOMAN",
+      "value": 15658269383,
+      "x": 18.0,
+      "y": -257.0
+    },
+    {
+      "id": "vd-0415",
+      "type": "vendor",
+      "label": "CV DUA DAYA PRATAMA",
+      "value": 9025088392,
+      "x": -105.2,
+      "y": 135.5
+    },
+    {
+      "id": "vd-0423",
+      "type": "vendor",
+      "label": "CV. DUTA FORTUNA",
+      "value": 6014251724,
+      "x": 47.7,
+      "y": 78.3
+    },
+    {
+      "id": "vd-0432",
+      "type": "vendor",
+      "label": "CV. DUTA SUKMA",
+      "value": 10273538442,
+      "x": 62.6,
+      "y": -52.5
+    },
+    {
+      "id": "vd-0439",
+      "type": "vendor",
+      "label": "CV.Dwi Perkasa",
+      "value": 3521924889,
+      "x": -21.0,
+      "y": 2.2
+    },
+    {
+      "id": "vd-0446",
+      "type": "vendor",
+      "label": "CV. EKA JAYA",
+      "value": 7410044750,
+      "x": 221.0,
+      "y": -72.3
+    },
+    {
+      "id": "vd-0470",
+      "type": "vendor",
+      "label": "cv.gandewa",
+      "value": 3037963803,
+      "x": -183.0,
+      "y": 253.5
+    },
+    {
+      "id": "vd-0473",
+      "type": "vendor",
+      "label": "CV. GANGSAR PADOS REJEKI",
+      "value": 16111517830,
+      "x": -140.6,
+      "y": 2.0
+    },
+    {
+      "id": "vd-0474",
+      "type": "vendor",
+      "label": "CV. GARUDA KARYA",
+      "value": 593291075,
+      "x": -161.5,
+      "y": 99.1
+    },
+    {
+      "id": "vd-0478",
+      "type": "vendor",
+      "label": "cv. gaya tehnik",
+      "value": 37895928169,
+      "x": -118.6,
+      "y": 199.7
+    },
+    {
+      "id": "vd-0483",
+      "type": "vendor",
+      "label": "CV. GENAH",
+      "value": 3742702772,
+      "x": -154.2,
+      "y": 50.6
+    },
+    {
+      "id": "vd-0497",
+      "type": "vendor",
+      "label": "CV. GRAHACAYA RYSTYAS",
+      "value": 5288586000,
+      "x": 12.9,
+      "y": -138.7
+    },
+    {
+      "id": "vd-0498",
+      "type": "vendor",
+      "label": "CV. GRAHA SENTOSA",
+      "value": 11922635034,
+      "x": -96.4,
+      "y": -43.2
+    },
+    {
+      "id": "vd-0499",
+      "type": "vendor",
+      "label": "CV GREEN GARDEN",
+      "value": 820000000,
+      "x": 145.3,
+      "y": 2.9
+    },
+    {
+      "id": "vd-0504",
+      "type": "vendor",
+      "label": "CV. GUNA MULYA TAMA",
+      "value": 6001517173,
+      "x": -57.5,
+      "y": -94.2
+    },
+    {
+      "id": "vd-0509",
+      "type": "vendor",
+      "label": "cv.gunung muria asri",
+      "value": 2383139920,
+      "x": 12.6,
+      "y": -49.4
+    },
+    {
+      "id": "vd-0523",
+      "type": "vendor",
+      "label": "CV HARUMABUS",
+      "value": 6418863090,
+      "x": -49.6,
+      "y": -99.1
+    },
+    {
+      "id": "vd-0537",
+      "type": "vendor",
+      "label": "CV ILHAM",
+      "value": 5609951518,
+      "x": -57.9,
+      "y": 126.3
+    },
+    {
+      "id": "vd-0540",
+      "type": "vendor",
+      "label": "CV. INDAH HARUM CONST",
+      "value": 9922151157,
+      "x": -50.0,
+      "y": 123.2
+    },
+    {
+      "id": "vd-0543",
+      "type": "vendor",
+      "label": "indesco developer (cv)",
+      "value": 2676895038,
+      "x": 114.3,
+      "y": -44.7
+    },
+    {
+      "id": "vd-0545",
+      "type": "vendor",
+      "label": "CV. INDRAJADI",
+      "value": 1951037665,
+      "x": 1000.0,
+      "y": -54.5
+    },
+    {
+      "id": "vd-0556",
+      "type": "vendor",
+      "label": "CV.IZAF JAYA",
+      "value": 8775817200,
+      "x": 18.6,
+      "y": -196.1
+    },
+    {
+      "id": "vd-0559",
+      "type": "vendor",
+      "label": "CV. JAGAD RAYA",
+      "value": 5343771244,
+      "x": 37.8,
+      "y": -83.8
+    },
+    {
+      "id": "vd-0561",
+      "type": "vendor",
+      "label": "CV. JAKASUTRA JAYA",
+      "value": 3568379941,
+      "x": 118.2,
+      "y": -89.1
+    },
+    {
+      "id": "vd-0562",
+      "type": "vendor",
+      "label": "CV. JANUR KUNING",
+      "value": 4280001244,
+      "x": -148.2,
+      "y": 64.3
+    },
+    {
+      "id": "vd-0565",
+      "type": "vendor",
+      "label": "CV Jasem Makmur Abadi",
+      "value": 10984631302,
+      "x": 41.4,
+      "y": 81.4
+    },
+    {
+      "id": "vd-0566",
+      "type": "vendor",
+      "label": "CV. JATAYU KARYA GEMILANG",
+      "value": 3870397795,
+      "x": -90.7,
+      "y": 217.2
+    },
+    {
+      "id": "vd-0567",
+      "type": "vendor",
+      "label": "CV. JATI INDAH",
+      "value": 4951344121,
+      "x": -155.8,
+      "y": -73.6
+    },
+    {
+      "id": "vd-0569",
+      "type": "vendor",
+      "label": "CV. JATI MULYO",
+      "value": 9657857558,
+      "x": -112.7,
+      "y": 197.9
+    },
+    {
+      "id": "vd-0574",
+      "type": "vendor",
+      "label": "CV. JAYA KONSTRUKSI.",
+      "value": 6073949814,
+      "x": -76.7,
+      "y": 208.1
+    },
+    {
+      "id": "vd-0576",
+      "type": "vendor",
+      "label": "cv jaya manunggal",
+      "value": 2470052533,
+      "x": -45.3,
+      "y": -284.5
+    },
+    {
+      "id": "vd-0579",
+      "type": "vendor",
+      "label": "CV JAYA SEMPURNA ABADI",
+      "value": 24315680287,
+      "x": -52.7,
+      "y": -4.8
+    },
+    {
+      "id": "vd-0583",
+      "type": "vendor",
+      "label": "CV. JODITA KARYA",
+      "value": 5592330500,
+      "x": -43.0,
+      "y": 2.0
+    },
+    {
+      "id": "vd-0595",
+      "type": "vendor",
+      "label": "CV. KARYA BERSAMA SEJAHTERA",
+      "value": 6219240000,
+      "x": -178.1,
+      "y": -72.6
+    },
+    {
+      "id": "vd-0610",
+      "type": "vendor",
+      "label": "CV. KARYA NUGRAHA",
+      "value": 3463400965,
+      "x": 45.9,
+      "y": -139.1
+    },
+    {
+      "id": "vd-0613",
+      "type": "vendor",
+      "label": "CV KARYA PUTRA",
+      "value": 6585029488,
+      "x": 34.6,
+      "y": 98.4
+    },
+    {
+      "id": "vd-0632",
+      "type": "vendor",
+      "label": "CV. KEMBAR PUTRA",
+      "value": 638095151,
+      "x": -168.4,
+      "y": 90.3
+    },
+    {
+      "id": "vd-0642",
+      "type": "vendor",
+      "label": "CV KITA MAKMUR",
+      "value": 7112000000,
+      "x": -170.1,
+      "y": -72.8
+    },
+    {
+      "id": "vd-0646",
+      "type": "vendor",
+      "label": "CV. KREASI PRATAMA KARYA",
+      "value": 8185786003,
+      "x": 128.7,
+      "y": 41.4
+    },
+    {
+      "id": "vd-0649",
+      "type": "vendor",
+      "label": "CV. KUKUH PERKASA",
+      "value": 5599761333,
+      "x": -141.7,
+      "y": 65.9
+    },
+    {
+      "id": "vd-0652",
+      "type": "vendor",
+      "label": "CV. KURNIA JAYA",
+      "value": 9771001000,
+      "x": -150.4,
+      "y": -80.1
+    },
+    {
+      "id": "vd-0656",
+      "type": "vendor",
+      "label": "cv. kuto makmur",
+      "value": 4470559000,
+      "x": -59.1,
+      "y": -38.5
+    },
+    {
+      "id": "vd-0659",
+      "type": "vendor",
+      "label": "CV. LAKSANA ADIPRIMA",
+      "value": 9412031961,
+      "x": 992.7,
+      "y": -61.6
+    },
+    {
+      "id": "vd-0660",
+      "type": "vendor",
+      "label": "CV. LAKSANA BANGUN SEJAHTERA",
+      "value": 3479011695,
+      "x": 114.7,
+      "y": -96.4
+    },
+    {
+      "id": "vd-0661",
+      "type": "vendor",
+      "label": "CV. LAKSITA",
+      "value": 3324326757,
+      "x": 104.3,
+      "y": -109.2
+    },
+    {
+      "id": "vd-0663",
+      "type": "vendor",
+      "label": "CV. LANCAR MULYA BUWANA",
+      "value": 5147487172,
+      "x": 2.1,
+      "y": -99.1
+    },
+    {
+      "id": "vd-0664",
+      "type": "vendor",
+      "label": "CV. LANGGENG AGUNG",
+      "value": 16579286803,
+      "x": -101.0,
+      "y": 215.3
+    },
+    {
+      "id": "vd-0667",
+      "type": "vendor",
+      "label": "CV. LANGGENG KARYA",
+      "value": 12654190765,
+      "x": 18.2,
+      "y": 129.9
+    },
+    {
+      "id": "vd-0673",
+      "type": "vendor",
+      "label": "LEGRA SEJAHTERA. CV",
+      "value": 5048365080,
+      "x": 146.5,
+      "y": 79.6
+    },
+    {
+      "id": "vd-0675",
+      "type": "vendor",
+      "label": "CV. LESTARI",
+      "value": 5342067088,
+      "x": -65.3,
+      "y": -30.3
+    },
+    {
+      "id": "vd-0679",
+      "type": "vendor",
+      "label": "CV Lima Karsa",
+      "value": 4666831503,
+      "x": -143.6,
+      "y": 57.5
+    },
+    {
+      "id": "vd-0680",
+      "type": "vendor",
+      "label": "CV.LIMA PUTRA",
+      "value": 18188382874,
+      "x": -17.6,
+      "y": 43.6
+    },
+    {
+      "id": "vd-0687",
+      "type": "vendor",
+      "label": "CV.LUHUR MUBAROK",
+      "value": 1677379210,
+      "x": -149.4,
+      "y": -163.1
+    },
+    {
+      "id": "vd-0690",
+      "type": "vendor",
+      "label": "CV. LUSIA",
+      "value": 4338050357,
+      "x": -19.7,
+      "y": -8.0
+    },
+    {
+      "id": "vd-0696",
+      "type": "vendor",
+      "label": "CV. MADYA DIMANTA",
+      "value": 2407230796,
+      "x": 14.3,
+      "y": -100.8
+    },
+    {
+      "id": "vd-0700",
+      "type": "vendor",
+      "label": "CV MAHA INTI SAMUDERA",
+      "value": 4765267283,
+      "x": 22.1,
+      "y": -42.4
+    },
+    {
+      "id": "vd-0710",
+      "type": "vendor",
+      "label": "CV. MAJU BERSAMA",
+      "value": 4399840974,
+      "x": 96.5,
+      "y": 77.3
+    },
+    {
+      "id": "vd-0711",
+      "type": "vendor",
+      "label": "CV. MAJU JAYA",
+      "value": 8193356897,
+      "x": -104.9,
+      "y": 110.3
+    },
+    {
+      "id": "vd-0735",
+      "type": "vendor",
+      "label": "CV. MATARAM",
+      "value": 6186414245,
+      "x": 64.3,
+      "y": -268.9
+    },
+    {
+      "id": "vd-0746",
+      "type": "vendor",
+      "label": "CV. MEGA TIRTA KENCANA",
+      "value": 3934678658,
+      "x": 64.4,
+      "y": -47.8
+    },
+    {
+      "id": "vd-0749",
+      "type": "vendor",
+      "label": "CV. MEKAR JAYA SANTOSA",
+      "value": 4033639256,
+      "x": 122.4,
+      "y": -98.0
+    },
+    {
+      "id": "vd-0750",
+      "type": "vendor",
+      "label": "Cv. Mekarmulyo",
+      "value": 3438628631,
+      "x": 88.0,
+      "y": -266.9
+    },
+    {
+      "id": "vd-0752",
+      "type": "vendor",
+      "label": "CV. MELIWIS PUTIH",
+      "value": 7697856933,
+      "x": -80.9,
+      "y": 214.3
+    },
+    {
+      "id": "vd-0762",
+      "type": "vendor",
+      "label": "CV. MITRA KARYA LIMA",
+      "value": 11193521930,
+      "x": -158.7,
+      "y": -82.3
+    },
+    {
+      "id": "vd-0772",
+      "type": "vendor",
+      "label": "CV.M.MANDIRI",
+      "value": 10731830000,
+      "x": -175.2,
+      "y": -78.6
+    },
+    {
+      "id": "vd-0778",
+      "type": "vendor",
+      "label": "CV. MUDA KARYA",
+      "value": 7173019422,
+      "x": -146.1,
+      "y": 27.6
+    },
+    {
+      "id": "vd-0790",
+      "type": "vendor",
+      "label": "CV. MULYO JOYO BERKAH",
+      "value": 6963797764,
+      "x": -77.4,
+      "y": 13.8
+    },
+    {
+      "id": "vd-0792",
+      "type": "vendor",
+      "label": "CV. MURNI",
+      "value": 5992549200,
+      "x": 106.4,
+      "y": -178.0
+    },
+    {
+      "id": "vd-0794",
+      "type": "vendor",
+      "label": "CV. MUTIARA",
+      "value": 2860413850,
+      "x": -10.6,
+      "y": -99.9
+    },
+    {
+      "id": "vd-0795",
+      "type": "vendor",
+      "label": "CV. MUTIARA INDAH",
+      "value": 3923905095,
+      "x": -3.7,
+      "y": 103.9
+    },
+    {
+      "id": "vd-0804",
+      "type": "vendor",
+      "label": "CV. NALENDRA PUTRA",
+      "value": 5116384135,
+      "x": 87.0,
+      "y": -27.8
+    },
+    {
+      "id": "vd-0809",
+      "type": "vendor",
+      "label": "CV. NASYA KARYA PERDANA",
+      "value": 6282619763,
+      "x": 89.2,
+      "y": -35.5
+    },
+    {
+      "id": "vd-0813",
+      "type": "vendor",
+      "label": "CV. Nazura Putri Cemerlang",
+      "value": 10197443138,
+      "x": -132.0,
+      "y": 10.6
+    },
+    {
+      "id": "vd-0814",
+      "type": "vendor",
+      "label": "CV. NGUPADI JAYA",
+      "value": 6666866803,
+      "x": 33.1,
+      "y": 36.2
+    },
+    {
+      "id": "vd-0818",
+      "type": "vendor",
+      "label": "CV. NISSA KARYA PERSADA",
+      "value": 5331670562,
+      "x": -39.8,
+      "y": -288.5
+    },
+    {
+      "id": "vd-0823",
+      "type": "vendor",
+      "label": "CV. NORMA KARYA UTAMA",
+      "value": 9306449317,
+      "x": -95.4,
+      "y": 202.8
+    },
+    {
+      "id": "vd-0824",
+      "type": "vendor",
+      "label": "CV. NOVIKA ABADI",
+      "value": 5411730000,
+      "x": 122.2,
+      "y": 43.4
+    },
+    {
+      "id": "vd-0828",
+      "type": "vendor",
+      "label": "CV. Nur Arrbris",
+      "value": 4668559774,
+      "x": 136.7,
+      "y": 95.4
+    },
+    {
+      "id": "vd-0831",
+      "type": "vendor",
+      "label": "CV. Nusa Indo Karya",
+      "value": 4750000000,
+      "x": 3.0,
+      "y": -193.6
+    },
+    {
+      "id": "vd-0837",
+      "type": "vendor",
+      "label": "CV. PAKU ALAM",
+      "value": 5927569282,
+      "x": 58.6,
+      "y": -32.5
+    },
+    {
+      "id": "vd-0844",
+      "type": "vendor",
+      "label": "PANCANG JAYA, CV",
+      "value": 4109219647,
+      "x": -172.5,
+      "y": -184.1
+    },
+    {
+      "id": "vd-0855",
+      "type": "vendor",
+      "label": "PANJI KARYA MANDIRI, CV",
+      "value": 6975999217,
+      "x": 281.2,
+      "y": -93.2
+    },
+    {
+      "id": "vd-0862",
+      "type": "vendor",
+      "label": "CV. PELANGI CIPTA MANDIRI",
+      "value": 4832700000,
+      "x": 128.0,
+      "y": 25.7
+    },
+    {
+      "id": "vd-0870",
+      "type": "vendor",
+      "label": "PERISAI BANGSA. CV",
+      "value": 6841713986,
+      "x": 133.7,
+      "y": 102.8
+    },
+    {
+      "id": "vd-0878",
+      "type": "vendor",
+      "label": "CV. PETRACO",
+      "value": 5918749000,
+      "x": 125.7,
+      "y": 148.1
+    },
+    {
+      "id": "vd-0886",
+      "type": "vendor",
+      "label": "CV. PIRAMIDA KREASI MANDIRI",
+      "value": 4112351838,
+      "x": -23.4,
+      "y": 12.6
+    },
+    {
+      "id": "vd-0888",
+      "type": "vendor",
+      "label": "CV. PITOYO",
+      "value": 3497552890,
+      "x": 29.7,
+      "y": -88.6
+    },
+    {
+      "id": "vd-0893",
+      "type": "vendor",
+      "label": "CV. Pradhana Surya Tehnik",
+      "value": 4954423000,
+      "x": 122.0,
+      "y": 141.3
+    },
+    {
+      "id": "vd-0913",
+      "type": "vendor",
+      "label": "Prima Mitra Perkasa, CV",
+      "value": 10730043583,
+      "x": -60.6,
+      "y": -85.4
+    },
+    {
+      "id": "vd-0921",
+      "type": "vendor",
+      "label": "CV. PURNAMA KARYA",
+      "value": 4148495729,
+      "x": -12.2,
+      "y": 40.7
+    },
+    {
+      "id": "vd-0927",
+      "type": "vendor",
+      "label": "CV. PUSPITA DHARMA PERTIWI",
+      "value": 2352802371,
+      "x": -142.4,
+      "y": -163.5
+    },
+    {
+      "id": "vd-0932",
+      "type": "vendor",
+      "label": "CV. PUTRA ARDANA SEJAHTERA",
+      "value": 8365458759,
+      "x": -41.8,
+      "y": 53.0
+    },
+    {
+      "id": "vd-0935",
+      "type": "vendor",
+      "label": "CV. PUTRA BERLIAN",
+      "value": 4830431000,
+      "x": -156.3,
+      "y": -89.7
+    },
+    {
+      "id": "vd-0938",
+      "type": "vendor",
+      "label": "CV. PUTRA GRAHA PERMAI",
+      "value": 10980594513,
+      "x": -46.1,
+      "y": 13.7
+    },
+    {
+      "id": "vd-0939",
+      "type": "vendor",
+      "label": "CV PUTRA HARAPAN",
+      "value": 4988515000,
+      "x": 117.5,
+      "y": 149.0
+    },
+    {
+      "id": "vd-0942",
+      "type": "vendor",
+      "label": "CV. PUTRA JIMBUNG",
+      "value": 5497409000,
+      "x": 99.2,
+      "y": 149.5
+    },
+    {
+      "id": "vd-0947",
+      "type": "vendor",
+      "label": "CV. PUTRA MAHKOTA",
+      "value": 3902700960,
+      "x": 948.0,
+      "y": -47.4
+    },
+    {
+      "id": "vd-0948",
+      "type": "vendor",
+      "label": "CV. PUTRA MAJAPAHIT",
+      "value": 2154545797,
+      "x": -134.8,
+      "y": -174.4
+    },
+    {
+      "id": "vd-0949",
+      "type": "vendor",
+      "label": "CV. PUTRA MANDIRI SEJAHTERA",
+      "value": 4076726699,
+      "x": 6.2,
+      "y": 27.6
+    },
+    {
+      "id": "vd-0950",
+      "type": "vendor",
+      "label": "CV. PUTRA PACIFIK",
+      "value": 2217500869,
+      "x": 993.8,
+      "y": -36.9
+    },
+    {
+      "id": "vd-0953",
+      "type": "vendor",
+      "label": "CV.PUTRA PERDANA",
+      "value": 1685506914,
+      "x": -127.3,
+      "y": -172.8
+    },
+    {
+      "id": "vd-0955",
+      "type": "vendor",
+      "label": "CV. PUTRA PERINTIS",
+      "value": 16705641742,
+      "x": 169.9,
+      "y": -80.9
+    },
+    {
+      "id": "vd-0959",
+      "type": "vendor",
+      "label": "CV. PUTRA TUNGGAL BUDI MULYA",
+      "value": 12746878380,
+      "x": -18.4,
+      "y": -101.8
+    },
+    {
+      "id": "vd-0968",
+      "type": "vendor",
+      "label": "CV QUEEN",
+      "value": 7113165356,
+      "x": 151.5,
+      "y": -30.1
+    },
+    {
+      "id": "vd-0973",
+      "type": "vendor",
+      "label": "CV. RAFI JAYA BERKARYA",
+      "value": 7282417953,
+      "x": -128.9,
+      "y": 65.8
+    },
+    {
+      "id": "vd-0983",
+      "type": "vendor",
+      "label": "cv. rajawali mitra utama",
+      "value": 3741144240,
+      "x": 139.4,
+      "y": -114.8
+    },
+    {
+      "id": "vd-0985",
+      "type": "vendor",
+      "label": "CV RAKABUMI SEJATI",
+      "value": 4113800000,
+      "x": 94.5,
+      "y": 160.9
+    },
+    {
+      "id": "vd-0987",
+      "type": "vendor",
+      "label": "CV.Ramadhany Kukuh Sejahtera",
+      "value": 7599338000,
+      "x": 128.7,
+      "y": 141.3
+    },
+    {
+      "id": "vd-0990",
+      "type": "vendor",
+      "label": "CV. RASYD",
+      "value": 7345129541,
+      "x": 112.0,
+      "y": -108.9
+    },
+    {
+      "id": "vd-0991",
+      "type": "vendor",
+      "label": "CV. RATU",
+      "value": 3211348887,
+      "x": 4.2,
+      "y": 99.4
+    },
+    {
+      "id": "vd-0994",
+      "type": "vendor",
+      "label": "CV. REDJO PAWIRO",
+      "value": 4199977459,
+      "x": 141.3,
+      "y": 102.5
+    },
+    {
+      "id": "vd-0995",
+      "type": "vendor",
+      "label": "CV REJEKI AGUNG",
+      "value": 3499733616,
+      "x": -30.5,
+      "y": -5.9
+    },
+    {
+      "id": "vd-1003",
+      "type": "vendor",
+      "label": "CV. RENI JAYA MANDIRI",
+      "value": 4190006175,
+      "x": -57.7,
+      "y": 138.4
+    },
+    {
+      "id": "vd-1004",
+      "type": "vendor",
+      "label": "CV. RESTU",
+      "value": 7138364288,
+      "x": -67.9,
+      "y": -91.7
+    },
+    {
+      "id": "vd-1026",
+      "type": "vendor",
+      "label": "CV RUBY MAS",
+      "value": 5031000000,
+      "x": 11.0,
+      "y": -37.8
+    },
+    {
+      "id": "vd-1039",
+      "type": "vendor",
+      "label": "CV. Samudra Inti Perkasa",
+      "value": 4984916714,
+      "x": -64.0,
+      "y": 129.7
+    },
+    {
+      "id": "vd-1041",
+      "type": "vendor",
+      "label": "CV. SANI BISONO",
+      "value": 5190500000,
+      "x": 109.1,
+      "y": 161.3
+    },
+    {
+      "id": "vd-1047",
+      "type": "vendor",
+      "label": "CV. SAPTO ARGO",
+      "value": 3917221749,
+      "x": -39.1,
+      "y": -113.9
+    },
+    {
+      "id": "vd-1048",
+      "type": "vendor",
+      "label": "CV. SAPU GENI",
+      "value": 1336500000,
+      "x": 26.1,
+      "y": 185.9
+    },
+    {
+      "id": "vd-1055",
+      "type": "vendor",
+      "label": "CV. SATRIYA PINANDHITA",
+      "value": 7369138836,
+      "x": 121.3,
+      "y": 50.1
+    },
+    {
+      "id": "vd-1063",
+      "type": "vendor",
+      "label": "cv. sekawan atus sewelas",
+      "value": 3645512000,
+      "x": -106.0,
+      "y": 200.9
+    },
+    {
+      "id": "vd-1066",
+      "type": "vendor",
+      "label": "CV.SELOAJI",
+      "value": 5249523557,
+      "x": -44.3,
+      "y": -54.1
+    },
+    {
+      "id": "vd-1068",
+      "type": "vendor",
+      "label": "CV.SEMANGAT MERAIH CITA ( smartco )",
+      "value": 4229047000,
+      "x": 103.5,
+      "y": 155.6
+    },
+    {
+      "id": "vd-1078",
+      "type": "vendor",
+      "label": "CV Sendiko Lancar Langgeng",
+      "value": 3527134773,
+      "x": -104.0,
+      "y": 143.0
+    },
+    {
+      "id": "vd-1084",
+      "type": "vendor",
+      "label": "SETIABUDI JAYA PERKASA CV",
+      "value": 9496085972,
+      "x": -60.2,
+      "y": -100.8
+    },
+    {
+      "id": "vd-1085",
+      "type": "vendor",
+      "label": "cv.setia kawan",
+      "value": 3284999000,
+      "x": 9.9,
+      "y": 132.0
+    },
+    {
+      "id": "vd-1087",
+      "type": "vendor",
+      "label": "CV. SETIA MANDIRI",
+      "value": 5395888367,
+      "x": -31.7,
+      "y": -169.1
+    },
+    {
+      "id": "vd-1091",
+      "type": "vendor",
+      "label": "cvsetyamukti",
+      "value": 3297437808,
+      "x": -177.1,
+      "y": 69.8
+    },
+    {
+      "id": "vd-1093",
+      "type": "vendor",
+      "label": "CV. SHINTA",
+      "value": 2669083103,
+      "x": -62.5,
+      "y": 86.3
+    },
+    {
+      "id": "vd-1097",
+      "type": "vendor",
+      "label": "cv. sido mulyo",
+      "value": 3867404242,
+      "x": -181.6,
+      "y": -67.0
+    },
+    {
+      "id": "vd-1103",
+      "type": "vendor",
+      "label": "cv. sinar hadi",
+      "value": 5441587880,
+      "x": 79.3,
+      "y": -263.3
+    },
+    {
+      "id": "vd-1104",
+      "type": "vendor",
+      "label": "CV SINAR HARAPAN",
+      "value": 7597266417,
+      "x": 27.5,
+      "y": 19.3
+    },
+    {
+      "id": "vd-1107",
+      "type": "vendor",
+      "label": "CV. SINAR PUTRA",
+      "value": 2290512000,
+      "x": 145.1,
+      "y": -9.6
+    },
+    {
+      "id": "vd-1108",
+      "type": "vendor",
+      "label": "CV. SINAR TIGA MITRA",
+      "value": 5019656866,
+      "x": 129.8,
+      "y": 33.3
+    },
+    {
+      "id": "vd-1110",
+      "type": "vendor",
+      "label": "CV. SINDORO SINDARI",
+      "value": 3906190537,
+      "x": -9.4,
+      "y": -4.0
+    },
+    {
+      "id": "vd-1120",
+      "type": "vendor",
+      "label": "CV. SOSROBAHU INDO PERKASA",
+      "value": 4599896108,
+      "x": -64.3,
+      "y": 136.6
+    },
+    {
+      "id": "vd-1122",
+      "type": "vendor",
+      "label": "CV. SRIKANDI",
+      "value": 3558508814,
+      "x": 27.8,
+      "y": -121.4
+    },
+    {
+      "id": "vd-1131",
+      "type": "vendor",
+      "label": "cv sumber agung",
+      "value": 4686872523,
+      "x": -33.5,
+      "y": -290.2
+    },
+    {
+      "id": "vd-1132",
+      "type": "vendor",
+      "label": "cv sumber arta berkah",
+      "value": 3909171272,
+      "x": -42.0,
+      "y": -35.6
+    },
+    {
+      "id": "vd-1135",
+      "type": "vendor",
+      "label": "CV. SUMBER JAYA",
+      "value": 18197251132,
+      "x": 27.8,
+      "y": -175.5
+    },
+    {
+      "id": "vd-1139",
+      "type": "vendor",
+      "label": "CV. SUMBER MAS",
+      "value": 5384312079,
+      "x": 58.4,
+      "y": -55.8
+    },
+    {
+      "id": "vd-1141",
+      "type": "vendor",
+      "label": "CV SUMBER WIJAYA SAKTI I",
+      "value": 10437968277,
+      "x": 69.6,
+      "y": -276.2
+    },
+    {
+      "id": "vd-1145",
+      "type": "vendor",
+      "label": "CV.SURYA ABHINAYA GLOBALINDO",
+      "value": 4184413949,
+      "x": 148.2,
+      "y": 91.4
+    },
+    {
+      "id": "vd-1152",
+      "type": "vendor",
+      "label": "CV SURYA PUTRA KONTRAKTOR",
+      "value": 11868338000,
+      "x": -170.0,
+      "y": -57.4
+    },
+    {
+      "id": "vd-1156",
+      "type": "vendor",
+      "label": "CV. SYANUR MANDIRI",
+      "value": 10489821758,
+      "x": -80.0,
+      "y": 8.9
+    },
+    {
+      "id": "vd-1159",
+      "type": "vendor",
+      "label": "CV. TAMA BUENA DAHIN",
+      "value": 5432000000,
+      "x": -168.2,
+      "y": -49.5
+    },
+    {
+      "id": "vd-1163",
+      "type": "vendor",
+      "label": "CV. TANJUNG TIRTA ARTA",
+      "value": 9955715409,
+      "x": -22.8,
+      "y": -30.9
+    },
+    {
+      "id": "vd-1165",
+      "type": "vendor",
+      "label": "CV.TAPAK LIMAN",
+      "value": 3862377650,
+      "x": -37.0,
+      "y": -120.7
+    },
+    {
+      "id": "vd-1168",
+      "type": "vendor",
+      "label": "CV. TATA KARYA MANDIRI",
+      "value": 13214851770,
+      "x": -133.2,
+      "y": -3.7
+    },
+    {
+      "id": "vd-1171",
+      "type": "vendor",
+      "label": "cv.technicsi",
+      "value": 26441000000,
+      "x": 56.9,
+      "y": 52.6
+    },
+    {
+      "id": "vd-1177",
+      "type": "vendor",
+      "label": "cv. tiara nusa",
+      "value": 1138999792,
+      "x": -142.5,
+      "y": -170.9
+    },
+    {
+      "id": "vd-1195",
+      "type": "vendor",
+      "label": "CV. TLOGO MAKMUR",
+      "value": 3736567000,
+      "x": 22.5,
+      "y": -129.7
+    },
+    {
+      "id": "vd-1199",
+      "type": "vendor",
+      "label": "CV. TRIBHAKTI",
+      "value": 3209366149,
+      "x": -136.6,
+      "y": 70.1
+    },
+    {
+      "id": "vd-1203",
+      "type": "vendor",
+      "label": "CV. Tri Mitra Jaya",
+      "value": 4606222249,
+      "x": 33.0,
+      "y": 31.7
+    },
+    {
+      "id": "vd-1216",
+      "type": "vendor",
+      "label": "CV. Tunggal Tri Perkasa",
+      "value": 8996091000,
+      "x": 19.9,
+      "y": 123.3
+    },
+    {
+      "id": "vd-1217",
+      "type": "vendor",
+      "label": "CV. TUNJUNG JAYA",
+      "value": 12934194487,
+      "x": 116.8,
+      "y": 38.8
+    },
+    {
+      "id": "vd-1218",
+      "type": "vendor",
+      "label": "Cv.Turfindo farm",
+      "value": 3307305255,
+      "x": 111.6,
+      "y": -183.7
+    },
+    {
+      "id": "vd-1223",
+      "type": "vendor",
+      "label": "CV. Unggul Pertiwi",
+      "value": 1962952800,
+      "x": -309.8,
+      "y": 107.9
+    },
+    {
+      "id": "vd-1226",
+      "type": "vendor",
+      "label": "CV. USAHA TANI",
+      "value": 3322901337,
+      "x": 108.9,
+      "y": -102.0
+    },
+    {
+      "id": "vd-1228",
+      "type": "vendor",
+      "label": "CV. UTAMA KARYA",
+      "value": 3847492052,
+      "x": 50.6,
+      "y": 24.6
+    },
+    {
+      "id": "vd-1232",
+      "type": "vendor",
+      "label": "cv. viens mandiri solusindo",
+      "value": 3831000000,
+      "x": -164.1,
+      "y": -87.7
+    },
+    {
+      "id": "vd-1234",
+      "type": "vendor",
+      "label": "CV.WAHANA KARYA",
+      "value": 4380206483,
+      "x": 28.8,
+      "y": -24.8
+    },
+    {
+      "id": "vd-1238",
+      "type": "vendor",
+      "label": "CV. WAHANA TIRTA",
+      "value": 1844611598,
+      "x": -299.9,
+      "y": 117.5
+    },
+    {
+      "id": "vd-1242",
+      "type": "vendor",
+      "label": "CV WAHYU MULIA",
+      "value": 4743181230,
+      "x": -1.0,
+      "y": 83.7
+    },
+    {
+      "id": "vd-1256",
+      "type": "vendor",
+      "label": "Warna Indah, CV",
+      "value": 12394287621,
+      "x": -114.6,
+      "y": 134.4
+    },
+    {
+      "id": "vd-1258",
+      "type": "vendor",
+      "label": "CV WICAKSONO ABADI WULANTAMA",
+      "value": 5161443237,
+      "x": -2.8,
+      "y": -55.5
+    },
+    {
+      "id": "vd-1259",
+      "type": "vendor",
+      "label": "CV WIDYA BAKTI UTAMA",
+      "value": 12384886690,
+      "x": -131.4,
+      "y": 22.3
+    },
+    {
+      "id": "vd-1262",
+      "type": "vendor",
+      "label": "CV.WIDYATAMA",
+      "value": 3575501932,
+      "x": -142.6,
+      "y": 50.3
+    },
+    {
+      "id": "vd-1264",
+      "type": "vendor",
+      "label": "CV. WIJAYA KUSUMA",
+      "value": 16580700075,
+      "x": -69.7,
+      "y": 3.4
+    },
+    {
+      "id": "vd-1271",
+      "type": "vendor",
+      "label": "CV.WISTARA",
+      "value": 3871075810,
+      "x": 117.8,
+      "y": -103.9
+    },
+    {
+      "id": "vd-1277",
+      "type": "vendor",
+      "label": "CV. YOGYA RESITA",
+      "value": 8459832000,
+      "x": 92.4,
+      "y": 154.5
+    },
+    {
+      "id": "vd-1282",
+      "type": "vendor",
+      "label": "CV. ZARA FARADISE",
+      "value": 4531222611,
+      "x": 95.1,
+      "y": -32.2
+    },
+    {
+      "id": "vd-1288",
+      "type": "vendor",
+      "label": "daya prima jaya",
+      "value": 10240953007,
+      "x": -67.8,
+      "y": 28.3
+    },
+    {
+      "id": "vd-1297",
+      "type": "vendor",
+      "label": "DWIKARSA MANDIRI",
+      "value": 9285356204,
+      "x": 24.8,
+      "y": -196.1
+    },
+    {
+      "id": "vd-1300",
+      "type": "vendor",
+      "label": "Era Estetika",
+      "value": 6786106623,
+      "x": -149.6,
+      "y": 19.9
+    },
+    {
+      "id": "vd-1301",
+      "type": "vendor",
+      "label": "ERMA",
+      "value": 4182294380,
+      "x": 9.5,
+      "y": 83.0
+    },
+    {
+      "id": "vd-1307",
+      "type": "vendor",
+      "label": "GADA PERKASA",
+      "value": 3906985035,
+      "x": -134.7,
+      "y": 58.6
+    },
+    {
+      "id": "vd-1310",
+      "type": "vendor",
+      "label": "Gempoer Jagating Bahurekso",
+      "value": 3957561667,
+      "x": 146.0,
+      "y": 97.5
+    },
+    {
+      "id": "vd-1319",
+      "type": "vendor",
+      "label": "harapan jaya konstruksi",
+      "value": 5862864582,
+      "x": -139.4,
+      "y": 33.1
+    },
+    {
+      "id": "vd-1323",
+      "type": "vendor",
+      "label": "Hortus Mundi",
+      "value": 3645000000,
+      "x": 283.7,
+      "y": -86.2
+    },
+    {
+      "id": "vd-1325",
+      "type": "vendor",
+      "label": "IDEA CAHAYA MUDA",
+      "value": 1932108236,
+      "x": -310.3,
+      "y": 100.0
+    },
+    {
+      "id": "vd-1326",
+      "type": "vendor",
+      "label": "IDEAS",
+      "value": 6537508469,
+      "x": -306.9,
+      "y": 93.6
+    },
+    {
+      "id": "vd-1330",
+      "type": "vendor",
+      "label": "INTI DAYA PERSADA",
+      "value": 3752523447,
+      "x": 55.4,
+      "y": -9.7
+    },
+    {
+      "id": "vd-1332",
+      "type": "vendor",
+      "label": "jajarbuanaperkasa",
+      "value": 5093666666,
+      "x": -21.2,
+      "y": 106.0
+    },
+    {
+      "id": "vd-1344",
+      "type": "vendor",
+      "label": "JURUS TRAFFINDO",
+      "value": 3906633767,
+      "x": -146.9,
+      "y": 13.3
+    },
+    {
+      "id": "vd-1345",
+      "type": "vendor",
+      "label": "KALIMOSODO",
+      "value": 5792368131,
+      "x": -18.0,
+      "y": -22.1
+    },
+    {
+      "id": "vd-1346",
+      "type": "vendor",
+      "label": "KARTIKA BANGUN NUSANTARA",
+      "value": 11345184000,
+      "x": -150.5,
+      "y": 119.2
+    },
+    {
+      "id": "vd-1353",
+      "type": "vendor",
+      "label": "KARYA INDAH",
+      "value": 3856887477,
+      "x": -67.4,
+      "y": -84.6
+    },
+    {
+      "id": "vd-1354",
+      "type": "vendor",
+      "label": "KARYA JATI PERKASA",
+      "value": 3485580328,
+      "x": 76.7,
+      "y": -274.9
+    },
+    {
+      "id": "vd-1355",
+      "type": "vendor",
+      "label": "karya jaya",
+      "value": 3583182863,
+      "x": -113.5,
+      "y": 206.6
+    },
+    {
+      "id": "vd-1359",
+      "type": "vendor",
+      "label": "karya pratama sejati",
+      "value": 5168888168,
+      "x": -170.3,
+      "y": 84.7
+    },
+    {
+      "id": "vd-1360",
+      "type": "vendor",
+      "label": "KARYA PUTRA PEMBINA",
+      "value": 6589648081,
+      "x": -62.4,
+      "y": -107.2
+    },
+    {
+      "id": "vd-1363",
+      "type": "vendor",
+      "label": "KASBA BERKAH ABADI",
+      "value": 3754226766,
+      "x": 30.8,
+      "y": -43.9
+    },
+    {
+      "id": "vd-1364",
+      "type": "vendor",
+      "label": "KATA JAYA",
+      "value": 3575133957,
+      "x": 91.1,
+      "y": -21.3
+    },
+    {
+      "id": "vd-1369",
+      "type": "vendor",
+      "label": "KONSTRUKSI JAYA UTAMA MANDIRI",
+      "value": 3482859857,
+      "x": -67.5,
+      "y": -98.9
+    },
+    {
+      "id": "vd-1372",
+      "type": "vendor",
+      "label": "LANGGENG MULYO",
+      "value": 2257442319,
+      "x": 20.4,
+      "y": -134.9
+    },
+    {
+      "id": "vd-1373",
+      "type": "vendor",
+      "label": "LARISSA JAYA KONSTRUKSI",
+      "value": 16057483422,
+      "x": 49.1,
+      "y": -6.5
+    },
+    {
+      "id": "vd-1375",
+      "type": "vendor",
+      "label": "Lintang Abadi",
+      "value": 3781860431,
+      "x": -128.0,
+      "y": 169.0
+    },
+    {
+      "id": "vd-1384",
+      "type": "vendor",
+      "label": "MAKMUR ABADI",
+      "value": 8623982715,
+      "x": -133.0,
+      "y": 3.7
+    },
+    {
+      "id": "vd-1388",
+      "type": "vendor",
+      "label": "MEGA DAYA REKSA ABADI",
+      "value": 3261462083,
+      "x": -14.6,
+      "y": 99.1
+    },
+    {
+      "id": "vd-1390",
+      "type": "vendor",
+      "label": "MEKAR JAYA",
+      "value": 3622970402,
+      "x": -74.8,
+      "y": 123.2
+    },
+    {
+      "id": "vd-1392",
+      "type": "vendor",
+      "label": "METAL GROUP CONSTRUCTION",
+      "value": 4795791008,
+      "x": -44.1,
+      "y": -2.4
+    },
+    {
+      "id": "vd-1394",
+      "type": "vendor",
+      "label": "MITRA KONSTRUKSI",
+      "value": 4212967265,
+      "x": 54.0,
+      "y": -40.5
+    },
+    {
+      "id": "vd-1397",
+      "type": "vendor",
+      "label": "MSS",
+      "value": 11918736000,
+      "x": 8.4,
+      "y": 126.3
+    },
+    {
+      "id": "vd-1404",
+      "type": "vendor",
+      "label": "NAFEEZA KARYA",
+      "value": 12303798410,
+      "x": -189.9,
+      "y": 256.1
+    },
+    {
+      "id": "vd-1422",
+      "type": "vendor",
+      "label": "PRIMA BAYU INFRACON",
+      "value": 10332055000,
+      "x": -162.3,
+      "y": -69.6
+    },
+    {
+      "id": "vd-1428",
+      "type": "vendor",
+      "label": "PT. ADITYA AP",
+      "value": 15664526663,
+      "x": 37.6,
+      "y": -43.8
+    },
+    {
+      "id": "vd-1434",
+      "type": "vendor",
+      "label": "PT. Altama Inti Sukses",
+      "value": 3622325927,
+      "x": -82.0,
+      "y": 64.0
+    },
+    {
+      "id": "vd-1436",
+      "type": "vendor",
+      "label": "PT. AMARO SUKSES BERSAMA",
+      "value": 25274505448,
+      "x": 21.2,
+      "y": -32.9
+    },
+    {
+      "id": "vd-1437",
+      "type": "vendor",
+      "label": "PT. ANINDYAGUNA",
+      "value": 27771571617,
+      "x": 139.7,
+      "y": 88.3
+    },
+    {
+      "id": "vd-1439",
+      "type": "vendor",
+      "label": "PT. ARAZ MULIA MANDIRI",
+      "value": 23987695275,
+      "x": -48.2,
+      "y": -114.1
+    },
+    {
+      "id": "vd-1443",
+      "type": "vendor",
+      "label": "PT. Artadinata Azzahra Sejahtera",
+      "value": 19777777777,
+      "x": 55.4,
+      "y": 14.5
+    },
+    {
+      "id": "vd-1445",
+      "type": "vendor",
+      "label": "PT. ARUNG SAMUDRA NARESWARA",
+      "value": 6050669000,
+      "x": -180.6,
+      "y": -47.9
+    },
+    {
+      "id": "vd-1451",
+      "type": "vendor",
+      "label": "PT. AZA BANAR",
+      "value": 30202652596,
+      "x": 56.2,
+      "y": -271.4
+    },
+    {
+      "id": "vd-1452",
+      "type": "vendor",
+      "label": "PT. BAKTI PUTRA PELITA",
+      "value": 5920815653,
+      "x": 39.2,
+      "y": -30.0
+    },
+    {
+      "id": "vd-1453",
+      "type": "vendor",
+      "label": "PT. BERKAH JAYA CEMERLANG",
+      "value": 5873153000,
+      "x": 115.4,
+      "y": 158.3
+    },
+    {
+      "id": "vd-1454",
+      "type": "vendor",
+      "label": "PT. BERUANG BANYAK SEKALI",
+      "value": 19111995595,
+      "x": -125.6,
+      "y": 31.5
+    },
+    {
+      "id": "vd-1455",
+      "type": "vendor",
+      "label": "PT. BHAGAWANTA AZZAHRA INTECH",
+      "value": 10654266000,
+      "x": 121.4,
+      "y": 154.3
+    },
+    {
+      "id": "vd-1457",
+      "type": "vendor",
+      "label": "PT. BIMA BUMI PERSADA",
+      "value": 1842742045,
+      "x": 999.1,
+      "y": -45.0
+    },
+    {
+      "id": "vd-1466",
+      "type": "vendor",
+      "label": "PT. CHIMARDER 777",
+      "value": 50490012528,
+      "x": -71.2,
+      "y": 130.1
+    },
+    {
+      "id": "vd-1471",
+      "type": "vendor",
+      "label": "PT. Citrayasa Inti Konstruksi",
+      "value": 16779089514,
+      "x": -102.0,
+      "y": 206.9
+    },
+    {
+      "id": "vd-1474",
+      "type": "vendor",
+      "label": "PT. DAPOT MAHADY JAYA",
+      "value": 15816138840,
+      "x": 49.7,
+      "y": -47.6
+    },
+    {
+      "id": "vd-1480",
+      "type": "vendor",
+      "label": "PT DITYA BAKTI PERSADA",
+      "value": 11069362607,
+      "x": -90.6,
+      "y": 59.7
+    },
+    {
+      "id": "vd-1487",
+      "type": "vendor",
+      "label": "PT. FANIDITA SARANA",
+      "value": 18523255361,
+      "x": 28.6,
+      "y": -57.4
+    },
+    {
+      "id": "vd-1488",
+      "type": "vendor",
+      "label": "PT. GADING MAS SOLUSINDO",
+      "value": 9058426982,
+      "x": 43.5,
+      "y": -39.6
+    },
+    {
+      "id": "vd-1493",
+      "type": "vendor",
+      "label": "PT. GELORA NUSANTARA ABADI",
+      "value": 3605721000,
+      "x": -177.8,
+      "y": -61.5
+    },
+    {
+      "id": "vd-1495",
+      "type": "vendor",
+      "label": "PT. GeoMosaic Indonesia",
+      "value": 5462367498,
+      "x": 79.1,
+      "y": -201.0
+    },
+    {
+      "id": "vd-1498",
+      "type": "vendor",
+      "label": "PT. GHORIES",
+      "value": 17278409840,
+      "x": 23.0,
+      "y": -49.5
+    },
+    {
+      "id": "vd-1510",
+      "type": "vendor",
+      "label": "PT. JAYA ARNIKON",
+      "value": 103209369556,
+      "x": 40.6,
+      "y": -55.4
+    },
+    {
+      "id": "vd-1511",
+      "type": "vendor",
+      "label": "PT. JAYA KARYA KONTRUKSI",
+      "value": 19714666883,
+      "x": 209.9,
+      "y": -53.1
+    },
+    {
+      "id": "vd-1512",
+      "type": "vendor",
+      "label": "PT. JAYA RIA ENGINEERING",
+      "value": 13000000000,
+      "x": 43.7,
+      "y": -15.6
+    },
+    {
+      "id": "vd-1513",
+      "type": "vendor",
+      "label": "PT.JAYA SEMANGGI ENJINIRING",
+      "value": 55777777777,
+      "x": 26.6,
+      "y": 177.9
+    },
+    {
+      "id": "vd-1514",
+      "type": "vendor",
+      "label": "PT. JOGLO MULTI AYU",
+      "value": 96506941156,
+      "x": 8.0,
+      "y": 42.0
+    },
+    {
+      "id": "vd-1517",
+      "type": "vendor",
+      "label": "PT. Kalipelus Raya",
+      "value": 10080000000,
+      "x": 282.8,
+      "y": -72.5
+    },
+    {
+      "id": "vd-1518",
+      "type": "vendor",
+      "label": "PT.KANZA SEJAHTERA",
+      "value": 44296008711,
+      "x": 122.7,
+      "y": 34.1
+    },
+    {
+      "id": "vd-1519",
+      "type": "vendor",
+      "label": "PT. KARSA BAYU BANGUN PERKASA",
+      "value": 138444391000,
+      "x": -29.1,
+      "y": 93.5
+    },
+    {
+      "id": "vd-1520",
+      "type": "vendor",
+      "label": "PT. KARTIKA KARYA KONTRUKSINDO",
+      "value": 15084900084,
+      "x": -162.8,
+      "y": -61.2
+    },
+    {
+      "id": "vd-1523",
+      "type": "vendor",
+      "label": "PT. KARYA BARATA SAKTI",
+      "value": 15904188354,
+      "x": 11.0,
+      "y": -192.2
+    },
+    {
+      "id": "vd-1528",
+      "type": "vendor",
+      "label": "PT. KRAKATAU INDAH",
+      "value": 50290500000,
+      "x": 43.6,
+      "y": -49.0
+    },
+    {
+      "id": "vd-1531",
+      "type": "vendor",
+      "label": "PT. KUSUMA TJANDRA CONTRACTOR",
+      "value": 16871959631,
+      "x": -28.7,
+      "y": 101.9
+    },
+    {
+      "id": "vd-1533",
+      "type": "vendor",
+      "label": "PT. LESTARI NAULI JAYA",
+      "value": 54973890000,
+      "x": 113.5,
+      "y": 142.3
+    },
+    {
+      "id": "vd-1537",
+      "type": "vendor",
+      "label": "PT. MAMAN PUTRA BRAYAN",
+      "value": 19204779255,
+      "x": -6.8,
+      "y": 90.6
+    },
+    {
+      "id": "vd-1542",
+      "type": "vendor",
+      "label": "PT. MITRA ANDALAN SAKTI",
+      "value": 45596378073,
+      "x": -137.5,
+      "y": 26.3
+    },
+    {
+      "id": "vd-1546",
+      "type": "vendor",
+      "label": "PT.Mutiara Harmoni Karya",
+      "value": 7719300609,
+      "x": 284.7,
+      "y": -79.3
+    },
+    {
+      "id": "vd-1550",
+      "type": "vendor",
+      "label": "PT NAJAH TEJO ABADI",
+      "value": 2311058408,
+      "x": -134.6,
+      "y": -167.0
+    },
+    {
+      "id": "vd-1551",
+      "type": "vendor",
+      "label": "PT. NATA RUCITA SUBA",
+      "value": 1162171480,
+      "x": 13.8,
+      "y": 183.5
+    },
+    {
+      "id": "vd-1554",
+      "type": "vendor",
+      "label": "PT. NOORHARTAMA WISESA",
+      "value": 17133836709,
+      "x": 46.8,
+      "y": -25.5
+    },
+    {
+      "id": "vd-1558",
+      "type": "vendor",
+      "label": "PT PERMATA ANUGERAH YALAPERSADA",
+      "value": 93810231124,
+      "x": -171.8,
+      "y": -65.7
+    },
+    {
+      "id": "vd-1564",
+      "type": "vendor",
+      "label": "PT. REJO MAKMUR ASRI",
+      "value": 6593400000,
+      "x": -183.0,
+      "y": -57.3
+    },
+    {
+      "id": "vd-1565",
+      "type": "vendor",
+      "label": "PT.REKA ESTI UTAMA",
+      "value": 27486851023,
+      "x": -4.2,
+      "y": 96.6
+    },
+    {
+      "id": "vd-1566",
+      "type": "vendor",
+      "label": "PT. RUDY PERSADA NUSANTARA",
+      "value": 17222480000,
+      "x": -12.2,
+      "y": 106.5
+    },
+    {
+      "id": "vd-1571",
+      "type": "vendor",
+      "label": "PT. SELO KENCONO PUTRA PERSADA",
+      "value": 14569503581,
+      "x": 49.7,
+      "y": -34.8
+    },
+    {
+      "id": "vd-1572",
+      "type": "vendor",
+      "label": "PT. SEMARANG MULTI CONS",
+      "value": 24007140495,
+      "x": -45.6,
+      "y": 139.8
+    },
+    {
+      "id": "vd-1573",
+      "type": "vendor",
+      "label": "PT. SEMBILAN SEMBILAN CAHAYA",
+      "value": 20799999491,
+      "x": 88.0,
+      "y": -14.8
+    },
+    {
+      "id": "vd-1574",
+      "type": "vendor",
+      "label": "PT. SEVEN EMERALD KONSTRUKSINDO",
+      "value": 9733632397,
+      "x": -302.6,
+      "y": 104.3
+    },
+    {
+      "id": "vd-1576",
+      "type": "vendor",
+      "label": "PT. SOMATRA POLAREKA SARANA",
+      "value": 4263000000,
+      "x": 116.4,
+      "y": -171.8
+    },
+    {
+      "id": "vd-1578",
+      "type": "vendor",
+      "label": "PT.SUMBER WIJAYA SAKTI MGL",
+      "value": 3565950000,
+      "x": 72.4,
+      "y": -268.0
+    },
+    {
+      "id": "vd-1579",
+      "type": "vendor",
+      "label": "PT. SURYA BAYU SEJAHTERA",
+      "value": 24413464196,
+      "x": -40.0,
+      "y": 134.7
+    },
+    {
+      "id": "vd-1580",
+      "type": "vendor",
+      "label": "PT. SURYA CIPTA SARANA",
+      "value": 13993840000,
+      "x": -35.4,
+      "y": 89.4
+    },
+    {
+      "id": "vd-1584",
+      "type": "vendor",
+      "label": "TECTONIA GRANDIS, PT",
+      "value": 28569658419,
+      "x": -87.4,
+      "y": 211.0
+    },
+    {
+      "id": "vd-1588",
+      "type": "vendor",
+      "label": "PT. TIARA GRAHA",
+      "value": 11765852445,
+      "x": -126.4,
+      "y": 15.5
+    },
+    {
+      "id": "vd-1589",
+      "type": "vendor",
+      "label": "PT. TOLERANSI ACEH",
+      "value": 11758372137,
+      "x": 98.5,
+      "y": -185.3
+    },
+    {
+      "id": "vd-1596",
+      "type": "vendor",
+      "label": "PT. UNEDO PHAZIPPO UTAMA",
+      "value": 11773974787,
+      "x": 55.6,
+      "y": -24.4
+    },
+    {
+      "id": "vd-1597",
+      "type": "vendor",
+      "label": "PT USTRAINDO MULYA ABADI",
+      "value": 4975000000,
+      "x": -51.9,
+      "y": 136.6
+    },
+    {
+      "id": "vd-1603",
+      "type": "vendor",
+      "label": "PT. YODYA KARYA (PERSERO) WILAYAH I",
+      "value": 3398158995,
+      "x": -125.4,
+      "y": -0.1
+    },
+    {
+      "id": "vd-1606",
+      "type": "vendor",
+      "label": "PURISIDI",
+      "value": 6125245281,
+      "x": -145.2,
+      "y": 6.9
+    },
+    {
+      "id": "vd-1608",
+      "type": "vendor",
+      "label": "putra permata",
+      "value": 7515981752,
+      "x": -193.5,
+      "y": 249.0
+    },
+    {
+      "id": "vd-1614",
+      "type": "vendor",
+      "label": "RADJA",
+      "value": 5418113075,
+      "x": -31.6,
+      "y": 27.8
+    },
+    {
+      "id": "vd-1618",
+      "type": "vendor",
+      "label": "Rahayu Manunggal Santoso",
+      "value": 5354433788,
+      "x": 11.8,
+      "y": 43.1
+    },
+    {
+      "id": "vd-1620",
+      "type": "vendor",
+      "label": "RAMA SUKSES MANDIRI",
+      "value": 4179398084,
+      "x": -78.5,
+      "y": -5.3
+    },
+    {
+      "id": "vd-1623",
+      "type": "vendor",
+      "label": "sahabat berkarya bersama",
+      "value": 10750467620,
+      "x": 40.2,
+      "y": -136.4
+    },
+    {
+      "id": "vd-1636",
+      "type": "vendor",
+      "label": "Semeru Sakti Pratama",
+      "value": 1398044378,
+      "x": -151.6,
+      "y": 113.0
+    },
+    {
+      "id": "vd-1643",
+      "type": "vendor",
+      "label": "SINAR BERKAH UTAMA",
+      "value": 2029592138,
+      "x": 73.1,
+      "y": 14.4
+    },
+    {
+      "id": "vd-1647",
+      "type": "vendor",
+      "label": "SONGO JAYA MANDIRI",
+      "value": 9610343860,
+      "x": -107.9,
+      "y": 211.2
+    },
+    {
+      "id": "vd-1649",
+      "type": "vendor",
+      "label": "Subur Makmur",
+      "value": 10149573667,
+      "x": -59.8,
+      "y": -111.7
+    },
+    {
+      "id": "vd-1651",
+      "type": "vendor",
+      "label": "SUMBER MITRA JAYA",
+      "value": 7004756000,
+      "x": 105.2,
+      "y": -187.0
+    },
+    {
+      "id": "vd-1653",
+      "type": "vendor",
+      "label": "SURYA MANDALA KRIDA",
+      "value": 28570717395,
+      "x": -6.1,
+      "y": 131.0
+    },
+    {
+      "id": "vd-1668",
+      "type": "vendor",
+      "label": "Tunggal Dara Putera Sejahtera",
+      "value": 6565440987,
+      "x": 60.5,
+      "y": -16.7
     }
   ],
   "edges": [
     {
       "source": "ag-0001",
-      "target": "vd-0001",
-      "value": 20800000000,
-      "count": 14,
-      "dominan": true,
-      "tahun": [2023, 2024, 2025]
+      "target": "vd-0174",
+      "value": 318403500,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
     },
     {
       "source": "ag-0001",
-      "target": "vd-0002",
-      "value": 8400000000,
-      "count": 8,
+      "target": "vd-0203",
+      "value": 4380988064,
+      "count": 1,
       "dominan": false,
-      "tahun": [2024, 2025]
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0001",
+      "target": "vd-0273",
+      "value": 1408566039,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0001",
+      "target": "vd-0350",
+      "value": 2305352658,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0001",
+      "target": "vd-1048",
+      "value": 1336500000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0001",
+      "target": "vd-1513",
+      "value": 55777777777,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0001",
+      "target": "vd-1551",
+      "value": 1162171480,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
     },
     {
       "source": "ag-0002",
-      "target": "vd-0002",
-      "value": 6100000000,
-      "count": 6,
+      "target": "vd-0446",
+      "value": 393000000,
+      "count": 1,
       "dominan": false,
-      "tahun": [2023, 2024]
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0002",
+      "target": "vd-0855",
+      "value": 6975999217,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0002",
+      "target": "vd-0955",
+      "value": 9902904952,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0002",
+      "target": "vd-1323",
+      "value": 3645000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0002",
+      "target": "vd-1517",
+      "value": 10080000000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0002",
+      "target": "vd-1546",
+      "value": 7719300609,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
     },
     {
       "source": "ag-0003",
-      "target": "vd-0003",
-      "value": 6150000000,
-      "count": 9,
+      "target": "vd-0498",
+      "value": 4568470983,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0003",
+      "target": "vd-0687",
+      "value": 1677379210,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0003",
+      "target": "vd-0927",
+      "value": 2352802371,
+      "count": 5,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0003",
+      "target": "vd-0948",
+      "value": 2154545797,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0003",
+      "target": "vd-0953",
+      "value": 1685506914,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0003",
+      "target": "vd-1177",
+      "value": 1138999792,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0003",
+      "target": "vd-1550",
+      "value": 2311058408,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0003",
+      "target": "vd-1649",
+      "value": 4877777777,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0159",
+      "value": 6916362011,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0174",
+      "value": 1110038850,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0228",
+      "value": 1815984709,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0307",
+      "value": 3816594535,
+      "count": 6,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0483",
+      "value": 3742702772,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0498",
+      "value": 4787325439,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0562",
+      "value": 4280001244,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0649",
+      "value": 5599761333,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0679",
+      "value": 4666831503,
+      "count": 8,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0711",
+      "value": 434557500,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0790",
+      "value": 3867261355,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0938",
+      "value": 2269995513,
+      "count": 5,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-0973",
+      "value": 7282417953,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-1199",
+      "value": 3209366149,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-1262",
+      "value": 3575501932,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0004",
+      "target": "vd-1307",
+      "value": 3906985035,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0005",
+      "target": "vd-0545",
+      "value": 1951037665,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0005",
+      "target": "vd-0659",
+      "value": 9412031961,
+      "count": 1,
       "dominan": true,
-      "tahun": [2023, 2024, 2025]
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0005",
+      "target": "vd-0947",
+      "value": 3902700960,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0005",
+      "target": "vd-0950",
+      "value": 2217500869,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0005",
+      "target": "vd-1457",
+      "value": 1842742045,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0006",
+      "target": "vd-0138",
+      "value": 7404409551,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0006",
+      "target": "vd-0361",
+      "value": 2929491075,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0006",
+      "target": "vd-0376",
+      "value": 9599211175,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0006",
+      "target": "vd-0446",
+      "value": 7017044750,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0006",
+      "target": "vd-0968",
+      "value": 485957356,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0006",
+      "target": "vd-0983",
+      "value": 1906570400,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0006",
+      "target": "vd-1282",
+      "value": 665755362,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0006",
+      "target": "vd-1511",
+      "value": 19714666883,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0083",
+      "value": 5083771395,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0374",
+      "value": 5629591162,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0432",
+      "value": 6777537615,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0543",
+      "value": 208490038,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0561",
+      "value": 3568379941,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0610",
+      "value": 866666666,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0660",
+      "value": 3479011695,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0661",
+      "value": 3324326757,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0746",
+      "value": 1738678583,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0749",
+      "value": 4033639256,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0886",
+      "value": 145715250,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0888",
+      "value": 2900204240,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0955",
+      "value": 6802736790,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-0990",
+      "value": 7345129541,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-1139",
+      "value": 4609767617,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-1226",
+      "value": 3322901337,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0007",
+      "target": "vd-1271",
+      "value": 3871075810,
+      "count": 5,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0008",
+      "target": "vd-0249",
+      "value": 493904380,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0008",
+      "target": "vd-0474",
+      "value": 593291075,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0008",
+      "target": "vd-0632",
+      "value": 638095151,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0008",
+      "target": "vd-1093",
+      "value": 1463651103,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0008",
+      "target": "vd-1264",
+      "value": 2275454782,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0008",
+      "target": "vd-1359",
+      "value": 5168888168,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0047",
+      "value": 1168900000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0092",
+      "value": 8109508033,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0124",
+      "value": 1259796274,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0130",
+      "value": 542457000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0174",
+      "value": 148185000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0225",
+      "value": 1081315648,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0317",
+      "value": 4136116141,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0381",
+      "value": 3423800000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0399",
+      "value": 2020994387,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0439",
+      "value": 3521924889,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0498",
+      "value": 2566838612,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0579",
+      "value": 10261478597,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0675",
+      "value": 5342067088,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0680",
+      "value": 12809349765,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0690",
+      "value": 4338050357,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-0790",
+      "value": 3096536409,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-1066",
+      "value": 391415203,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-1110",
+      "value": 3906190537,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-1132",
+      "value": 3909171272,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-1163",
+      "value": 9955715409,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-1614",
+      "value": 2726552775,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0009",
+      "target": "vd-1620",
+      "value": 1959587180,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0010",
+      "target": "vd-0079",
+      "value": 1045034000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0010",
+      "target": "vd-0161",
+      "value": 1247608045,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0010",
+      "target": "vd-0191",
+      "value": 1844000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0010",
+      "target": "vd-0509",
+      "value": 1492860035,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0010",
+      "target": "vd-0696",
+      "value": 2407230796,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0010",
+      "target": "vd-1228",
+      "value": 290465668,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-0340",
+      "value": 3765666860,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-0423",
+      "value": 1837072641,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-0565",
+      "value": 2848811002,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-0673",
+      "value": 5048365080,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-0828",
+      "value": 4668559774,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-0870",
+      "value": 6841713986,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-0994",
+      "value": 4199977459,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-1104",
+      "value": 3739361490,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-1145",
+      "value": 4184413949,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-1217",
+      "value": 445317840,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-1310",
+      "value": 3957561667,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0011",
+      "target": "vd-1437",
+      "value": 27771571617,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0012",
+      "target": "vd-0139",
+      "value": 457329435,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0012",
+      "target": "vd-0362",
+      "value": 6105000483,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0012",
+      "target": "vd-0844",
+      "value": 4109219647,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-0174",
+      "value": 599103075,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-0316",
+      "value": 7089906414,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-0334",
+      "value": 4076606687,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-0364",
+      "value": 6911569557,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-0537",
+      "value": 5609951518,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-0921",
+      "value": 822850032,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-0995",
+      "value": 806390616,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-1003",
+      "value": 4190006175,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-1039",
+      "value": 4984916714,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-1120",
+      "value": 4599896108,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-1390",
+      "value": 3622970402,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-1434",
+      "value": 1311970888,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-1466",
+      "value": 50490012528,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-1572",
+      "value": 24007140495,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-1579",
+      "value": 24413464196,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-1597",
+      "value": 4975000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0013",
+      "target": "vd-1653",
+      "value": 3747546598,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0055",
+      "value": 6190335000,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0104",
+      "value": 7064778766,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0143",
+      "value": 4998241000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0246",
+      "value": 6688097000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0303",
+      "value": 11392482000,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0325",
+      "value": 1752745000,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0356",
+      "value": 4295147000,
+      "count": 5,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0389",
+      "value": 1174761000,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0613",
+      "value": 3247890000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0710",
+      "value": 379839000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0878",
+      "value": 5918749000,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0893",
+      "value": 4954423000,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0939",
+      "value": 4988515000,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0942",
+      "value": 5497409000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0985",
+      "value": 4113800000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-0987",
+      "value": 7599338000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-1041",
+      "value": 5190500000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-1068",
+      "value": 4229047000,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-1171",
+      "value": 23550000000,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-1228",
+      "value": 1929089000,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-1277",
+      "value": 8459832000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-1453",
+      "value": 5873153000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-1455",
+      "value": 10654266000,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-1533",
+      "value": 54973890000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0014",
+      "target": "vd-1653",
+      "value": 7363666000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-0068",
+      "value": 492493357,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-0088",
+      "value": 10909343439,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-0174",
+      "value": 198800723,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-0176",
+      "value": 1015363832,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-0399",
+      "value": 1994371293,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-0700",
+      "value": 1075248627,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-0804",
+      "value": 5116384135,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-0809",
+      "value": 6282619763,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-1228",
+      "value": 1627937384,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-1330",
+      "value": 1109540209,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-1364",
+      "value": 3575133957,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0015",
+      "target": "vd-1573",
+      "value": 20799999491,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-0040",
+      "value": 17246974440,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-0081",
+      "value": 3791246052,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-0263",
+      "value": 14967732567,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-0284",
+      "value": 524261225,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-0410",
+      "value": 9998517371,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-0610",
+      "value": 265561724,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-0735",
+      "value": 6186414245,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-0750",
+      "value": 3438628631,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-1103",
+      "value": 5441587880,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-1135",
+      "value": 16957858132,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-1141",
+      "value": 10437968277,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-1354",
+      "value": 3485580328,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-1451",
+      "value": 30202652596,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-1495",
+      "value": 2277688698,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0016",
+      "target": "vd-1578",
+      "value": 3565950000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0017",
+      "target": "vd-0219",
+      "value": 1558270265,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0017",
+      "target": "vd-0324",
+      "value": 2671965000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0017",
+      "target": "vd-0343",
+      "value": 4895177633,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0017",
+      "target": "vd-0886",
+      "value": 249861000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0017",
+      "target": "vd-1091",
+      "value": 1337840000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0017",
+      "target": "vd-1346",
+      "value": 11345184000,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0017",
+      "target": "vd-1636",
+      "value": 1398044378,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-0206",
+      "value": 3269560883,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-0225",
+      "value": 491400000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-0250",
+      "value": 3574934559,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-0288",
+      "value": 856787000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-0646",
+      "value": 8185786003,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-0710",
+      "value": 4020001974,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-0814",
+      "value": 5191415000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-0824",
+      "value": 5411730000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-0862",
+      "value": 4832700000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-1055",
+      "value": 7369138836,
+      "count": 5,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-1108",
+      "value": 5019656866,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-1203",
+      "value": 227000356,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-1234",
+      "value": 1866912000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0018",
+      "target": "vd-1518",
+      "value": 44296008711,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0019",
+      "target": "vd-0009",
+      "value": 627999200,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0019",
+      "target": "vd-0124",
+      "value": 4026664799,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0019",
+      "target": "vd-0312",
+      "value": 10706575341,
+      "count": 5,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0019",
+      "target": "vd-0556",
+      "value": 8775817200,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0019",
+      "target": "vd-0559",
+      "value": 1783991200,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0019",
+      "target": "vd-0610",
+      "value": 2109156488,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0019",
+      "target": "vd-0831",
+      "value": 4750000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0019",
+      "target": "vd-1297",
+      "value": 9285356204,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0019",
+      "target": "vd-1523",
+      "value": 15904188354,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0020",
+      "target": "vd-0170",
+      "value": 2399351000,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0020",
+      "target": "vd-0251",
+      "value": 218690000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0020",
+      "target": "vd-0499",
+      "value": 820000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0020",
+      "target": "vd-0543",
+      "value": 2468405000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0020",
+      "target": "vd-0968",
+      "value": 6627208000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0020",
+      "target": "vd-1107",
+      "value": 2290512000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0020",
+      "target": "vd-1217",
+      "value": 12488876647,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-0020",
+      "value": 4366247071,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-0034",
+      "value": 1912849108,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-0077",
+      "value": 6167105383,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-0080",
+      "value": 3319351267,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-0337",
+      "value": 10251393748,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-0504",
+      "value": 6001517173,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-0523",
+      "value": 6418863090,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-0888",
+      "value": 597348650,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-0913",
+      "value": 10730043583,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1004",
+      "value": 7138364288,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1047",
+      "value": 3917221749,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1066",
+      "value": 4858108354,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1084",
+      "value": 9496085972,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1087",
+      "value": 3925827286,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1104",
+      "value": 3398431927,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1122",
+      "value": 1951169788,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1165",
+      "value": 3862377650,
+      "count": 5,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1234",
+      "value": 2513294483,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1258",
+      "value": 2271915297,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1264",
+      "value": 771170034,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1353",
+      "value": 3856887477,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1360",
+      "value": 6589648081,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1369",
+      "value": 3482859857,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0021",
+      "target": "vd-1439",
+      "value": 23987695275,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0022",
+      "target": "vd-0054",
+      "value": 2706662442,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0022",
+      "target": "vd-1091",
+      "value": 525596000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0022",
+      "target": "vd-1223",
+      "value": 1962952800,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0022",
+      "target": "vd-1238",
+      "value": 1844611598,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0022",
+      "target": "vd-1325",
+      "value": 1932108236,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0022",
+      "target": "vd-1326",
+      "value": 6537508469,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0022",
+      "target": "vd-1574",
+      "value": 9733632397,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-0174",
+      "value": 347890650,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-0176",
+      "value": 424383583,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-0225",
+      "value": 781025173,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-0401",
+      "value": 7884345024,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-0610",
+      "value": 222016087,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-0663",
+      "value": 5147487172,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-0700",
+      "value": 2900502703,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-0794",
+      "value": 2860413850,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-0959",
+      "value": 12746878380,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-1345",
+      "value": 884080023,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0023",
+      "target": "vd-1649",
+      "value": 5271795890,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0018",
+      "value": 3215333000,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0047",
+      "value": 5792950400,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0052",
+      "value": 3913277000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0139",
+      "value": 199000800,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0146",
+      "value": 4239413000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0190",
+      "value": 10662127000,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0191",
+      "value": 779200000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0359",
+      "value": 5094239000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0567",
+      "value": 4951344121,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0579",
+      "value": 3145604000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0595",
+      "value": 6219240000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0642",
+      "value": 7112000000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0652",
+      "value": 9771001000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0656",
+      "value": 3247000000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0762",
+      "value": 11193521930,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0772",
+      "value": 10731830000,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-0935",
+      "value": 4830431000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1097",
+      "value": 3867404242,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1152",
+      "value": 11868338000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1156",
+      "value": 2912963000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1159",
+      "value": 5432000000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1232",
+      "value": 3831000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1422",
+      "value": 10332055000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1445",
+      "value": 6050669000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1480",
+      "value": 432130607,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1493",
+      "value": 3605721000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1520",
+      "value": 15084900084,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1558",
+      "value": 93810231124,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0024",
+      "target": "vd-1564",
+      "value": 6593400000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-0069",
+      "value": 3659131775,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-0241",
+      "value": 7361446000,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-0565",
+      "value": 4985385666,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-0613",
+      "value": 1179552000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-0667",
+      "value": 12654190765,
+      "count": 7,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-0680",
+      "value": 4320219600,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-1085",
+      "value": 3284999000,
+      "count": 5,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-1093",
+      "value": 1205432000,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-1104",
+      "value": 459473000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-1216",
+      "value": 8996091000,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-1397",
+      "value": 11918736000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-1514",
+      "value": 51160000000,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-1537",
+      "value": 9512184000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-1618",
+      "value": 3172755200,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0025",
+      "target": "vd-1653",
+      "value": 4773819000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-0009",
+      "value": 2702005600,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-0068",
+      "value": 797393600,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-0258",
+      "value": 3759112000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-0284",
+      "value": 2947872766,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-0329",
+      "value": 3246089057,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-0792",
+      "value": 5992549200,
+      "count": 5,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-0983",
+      "value": 1834573840,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-1122",
+      "value": 1607339026,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-1218",
+      "value": 3307305255,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-1495",
+      "value": 3184678800,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-1576",
+      "value": 4263000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-1589",
+      "value": 11758372137,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-1623",
+      "value": 5777779620,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0026",
+      "target": "vd-1651",
+      "value": 7004756000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0027",
+      "target": "vd-0043",
+      "value": 3165248903,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0027",
+      "target": "vd-0278",
+      "value": 3550651105,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0027",
+      "target": "vd-0343",
+      "value": 4200000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0027",
+      "target": "vd-0470",
+      "value": 3037963803,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0027",
+      "target": "vd-1375",
+      "value": 1897106026,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0027",
+      "target": "vd-1404",
+      "value": 12303798410,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0027",
+      "target": "vd-1608",
+      "value": 7515981752,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0061",
+      "value": 4073545366,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0248",
+      "value": 3354120000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0324",
+      "value": 413274000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0478",
+      "value": 37895928169,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0540",
+      "value": 4631672162,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0566",
+      "value": 3870397795,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0569",
+      "value": 9657857558,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0574",
+      "value": 6073949814,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0664",
+      "value": 16579286803,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0711",
+      "value": 7758799397,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0752",
+      "value": 7697856933,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-0823",
+      "value": 9306449317,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-1063",
+      "value": 3645512000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-1355",
+      "value": 3583182863,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-1471",
+      "value": 16779089514,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-1480",
+      "value": 4167232000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-1584",
+      "value": 28569658419,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-1647",
+      "value": 9610343860,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0028",
+      "target": "vd-1653",
+      "value": 12685685797,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0029",
+      "target": "vd-0042",
+      "value": 5340100778,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0029",
+      "target": "vd-0111",
+      "value": 4449625227,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0029",
+      "target": "vd-0174",
+      "value": 428349000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0029",
+      "target": "vd-0207",
+      "value": 2955486401,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0029",
+      "target": "vd-0364",
+      "value": 3967566753,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0029",
+      "target": "vd-0415",
+      "value": 9025088392,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0029",
+      "target": "vd-1078",
+      "value": 3527134773,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0029",
+      "target": "vd-1256",
+      "value": 12394287621,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0029",
+      "target": "vd-1375",
+      "value": 1884754405,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0030",
+      "target": "vd-0073",
+      "value": 2913913947,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0030",
+      "target": "vd-0410",
+      "value": 5659752012,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0030",
+      "target": "vd-0576",
+      "value": 2470052533,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0030",
+      "target": "vd-0818",
+      "value": 5331670562,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0030",
+      "target": "vd-1087",
+      "value": 1470061081,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0030",
+      "target": "vd-1131",
+      "value": 4686872523,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0031",
+      "target": "vd-0228",
+      "value": 1950353375,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0031",
+      "target": "vd-0814",
+      "value": 1475451803,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0031",
+      "target": "vd-0932",
+      "value": 8365458759,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0031",
+      "target": "vd-1203",
+      "value": 4379221893,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0031",
+      "target": "vd-1264",
+      "value": 13534075259,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0031",
+      "target": "vd-1288",
+      "value": 9785793639,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0031",
+      "target": "vd-1345",
+      "value": 4908288108,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0032",
+      "target": "vd-0139",
+      "value": 201825000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0032",
+      "target": "vd-0176",
+      "value": 7095855000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0032",
+      "target": "vd-0497",
+      "value": 5288586000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0032",
+      "target": "vd-0995",
+      "value": 2693343000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0032",
+      "target": "vd-1135",
+      "value": 1239393000,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0032",
+      "target": "vd-1195",
+      "value": 3736567000,
+      "count": 5,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0032",
+      "target": "vd-1372",
+      "value": 2257442319,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0032",
+      "target": "vd-1623",
+      "value": 4972688000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-0174",
+      "value": 830107079,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-0251",
+      "value": 9714527435,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-0265",
+      "value": 4180271211,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-0365",
+      "value": 8571517819,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-0379",
+      "value": 5520481711,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-0473",
+      "value": 16111517830,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-0583",
+      "value": 4727777000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-0778",
+      "value": 7173019422,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-0813",
+      "value": 10197443138,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-0886",
+      "value": 2506523718,
+      "count": 6,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1091",
+      "value": 1434001808,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1168",
+      "value": 13214851770,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1259",
+      "value": 12384886690,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1288",
+      "value": 455159368,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1300",
+      "value": 6786106623,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1319",
+      "value": 5862864582,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1344",
+      "value": 3906633767,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1384",
+      "value": 8623982715,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1392",
+      "value": 3996991208,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1434",
+      "value": 2310355039,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1454",
+      "value": 19111995595,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1542",
+      "value": 45596378073,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1588",
+      "value": 11765852445,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1603",
+      "value": 3398158995,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1606",
+      "value": 6125245281,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0033",
+      "target": "vd-1620",
+      "value": 2219810904,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0015",
+      "value": 4983345000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0174",
+      "value": 549283500,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0378",
+      "value": 10863807193,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0423",
+      "value": 4177179083,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0540",
+      "value": 5290478995,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0565",
+      "value": 3150434634,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0579",
+      "value": 1898727015,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0613",
+      "value": 2157587488,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0680",
+      "value": 1058813509,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0795",
+      "value": 3923905095,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0886",
+      "value": 934824240,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0949",
+      "value": 1574332317,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-0991",
+      "value": 3211348887,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1156",
+      "value": 7576858758,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1242",
+      "value": 4743181230,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1301",
+      "value": 4182294380,
+      "count": 6,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1332",
+      "value": 5093666666,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1388",
+      "value": 3261462083,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1480",
+      "value": 6470000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1514",
+      "value": 17596941156,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1519",
+      "value": 138444391000,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1531",
+      "value": 16871959631,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1537",
+      "value": 9692595255,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1565",
+      "value": 27486851023,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1566",
+      "value": 17222480000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1580",
+      "value": 13993840000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1614",
+      "value": 2691560300,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0034",
+      "target": "vd-1618",
+      "value": 315879588,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0035",
+      "target": "vd-0174",
+      "value": 116647958,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0035",
+      "target": "vd-0325",
+      "value": 3726092346,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0035",
+      "target": "vd-0559",
+      "value": 3559780044,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0035",
+      "target": "vd-1282",
+      "value": 3565867631,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0035",
+      "target": "vd-1443",
+      "value": 19777777777,
+      "count": 1,
+      "dominan": true,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0035",
+      "target": "vd-1643",
+      "value": 2029592138,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0034",
+      "value": 4365310092,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0068",
+      "value": 2654162068,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0077",
+      "value": 1605100049,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0130",
+      "value": 3229639961,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0174",
+      "value": 890253855,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0176",
+      "value": 8194588839,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0207",
+      "value": 713993079,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0225",
+      "value": 3597951780,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0279",
+      "value": 4000000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0288",
+      "value": 14324886864,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0329",
+      "value": 1199060735,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0382",
+      "value": 7407881409,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0389",
+      "value": 4349324934,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0432",
+      "value": 3496000827,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0509",
+      "value": 890279885,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0579",
+      "value": 9009870675,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0583",
+      "value": 864553500,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0656",
+      "value": 1223559000,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0700",
+      "value": 789515953,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0746",
+      "value": 2196000075,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0837",
+      "value": 5927569282,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0886",
+      "value": 275427630,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0921",
+      "value": 3325645697,
+      "count": 3,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0938",
+      "value": 8710599000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-0949",
+      "value": 2502394382,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1026",
+      "value": 5031000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1139",
+      "value": 774544462,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1171",
+      "value": 2891000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1258",
+      "value": 2889527940,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1282",
+      "value": 299599618,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1330",
+      "value": 2642983238,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1363",
+      "value": 3754226766,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1373",
+      "value": 16057483422,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1392",
+      "value": 798799800,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1394",
+      "value": 4212967265,
+      "count": 4,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1428",
+      "value": 15664526663,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1436",
+      "value": 25274505448,
+      "count": 2,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1452",
+      "value": 5920815653,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1474",
+      "value": 15816138840,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1487",
+      "value": 18523255361,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1488",
+      "value": 9058426982,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1498",
+      "value": 17278409840,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1510",
+      "value": 103209369556,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1512",
+      "value": 13000000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1514",
+      "value": 27750000000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1528",
+      "value": 50290500000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1554",
+      "value": 17133836709,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1571",
+      "value": 14569503581,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1596",
+      "value": 11773974787,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1618",
+      "value": 1865799000,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
+    },
+    {
+      "source": "ag-0036",
+      "target": "vd-1668",
+      "value": 6565440987,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2023
+      ]
     }
   ]
 }

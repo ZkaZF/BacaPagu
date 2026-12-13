@@ -1,0 +1,107 @@
+{
+  "id": "ag-0010",
+  "nama": "Pemda Kabupaten Jepara",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 13,
+  "total_nilai": 11550620406,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.2084,
+      "skor": 0.0,
+      "n": 13,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0,
+      "skor": 0.0,
+      "n": 13,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-0696",
+      "nilai": 2407230796,
+      "porsi": 0.2084,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0191",
+      "nilai": 1844000000,
+      "porsi": 0.1596,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0509",
+      "nilai": 1492860035,
+      "porsi": 0.1292,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0161",
+      "nilai": 1247608045,
+      "porsi": 0.108,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0079",
+      "nilai": 1045034000,
+      "porsi": 0.0905,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 13,
+      "nilai": 11550620406
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Permakanan Bagi PMKS Lainya",
+      "vendor_id": "vd-0696",
+      "nilai": 2407230796,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Fasilitas Rekreasi Penunjang Kegiatan Wisata di Destinasi Wisata Pantai Bandengan - DAK Fisik Bidang Pariwisata (Konsolidasi)",
+      "vendor_id": "vd-0191",
+      "nilai": 1844000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Lanjutan Pembangunan Minigor Disdikpora",
+      "vendor_id": "vd-0509",
+      "nilai": 1492860035,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Fasilitas Umum dan Fasilitas Aksesibilitas di Destinasi Wisata Pantai Bandengan - DAK Fisik Bidang Pariwisata (Konsolidasi)",
+      "vendor_id": "vd-0161",
+      "nilai": 1247608045,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Kawasan Kumuh Bulu",
+      "vendor_id": "vd-0079",
+      "nilai": 1045034000,
+      "tahun": 2023
+    }
+  ]
+}

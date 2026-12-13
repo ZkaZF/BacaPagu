@@ -1,10 +1,12 @@
 {
-  "versi_data": "2026-12-12-contoh",
-  "sumber": "Data Contoh (Fixture T-05 — bukan data rilis)",
-  "tahun": [2023, 2024, 2025],
-  "cakupan": "Contoh Wilayah (Data Contoh)",
-  "n_paket": 214,
-  "total_nilai": 76400000000,
-  "n_instansi": 3,
+  "versi_data": "2026-12-13",
+  "sumber": "Opentender.net (ICW/LKPP) — OCDS, lisensi ODbL",
+  "tahun": [
+    2023
+  ],
+  "cakupan": "Jawa Tengah",
+  "n_paket": 3155,
+  "total_nilai": 4686476646893,
+  "n_instansi": 36,
   "versi_metodologi": "1.0"
 }

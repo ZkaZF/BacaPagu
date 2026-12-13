@@ -1,16 +1,31 @@
 {
   "id": "ag-0001",
-  "nama": "Dinas Contoh Pekerjaan Umum",
-  "tipe": "kota",
-  "wilayah": "Contoh Wilayah",
-  "n_paket": 128,
-  "total_nilai": 45200000000,
+  "nama": "Pemda Kabupaten Banjarnegara",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 16,
+  "total_nilai": 68951373711,
   "skor": 58,
   "tingkat": "sedang",
   "indikator": {
-    "konsentrasi": { "nilai": 0.46, "skor": 0.6, "n": 128, "status": "ok" },
-    "rasio_hps": { "nilai": 0.41, "skor": 0.52, "n": 120, "status": "ok" },
-    "peserta_tunggal": { "nilai": 0.18, "skor": 0.27, "n": 120, "status": "ok" },
+    "konsentrasi": {
+      "nilai": 0.8089,
+      "skor": 1.0,
+      "n": 16,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0,
+      "skor": 0.0,
+      "n": 16,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
     "bawah_ambang": {
       "nilai": null,
       "skor": null,
@@ -19,20 +34,74 @@
     }
   },
   "top_vendor": [
-    { "vendor_id": "vd-0001", "nilai": 20800000000, "porsi": 0.46, "n": 14 },
-    { "vendor_id": "vd-0002", "nilai": 8400000000, "porsi": 0.19, "n": 8 }
+    {
+      "vendor_id": "vd-1513",
+      "nilai": 55777777777,
+      "porsi": 0.8089,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0203",
+      "nilai": 4380988064,
+      "porsi": 0.0635,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0350",
+      "nilai": 2305352658,
+      "porsi": 0.0334,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0273",
+      "nilai": 1408566039,
+      "porsi": 0.0204,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-1048",
+      "nilai": 1336500000,
+      "porsi": 0.0194,
+      "n": 1
+    }
   ],
   "per_tahun": [
-    { "tahun": 2023, "n": 40, "nilai": 14100000000 },
-    { "tahun": 2024, "n": 48, "nilai": 17200000000 },
-    { "tahun": 2025, "n": 40, "nilai": 13900000000 }
+    {
+      "tahun": 2023,
+      "n": 16,
+      "nilai": 68951373711
+    }
   ],
   "paket_terbesar": [
     {
-      "nama": "Paket Contoh Peningkatan Jalan Ruas Utara",
-      "vendor_id": "vd-0001",
-      "nilai": 5200000000,
-      "tahun": 2024
+      "nama": "Pembangunan Gedung B Tahap I RSUD Hj. Anna Lasmanah Banjarnegara",
+      "vendor_id": "vd-1513",
+      "nilai": 55777777777,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Wanadadi 1",
+      "vendor_id": "vd-0203",
+      "nilai": 4380988064,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Pandanarum",
+      "vendor_id": "vd-0350",
+      "nilai": 2305352658,
+      "tahun": 2023
+    },
+    {
+      "nama": ",Pengadaan Ternak Kambing Dan Peranakan Domba Batur",
+      "vendor_id": "vd-1048",
+      "nilai": 1336500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Central Warehouse",
+      "vendor_id": "vd-1551",
+      "nilai": 1162171480,
+      "tahun": 2023
     }
   ]
 }

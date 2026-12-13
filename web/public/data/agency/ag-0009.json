@@ -1,0 +1,107 @@
+{
+  "id": "ag-0009",
+  "nama": "Pemda Kabupaten Grobogan",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 157,
+  "total_nilai": 169487943195,
+  "skor": 4,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.0756,
+      "skor": 0.0,
+      "n": 157,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.2357,
+      "skor": 0.0892,
+      "n": 157,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-0680",
+      "nilai": 12809349765,
+      "porsi": 0.0756,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0579",
+      "nilai": 10261478597,
+      "porsi": 0.0605,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-1163",
+      "nilai": 9955715409,
+      "porsi": 0.0587,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-0092",
+      "nilai": 8109508033,
+      "porsi": 0.0478,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0675",
+      "nilai": 5342067088,
+      "porsi": 0.0315,
+      "n": 4
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 157,
+      "nilai": 169487943195
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Rawat Inap Kelas Standar (RSUD Dr. R. Soedjati S)",
+      "vendor_id": "vd-0680",
+      "nilai": 12809349765,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Pulokulon - Tuko R.55 Kecamatan Pulokulon Kabupaten Grobogan",
+      "vendor_id": "vd-1163",
+      "nilai": 8606528112,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Diponegoro R.310 Kecamatan Purwodadi Kabupaten Grobogan",
+      "vendor_id": "vd-0579",
+      "nilai": 6192111440,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Geyer",
+      "vendor_id": "vd-0092",
+      "nilai": 4713323451,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Tegowanu",
+      "vendor_id": "vd-0690",
+      "nilai": 4338050357,
+      "tahun": 2023
+    }
+  ]
+}

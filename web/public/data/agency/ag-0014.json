@@ -1,0 +1,107 @@
+{
+  "id": "ag-0014",
+  "nama": "Pemda Kabupaten Klaten",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 143,
+  "total_nilai": 249042621622,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.2207,
+      "skor": 0.0,
+      "n": 143,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.035,
+      "skor": 0.0,
+      "n": 143,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1533",
+      "nilai": 54973890000,
+      "porsi": 0.2207,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1171",
+      "nilai": 23550000000,
+      "porsi": 0.0946,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-0303",
+      "nilai": 11392482000,
+      "porsi": 0.0457,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-1455",
+      "nilai": 10654266000,
+      "porsi": 0.0428,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-1277",
+      "nilai": 8459832000,
+      "porsi": 0.034,
+      "n": 2
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 143,
+      "nilai": 249042621622
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Poli RSUD",
+      "vendor_id": "vd-1533",
+      "nilai": 54973890000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan (Tahap V)",
+      "vendor_id": "vd-1171",
+      "nilai": 11040000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Kaliwuluh - Deles",
+      "vendor_id": "vd-1171",
+      "nilai": 9242000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Gor Gelarsena",
+      "vendor_id": "vd-0303",
+      "nilai": 8520022000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Surowono - Jatirajeg Kec. Karangnongko-Kemalang KAB. KLATEN",
+      "vendor_id": "vd-0987",
+      "nilai": 7599338000,
+      "tahun": 2023
+    }
+  ]
+}

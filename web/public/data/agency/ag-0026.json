@@ -1,0 +1,107 @@
+{
+  "id": "ag-0026",
+  "nama": "Pemda Kabupaten Tegal",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 108,
+  "total_nilai": 96331251731,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.1221,
+      "skor": 0.0,
+      "n": 108,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0093,
+      "skor": 0.0,
+      "n": 108,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1589",
+      "nilai": 11758372137,
+      "porsi": 0.1221,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1651",
+      "nilai": 7004756000,
+      "porsi": 0.0727,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0792",
+      "nilai": 5992549200,
+      "porsi": 0.0622,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-1623",
+      "nilai": 5777779620,
+      "porsi": 0.06,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1576",
+      "nilai": 4263000000,
+      "porsi": 0.0443,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 108,
+      "nilai": 96331251731
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan RS IGD/PONEK",
+      "vendor_id": "vd-1589",
+      "nilai": 11758372137,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan/Peningkatan/Rehabilitasi IPLT",
+      "vendor_id": "vd-1623",
+      "nilai": 5777779620,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SkyBridge",
+      "vendor_id": "vd-1576",
+      "nilai": 4263000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas Kramat",
+      "vendor_id": "vd-1651",
+      "nilai": 4148757000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung LABKESDA",
+      "vendor_id": "vd-0258",
+      "nilai": 3759112000,
+      "tahun": 2023
+    }
+  ]
+}

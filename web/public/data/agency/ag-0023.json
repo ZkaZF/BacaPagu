@@ -1,0 +1,107 @@
+{
+  "id": "ag-0023",
+  "nama": "Pemda Kabupaten Semarang",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 84,
+  "total_nilai": 78999639981,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.1614,
+      "skor": 0.0,
+      "n": 84,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0595,
+      "skor": 0.0,
+      "n": 84,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-0959",
+      "nilai": 12746878380,
+      "porsi": 0.1614,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0401",
+      "nilai": 7884345024,
+      "porsi": 0.0998,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-1649",
+      "nilai": 5271795890,
+      "porsi": 0.0667,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0663",
+      "nilai": 5147487172,
+      "porsi": 0.0652,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0700",
+      "nilai": 2900502703,
+      "porsi": 0.0367,
+      "n": 2
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 84,
+      "nilai": 78999639981
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Lantai 4 beserta Jembatan PenghubungdanRamp",
+      "vendor_id": "vd-0959",
+      "nilai": 12746878380,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung IBS (Instalasi Bedah Sentral) RSUD dr Gondo Suwarno",
+      "vendor_id": "vd-0401",
+      "nilai": 7099828287,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rumah Kemasan",
+      "vendor_id": "vd-1649",
+      "nilai": 5271795890,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemb jalan dan drainase kawasan kumuh Penawangan Kec. Pringapus Tahap II",
+      "vendor_id": "vd-0663",
+      "nilai": 5147487172,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN SARANA DAN PRASARANA PENDUKUNG WISATA DI KAMPUNG WISATA BERGAS LOR",
+      "vendor_id": "vd-0794",
+      "nilai": 2860413850,
+      "tahun": 2023
+    }
+  ]
+}

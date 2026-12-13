@@ -1,0 +1,107 @@
+{
+  "id": "ag-0011",
+  "nama": "Pemda Kabupaten Karanganyar",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 42,
+  "total_nilai": 84909195732,
+  "skor": 13,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.3271,
+      "skor": 0.2202,
+      "n": 42,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0,
+      "skor": 0.0,
+      "n": 42,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1437",
+      "nilai": 27771571617,
+      "porsi": 0.3271,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0870",
+      "nilai": 6841713986,
+      "porsi": 0.0806,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-0673",
+      "nilai": 5048365080,
+      "porsi": 0.0595,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0828",
+      "nilai": 4668559774,
+      "porsi": 0.055,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0994",
+      "nilai": 4199977459,
+      "porsi": 0.0495,
+      "n": 2
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 42,
+      "nilai": 84909195732
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Rawat Jalan, Gedung Pelayanan Penunjang dan Bisnis Center (Gedung A) RSUD Kabupaten Karanganyar",
+      "vendor_id": "vd-1437",
+      "nilai": 27771571617,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Pendem - Ngargoyoso",
+      "vendor_id": "vd-0673",
+      "nilai": 5048365080,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Dinas Perdagangan, Perindustrian, dan Tenaga Kerja",
+      "vendor_id": "vd-0828",
+      "nilai": 4668559774,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Dinas Pariwisata Pemuda dan Olahraga",
+      "vendor_id": "vd-0870",
+      "nilai": 4601698252,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja",
+      "vendor_id": "vd-0994",
+      "nilai": 3796977459,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "ag-0018",
+  "nama": "Pemda Kabupaten Pekalongan",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 128,
+  "total_nilai": 150842396408,
+  "skor": 49,
+  "tingkat": "sedang",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.2937,
+      "skor": 0.1247,
+      "n": 128,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.8125,
+      "skor": 1.0,
+      "n": 128,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1518",
+      "nilai": 44296008711,
+      "porsi": 0.2937,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0646",
+      "nilai": 8185786003,
+      "porsi": 0.0543,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-1055",
+      "nilai": 7369138836,
+      "porsi": 0.0489,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-0824",
+      "nilai": 5411730000,
+      "porsi": 0.0359,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0814",
+      "nilai": 5191415000,
+      "porsi": 0.0344,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 128,
+      "nilai": 150842396408
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Gedung Poliklinik dan Rawat Inap Terpadu",
+      "vendor_id": "vd-1518",
+      "nilai": 44296008711,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Gembong-Klasem-Lengsar KAB. PEKALONGAN",
+      "vendor_id": "vd-0646",
+      "nilai": 7488306003,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Wonosari - Tegalontar Kecamatan Siwalan KAB. PEKALONGAN",
+      "vendor_id": "vd-0824",
+      "nilai": 5192186000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Timbangsari - Songgodadi Kecamatan Lebakbarang KAB. PEKALONGAN",
+      "vendor_id": "vd-0814",
+      "nilai": 5191415000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Alun alun Kajen (Tahap 2)",
+      "vendor_id": "vd-1108",
+      "nilai": 4762227477,
+      "tahun": 2023
+    }
+  ]
+}

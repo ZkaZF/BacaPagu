@@ -1,0 +1,107 @@
+{
+  "id": "ag-0028",
+  "nama": "Pemda Kabupaten Wonogiri",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 94,
+  "total_nilai": 222881808605,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.17,
+      "skor": 0.0,
+      "n": 94,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0106,
+      "skor": 0.0,
+      "n": 94,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-0478",
+      "nilai": 37895928169,
+      "porsi": 0.17,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-1584",
+      "nilai": 28569658419,
+      "porsi": 0.1282,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1471",
+      "nilai": 16779089514,
+      "porsi": 0.0753,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0664",
+      "nilai": 16579286803,
+      "porsi": 0.0744,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-1653",
+      "nilai": 12685685797,
+      "porsi": 0.0569,
+      "n": 2
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 94,
+      "nilai": 222881808605
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Sukoharjo - Hargosari (Dana DAK) Kecamatan Tirtomoyo Kabupaten Wonogiri",
+      "vendor_id": "vd-1584",
+      "nilai": 28569658419,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Ngandong - Pijiharjo (Dana DAK) Kecamatan Eromoko/Manyaran Kabupaten Wonogiri",
+      "vendor_id": "vd-1471",
+      "nilai": 16779089514,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Giriwoyo - Pidekso (Dana Banprov) Kecamatan Giriwoyo Kabupaten Wonogiri",
+      "vendor_id": "vd-0478",
+      "nilai": 14051473000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor (Pembangunan Gedung Dinas Kesehatan Kabupaten Wonogiri)",
+      "vendor_id": "vd-0478",
+      "nilai": 12549300000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Pracimantoro - Gedang Klutuk (Dana Banprov) Kecamatan Pracimantoro Kabupaten Wonogiri",
+      "vendor_id": "vd-1653",
+      "nilai": 9553152797,
+      "tahun": 2023
+    }
+  ]
+}

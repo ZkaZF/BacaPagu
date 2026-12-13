@@ -1,0 +1,107 @@
+{
+  "id": "ag-0015",
+  "nama": "Pemda Kabupaten Kudus",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 49,
+  "total_nilai": 74472919108,
+  "skor": 5,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.2793,
+      "skor": 0.0837,
+      "n": 49,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.1633,
+      "skor": 0.0,
+      "n": 49,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1573",
+      "nilai": 20799999491,
+      "porsi": 0.2793,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0088",
+      "nilai": 10909343439,
+      "porsi": 0.1465,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0809",
+      "nilai": 6282619763,
+      "porsi": 0.0844,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0804",
+      "nilai": 5116384135,
+      "porsi": 0.0687,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1364",
+      "nilai": 3575133957,
+      "porsi": 0.048,
+      "n": 2
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 49,
+      "nilai": 74472919108
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Intensive Care Unit (ICU) & Kamar Operasi beserta kelengkapannya",
+      "vendor_id": "vd-1573",
+      "nilai": 20799999491,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bulungcangkring - Batas Pati KAB. KUDUS",
+      "vendor_id": "vd-0088",
+      "nilai": 7817008459,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Loram Wetan - Tanjungkarang",
+      "vendor_id": "vd-0809",
+      "nilai": 6282619763,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ngetuk - Ngelo",
+      "vendor_id": "vd-0804",
+      "nilai": 5116384135,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Puskesmas Rendeng",
+      "vendor_id": "vd-0088",
+      "nilai": 3092334980,
+      "tahun": 2023
+    }
+  ]
+}

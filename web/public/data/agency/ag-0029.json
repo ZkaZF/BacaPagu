@@ -1,0 +1,107 @@
+{
+  "id": "ag-0029",
+  "nama": "Pemda Kabupaten Wonosobo",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 67,
+  "total_nilai": 92303764799,
+  "skor": 16,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.1343,
+      "skor": 0.0,
+      "n": 67,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.3582,
+      "skor": 0.3955,
+      "n": 67,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1256",
+      "nilai": 12394287621,
+      "porsi": 0.1343,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0415",
+      "nilai": 9025088392,
+      "porsi": 0.0978,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0042",
+      "nilai": 5340100778,
+      "porsi": 0.0579,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0111",
+      "nilai": 4449625227,
+      "porsi": 0.0482,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0364",
+      "nilai": 3967566753,
+      "porsi": 0.043,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 67,
+      "nilai": 92303764799
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Mall Pelayanan Publik",
+      "vendor_id": "vd-1256",
+      "nilai": 9353163940,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Amenitas dan Atraksi Taman Rekreasi Kalianget",
+      "vendor_id": "vd-0415",
+      "nilai": 8045798792,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Berkala Jalan Kaliwiro - Wadaslintang (191) (Non Aspal)",
+      "vendor_id": "vd-0042",
+      "nilai": 4665235939,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENGADAAN PEMBANGUNAN VENUE GOR WONOLELO TAHAP II",
+      "vendor_id": "vd-0111",
+      "nilai": 4449625227,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN RUMAH KEMASAN DAN PUSAT PENGEMBANGAN SENTRA IKM KABUPATEN WONOSOBO",
+      "vendor_id": "vd-0364",
+      "nilai": 3967566753,
+      "tahun": 2023
+    }
+  ]
+}

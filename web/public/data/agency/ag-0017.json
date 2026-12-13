@@ -1,0 +1,107 @@
+{
+  "id": "ag-0017",
+  "nama": "Pemda Kabupaten Pati",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 14,
+  "total_nilai": 27332740106,
+  "skor": 29,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.4151,
+      "skor": 0.4716,
+      "n": 14,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.2143,
+      "skor": 0.0357,
+      "n": 14,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1346",
+      "nilai": 11345184000,
+      "porsi": 0.4151,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0343",
+      "nilai": 4895177633,
+      "porsi": 0.1791,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0324",
+      "nilai": 2671965000,
+      "porsi": 0.0978,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0219",
+      "nilai": 1558270265,
+      "porsi": 0.057,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1636",
+      "nilai": 1398044378,
+      "porsi": 0.0511,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 14,
+      "nilai": 27332740106
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Operasi",
+      "vendor_id": "vd-1346",
+      "nilai": 11345184000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Makodim 0718/Pati",
+      "vendor_id": "vd-0343",
+      "nilai": 4895177633,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Hall Senam Kab. Pati",
+      "vendor_id": "vd-0324",
+      "nilai": 2671965000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Winong - Jakenan Kec. Winong/Jakenan",
+      "vendor_id": "vd-0219",
+      "nilai": 1558270265,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Sukolilo - Prawoto Kec. Sukolilo",
+      "vendor_id": "vd-1636",
+      "nilai": 1398044378,
+      "tahun": 2023
+    }
+  ]
+}

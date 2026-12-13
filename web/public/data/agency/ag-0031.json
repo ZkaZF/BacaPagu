@@ -1,0 +1,107 @@
+{
+  "id": "ag-0031",
+  "nama": "Pemda Kota Pekalongan",
+  "tipe": "kota",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 36,
+  "total_nilai": 61645648228,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.2195,
+      "skor": 0.0,
+      "n": 36,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0833,
+      "skor": 0.0,
+      "n": 36,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1264",
+      "nilai": 13534075259,
+      "porsi": 0.2195,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1288",
+      "nilai": 9785793639,
+      "porsi": 0.1587,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0932",
+      "nilai": 8365458759,
+      "porsi": 0.1357,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-1345",
+      "nilai": 4908288108,
+      "porsi": 0.0796,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1203",
+      "nilai": 4379221893,
+      "porsi": 0.071,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 36,
+      "nilai": 61645648228
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sarana Fasilitas Pelayanan Kesehatan- Pembangunan IBS (DAK)",
+      "vendor_id": "vd-1264",
+      "nilai": 13534075259,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Layanan Perpustakaan",
+      "vendor_id": "vd-1288",
+      "nilai": 9785793639,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase dan Bangunan Pengendali Banjir Sub Sistem Banger Lama Kota Pekalongan (Bankeu)",
+      "vendor_id": "vd-0932",
+      "nilai": 4939999087,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase dan Bangunan Pengendali Banjir Sub Sistem Banger Hilir (Bankeu)",
+      "vendor_id": "vd-1345",
+      "nilai": 4908288108,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Fasilitas Kesehatan Lainnya (gedung laboratorium BSL-2)",
+      "vendor_id": "vd-1203",
+      "nilai": 4379221893,
+      "tahun": 2023
+    }
+  ]
+}

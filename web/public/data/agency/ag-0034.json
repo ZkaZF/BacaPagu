@@ -1,0 +1,107 @@
+{
+  "id": "ag-0034",
+  "nama": "Pemda Kota Surakarta",
+  "tipe": "kota",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 128,
+  "total_nilai": 380923206797,
+  "skor": 19,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.3634,
+      "skor": 0.3241,
+      "n": 128,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.1719,
+      "skor": 0.0,
+      "n": 128,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1519",
+      "nilai": 138444391000,
+      "porsi": 0.3634,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1565",
+      "nilai": 27486851023,
+      "porsi": 0.0722,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1514",
+      "nilai": 17596941156,
+      "porsi": 0.0462,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1566",
+      "nilai": 17222480000,
+      "porsi": 0.0452,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1531",
+      "nilai": 16871959631,
+      "porsi": 0.0443,
+      "n": 2
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 128,
+      "nilai": 380923206797
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Baru RSUD Ibu Fatmawati Soekarno Kota Surakarta",
+      "vendor_id": "vd-1519",
+      "nilai": 138444391000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Sentra IKM Mebel Gilingan Lanjutan",
+      "vendor_id": "vd-1565",
+      "nilai": 27486851023,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi Pasar Pasar Mebel di Kelurahan Jebres Kecamatan Jebres Kota Surakarta (Bankeu Prov)",
+      "vendor_id": "vd-1514",
+      "nilai": 17596941156,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor : Pembangunan Gedung SMPN 16 (DAU)",
+      "vendor_id": "vd-1566",
+      "nilai": 17222480000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor : Pembangunan Gedung SMPN 26 (DAU)",
+      "vendor_id": "vd-1580",
+      "nilai": 13993840000,
+      "tahun": 2023
+    }
+  ]
+}

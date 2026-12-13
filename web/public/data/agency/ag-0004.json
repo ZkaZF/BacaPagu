@@ -1,0 +1,107 @@
+{
+  "id": "ag-0004",
+  "nama": "Pemda Kabupaten Blora",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 188,
+  "total_nilai": 126233065004,
+  "skor": 4,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.0577,
+      "skor": 0.0,
+      "n": 188,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.2394,
+      "skor": 0.0984,
+      "n": 188,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-0973",
+      "nilai": 7282417953,
+      "porsi": 0.0577,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-0159",
+      "nilai": 6916362011,
+      "porsi": 0.0548,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0649",
+      "nilai": 5599761333,
+      "porsi": 0.0444,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-0498",
+      "nilai": 4787325439,
+      "porsi": 0.0379,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0679",
+      "nilai": 4666831503,
+      "porsi": 0.037,
+      "n": 8
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 188,
+      "nilai": 126233065004
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kunduran -Doplang Kec.Kunduran/Jati Kab.Blora",
+      "vendor_id": "vd-0159",
+      "nilai": 6916362011,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Lanjutan Gedung IBS",
+      "vendor_id": "vd-0973",
+      "nilai": 5915934146,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Badong Ruas Jalan Kamolan - Klopoduwur Kec. Blora/Banjarejo",
+      "vendor_id": "vd-0498",
+      "nilai": 4787325439,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Gulingan Ruas Jalan Patalan - Tempurejo Kec. Blora",
+      "vendor_id": "vd-0790",
+      "nilai": 3867261355,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Embung Nglebok Kec. Cepu",
+      "vendor_id": "vd-0562",
+      "nilai": 3600000814,
+      "tahun": 2023
+    }
+  ]
+}

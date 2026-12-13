@@ -1,0 +1,107 @@
+{
+  "id": "ag-0005",
+  "nama": "Pemda Kabupaten Boyolali",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 12,
+  "total_nilai": 22725010617,
+  "skor": 27,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.4142,
+      "skor": 0.4691,
+      "n": 12,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0,
+      "skor": 0.0,
+      "n": 12,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-0659",
+      "nilai": 9412031961,
+      "porsi": 0.4142,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0947",
+      "nilai": 3902700960,
+      "porsi": 0.1717,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0950",
+      "nilai": 2217500869,
+      "porsi": 0.0976,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0545",
+      "nilai": 1951037665,
+      "porsi": 0.0859,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1457",
+      "nilai": 1842742045,
+      "porsi": 0.0811,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 12,
+      "nilai": 22725010617
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Relokasi Pasar Hewan Sunggingan di Jelok Tahap XIV",
+      "vendor_id": "vd-0659",
+      "nilai": 9412031961,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Gedung Farmasi (Gudang Obat)",
+      "vendor_id": "vd-0947",
+      "nilai": 3902700960,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan/Relokasi Pasar Kacangan Tahap VI",
+      "vendor_id": "vd-0545",
+      "nilai": 1951037665,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan lampu penerangan jalan umum",
+      "vendor_id": "vd-1457",
+      "nilai": 1842742045,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Lampu Stadion",
+      "vendor_id": "vd-0950",
+      "nilai": 1490844290,
+      "tahun": 2023
+    }
+  ]
+}
