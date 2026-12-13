@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-0959",
+      "vendor_id": "vd-0958",
       "nilai": 12746878380,
       "porsi": 0.1614,
       "n": 1
@@ -47,7 +47,7 @@
       "n": 2
     },
     {
-      "vendor_id": "vd-1649",
+      "vendor_id": "vd-1648",
       "nilai": 5271795890,
       "porsi": 0.0667,
       "n": 1
@@ -75,7 +75,7 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Gedung Lantai 4 beserta Jembatan PenghubungdanRamp",
-      "vendor_id": "vd-0959",
+      "vendor_id": "vd-0958",
       "nilai": 12746878380,
       "tahun": 2023
     },
@@ -87,7 +87,7 @@
     },
     {
       "nama": "Pembangunan Rumah Kemasan",
-      "vendor_id": "vd-1649",
+      "vendor_id": "vd-1648",
       "nilai": 5271795890,
       "tahun": 2023
     },

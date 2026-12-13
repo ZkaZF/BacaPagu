@@ -41,13 +41,13 @@
       "n": 1
     },
     {
-      "vendor_id": "vd-0947",
+      "vendor_id": "vd-0946",
       "nilai": 3902700960,
       "porsi": 0.1717,
       "n": 1
     },
     {
-      "vendor_id": "vd-0950",
+      "vendor_id": "vd-0949",
       "nilai": 2217500869,
       "porsi": 0.0976,
       "n": 2
@@ -59,7 +59,7 @@
       "n": 1
     },
     {
-      "vendor_id": "vd-1457",
+      "vendor_id": "vd-1456",
       "nilai": 1842742045,
       "porsi": 0.0811,
       "n": 1
@@ -81,7 +81,7 @@
     },
     {
       "nama": "Rehabilitasi Gedung Farmasi (Gudang Obat)",
-      "vendor_id": "vd-0947",
+      "vendor_id": "vd-0946",
       "nilai": 3902700960,
       "tahun": 2023
     },
@@ -93,13 +93,13 @@
     },
     {
       "nama": "Pembangunan lampu penerangan jalan umum",
-      "vendor_id": "vd-1457",
+      "vendor_id": "vd-1456",
       "nilai": 1842742045,
       "tahun": 2023
     },
     {
       "nama": "Pengadaan Lampu Stadion",
-      "vendor_id": "vd-0950",
+      "vendor_id": "vd-0949",
       "nilai": 1490844290,
       "tahun": 2023
     }

@@ -35,13 +35,13 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1589",
+      "vendor_id": "vd-1588",
       "nilai": 11758372137,
       "porsi": 0.1221,
       "n": 1
     },
     {
-      "vendor_id": "vd-1651",
+      "vendor_id": "vd-1650",
       "nilai": 7004756000,
       "porsi": 0.0727,
       "n": 2
@@ -53,13 +53,13 @@
       "n": 5
     },
     {
-      "vendor_id": "vd-1623",
+      "vendor_id": "vd-1622",
       "nilai": 5777779620,
       "porsi": 0.06,
       "n": 1
     },
     {
-      "vendor_id": "vd-1576",
+      "vendor_id": "vd-1575",
       "nilai": 4263000000,
       "porsi": 0.0443,
       "n": 1
@@ -75,25 +75,25 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan RS IGD/PONEK",
-      "vendor_id": "vd-1589",
+      "vendor_id": "vd-1588",
       "nilai": 11758372137,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan/Peningkatan/Rehabilitasi IPLT",
-      "vendor_id": "vd-1623",
+      "vendor_id": "vd-1622",
       "nilai": 5777779620,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan SkyBridge",
-      "vendor_id": "vd-1576",
+      "vendor_id": "vd-1575",
       "nilai": 4263000000,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Puskesmas Kramat",
-      "vendor_id": "vd-1651",
+      "vendor_id": "vd-1650",
       "nilai": 4148757000,
       "tahun": 2023
     },

@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1514",
+      "vendor_id": "vd-1513",
       "nilai": 51160000000,
       "porsi": 0.3078,
       "n": 1
@@ -47,19 +47,19 @@
       "n": 7
     },
     {
-      "vendor_id": "vd-1397",
+      "vendor_id": "vd-1396",
       "nilai": 11918736000,
       "porsi": 0.0717,
       "n": 1
     },
     {
-      "vendor_id": "vd-1537",
+      "vendor_id": "vd-1536",
       "nilai": 9512184000,
       "porsi": 0.0572,
       "n": 1
     },
     {
-      "vendor_id": "vd-1216",
+      "vendor_id": "vd-1215",
       "nilai": 8996091000,
       "porsi": 0.0541,
       "n": 4
@@ -75,25 +75,25 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan GOR Type B Kabupaten Sukoharjo",
-      "vendor_id": "vd-1514",
+      "vendor_id": "vd-1513",
       "nilai": 51160000000,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Taman Budaya Sukoharjo",
-      "vendor_id": "vd-1397",
+      "vendor_id": "vd-1396",
       "nilai": 11918736000,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Parkir dan Taman Plaza Tahap 2",
-      "vendor_id": "vd-1537",
+      "vendor_id": "vd-1536",
       "nilai": 9512184000,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Jembatan Bleki 1 dan 2",
-      "vendor_id": "vd-1216",
+      "vendor_id": "vd-1215",
       "nilai": 5940691000,
       "tahun": 2023
     },

@@ -35,31 +35,31 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1519",
+      "vendor_id": "vd-1518",
       "nilai": 138444391000,
       "porsi": 0.3634,
       "n": 1
     },
     {
-      "vendor_id": "vd-1565",
+      "vendor_id": "vd-1564",
       "nilai": 27486851023,
       "porsi": 0.0722,
       "n": 1
     },
     {
-      "vendor_id": "vd-1514",
+      "vendor_id": "vd-1513",
       "nilai": 17596941156,
       "porsi": 0.0462,
       "n": 1
     },
     {
-      "vendor_id": "vd-1566",
+      "vendor_id": "vd-1565",
       "nilai": 17222480000,
       "porsi": 0.0452,
       "n": 1
     },
     {
-      "vendor_id": "vd-1531",
+      "vendor_id": "vd-1530",
       "nilai": 16871959631,
       "porsi": 0.0443,
       "n": 2
@@ -75,31 +75,31 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Gedung Baru RSUD Ibu Fatmawati Soekarno Kota Surakarta",
-      "vendor_id": "vd-1519",
+      "vendor_id": "vd-1518",
       "nilai": 138444391000,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Sentra IKM Mebel Gilingan Lanjutan",
-      "vendor_id": "vd-1565",
+      "vendor_id": "vd-1564",
       "nilai": 27486851023,
       "tahun": 2023
     },
     {
       "nama": "Revitalisasi Pasar Pasar Mebel di Kelurahan Jebres Kecamatan Jebres Kota Surakarta (Bankeu Prov)",
-      "vendor_id": "vd-1514",
+      "vendor_id": "vd-1513",
       "nilai": 17596941156,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Kantor : Pembangunan Gedung SMPN 16 (DAU)",
-      "vendor_id": "vd-1566",
+      "vendor_id": "vd-1565",
       "nilai": 17222480000,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Kantor : Pembangunan Gedung SMPN 26 (DAU)",
-      "vendor_id": "vd-1580",
+      "vendor_id": "vd-1579",
       "nilai": 13993840000,
       "tahun": 2023
     }

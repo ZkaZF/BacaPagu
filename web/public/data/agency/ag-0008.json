@@ -35,19 +35,19 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1359",
+      "vendor_id": "vd-1358",
       "nilai": 5168888168,
       "porsi": 0.4356,
       "n": 1
     },
     {
-      "vendor_id": "vd-1264",
+      "vendor_id": "vd-1263",
       "nilai": 2275454782,
       "porsi": 0.1918,
       "n": 1
     },
     {
-      "vendor_id": "vd-1093",
+      "vendor_id": "vd-1092",
       "nilai": 1463651103,
       "porsi": 0.1234,
       "n": 2
@@ -75,19 +75,19 @@
   "paket_terbesar": [
     {
       "nama": "PENATAAN HALAMAN SPORT CENTER DEMAK",
-      "vendor_id": "vd-1359",
+      "vendor_id": "vd-1358",
       "nilai": 5168888168,
       "tahun": 2023
     },
     {
       "nama": "PEMBANGUNAN GEDUNG KONI LANJUTAN",
-      "vendor_id": "vd-1264",
+      "vendor_id": "vd-1263",
       "nilai": 2275454782,
       "tahun": 2023
     },
     {
       "nama": "Peningkatan Jalan Onggorawe - Mranggen",
-      "vendor_id": "vd-1093",
+      "vendor_id": "vd-1092",
       "nilai": 970000663,
       "tahun": 2023
     },

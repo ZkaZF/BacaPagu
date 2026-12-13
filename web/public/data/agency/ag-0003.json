@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1649",
+      "vendor_id": "vd-1648",
       "nilai": 4877777777,
       "porsi": 0.1152,
       "n": 1
@@ -47,19 +47,19 @@
       "n": 1
     },
     {
-      "vendor_id": "vd-0927",
+      "vendor_id": "vd-0926",
       "nilai": 2352802371,
       "porsi": 0.0556,
       "n": 5
     },
     {
-      "vendor_id": "vd-1550",
+      "vendor_id": "vd-1549",
       "nilai": 2311058408,
       "porsi": 0.0546,
       "n": 3
     },
     {
-      "vendor_id": "vd-0948",
+      "vendor_id": "vd-0947",
       "nilai": 2154545797,
       "porsi": 0.0509,
       "n": 2
@@ -75,7 +75,7 @@
   "paket_terbesar": [
     {
       "nama": "Belanja Modal Bangunan Gedung Praktek Balai Latihan Kerja Dinas Ketenagakerjaan Kabupaten Batang",
-      "vendor_id": "vd-1649",
+      "vendor_id": "vd-1648",
       "nilai": 4877777777,
       "tahun": 2023
     },
@@ -87,7 +87,7 @@
     },
     {
       "nama": "Pembangunan Gedung Instalasi Bedah Sentral (IBS) dan Penghubung Selasar Rawat Inap - ICU",
-      "vendor_id": "vd-0953",
+      "vendor_id": "vd-0952",
       "nilai": 1341944323,
       "tahun": 2023
     },
@@ -99,7 +99,7 @@
     },
     {
       "nama": "Revitalisasi SDN Kasepuhan 06 Kec. Batang (DAK 2023)",
-      "vendor_id": "vd-1177",
+      "vendor_id": "vd-1176",
       "nilai": 1138999792,
       "tahun": 2023
     }

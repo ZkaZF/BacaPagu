@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1256",
+      "vendor_id": "vd-1255",
       "nilai": 12394287621,
       "porsi": 0.1343,
       "n": 2
@@ -75,7 +75,7 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Mall Pelayanan Publik",
-      "vendor_id": "vd-1256",
+      "vendor_id": "vd-1255",
       "nilai": 9353163940,
       "tahun": 2023
     },

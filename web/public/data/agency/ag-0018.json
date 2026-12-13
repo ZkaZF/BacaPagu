@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1518",
+      "vendor_id": "vd-1517",
       "nilai": 44296008711,
       "porsi": 0.2937,
       "n": 1
@@ -47,7 +47,7 @@
       "n": 2
     },
     {
-      "vendor_id": "vd-1055",
+      "vendor_id": "vd-1054",
       "nilai": 7369138836,
       "porsi": 0.0489,
       "n": 5
@@ -75,7 +75,7 @@
   "paket_terbesar": [
     {
       "nama": "Belanja Gedung Poliklinik dan Rawat Inap Terpadu",
-      "vendor_id": "vd-1518",
+      "vendor_id": "vd-1517",
       "nilai": 44296008711,
       "tahun": 2023
     },
@@ -99,7 +99,7 @@
     },
     {
       "nama": "Penataan Alun alun Kajen (Tahap 2)",
-      "vendor_id": "vd-1108",
+      "vendor_id": "vd-1107",
       "nilai": 4762227477,
       "tahun": 2023
     }

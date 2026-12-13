@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1346",
+      "vendor_id": "vd-1345",
       "nilai": 11345184000,
       "porsi": 0.4151,
       "n": 1
@@ -59,7 +59,7 @@
       "n": 1
     },
     {
-      "vendor_id": "vd-1636",
+      "vendor_id": "vd-1635",
       "nilai": 1398044378,
       "porsi": 0.0511,
       "n": 1
@@ -75,7 +75,7 @@
   "paket_terbesar": [
     {
       "nama": "Belanja Modal Bangunan Gedung Operasi",
-      "vendor_id": "vd-1346",
+      "vendor_id": "vd-1345",
       "nilai": 11345184000,
       "tahun": 2023
     },
@@ -99,7 +99,7 @@
     },
     {
       "nama": "Pelebaran Jalan Sukolilo - Prawoto Kec. Sukolilo",
-      "vendor_id": "vd-1636",
+      "vendor_id": "vd-1635",
       "nilai": 1398044378,
       "tahun": 2023
     }

@@ -35,19 +35,19 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1558",
+      "vendor_id": "vd-1557",
       "nilai": 93810231124,
       "porsi": 0.3101,
       "n": 1
     },
     {
-      "vendor_id": "vd-1520",
+      "vendor_id": "vd-1519",
       "nilai": 15084900084,
       "porsi": 0.0499,
       "n": 1
     },
     {
-      "vendor_id": "vd-1152",
+      "vendor_id": "vd-1151",
       "nilai": 11868338000,
       "porsi": 0.0392,
       "n": 2
@@ -75,13 +75,13 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Kantor Pemerintah Daerah Terpadu Kabupaten Sragen",
-      "vendor_id": "vd-1558",
+      "vendor_id": "vd-1557",
       "nilai": 93810231124,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan/Revitalisasi IPAL dan Unit Promosi Sentra IKM Batik",
-      "vendor_id": "vd-1520",
+      "vendor_id": "vd-1519",
       "nilai": 15084900084,
       "tahun": 2023
     },
@@ -99,7 +99,7 @@
     },
     {
       "nama": "Rekonstruksi Jalan Saren - Trobayan",
-      "vendor_id": "vd-1422",
+      "vendor_id": "vd-1421",
       "nilai": 6668038000,
       "tahun": 2023
     }

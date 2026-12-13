@@ -41,13 +41,13 @@
       "n": 4
     },
     {
-      "vendor_id": "vd-1584",
+      "vendor_id": "vd-1583",
       "nilai": 28569658419,
       "porsi": 0.1282,
       "n": 1
     },
     {
-      "vendor_id": "vd-1471",
+      "vendor_id": "vd-1470",
       "nilai": 16779089514,
       "porsi": 0.0753,
       "n": 1
@@ -59,7 +59,7 @@
       "n": 3
     },
     {
-      "vendor_id": "vd-1653",
+      "vendor_id": "vd-1652",
       "nilai": 12685685797,
       "porsi": 0.0569,
       "n": 2
@@ -75,13 +75,13 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Jalan Sukoharjo - Hargosari (Dana DAK) Kecamatan Tirtomoyo Kabupaten Wonogiri",
-      "vendor_id": "vd-1584",
+      "vendor_id": "vd-1583",
       "nilai": 28569658419,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Jalan Ngandong - Pijiharjo (Dana DAK) Kecamatan Eromoko/Manyaran Kabupaten Wonogiri",
-      "vendor_id": "vd-1471",
+      "vendor_id": "vd-1470",
       "nilai": 16779089514,
       "tahun": 2023
     },
@@ -99,7 +99,7 @@
     },
     {
       "nama": "Pembangunan Jalan Pracimantoro - Gedang Klutuk (Dana Banprov) Kecamatan Pracimantoro Kabupaten Wonogiri",
-      "vendor_id": "vd-1653",
+      "vendor_id": "vd-1652",
       "nilai": 9553152797,
       "tahun": 2023
     }

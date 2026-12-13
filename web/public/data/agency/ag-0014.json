@@ -35,13 +35,13 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1533",
+      "vendor_id": "vd-1532",
       "nilai": 54973890000,
       "porsi": 0.2207,
       "n": 1
     },
     {
-      "vendor_id": "vd-1171",
+      "vendor_id": "vd-1170",
       "nilai": 23550000000,
       "porsi": 0.0946,
       "n": 4
@@ -53,13 +53,13 @@
       "n": 4
     },
     {
-      "vendor_id": "vd-1455",
+      "vendor_id": "vd-1454",
       "nilai": 10654266000,
       "porsi": 0.0428,
       "n": 4
     },
     {
-      "vendor_id": "vd-1277",
+      "vendor_id": "vd-1276",
       "nilai": 8459832000,
       "porsi": 0.034,
       "n": 2
@@ -75,19 +75,19 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Poli RSUD",
-      "vendor_id": "vd-1533",
+      "vendor_id": "vd-1532",
       "nilai": 54973890000,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Pertemuan (Tahap V)",
-      "vendor_id": "vd-1171",
+      "vendor_id": "vd-1170",
       "nilai": 11040000000,
       "tahun": 2023
     },
     {
       "nama": "Rekonstruksi Jalan Kaliwuluh - Deles",
-      "vendor_id": "vd-1171",
+      "vendor_id": "vd-1170",
       "nilai": 9242000000,
       "tahun": 2023
     },
@@ -99,7 +99,7 @@
     },
     {
       "nama": "Peningkatan Jalan Surowono - Jatirajeg Kec. Karangnongko-Kemalang KAB. KLATEN",
-      "vendor_id": "vd-0987",
+      "vendor_id": "vd-0986",
       "nilai": 7599338000,
       "tahun": 2023
     }

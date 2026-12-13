@@ -35,13 +35,13 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1439",
+      "vendor_id": "vd-1438",
       "nilai": 23987695275,
       "porsi": 0.135,
       "n": 1
     },
     {
-      "vendor_id": "vd-0913",
+      "vendor_id": "vd-0912",
       "nilai": 10730043583,
       "porsi": 0.0604,
       "n": 1
@@ -53,13 +53,13 @@
       "n": 2
     },
     {
-      "vendor_id": "vd-1084",
+      "vendor_id": "vd-1083",
       "nilai": 9496085972,
       "porsi": 0.0534,
       "n": 1
     },
     {
-      "vendor_id": "vd-1004",
+      "vendor_id": "vd-1003",
       "nilai": 7138364288,
       "porsi": 0.0402,
       "n": 3
@@ -75,13 +75,13 @@
   "paket_terbesar": [
     {
       "nama": "Belanja Modal Gedung dan Bangunan - Belanja Modal Bangunan Gedung Tempat Pertemuan (Konstruksi Hotel Bintang 3 Tahap II)",
-      "vendor_id": "vd-1439",
+      "vendor_id": "vd-1438",
       "nilai": 23987695275,
       "tahun": 2023
     },
     {
       "nama": "Pekerjaan Konstruksi Pembangunan Sport Center Lanjutan 2023",
-      "vendor_id": "vd-0913",
+      "vendor_id": "vd-0912",
       "nilai": 10730043583,
       "tahun": 2023
     },
@@ -93,7 +93,7 @@
     },
     {
       "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Pekerjaan Konstruksi Pembangunan Lansekap Mini Zoo)",
-      "vendor_id": "vd-1084",
+      "vendor_id": "vd-1083",
       "nilai": 9496085972,
       "tahun": 2023
     },

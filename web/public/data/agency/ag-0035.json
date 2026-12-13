@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1443",
+      "vendor_id": "vd-1442",
       "nilai": 19777777777,
       "porsi": 0.4895,
       "n": 1
@@ -47,7 +47,7 @@
       "n": 1
     },
     {
-      "vendor_id": "vd-1282",
+      "vendor_id": "vd-1281",
       "nilai": 3565867631,
       "porsi": 0.0882,
       "n": 3
@@ -59,7 +59,7 @@
       "n": 2
     },
     {
-      "vendor_id": "vd-1643",
+      "vendor_id": "vd-1642",
       "nilai": 2029592138,
       "porsi": 0.0502,
       "n": 1
@@ -75,7 +75,7 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Gedung MPP",
-      "vendor_id": "vd-1443",
+      "vendor_id": "vd-1442",
       "nilai": 19777777777,
       "tahun": 2023
     },
@@ -93,13 +93,13 @@
     },
     {
       "nama": "Pembangunan ruang laboratorium IPA SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang laboratorium komputer SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang tata usaha SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang perpustakaan SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang UKS SMPN 17 (DAK Fisik Reguler 2023),Pembangunan toilet (jamban) SMPN 17 (DAK Fisik Reguler 2023)",
-      "vendor_id": "vd-1643",
+      "vendor_id": "vd-1642",
       "nilai": 2029592138,
       "tahun": 2023
     },
     {
       "nama": "Rehabilitasi Ruang Kelas SDN Tegalsari 13",
-      "vendor_id": "vd-1282",
+      "vendor_id": "vd-1281",
       "nilai": 1676442297,
       "tahun": 2023
     }

@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1511",
+      "vendor_id": "vd-1510",
       "nilai": 19714666883,
       "porsi": 0.1858,
       "n": 1
@@ -75,7 +75,7 @@
   "paket_terbesar": [
     {
       "nama": "Peningkatan Jalan Kretek - Kaligua (DAK)",
-      "vendor_id": "vd-1511",
+      "vendor_id": "vd-1510",
       "nilai": 19714666883,
       "tahun": 2023
     },

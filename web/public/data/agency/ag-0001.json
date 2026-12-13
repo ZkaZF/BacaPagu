@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1513",
+      "vendor_id": "vd-1512",
       "nilai": 55777777777,
       "porsi": 0.8089,
       "n": 1
@@ -59,7 +59,7 @@
       "n": 3
     },
     {
-      "vendor_id": "vd-1048",
+      "vendor_id": "vd-1047",
       "nilai": 1336500000,
       "porsi": 0.0194,
       "n": 1
@@ -75,7 +75,7 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Gedung B Tahap I RSUD Hj. Anna Lasmanah Banjarnegara",
-      "vendor_id": "vd-1513",
+      "vendor_id": "vd-1512",
       "nilai": 55777777777,
       "tahun": 2023
     },
@@ -93,13 +93,13 @@
     },
     {
       "nama": ",Pengadaan Ternak Kambing Dan Peranakan Domba Batur",
-      "vendor_id": "vd-1048",
+      "vendor_id": "vd-1047",
       "nilai": 1336500000,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Central Warehouse",
-      "vendor_id": "vd-1551",
+      "vendor_id": "vd-1550",
       "nilai": 1162171480,
       "tahun": 2023
     }

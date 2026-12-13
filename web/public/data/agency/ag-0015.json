@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1573",
+      "vendor_id": "vd-1572",
       "nilai": 20799999491,
       "porsi": 0.2793,
       "n": 1
@@ -59,7 +59,7 @@
       "n": 1
     },
     {
-      "vendor_id": "vd-1364",
+      "vendor_id": "vd-1363",
       "nilai": 3575133957,
       "porsi": 0.048,
       "n": 2
@@ -75,7 +75,7 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Ruang Intensive Care Unit (ICU) & Kamar Operasi beserta kelengkapannya",
-      "vendor_id": "vd-1573",
+      "vendor_id": "vd-1572",
       "nilai": 20799999491,
       "tahun": 2023
     },

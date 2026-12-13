@@ -35,31 +35,31 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1264",
+      "vendor_id": "vd-1263",
       "nilai": 13534075259,
       "porsi": 0.2195,
       "n": 1
     },
     {
-      "vendor_id": "vd-1288",
+      "vendor_id": "vd-1287",
       "nilai": 9785793639,
       "porsi": 0.1587,
       "n": 1
     },
     {
-      "vendor_id": "vd-0932",
+      "vendor_id": "vd-0931",
       "nilai": 8365458759,
       "porsi": 0.1357,
       "n": 2
     },
     {
-      "vendor_id": "vd-1345",
+      "vendor_id": "vd-1344",
       "nilai": 4908288108,
       "porsi": 0.0796,
       "n": 1
     },
     {
-      "vendor_id": "vd-1203",
+      "vendor_id": "vd-1202",
       "nilai": 4379221893,
       "porsi": 0.071,
       "n": 1
@@ -75,31 +75,31 @@
   "paket_terbesar": [
     {
       "nama": "Pengadaan Sarana Fasilitas Pelayanan Kesehatan- Pembangunan IBS (DAK)",
-      "vendor_id": "vd-1264",
+      "vendor_id": "vd-1263",
       "nilai": 13534075259,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Layanan Perpustakaan",
-      "vendor_id": "vd-1288",
+      "vendor_id": "vd-1287",
       "nilai": 9785793639,
       "tahun": 2023
     },
     {
       "nama": "Rehabilitasi Saluran Drainase dan Bangunan Pengendali Banjir Sub Sistem Banger Lama Kota Pekalongan (Bankeu)",
-      "vendor_id": "vd-0932",
+      "vendor_id": "vd-0931",
       "nilai": 4939999087,
       "tahun": 2023
     },
     {
       "nama": "Rehabilitasi Saluran Drainase dan Bangunan Pengendali Banjir Sub Sistem Banger Hilir (Bankeu)",
-      "vendor_id": "vd-1345",
+      "vendor_id": "vd-1344",
       "nilai": 4908288108,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Fasilitas Kesehatan Lainnya (gedung laboratorium BSL-2)",
-      "vendor_id": "vd-1203",
+      "vendor_id": "vd-1202",
       "nilai": 4379221893,
       "tahun": 2023
     }

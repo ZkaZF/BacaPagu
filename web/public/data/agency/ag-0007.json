@@ -35,13 +35,13 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-0990",
+      "vendor_id": "vd-0989",
       "nilai": 7345129541,
       "porsi": 0.0331,
       "n": 2
     },
     {
-      "vendor_id": "vd-0955",
+      "vendor_id": "vd-0954",
       "nilai": 6802736790,
       "porsi": 0.0306,
       "n": 4
@@ -81,19 +81,19 @@
     },
     {
       "nama": "Pembangunan Gedung Rutan Sat Tahti (Lanjutan)",
-      "vendor_id": "vd-1139",
+      "vendor_id": "vd-1138",
       "nilai": 4296002138,
       "tahun": 2023
     },
     {
       "nama": "Rehabilitasi Gedung DPRD Kabupaten Cilacap (Lanjutan)",
-      "vendor_id": "vd-0955",
+      "vendor_id": "vd-0954",
       "nilai": 4181192535,
       "tahun": 2023
     },
     {
       "nama": "Belanja Modal Bangunan Kesehatan",
-      "vendor_id": "vd-0990",
+      "vendor_id": "vd-0989",
       "nilai": 3935430223,
       "tahun": 2023
     },

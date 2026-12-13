@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1451",
+      "vendor_id": "vd-1450",
       "nilai": 30202652596,
       "porsi": 0.2085,
       "n": 1
@@ -47,7 +47,7 @@
       "n": 3
     },
     {
-      "vendor_id": "vd-1135",
+      "vendor_id": "vd-1134",
       "nilai": 16957858132,
       "porsi": 0.1171,
       "n": 3
@@ -59,7 +59,7 @@
       "n": 3
     },
     {
-      "vendor_id": "vd-1141",
+      "vendor_id": "vd-1140",
       "nilai": 10437968277,
       "porsi": 0.072,
       "n": 4
@@ -75,7 +75,7 @@
   "paket_terbesar": [
     {
       "nama": "Belanja Modal Bangunan Gedung Tempat Olahraga Pembangunan GOR Keg Sarana Prasarana Olahraga",
-      "vendor_id": "vd-1451",
+      "vendor_id": "vd-1450",
       "nilai": 30202652596,
       "tahun": 2023
     },
@@ -87,13 +87,13 @@
     },
     {
       "nama": "Pembangunan Gedung Kantor Kecamatan Sawangan",
-      "vendor_id": "vd-1135",
+      "vendor_id": "vd-1134",
       "nilai": 7617000000,
       "tahun": 2023
     },
     {
       "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Tegalrejo",
-      "vendor_id": "vd-1135",
+      "vendor_id": "vd-1134",
       "nilai": 6931073507,
       "tahun": 2023
     },

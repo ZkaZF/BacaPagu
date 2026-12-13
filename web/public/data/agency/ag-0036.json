@@ -35,31 +35,31 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1510",
+      "vendor_id": "vd-1509",
       "nilai": 103209369556,
       "porsi": 0.1735,
       "n": 1
     },
     {
-      "vendor_id": "vd-1528",
+      "vendor_id": "vd-1527",
       "nilai": 50290500000,
       "porsi": 0.0845,
       "n": 1
     },
     {
-      "vendor_id": "vd-1514",
+      "vendor_id": "vd-1513",
       "nilai": 27750000000,
       "porsi": 0.0466,
       "n": 1
     },
     {
-      "vendor_id": "vd-1436",
+      "vendor_id": "vd-1435",
       "nilai": 25274505448,
       "porsi": 0.0425,
       "n": 2
     },
     {
-      "vendor_id": "vd-1487",
+      "vendor_id": "vd-1486",
       "nilai": 18523255361,
       "porsi": 0.0311,
       "n": 1
@@ -75,31 +75,31 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Gedung Critical Center dan Pelayanan Penunjang",
-      "vendor_id": "vd-1510",
+      "vendor_id": "vd-1509",
       "nilai": 103209369556,
       "tahun": 2023
     },
     {
       "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Belanja Pembangunan Gedung Dialisa dan HCU",
-      "vendor_id": "vd-1528",
+      "vendor_id": "vd-1527",
       "nilai": 50290500000,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung (Rumah Sakit Khusus Mata  Provinsi Jawa Tengah)",
-      "vendor_id": "vd-1514",
+      "vendor_id": "vd-1513",
       "nilai": 27750000000,
       "tahun": 2023
     },
     {
       "nama": "Preservasi Jalan Kertek - Kepil - Kemiri (10.04)",
-      "vendor_id": "vd-1487",
+      "vendor_id": "vd-1486",
       "nilai": 18523255361,
       "tahun": 2023
     },
     {
       "nama": "PEMBANGUNAN BREAKWATER SISI TIMUR PPP TASIKAGUNG (DAK)",
-      "vendor_id": "vd-1498",
+      "vendor_id": "vd-1497",
       "nilai": 17278409840,
       "tahun": 2023
     }

@@ -35,13 +35,13 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1574",
+      "vendor_id": "vd-1573",
       "nilai": 9733632397,
       "porsi": 0.1638,
       "n": 1
     },
     {
-      "vendor_id": "vd-1326",
+      "vendor_id": "vd-1325",
       "nilai": 6537508469,
       "porsi": 0.11,
       "n": 1
@@ -53,13 +53,13 @@
       "n": 2
     },
     {
-      "vendor_id": "vd-1223",
+      "vendor_id": "vd-1222",
       "nilai": 1962952800,
       "porsi": 0.033,
       "n": 1
     },
     {
-      "vendor_id": "vd-1325",
+      "vendor_id": "vd-1324",
       "nilai": 1932108236,
       "porsi": 0.0325,
       "n": 4
@@ -75,13 +75,13 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Puskesmas Lasem (BANPROV)",
-      "vendor_id": "vd-1574",
+      "vendor_id": "vd-1573",
       "nilai": 9733632397,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Kantor Dinas Pendidikan, Pemuda, dan Olah Raga Kabupaten Rembang",
-      "vendor_id": "vd-1326",
+      "vendor_id": "vd-1325",
       "nilai": 6537508469,
       "tahun": 2023
     },
@@ -93,13 +93,13 @@
     },
     {
       "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 1 PAMOTAN (DAK)",
-      "vendor_id": "vd-1223",
+      "vendor_id": "vd-1222",
       "nilai": 1962952800,
       "tahun": 2023
     },
     {
       "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd.Pentil  Kec.Kaliori  ( DAK )",
-      "vendor_id": "vd-1238",
+      "vendor_id": "vd-1237",
       "nilai": 1844611598,
       "tahun": 2023
     }

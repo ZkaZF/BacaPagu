@@ -35,7 +35,7 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1523",
+      "vendor_id": "vd-1522",
       "nilai": 15904188354,
       "porsi": 0.1774,
       "n": 1
@@ -47,7 +47,7 @@
       "n": 5
     },
     {
-      "vendor_id": "vd-1297",
+      "vendor_id": "vd-1296",
       "nilai": 9285356204,
       "porsi": 0.1036,
       "n": 1
@@ -75,13 +75,13 @@
   "paket_terbesar": [
     {
       "nama": "Peningkatan Kapasitas Ruas Jalan Ujunggede - Blimbing",
-      "vendor_id": "vd-1523",
+      "vendor_id": "vd-1522",
       "nilai": 15904188354,
       "tahun": 2023
     },
     {
       "nama": "Pelebaran Ruas Jalan Moga - Pulosari",
-      "vendor_id": "vd-1297",
+      "vendor_id": "vd-1296",
       "nilai": 9285356204,
       "tahun": 2023
     },

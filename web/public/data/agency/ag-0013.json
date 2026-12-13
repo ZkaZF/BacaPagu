@@ -35,19 +35,19 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1466",
+      "vendor_id": "vd-1465",
       "nilai": 50490012528,
       "porsi": 0.264,
       "n": 1
     },
     {
-      "vendor_id": "vd-1579",
+      "vendor_id": "vd-1578",
       "nilai": 24413464196,
       "porsi": 0.1276,
       "n": 1
     },
     {
-      "vendor_id": "vd-1572",
+      "vendor_id": "vd-1571",
       "nilai": 24007140495,
       "porsi": 0.1255,
       "n": 1
@@ -75,19 +75,19 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Pasar Weleri 1",
-      "vendor_id": "vd-1466",
+      "vendor_id": "vd-1465",
       "nilai": 50490012528,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Diagnostik Center",
-      "vendor_id": "vd-1579",
+      "vendor_id": "vd-1578",
       "nilai": 24413464196,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Olahraga dan Youth Center",
-      "vendor_id": "vd-1572",
+      "vendor_id": "vd-1571",
       "nilai": 24007140495,
       "tahun": 2023
     },
@@ -99,7 +99,7 @@
     },
     {
       "nama": "Rekonstruksi Jalan Getas - Kaliputih Kec. Singorojo Kab. Kendal",
-      "vendor_id": "vd-1039",
+      "vendor_id": "vd-1038",
       "nilai": 4984916714,
       "tahun": 2023
     }
