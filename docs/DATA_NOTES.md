@@ -206,7 +206,31 @@ Target PRD §3.3 (20 dari 20) **tidak tercapai** untuk nilai kontrak dan pemenan
 5. **Perlu keputusan PM:** (a) tetap memakai nilai Opentender dan menuliskan di Metodologi bahwa nilai kontrak bersumber dari Opentender dan bisa berbeda dari harga kontrak final di LPSE; (b) menangani no. 11 (dikeluarkan lewat aturan di bagian 5a atau dibiarkan dengan catatan). Tidak ada nilai yang diubah manual.
 6. **Tindak lanjut:** buka tab Pemenang untuk no. 19 (kode 9813104) dan cek apakah ada angka 199.716.750 untuk membuktikan dugaan pola (b).
 
-- Audit 20 paket acak kedua (setelah kalibrasi): belum diisi
+### Audit 20 paket acak kedua (`random_state=7`, di luar sampel pertama)
+Belum dicek ke LPSE. Cara cek sama dengan audit pertama.
+
+| No | Kode | Pemda | Paket | Pemenang | Kontrak (Rp) | HPS (Rp) | Hasil |
+|---|---|---|---|---|---|---|---|
+| 1 | 7823060 | Pemda Kabupaten Banyumas | Pembangunan Pustu Banyumas | CV. PANDU KARYA UTAMA | 499.999.323 | 600.021.650 | belum dicek |
+| 2 | 7353257 | Pemda Kabupaten Blora | Belanja Bahan-Bahan Bangunan dan Konstruksi | CV. ADHI KARYA MANDIRI | 399.104.829 | 421.091.000 | belum dicek |
+| 3 | 14271286 | Pemda Kabupaten Cilacap | Peningkatan Jalan Cikedondong - Kedungwadas (Bantarsari) | CV.PIRAMIDA PERKASA | 690.663.652 | 773.873.000 | belum dicek |
+| 4 | 14416286 | Pemda Kabupaten Cilacap | Peningkatan Jalan Jl. Mangga 1 (Patimuan) | CV. SUKSES ABADI | 471.029.899 | 488.634.000 | belum dicek |
+| 5 | 10166211 | Pemda Kabupaten Grobogan | REVITALISASI SDN 2 NGROTO KEC. GUBUG (DAU MANDATORY TAHUN 2023) | CV. KARYA LESTARI | 745.455.023 | 756.754.000 | belum dicek |
+| 6 | 5266051 | Pemda Kabupaten Klaten | Rekonstruksi Jalan Kaliwuluh - Deles | cv.technicsi | 9.242.000.000 | 9.477.620.000 | belum dicek |
+| 7 | 7949094 | Pemda Kabupaten Kudus | Peningkatan SPAM Jaringan Perpipaan Desa Menawan Kecamatan Gebog | INTI DAYA PERSADA | 540.098.213 | 550.812.000 | belum dicek |
+| 8 | 7976094 | Pemda Kabupaten Kudus | Belanja Modal Bangunan Gedung Tempat Ibadah- Pembangunan Tempat Ibadah-Gedung Tidak Sederhana | CV.DIAFRAGMA EL NUSA | 1.994.371.293 | 2.033.185.000 | belum dicek |
+| 9 | 8410202 | Pemda Kabupaten Pekalongan | Pembangunan Toilet, Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 01 KAJEN | cv. agung mandiri | 518.061.000 | 521.738.000 | belum dicek |
+| 10 | 5663146 | Pemda Kabupaten Purworejo | Rehabilitasi Ruang Kelas SDN 1 Tlogorejoguwo Kecamatan Kaligesing | CV. WIDYA PUTRA | 473.292.492 | 475.144.000 | belum dicek |
+| 11 | 6366375 | Pemda Kabupaten Rembang | Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Kedungasem Kec. Sumber (DAK) | IDEA CAHAYA MUDA | 379.640.431 | 394.738.000 | belum dicek |
+| 12 | 6414032 | Pemda Kabupaten Semarang | Rehabilitasi Ruang Kelas SDN Candirejo 03 Pringapus (APBD) | CV. PUTRA DARMAWAN | 479.881.375 | 497.142.673 | belum dicek |
+| 13 | 6929160 | Pemda Kabupaten Sukoharjo | Rehabilitasi Ruang Kelas Rusak Sedang Beserta Perabotnya SMP Negeri 1 Baki (DAK) | CV. SHINTA | 282.220.000 | 357.149.000 | belum dicek |
+| 14 | 3623287 | Pemda Kabupaten Tegal | Pembangunan Ruang Kelas SMP Negeri 3 Warureja (DAU Terikat) | CV. LUMINTIR JAYA | 543.724.720 | 679.655.900 | belum dicek |
+| 15 | 4810138 | Pemda Kabupaten Temanggung | PEMBANGUNAN RUANG LABORATORIUM KOMPUTER SD NEGERI CARUBAN | Lumintuning Dhamar | 213.636.556 | 239.300.000 | belum dicek |
+| 16 | 4746314 | Pemda Kabupaten Wonogiri | Belanja Modal Bangunan Pembuang Pengaman Sungai Peningkatan Saluran Drainase Kali Krawang, Kelurahan Giriwono Kecamatan Wonogiri (Bantuan Keuangan Provinsi Jawa Tengah - Bantuan Sarana Prasarana) | CV. NORMA KARYA UTAMA | 1.855.734.000 | 2.474.400.000 | belum dicek |
+| 17 | 4729091 | Pemda Kota Pekalongan | Penataan Pedestrian Jalan HOS Cokroaminoto (sekitar saluran larangan) | RAHAYU SAMUDRA | 454.707.556 | 459.882.000 | belum dicek |
+| 18 | 4168088 | Pemda Kota Salatiga | Jasa Konsultansi Masterplan Sistem Jaringan Jalan Kota Salatiga | CV. ANINDYA KARYA KONSULTAN | 201.825.000 | 220.582.000 | belum dicek |
+| 19 | 9585104 | Pemda Kota Surakarta | Konsultan Pendataan Rumah di Kota Surakarta | CV.Mentari Abadi | 562.409.250 | 589.897.290 | belum dicek |
+| 20 | 9710104 | Pemda Kota Surakarta | Pembangunan Lanjutan Gedung Pertemuan Kelurahan Banyuanyar | CV WAHYU MULIA | 562.534.546 | 703.166.345 | belum dicek |
 
 ## 7. Kalibrasi `lo`/`hi` (T-13)
 - Sebaran awal (ambang PRD §9): Rendah 30, Sedang 4, Tinggi 1, tanpa skor 1 (Kabupaten Kebumen, sampel kurang).
