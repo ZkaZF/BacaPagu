@@ -1,0 +1,22 @@
+{
+  "id": "vd-0809",
+  "nama": "CV. NASYA KARYA PERDANA",
+  "n_kontrak": 1,
+  "total_nilai": 6282619763,
+  "rasio_rata_rata": 0.9498,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 6282619763
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Loram Wetan - Tanjungkarang",
+      "agency_id": "ag-0015",
+      "nilai": 6282619763,
+      "tahun": 2023
+    }
+  ]
+}

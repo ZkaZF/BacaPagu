@@ -1,0 +1,34 @@
+{
+  "id": "vd-0616",
+  "nama": "CV. KARYA PUTRA PERDANA",
+  "n_kontrak": 3,
+  "total_nilai": 573483112,
+  "rasio_rata_rata": 0.791,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 573483112
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SD Negeri Pedeslohor 01 Kec. Adiwerna",
+      "agency_id": "ag-0026",
+      "nilai": 194047247,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rebalitasi Ruang Kelas SDN Cibunar ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah : SDN 01 Cibunar Kec. Balapulang, Kab. Tegal - Pagar",
+      "agency_id": "ag-0026",
+      "nilai": 192481043,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Danareja ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah : SDN 01 Danareja Kec. Balapulang",
+      "agency_id": "ag-0026",
+      "nilai": 186954822,
+      "tahun": 2023
+    }
+  ]
+}

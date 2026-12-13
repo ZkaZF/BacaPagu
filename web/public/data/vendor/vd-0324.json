@@ -1,0 +1,33 @@
+{
+  "id": "vd-0324",
+  "nama": "CV. CAHAYA TEKNIK",
+  "n_kontrak": 2,
+  "total_nilai": 3085239000,
+  "rasio_rata_rata": 0.8755,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 2671965000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 413274000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Hall Senam Kab. Pati",
+      "agency_id": "ag-0017",
+      "nilai": 2671965000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Penyediaan Sarana Penunjang Pelayanan KB Paket 2 (Rehab Balai Penyuluhan KB Baturetno, Giritontro) Dinas PPKB dan P3A Kab. Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 413274000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-1473",
+  "nama": "PT. DAPOT MAHADY JAYA",
+  "n_kontrak": 1,
+  "total_nilai": 15816138840,
+  "rasio_rata_rata": 0.7908,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 15816138840
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Gedung Administrasi & Parkir",
+      "agency_id": "ag-0036",
+      "nilai": 15816138840,
+      "tahun": 2023
+    }
+  ]
+}

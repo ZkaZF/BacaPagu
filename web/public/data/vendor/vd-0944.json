@@ -1,0 +1,22 @@
+{
+  "id": "vd-0944",
+  "nama": "CV Putra Kalingga Contractor",
+  "n_kontrak": 1,
+  "total_nilai": 335326852,
+  "rasio_rata_rata": 0.9842,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 335326852
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHABILITASI RUANG KELAS SMP ISLAM MAFATIHUL HUDA PECANGAAN (DAK 2023)",
+      "agency_id": "ag-0010",
+      "nilai": 335326852,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-0751",
+  "nama": "CV. MELATI JAYA",
+  "n_kontrak": 1,
+  "total_nilai": 1960464730,
+  "rasio_rata_rata": 0.9382,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1960464730
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan dan Pembangunan Kios Bakalan Krapyak",
+      "agency_id": "ag-0015",
+      "nilai": 1960464730,
+      "tahun": 2023
+    }
+  ]
+}

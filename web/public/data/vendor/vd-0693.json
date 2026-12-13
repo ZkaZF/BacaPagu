@@ -1,0 +1,55 @@
+{
+  "id": "vd-0693",
+  "nama": "CV. Madani Callysta Saibuyun",
+  "n_kontrak": 4,
+  "total_nilai": 1266010500,
+  "rasio_rata_rata": 0.9242,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 451936500
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 352647000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 262959000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 198468000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultan Penyusunan Kajian Lingkungan Hidup Strategis Rencana Pembangunan Jangka Menengah Daerah (KLHS RPJMD)",
+      "agency_id": "ag-0034",
+      "nilai": 451936500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Layanan - Jasa Konsultasi Manajemen  Kajian Potensi Retribusi Daerah dan Penyertaan Modal",
+      "agency_id": "ag-0016",
+      "nilai": 352647000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Tata Batas Kawasan Hutan",
+      "agency_id": "ag-0036",
+      "nilai": 262959000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Dokumen KLHS RPJMD",
+      "agency_id": "ag-0024",
+      "nilai": 198468000,
+      "tahun": 2023
+    }
+  ]
+}

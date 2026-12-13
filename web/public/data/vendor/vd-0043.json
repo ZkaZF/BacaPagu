@@ -1,0 +1,28 @@
+{
+  "id": "vd-0043",
+  "nama": "BILQIS BERLIANA CONSTRUCTION",
+  "n_kontrak": 2,
+  "total_nilai": 3165248903,
+  "rasio_rata_rata": 0.9693,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 3165248903
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan (Rehabilitasi Puskesmas Kaloran)",
+      "agency_id": "ag-0027",
+      "nilai": 1975248895,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Jaksa",
+      "agency_id": "ag-0027",
+      "nilai": 1190000008,
+      "tahun": 2023
+    }
+  ]
+}

@@ -102,6 +102,36 @@
       "vendor_id": "vd-0576",
       "nilai": 1947124599,
       "tahun": 2023
+    },
+    {
+      "nama": "Fisik Peningkatan Jalan - Jl. Cempaka",
+      "vendor_id": "vd-0489",
+      "nilai": 1813466920,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Gelangan (6 Lokasi)",
+      "vendor_id": "vd-1045",
+      "nilai": 1625127595,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Trotoar dan Saluran Drainase Kota - Kawasan Jl. Suprapto",
+      "vendor_id": "vd-1130",
+      "nilai": 1573321934,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 2- Jl. Serayu Timur, Jl. Sepur, Jl. Lokomotif, Jl. Mahakam, Jl. Kali Manggis, Jl. Sutoyo, Jl. Potrobangsan I s/d IV dan Jl. Aloon-Aloon Selatan",
+      "vendor_id": "vd-0410",
+      "nilai": 1535736837,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pembangunan Rehabilitasi Rumah Singgah Sosial Jalan Jendral Sudirman, Kelurahan Magersari, Kecamatan Magelang Selatan, Kota Magelang",
+      "vendor_id": "vd-1086",
+      "nilai": 1470061081,
+      "tahun": 2023
     }
   ]
 }

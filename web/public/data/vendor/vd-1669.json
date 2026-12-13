@@ -1,0 +1,44 @@
+{
+  "id": "vd-1669",
+  "nama": "UMBUL SITI",
+  "n_kontrak": 3,
+  "total_nilai": 2080897208,
+  "rasio_rata_rata": 0.8542,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1139506355
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 511298236
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 430092617
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa Cawet Kecamatan Watukumpul, Desa Gendoang Kecamatan Moga, Desa Panjunan Kecamatan Petarukan Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 1139506355,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karanganyar Kec. Reban",
+      "agency_id": "ag-0003",
+      "nilai": 511298236,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan sumur dalam terlindungi/broncaptering Desa Labuhan Kidul Kecamatan Sluke Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 430092617,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1059",
+  "nama": "CV. SECERCAH HARAPAN",
+  "n_kontrak": 4,
+  "total_nilai": 1459945469,
+  "rasio_rata_rata": 0.98,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 1459945469
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": ",Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Jenalas, Kecamatan Gemolong",
+      "agency_id": "ag-0024",
+      "nilai": 481171000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Sidoharjo, Kecamatan Sidoharjo",
+      "agency_id": "ag-0024",
+      "nilai": 379032000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Jabung, Kecamatan Plupuh",
+      "agency_id": "ag-0024",
+      "nilai": 364800469,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Cemeng, Kecamatan Sambungmacan",
+      "agency_id": "ag-0024",
+      "nilai": 234942000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-1519",
+  "nama": "PT. KARTIKA KARYA KONTRUKSINDO",
+  "n_kontrak": 1,
+  "total_nilai": 15084900084,
+  "rasio_rata_rata": 0.981,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 15084900084
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Revitalisasi IPAL dan Unit Promosi Sentra IKM Batik",
+      "agency_id": "ag-0024",
+      "nilai": 15084900084,
+      "tahun": 2023
+    }
+  ]
+}

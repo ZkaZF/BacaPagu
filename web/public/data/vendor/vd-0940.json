@@ -1,0 +1,40 @@
+{
+  "id": "vd-0940",
+  "nama": "CV. PUTRA JAYA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 1694366815,
+  "rasio_rata_rata": 0.9992,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 1694366815
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kemiri - Sonokidul",
+      "agency_id": "ag-0004",
+      "nilai": 448955210,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sempu - Cungkup",
+      "agency_id": "ag-0004",
+      "nilai": 448086181,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bajo - Bangsan - Sugihwaras",
+      "agency_id": "ag-0004",
+      "nilai": 448020959,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pojok - Plosorejo - Sembongin",
+      "agency_id": "ag-0004",
+      "nilai": 349304465,
+      "tahun": 2023
+    }
+  ]
+}

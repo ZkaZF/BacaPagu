@@ -1,0 +1,22 @@
+{
+  "id": "vd-1566",
+  "nama": "PT. Sains Teknik Ecosolusindo",
+  "n_kontrak": 1,
+  "total_nilai": 2703489204,
+  "rasio_rata_rata": 0.946,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 2703489204
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan  Gedung Laboratorium Kesehatan",
+      "agency_id": "ag-0002",
+      "nilai": 2703489204,
+      "tahun": 2023
+    }
+  ]
+}

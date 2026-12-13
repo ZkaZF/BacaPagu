@@ -1,0 +1,34 @@
+{
+  "id": "vd-1088",
+  "nama": "CV. SETYA BUDI",
+  "n_kontrak": 3,
+  "total_nilai": 2373164970,
+  "rasio_rata_rata": 0.9955,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 2373164970
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SDN 1 NGABENREJO KEC. GROBOGAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1036910834,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 1 SAMBIREJO KEC. WIROSARI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 909366405,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 5 PURWODADI KEC. PURWODADI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 426887731,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-1279",
+  "nama": "CV.YUDA SEJATI",
+  "n_kontrak": 3,
+  "total_nilai": 915312000,
+  "rasio_rata_rata": 0.9707,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 915312000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0014",
+      "nilai": 367752000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Bangunan Pelengkap Jalan Paket 3",
+      "agency_id": "ag-0014",
+      "nilai": 312600000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 8",
+      "agency_id": "ag-0014",
+      "nilai": 234960000,
+      "tahun": 2023
+    }
+  ]
+}

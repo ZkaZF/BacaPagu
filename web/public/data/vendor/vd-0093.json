@@ -1,0 +1,22 @@
+{
+  "id": "vd-0093",
+  "nama": "CV. AGA KONSTRUKSI",
+  "n_kontrak": 1,
+  "total_nilai": 467770753,
+  "rasio_rata_rata": 0.9971,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 467770753
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Fasilitas Umum - Penataan Lingkungan Kawasan WisataTembiring",
+      "agency_id": "ag-0008",
+      "nilai": 467770753,
+      "tahun": 2023
+    }
+  ]
+}

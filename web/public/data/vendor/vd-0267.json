@@ -1,0 +1,34 @@
+{
+  "id": "vd-0267",
+  "nama": "CV. BERSINERGI KARYA GEMILANG",
+  "n_kontrak": 3,
+  "total_nilai": 1388501688,
+  "rasio_rata_rata": 0.9945,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1388501688
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Sumpiuh",
+      "agency_id": "ag-0002",
+      "nilai": 697239121,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Adisana dan Desa Sawangan Kec. Kebasen",
+      "agency_id": "ag-0002",
+      "nilai": 454000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Kebarongan Kec. Kemranjen",
+      "agency_id": "ag-0002",
+      "nilai": 237262567,
+      "tahun": 2023
+    }
+  ]
+}

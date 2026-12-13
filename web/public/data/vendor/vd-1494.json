@@ -1,0 +1,33 @@
+{
+  "id": "vd-1494",
+  "nama": "PT. GeoMosaic Indonesia",
+  "n_kontrak": 2,
+  "total_nilai": 5462367498,
+  "rasio_rata_rata": 0.9847,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 3184678800
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 2277688698
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemutakhiran Basis Data Objek Pajak PBB",
+      "agency_id": "ag-0026",
+      "nilai": 3184678800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Kajian Pemutakhiran Zona Nilai Tanah",
+      "agency_id": "ag-0016",
+      "nilai": 2277688698,
+      "tahun": 2023
+    }
+  ]
+}

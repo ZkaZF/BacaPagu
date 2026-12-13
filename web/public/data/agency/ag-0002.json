@@ -102,6 +102,36 @@
       "vendor_id": "vd-1322",
       "nilai": 3645000000,
       "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan  Gedung Laboratorium Kesehatan",
+      "vendor_id": "vd-1566",
+      "nilai": 2703489204,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen Pembangunan/ Rehabilitasi Rumah Singgah Sosial Jalan Kertawibawa, Desa Pasir Lor Kecamatan Karanglewas (Tahap II) KAB. BANYUMAS",
+      "vendor_id": "vd-1516",
+      "nilai": 2400000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen Pekerjaan elektrikal MEP Ruang Paripurna Gedung DPRD Kabupaten Banyumas",
+      "vendor_id": "vd-0142",
+      "nilai": 2096500708,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Lab. IPA, Pembangunan Toilet (Jamban), Rehabilitasi Ruang Kelas, Rehabilitasi Ruang UKS, Rehabilitasi Ruang Lab Komputer dan Rehabilitasi Toilet (Jamban) SMPN 3 Ajibarang",
+      "vendor_id": "vd-0716",
+      "nilai": 2059212573,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 1 Pekaja, Kec. Kalibagor",
+      "vendor_id": "vd-0542",
+      "nilai": 2020593783,
+      "tahun": 2023
     }
   ]
 }

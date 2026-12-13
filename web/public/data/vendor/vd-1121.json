@@ -1,0 +1,51 @@
+{
+  "id": "vd-1121",
+  "nama": "CV. SRIKANDI",
+  "n_kontrak": 5,
+  "total_nilai": 3558508814,
+  "rasio_rata_rata": 0.862,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 1951169788
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 1607339026
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 32 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 1512173945,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 4 Bumijawa (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 597180000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SD Negeri Tembokluwung 01 Kec. Adiwerna",
+      "agency_id": "ag-0026",
+      "nilai": 561447216,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Wotgalih 02",
+      "agency_id": "ag-0026",
+      "nilai": 448711810,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi  SDN Rowodadi Kecamatan Grabag",
+      "agency_id": "ag-0021",
+      "nilai": 438995843,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-1155",
+  "nama": "CV. SYANUR MANDIRI",
+  "n_kontrak": 3,
+  "total_nilai": 10489821758,
+  "rasio_rata_rata": 0.86,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 7576858758
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 2912963000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan gedung kantor kelurahan sondakan dan Pembangunan rumah dinas kelurahan sondakan",
+      "agency_id": "ag-0034",
+      "nilai": 4177204339,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Konstruksi Taman Cerdas (KEL.PANULARAN)",
+      "agency_id": "ag-0034",
+      "nilai": 3399654419,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Lurah Ngembat Padas",
+      "agency_id": "ag-0024",
+      "nilai": 2912963000,
+      "tahun": 2023
+    }
+  ]
+}

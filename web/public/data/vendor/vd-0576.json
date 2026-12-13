@@ -1,0 +1,28 @@
+{
+  "id": "vd-0576",
+  "nama": "cv jaya manunggal",
+  "n_kontrak": 2,
+  "total_nilai": 2470052533,
+  "rasio_rata_rata": 0.9842,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 2470052533
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Talud Gandekan",
+      "agency_id": "ag-0030",
+      "nilai": 1947124599,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pematangan Lahan TPA/TPST/SPA/TPS-3R/TPS Bojong",
+      "agency_id": "ag-0030",
+      "nilai": 522927934,
+      "tahun": 2023
+    }
+  ]
+}

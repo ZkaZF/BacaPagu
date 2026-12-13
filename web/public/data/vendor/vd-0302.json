@@ -1,0 +1,44 @@
+{
+  "id": "vd-0302",
+  "nama": "cv. budi karya cipta",
+  "n_kontrak": 3,
+  "total_nilai": 1696366944,
+  "rasio_rata_rata": 0.9378,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 903243908
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 476766126
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 316356910
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Bejen Kecamatan Bejen",
+      "agency_id": "ag-0027",
+      "nilai": 903243908,
+      "tahun": 2023
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Rowosari Kecamatan Gubug (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 476766126,
+      "tahun": 2023
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur DalamTerlindungi/Brocaptering Desa Rogomulyo Kec. Kaliwungu",
+      "agency_id": "ag-0023",
+      "nilai": 316356910,
+      "tahun": 2023
+    }
+  ]
+}

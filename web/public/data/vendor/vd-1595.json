@@ -1,0 +1,22 @@
+{
+  "id": "vd-1595",
+  "nama": "PT. UNEDO PHAZIPPO UTAMA",
+  "n_kontrak": 1,
+  "total_nilai": 11773974787,
+  "rasio_rata_rata": 0.7929,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 11773974787
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Fasilitas Panjat Tebing",
+      "agency_id": "ag-0036",
+      "nilai": 11773974787,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-1003",
+  "nama": "CV. RESTU",
+  "n_kontrak": 3,
+  "total_nilai": 7138364288,
+  "rasio_rata_rata": 0.9963,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 7138364288
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kemiri - Pakisarum (103) Lanjutan",
+      "agency_id": "ag-0021",
+      "nilai": 3450306079,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungsri - Sidomulyo (77)",
+      "agency_id": "ag-0021",
+      "nilai": 2021391179,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kalirejo - Hargorojo (118)",
+      "agency_id": "ag-0021",
+      "nilai": 1666667030,
+      "tahun": 2023
+    }
+  ]
+}

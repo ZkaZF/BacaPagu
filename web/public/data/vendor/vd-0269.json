@@ -1,0 +1,46 @@
+{
+  "id": "vd-0269",
+  "nama": "CV. Bhakti Pertiwi",
+  "n_kontrak": 5,
+  "total_nilai": 1500195258,
+  "rasio_rata_rata": 0.9896,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 1500195258
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi  SDN Karangrejo Kecamatan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 374325185,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kaliwatu Kecamatan Butuh",
+      "agency_id": "ag-0021",
+      "nilai": 352802975,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Talud Bronjong Ruas Jalan Soko - Semagung",
+      "agency_id": "ag-0021",
+      "nilai": 351679909,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium IPA beserta perabotnya  SMP Negeri 23 Purworejo (APBD)",
+      "agency_id": "ag-0021",
+      "nilai": 219738548,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SDN Krendetan Kecamatan Bagelen",
+      "agency_id": "ag-0021",
+      "nilai": 201648641,
+      "tahun": 2023
+    }
+  ]
+}

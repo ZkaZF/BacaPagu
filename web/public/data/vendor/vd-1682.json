@@ -1,0 +1,39 @@
+{
+  "id": "vd-1682",
+  "nama": "WISA ENGINEERING PERSADA",
+  "n_kontrak": 3,
+  "total_nilai": 1874013796,
+  "rasio_rata_rata": 0.8345,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 1120099555
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 753914241
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMPN 2 Kawunganten (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 878737708,
+      "tahun": 2023
+    },
+    {
+      "nama": "42_13_01 Belanja Modal Bangunan Gedung Kantor LPHP Wilayah Banyumas (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 753914241,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi dan pembangunan Jaringan  Irigasi Usaha Tani Desa  Tambakreja Kecamatan Kedungreja",
+      "agency_id": "ag-0007",
+      "nilai": 241361847,
+      "tahun": 2023
+    }
+  ]
+}

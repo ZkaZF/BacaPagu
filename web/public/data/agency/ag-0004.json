@@ -102,6 +102,36 @@
       "vendor_id": "vd-0562",
       "nilai": 3600000814,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Prigi - Pelemsengir Kec. Todanan",
+      "vendor_id": "vd-0649",
+      "nilai": 2916312799,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Penunjang RS Randublatung",
+      "vendor_id": "vd-1198",
+      "nilai": 2896339895,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dologan - Banat - Bedingin",
+      "vendor_id": "vd-1306",
+      "nilai": 2625589100,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Kawasan Taman Budaya Cepu",
+      "vendor_id": "vd-1679",
+      "nilai": 2525000441,
+      "tahun": 2023
+    },
+    {
+      "nama": "rehabilitasi jalan sambeng - prigi kecamatan todanan kab.blora",
+      "vendor_id": "vd-0649",
+      "nilai": 1946973890,
+      "tahun": 2023
     }
   ]
 }

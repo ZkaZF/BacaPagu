@@ -1,0 +1,40 @@
+{
+  "id": "vd-0675",
+  "nama": "CV. LESTARI",
+  "n_kontrak": 4,
+  "total_nilai": 5342067088,
+  "rasio_rata_rata": 0.9799,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 5342067088
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jembatan Dusun Dologan Desa Ketro Kecamatan Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 3030300215,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 3 TEGUHAN KEC. GROBOGAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 867447984,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 1 CANDISARI KEC. PURWODADI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 723011417,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 5 NGRAJI KEC. PURWODADI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 721307472,
+      "tahun": 2023
+    }
+  ]
+}

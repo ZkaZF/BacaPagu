@@ -1,0 +1,34 @@
+{
+  "id": "vd-0459",
+  "nama": "cv. fazzadhita",
+  "n_kontrak": 3,
+  "total_nilai": 1906509238,
+  "rasio_rata_rata": 0.9956,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1906509238
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Tengeng Rembun",
+      "agency_id": "ag-0018",
+      "nilai": 909588238,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Genset",
+      "agency_id": "ag-0018",
+      "nilai": 698000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 02 TENGENGKULON",
+      "agency_id": "ag-0018",
+      "nilai": 298921000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+import json
+
 import pandas as pd
 
 from export import export
@@ -45,3 +47,12 @@ def test_hasil_export_lolos_validasi_dan_deterministik(tmp_path):
     assert validate(satu) == []
     for berkas in satu.rglob("*.json"):
         assert berkas.read_bytes() == (dua / berkas.relative_to(satu)).read_bytes()
+
+
+def test_detail_vendor_deskriptif(tmp_path):
+    export(data_kecil(), tmp_path, baca_config())
+    vendor = json.loads((tmp_path / "vendor" / "vd-0001.json").read_text(encoding="utf-8"))
+    assert vendor["n_kontrak"] == 4
+    assert vendor["total_nilai"] == 3600
+    assert vendor["rasio_rata_rata"] == 0.9
+    assert "skor" not in vendor and "tingkat" not in vendor

@@ -1,0 +1,34 @@
+{
+  "id": "vd-1297",
+  "nama": "DWI TUNGGAL",
+  "n_kontrak": 3,
+  "total_nilai": 2874890875,
+  "rasio_rata_rata": 0.9896,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 2874890875
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Sabhara Polres Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 1186722606,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Sarpras Polres Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 995805730,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Janggleng - Porot",
+      "agency_id": "ag-0027",
+      "nilai": 692362539,
+      "tahun": 2023
+    }
+  ]
+}

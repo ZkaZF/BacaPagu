@@ -1,0 +1,46 @@
+{
+  "id": "vd-0708",
+  "nama": "CV Maheswara",
+  "n_kontrak": 5,
+  "total_nilai": 1982303062,
+  "rasio_rata_rata": 0.969,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 1982303062
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Cindaga, Desa Tumiyang dan Desa Kaliwedi Kec. Kebasen",
+      "agency_id": "ag-0002",
+      "nilai": 628919080,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 1 Purwojati",
+      "agency_id": "ag-0002",
+      "nilai": 415250000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 1 Kranji, Purwokerto Timur",
+      "agency_id": "ag-0002",
+      "nilai": 396445575,
+      "tahun": 2023
+    },
+    {
+      "nama": "[#] Pembangunan Drainase Lingkungan Wilayah Kel. Purwokerto Wetan Kec. Purwokerto Timur",
+      "agency_id": "ag-0002",
+      "nilai": 297489878,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Kramat Kec. Kembaran",
+      "agency_id": "ag-0002",
+      "nilai": 244198529,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-0047",
+  "nama": "Bintang Toedjoe",
+  "n_kontrak": 4,
+  "total_nilai": 6961850400,
+  "rasio_rata_rata": 0.8936,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 5792950400
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1168900000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar - Hibah Peternakan (Sapi)",
+      "agency_id": "ag-0024",
+      "nilai": 4435994400,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Ternak Kambing Jawarandu",
+      "agency_id": "ag-0009",
+      "nilai": 1168900000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar - Hibah Peternakan (Kambing)",
+      "agency_id": "ag-0024",
+      "nilai": 1135056000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar - Hibah Peternakan (Kambing/Domba Perubahan)",
+      "agency_id": "ag-0024",
+      "nilai": 221900000,
+      "tahun": 2023
+    }
+  ]
+}

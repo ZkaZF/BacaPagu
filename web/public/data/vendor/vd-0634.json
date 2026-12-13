@@ -1,0 +1,44 @@
+{
+  "id": "vd-0634",
+  "nama": "CV. KENAR KONSTRUKSINDO",
+  "n_kontrak": 3,
+  "total_nilai": 1554808734,
+  "rasio_rata_rata": 0.8631,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 631501734
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 614661000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 308646000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Balepanjang Kecamatan Jatipurno (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 631501734,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Revitalisasi Pasar Barong",
+      "agency_id": "ag-0024",
+      "nilai": 614661000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Perpipaan Perdesaan Desa Kertanegara Kecamatan Kertanegara",
+      "agency_id": "ag-0020",
+      "nilai": 308646000,
+      "tahun": 2023
+    }
+  ]
+}

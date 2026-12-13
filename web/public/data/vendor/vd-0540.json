@@ -1,0 +1,45 @@
+{
+  "id": "vd-0540",
+  "nama": "CV. INDAH HARUM CONST",
+  "n_kontrak": 4,
+  "total_nilai": 9922151157,
+  "rasio_rata_rata": 0.8547,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 5290478995
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 4631672162
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Rakyat Krisak (Banprov)-Kegiatan Pembangunan dan Pengelolaan Sarana Distribusi Perdagangan Sub Kegiatan Penyediaan Sarana Distribusi Perdagangan Dinas KUKM dan Perindag Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 4631672162,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konstruksi Penataan Koridor Pasar Gede Ketandan",
+      "agency_id": "ag-0034",
+      "nilai": 3127851106,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XIII",
+      "agency_id": "ag-0034",
+      "nilai": 1108745600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket V",
+      "agency_id": "ag-0034",
+      "nilai": 1053882289,
+      "tahun": 2023
+    }
+  ]
+}

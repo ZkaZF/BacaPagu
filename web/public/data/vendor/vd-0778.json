@@ -1,0 +1,40 @@
+{
+  "id": "vd-0778",
+  "nama": "CV. MUDA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 7173019422,
+  "rasio_rata_rata": 0.8692,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 7173019422
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung PLUT KUMKM",
+      "agency_id": "ag-0033",
+      "nilai": 4936756300,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN SALURAN JATISARI MIJEN",
+      "agency_id": "ag-0033",
+      "nilai": 1546343320,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Outlet Cepoko",
+      "agency_id": "ag-0033",
+      "nilai": 413507177,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Pekerjaan Rehabilitasi UPTD Puskesmas Tlogosari Wetan",
+      "agency_id": "ag-0033",
+      "nilai": 276412625,
+      "tahun": 2023
+    }
+  ]
+}

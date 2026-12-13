@@ -1,0 +1,34 @@
+{
+  "id": "vd-0800",
+  "nama": "CV NADUWIJAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1928443577,
+  "rasio_rata_rata": 0.8483,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 1928443577
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Pondok Kecamatan Ngadirojo (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 692566000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 2 - Pembangunan Ruang Laboratorium Komputer SMP Negeri 1 Giriwoyo dan Rehabilitasi Ruang Guru SMP Negeri 1 Baturetno, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 679101000,
+      "tahun": 2023
+    },
+    {
+      "nama": ",PAKET 7 DAU - Rehabilitasi Ruang Kelas SDN 1 Gesing Kec. Kismantoro, SDN 2 Miricinde Kec. Purwantoro dan SDN 2 Waru Kec. Slogohimo Kegiatan DAU Fisik Bidang Pendidikan SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 556776577,
+      "tahun": 2023
+    }
+  ]
+}

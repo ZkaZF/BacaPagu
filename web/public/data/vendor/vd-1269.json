@@ -1,0 +1,44 @@
+{
+  "id": "vd-1269",
+  "nama": "CV. WISANGGENI KONSULTAN",
+  "n_kontrak": 3,
+  "total_nilai": 913355730,
+  "rasio_rata_rata": 0.9627,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 436827180
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 306443250
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 170085300
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": ",Belanja Jasa Konsultansi Penyusunan RTBL Kawasan Sriwedari",
+      "agency_id": "ag-0034",
+      "nilai": 436827180,
+      "tahun": 2023
+    },
+    {
+      "nama": "Kajian Legalisasi Kebijakan Bidang PKP",
+      "agency_id": "ag-0016",
+      "nilai": 306443250,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan RDTR Kawasan Perkotaan Sapuran",
+      "agency_id": "ag-0029",
+      "nilai": 170085300,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-0297",
+  "nama": "CV. BRYTAMA MULYA",
+  "n_kontrak": 3,
+  "total_nilai": 2131913728,
+  "rasio_rata_rata": 0.9246,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 1929229300
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 202684428
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (OW Kolam Renang Kartika)",
+      "agency_id": "ag-0024",
+      "nilai": 1409138000,
+      "tahun": 2023
+    },
+    {
+      "nama": ",Belanja Modal  Instalasi Air Kotor Lainnya (Belanja Pembuatan Lindi dan Belanja Pembuatan Lindi di Lahan TPA Baru)",
+      "agency_id": "ag-0024",
+      "nilai": 520091300,
+      "tahun": 2023
+    },
+    {
+      "nama": "FASILITASI PENGELOLAAN SAMPAH BERUPA BANGUNAN TPS3R KAB. KARANGANYAR (BID2PSLB3_16_13)",
+      "agency_id": "ag-0036",
+      "nilai": 202684428,
+      "tahun": 2023
+    }
+  ]
+}

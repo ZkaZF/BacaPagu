@@ -1,0 +1,45 @@
+{
+  "id": "vd-1531",
+  "nama": "PT. LENTERA GUNUNG BATU",
+  "n_kontrak": 4,
+  "total_nilai": 1300231903,
+  "rasio_rata_rata": 0.9723,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 706663453
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 593568450
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Gadingpasar Kecamatan Grabag",
+      "agency_id": "ag-0021",
+      "nilai": 353337143,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Soko Kecamatan Bagelen",
+      "agency_id": "ag-0021",
+      "nilai": 353326310,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Karangjengkol 04, SDN Kesugihan 01, SDN Pesanggrahan 01 Kec. Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 323130233,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Binangun - Jepara (37) (Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 270438217,
+      "tahun": 2023
+    }
+  ]
+}

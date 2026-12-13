@@ -1,0 +1,28 @@
+{
+  "id": "vd-0770",
+  "nama": "CV. MITRA USAHA SEJATI",
+  "n_kontrak": 2,
+  "total_nilai": 996097037,
+  "rasio_rata_rata": 0.9732,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 996097037
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Sarana Prasarana Destinasi Wisata Benteng Portugis",
+      "agency_id": "ag-0010",
+      "nilai": 536141237,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Rusunawa",
+      "agency_id": "ag-0010",
+      "nilai": 459955800,
+      "tahun": 2023
+    }
+  ]
+}

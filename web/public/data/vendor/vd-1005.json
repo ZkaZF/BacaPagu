@@ -1,0 +1,40 @@
+{
+  "id": "vd-1005",
+  "nama": "CV. REZQY MAULANA SAKTI",
+  "n_kontrak": 4,
+  "total_nilai": 1495548674,
+  "rasio_rata_rata": 0.9143,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1495548674
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Nurul Mubtadiin Kawunganten (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 525519871,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sarpras SMPN 8 Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 475127516,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Jenang 01, SDN Padangjaya 04 Kec. Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 256676495,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarpras SDN Nusajati 02 dan SDN Nusajati 03 Kec.Sampang  (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 238224792,
+      "tahun": 2023
+    }
+  ]
+}

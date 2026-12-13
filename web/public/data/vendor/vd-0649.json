@@ -1,0 +1,40 @@
+{
+  "id": "vd-0649",
+  "nama": "CV. KUKUH PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 5599761333,
+  "rasio_rata_rata": 0.9883,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 5599761333
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Prigi - Pelemsengir Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 2916312799,
+      "tahun": 2023
+    },
+    {
+      "nama": "rehabilitasi jalan sambeng - prigi kecamatan todanan kab.blora",
+      "agency_id": "ag-0004",
+      "nilai": 1946973890,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sendangwungu - Balongrejo",
+      "agency_id": "ag-0004",
+      "nilai": 392155029,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan  Santren - Plosorejo",
+      "agency_id": "ag-0004",
+      "nilai": 344319615,
+      "tahun": 2023
+    }
+  ]
+}

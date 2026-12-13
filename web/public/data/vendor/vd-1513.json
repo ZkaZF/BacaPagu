@@ -1,0 +1,44 @@
+{
+  "id": "vd-1513",
+  "nama": "PT. JOGLO MULTI AYU",
+  "n_kontrak": 3,
+  "total_nilai": 96506941156,
+  "rasio_rata_rata": 0.8554,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 51160000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 27750000000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 17596941156
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan GOR Type B Kabupaten Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 51160000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung (Rumah Sakit Khusus Mata  Provinsi Jawa Tengah)",
+      "agency_id": "ag-0036",
+      "nilai": 27750000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi Pasar Pasar Mebel di Kelurahan Jebres Kecamatan Jebres Kota Surakarta (Bankeu Prov)",
+      "agency_id": "ag-0034",
+      "nilai": 17596941156,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-1572",
+  "nama": "PT. SEMBILAN SEMBILAN CAHAYA",
+  "n_kontrak": 1,
+  "total_nilai": 20799999491,
+  "rasio_rata_rata": 0.98,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 20799999491
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Intensive Care Unit (ICU) & Kamar Operasi beserta kelengkapannya",
+      "agency_id": "ag-0015",
+      "nilai": 20799999491,
+      "tahun": 2023
+    }
+  ]
+}

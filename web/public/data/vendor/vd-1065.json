@@ -1,0 +1,39 @@
+{
+  "id": "vd-1065",
+  "nama": "CV.SELOAJI",
+  "n_kontrak": 3,
+  "total_nilai": 5249523557,
+  "rasio_rata_rata": 0.9386,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 4858108354
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 391415203
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Landscape, Pagar Keliling, Sarana Pengamanan, Unit Kemasan dan Unit Administrasi Rumah Kemasan (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 4363266356,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Sumberrejo Kecamatan Ngombol",
+      "agency_id": "ag-0021",
+      "nilai": 494841998,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jambangan - Randu Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 391415203,
+      "tahun": 2023
+    }
+  ]
+}

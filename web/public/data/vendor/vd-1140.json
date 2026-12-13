@@ -1,0 +1,40 @@
+{
+  "id": "vd-1140",
+  "nama": "CV SUMBER WIJAYA SAKTI I",
+  "n_kontrak": 4,
+  "total_nilai": 10437968277,
+  "rasio_rata_rata": 0.968,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 4,
+      "nilai": 10437968277
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Muntilan - Talun",
+      "agency_id": "ag-0016",
+      "nilai": 3900099941,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Mejing - Punduhan",
+      "agency_id": "ag-0016",
+      "nilai": 2658082253,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kemutuk - Pringombo",
+      "agency_id": "ag-0016",
+      "nilai": 1947659005,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sidowangi - Sutopati",
+      "agency_id": "ag-0016",
+      "nilai": 1932127078,
+      "tahun": 2023
+    }
+  ]
+}

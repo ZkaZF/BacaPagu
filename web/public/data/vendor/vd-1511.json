@@ -1,0 +1,22 @@
+{
+  "id": "vd-1511",
+  "nama": "PT. JAYA RIA ENGINEERING",
+  "n_kontrak": 1,
+  "total_nilai": 13000000000,
+  "rasio_rata_rata": 0.7497,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 13000000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Regional Keburejo (DAK) Paket 4",
+      "agency_id": "ag-0036",
+      "nilai": 13000000000,
+      "tahun": 2023
+    }
+  ]
+}

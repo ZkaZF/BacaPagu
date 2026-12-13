@@ -1,0 +1,28 @@
+{
+  "id": "vd-0862",
+  "nama": "CV. PELANGI CIPTA MANDIRI",
+  "n_kontrak": 2,
+  "total_nilai": 4832700000,
+  "rasio_rata_rata": 0.9928,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 4832700000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perluasan Gedung Layanan Perpustakaan Umum Kabupaten/ Kota",
+      "agency_id": "ag-0018",
+      "nilai": 4335000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 03 PAIT",
+      "agency_id": "ag-0018",
+      "nilai": 497700000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0799",
+  "nama": "CV. NADIA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 959251138,
+  "rasio_rata_rata": 0.8317,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 3,
+      "nilai": 959251138
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 6 PETARUKAN (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 383992800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran AIr Pasok dan / atau Buang UBIAT Banjaranyar (DAK)",
+      "agency_id": "ag-0019",
+      "nilai": 343263938,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 4 PETARUKAN (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 231994400,
+      "tahun": 2023
+    }
+  ]
+}

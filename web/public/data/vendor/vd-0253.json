@@ -1,0 +1,34 @@
+{
+  "id": "vd-0253",
+  "nama": "cv.beringin makmur",
+  "n_kontrak": 3,
+  "total_nilai": 1061038888,
+  "rasio_rata_rata": 0.9714,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 1061038888
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Bogorejo Kec. Sumber (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 386767039,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Purworejo Kec. Kaliori (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 382926537,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkat kerusakan minimal sedang beserta perabotnya SMP AL YAQIN SLUKE (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 291345312,
+      "tahun": 2023
+    }
+  ]
+}

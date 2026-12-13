@@ -102,6 +102,36 @@
       "vendor_id": "vd-1421",
       "nilai": 6668038000,
       "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pembangunan, Rehabilitasi dan Pemeliharaan Prasarana Pertanian Lainnya (Rehab Pasar Hewan Sumberlawang)",
+      "vendor_id": "vd-1563",
+      "nilai": 6593400000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ngebuk - Miri",
+      "vendor_id": "vd-1151",
+      "nilai": 6382089000,
+      "tahun": 2023
+    },
+    {
+      "nama": "REKONSTRUKSI JALAN SENTULAN-TUGU/NGRINGIN",
+      "vendor_id": "vd-1444",
+      "nilai": 6050669000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Pondok - Jenar",
+      "vendor_id": "vd-0595",
+      "nilai": 5875897000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jembatan Mungkung - Gambiran",
+      "vendor_id": "vd-0762",
+      "nilai": 5864987930,
+      "tahun": 2023
     }
   ]
 }

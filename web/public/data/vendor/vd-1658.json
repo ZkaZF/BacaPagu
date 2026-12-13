@@ -1,0 +1,40 @@
+{
+  "id": "vd-1658",
+  "nama": "TERBIT MULYA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 2501890791,
+  "rasio_rata_rata": 0.949,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 2501890791
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirto Bening)",
+      "agency_id": "ag-0021",
+      "nilai": 934961186,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirta Mulya)",
+      "agency_id": "ag-0021",
+      "nilai": 893661390,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Keburusan, Kec. Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 449941310,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Waru, Kec. Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 223326905,
+      "tahun": 2023
+    }
+  ]
+}

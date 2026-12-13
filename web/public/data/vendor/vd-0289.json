@@ -1,0 +1,34 @@
+{
+  "id": "vd-0289",
+  "nama": "CV. BINTANG SURYA KENCANA",
+  "n_kontrak": 3,
+  "total_nilai": 1568529449,
+  "rasio_rata_rata": 0.8328,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1568529449
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan D.I. Jambu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 567176962,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Kolam atau bak Pemijahan/induk/ calon induk/ larva/tandon dan Rehabilitasi Saluran Air Pasok dan / Atau Buang (DAK 2023)",
+      "agency_id": "ag-0007",
+      "nilai": 558616000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sidaurip - Cisumur (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 442736487,
+      "tahun": 2023
+    }
+  ]
+}

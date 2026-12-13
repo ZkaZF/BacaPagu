@@ -1,0 +1,64 @@
+{
+  "id": "vd-0679",
+  "nama": "CV Lima Karsa",
+  "n_kontrak": 8,
+  "total_nilai": 4666831503,
+  "rasio_rata_rata": 0.9798,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 4666831503
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Saluran Drainase Ruas Jalan Sorogo Kecamatan Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 1810839499,
+      "tahun": 2023
+    },
+    {
+      "nama": "PERLUASAN SPAM JARINGAN PERPIPAAN DESA KUTUKAN KECAMATAN RANDUBLATUNG",
+      "agency_id": "ag-0004",
+      "nilai": 781548579,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bogem - Sumberejo Kec. Japah",
+      "agency_id": "ag-0004",
+      "nilai": 445915935,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Balai Penyuluhan KB Kec. Cepu (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 377773248,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer, Rehabilitasi Ruang Kelas dan Rehabilitasi Pagar SDN Tambahrejo Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 354702980,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Pemasangan Paving SDN 2 Adirejo Kec. Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 317500039,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Pemasangan Paving SDN Sumberejo Kec. Japah",
+      "agency_id": "ag-0004",
+      "nilai": 308800551,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pagar dan Pemasangan Paving SDN 3 Pengkolrejo Kec. Japah",
+      "agency_id": "ag-0004",
+      "nilai": 269750672,
+      "tahun": 2023
+    }
+  ]
+}

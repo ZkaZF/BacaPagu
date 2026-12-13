@@ -1,0 +1,40 @@
+{
+  "id": "vd-0887",
+  "nama": "CV.PIRAMIDA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 1477891775,
+  "rasio_rata_rata": 0.8407,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1477891775
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cikedondong - Kedungwadas (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 690663652,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Adipala (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 282045419,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi D.I Cangkung / Citembong, Rehabilitasi D.I Caringin",
+      "agency_id": "ag-0007",
+      "nilai": 273756202,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan dan rehabilitasi Jaringan Irigasi Usaha Tani Desa  Kaliwungu Kecamatan Kedungreja",
+      "agency_id": "ag-0007",
+      "nilai": 231426502,
+      "tahun": 2023
+    }
+  ]
+}

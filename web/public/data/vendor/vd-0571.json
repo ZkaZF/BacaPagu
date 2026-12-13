@@ -1,0 +1,34 @@
+{
+  "id": "vd-0571",
+  "nama": "CV.JATI UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 1113721830,
+  "rasio_rata_rata": 0.9456,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1113721830
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Konstruksi Rehabilitasi Air Baku P.1",
+      "agency_id": "ag-0036",
+      "nilai": 591341400,
+      "tahun": 2023
+    },
+    {
+      "nama": "DD Embung Karangjati (Kab. Blora) dan DD Embung Watuleter (Kab.Wonogiri)",
+      "agency_id": "ag-0036",
+      "nilai": 383852430,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan SPAM Regional Petanglong Paket 2",
+      "agency_id": "ag-0036",
+      "nilai": 138528000,
+      "tahun": 2023
+    }
+  ]
+}

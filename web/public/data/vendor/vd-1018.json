@@ -1,0 +1,34 @@
+{
+  "id": "vd-1018",
+  "nama": "CV. ROLAZ",
+  "n_kontrak": 3,
+  "total_nilai": 1393112327,
+  "rasio_rata_rata": 0.9933,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1393112327
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Guru/Kepala Sekolah/TU dan Ruang Perpustakaan SD NEGERI 02 KESESI",
+      "agency_id": "ag-0018",
+      "nilai": 698242000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI 03 BONDANSARI",
+      "agency_id": "ag-0018",
+      "nilai": 397565000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI 03 WINDUROJO",
+      "agency_id": "ag-0018",
+      "nilai": 297305327,
+      "tahun": 2023
+    }
+  ]
+}

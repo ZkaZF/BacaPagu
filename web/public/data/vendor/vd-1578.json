@@ -1,0 +1,22 @@
+{
+  "id": "vd-1578",
+  "nama": "PT. SURYA BAYU SEJAHTERA",
+  "n_kontrak": 1,
+  "total_nilai": 24413464196,
+  "rasio_rata_rata": 0.9574,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 24413464196
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Diagnostik Center",
+      "agency_id": "ag-0013",
+      "nilai": 24413464196,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-1586",
+  "nama": "PT. THORIQ ONE ROAD",
+  "n_kontrak": 3,
+  "total_nilai": 3148781705,
+  "rasio_rata_rata": 0.8443,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 3148781705
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Lanjutan UPTD Puskesmas Jeruklegi II",
+      "agency_id": "ag-0007",
+      "nilai": 1970145715,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 2 Patimuan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 735510700,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Cinyawang 04 Kec. Patimuan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 443125290,
+      "tahun": 2023
+    }
+  ]
+}

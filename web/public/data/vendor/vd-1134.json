@@ -1,0 +1,57 @@
+{
+  "id": "vd-1134",
+  "nama": "CV. SUMBER JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 18197251132,
+  "rasio_rata_rata": 0.9557,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 16957858132
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 1239393000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Sawangan",
+      "agency_id": "ag-0016",
+      "nilai": 7617000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Tegalrejo",
+      "agency_id": "ag-0016",
+      "nilai": 6931073507,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Semawang Ruas Jalan Jangkungan - Petungkarang",
+      "agency_id": "ag-0016",
+      "nilai": 2409784625,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perkuatan Bahu Jalan Pendekat Jembatan Gambirsari",
+      "agency_id": "ag-0032",
+      "nilai": 469075000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan IPAL Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 458647000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan IPLT",
+      "agency_id": "ag-0032",
+      "nilai": 311671000,
+      "tahun": 2023
+    }
+  ]
+}

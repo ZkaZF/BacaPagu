@@ -1,0 +1,46 @@
+{
+  "id": "vd-0806",
+  "nama": "CV. NARENDRA",
+  "n_kontrak": 5,
+  "total_nilai": 956204000,
+  "rasio_rata_rata": 0.7571,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 5,
+      "nilai": 956204000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemenuhan Prasarana SMPN 2 Kutasari (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 225135000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Dagan Kec. Bobotsari",
+      "agency_id": "ag-0020",
+      "nilai": 213531000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMPN 2 Kalimanah (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 174144000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMPN 1 Bukateja (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 172600000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Negeri 1 Padamara (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 170794000,
+      "tahun": 2023
+    }
+  ]
+}

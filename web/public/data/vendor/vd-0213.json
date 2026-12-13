@@ -1,0 +1,40 @@
+{
+  "id": "vd-0213",
+  "nama": "CV. BANDUNG BONDOWOSO",
+  "n_kontrak": 4,
+  "total_nilai": 2070524000,
+  "rasio_rata_rata": 0.7636,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 2070524000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Baki - Pajang",
+      "agency_id": "ag-0025",
+      "nilai": 1211000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kedungrejo - Lemahbang, Kec. Polokarto",
+      "agency_id": "ag-0025",
+      "nilai": 368659000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Talud Jalan Nguter - Celep,Rehabilitasi Talud Jalan Songgorunggi - Malangsari",
+      "agency_id": "ag-0025",
+      "nilai": 254742000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Babrik - Jatiteken, Kec. Mojolaban",
+      "agency_id": "ag-0025",
+      "nilai": 236123000,
+      "tahun": 2023
+    }
+  ]
+}

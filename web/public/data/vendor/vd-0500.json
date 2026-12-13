@@ -1,0 +1,46 @@
+{
+  "id": "vd-0500",
+  "nama": "CV. GREMA JAYA USAHA",
+  "n_kontrak": 5,
+  "total_nilai": 2833016669,
+  "rasio_rata_rata": 0.9667,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 2833016669
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gondel - Wado",
+      "agency_id": "ag-0004",
+      "nilai": 858511891,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jati - Singget",
+      "agency_id": "ag-0004",
+      "nilai": 703935436,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pilang - Bulakan",
+      "agency_id": "ag-0004",
+      "nilai": 453730184,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Balong - Kepoh",
+      "agency_id": "ag-0004",
+      "nilai": 436162829,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kadengan - Tanggel Kecamatan Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 380676329,
+      "tahun": 2023
+    }
+  ]
+}

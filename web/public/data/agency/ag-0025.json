@@ -102,6 +102,36 @@
       "vendor_id": "vd-0565",
       "nilai": 4985385666,
       "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sidan-Kayuapak",
+      "vendor_id": "vd-0667",
+      "nilai": 3778762000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gentan - Bekonang",
+      "vendor_id": "vd-0241",
+      "nilai": 3508619000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Mulur - Sidan",
+      "vendor_id": "vd-1652",
+      "nilai": 2774699000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bekonang - Mojo",
+      "vendor_id": "vd-0667",
+      "nilai": 2771259000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Wirun - Palur",
+      "vendor_id": "vd-0069",
+      "nilai": 2719074000,
+      "tahun": 2023
     }
   ]
 }

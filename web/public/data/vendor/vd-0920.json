@@ -1,0 +1,45 @@
+{
+  "id": "vd-0920",
+  "nama": "CV. PURNAMA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 4148495729,
+  "rasio_rata_rata": 0.8351,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 3325645697
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 822850032
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Konstruksi Pembangunan Lanjutan Gedung Balai Labkes dan PAK",
+      "agency_id": "ag-0036",
+      "nilai": 2235501055,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Kolam Balai Benih Ikan",
+      "agency_id": "ag-0013",
+      "nilai": 822850032,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Dinding Penahan Tanah Cilopadang - Salem (10.08.1)",
+      "agency_id": "ag-0036",
+      "nilai": 769939286,
+      "tahun": 2023
+    },
+    {
+      "nama": "FASILITASI PENGELOLAAN SAMPAH BERUPA BANGUNAN TPS3R KAB. BANYUMAS (BID2PSLB3_16_09)",
+      "agency_id": "ag-0036",
+      "nilai": 320205356,
+      "tahun": 2023
+    }
+  ]
+}

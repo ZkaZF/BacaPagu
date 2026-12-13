@@ -1,0 +1,40 @@
+{
+  "id": "vd-0483",
+  "nama": "CV. GENAH",
+  "n_kontrak": 4,
+  "total_nilai": 3742702772,
+  "rasio_rata_rata": 0.9895,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 3742702772
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Panolan",
+      "agency_id": "ag-0004",
+      "nilai": 1854123905,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Desa Prantaan",
+      "agency_id": "ag-0004",
+      "nilai": 874129557,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Longsoran Sungai Kidangan Kecamatan Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 556422062,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Turirejo - Genjahan",
+      "agency_id": "ag-0004",
+      "nilai": 458027248,
+      "tahun": 2023
+    }
+  ]
+}

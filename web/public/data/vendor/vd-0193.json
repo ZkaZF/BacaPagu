@@ -1,0 +1,40 @@
+{
+  "id": "vd-0193",
+  "nama": "cv. asta bangkit merdeka",
+  "n_kontrak": 4,
+  "total_nilai": 2450682000,
+  "rasio_rata_rata": 0.9959,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 2450682000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 1 KAJEN",
+      "agency_id": "ag-0018",
+      "nilai": 1195922000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 01 WONOSARI",
+      "agency_id": "ag-0018",
+      "nilai": 498647000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas dan Perpustakaan SMP NEGERI 3 TIRTO",
+      "agency_id": "ag-0018",
+      "nilai": 477400000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 2 SRAGI",
+      "agency_id": "ag-0018",
+      "nilai": 278713000,
+      "tahun": 2023
+    }
+  ]
+}

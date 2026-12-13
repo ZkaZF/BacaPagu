@@ -1,0 +1,39 @@
+{
+  "id": "vd-0421",
+  "nama": "CV. DUTA",
+  "n_kontrak": 3,
+  "total_nilai": 1383448500,
+  "rasio_rata_rata": 0.9935,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 1134475500
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 248973000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Pageruyung",
+      "agency_id": "ag-0013",
+      "nilai": 593683500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Patean",
+      "agency_id": "ag-0013",
+      "nilai": 540792000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penataan Ruang-Jasa Perencanaan dan Perancangan Perkotaan (Penyusunan Materi Teknis dan Draft Ranperbup RDTR Kecamatan Juwana)",
+      "agency_id": "ag-0017",
+      "nilai": 248973000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-0386",
+  "nama": "CV. DAYA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 2805988474,
+  "rasio_rata_rata": 0.7841,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 2276988474
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 529000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bakalan - Godog",
+      "agency_id": "ag-0025",
+      "nilai": 1470447000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Jayan - Juron",
+      "agency_id": "ag-0025",
+      "nilai": 806541474,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Watuagung 01 Tuntang (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 529000000,
+      "tahun": 2023
+    }
+  ]
+}

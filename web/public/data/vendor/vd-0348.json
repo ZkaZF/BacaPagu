@@ -1,0 +1,46 @@
+{
+  "id": "vd-0348",
+  "nama": "CV. CIPTA MANDIRI PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 2427438322,
+  "rasio_rata_rata": 0.7994,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 5,
+      "nilai": 2427438322
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 4 Adiwerna (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 831919609,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Getaskerep 02",
+      "agency_id": "ag-0026",
+      "nilai": 555917956,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Semboja 01",
+      "agency_id": "ag-0026",
+      "nilai": 551122771,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Tembok Banjaran 01",
+      "agency_id": "ag-0026",
+      "nilai": 292990047,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SD Negeri Jembayat 02 Kec. Margasari, 1 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 195487939,
+      "tahun": 2023
+    }
+  ]
+}

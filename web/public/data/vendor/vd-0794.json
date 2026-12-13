@@ -1,0 +1,22 @@
+{
+  "id": "vd-0794",
+  "nama": "CV. MUTIARA",
+  "n_kontrak": 1,
+  "total_nilai": 2860413850,
+  "rasio_rata_rata": 0.9751,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 2860413850
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN SARANA DAN PRASARANA PENDUKUNG WISATA DI KAMPUNG WISATA BERGAS LOR",
+      "agency_id": "ag-0023",
+      "nilai": 2860413850,
+      "tahun": 2023
+    }
+  ]
+}

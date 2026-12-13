@@ -1,0 +1,45 @@
+{
+  "id": "vd-1314",
+  "nama": "GRAHAESTETIKA",
+  "n_kontrak": 4,
+  "total_nilai": 1376688081,
+  "rasio_rata_rata": 0.8767,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 1156242000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 220446081
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Hanggar TPS3R Bulu Kelurahan Tegalrejo",
+      "agency_id": "ag-0032",
+      "nilai": 492262000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Shelter UMKM Lanjutan",
+      "agency_id": "ag-0032",
+      "nilai": 361882000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan depo Arsip",
+      "agency_id": "ag-0032",
+      "nilai": 302098000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMAN 2 Salatiga",
+      "agency_id": "ag-0036",
+      "nilai": 220446081,
+      "tahun": 2023
+    }
+  ]
+}

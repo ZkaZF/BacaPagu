@@ -1,0 +1,34 @@
+{
+  "id": "vd-0870",
+  "nama": "PERISAI BANGSA. CV",
+  "n_kontrak": 3,
+  "total_nilai": 6841713986,
+  "rasio_rata_rata": 0.7648,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 6841713986
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Dinas Pariwisata Pemuda dan Olahraga",
+      "agency_id": "ag-0011",
+      "nilai": 4601698252,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Long Segment (Pemeliharaan Rutin, Pemeliharaan Berkala, Peningkatan / Rekonstruksi) Ruas Jalan Ngargoyoso - Jenawi",
+      "agency_id": "ag-0011",
+      "nilai": 1523977535,
+      "tahun": 2023
+    },
+    {
+      "nama": "pemeliharaan rutin/berkala jalan tasikmadu-wonolopo",
+      "agency_id": "ag-0011",
+      "nilai": 716038199,
+      "tahun": 2023
+    }
+  ]
+}

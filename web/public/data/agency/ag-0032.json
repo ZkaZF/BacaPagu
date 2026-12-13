@@ -102,6 +102,36 @@
       "vendor_id": "vd-1194",
       "nilai": 2197862000,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pancasila (Lingkar Alun-alun Salatiga)",
+      "vendor_id": "vd-0994",
+      "nilai": 1524173000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Struktur Jalan Argosari Raya (Segmen Traffic Light JLS-Kelurahan Randuacir)",
+      "vendor_id": "vd-0022",
+      "nilai": 1361328000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung BPBD",
+      "vendor_id": "vd-0730",
+      "nilai": 1211992000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Paket II",
+      "vendor_id": "vd-0994",
+      "nilai": 1169170000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyempurnaan Sarana dan Prasarana Pasar Rejosari",
+      "vendor_id": "vd-0730",
+      "nilai": 1124199000,
+      "tahun": 2023
     }
   ]
 }

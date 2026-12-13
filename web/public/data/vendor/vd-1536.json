@@ -1,0 +1,33 @@
+{
+  "id": "vd-1536",
+  "nama": "PT. MAMAN PUTRA BRAYAN",
+  "n_kontrak": 2,
+  "total_nilai": 19204779255,
+  "rasio_rata_rata": 0.8344,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 9692595255
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 9512184000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Banyuanyar Kelurahan Sumber, Kecamatan Banjarsari Kota Surakarta - Pembangunan Puskesmas Banyuanyar (Bankeu)",
+      "agency_id": "ag-0034",
+      "nilai": 9692595255,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Parkir dan Taman Plaza Tahap 2",
+      "agency_id": "ag-0025",
+      "nilai": 9512184000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-0659",
+  "nama": "CV. LAKSANA ADIPRIMA",
+  "n_kontrak": 1,
+  "total_nilai": 9412031961,
+  "rasio_rata_rata": 0.9713,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 9412031961
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Relokasi Pasar Hewan Sunggingan di Jelok Tahap XIV",
+      "agency_id": "ag-0005",
+      "nilai": 9412031961,
+      "tahun": 2023
+    }
+  ]
+}

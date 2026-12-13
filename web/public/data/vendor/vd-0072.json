@@ -1,0 +1,34 @@
+{
+  "id": "vd-0072",
+  "nama": "CV. ADHI KARYA MANDIRI",
+  "n_kontrak": 3,
+  "total_nilai": 2175763226,
+  "rasio_rata_rata": 0.9472,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 2175763226
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi  Pemeliharaan Rutin Jalan Dan Jembatan UPT Wilayah I",
+      "agency_id": "ag-0004",
+      "nilai": 1119750407,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi",
+      "agency_id": "ag-0004",
+      "nilai": 656907990,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi",
+      "agency_id": "ag-0004",
+      "nilai": 399104829,
+      "tahun": 2023
+    }
+  ]
+}

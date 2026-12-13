@@ -102,6 +102,36 @@
       "vendor_id": "vd-0361",
       "nilai": 2929491075,
       "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Laboratorium Biosafety Level 2 (BSL-2)",
+      "vendor_id": "vd-0480",
+      "nilai": 2686851081,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Bendung D.I Kembang KAB. BREBES (Bangub)",
+      "vendor_id": "vd-1148",
+      "nilai": 2624891234,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Kantor Polsek Jatibarang",
+      "vendor_id": "vd-0201",
+      "nilai": 1950302428,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan kapasitas gedung radiologi",
+      "vendor_id": "vd-0419",
+      "nilai": 1634600804,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa Pabuaran Kec. Salem Kab. Brebes",
+      "vendor_id": "vd-1292",
+      "nilai": 1199224224,
+      "tahun": 2023
     }
   ]
 }

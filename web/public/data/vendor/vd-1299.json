@@ -1,0 +1,34 @@
+{
+  "id": "vd-1299",
+  "nama": "Era Estetika",
+  "n_kontrak": 3,
+  "total_nilai": 6786106623,
+  "rasio_rata_rata": 0.8361,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 6786106623
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN SALURAN ERLANGGA DAN CROSSING A. YANI",
+      "agency_id": "ag-0033",
+      "nilai": 2834488000,
+      "tahun": 2023
+    },
+    {
+      "nama": "pembangunan gedung BSL-2 Labkes (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 2167104540,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN SALURAN KEDUNGMUNDU LANJUTAN",
+      "agency_id": "ag-0033",
+      "nilai": 1784514083,
+      "tahun": 2023
+    }
+  ]
+}

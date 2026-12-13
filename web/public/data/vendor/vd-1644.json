@@ -1,0 +1,22 @@
+{
+  "id": "vd-1644",
+  "nama": "sinar mustika kontruksi",
+  "n_kontrak": 1,
+  "total_nilai": 480340345,
+  "rasio_rata_rata": 0.8006,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 480340345
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Puskesmas Klampok 1",
+      "agency_id": "ag-0001",
+      "nilai": 480340345,
+      "tahun": 2023
+    }
+  ]
+}

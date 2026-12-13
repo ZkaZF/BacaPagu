@@ -1,0 +1,73 @@
+{
+  "id": "vd-1652",
+  "nama": "SURYA MANDALA KRIDA",
+  "n_kontrak": 7,
+  "total_nilai": 28570717395,
+  "rasio_rata_rata": 0.9316,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 12685685797
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 7363666000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 4773819000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 3747546598
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Pracimantoro - Gedang Klutuk (Dana Banprov) Kecamatan Pracimantoro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 9553152797,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Ngasinan - Ringinarum (DAK)",
+      "agency_id": "ag-0013",
+      "nilai": 3747546598,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Mayor Sunaryo",
+      "agency_id": "ag-0014",
+      "nilai": 3738714000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Janti - Bentangan",
+      "agency_id": "ag-0014",
+      "nilai": 3624952000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Saradan - Temon ( DAU) Kecamatan Baturetno Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3132533000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Mulur - Sidan",
+      "agency_id": "ag-0025",
+      "nilai": 2774699000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Adi Sumarmo",
+      "agency_id": "ag-0025",
+      "nilai": 1999120000,
+      "tahun": 2023
+    }
+  ]
+}

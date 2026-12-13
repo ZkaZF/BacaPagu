@@ -1,0 +1,39 @@
+{
+  "id": "vd-1448",
+  "nama": "PT. ASURANSI SINAR MAS",
+  "n_kontrak": 3,
+  "total_nilai": 1530953309,
+  "rasio_rata_rata": 0.8612,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 1261234433
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 269718876
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Asuransi Barang Milik Daerah - Asuransi Gedung dan Bangunan",
+      "agency_id": "ag-0034",
+      "nilai": 901493680,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Asuransi Barang Milik Daerah - Asuransi Kendaraan Dinas",
+      "agency_id": "ag-0034",
+      "nilai": 359740753,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja premi asuransi kendaraan dinas/operasional",
+      "agency_id": "ag-0024",
+      "nilai": 269718876,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vd-1306",
+  "nama": "GADA PERKASA",
+  "n_kontrak": 2,
+  "total_nilai": 3906985035,
+  "rasio_rata_rata": 0.9918,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 3906985035
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dologan - Banat - Bedingin",
+      "agency_id": "ag-0004",
+      "nilai": 2625589100,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bangkleyan - Bendosengon",
+      "agency_id": "ag-0004",
+      "nilai": 1281395935,
+      "tahun": 2023
+    }
+  ]
+}

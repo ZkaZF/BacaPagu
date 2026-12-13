@@ -1,0 +1,40 @@
+{
+  "id": "vd-0640",
+  "nama": "CV. KINAN KARYA GEMILANG",
+  "n_kontrak": 4,
+  "total_nilai": 917137112,
+  "rasio_rata_rata": 0.9748,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 917137112
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kentong - Cabean Kecamatan Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 263807230,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tanggul Pengendali Banjir Kel. Cepu Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 219260981,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tanggul Pengendali Banjir Kel. Balun Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 219148743,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tanggul Pengendali Banjir Kelurahan Tambakromo/Mulyorejo Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 214920158,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vd-1309",
+  "nama": "Gempoer Jagating Bahurekso",
+  "n_kontrak": 2,
+  "total_nilai": 3957561667,
+  "rasio_rata_rata": 0.8088,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 3957561667
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kerjo - Gempolan ( No. Ruas 103) Kab. Karanganyar",
+      "agency_id": "ag-0011",
+      "nilai": 2411354339,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Nglurah, Kecamatan Tawangmangu, Kabupaten Karanganyar",
+      "agency_id": "ag-0011",
+      "nilai": 1546207328,
+      "tahun": 2023
+    }
+  ]
+}

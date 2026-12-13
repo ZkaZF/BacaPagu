@@ -1,0 +1,28 @@
+{
+  "id": "vd-0947",
+  "nama": "CV. PUTRA MAJAPAHIT",
+  "n_kontrak": 2,
+  "total_nilai": 2154545797,
+  "rasio_rata_rata": 0.8376,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 2154545797
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SDN Karanganyar Kec. Reban (DAK 2023)",
+      "agency_id": "ag-0003",
+      "nilai": 1097086911,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Tegalsari 03 Kec. Kandeman (DAK 2023)",
+      "agency_id": "ag-0003",
+      "nilai": 1057458886,
+      "tahun": 2023
+    }
+  ]
+}

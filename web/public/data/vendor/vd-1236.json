@@ -1,0 +1,39 @@
+{
+  "id": "vd-1236",
+  "nama": "cv wahana tama",
+  "n_kontrak": 3,
+  "total_nilai": 2961347901,
+  "rasio_rata_rata": 0.9451,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 2351902339
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 609445562
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Puskesmas Sidorekso",
+      "agency_id": "ag-0015",
+      "nilai": 1442165033,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Puskesmas Tanjungrejo",
+      "agency_id": "ag-0015",
+      "nilai": 909737306,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Sojomerto - Cipluk - Kalisuren",
+      "agency_id": "ag-0013",
+      "nilai": 609445562,
+      "tahun": 2023
+    }
+  ]
+}

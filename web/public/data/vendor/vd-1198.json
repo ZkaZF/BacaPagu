@@ -1,0 +1,28 @@
+{
+  "id": "vd-1198",
+  "nama": "CV. TRIBHAKTI",
+  "n_kontrak": 2,
+  "total_nilai": 3209366149,
+  "rasio_rata_rata": 0.9698,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 3209366149
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Penunjang RS Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 2896339895,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan RW 03 Kelurahan Mlangsen, Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 313026254,
+      "tahun": 2023
+    }
+  ]
+}

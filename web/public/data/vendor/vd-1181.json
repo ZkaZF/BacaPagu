@@ -1,0 +1,40 @@
+{
+  "id": "vd-1181",
+  "nama": "CV TIGA MITRA",
+  "n_kontrak": 4,
+  "total_nilai": 1372844600,
+  "rasio_rata_rata": 0.799,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 4,
+      "nilai": 1372844600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penambahan Ruang Kelas Baru (RKB) SMP Nawa Kartika Kedungbanteng (Pokir)",
+      "agency_id": "ag-0026",
+      "nilai": 527864000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SD Negeri Randusari 01 Kec. Pagerbarang, 2 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 387216000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kendayakan 02",
+      "agency_id": "ag-0026",
+      "nilai": 274055000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Dukuhsalam 02",
+      "agency_id": "ag-0026",
+      "nilai": 183709600,
+      "tahun": 2023
+    }
+  ]
+}

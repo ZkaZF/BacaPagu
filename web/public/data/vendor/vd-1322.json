@@ -1,0 +1,22 @@
+{
+  "id": "vd-1322",
+  "nama": "Hortus Mundi",
+  "n_kontrak": 1,
+  "total_nilai": 3645000000,
+  "rasio_rata_rata": 0.9592,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 3645000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bangunan Gedung Tempat Ibadah Permanen Pembangunan Masjid Agung Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 3645000000,
+      "tahun": 2023
+    }
+  ]
+}

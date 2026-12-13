@@ -1,0 +1,28 @@
+{
+  "id": "vd-0020",
+  "nama": "ALVARENDRA",
+  "n_kontrak": 2,
+  "total_nilai": 4366247071,
+  "rasio_rata_rata": 0.9989,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 4366247071
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan JALAN BRENGGONG -TLOGOREJO (DESA KEDUNGGUBAH) KAB. PURWOREJO (BANPROV)",
+      "agency_id": "ag-0021",
+      "nilai": 2998281650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Pekerjaan Konstruksi Jalan dalam Kawasan) (Jatimalang) (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 1367965421,
+      "tahun": 2023
+    }
+  ]
+}

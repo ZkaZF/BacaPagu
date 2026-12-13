@@ -1,0 +1,34 @@
+{
+  "id": "vd-0197",
+  "nama": "CV. ATHA KINARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1716109698,
+  "rasio_rata_rata": 0.962,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 1716109698
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET 2 DAU - Rehabilitasi Ruang Kelas SDN 2 Sumberejo Kec. Batuwarno, SDN 1 Sumberagung Kec. Batuwarno dan SDN 1 Tegiri Kec. Batuwarno Kegiatan DAU Fisik Bidang Pendidikan SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 579682521,
+      "tahun": 2023
+    },
+    {
+      "nama": "PAKET 4 DAU - Rehabilitasi Ruang Kelas SDN 2 Jatirejo Kec. Giritontro, SDN 1 Giritontro Kec. Giritontro, dan SDN 1 Sirnoboyo Kec. Giriwoyo Kegiatan DAU Fisik Bidang Pendidikan SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 573585177,
+      "tahun": 2023
+    },
+    {
+      "nama": "PAKET 10 DAU - Rehabilitasi Ruang Kelas SDN 1 Sumberejo Kec. Wuryantoro, SDN 1 Suci Kec. Pracimantoro dan SDN 3 Digal Kec. Pracimantoro Kegiatan DAU Fisik Bidang Pendidikan SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 562842000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-1084",
+  "nama": "cv.setia kawan",
+  "n_kontrak": 5,
+  "total_nilai": 3284999000,
+  "rasio_rata_rata": 0.7677,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 5,
+      "nilai": 3284999000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Sugihan - Paluhombo",
+      "agency_id": "ag-0025",
+      "nilai": 1577000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Alasombo - Sanggang",
+      "agency_id": "ag-0025",
+      "nilai": 601800000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Waru - Purbayan",
+      "agency_id": "ag-0025",
+      "nilai": 379500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Sidomukti, Kec. Grogol",
+      "agency_id": "ag-0025",
+      "nilai": 367399000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Wirun - Ngombakan",
+      "agency_id": "ag-0025",
+      "nilai": 359300000,
+      "tahun": 2023
+    }
+  ]
+}

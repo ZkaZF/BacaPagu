@@ -1,0 +1,34 @@
+{
+  "id": "vd-0095",
+  "nama": "CV AGLONEMA",
+  "n_kontrak": 3,
+  "total_nilai": 1592326000,
+  "rasio_rata_rata": 0.9958,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1592326000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "LARIKAN - ROGOSELO",
+      "agency_id": "ag-0018",
+      "nilai": 696834000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer dan Pembangunan Pagar SMP NEGERI 4 KAJEN",
+      "agency_id": "ag-0018",
+      "nilai": 497547000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI 01 GANDARUM",
+      "agency_id": "ag-0018",
+      "nilai": 397945000,
+      "tahun": 2023
+    }
+  ]
+}

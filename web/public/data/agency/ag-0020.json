@@ -102,6 +102,36 @@
       "vendor_id": "vd-0499",
       "nilai": 820000000,
       "tahun": 2023
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Negeri 4 Kutasari",
+      "vendor_id": "vd-0877",
+      "nilai": 787095000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Perpustakaan",
+      "vendor_id": "vd-1282",
+      "nilai": 785972000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karangjengkol Kecamatan Kutasari",
+      "vendor_id": "vd-0170",
+      "nilai": 752288000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Binangun Kecamatan Mrebet",
+      "vendor_id": "vd-0170",
+      "nilai": 715802000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung TK Negeri Pembina Padamara",
+      "vendor_id": "vd-0909",
+      "nilai": 709348000,
+      "tahun": 2023
     }
   ]
 }

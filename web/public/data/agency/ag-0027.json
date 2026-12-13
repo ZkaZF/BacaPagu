@@ -102,6 +102,36 @@
       "vendor_id": "vd-0470",
       "nilai": 3037963803,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Setro (DAK)",
+      "vendor_id": "vd-1403",
+      "nilai": 2412660410,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Jonggolan (DAK)",
+      "vendor_id": "vd-1417",
+      "nilai": 2060381148,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan (Rehabilitasi Puskesmas Kaloran)",
+      "vendor_id": "vd-0043",
+      "nilai": 1975248895,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Walangkerek (DAK)",
+      "vendor_id": "vd-1374",
+      "nilai": 1897106026,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM jaringan Perpipaan Desa Glapansari Kecamatan Parakan",
+      "vendor_id": "vd-0278",
+      "nilai": 1876372754,
+      "tahun": 2023
     }
   ]
 }

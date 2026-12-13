@@ -1,0 +1,45 @@
+{
+  "id": "vd-0656",
+  "nama": "cv. kuto makmur",
+  "n_kontrak": 4,
+  "total_nilai": 4470559000,
+  "rasio_rata_rata": 0.8436,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 3247000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1223559000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Finishing Gedung IGD Lantai 3 RSUD",
+      "agency_id": "ag-0024",
+      "nilai": 2737000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "42_13_01 Belanja Modal Bangunan Gedung Kantor LPHP Wilayah Surakarta (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 759759000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP N 1 Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 510000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Arsip UPPD Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 463800000,
+      "tahun": 2023
+    }
+  ]
+}

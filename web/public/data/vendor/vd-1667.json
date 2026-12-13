@@ -1,0 +1,22 @@
+{
+  "id": "vd-1667",
+  "nama": "Tunggal Dara Putera Sejahtera",
+  "n_kontrak": 1,
+  "total_nilai": 6565440987,
+  "rasio_rata_rata": 0.9996,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 6565440987
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Biaya Operasional Kendaraan BRT Trans Jateng Solo - Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 6565440987,
+      "tahun": 2023
+    }
+  ]
+}

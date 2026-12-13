@@ -1,0 +1,84 @@
+{
+  "id": "vd-1592",
+  "nama": "PT. Tri Patra Konsultan",
+  "n_kontrak": 8,
+  "total_nilai": 2664301121,
+  "rasio_rata_rata": 0.9512,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 702822585
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 680420565
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 654324221
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 405322050
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 221411700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsultan Pengawasan Pembangunan GOR dan Youth Center",
+      "agency_id": "ag-0013",
+      "nilai": 680420565,
+      "tahun": 2023
+    },
+    {
+      "nama": "Survei Jembatan Provinsi",
+      "agency_id": "ag-0036",
+      "nilai": 472602480,
+      "tahun": 2023
+    },
+    {
+      "nama": "Supervisi Pembangunan Jalan Jangli-UNDIP",
+      "agency_id": "ag-0033",
+      "nilai": 396142350,
+      "tahun": 2023
+    },
+    {
+      "nama": "Leger Jalan",
+      "agency_id": "ag-0033",
+      "nilai": 258181871,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsultan Pengawas Renovasi Asrama Atlet",
+      "agency_id": "ag-0036",
+      "nilai": 230220105,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Pengawas Pekerjaan Konstruksi Bangunan Gedung Kantor Kecamatan Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 221411700,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawas Paket 3 (DAK) Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 210467100,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Jasa Konsultansi Pengawasan Konstruksi Revitalisasi SMP DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 194854950,
+      "tahun": 2023
+    }
+  ]
+}

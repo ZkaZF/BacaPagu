@@ -82,6 +82,15 @@ def check_graph(graph, errors):
             errors.append("graph.json: edge menunjuk node yang tidak ada")
 
 
+def check_vendor(vendor, where, errors):
+    keys = ["id", "nama", "n_kontrak", "total_nilai", "rasio_rata_rata", "instansi"]
+    if not need(vendor, [*keys, "paket_terbesar"], where, errors):
+        return
+    check_money(vendor["total_nilai"], where, errors)
+    if "skor" in vendor or "tingkat" in vendor:
+        errors.append(f"{where}: vendor tidak boleh punya skor/tingkat")
+
+
 def validate(folder: Path) -> list[str]:
     errors: list[str] = []
 
@@ -105,6 +114,14 @@ def validate(folder: Path) -> list[str]:
     graph = load(folder / "graph.json")
     if graph is not None:
         check_graph(graph, errors)
+        for node in graph.get("nodes", []):
+            if node.get("type") == "vendor":
+                if not (folder / "vendor" / f"{node.get('id')}.json").is_file():
+                    errors.append(f"graph.json: detail vendor {node.get('id')} tidak ada")
+        for path in sorted((folder / "vendor").glob("*.json")):
+            vendor = load(path)
+            if vendor is not None:
+                check_vendor(vendor, f"vendor/{path.stem}", errors)
         if (folder / "graph.json").stat().st_size > 2 * MB:
             errors.append("graph.json: lebih dari 2 MB")
     if sum(p.stat().st_size for p in folder.rglob("*") if p.is_file()) > 15 * MB:

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0759",
+  "nama": "CV. MITRA BUANA.",
+  "n_kontrak": 3,
+  "total_nilai": 1765661000,
+  "rasio_rata_rata": 0.979,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1765661000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Brunyah",
+      "agency_id": "ag-0014",
+      "nilai": 720726000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan-Pembangunan Ruang Tata Usaha",
+      "agency_id": "ag-0014",
+      "nilai": 696935000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Pembangunan Laboratorium SD DAK SDN 2 MANJUNG, NGAWEN",
+      "agency_id": "ag-0014",
+      "nilai": 348000000,
+      "tahun": 2023
+    }
+  ]
+}

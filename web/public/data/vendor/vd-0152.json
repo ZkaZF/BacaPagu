@@ -1,0 +1,34 @@
+{
+  "id": "vd-0152",
+  "nama": "CV. ARCAPADA",
+  "n_kontrak": 3,
+  "total_nilai": 1078708880,
+  "rasio_rata_rata": 0.9056,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1078708880
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Cigaru - Nyakra (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 457757135,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan D.I Cikuya Hilir",
+      "agency_id": "ag-0007",
+      "nilai": 382712790,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sepatnunggal - Sadahayu (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 238238955,
+      "tahun": 2023
+    }
+  ]
+}

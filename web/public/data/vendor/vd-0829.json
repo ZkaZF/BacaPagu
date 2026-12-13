@@ -1,0 +1,34 @@
+{
+  "id": "vd-0829",
+  "nama": "CV. NUSA INDAH",
+  "n_kontrak": 3,
+  "total_nilai": 1745122000,
+  "rasio_rata_rata": 0.928,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1745122000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jembatan Cinener (Ruas Kamulyan - Cikedondong)",
+      "agency_id": "ag-0007",
+      "nilai": 884398663,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kalijeruk - Sarwadadi (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 448992255,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 3 Wanareja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 411731082,
+      "tahun": 2023
+    }
+  ]
+}

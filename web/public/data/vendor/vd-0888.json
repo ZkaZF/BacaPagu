@@ -1,0 +1,45 @@
+{
+  "id": "vd-0888",
+  "nama": "CV. PITOYO",
+  "n_kontrak": 4,
+  "total_nilai": 3497552890,
+  "rasio_rata_rata": 0.8844,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 2900204240
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 597348650
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Tahap III Puskesmas Kesugihan I (DAU Spesifik)",
+      "agency_id": "ag-0007",
+      "nilai": 2434435408,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirto Mulyo Desa Jatiwangsan, Kecamatan Kemiri)",
+      "agency_id": "ag-0021",
+      "nilai": 597348650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SMPN 5 Cilacap (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 254767343,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 2 Sidareja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 211001489,
+      "tahun": 2023
+    }
+  ]
+}

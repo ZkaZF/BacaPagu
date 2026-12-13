@@ -1,0 +1,22 @@
+{
+  "id": "vd-1046",
+  "nama": "CV. SAPTO ARGO",
+  "n_kontrak": 1,
+  "total_nilai": 3917221749,
+  "rasio_rata_rata": 0.984,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 3917221749
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Lanjutan Perpustakaaan",
+      "agency_id": "ag-0021",
+      "nilai": 3917221749,
+      "tahun": 2023
+    }
+  ]
+}

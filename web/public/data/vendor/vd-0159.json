@@ -1,0 +1,22 @@
+{
+  "id": "vd-0159",
+  "nama": "CV ARI MULYA",
+  "n_kontrak": 1,
+  "total_nilai": 6916362011,
+  "rasio_rata_rata": 0.9696,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 6916362011
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kunduran -Doplang Kec.Kunduran/Jati Kab.Blora",
+      "agency_id": "ag-0004",
+      "nilai": 6916362011,
+      "tahun": 2023
+    }
+  ]
+}

@@ -102,6 +102,36 @@
       "vendor_id": "vd-1237",
       "nilai": 1844611598,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sb.Brubulan  Kec.Sale  ( DAK )",
+      "vendor_id": "vd-1076",
+      "nilai": 1428567770,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd.Mojokerto  Kec.Kragan  ( DAK )",
+      "vendor_id": "vd-0196",
+      "nilai": 1411609381,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd.Ngulakan Kec.Pamotan ( DAK )",
+      "vendor_id": "vd-1057",
+      "nilai": 1309182227,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Pulo Kec.Rembang Kab.Rembang (DAK",
+      "vendor_id": "vd-1671",
+      "nilai": 1181719687,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Ngotet Kec.Rembang Kab.Rembang (DAK)",
+      "vendor_id": "vd-0268",
+      "nilai": 998263559,
+      "tahun": 2023
     }
   ]
 }

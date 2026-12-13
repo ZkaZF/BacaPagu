@@ -102,6 +102,36 @@
       "vendor_id": "vd-1587",
       "nilai": 10585208470,
       "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Bahan Baku Material",
+      "vendor_id": "vd-0813",
+      "nilai": 8798376150,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Mulawarman",
+      "vendor_id": "vd-1383",
+      "nilai": 8623982715,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Unit Sekolah Baru ( USB ) SMPN 16 Semarang",
+      "vendor_id": "vd-1167",
+      "nilai": 8250000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rumah Sakit Tipe D Tahap IV (DAU)",
+      "vendor_id": "vd-0251",
+      "nilai": 6835680548,
+      "tahun": 2023
+    },
+    {
+      "nama": ",pembangunan UPTD puskesmas kagok (DAK)",
+      "vendor_id": "vd-0365",
+      "nilai": 6567867444,
+      "tahun": 2023
     }
   ]
 }

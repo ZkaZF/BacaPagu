@@ -1,0 +1,22 @@
+{
+  "id": "vd-1102",
+  "nama": "cv. sinar hadi",
+  "n_kontrak": 1,
+  "total_nilai": 5441587880,
+  "rasio_rata_rata": 0.9701,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 5441587880
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Bandongan",
+      "agency_id": "ag-0016",
+      "nilai": 5441587880,
+      "tahun": 2023
+    }
+  ]
+}

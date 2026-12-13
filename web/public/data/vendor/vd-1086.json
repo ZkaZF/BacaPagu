@@ -1,0 +1,45 @@
+{
+  "id": "vd-1086",
+  "nama": "CV. SETIA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 5395888367,
+  "rasio_rata_rata": 0.985,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 3925827286
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 1470061081
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan NO RUAS JALAN : 151 KALIWADER - KALITAPAS KEC.BENER, KAB. PURWOREJO (BANPROV)",
+      "agency_id": "ag-0021",
+      "nilai": 2754045983,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pembangunan Rehabilitasi Rumah Singgah Sosial Jalan Jendral Sudirman, Kelurahan Magersari, Kecamatan Magelang Selatan, Kota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 1470061081,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (KP-SPAMS Barokah)",
+      "agency_id": "ag-0021",
+      "nilai": 666531166,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN 1 Butuh Kecamatan Butuh",
+      "agency_id": "ag-0021",
+      "nilai": 505250137,
+      "tahun": 2023
+    }
+  ]
+}

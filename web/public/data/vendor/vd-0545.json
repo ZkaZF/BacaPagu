@@ -1,0 +1,22 @@
+{
+  "id": "vd-0545",
+  "nama": "CV. INDRAJADI",
+  "n_kontrak": 1,
+  "total_nilai": 1951037665,
+  "rasio_rata_rata": 0.976,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 1951037665
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Relokasi Pasar Kacangan Tahap VI",
+      "agency_id": "ag-0005",
+      "nilai": 1951037665,
+      "tahun": 2023
+    }
+  ]
+}

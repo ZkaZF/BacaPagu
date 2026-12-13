@@ -1,0 +1,22 @@
+{
+  "id": "vd-0719",
+  "nama": "CV. MANDIRI PUTRA PRIMA",
+  "n_kontrak": 1,
+  "total_nilai": 2621467536,
+  "rasio_rata_rata": 0.985,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 2621467536
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Drainase dan Trotoar Jalan Sunan Kudus (Sisi Sebelah Selatan)",
+      "agency_id": "ag-0015",
+      "nilai": 2621467536,
+      "tahun": 2023
+    }
+  ]
+}

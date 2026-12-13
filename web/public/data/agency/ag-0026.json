@@ -102,6 +102,36 @@
       "vendor_id": "vd-0258",
       "nilai": 3759112000,
       "tahun": 2023
+    },
+    {
+      "nama": "Penataan Koridor I Jalan Gajah Mada",
+      "vendor_id": "vd-1217",
+      "nilai": 3307305255,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan TPST Jalingkos (Kagok)",
+      "vendor_id": "vd-0329",
+      "nilai": 3246089057,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pemutakhiran Basis Data Objek Pajak PBB",
+      "vendor_id": "vd-1494",
+      "nilai": 3184678800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Exterior",
+      "vendor_id": "vd-0792",
+      "nilai": 2905891200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Kramat",
+      "vendor_id": "vd-1650",
+      "nilai": 2855999000,
+      "tahun": 2023
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "id": "vd-1530",
+  "nama": "PT. KUSUMA TJANDRA CONTRACTOR",
+  "n_kontrak": 2,
+  "total_nilai": 16871959631,
+  "rasio_rata_rata": 0.8573,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 16871959631
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Garasi dan Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 8502064334,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Lanjutan Pembangunan Gedung Kantor Satpol PP",
+      "agency_id": "ag-0034",
+      "nilai": 8369895297,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-0154",
+  "nama": "CV ARDHANA BANGUN JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 3098870453,
+  "rasio_rata_rata": 0.9924,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 6,
+      "nilai": 3098870453
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tawangrejo - Karangtalun",
+      "agency_id": "ag-0004",
+      "nilai": 895934110,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Soko - Karang",
+      "agency_id": "ag-0004",
+      "nilai": 639861598,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sumengko - Sumberagung",
+      "agency_id": "ag-0004",
+      "nilai": 446105622,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kadengan - Tanggel",
+      "agency_id": "ag-0004",
+      "nilai": 445781990,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Banjarejo - Mojowetan",
+      "agency_id": "ag-0004",
+      "nilai": 442791745,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pagar, Toilet (Jamban) dan Pemasangan Paving SDN 1 Tanggel Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 228395388,
+      "tahun": 2023
+    }
+  ]
+}

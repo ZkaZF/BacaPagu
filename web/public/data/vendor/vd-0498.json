@@ -1,0 +1,44 @@
+{
+  "id": "vd-0498",
+  "nama": "CV. GRAHA SENTOSA",
+  "n_kontrak": 3,
+  "total_nilai": 11922635034,
+  "rasio_rata_rata": 0.9169,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 4787325439
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 4568470983
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 2566838612
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Badong Ruas Jalan Kamolan - Klopoduwur Kec. Blora/Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 4787325439,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan KKO Harun Desa Klidang Wetan Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 4568470983,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Bangunan Parafet Beton Perkuatan Tanggul Sungai Jajar Kecamatan Karang Rayung dan Godong",
+      "agency_id": "ag-0009",
+      "nilai": 2566838612,
+      "tahun": 2023
+    }
+  ]
+}

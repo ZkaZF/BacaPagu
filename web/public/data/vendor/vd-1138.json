@@ -1,0 +1,39 @@
+{
+  "id": "vd-1138",
+  "nama": "CV. SUMBER MAS",
+  "n_kontrak": 3,
+  "total_nilai": 5384312079,
+  "rasio_rata_rata": 0.8536,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 4609767617
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 774544462
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Rutan Sat Tahti (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 4296002138,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Plumbon Kab. Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 774544462,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Saluran Pembuang Ciglagah (216), Peningkatan Saluran Pembuang Pelem Gading (212)",
+      "agency_id": "ag-0007",
+      "nilai": 313765479,
+      "tahun": 2023
+    }
+  ]
+}

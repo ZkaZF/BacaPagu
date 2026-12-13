@@ -1,0 +1,22 @@
+{
+  "id": "vd-0974",
+  "nama": "CV.RAHAYOESANTOSA",
+  "n_kontrak": 1,
+  "total_nilai": 364455476,
+  "rasio_rata_rata": 0.9112,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 364455476
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Puskesmas Mandiraja 2",
+      "agency_id": "ag-0001",
+      "nilai": 364455476,
+      "tahun": 2023
+    }
+  ]
+}

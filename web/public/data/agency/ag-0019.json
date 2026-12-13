@@ -102,6 +102,36 @@
       "vendor_id": "vd-0831",
       "nilai": 4750000000,
       "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Ruas Jalan DI Panjaitan",
+      "vendor_id": "vd-0312",
+      "nilai": 3199984000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemasangan Jaringan Pipa Jl. Brigjen Katamso Pemalang",
+      "vendor_id": "vd-0124",
+      "nilai": 2300082598,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jebed - Kendalsari",
+      "vendor_id": "vd-1458",
+      "nilai": 2239989504,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Tempat Pendaratan Ikan (TPI) Perairan Darat (DAK)",
+      "vendor_id": "vd-0610",
+      "nilai": 2109156488,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstuksi Jalan Kalirandu - Temuireng",
+      "vendor_id": "vd-1278",
+      "nilai": 1855165436,
+      "tahun": 2023
     }
   ]
 }

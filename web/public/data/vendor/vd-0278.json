@@ -1,0 +1,34 @@
+{
+  "id": "vd-0278",
+  "nama": "CV. BINA KARYA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 3550651105,
+  "rasio_rata_rata": 0.9314,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 3550651105
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM jaringan Perpipaan Desa Glapansari Kecamatan Parakan",
+      "agency_id": "ag-0027",
+      "nilai": 1876372754,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Morobongo Kecamatan Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 918466929,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Tegallurung Kecamatan Bulu",
+      "agency_id": "ag-0027",
+      "nilai": 755811422,
+      "tahun": 2023
+    }
+  ]
+}

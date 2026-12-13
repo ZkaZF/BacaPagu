@@ -1,0 +1,22 @@
+{
+  "id": "vd-1522",
+  "nama": "PT. KARYA BARATA SAKTI",
+  "n_kontrak": 1,
+  "total_nilai": 15904188354,
+  "rasio_rata_rata": 0.8985,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 15904188354
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kapasitas Ruas Jalan Ujunggede - Blimbing",
+      "agency_id": "ag-0019",
+      "nilai": 15904188354,
+      "tahun": 2023
+    }
+  ]
+}

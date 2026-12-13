@@ -1,0 +1,22 @@
+{
+  "id": "vd-0854",
+  "nama": "CV. Pangudi Mulya",
+  "n_kontrak": 1,
+  "total_nilai": 1372567825,
+  "rasio_rata_rata": 0.9557,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 1372567825
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHAB GEDUNG B KANTOR BUPATI SEMARANG",
+      "agency_id": "ag-0023",
+      "nilai": 1372567825,
+      "tahun": 2023
+    }
+  ]
+}

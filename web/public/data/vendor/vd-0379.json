@@ -1,0 +1,34 @@
+{
+  "id": "vd-0379",
+  "nama": "CV. DANA REJA",
+  "n_kontrak": 3,
+  "total_nilai": 5520481711,
+  "rasio_rata_rata": 0.783,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 5520481711
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Veteran - Sriwijaya",
+      "agency_id": "ag-0033",
+      "nilai": 2809202411,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Kolam Renang Agro Sodong",
+      "agency_id": "ag-0033",
+      "nilai": 1999913600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan dan Perbaikan Sarana dan Prasarana Lingkungan Permukiman Kumuh Kawasan Wonosari",
+      "agency_id": "ag-0033",
+      "nilai": 711365700,
+      "tahun": 2023
+    }
+  ]
+}

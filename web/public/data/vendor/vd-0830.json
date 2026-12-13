@@ -1,0 +1,34 @@
+{
+  "id": "vd-0830",
+  "nama": "cv.nusa indah makmur",
+  "n_kontrak": 3,
+  "total_nilai": 1162120783,
+  "rasio_rata_rata": 0.9813,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1162120783
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Desa Patalan Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 481922681,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jagong - Karanggeneng - Srigading",
+      "agency_id": "ag-0004",
+      "nilai": 443673489,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Longsoran Ruas Jalan Karanggeneng - Srigading",
+      "agency_id": "ag-0004",
+      "nilai": 236524613,
+      "tahun": 2023
+    }
+  ]
+}

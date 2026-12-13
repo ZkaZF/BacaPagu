@@ -1,0 +1,22 @@
+{
+  "id": "vd-1570",
+  "nama": "PT. SELO KENCONO PUTRA PERSADA",
+  "n_kontrak": 1,
+  "total_nilai": 14569503581,
+  "rasio_rata_rata": 0.9469,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 14569503581
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Preservasi Jalan Wonosobo - Kejajar - Dieng - Batur (10.04)",
+      "agency_id": "ag-0036",
+      "nilai": 14569503581,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vd-0288",
+  "nama": "CV. BINTANG SAMUDRA",
+  "n_kontrak": 5,
+  "total_nilai": 15181673864,
+  "rasio_rata_rata": 0.9109,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 14324886864
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 856787000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Ganepo Sragen (Galeh-Ngrampal) dan Bangunan Pelengkap (Lanjutan) (10.03)",
+      "agency_id": "ag-0036",
+      "nilai": 11101107984,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Dinding Turap Beton Ruas Gubug - Kapung - Kedungjati (10.13.1)",
+      "agency_id": "ag-0036",
+      "nilai": 2375534568,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa di Desa Sidowarno Kecamatan Wonosari ,dan Desa Kadilajo Kecamatan Karangnongko Kabupaten Klaten",
+      "agency_id": "ag-0036",
+      "nilai": 848244312,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Kalirejo",
+      "agency_id": "ag-0018",
+      "nilai": 540287000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Kutorojo",
+      "agency_id": "ag-0018",
+      "nilai": 316500000,
+      "tahun": 2023
+    }
+  ]
+}

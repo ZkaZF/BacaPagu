@@ -1,0 +1,28 @@
+{
+  "id": "vd-1363",
+  "nama": "KATA JAYA",
+  "n_kontrak": 2,
+  "total_nilai": 3575133957,
+  "rasio_rata_rata": 0.9894,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 3575133957
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan GARUNG LOR GETASSRABI KAB. KUDUS",
+      "agency_id": "ag-0015",
+      "nilai": 2958000315,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jalan SMA 1 Bae - Megawon",
+      "agency_id": "ag-0015",
+      "nilai": 617133642,
+      "tahun": 2023
+    }
+  ]
+}

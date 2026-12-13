@@ -1,0 +1,45 @@
+{
+  "id": "vd-1329",
+  "nama": "INTI DAYA PERSADA",
+  "n_kontrak": 4,
+  "total_nilai": 3752523447,
+  "rasio_rata_rata": 0.8684,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2642983238
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 1109540209
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Regional Keburejo (DAK) Paket 2",
+      "agency_id": "ag-0036",
+      "nilai": 1499945020,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa di Desa Sangge Kecamatan Klego, Desa Tanjung Kecamatan Klego, dan Desa Dragan Kecamatan Tamansari Kabupaten Boyolali",
+      "agency_id": "ag-0036",
+      "nilai": 1143038218,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kandangmas Kecamatan Dawe",
+      "agency_id": "ag-0015",
+      "nilai": 569441996,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Menawan Kecamatan Gebog",
+      "agency_id": "ag-0015",
+      "nilai": 540098213,
+      "tahun": 2023
+    }
+  ]
+}

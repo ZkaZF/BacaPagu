@@ -1,0 +1,34 @@
+{
+  "id": "vd-1167",
+  "nama": "CV. TATA KARYA MANDIRI",
+  "n_kontrak": 3,
+  "total_nilai": 13214851770,
+  "rasio_rata_rata": 0.7775,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 13214851770
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Unit Sekolah Baru ( USB ) SMPN 16 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 8250000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Tambak Dalam Raya",
+      "agency_id": "ag-0033",
+      "nilai": 3464851770,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN SALURAN TLOGOSARI WETAN",
+      "agency_id": "ag-0033",
+      "nilai": 1500000000,
+      "tahun": 2023
+    }
+  ]
+}

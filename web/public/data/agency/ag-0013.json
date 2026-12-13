@@ -102,6 +102,36 @@
       "vendor_id": "vd-1038",
       "nilai": 4984916714,
       "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan",
+      "vendor_id": "vd-1596",
+      "nilai": 4975000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan gedung Labkesda",
+      "vendor_id": "vd-1002",
+      "nilai": 4190006175,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Kalices - Sojomerto (DAK)",
+      "vendor_id": "vd-0334",
+      "nilai": 4076606687,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Ngasinan - Ringinarum (DAK)",
+      "vendor_id": "vd-1652",
+      "nilai": 3747546598,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Kecamatan Kaliwungu Selatan",
+      "vendor_id": "vd-0364",
+      "nilai": 3642987917,
+      "tahun": 2023
     }
   ]
 }

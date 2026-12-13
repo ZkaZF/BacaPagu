@@ -1,0 +1,28 @@
+{
+  "id": "vd-0952",
+  "nama": "CV.PUTRA PERDANA",
+  "n_kontrak": 2,
+  "total_nilai": 1685506914,
+  "rasio_rata_rata": 0.8994,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 1685506914
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Instalasi Bedah Sentral (IBS) dan Penghubung Selasar Rawat Inap - ICU",
+      "agency_id": "ag-0003",
+      "nilai": 1341944323,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sender Pengaman Jalan DPU Tersono - Sumurbanger (Kalimas Dk. Damyak Ds. Boja) Kecamatan Tersono",
+      "agency_id": "ag-0003",
+      "nilai": 343562591,
+      "tahun": 2023
+    }
+  ]
+}

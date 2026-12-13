@@ -102,6 +102,36 @@
       "vendor_id": "vd-1550",
       "nilai": 1162171480,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Pustu Pucungbedug Kecamatan Purwanegara",
+      "vendor_id": "vd-0273",
+      "nilai": 666666667,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Klampok 1",
+      "vendor_id": "vd-1644",
+      "nilai": 480340345,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Kalibening",
+      "vendor_id": "vd-0273",
+      "nilai": 461924558,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengaspalan Jalan Lingkungan Perumahan KORPRI",
+      "vendor_id": "vd-0732",
+      "nilai": 371066790,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Mandiraja 2",
+      "vendor_id": "vd-0974",
+      "nilai": 364455476,
+      "tahun": 2023
     }
   ]
 }

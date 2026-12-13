@@ -1,0 +1,40 @@
+{
+  "id": "vd-1215",
+  "nama": "CV. Tunggal Tri Perkasa",
+  "n_kontrak": 4,
+  "total_nilai": 8996091000,
+  "rasio_rata_rata": 0.7011,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 8996091000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Bleki 1 dan 2",
+      "agency_id": "ag-0025",
+      "nilai": 5940691000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Celep - Juron",
+      "agency_id": "ag-0025",
+      "nilai": 1374195000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kriwen - Pojok",
+      "agency_id": "ag-0025",
+      "nilai": 1324457000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Parangjoro - Bulakrejo",
+      "agency_id": "ag-0025",
+      "nilai": 356748000,
+      "tahun": 2023
+    }
+  ]
+}

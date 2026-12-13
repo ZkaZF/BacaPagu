@@ -1,0 +1,34 @@
+{
+  "id": "vd-1131",
+  "nama": "cv sumber arta berkah",
+  "n_kontrak": 3,
+  "total_nilai": 3909171272,
+  "rasio_rata_rata": 0.9299,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 3909171272
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Selasar Tahap II (RSUD Dr. R. Soedjati S)",
+      "agency_id": "ag-0009",
+      "nilai": 2164059756,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 4 PANDANHARUM KEC. GABUS (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 923469768,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 4 BENDOHARJO KEC. GABUS (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 821641748,
+      "tahun": 2023
+    }
+  ]
+}

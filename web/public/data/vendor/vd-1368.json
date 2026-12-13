@@ -1,0 +1,40 @@
+{
+  "id": "vd-1368",
+  "nama": "KONSTRUKSI JAYA UTAMA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 3482859857,
+  "rasio_rata_rata": 0.9809,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 3482859857
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konstruksi Rehab Gedung Kesenian",
+      "agency_id": "ag-0021",
+      "nilai": 1723726528,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 31 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 958517178,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi  SDN Bulus Kecamatan Gebang",
+      "agency_id": "ag-0021",
+      "nilai": 420953463,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Pucungan Kecamatan Bagelen",
+      "agency_id": "ag-0021",
+      "nilai": 379662688,
+      "tahun": 2023
+    }
+  ]
+}

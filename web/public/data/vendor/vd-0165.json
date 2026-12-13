@@ -1,0 +1,34 @@
+{
+  "id": "vd-0165",
+  "nama": "CV.ARMITA",
+  "n_kontrak": 3,
+  "total_nilai": 1692670000,
+  "rasio_rata_rata": 0.9677,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1692670000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Kantor-Rehabilitasi Sedang/Berat Ruang Kelas Sekolah Paket 1",
+      "agency_id": "ag-0014",
+      "nilai": 1010302000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 20",
+      "agency_id": "ag-0014",
+      "nilai": 430368000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kutu",
+      "agency_id": "ag-0014",
+      "nilai": 252000000,
+      "tahun": 2023
+    }
+  ]
+}
