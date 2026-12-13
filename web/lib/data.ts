@@ -5,6 +5,7 @@ import type {
   AgencySummary,
   GraphData,
   MetaData,
+  VendorDetail,
   VendorGraphNode,
 } from "@/lib/types";
 
@@ -42,6 +43,11 @@ export function getVendorNodes(): VendorGraphNode[] {
   return graph.nodes.filter(
     (node): node is VendorGraphNode => node.type === "vendor"
   );
+}
+
+export function getVendorDetail(id: string): VendorDetail {
+  const safeId = id.replace(/[^a-zA-Z0-9_-]/g, "");
+  return readJsonFile<VendorDetail>(path.join("vendor", `${safeId}.json`));
 }
 
 export function getVendorById(id: string) {

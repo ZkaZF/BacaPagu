@@ -4,6 +4,7 @@ import {
   formatRupiahPenuh,
   formatRupiahRingkas,
   getVendorById,
+  getVendorDetail,
   getVendorNodes,
 } from "@/lib/data";
 
@@ -24,6 +25,8 @@ export default async function VendorDetailPage({
   }
 
   const { vendor, relasi } = data;
+  const detail = getVendorDetail(vendor.id);
+  const namaInstansi = new Map(relasi.map((r) => [r.agencyId, r.agencyNama]));
   const totalKontrak = relasi.reduce((acc, item) => acc + item.count, 0);
 
   return (
@@ -53,10 +56,10 @@ export default async function VendorDetailPage({
           diberi skor maupun label negatif.
         </p>
 
-        <div className="grid grid-cols-1 gap-4 rounded-[20px] border border-graphite-fill bg-deep-abyss p-6 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 rounded-[20px] border border-graphite-fill bg-deep-abyss p-6 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <p className="text-[11px] uppercase tracking-[0.06em] text-fog-border">
-              TOTAL NILAI KONTRAK (CONTOH)
+              TOTAL NILAI KONTRAK
             </p>
             <p className="mt-1 text-[28px] font-medium text-pure-white">
               {formatRupiahRingkas(vendor.value)}
@@ -76,6 +79,17 @@ export default async function VendorDetailPage({
             </p>
             <p className="mt-1 text-[28px] font-medium text-pure-white">
               {relasi.length} instansi
+            </p>
+          </div>
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.06em] text-fog-border">
+              RATA-RATA KONTRAK / HPS
+            </p>
+            <p className="mt-1 text-[28px] font-medium text-pure-white">
+              {(detail.rasio_rata_rata * 100).toLocaleString("id-ID", {
+                maximumFractionDigits: 1,
+              })}
+              %
             </p>
           </div>
         </div>
@@ -115,6 +129,24 @@ export default async function VendorDetailPage({
             </Link>
           ))}
         </div>
+      </section>
+
+      <section className="rounded-[20px] border border-graphite-fill bg-deep-abyss p-6">
+        <h2 className="text-[20px] font-medium text-pure-white">Paket Terbesar</h2>
+        <ul className="mt-5 space-y-3">
+          {detail.paket_terbesar.map((paket, i) => (
+            <li
+              key={i}
+              className="rounded-[10px] border border-graphite-fill bg-charcoal p-4"
+            >
+              <p className="font-medium text-pure-white">{paket.nama}</p>
+              <p className="mt-2 text-[13px] text-fog-border">
+                {namaInstansi.get(paket.agency_id) ?? paket.agency_id} · Tahun{" "}
+                {paket.tahun} · {formatRupiahPenuh(paket.nilai)}
+              </p>
+            </li>
+          ))}
+        </ul>
       </section>
     </main>
   );
