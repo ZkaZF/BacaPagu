@@ -45,6 +45,7 @@ Sama dengan 2023 (kolom yang sama, tetap tanpa jumlah peserta dan wilayah). `buy
 6. `buyer_name` kosong pada 2.169 tender 2023 (2,9%) dan 46 tender 2024; baris ini tidak bisa dikaitkan ke instansi.
 7. **Sebagian `minValue` janggal.** Dari tender Jawa Tengah 2023 yang tertaut ke tepat 1 rencana, 18 punya `minValue` di atas pagu RUP (selisih > 0,1%), padahal HPS tidak boleh melebihi pagu; semuanya dikeluarkan (lihat 5a). Hitungan awal 29 ikut memasukkan 11 tender yang tautan RUP-nya lebih dari satu (pagunya tidak lengkap), jadi tidak dianggap janggal. Terverifikasi di LPSE baru 1 paket (Labkesda Batang, kode 4222209: HPS LPSE Rp4,1 miliar, di data Rp8,2 miliar, tender ulang). Penyebabnya belum diketahui.
 8. **Label LPSE janggal pada 6 tender.** `tender_procuringEntity_name` tidak sesuai `buyer_name` pada 6 dari 3.173 tender. Pada 5 tender (Batang, Kudus, Sragen, 2 Pekalongan) tiga digit akhir kode tender cocok dengan tender lain milik pemda yang sama, jadi kemungkinan hanya label LPSE yang salah (terbukti di LPSE untuk kode 4222209). Kode 4945029 (Pemalang, tercatat LPSE Universitas Diponegoro) masih perlu dicek manual.
+9. **Nilai kontrak dan pemenang berasal dari tahap Pemenang di Opentender, bukan selalu Pemenang Berkontrak di LPSE.** Pada audit 20 paket, 13 dari 20 nilai kontrak berbeda dari LPSE dan 1 pemenang berbeda (no. 11). Rincian dan dampak ada di bagian 6.
 
 ## 3b. Catatan kualitas dari halaman publikasi
 - Ada salah ketik tanggal (sampai tahun 3020); data benar hanya 2008 sampai tahun berjalan, jadi tanggal di luar itu harus difilter.
@@ -162,30 +163,48 @@ Aturan:
 - Total nilai data bersih = `meta.json`: Rp4.685.945.684.584 dari 3.154 tender. Ditambah yang dibuang (lihat 5a) = total Lampiran A Rp4.706.384.715.176 (selisih beberapa rupiah karena pembulatan).
 
 ### Audit 20 paket acak pertama (`random_state=42`)
-Cocokkan nama pemda, pemenang, dan nilai kontrak dengan tab "Pemenang Berkontrak" di LPSE.
+Cocokkan nama pemda, pemenang, dan nilai kontrak dengan tab "Pemenang Berkontrak" di LPSE (spse.inaproc.id). HPS dan nama paket dicocokkan dengan tab "Pengumuman". Dicek 13 Des 2026.
 
 | No | Kode | Pemda | Paket | Pemenang | Kontrak (Rp) | HPS (Rp) | Hasil |
 |---|---|---|---|---|---|---|---|
-| 1 | 7739060 | Pemda Kabupaten Banyumas | Pembangunan Tangki Septik Skala Individual Kec. Patikraja | CV. Pratama Wijaya | 626.828.192 | 630.000.000 | belum dicek |
-| 2 | 7778060 | Pemda Kabupaten Banyumas | Pembangunan dan Rehabilitasi Gedung SD N 2 Karangjati, Kec. Kemranjen | CV. MITRA NIAGA | 1.105.183.004 | 1.112.911.050 | belum dicek |
-| 3 | 7457257 | Pemda Kabupaten Blora | Peningkatan Jalan Sarimulyo - Pengkolrejo Kec. Ngawen/Japah | tigaserangkai | 444.850.627 | 453.900.204 | belum dicek |
-| 4 | 14187286 | Pemda Kabupaten Cilacap | Rehabilitasi Ruang Kelas SDN Tambakreja 09, 10 Kec. Cilacap Selatan | CV. FINA FIYA FANDI | 222.656.951 | 236.236.000 | belum dicek |
-| 5 | 14609286 | Pemda Kabupaten Cilacap | Rehabilitasi dan Pembangunan Jaringan Irigasi Tingkat Usaha Tani Desa Sidanegara Kecamatan Kedungreja | CV. SARI WIBISONO & CO | 259.978.106 | 327.302.004 | belum dicek |
-| 6 | 10226211 | Pemda Kabupaten Grobogan | REVITALISASI SMPN 4 SATU ATAP KARANGRAYUNG (DAK FISIK) | CV. INTI BUMI | 1.343.339.944 | 1.580.925.901 | belum dicek |
-| 7 | 2732141 | Pemda Kabupaten Karanganyar | Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Pendem - Ngargoyoso | LEGRA SEJAHTERA. CV | 5.048.365.080 | 6.599.958.537 | belum dicek |
-| 8 | 2741141 | Pemda Kabupaten Karanganyar | Peningkatan SPAM Jaringan Perpipaan Desa Jatikuwung Kecamatan Gondangrejo | CV. LIA | 443.253.710 | 452.306.553 | belum dicek |
-| 9 | 5188051 | Pemda Kabupaten Klaten | Belanja Bahan-Bahan Bangunan dan Konstruksi | PRAMULYATAMA | 522.150.000 | 633.260.000 | belum dicek |
-| 10 | 5304051 | Pemda Kabupaten Klaten | Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Paket Budidaya Pokdakan Lele) | CV. Pradhana Surya Tehnik | 339.300.000 | 397.894.625 | belum dicek |
-| 11 | 7865094 | Pemda Kabupaten Kudus | Rehabiliatasi/Pemeliharaan Ruang Arsip, Rehabilitasi/Pemeliharaan Kantor Dinas PUPR, Rehabiltasi/pemeliharaan Atap Gedung Bidang SDA | CV. NAYAKA | 255.300.000 | 276.588.000 | belum dicek |
-| 12 | 8481202 | Pemda Kabupaten Pekalongan | LOLONG - MENDOLO | CV. AZZURA MAHESWARI | 997.333.328 | 999.398.000 | belum dicek |
-| 13 | 8484202 | Pemda Kabupaten Pekalongan | Penataan Koramil Buaran | JANUR KUNING | 236.000.000 | 239.759.000 | belum dicek |
-| 14 | 6408032 | Pemda Kabupaten Semarang | Pembangunan Gedung Lantai 4 beserta Jembatan PenghubungdanRamp | CV. PUTRA TUNGGAL BUDI MULYA | 12.746.878.380 | 13.855.369.665 | belum dicek |
-| 15 | 8568220 | Pemda Kabupaten Wonosobo | Penyusunan RDTR Kawasan Perkotaan Sapuran | CV. WISANGGENI KONSULTAN | 170.085.300 | 189.893.805 | belum dicek |
-| 16 | 4763091 | Pemda Kota Pekalongan | Penyelesaian Pekerjaan Lt 1 dan 2 Gedung Kecamatan | CV. BANGUN CAKA | 321.290.046 | 386.072.000 | belum dicek |
-| 17 | 9615104 | Pemda Kota Surakarta | Belanja Jasa Konsultan Penyusunan Dokumen Teknokratis RPJPD Kota Surakarta Tahun 2025-2045 | PT.Indonesian Consultant for Development and Empowerment | 148.740.000 | 149.963.220 | belum dicek |
-| 18 | 9696104 | Pemda Kota Surakarta | Belanja Jasa Konsultan Penyusunan SKJ | PT. Multi Area Desentralisasi Pembangunan (MADEP) | 199.245.000 | 199.960.950 | belum dicek |
-| 19 | 9813104 | Pemda Kota Surakarta | Penyusunan Dokumen Strategi  dan Pengembangan Inter  Koneksi  Kawasan Pusat dan Sub  Pusat Kegiatan | PT. Vasa Sarwahita | 199.716.750 | 199.913.220 | belum dicek |
-| 20 | 4779048 | Pemda Kota Tegal | Rehabilitasi Ruang Kelas SDN Tegalsari 8 | CV. JAGAD RAYA | 1.493.423.675 | 1.799.270.144 | belum dicek |
+| 1 | 7739060 | Pemda Kabupaten Banyumas | Pembangunan Tangki Septik Skala Individual Kec. Patikraja | CV. Pratama Wijaya | 626.828.192 | 630.000.000 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 625.925.000; data 626.828.192 (+903.192), 13 Des 2026 |
+| 2 | 7778060 | Pemda Kabupaten Banyumas | Pembangunan dan Rehabilitasi Gedung SD N 2 Karangjati, Kec. Kemranjen | CV. MITRA NIAGA | 1.105.183.004 | 1.112.911.050 | Cocok semua (kontrak 1.105.183.004), 13 Des 2026 |
+| 3 | 7457257 | Pemda Kabupaten Blora | Peningkatan Jalan Sarimulyo - Pengkolrejo Kec. Ngawen/Japah | tigaserangkai | 444.850.627 | 453.900.204 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 444.295.000; data 444.850.627 (+555.627), 13 Des 2026 |
+| 4 | 14187286 | Pemda Kabupaten Cilacap | Rehabilitasi Ruang Kelas SDN Tambakreja 09, 10 Kec. Cilacap Selatan | CV. FINA FIYA FANDI | 222.656.951 | 236.236.000 | Cocok semua (kontrak LPSE 222.656.950,51 = 222.656.951 setelah pembulatan), 13 Des 2026 |
+| 5 | 14609286 | Pemda Kabupaten Cilacap | Rehabilitasi dan Pembangunan Jaringan Irigasi Tingkat Usaha Tani Desa Sidanegara Kecamatan Kedungreja | CV. SARI WIBISONO & CO | 259.978.106 | 327.302.004 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 259.978.100; data 259.978.106 (+6), 13 Des 2026 |
+| 6 | 10226211 | Pemda Kabupaten Grobogan | REVITALISASI SMPN 4 SATU ATAP KARANGRAYUNG (DAK FISIK) | CV. INTI BUMI | 1.343.339.944 | 1.580.925.901 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 1.343.339.000; data 1.343.339.944 (+944), 13 Des 2026 |
+| 7 | 2732141 | Pemda Kabupaten Karanganyar | Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Pendem - Ngargoyoso | LEGRA SEJAHTERA. CV | 5.048.365.080 | 6.599.958.537 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 5.048.365.000; data 5.048.365.080 (+80), 13 Des 2026 |
+| 8 | 2741141 | Pemda Kabupaten Karanganyar | Peningkatan SPAM Jaringan Perpipaan Desa Jatikuwung Kecamatan Gondangrejo | CV. LIA | 443.253.710 | 452.306.553 | Cocok semua (kontrak LPSE 443.253.710,14 = 443.253.710 setelah pembulatan), 13 Des 2026 |
+| 9 | 5188051 | Pemda Kabupaten Klaten | Belanja Bahan-Bahan Bangunan dan Konstruksi | PRAMULYATAMA | 522.150.000 | 633.260.000 | Cocok semua (kontrak 522.150.000), 13 Des 2026 |
+| 10 | 5304051 | Pemda Kabupaten Klaten | Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Paket Budidaya Pokdakan Lele) | CV. Pradhana Surya Tehnik | 339.300.000 | 397.894.625 | Cocok semua (kontrak 339.300.000), 13 Des 2026 |
+| 11 | 7865094 | Pemda Kabupaten Kudus | Rehabiliatasi/Pemeliharaan Ruang Arsip, Rehabilitasi/Pemeliharaan Kantor Dinas PUPR, Rehabiltasi/pemeliharaan Atap Gedung Bidang SDA | CV. NAYAKA | 255.300.000 | 276.588.000 | Pemda dan HPS cocok. **PEMENANG dan KONTRAK TIDAK COCOK**: LPSE (Pemenang Berkontrak) CV. UTAMA KARYA Rp272.788.785,87; data CV. NAYAKA Rp255.300.000. Lihat temuan 3 di bawah, 13 Des 2026 |
+| 12 | 8481202 | Pemda Kabupaten Pekalongan | LOLONG - MENDOLO | CV. AZZURA MAHESWARI | 997.333.328 | 999.398.000 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 994.923.000; data 997.333.328 (+2.410.328). Tender ulang, 13 Des 2026 |
+| 13 | 8484202 | Pemda Kabupaten Pekalongan | Penataan Koramil Buaran | JANUR KUNING | 236.000.000 | 239.759.000 | Cocok semua (kontrak 236.000.000). Tender ulang, 13 Des 2026 |
+| 14 | 6408032 | Pemda Kabupaten Semarang | Pembangunan Gedung Lantai 4 beserta Jembatan PenghubungdanRamp | CV. PUTRA TUNGGAL BUDI MULYA | 12.746.878.380 | 13.855.369.665 | Cocok semua (kontrak LPSE 12.746.878.379,81 = 12.746.878.380 setelah pembulatan). Sumber dana BLUD, 13 Des 2026 |
+| 15 | 8568220 | Pemda Kabupaten Wonosobo | Penyusunan RDTR Kawasan Perkotaan Sapuran | CV. WISANGGENI KONSULTAN | 170.085.300 | 189.893.805 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 168.357.030; data 170.085.300 (+1.728.270), 13 Des 2026 |
+| 16 | 4763091 | Pemda Kota Pekalongan | Penyelesaian Pekerjaan Lt 1 dan 2 Gedung Kecamatan | CV. BANGUN CAKA | 321.290.046 | 386.072.000 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 321.290.000; data 321.290.046 (+46), 13 Des 2026 |
+| 17 | 9615104 | Pemda Kota Surakarta | Belanja Jasa Konsultan Penyusunan Dokumen Teknokratis RPJPD Kota Surakarta Tahun 2025-2045 | PT.Indonesian Consultant for Development and Empowerment | 148.740.000 | 149.963.220 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 146.686.500; data 148.740.000 (+2.053.500), 13 Des 2026 |
+| 18 | 9696104 | Pemda Kota Surakarta | Belanja Jasa Konsultan Penyusunan SKJ | PT. Multi Area Desentralisasi Pembangunan (MADEP) | 199.245.000 | 199.960.950 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 197.580.000; data 199.245.000 (+1.665.000), 13 Des 2026 |
+| 19 | 9813104 | Pemda Kota Surakarta | Penyusunan Dokumen Strategi  dan Pengembangan Inter  Koneksi  Kawasan Pusat dan Sub  Pusat Kegiatan | PT. Vasa Sarwahita | 199.716.750 | 199.913.220 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 198.190.500; data 199.716.750 (+1.526.250), 13 Des 2026 |
+| 20 | 4779048 | Pemda Kota Tegal | Rehabilitasi Ruang Kelas SDN Tegalsari 8 | CV. JAGAD RAYA | 1.493.423.675 | 1.799.270.144 | Pemda, pemenang, HPS cocok. Kontrak **TIDAK COCOK**: LPSE 1.493.394.000; data 1.493.423.675 (+29.675), 13 Des 2026 |
+
+### Hasil audit 20 paket pertama (13 Des 2026)
+| Yang dicek | Cocok |
+|---|---|
+| Pemda | 20 dari 20 |
+| Nama paket | 20 dari 20 |
+| HPS | 20 dari 20 |
+| Pemenang | 19 dari 20 (no. 11 berbeda) |
+| Nilai kontrak | 7 dari 20 (13 tidak cocok, termasuk no. 11) |
+
+Target PRD §3.3 (20 dari 20) **tidak tercapai** untuk nilai kontrak dan pemenang. Temuannya:
+
+1. **Data olahan sama dengan data mentah.** Untuk 13 paket yang kontraknya berbeda, nilai di `awards.csv` dan pemenang di `awards_suppliers.csv` sama persis dengan data olahan kita (mis. kode 7739060: 626.828.192,47 di berkas mentah). Angka LPSE tidak ditemukan di kolom mana pun pada berkas mentah (`awards`, `awards_items`, `tender_items`). Jadi selisih berasal dari sumber (Opentender dibanding LPSE), bukan dari `ingest.py`.
+2. **Dua pola selisih nilai kontrak.** (a) Selisih Rp6 sampai Rp944 pada no. 5, 6, 7, 16: berkas mentah berpecahan, LPSE menampilkan angka bulat; kemungkinan pembulatan. (b) Selisih 0,002% sampai 1,4% pada no. 1, 3, 12, 15, 17, 18, 19, 20: nilai data lebih besar dari harga kontrak LPSE. Dugaan: Opentender mencatat nilai tahap Pemenang (harga penawaran/terkoreksi), sedangkan LPSE menampilkan harga kontrak final. **Dugaan ini belum dibuktikan** untuk pola (b); bukti baru ada pada no. 11.
+3. **No. 11 (Kab. Kudus, 7865094): pemenang berbeda.** Di LPSE, tab Hasil Evaluasi menandai CV. NAYAKA (Rp255.300.000) sebagai Pemenang (peringkat 1) dan CV. UTAMA KARYA (Rp272.788.785,87) sebagai Pemenang Berkontrak. Tab Pemenang di LPSE memuat CV. NAYAKA. Data mentah Opentender juga mencatat CV. NAYAKA. Jadi Opentender memuat tahap Pemenang, bukan Pemenang Berkontrak. Alasan penggantian tidak tertera di halaman LPSE yang dilihat. Ini keterbatasan sumber, bukan salah tautan di pipeline.
+4. **Dampak ke I2 (rasio kontrak/HPS >= 0,99).** Bila memakai harga LPSE, hanya no. 17 (0,9918 menjadi 0,9781) dan no. 18 (0,9964 menjadi 0,9881) yang berpindah kategori. Paket lain tidak berubah. Pada no. 11 rasio tetap di bawah 0,99 (data 0,9230; LPSE 0,9863).
+5. **Perlu keputusan PM:** (a) tetap memakai nilai Opentender dan menuliskan di Metodologi bahwa nilai kontrak bersumber dari Opentender dan bisa berbeda dari harga kontrak final di LPSE; (b) menangani no. 11 (dikeluarkan lewat aturan di bagian 5a atau dibiarkan dengan catatan). Tidak ada nilai yang diubah manual.
+6. **Tindak lanjut:** buka tab Pemenang untuk no. 19 (kode 9813104) dan cek apakah ada angka 199.716.750 untuk membuktikan dugaan pola (b).
 
 - Audit 20 paket acak kedua (setelah kalibrasi): belum diisi
 
