@@ -70,18 +70,21 @@ Dijalankan dengan `python export.py` (`ingest.py`).
 
 Aturan:
 - Hanya tender `complete` 2023 milik 36 pemda Jawa Tengah. Rupiah dibulatkan ke integer.
-- Tender dikeluarkan seluruhnya (dari indikator, total, dan graf) bila HPS/nilai kontrak kosong atau nol, pemenang kosong, atau HPS di atas pagu RUP (> 0,1%). Pagu hanya dipakai bila tender tertaut ke tepat 1 rencana.
+- Tender dikeluarkan seluruhnya (dari indikator, total, dan graf) bila tanggal mulai tender janggal (sebelum 2008, mis. `1970-01-01`), HPS/nilai kontrak kosong atau nol, pemenang kosong, atau HPS di atas pagu RUP (> 0,1%). Pagu hanya dipakai bila tender tertaut ke tepat 1 rencana. Tanggal mulai yang kosong tidak dianggap janggal.
+- Tahun tender ditetapkan **2023 menurut tanggal award** (semua award dari 3.173 tender bertahun 2023). Sebanyak 13 tender mulai Nov–Des 2022 tetap masuk karena award-nya 2023.
 - Lebih dari 1 pemenang: nilai dibagi rata.
 - Nama vendor digabung otomatis hanya bila bedanya huruf besar/kecil, spasi, tanda baca, atau letak bentuk usaha. `rapidfuzz` (>= 92) hanya dipakai untuk mendaftar nama mirip, **tidak digabung**.
+- ID vendor (`vd-NNNN`) dibuat dari urutan abjad kunci vendor, jadi bergeser bila data berubah (satu tender dibuang menggeser 191 dari 364 ID di graf). JSON dibekukan setelah audit; jangan menyimpan tautan `/vendor/...` sebelum JSON final.
 - Keterbatasan: penggabungan memakai nama. Ada 61 nama dengan lebih dari 1 `id` pemasok, jadi nama umum bisa saja milik badan usaha berbeda.
 
-### 5a. Tender dibuang: 18 (nilai kontrak Rp19.908.068.298)
+### 5a. Tender dibuang: 19 (nilai kontrak sekitar Rp20.439.030.607)
 | Kode | Pemda | Alasan |
 |---|---|---|
 | 10242211 | Kabupaten Grobogan | HPS di atas pagu RUP |
 | 14601286 | Kabupaten Cilacap | HPS di atas pagu RUP |
 | 14604286 | Kabupaten Cilacap | HPS di atas pagu RUP |
 | 4222209 | Kabupaten Batang | HPS di atas pagu RUP |
+| 4300140 | Kabupaten Purbalingga | tanggal mulai tender janggal (1970-01-01) |
 | 5415051 | Kabupaten Klaten | HPS di atas pagu RUP |
 | 5641146 | Kabupaten Purworejo | HPS di atas pagu RUP |
 | 5642146 | Kabupaten Purworejo | HPS di atas pagu RUP |
@@ -156,7 +159,7 @@ Aturan:
 | CV TANJUNG JAYA | CV TUNJUNG JAYA |
 
 ## 6. Rekonsiliasi dan audit 20 paket (T-09, T-19)
-- Total nilai data bersih = `meta.json`: Rp4.686.476.646.893 dari 3.155 tender. Ditambah yang dibuang (lihat 5a) = total Lampiran A Rp4.706.384.715.176 (selisih beberapa rupiah karena pembulatan).
+- Total nilai data bersih = `meta.json`: Rp4.685.945.684.584 dari 3.154 tender. Ditambah yang dibuang (lihat 5a) = total Lampiran A Rp4.706.384.715.176 (selisih beberapa rupiah karena pembulatan).
 
 ### Audit 20 paket acak pertama (`random_state=42`)
 Cocokkan nama pemda, pemenang, dan nilai kontrak dengan tab "Pemenang Berkontrak" di LPSE.
@@ -188,7 +191,7 @@ Cocokkan nama pemda, pemenang, dan nilai kontrak dengan tab "Pemenang Berkontrak
 
 ## 7. Kalibrasi `lo`/`hi` (T-13)
 - Sebaran awal (ambang PRD §9): Rendah 30, Sedang 4, Tinggi 1, tanpa skor 1 (Kabupaten Kebumen, sampel kurang).
-- Perubahan di `config/indikator.yaml`: belum ada. Sebaran sudah sesuai target PRD (mayoritas Rendah); **perlu disepakati dengan PM**.
+- Perubahan `lo`/`hi` di `config/indikator.yaml`: belum ada. Perubahan lain (13 Des 2026): `peserta_tunggal` diberi `aktif: false` dan ambang `rasio_dekat: 0.99` pindah dari kode ke config. Sebaran sudah sesuai target PRD (mayoritas Rendah); **perlu disepakati dengan PM**.
 - "Hubungan dominan" pada graf: porsi vendor >= `konsentrasi.lo` (0,25) pada pemda dengan >= `n_min` paket. Ini usulan tim, PRD tidak menetapkan angkanya.
 
 ## Lampiran A. 36 pemda Jawa Tengah di data 2023
