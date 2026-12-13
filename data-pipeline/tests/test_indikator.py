@@ -38,3 +38,21 @@ def test_data_tidak_tersedia():
     indikator = hitung_indikator(*contoh(20, dekat=0, besar=1), CONFIG)
     assert indikator["peserta_tunggal"]["status"] == "data_tidak_tersedia"
     assert indikator["bawah_ambang"]["nilai"] is None
+
+
+def test_i3_nonaktif_di_config():
+    assert CONFIG["peserta_tunggal"]["aktif"] is False
+
+
+def test_rasio_dekat_hps_dibaca_dari_config():
+    tender = pd.DataFrame({"nilai": [99, 98] * 5, "hps": [100] * 10})
+    kontrak = pd.DataFrame(
+        {
+            "ocid": [f"t-{i}" for i in range(10)],
+            "vendor_kunci": list("ABCDEFGHIJ"),
+            "nilai": [1] * 10,
+        }
+    )
+    assert hitung_indikator(tender, kontrak, CONFIG)["rasio_hps"]["nilai"] == 0.5
+    longgar = {**CONFIG, "rasio_hps": {**CONFIG["rasio_hps"], "rasio_dekat": 0.98}}
+    assert hitung_indikator(tender, kontrak, longgar)["rasio_hps"]["nilai"] == 1.0

@@ -9,8 +9,6 @@ import yaml
 from validate_output import level
 
 FILE_CONFIG = Path(__file__).parent / "config" / "indikator.yaml"
-# Porsi nilai kontrak/HPS yang dianggap "mendekati HPS" (definisi I2 di PRD §9)
-RASIO_DEKAT_HPS = 0.99
 
 
 def baca_config(path: Path = FILE_CONFIG) -> dict:
@@ -44,7 +42,7 @@ def rasio_hps(tender: pd.DataFrame, aturan: dict) -> dict:
     n = len(tender)
     if n == 0:
         return nilai_indikator(0.0, 0, aturan)
-    dekat = (tender["nilai"] / tender["hps"]) >= RASIO_DEKAT_HPS
+    dekat = (tender["nilai"] / tender["hps"]) >= aturan["rasio_dekat"]
     return nilai_indikator(float(dekat.mean()), n, aturan)
 
 

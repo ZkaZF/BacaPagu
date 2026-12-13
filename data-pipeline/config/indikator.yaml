@@ -1,6 +1,7 @@
-# Sumber: docs/PRD.md §9. lo/hi adalah heuristik tim, dikalibrasi di G1.
+# Sumber: docs/PRD.md §9. lo/hi adalah heuristik tim; sebaran tingkat dicatat di docs/DATA_NOTES.md §7.
 konsentrasi:     { n_min: 8,  lo: 0.25, hi: 0.60, bobot: 0.35, aktif: true }
-rasio_hps:       { n_min: 10, lo: 0.20, hi: 0.60, bobot: 0.25, aktif: true }
-peserta_tunggal: { n_min: 10, lo: 0.10, hi: 0.40, bobot: 0.25, aktif: true }
+rasio_hps:       { n_min: 10, lo: 0.20, hi: 0.60, bobot: 0.25, aktif: true, rasio_dekat: 0.99 }
+# Tidak aktif: berkas OCDS Opentender tidak memuat jumlah peserta (docs/DATA_NOTES.md §3).
+peserta_tunggal: { n_min: 10, lo: 0.10, hi: 0.40, bobot: 0.25, aktif: false }
 # T wajib diverifikasi dari regulasi terbaru sebelum diaktifkan.
 bawah_ambang:    { n_min: 15, lo: 0.15, hi: 0.50, bobot: 0.15, aktif: false, T: null }
