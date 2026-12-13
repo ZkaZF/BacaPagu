@@ -16,7 +16,7 @@ Diisi dari hasil nyata (`audit_kolom.py` dan analisis awal atas berkas CSV di `d
 | 2024 | 2.629 | seluruhnya tender (`complete`), bulan Jan–Nov |
 | 2025 | 1 | 1 tender |
 
-Setiap tender punya tepat 1 baris `awards.csv`. Pemenang ada di `awards_suppliers.csv`: 2023 = 75.620 baris (1 award punya 2 pemenang); 2024 = 2.643 baris untuk 2.629 award (14 award punya lebih dari 1 pemenang). Cara menghitung award dengan lebih dari 1 pemenang untuk I1 harus diputuskan di T-06.
+Setiap tender punya tepat 1 baris `awards.csv`. Pemenang ada di `awards_suppliers.csv`: 2023 = 75.620 baris (1 award punya 2 pemenang); 2024 = 2.643 baris untuk 2.629 award (12 award punya lebih dari 1 pemenang: 11 punya 2 dan 1 punya 4). Cara menghitung award dengan lebih dari 1 pemenang untuk I1 harus diputuskan di T-06.
 
 ## 2. Audit kolom (T-04), 2023
 Persentase terhadap seluruh baris berkas tersebut. Kolom `tender_*` terisi 100% pada baris tender (75.619) dan kosong pada baris perencanaan.
@@ -38,11 +38,13 @@ Sama dengan 2023 (kolom yang sama, tetap tanpa jumlah peserta dan wilayah). `buy
 
 ## 3. Temuan yang memengaruhi cakupan dan indikator
 1. **I3 (peserta tunggal) tidak bisa dihitung.** Tidak ada kolom jumlah peserta/penawar di berkas 2023–2025. **Halaman publikasi sendiri mencatat jumlah tenderer = 0**, jadi ini keterbatasan dataset, bukan salah baca kolom. Dicek ulang pada seluruh header CSV 2023, 2024, 2025: tidak ada kolom bernama tenderer, numberOfTenderers, bidder, penawar, peserta, atau participant. Arsip JSONL tidak diunduh; untuk itu kita berpegang pada catatan halaman publikasi. Sesuai PRD §9, I3 berstatus `data_tidak_tersedia`. Skor instansi hanya dari I1 dan I2.
-2. **HPS tidak diberi nama eksplisit.** Kandidatnya `tender_minValue_amount`. Pada 75.619 pasangan tender–award, rasio nilai kontrak / `tender_minValue_amount`: persentil 1% = 0,73, median = 0,979, persentil 99% = 1,0; tidak ada yang di atas 1,0; 30,3% bernilai >= 0,99. Pola ini konsisten dengan batas atas harga, tetapi **belum dikonfirmasi** sebagai HPS. Konfirmasi ke dokumentasi Opentender/ICW sebelum I2 dipakai. Pagu RUP (`planning_budget_amount_amount`) ada di baris perencanaan dan tertaut ke tender lewat `relatedProcesses.csv` (64.215 baris; 90,5% identifier-nya ditemukan di baris perencanaan). Pada 55.437 tender yang tertaut ke tepat 1 rencana, `tender_minValue_amount` <= pagu pada 95,8% pasangan, sama persis pada 20,9%, dan lebih besar dari pagu pada 4,2%. Ini sejalan dengan HPS (HPS biasanya <= pagu) tetapi **tidak membuktikan** bahwa kolom itu HPS dan bukan pagu yang disalin. Cek manual 10 paket ada di Lampiran B.
+2. **HPS tidak diberi nama eksplisit.** Kandidatnya `tender_minValue_amount`. Pada 75.619 pasangan tender–award, rasio nilai kontrak / `tender_minValue_amount`: persentil 1% = 0,73, median = 0,979, persentil 99% = 1,0; tidak ada yang di atas 1,0; 30,3% bernilai >= 0,99. Pola ini konsisten dengan batas atas harga, dan **sudah dicocokkan ke LPSE pada 10 paket sampel** (13 Des 2026): 9 cocok HPS, 1 tidak cocok (lihat temuan 7 dan Lampiran B). Pagu RUP (`planning_budget_amount_amount`) ada di baris perencanaan dan tertaut ke tender lewat `relatedProcesses.csv` (64.215 baris; 90,5% identifier-nya ditemukan di baris perencanaan). Pada 55.437 tender yang tertaut ke tepat 1 rencana, `tender_minValue_amount` <= pagu pada 95,8% pasangan, sama persis pada 20,9%, dan lebih besar dari pagu pada 4,2%. Ini sejalan dengan HPS (HPS biasanya <= pagu) tetapi analisis ini sendiri **tidak membuktikan** bahwa kolom itu HPS. Cek manual ke LPSE ada di Lampiran B.
 3. **Tidak ada kolom wilayah.** `buyer_name` berbentuk "Pemerintah Daerah Kabupaten/Kota/Provinsi X" (582 buyer unik pada tender 2023, nasional). Jawa Tengah diturunkan dari nama (pencocokan persis terhadap 36 nama: Provinsi Jawa Tengah + 29 kabupaten + 6 kota). Hasil: **36 dari 36 pemda ditemukan, 3.173 tender, total nilai kontrak Rp 4.706.384.715.176 (sekitar Rp 4,71 triliun)**. Semua tender punya tepat 1 award, tidak ada nilai kontrak <= 0, dan `tender_minValue_amount` terisi pada semua 3.173 tender. `PD BKK Kesugihan Kabupaten Cilacap` (6 baris di `main.csv`) tidak termasuk karena bukan pemda. Tender per pemda: min 3, median 74,5, maks 331; hanya 1 pemda di bawah 8 tender (Kabupaten Kebumen, 3 tender) sehingga akan berstatus `sampel_kurang`. Daftar lengkap ada di Lampiran A.
 4. **Tahun 2024–2025 kosong untuk Jawa Tengah.** Pencocokan yang sama menghasilkan 0 tender Jawa Tengah di 2024 dan 2025 (2024 nasional hanya 2.629 tender dibanding 75.619 di 2023). Cakupan yang nyata adalah 2023. **Dicek bukan karena beda format nama:** 2024 hanya memuat 41 buyer (mis. kementerian dan beberapa pemda provinsi/kota di luar Jawa Tengah); pencocokan longgar (nama kabupaten/kota Jawa Tengah tanpa awalan) juga menghasilkan 0 buyer. Ada 3 baris 2024 yang menyebut "Jawa Tengah", tetapi hanya di judul paket milik kementerian (lokasi pekerjaan), bukan pemda Jawa Tengah. Berkas 2025 hanya 1 baris tanpa buyer.
 5. **Unit "instansi" = pemerintah daerah**, bukan dinas (`buyer_name` hanya menyebut Pemda). PRD memberi contoh "Dinas ...".
 6. `buyer_name` kosong pada 2.169 tender 2023 (2,9%) dan 46 tender 2024; baris ini tidak bisa dikaitkan ke instansi.
+7. **Sebagian `minValue` janggal.** Dari 1.787 tender Jawa Tengah 2023 yang tertaut ke tepat 1 rencana, 29 punya `minValue` di atas pagu RUP (selisih > 0,1%), 28 di antaranya >= 1,5 kali pagu, padahal HPS tidak boleh melebihi pagu. Nilai kontrak 28 tender itu sekitar Rp35,5 miliar (0,75% dari total). Terverifikasi di LPSE baru 1 paket (Labkesda Batang, kode 4222209: HPS LPSE Rp4,1 miliar, di data Rp8,2 miliar, tender ulang). Penyebabnya belum diketahui; dugaan nilai terhitung dua kali atau tautan RUP tidak lengkap. Nilai kontrak Labkesda (Rp7,6 miliar, di atas HPS LPSE) juga belum dicek.
+8. **Label LPSE janggal pada 6 tender.** `tender_procuringEntity_name` tidak sesuai `buyer_name` pada 6 dari 3.173 tender. Pada 5 tender (Batang, Kudus, Sragen, 2 Pekalongan) tiga digit akhir kode tender cocok dengan tender lain milik pemda yang sama, jadi kemungkinan hanya label LPSE yang salah (terbukti di LPSE untuk kode 4222209). Kode 4945029 (Pemalang, tercatat LPSE Universitas Diponegoro) masih perlu dicek manual.
 
 ## 3b. Catatan kualitas dari halaman publikasi
 - Ada salah ketik tanggal (sampai tahun 3020); data benar hanya 2008 sampai tahun berjalan, jadi tanggal di luar itu harus difilter.
@@ -52,13 +54,13 @@ Sama dengan 2023 (kolom yang sama, tetap tanpa jumlah peserta dan wilayah). `buy
 - Rentang halaman sampai Jul 2025, tetapi isi 2024 hanya 2.629 tender dan 2025 hanya 1; penyebabnya belum diketahui. Pertanyaan ini bisa diajukan ke tim dukungan data OCP/ICW.
 
 ## 4. Keputusan cakupan (G0)
-Keputusan PM, dengan tindak lanjut Data Lead:
+Keputusan kerja Data Lead (cakupan data adalah wewenang Data Lead, PRD §21 no. 4):
 
 | # | Keputusan | Status tindak lanjut |
 |---|---|---|
 | a | Jawa Tengah **2023 saja**: GO (36 pemda, sekitar 3.170 tender, Rp 4,7 T). Cek 2024–2025 bukan karena beda format nama buyer | Selesai: lihat temuan 4 |
 | b | I3 = `data_tidak_tersedia`, skor dari I1 + I2. Tanpa scraping LPSE/pivot. Pastikan data peserta memang tidak ada | Selesai pada CSV semua tahun: lihat temuan 1. JSONL tidak diunduh |
-| c | `tender_minValue_amount` dipakai sebagai HPS **dengan syarat**: cocokkan 5–10 paket acak ke Opentender/LPSE (HPS, bukan Pagu), lalu catat di sini | **Belum selesai**: sampel 10 paket siap di Lampiran B, kolom hasil cek harus diisi |
+| c | `tender_minValue_amount` dipakai sebagai HPS **dengan syarat**: cocokkan 5–10 paket acak ke Opentender/LPSE (HPS, bukan Pagu), lalu catat di sini | Dicek 13 Des 2026 (10 paket): 9 cocok HPS (no. 7 HPS = Pagu), 1 tidak cocok (no. 4). **Perlu dibahas dengan PM:** penanganan tender dengan `minValue` di atas pagu |
 | d | Ganti "Dinas ..." jadi "Pemda"; catat daftar pemda | Daftar ada di Lampiran A. Penggantian teks di UI/PRD ada di tim lain |
 
 - Indikator `data_tidak_tersedia`: I3 (I4 memang nonaktif).
@@ -121,20 +123,20 @@ Pencocokan persis nama `buyer_name`; tender berstatus `complete`; nilai = jumlah
 
 Pemda di bawah 10 tender: Kabupaten Kebumen (di bawah 8 pada I1, jadi `sampel_kurang`). Ambang resmi tiap indikator ada di `config/indikator.yaml`.
 
-## Lampiran B. Sampel 10 paket untuk cek HPS vs Pagu (syarat PM)
+## Lampiran B. Sampel 10 paket untuk cek HPS vs Pagu
 Dipilih acak dari 3.173 tender Jawa Tengah 2023 dengan `random_state=42`, jadi bisa dihasilkan ulang. Cari paketnya di Opentender atau di LPSE pemda terkait, lalu isi kolom terakhir dengan nilai **HPS** dan **Pagu** yang tertera di sana. `minValue` cocok HPS bila sama dengan HPS di LPSE.
 
 | No | ID (ocid) | Paket | Pemda | minValue (Rp) | Pagu RUP (Rp) | Kontrak (Rp) | Hasil cek (HPS / Pagu di LPSE) |
 |---|---|---|---|---|---|---|---|
-| 1 | ocds-20h3g7-9846104 | Rehabilitasi Sedang/Berat Ruang Kelas SMPN 14 Surakarta (DAU) | Kota Surakarta | 342624000 | 343000000 | 317604592 | belum diisi |
-| 2 | ocds-20h3g7-4203115 | Pembangunan Saluran Irigasi D.I.Gembyang Ds.Sutopati Kec.Kajoran | Kabupaten Magelang | 269996177.16 | - | 267398545.03 | belum diisi |
-| 3 | ocds-20h3g7-5742146 | Rehabilitasi Ruang Kelas SDN Kambangan Kecamatan Bruno | Kabupaten Purworejo | 356346000 | - | 353928704.45 | belum diisi |
-| 4 | ocds-20h3g7-4222209 | Pembangunan Gedung Labkesda | Kabupaten Batang | 8200000000 | 4100000000 | 7602190390.9 | belum diisi |
-| 5 | ocds-20h3g7-6424375 | Rehabilitasi toilet (jamban) dengan tingkat kerusakan minimal sedang beserta sanitasinya S | Kabupaten Rembang | 203217000 | 209242000 | 194564741.73 | belum diisi |
-| 6 | ocds-20h3g7-2126279 | DID Fisik Peningkatan Jalan Lingkungan Kelurahan Jurangombo Selatan (2 Lokasi) | Kota Magelang | 272570000 | 272900000 | 267000034.12 | belum diisi |
-| 7 | ocds-20h3g7-4282140 | Peningkatan SPAM Jaringan Perpipaan Desa Pangempon Kecamatan Kejobong | Kabupaten Purbalingga | 400000000 | 400000000 | 377489000 | belum diisi |
-| 8 | ocds-20h3g7-7526257 | Pembangunan Jembatan Desa Prantaan | Kabupaten Blora | 896991158.91 | 928700000 | 874129556.67 | belum diisi |
-| 9 | ocds-20h3g7-7896108 | Pembangunan Gedung PLUT KUMKM | Kota Semarang | 5498643868.87 | 5500000000 | 4936756299.52 | belum diisi |
-| 10 | ocds-20h3g7-9915104 | Peningkatan Kualitas Jalan Lingkungan Paket XIII | Kota Surakarta | 1385932000 | - | 1108745600 | belum diisi |
+| 1 | ocds-20h3g7-9846104 | Rehabilitasi Sedang/Berat Ruang Kelas SMPN 14 Surakarta (DAU) | Kota Surakarta | 342624000 | 343000000 | 317604592 | Cocok HPS (HPS 342.624.000; Pagu 343.000.000), 13 Des 2026 |
+| 2 | ocds-20h3g7-4203115 | Pembangunan Saluran Irigasi D.I.Gembyang Ds.Sutopati Kec.Kajoran | Kabupaten Magelang | 269996177.16 | - | 267398545.03 | Cocok HPS (HPS 269.996.177; Pagu 270.000.000), 13 Des 2026 |
+| 3 | ocds-20h3g7-5742146 | Rehabilitasi Ruang Kelas SDN Kambangan Kecamatan Bruno | Kabupaten Purworejo | 356346000 | - | 353928704.45 | Cocok HPS (HPS 356.346.000; Pagu 356.400.000; tender ulang), 13 Des 2026 |
+| 4 | ocds-20h3g7-4222209 | Pembangunan Gedung Labkesda | Kabupaten Batang | 8200000000 | 4100000000 | 7602190390.9 | **TIDAK COCOK** (LPSE Batang: HPS = Pagu = 4.100.000.000; di data 8.200.000.000; tender ulang), 13 Des 2026 |
+| 5 | ocds-20h3g7-6424375 | Rehabilitasi toilet (jamban) dengan tingkat kerusakan minimal sedang beserta sanitasinya S | Kabupaten Rembang | 203217000 | 209242000 | 194564741.73 | Cocok HPS (HPS 203.217.000; Pagu 209.242.000), 13 Des 2026 |
+| 6 | ocds-20h3g7-2126279 | DID Fisik Peningkatan Jalan Lingkungan Kelurahan Jurangombo Selatan (2 Lokasi) | Kota Magelang | 272570000 | 272900000 | 267000034.12 | Cocok HPS (HPS 272.570.000; Pagu 272.900.000), 13 Des 2026 |
+| 7 | ocds-20h3g7-4282140 | Peningkatan SPAM Jaringan Perpipaan Desa Pangempon Kecamatan Kejobong | Kabupaten Purbalingga | 400000000 | 400000000 | 377489000 | Cocok HPS, tetapi HPS = Pagu = 400.000.000 sehingga tidak bisa membedakan, 13 Des 2026 |
+| 8 | ocds-20h3g7-7526257 | Pembangunan Jembatan Desa Prantaan | Kabupaten Blora | 896991158.91 | 928700000 | 874129556.67 | Cocok HPS (HPS 896.991.159; Pagu 928.700.000), 13 Des 2026 |
+| 9 | ocds-20h3g7-7896108 | Pembangunan Gedung PLUT KUMKM | Kota Semarang | 5498643868.87 | 5500000000 | 4936756299.52 | Cocok HPS (HPS 5.498.643.869; Pagu 5.500.000.000), 13 Des 2026 |
+| 10 | ocds-20h3g7-9915104 | Peningkatan Kualitas Jalan Lingkungan Paket XIII | Kota Surakarta | 1385932000 | - | 1108745600 | Cocok HPS (HPS 1.385.932.000; Pagu 1.390.000.000), 13 Des 2026 |
 
 Catatan: paket no. 4 (Gedung Labkesda, Kabupaten Batang) memiliki `minValue` 8,2 miliar, dua kali pagu RUP 4,1 miliar, contoh dari 4,2% pasangan yang minValue-nya lebih besar dari pagu. Cek paket ini dengan teliti. Beberapa paket tidak tertaut ke rencana (`-`), sehingga pagunya harus dilihat langsung di LPSE.
