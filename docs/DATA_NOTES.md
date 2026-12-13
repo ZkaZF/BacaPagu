@@ -43,7 +43,7 @@ Sama dengan 2023 (kolom yang sama, tetap tanpa jumlah peserta dan wilayah). `buy
 4. **Tahun 2024–2025 kosong untuk Jawa Tengah.** Pencocokan yang sama menghasilkan 0 tender Jawa Tengah di 2024 dan 2025 (2024 nasional hanya 2.629 tender dibanding 75.619 di 2023). Cakupan yang nyata adalah 2023. **Dicek bukan karena beda format nama:** 2024 hanya memuat 41 buyer (mis. kementerian dan beberapa pemda provinsi/kota di luar Jawa Tengah); pencocokan longgar (nama kabupaten/kota Jawa Tengah tanpa awalan) juga menghasilkan 0 buyer. Ada 3 baris 2024 yang menyebut "Jawa Tengah", tetapi hanya di judul paket milik kementerian (lokasi pekerjaan), bukan pemda Jawa Tengah. Berkas 2025 hanya 1 baris tanpa buyer.
 5. **Unit "instansi" = pemerintah daerah**, bukan dinas (`buyer_name` hanya menyebut Pemda). PRD memberi contoh "Dinas ...".
 6. `buyer_name` kosong pada 2.169 tender 2023 (2,9%) dan 46 tender 2024; baris ini tidak bisa dikaitkan ke instansi.
-7. **Sebagian `minValue` janggal.** Dari 1.787 tender Jawa Tengah 2023 yang tertaut ke tepat 1 rencana, 29 punya `minValue` di atas pagu RUP (selisih > 0,1%), 28 di antaranya >= 1,5 kali pagu, padahal HPS tidak boleh melebihi pagu. Nilai kontrak 28 tender itu sekitar Rp35,5 miliar (0,75% dari total). Terverifikasi di LPSE baru 1 paket (Labkesda Batang, kode 4222209: HPS LPSE Rp4,1 miliar, di data Rp8,2 miliar, tender ulang). Penyebabnya belum diketahui; dugaan nilai terhitung dua kali atau tautan RUP tidak lengkap. Nilai kontrak Labkesda (Rp7,6 miliar, di atas HPS LPSE) juga belum dicek.
+7. **Sebagian `minValue` janggal.** Dari tender Jawa Tengah 2023 yang tertaut ke tepat 1 rencana, 18 punya `minValue` di atas pagu RUP (selisih > 0,1%), padahal HPS tidak boleh melebihi pagu; semuanya dikeluarkan (lihat 5a). Hitungan awal 29 ikut memasukkan 11 tender yang tautan RUP-nya lebih dari satu (pagunya tidak lengkap), jadi tidak dianggap janggal. Terverifikasi di LPSE baru 1 paket (Labkesda Batang, kode 4222209: HPS LPSE Rp4,1 miliar, di data Rp8,2 miliar, tender ulang). Penyebabnya belum diketahui.
 8. **Label LPSE janggal pada 6 tender.** `tender_procuringEntity_name` tidak sesuai `buyer_name` pada 6 dari 3.173 tender. Pada 5 tender (Batang, Kudus, Sragen, 2 Pekalongan) tiga digit akhir kode tender cocok dengan tender lain milik pemda yang sama, jadi kemungkinan hanya label LPSE yang salah (terbukti di LPSE untuk kode 4222209). Kode 4945029 (Pemalang, tercatat LPSE Universitas Diponegoro) masih perlu dicek manual.
 
 ## 3b. Catatan kualitas dari halaman publikasi
@@ -60,23 +60,136 @@ Keputusan kerja Data Lead (cakupan data adalah wewenang Data Lead, PRD §21 no. 
 |---|---|---|
 | a | Jawa Tengah **2023 saja**: GO (36 pemda, sekitar 3.170 tender, Rp 4,7 T). Cek 2024–2025 bukan karena beda format nama buyer | Selesai: lihat temuan 4 |
 | b | I3 = `data_tidak_tersedia`, skor dari I1 + I2. Tanpa scraping LPSE/pivot. Pastikan data peserta memang tidak ada | Selesai pada CSV semua tahun: lihat temuan 1. JSONL tidak diunduh |
-| c | `tender_minValue_amount` dipakai sebagai HPS **dengan syarat**: cocokkan 5–10 paket acak ke Opentender/LPSE (HPS, bukan Pagu), lalu catat di sini | Dicek 13 Des 2026 (10 paket): 9 cocok HPS (no. 7 HPS = Pagu), 1 tidak cocok (no. 4). **Perlu dibahas dengan PM:** penanganan tender dengan `minValue` di atas pagu |
+| c | `tender_minValue_amount` dipakai sebagai HPS **dengan syarat**: cocokkan 5–10 paket acak ke Opentender/LPSE (HPS, bukan Pagu), lalu catat di sini | Dicek 13 Des 2026 (10 paket): 9 cocok HPS (no. 7 HPS = Pagu), 1 tidak cocok (no. 4). Tender dengan `minValue` di atas pagu dikeluarkan (lihat 5a); **beri tahu PM** |
 | d | Ganti "Dinas ..." jadi "Pemda"; catat daftar pemda | Daftar ada di Lampiran A. Penggantian teks di UI/PRD ada di tim lain |
 
 - Indikator `data_tidak_tersedia`: I3 (I4 memang nonaktif).
 
 ## 5. Ingest dan normalisasi (T-06)
-- Baris dibuang dan alasannya: belum diisi
-- Pasangan nama yang digabung otomatis (rapidfuzz): belum diisi
+Dijalankan dengan `python export.py` (`ingest.py`).
+
+Aturan:
+- Hanya tender `complete` 2023 milik 36 pemda Jawa Tengah. Rupiah dibulatkan ke integer.
+- Tender dikeluarkan seluruhnya (dari indikator, total, dan graf) bila HPS/nilai kontrak kosong atau nol, pemenang kosong, atau HPS di atas pagu RUP (> 0,1%). Pagu hanya dipakai bila tender tertaut ke tepat 1 rencana.
+- Lebih dari 1 pemenang: nilai dibagi rata.
+- Nama vendor digabung otomatis hanya bila bedanya huruf besar/kecil, spasi, tanda baca, atau letak bentuk usaha. `rapidfuzz` (>= 92) hanya dipakai untuk mendaftar nama mirip, **tidak digabung**.
+- Keterbatasan: penggabungan memakai nama. Ada 61 nama dengan lebih dari 1 `id` pemasok, jadi nama umum bisa saja milik badan usaha berbeda.
+
+### 5a. Tender dibuang: 18 (nilai kontrak Rp19.908.068.298)
+| Kode | Pemda | Alasan |
+|---|---|---|
+| 10242211 | Kabupaten Grobogan | HPS di atas pagu RUP |
+| 14601286 | Kabupaten Cilacap | HPS di atas pagu RUP |
+| 14604286 | Kabupaten Cilacap | HPS di atas pagu RUP |
+| 4222209 | Kabupaten Batang | HPS di atas pagu RUP |
+| 5415051 | Kabupaten Klaten | HPS di atas pagu RUP |
+| 5641146 | Kabupaten Purworejo | HPS di atas pagu RUP |
+| 5642146 | Kabupaten Purworejo | HPS di atas pagu RUP |
+| 5643146 | Kabupaten Purworejo | HPS di atas pagu RUP |
+| 5644146 | Kabupaten Purworejo | HPS di atas pagu RUP |
+| 5645146 | Kabupaten Purworejo | HPS di atas pagu RUP |
+| 5713146 | Kabupaten Purworejo | HPS di atas pagu RUP |
+| 6938160 | Kabupaten Sukoharjo | HPS di atas pagu RUP |
+| 7847060 | Kabupaten Banyumas | HPS di atas pagu RUP |
+| 7848060 | Kabupaten Banyumas | HPS di atas pagu RUP |
+| 7861094 | Kabupaten Kudus | HPS di atas pagu RUP |
+| 8024108 | Kota Semarang | HPS di atas pagu RUP |
+| 8296202 | Kabupaten Pekalongan | HPS di atas pagu RUP |
+| 9734104 | Kota Surakarta | HPS di atas pagu RUP |
+
+### 5b. Nama digabung otomatis: 28
+| Nama tampilan | Variasi penulisan |
+|---|---|
+| CV BINTANG SAKTI | CV BINTANG SAKTI ; cv. bintang sakti |
+| CV KARYA PUTRA | CV KARYA PUTRA ; CV. KARYA PUTRA ; cv karya putra |
+| CV REJEKI AGUNG | CV REJEKI AGUNG ; CV. REJEKI AGUNG |
+| CV SINAR HARAPAN | CV SINAR HARAPAN ; CV. SINAR HARAPAN |
+| CV. ANDALAN UTAMA | CV. ANDALAN UTAMA ; cv. andalan utama |
+| CV. BANYU BIRU | CV. BANYU BIRU ; cv banyu biru |
+| CV. BERINGIN JAYA | CV Beringin Jaya ; CV. BERINGIN JAYA |
+| CV. BERKAH JAYA ABADI | CV. BERKAH JAYA ABADI ; Cv Berkah Jaya Abadi |
+| CV. CAHAYA TEKNIK | CV. CAHAYA TEKNIK ; CV.CAHAYA TEKNIK |
+| CV. CAHAYA UTAMA | CV. CAHAYA UTAMA ; cv cahaya utama |
+| CV. EKA JAYA | CV. EKA JAYA ; cv.eka jaya |
+| CV. GUNUNG GAJAH | CV. GUNUNG GAJAH ; cv.gunung gajah |
+| CV. KARYA JAYA | CV. KARYA JAYA ; CV.KARYA JAYA |
+| CV. KARYA NUGRAHA | CV. KARYA NUGRAHA ; CV.KARYA NUGRAHA |
+| CV. MAS AGUNG | CV. MAS AGUNG ; CV. MASAGUNG |
+| CV. MEKAR | CV. MEKAR ; CV.MEKAR |
+| CV. SETIA MANDIRI | CV. SETIA MANDIRI ; cv setia mandiri |
+| CV. SRIKANDI | CV. SRIKANDI ; cv. srikandi |
+| CV. TULUS KARYA | CV TULUS KARYA ; CV. TULUS KARYA |
+| CV. WIJAYA KUSUMA | CV .WIJAYA KUSUMA ; CV. WIJAYA KUSUMA |
+| CV.ADITYA | CV. ADITYA ; CV.ADITYA |
+| CV.CITRA MANDIRI UTAMA | CV.CITRA MANDIRI UTAMA ; cv. citra mandiri utama |
+| CV.LANGGENG JAYA | CV.LANGGENG JAYA ; cv langgeng jaya |
+| CV.SELOAJI | CV.SELOAJI ; cv. selo aji |
+| CV.WAHANA KARYA | CV. WAHANA KARYA ; CV.WAHANA KARYA |
+| KARYA SAKTI. CV | CV. KARYA SAKTI ; KARYA SAKTI. CV |
+| PT. ASURANSI SINAR MAS | PT ASURANSI SINAR MAS ; PT. ASURANSI SINAR MAS |
+| cv.sahabat | cv sahabat ; cv.sahabat |
+
+### 5c. Nama mirip yang TIDAK digabung: 22 (perlu dicek manual)
+| Nama 1 | Nama 2 |
+|---|---|
+| CV ADHI KARYA PERKASA | CV ADI KARYA PERKASA |
+| CV ADI PERKASA | CV DWI PERKASA |
+| CV ANUR MANDIRI | CV SYANUR MANDIRI |
+| CV ARYA ABADI | CV BARA ABADI |
+| CV ARYA PERKASA | CV KARYA PERKASA |
+| CV ARYA PERKASA | CV WARA PERKASA |
+| CV BINA KARSA UTAMA | CV BINA KARYA UTAMA |
+| CV BINTANG HARAPAN | CV LINTANG HARAPAN |
+| CV CITRA MANDIRI | CV MITRA MANDIRI |
+| CV DANAN JAYA | CV HANAN JAYA |
+| CV DUTA KARYA | CV DUTA KINARYA |
+| CV HANAN JAYA | CV HANUN JAYA |
+| CV IBRA KARYA | CV WIRA KARYA |
+| CV JATI KARYA | CV TATI KARYA |
+| CV KARYA AGUNG SEJAHTERA | CV KARYA BANGUN SEJAHTERA |
+| CV KARYA HUTAMA | CV KARYA UTAMA |
+| CV KARYA UTAMA | CV KARYA UTAMI |
+| CV LIDYA PUTRA | CV WIDYA PUTRA |
+| CV MATRA MANDIRI | CV MITRA MANDIRI |
+| CV SETIA BUDI | CV SETYA BUDI |
+| CV SETIA MANDIRI | CV SETYA MANDIRI |
+| CV TANJUNG JAYA | CV TUNJUNG JAYA |
 
 ## 6. Rekonsiliasi dan audit 20 paket (T-09, T-19)
-- Total nilai di data bersih vs `meta.json`: belum diisi
-- Audit 20 paket acak pertama: belum diisi
+- Total nilai data bersih = `meta.json`: Rp4.686.476.646.893 dari 3.155 tender. Ditambah yang dibuang (lihat 5a) = total Lampiran A Rp4.706.384.715.176 (selisih beberapa rupiah karena pembulatan).
+
+### Audit 20 paket acak pertama (`random_state=42`)
+Cocokkan nama pemda, pemenang, dan nilai kontrak dengan tab "Pemenang Berkontrak" di LPSE.
+
+| No | Kode | Pemda | Paket | Pemenang | Kontrak (Rp) | HPS (Rp) | Hasil |
+|---|---|---|---|---|---|---|---|
+| 1 | 7739060 | Pemda Kabupaten Banyumas | Pembangunan Tangki Septik Skala Individual Kec. Patikraja | CV. Pratama Wijaya | 626.828.192 | 630.000.000 | belum dicek |
+| 2 | 7778060 | Pemda Kabupaten Banyumas | Pembangunan dan Rehabilitasi Gedung SD N 2 Karangjati, Kec. Kemranjen | CV. MITRA NIAGA | 1.105.183.004 | 1.112.911.050 | belum dicek |
+| 3 | 7457257 | Pemda Kabupaten Blora | Peningkatan Jalan Sarimulyo - Pengkolrejo Kec. Ngawen/Japah | tigaserangkai | 444.850.627 | 453.900.204 | belum dicek |
+| 4 | 14187286 | Pemda Kabupaten Cilacap | Rehabilitasi Ruang Kelas SDN Tambakreja 09, 10 Kec. Cilacap Selatan | CV. FINA FIYA FANDI | 222.656.951 | 236.236.000 | belum dicek |
+| 5 | 14609286 | Pemda Kabupaten Cilacap | Rehabilitasi dan Pembangunan Jaringan Irigasi Tingkat Usaha Tani Desa Sidanegara Kecamatan Kedungreja | CV. SARI WIBISONO & CO | 259.978.106 | 327.302.004 | belum dicek |
+| 6 | 10226211 | Pemda Kabupaten Grobogan | REVITALISASI SMPN 4 SATU ATAP KARANGRAYUNG (DAK FISIK) | CV. INTI BUMI | 1.343.339.944 | 1.580.925.901 | belum dicek |
+| 7 | 2732141 | Pemda Kabupaten Karanganyar | Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Pendem - Ngargoyoso | LEGRA SEJAHTERA. CV | 5.048.365.080 | 6.599.958.537 | belum dicek |
+| 8 | 2741141 | Pemda Kabupaten Karanganyar | Peningkatan SPAM Jaringan Perpipaan Desa Jatikuwung Kecamatan Gondangrejo | CV. LIA | 443.253.710 | 452.306.553 | belum dicek |
+| 9 | 5188051 | Pemda Kabupaten Klaten | Belanja Bahan-Bahan Bangunan dan Konstruksi | PRAMULYATAMA | 522.150.000 | 633.260.000 | belum dicek |
+| 10 | 5304051 | Pemda Kabupaten Klaten | Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Paket Budidaya Pokdakan Lele) | CV. Pradhana Surya Tehnik | 339.300.000 | 397.894.625 | belum dicek |
+| 11 | 7865094 | Pemda Kabupaten Kudus | Rehabiliatasi/Pemeliharaan Ruang Arsip, Rehabilitasi/Pemeliharaan Kantor Dinas PUPR, Rehabiltasi/pemeliharaan Atap Gedung Bidang SDA | CV. NAYAKA | 255.300.000 | 276.588.000 | belum dicek |
+| 12 | 8481202 | Pemda Kabupaten Pekalongan | LOLONG - MENDOLO | CV. AZZURA MAHESWARI | 997.333.328 | 999.398.000 | belum dicek |
+| 13 | 8484202 | Pemda Kabupaten Pekalongan | Penataan Koramil Buaran | JANUR KUNING | 236.000.000 | 239.759.000 | belum dicek |
+| 14 | 6408032 | Pemda Kabupaten Semarang | Pembangunan Gedung Lantai 4 beserta Jembatan PenghubungdanRamp | CV. PUTRA TUNGGAL BUDI MULYA | 12.746.878.380 | 13.855.369.665 | belum dicek |
+| 15 | 8568220 | Pemda Kabupaten Wonosobo | Penyusunan RDTR Kawasan Perkotaan Sapuran | CV. WISANGGENI KONSULTAN | 170.085.300 | 189.893.805 | belum dicek |
+| 16 | 4763091 | Pemda Kota Pekalongan | Penyelesaian Pekerjaan Lt 1 dan 2 Gedung Kecamatan | CV. BANGUN CAKA | 321.290.046 | 386.072.000 | belum dicek |
+| 17 | 9615104 | Pemda Kota Surakarta | Belanja Jasa Konsultan Penyusunan Dokumen Teknokratis RPJPD Kota Surakarta Tahun 2025-2045 | PT.Indonesian Consultant for Development and Empowerment | 148.740.000 | 149.963.220 | belum dicek |
+| 18 | 9696104 | Pemda Kota Surakarta | Belanja Jasa Konsultan Penyusunan SKJ | PT. Multi Area Desentralisasi Pembangunan (MADEP) | 199.245.000 | 199.960.950 | belum dicek |
+| 19 | 9813104 | Pemda Kota Surakarta | Penyusunan Dokumen Strategi  dan Pengembangan Inter  Koneksi  Kawasan Pusat dan Sub  Pusat Kegiatan | PT. Vasa Sarwahita | 199.716.750 | 199.913.220 | belum dicek |
+| 20 | 4779048 | Pemda Kota Tegal | Rehabilitasi Ruang Kelas SDN Tegalsari 8 | CV. JAGAD RAYA | 1.493.423.675 | 1.799.270.144 | belum dicek |
+
 - Audit 20 paket acak kedua (setelah kalibrasi): belum diisi
 
 ## 7. Kalibrasi `lo`/`hi` (T-13)
-- Sebaran tingkat Rendah/Sedang/Tinggi sebelum dan sesudah: belum diisi
-- Perubahan di `config/indikator.yaml` dan alasannya: belum diisi
+- Sebaran awal (ambang PRD §9): Rendah 30, Sedang 4, Tinggi 1, tanpa skor 1 (Kabupaten Kebumen, sampel kurang).
+- Perubahan di `config/indikator.yaml`: belum ada. Sebaran sudah sesuai target PRD (mayoritas Rendah); **perlu disepakati dengan PM**.
+- "Hubungan dominan" pada graf: porsi vendor >= `konsentrasi.lo` (0,25) pada pemda dengan >= `n_min` paket. Ini usulan tim, PRD tidak menetapkan angkanya.
 
 ## Lampiran A. 36 pemda Jawa Tengah di data 2023
 Pencocokan persis nama `buyer_name`; tender berstatus `complete`; nilai = jumlah `awards_value_amount`, dibulatkan ke rupiah (total dihitung dari nilai tak dibulatkan, jadi bisa selisih beberapa rupiah dari jumlah baris).
