@@ -102,3 +102,15 @@ export interface GraphData {
   nodes: GraphNode[];
   edges: GraphEdge[];
 }
+
+export interface AgencyQuickDetail {
+  id: string;
+  indikator: IndikatorMap;
+  topVendor: {
+    vendorId: string;
+    vendorNama: string;
+    nilai: number;
+    porsi: number;
+    n: number;
+  } | null;
+}
