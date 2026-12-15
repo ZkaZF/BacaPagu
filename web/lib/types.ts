@@ -73,7 +73,7 @@ export interface VendorDetail {
   nama: string;
   n_kontrak: number;
   total_nilai: number;
-  rasio_rata_rata: number;
+  rasio_rata_rata: number | null;
   instansi: { agency_id: string; n: number; nilai: number }[];
   paket_terbesar: {
     nama: string;
@@ -81,6 +81,25 @@ export interface VendorDetail {
     nilai: number;
     tahun: number;
   }[];
+}
+
+export interface IndikatorConfigItem {
+  n_min: number;
+  lo: number;
+  hi: number;
+  bobot: number;
+  aktif: boolean;
+  rasio_dekat?: number;
+  T?: number | null;
+}
+
+export type IndikatorConfigMap = Record<keyof IndikatorMap, IndikatorConfigItem>;
+
+export interface PenjelasanItem {
+  pola: string;
+  mengapa?: string;
+  penjelasan_lain: string[];
+  pertanyaan: string[];
 }
 
 export interface AgencyGraphNode {
@@ -116,4 +135,16 @@ export interface GraphEdge {
 export interface GraphData {
   nodes: GraphNode[];
   edges: GraphEdge[];
+}
+
+export interface AgencyQuickDetail {
+  id: string;
+  indikator: IndikatorMap;
+  topVendor: {
+    vendorId: string;
+    vendorNama: string;
+    nilai: number;
+    porsi: number;
+    n: number;
+  } | null;
 }

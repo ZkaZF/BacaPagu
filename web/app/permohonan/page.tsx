@@ -1,25 +1,45 @@
+import type { Metadata } from "next";
+import { Suspense } from "react";
 import { PermohonanForm } from "@/components/PermohonanForm";
 import { getAgencies } from "@/lib/data";
+
+export const metadata: Metadata = {
+  title: "Generator Draf PPID",
+  description:
+    "Susun draf surat permohonan informasi publik pengadaan berbasis UU No. 14 Tahun 2008 langsung di browser tanpa menyimpan data pribadi.",
+};
 
 export default function PermohonanPage() {
   const agencies = getAgencies();
 
   return (
-    <main className="mx-auto max-w-[1200px] space-y-10 px-4 pb-20 pt-8 sm:px-6 sm:pt-12">
-      <section className="space-y-4">
-        <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-mint-whisper">
+    <main className="mx-auto max-w-[1200px] space-y-5 px-4 pb-14 pt-4 sm:space-y-6 sm:px-6 sm:pt-6">
+      <section className="space-y-2">
+        <p className="text-[11.5px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
           TINDAK LANJUT WARGA · UU NO. 14 TAHUN 2008
         </p>
-        <h1 className="text-[36px] font-bold leading-[1.12] tracking-[-0.02em] text-pure-white sm:text-[48px]">
+        <h1 className="font-display text-[30px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[38px]">
           Generator Draf Permohonan Informasi Publik
         </h1>
-        <p className="text-justify text-[16px] leading-[1.65] text-fog-border">
+        <p className="max-w-3xl text-[14.5px] font-medium leading-[1.52] text-fog-border">
           Susun draf surat pertanyaan resmi ke PPID instansi terkait secara
           langsung di browser tanpa login dan tanpa penyimpanan data.
         </p>
       </section>
 
-      <PermohonanForm agencies={agencies} />
+      <Suspense
+        fallback={
+          <div
+            role="status"
+            aria-live="polite"
+            className="flex min-h-[360px] items-center justify-center rounded-[28px] bg-mint-frost p-8 font-display text-[16px] font-bold text-obsidian-shell sm:rounded-[48px]"
+          >
+            Memuat formulir draf permohonan…
+          </div>
+        }
+      >
+        <PermohonanForm agencies={agencies} />
+      </Suspense>
     </main>
   );
 }

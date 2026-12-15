@@ -1,46 +1,53 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { BadgeLevel } from "@/components/BadgeLevel";
-import { getMeta } from "@/lib/data";
+import { getIndikatorConfig, getMeta } from "@/lib/data";
+import { formatSumberPublik } from "@/lib/format";
+import type { IndikatorMap } from "@/lib/types";
 
-const INDIKATOR_ROWS = [
+export const metadata: Metadata = {
+  title: "Metodologi & Sumber Data",
+  description:
+    "Rumus perhitungan indikator pola pengadaan I1-I4, ambang batas, keterbatasan data, glosarium istilah pengadaan, dan atribusi sumber ODbL.",
+};
+
+const INDIKATOR_DESCRIPTIONS: {
+  key: keyof IndikatorMap;
+  kode: string;
+  nama: string;
+  ukuran: (rasioDekat?: number) => string;
+}[] = [
   {
+    key: "konsentrasi",
     kode: "I1",
     nama: "Konsentrasi pemenang",
-    ukuran:
+    ukuran: () =>
       "Porsi nilai kontrak terbesar oleh satu penyedia di instansi tersebut",
-    nMin: "8",
-    ambang: "0,25 – 0,60",
-    bobot: "0,35",
-    status: "Aktif",
   },
   {
+    key: "rasio_hps",
     kode: "I2",
     nama: "Kontrak mendekati HPS",
-    ukuran: "Porsi tender dengan nilai_kontrak / HPS ≥ 0,99",
-    nMin: "10",
-    ambang: "0,20 – 0,60",
-    bobot: "0,25",
-    status: "Aktif",
+    ukuran: (rasioDekat = 0.99) =>
+      `Porsi tender dengan nilai kontrak / HPS ≥ ${rasioDekat.toFixed(2).replace(".", ",")}`,
   },
   {
+    key: "peserta_tunggal",
     kode: "I3",
     nama: "Peserta tunggal",
-    ukuran: "Porsi tender dengan hanya 1 peserta/penawar",
-    nMin: "10",
-    ambang: "0,10 – 0,40",
-    bobot: "0,25",
-    status: "Aktif",
+    ukuran: () => "Porsi tender dengan hanya 1 peserta/penawar",
   },
   {
+    key: "bawah_ambang",
     kode: "I4",
     nama: "Menumpuk di bawah ambang",
-    ukuran: "Porsi paket non-tender pada rentang [0,9T, T)",
-    nMin: "15",
-    ambang: "0,15 – 0,50",
-    bobot: "0,15",
-    status: "Nonaktif (T: null)",
+    ukuran: () => "Porsi paket non-tender pada rentang [0,9T, T)",
   },
 ];
+
+function formatDesimalId(nilai: number): string {
+  return nilai.toFixed(2).replace(".", ",");
+}
 
 const GLOSARIUM = [
   {
@@ -64,6 +71,14 @@ const GLOSARIUM = [
     arti: "Harga akhir yang disepakati antara instansi dengan pemenang tender.",
   },
   {
+    istilah: "Penyedia / vendor",
+    arti: "Perusahaan atau perorangan yang menawarkan barang atau jasa dalam proses pengadaan.",
+  },
+  {
+    istilah: "LPSE",
+    arti: "Layanan Pengadaan Secara Elektronik, portal resmi tempat tender pemerintah diumumkan.",
+  },
+  {
     istilah: "PPID",
     arti: "Pejabat Pengelola Informasi dan Dokumentasi yang melayani permintaan informasi publik di tiap instansi.",
   },
@@ -71,68 +86,226 @@ const GLOSARIUM = [
 
 export default function MetodologiPage() {
   const meta = getMeta();
+  const indikatorConfig = getIndikatorConfig();
+  const sumberPublik = formatSumberPublik(meta.sumber);
+
+  const indikatorRows = INDIKATOR_DESCRIPTIONS.map((item) => {
+    const cfg = indikatorConfig[item.key];
+    const statusText = cfg.aktif
+      ? "Aktif"
+      : item.key === "bawah_ambang"
+        ? "Nonaktif (T menunggu verifikasi regulasi)"
+        : "Nonaktif (kolom sumber belum tersedia)";
+    return {
+      kode: item.kode,
+      nama: item.nama,
+      ukuran: item.ukuran(cfg.rasio_dekat),
+      nMin: String(cfg.n_min),
+      ambang: `${formatDesimalId(cfg.lo)} – ${formatDesimalId(cfg.hi)}`,
+      bobot: formatDesimalId(cfg.bobot),
+      aktif: cfg.aktif,
+      status: statusText,
+    };
+  });
 
   return (
-    <main className="mx-auto max-w-[1200px] space-y-12 px-4 pb-20 pt-8 sm:px-6 sm:pt-12">
-      <section className="space-y-4">
-        <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-mint-whisper">
-          METODOLOGI &amp; SUMBER DATA · VERSI {meta.versi_metodologi}
-        </p>
-        <h1 className="text-[36px] font-bold leading-[1.12] tracking-[-0.02em] text-pure-white sm:text-[48px]">
-          Cara Indikator Pola Dihitung dan Dibaca
-        </h1>
-        <p className="text-justify text-[16px] leading-[1.65] text-fog-border">
-          Radar Pola Pengadaan hanya menampilkan pola statistik yang perlu dicek
-          dan layak ditanyakan. Ambang perhitungan bersifat heuristik tim, bukan
-          standar hukum maupun kesimpulan pelanggaran.
-        </p>
-      </section>
-
-      <section className="rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[60px] sm:p-12">
-        <div className="space-y-2 border-b border-fog-border pb-6">
-          <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-graphite-fill">
-            PARAMETER DARI DATA-PIPELINE/CONFIG/INDIKATOR.YAML
+    <main className="mx-auto max-w-[1200px] space-y-6 px-4 pb-16 pt-4 sm:space-y-8 sm:px-6 sm:pt-6">
+      <section className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+        <div className="max-w-2xl space-y-2">
+          <p className="text-[11.5px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+            METODOLOGI &amp; SUMBER DATA · VERSI {meta.versi_metodologi}
           </p>
-          <h2 className="text-[26px] font-bold text-obsidian-shell sm:text-[36px]">
-            Tabel Indikator &amp; Ambang
-          </h2>
+          <h1 className="font-display text-[30px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[38px]">
+            Cara Indikator Pola Dihitung dan Dibaca
+          </h1>
+          <p className="text-[14.5px] font-medium leading-[1.52] text-fog-border">
+            Radar Pola Pengadaan hanya menampilkan pola statistik yang perlu
+            dicek dan layak ditanyakan, bukan tuduhan. Ambang perhitungan
+            bersifat heuristik tim dan relatif terhadap cakupan data, bukan
+            standar hukum maupun kesimpulan pelanggaran.
+          </p>
         </div>
 
-        <div className="mt-6 overflow-x-auto rounded-[20px] border border-fog-border bg-pure-white">
-          <table className="w-full border-collapse text-left text-[14px]">
+        {/* Borderless quick-jump bar */}
+        <nav
+          aria-label="Lompat ke bagian metodologi"
+          className="no-scrollbar flex w-fit max-w-full shrink-0 items-center gap-1 overflow-x-auto rounded-[56px] bg-deep-abyss p-1"
+        >
+          <a
+            href="#indikator"
+            className="inline-flex min-h-[38px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+          >
+            Rumus &amp; Tabel
+          </a>
+          <a
+            href="#glosarium"
+            className="inline-flex min-h-[38px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+          >
+            Glosarium
+          </a>
+          <a
+            href="#sumber-data"
+            className="inline-flex min-h-[38px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+          >
+            Sumber &amp; JSON
+          </a>
+        </nav>
+      </section>
+
+      <section
+        id="indikator"
+        className="scroll-mt-24 rounded-[24px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[36px] sm:p-6"
+      >
+        <div className="flex flex-col gap-1 border-b border-fog-border pb-3.5 sm:flex-row sm:items-baseline sm:justify-between">
+          <h2 className="font-display text-[22px] font-extrabold tracking-[-0.03em] text-obsidian-shell sm:text-[26px]">
+            Tabel Indikator &amp; Rumus Skor
+          </h2>
+          <p className="text-[13px] font-semibold text-graphite-fill">
+            Parameter sinkron langsung dari konfigurasi pipeline.
+          </p>
+        </div>
+
+        <div className="mt-4 grid gap-3 md:grid-cols-2">
+          <div className="rounded-[16px] bg-pure-white p-4">
+            <p className="text-[10.5px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+              NORMALISASI TIAP INDIKATOR (0 S.D. 1)
+            </p>
+            <p className="mt-1 font-mono text-[13.5px] font-semibold text-obsidian-shell">
+              s_i = clamp((x_i - lo_i) / (hi_i - lo_i), 0, 1)
+            </p>
+            <p className="mt-1 text-[12.5px] font-medium leading-[1.48] text-graphite-fill">
+              Jika paket kurang dari n min atau kolom kosong, indikator tidak
+              ikut dihitung dan tampil sebagai data belum cukup.
+            </p>
+          </div>
+          <div className="rounded-[16px] bg-pure-white p-4">
+            <p className="text-[10.5px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+              SKOR GABUNGAN INSTANSI (0 S.D. 100)
+            </p>
+            <p className="mt-1 font-mono text-[13.5px] font-semibold text-obsidian-shell">
+              Skor = 100 × Σ(w_i · s_i) / Σ(w_i)
+            </p>
+            <p className="mt-1 text-[12.5px] font-medium leading-[1.48] text-graphite-fill">
+              Hanya atas indikator cukup sampel. Hanya instansi publik yang
+              diberi skor; penyedia selalu deskriptif.
+            </p>
+          </div>
+        </div>
+
+        {/* Mobile-friendly indicator cards (no horizontal cut-off on 360px) */}
+        <div className="mt-6 grid gap-4 lg:hidden">
+          {indikatorRows.map((row) => (
+            <article key={row.kode} className="rounded-[20px] bg-pure-white p-5">
+              <div className="flex items-start justify-between gap-3">
+                <div>
+                  <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                    Indikator {row.kode}
+                  </p>
+                  <h3 className="font-display text-[18px] font-extrabold text-obsidian-shell">
+                    {row.nama}
+                  </h3>
+                </div>
+                <span
+                  className={`shrink-0 rounded-[56px] px-3 py-1 text-[11.5px] font-bold ${
+                    row.aktif
+                      ? "bg-mint-whisper text-obsidian-shell"
+                      : "bg-fog-border text-obsidian-shell"
+                  }`}
+                >
+                  {row.aktif ? "Aktif" : "Nonaktif"}
+                </span>
+              </div>
+              <p className="mt-2 text-[13.5px] font-medium leading-[1.55] text-graphite-fill">
+                {row.ukuran}
+              </p>
+              <div className="mt-3 grid grid-cols-3 gap-2 rounded-[12px] bg-mint-frost p-3 text-[12.5px]">
+                <div>
+                  <p className="text-[10.5px] font-bold uppercase text-graphite-fill">
+                    n min
+                  </p>
+                  <p className="font-display font-extrabold tabular-nums text-obsidian-shell">
+                    {row.nMin}
+                  </p>
+                </div>
+                <div>
+                  <p className="text-[10.5px] font-bold uppercase text-graphite-fill">
+                    lo – hi
+                  </p>
+                  <p className="font-display font-extrabold tabular-nums text-obsidian-shell">
+                    {row.ambang}
+                  </p>
+                </div>
+                <div>
+                  <p className="text-[10.5px] font-bold uppercase text-graphite-fill">
+                    Bobot
+                  </p>
+                  <p className="font-display font-extrabold tabular-nums text-obsidian-shell">
+                    {row.bobot}
+                  </p>
+                </div>
+              </div>
+              {!row.aktif && (
+                <p className="mt-2 text-[12px] font-semibold text-graphite-fill">
+                  {row.status}
+                </p>
+              )}
+            </article>
+          ))}
+        </div>
+
+        {/* Desktop table */}
+        <div className="scroll-rail mt-4 hidden overflow-x-auto rounded-[16px] bg-pure-white lg:block">
+          <table className="w-full border-collapse text-left text-[13px]">
+            <caption className="sr-only">
+              Tabel parameter indikator pola pengadaan I1 sampai I4
+            </caption>
             <thead>
-              <tr className="border-b border-fog-border bg-mint-frost text-[12px] uppercase tracking-[0.05em] text-graphite-fill">
-                <th className="px-5 py-3.5 font-medium">Kode</th>
-                <th className="px-5 py-3.5 font-medium">Nama</th>
-                <th className="px-5 py-3.5 font-medium">Ukuran (x)</th>
-                <th className="px-5 py-3.5 font-medium">n min</th>
-                <th className="px-5 py-3.5 font-medium">lo – hi</th>
-                <th className="px-5 py-3.5 font-medium">Bobot</th>
-                <th className="px-5 py-3.5 font-medium">Status</th>
+              <tr className="border-b border-fog-border bg-mint-frost/70 text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                <th scope="col" className="px-4 py-2.5">
+                  Kode
+                </th>
+                <th scope="col" className="px-4 py-2.5">
+                  Nama
+                </th>
+                <th scope="col" className="px-4 py-2.5">
+                  Ukuran (x)
+                </th>
+                <th scope="col" className="px-4 py-2.5">
+                  n min
+                </th>
+                <th scope="col" className="px-4 py-2.5">
+                  lo – hi
+                </th>
+                <th scope="col" className="px-4 py-2.5">
+                  Bobot
+                </th>
+                <th scope="col" className="px-4 py-2.5">
+                  Status
+                </th>
               </tr>
             </thead>
             <tbody className="divide-y divide-fog-border">
-              {INDIKATOR_ROWS.map((row) => (
+              {indikatorRows.map((row) => (
                 <tr key={row.kode}>
-                  <td className="px-5 py-3.5 font-medium text-obsidian-shell">
+                  <td className="px-4 py-2.5 font-display font-extrabold text-obsidian-shell">
                     {row.kode}
                   </td>
-                  <td className="px-5 py-3.5 font-medium text-obsidian-shell">
+                  <td className="px-4 py-2.5 font-bold text-obsidian-shell">
                     {row.nama}
                   </td>
-                  <td className="px-5 py-3.5 text-graphite-fill">
+                  <td className="px-4 py-2.5 font-medium text-graphite-fill">
                     {row.ukuran}
                   </td>
-                  <td className="px-5 py-3.5 text-obsidian-shell">
+                  <td className="px-4 py-2.5 font-bold tabular-nums text-obsidian-shell">
                     {row.nMin}
                   </td>
-                  <td className="px-5 py-3.5 text-obsidian-shell">
+                  <td className="px-4 py-2.5 font-bold tabular-nums text-obsidian-shell">
                     {row.ambang}
                   </td>
-                  <td className="px-5 py-3.5 text-obsidian-shell">
+                  <td className="px-4 py-2.5 font-bold tabular-nums text-obsidian-shell">
                     {row.bobot}
                   </td>
-                  <td className="px-5 py-3.5 text-graphite-fill">
+                  <td className="px-4 py-2.5 font-semibold text-graphite-fill">
                     {row.status}
                   </td>
                 </tr>
@@ -141,68 +314,146 @@ export default function MetodologiPage() {
           </table>
         </div>
 
-        <div className="mt-6 flex flex-wrap items-center gap-3 rounded-[20px] border border-fog-border bg-pure-white p-5">
-          <span className="text-[14px] font-medium text-obsidian-shell">
-            Tingkat perhatian instansi:
+        <div className="mt-4 flex flex-wrap items-center gap-2.5 rounded-[16px] bg-pure-white px-4 py-3">
+          <span className="text-[14px] font-bold text-obsidian-shell">
+            Tingkat perhatian instansi (relatif terhadap cakupan data):
           </span>
           <BadgeLevel tingkat="rendah" />
-          <span className="text-[13px] text-graphite-fill">(&lt; 34)</span>
+          <span className="text-[13px] font-bold text-graphite-fill">
+            (&lt; 34)
+          </span>
           <BadgeLevel tingkat="sedang" />
-          <span className="text-[13px] text-graphite-fill">(34–66)</span>
+          <span className="text-[13px] font-bold text-graphite-fill">
+            (34–66)
+          </span>
           <BadgeLevel tingkat="tinggi" />
-          <span className="text-[13px] text-graphite-fill">(≥ 67)</span>
+          <span className="text-[13px] font-bold text-graphite-fill">
+            (≥ 67)
+          </span>
         </div>
       </section>
 
-      <section className="grid gap-6 md:grid-cols-2">
-        <div className="rounded-[20px] border border-graphite-fill bg-deep-abyss p-6">
-          <h2 className="text-[20px] font-medium text-pure-white">
+      <section className="grid items-start gap-6 lg:grid-cols-2">
+        <div
+          id="glosarium"
+          className="scroll-mt-28 rounded-[20px] bg-deep-abyss p-6"
+        >
+          <h2 className="font-display text-[22px] font-extrabold tracking-[-0.02em] text-pure-white">
             Glosarium Istilah Pengadaan
           </h2>
-          <dl className="mt-4 space-y-3 text-[14px]">
+          <dl className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
             {GLOSARIUM.map((item) => (
               <div
                 key={item.istilah}
-                className="rounded-[10px] border border-graphite-fill bg-charcoal p-3.5"
+                className="rounded-[14px] bg-charcoal p-4 text-[14px]"
               >
-                <dt className="font-medium text-mint-whisper">
+                <dt className="font-display font-bold text-mint-whisper">
                   {item.istilah}
                 </dt>
-                <dd className="mt-1 text-fog-border">{item.arti}</dd>
+                <dd className="mt-1 font-medium leading-[1.55] text-fog-border">
+                  {item.arti}
+                </dd>
               </div>
             ))}
           </dl>
         </div>
 
-        <div className="flex flex-col justify-between gap-6 rounded-[20px] border border-graphite-fill bg-deep-abyss p-6">
+        <div
+          id="sumber-data"
+          className="scroll-mt-28 flex flex-col justify-between gap-6 rounded-[20px] bg-deep-abyss p-6 lg:sticky lg:top-[84px]"
+        >
           <div className="space-y-4">
-            <h2 className="text-[20px] font-medium text-pure-white">
-              Sumber Data, Lisensi &amp; Koreksi
+            <h2 className="font-display text-[22px] font-extrabold tracking-[-0.02em] text-pure-white">
+              Sumber Data, Keterbatasan &amp; Koreksi
             </h2>
-            <p className="text-[14px] leading-[1.6] text-fog-border">
-              Sumber data rilis berasal dari Opentender.net (dikelola ICW,
-              bersumber dari LKPP) dalam format OCDS dengan lisensi{" "}
-              <span className="font-medium text-pure-white">
+            <p className="text-[14px] font-medium leading-[1.6] text-fog-border">
+              Sumber data rilis berasal dari{" "}
+              <a
+                href="https://data.open-contracting.org/en/publication/101"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-mint-whisper underline underline-offset-4 hover:text-pure-white"
+              >
+                Opentender.net (ICW / LKPP)
+              </a>{" "}
+              dalam format OCDS dengan lisensi{" "}
+              <span className="font-bold text-pure-white">
                 Open Database License (ODbL)
               </span>
-              . Snapshot saat ini: {meta.sumber}.
+              . Data turunan yang dipublikasikan mengikuti ketentuan lisensi
+              sumber.
             </p>
-            <p className="text-[14px] leading-[1.6] text-fog-border">
+            <p className="text-[14px] font-medium leading-[1.6] text-fog-border">
+              <span className="font-bold text-pure-white">Snapshot aktif:</span>{" "}
+              {sumberPublik} · Versi data {meta.versi_data} · Cakupan{" "}
+              {meta.cakupan}.
+            </p>
+            <div className="rounded-[14px] bg-charcoal p-4 text-[13.5px] font-medium leading-[1.6] text-fog-border">
+              <p className="font-display font-bold text-pure-white">
+                Keterbatasan data
+              </p>
+              <ul className="mt-2 list-disc space-y-1.5 pl-4">
+                <li>
+                  Data berupa snapshot statis (bukan pembaruan real-time) dan
+                  tidak mencakup seluruh wilayah Indonesia.
+                </li>
+                <li>
+                  Nilai atau tahapan tender pada agregasi OCDS dapat berbeda
+                  dengan kontrak final di portal LPSE setempat bila terdapat
+                  adendum atau pembaruan pasca-pengumuman pemenang.
+                </li>
+                <li>
+                  Normalisasi nama penyedia dilakukan otomatis dan dapat
+                  menyisakan variasi penulisan badan usaha.
+                </li>
+              </ul>
+            </div>
+            <p className="text-[14px] font-medium leading-[1.6] text-fog-border">
+              <span className="font-bold text-pure-white">Koreksi data:</span>{" "}
               Bila terdapat ketidakcocokan angka dengan dokumen resmi instansi,
-              silakan hubungi tim pengelola untuk verifikasi dan koreksi data.
+              sampaikan koreksi ke tim pengelola (melalui repositori proyek atau
+              kontak resmi tim saat publikasi rilis) untuk verifikasi ulang.
             </p>
+            <div className="rounded-[14px] bg-charcoal p-4 text-[13px] text-fog-border">
+              <p className="font-display font-bold text-pure-white">
+                Unduh data olahan publik (JSON · ODbL)
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <a
+                  href="/data/meta.json"
+                  download="meta.json"
+                  className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 font-mono text-[12.5px] font-semibold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+                >
+                  meta.json
+                </a>
+                <a
+                  href="/data/agencies.json"
+                  download="agencies.json"
+                  className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 font-mono text-[12.5px] font-semibold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+                >
+                  agencies.json
+                </a>
+                <a
+                  href="/data/graph.json"
+                  download="graph.json"
+                  className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 font-mono text-[12.5px] font-semibold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+                >
+                  graph.json
+                </a>
+              </div>
+            </div>
           </div>
 
           <div className="flex flex-wrap gap-3">
             <Link
               href="/permohonan"
-              className="inline-flex items-center rounded-[56px] bg-neon-pulse px-6 py-3 text-[14px] font-medium text-obsidian-shell transition-opacity hover:opacity-90"
+              className="inline-flex min-h-[44px] items-center rounded-[56px] bg-neon-pulse px-6 py-3 text-[14px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
             >
-              Buat Draf Permohonan Informasi
+              Buat Draf PPID
             </Link>
             <Link
               href="/instansi"
-              className="inline-flex items-center rounded-[56px] border-[1.5px] border-pure-white px-6 py-3 text-[14px] font-medium text-pure-white transition-colors hover:bg-obsidian-shell"
+              className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-6 py-3 text-[14px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
             >
               Lihat Peringkat
             </Link>
