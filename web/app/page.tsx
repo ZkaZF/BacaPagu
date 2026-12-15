@@ -1,202 +1,364 @@
 import Link from "next/link";
 import { BadgeLevel } from "@/components/BadgeLevel";
-import { HomeInteractiveSection } from "@/components/HomeInteractiveSection";
-import {
-  formatRupiahRingkas,
-  getAgencies,
-  getAgencyQuickDetails,
-  getGraphData,
-  getMeta,
-} from "@/lib/data";
-
-const ALUR_LANGKAH = [
-  {
-    nomor: "01",
-    label: "TEMUKAN",
-    judul: "Sorot hubungan dominan pada graf",
-    deskripsi:
-      "Klik persegi instansi berwarna kuning sinyal atau mint untuk melihat pola pengadaan tanpa mengubah tata letak jaringan.",
-  },
-  {
-    nomor: "02",
-    label: "PAHAMI",
-    judul: "Cek kemungkinan penjelasan lain",
-    deskripsi:
-      "Setiap indikator dilengkapi ambang transparan, kemungkinan penjelasan wajar, serta daftar hal yang bisa ditanyakan.",
-  },
-  {
-    nomor: "03",
-    label: "TINDAK LANJUT",
-    judul: "Susun draf permohonan PPID",
-    deskripsi:
-      "Buat draf surat permintaan informasi publik berbasis UU No. 14 Tahun 2008 langsung di browser tanpa menyimpan data.",
-  },
-] as const;
+import { EntityEmblem } from "@/components/EntityEmblem";
+import { getAgencies, getGraphData, getMeta } from "@/lib/data";
+import { formatRupiahRingkas, isSampleDataset } from "@/lib/format";
 
 export default function HomePage() {
   const meta = getMeta();
   const agencies = getAgencies();
-  const agencyQuickDetails = getAgencyQuickDetails();
   const graph = getGraphData();
+  const isSample = isSampleDataset(meta.versi_data, meta.sumber);
 
-  const rentangTahun =
-    meta.tahun.length > 0
-      ? `${Math.min(...meta.tahun)}–${Math.max(...meta.tahun)}`
-      : "—";
+  const tahunMin = meta.tahun.length > 0 ? Math.min(...meta.tahun) : null;
+  const tahunMax = meta.tahun.length > 0 ? Math.max(...meta.tahun) : null;
+
+  const sortedAgencies = [...agencies].sort(
+    (a, b) => (b.skor ?? -1) - (a.skor ?? -1)
+  );
+  const topAgency = sortedAgencies[0] ?? null;
+  const previewAgencies = sortedAgencies.slice(0, 3);
+  const previewVendors = graph.nodes
+    .filter((node) => node.type === "vendor")
+    .slice(0, 3);
+  const dominantEdgesCount = graph.edges.filter((edge) => edge.dominan).length;
 
   return (
-    <main className="mx-auto max-w-[1200px] space-y-14 px-4 pb-20 pt-6 sm:space-y-20 sm:px-6 lg:pt-4">
-      {/* Hero Band (Dark Structural Band — disclaimer visible above the fold on desktop) */}
-      <section className="flex flex-col justify-center space-y-6 lg:min-h-[calc(100svh-128px)] lg:py-8">
-        <div className="space-y-3.5">
-          <p className="text-[12px] font-medium uppercase tracking-[0.08em] text-mint-whisper sm:text-[13px]">
+    <main className="mx-auto max-w-[1200px] space-y-12 px-4 pb-16 pt-4 sm:px-6 sm:pt-6">
+      {/* First viewport locks Hero + Pratinjau + 4 Stats cleanly so the Mint Frost card never peeks half-cut */}
+      <div className="flex flex-col justify-center space-y-6 lg:min-h-[calc(100dvh-118px)] lg:space-y-7">
+        <section className="space-y-3">
+          {/* Single-line metadata sits above both columns so H1 and Pratinjau card align at top */}
+          <p className="text-[11.5px] font-bold uppercase tracking-[0.06em] text-mint-whisper sm:text-[12px]">
             SMART GOVERNANCE · SDG 16 · {meta.cakupan} · SNAPSHOT{" "}
             {meta.versi_data}
           </p>
-          <h1 className="max-w-4xl text-[36px] font-medium leading-[1.1] tracking-[-0.02em] text-pure-white sm:text-[52px] md:text-[64px]">
-            Peta pola pengadaan pemerintah yang bisa dibaca warga
-          </h1>
-          <p className="max-w-3xl text-[16px] leading-[1.55] text-fog-border sm:text-[18px]">
-            Mengubah tabel tender terbuka menjadi peta jaringan instansi dan
-            penyedia lengkap dengan kemungkinan penjelasan lain serta langkah
-            bertanya yang terukur.
-          </p>
-        </div>
 
-        {/* Primary & Secondary CTAs */}
-        <div className="flex flex-wrap items-center gap-3.5">
-          <a
-            href="#konsol-graf"
-            className="inline-flex items-center justify-center rounded-[56px] bg-neon-pulse px-7 py-3.5 text-[15px] font-medium text-obsidian-shell transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse"
-          >
-            Jelajahi Graf
-          </a>
-          <Link
-            href="/instansi"
-            className="inline-flex items-center justify-center rounded-[56px] border-[1.5px] border-pure-white px-7 py-3.5 text-[15px] font-medium text-pure-white transition-colors hover:bg-deep-abyss focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse"
-          >
-            Lihat Peringkat
-          </Link>
-          <Link
-            href="/metodologi"
-            className="inline-flex items-center justify-center rounded-[56px] px-4 py-3 text-[14px] font-medium text-fog-border underline decoration-graphite-fill underline-offset-4 transition-colors hover:text-pure-white hover:decoration-pure-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse"
-          >
-            Pelajari Metodologi
-          </Link>
-        </div>
+          <div className="grid gap-6 lg:grid-cols-12 lg:items-stretch lg:gap-8">
+            <div className="flex flex-col justify-between gap-4 lg:col-span-7">
+              <div className="space-y-3">
+                <h1 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.03em] text-pure-white sm:text-[46px] lg:text-[52px]">
+                  Peta pola pengadaan pemerintah yang bisa dibaca warga
+                </h1>
+                <p className="max-w-2xl text-[15.5px] font-medium leading-[1.5] text-fog-border sm:text-[16.5px]">
+                  Mengubah tabel tender terbuka menjadi peta jaringan instansi
+                  dan penyedia lengkap dengan kemungkinan penjelasan lain serta
+                  draf pertanyaan PPID yang terukur.
+                </p>
 
-        {/* Disclaimer visible without scrolling on desktop (FR-01) */}
-        <div
-          role="note"
-          className="rounded-[10px] border border-graphite-fill bg-deep-abyss px-5 py-3.5 text-[14px] leading-[1.55] text-fog-border"
+                <div className="flex flex-wrap items-center gap-3 pt-1">
+                  <Link
+                    href="/graf"
+                    className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[56px] bg-neon-pulse px-6 py-2.5 text-[14.5px] font-bold tracking-[-0.015em] text-obsidian-shell transition-opacity hover:opacity-90"
+                  >
+                    Jelajahi Peta Graf
+                  </Link>
+                  <Link
+                    href="/instansi"
+                    className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-6 py-2.5 text-[14.5px] font-bold tracking-[-0.015em] text-pure-white transition-colors hover:bg-graphite-fill"
+                  >
+                    Lihat Peringkat Instansi
+                  </Link>
+                  <Link
+                    href="/metodologi"
+                    className="inline-flex min-h-[44px] items-center justify-center px-3 py-2 text-[14px] font-bold text-mint-whisper underline decoration-graphite-fill underline-offset-4 transition-colors hover:text-pure-white hover:decoration-pure-white"
+                  >
+                    Pelajari Metodologi
+                  </Link>
+                </div>
+              </div>
+
+              {/* Disclaimer bottom edge aligns cleanly with Pratinjau card bottom edge */}
+              <div
+                role="note"
+                className="rounded-[14px] bg-deep-abyss px-5 py-3.5 text-[13px] font-medium leading-[1.52] text-fog-border"
+              >
+                <span className="font-bold text-pure-white">
+                  Catatan penting:
+                </span>{" "}
+                Temuan hanya menunjukkan pola yang perlu dicek dan layak
+                ditanyakan, bukan tuduhan. Kemungkinan penjelasan lain yang
+                wajar selalu perlu diperiksa.
+                {isSample
+                  ? " Tampilan ini masih memakai data contoh hingga snapshot data nyata terintegrasi."
+                  : ""}
+              </div>
+            </div>
+
+            {/* Hero Visual Console aligned top-to-H1 and bottom-to-Catatan */}
+            <aside
+              aria-label="Pratinjau konsol jaringan"
+              className="flex h-full flex-col justify-between gap-3.5 rounded-[24px] bg-deep-abyss p-5 lg:col-span-5"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+                  PRATINJAU KONSOL{isSample ? " · CONTOH DATA" : ""}
+                </p>
+                <span className="text-[12px] font-semibold tabular-nums text-fog-border">
+                  {graph.nodes.length} node · {dominantEdgesCount} relasi
+                  dominan
+                </span>
+              </div>
+
+              <div className="flex flex-1 flex-col justify-between gap-2.5 rounded-[16px] bg-charcoal p-3.5">
+                <div className="space-y-2.5">
+                  <div className="flex items-center justify-between gap-2 text-[10.5px] font-bold uppercase tracking-[0.05em] text-fog-border">
+                    <span>Instansi (Persegi)</span>
+                    <span>Penyedia (Lingkaran)</span>
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-2.5">
+                    <div className="space-y-2">
+                      {previewAgencies.map((agency) => (
+                        <Link
+                          key={agency.id}
+                          href={`/graf?node=${encodeURIComponent(agency.id)}`}
+                          className="flex min-h-[46px] items-center gap-2 rounded-[12px] bg-deep-abyss p-2 transition-colors hover:bg-obsidian-shell"
+                        >
+                          <EntityEmblem
+                            kind="agency"
+                            id={agency.id}
+                            name={agency.nama}
+                            tingkat={agency.tingkat}
+                            size="sm"
+                          />
+                          <div className="min-w-0 flex-1">
+                            <p className="truncate text-[12px] font-bold leading-[1.2] text-pure-white">
+                              {agency.nama}
+                            </p>
+                            <p className="text-[10.5px] font-semibold tabular-nums text-fog-border">
+                              Skor {agency.skor ?? "N/A"} ·{" "}
+                              {formatRupiahRingkas(agency.total_nilai)}
+                            </p>
+                          </div>
+                        </Link>
+                      ))}
+                    </div>
+
+                    <div className="space-y-2">
+                      {previewVendors.map((vendor) => (
+                        <Link
+                          key={vendor.id}
+                          href={`/vendor/${encodeURIComponent(vendor.id)}`}
+                          className="flex min-h-[46px] items-center gap-2 rounded-[12px] bg-deep-abyss p-2 transition-colors hover:bg-obsidian-shell"
+                        >
+                          <EntityEmblem
+                            kind="vendor"
+                            id={vendor.id}
+                            name={vendor.label}
+                            size="sm"
+                          />
+                          <div className="min-w-0 flex-1">
+                            <p className="truncate text-[12px] font-bold leading-[1.2] text-pure-white">
+                              {vendor.label}
+                            </p>
+                            <p className="text-[10.5px] font-semibold tabular-nums text-fog-border">
+                              {formatRupiahRingkas(vendor.value)}
+                            </p>
+                          </div>
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+
+                {topAgency && (
+                  <div className="flex flex-wrap items-center justify-between gap-2 rounded-[10px] bg-obsidian-shell px-3 py-2 text-[11.5px]">
+                    <span className="font-semibold text-fog-border">
+                      Sorotan tertinggi:{" "}
+                      <strong className="font-bold text-pure-white">
+                        {topAgency.nama}
+                      </strong>
+                    </span>
+                    <Link
+                      href={`/graf?node=${encodeURIComponent(topAgency.id)}`}
+                      className="font-bold text-neon-pulse hover:underline"
+                    >
+                      Fokus di graf
+                    </Link>
+                  </div>
+                )}
+              </div>
+
+              <div className="grid grid-cols-3 gap-2">
+                <Link
+                  href="/metodologi#indikator"
+                  className="flex min-h-[42px] items-center justify-center rounded-[12px] bg-neon-pulse px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] text-obsidian-shell transition-opacity hover:opacity-90"
+                >
+                  Konsentrasi
+                </Link>
+                <Link
+                  href="/metodologi#indikator"
+                  className="flex min-h-[42px] items-center justify-center rounded-[12px] bg-mint-whisper px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] text-obsidian-shell transition-opacity hover:opacity-90"
+                >
+                  Rasio HPS
+                </Link>
+                <Link
+                  href="/metodologi#indikator"
+                  className="flex min-h-[42px] items-center justify-center rounded-[12px] bg-signal-yellow px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] text-obsidian-shell transition-opacity hover:opacity-90"
+                >
+                  Peserta Tunggal
+                </Link>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        {/* 4-column Stats Band pulled up cleanly into first viewport */}
+        <section
+          aria-label="Ringkasan statistik snapshot"
+          className="grid grid-cols-2 gap-x-6 gap-y-5 border-y border-graphite-fill/70 py-5 md:grid-cols-4"
         >
-          <span className="font-medium text-pure-white">Catatan penting:</span>{" "}
-          Temuan hanya menunjukkan pola yang perlu dicek dan layak ditanyakan,
-          bukan tuduhan. Kemungkinan penjelasan lain yang wajar selalu perlu
-          diperiksa. Tampilan ini masih memakai data contoh hingga snapshot data
-          nyata terintegrasi.
-        </div>
-
-        {/* Stat Blocks from meta.json */}
-        <div className="grid grid-cols-2 gap-x-6 gap-y-5 border-y border-graphite-fill py-5 sm:py-6 md:grid-cols-4">
           <div className="space-y-1">
-            <p className="text-[32px] font-medium leading-[1.12] tracking-[-0.02em] tabular-nums text-neon-pulse sm:text-[48px]">
+            <p className="font-display text-[32px] font-extrabold leading-[1.05] tracking-[-0.025em] tabular-nums text-neon-pulse sm:text-[42px]">
               {meta.n_paket.toLocaleString("id-ID")}
             </p>
-            <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-fog-border">
-              PAKET CONTOH
+            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
+              {isSample ? "PAKET CONTOH" : "PAKET TERCATAT"}
             </p>
           </div>
           <div className="space-y-1">
-            <p className="text-[32px] font-medium leading-[1.12] tracking-[-0.02em] tabular-nums text-neon-pulse sm:text-[48px]">
+            <p className="font-display text-[32px] font-extrabold leading-[1.05] tracking-[-0.025em] tabular-nums text-neon-pulse sm:text-[42px]">
               {formatRupiahRingkas(meta.total_nilai)}
             </p>
-            <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-fog-border">
+            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
               TOTAL NILAI KONTRAK
             </p>
           </div>
           <div className="space-y-1">
-            <p className="text-[32px] font-medium leading-[1.12] tracking-[-0.02em] tabular-nums text-neon-pulse sm:text-[48px]">
+            <p className="font-display text-[32px] font-extrabold leading-[1.05] tracking-[-0.025em] tabular-nums text-neon-pulse sm:text-[42px]">
               {meta.n_instansi.toLocaleString("id-ID")}
             </p>
-            <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-fog-border">
-              INSTANSI CONTOH
+            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
+              {isSample ? "INSTANSI CONTOH" : "INSTANSI PUBLIK"}
             </p>
           </div>
           <div className="space-y-1">
-            <p className="text-[32px] font-medium leading-[1.12] tracking-[-0.02em] tabular-nums text-neon-pulse sm:text-[48px]">
-              {rentangTahun}
+            <p className="font-display text-[32px] font-extrabold leading-[1.05] tracking-[-0.025em] tabular-nums text-neon-pulse sm:text-[42px]">
+              {tahunMin === null ? (
+                "Belum tersedia"
+              ) : tahunMin === tahunMax ? (
+                tahunMin
+              ) : (
+                <span className="inline-flex items-baseline whitespace-nowrap">
+                  <span>{tahunMin}</span>
+                  <span className="mx-1.5">–</span>
+                  <span>{tahunMax}</span>
+                </span>
+              )}
             </p>
-            <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-fog-border">
+            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
               RENTANG TAHUN
             </p>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
 
-      {/* Light Content Card (#edf7f5 Mint Frost — Interactive Cytoscape Graph & Console) */}
-      <HomeInteractiveSection
-        agencies={agencies}
-        agencyQuickDetails={agencyQuickDetails}
-        graph={graph}
-      />
-
-      {/* Dark Band: 3-Step Reading Flow (Screen 1) */}
-      <section className="space-y-6">
-        <div className="max-w-2xl space-y-2">
-          <p className="text-[12px] font-medium uppercase tracking-[0.08em] text-mint-whisper">
-            ALUR MEMBACA RADARPAGU
-          </p>
-          <h2 className="text-[26px] font-medium leading-[1.2] text-pure-white sm:text-[36px]">
-            Dari pola statistik menjadi pertanyaan publik yang terarah
-          </h2>
-        </div>
-
-        <div className="grid gap-5 md:grid-cols-3">
-          {ALUR_LANGKAH.map((step) => (
-            <div
-              key={step.nomor}
-              className="flex flex-col justify-between gap-4 rounded-[20px] border border-graphite-fill bg-deep-abyss p-6"
-            >
-              <div className="space-y-3">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="text-[12px] font-medium uppercase tracking-[0.08em] text-mint-whisper">
-                    {step.nomor} · {step.label}
-                  </span>
-                </div>
-                <h3 className="text-[20px] font-medium leading-[1.3] text-pure-white">
-                  {step.judul}
-                </h3>
-                <p className="text-[14px] leading-[1.55] text-fog-border">
-                  {step.deskripsi}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Legend / Cara Membaca Tingkat Perhatian */}
-        <div className="rounded-[20px] border border-graphite-fill bg-deep-abyss p-6 sm:p-8">
-          <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
-            <div className="max-w-2xl space-y-2">
-              <p className="text-[12px] font-medium uppercase tracking-[0.08em] text-mint-whisper">
-                PANDUAN RINGKAS TINGKAT PERHATIAN
-              </p>
-              <h3 className="text-[22px] font-medium leading-[1.25] text-pure-white sm:text-[24px]">
-                Skor hanya untuk instansi, penyedia ditampilkan deskriptif
-              </h3>
-              <p className="text-[14px] leading-[1.55] text-fog-border">
-                Setiap tingkat perhatian selalu memakai kombinasi warna, ikon,
-                dan teks agar mudah dibaca semua pengguna.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-3">
-              <BadgeLevel tingkat="rendah" />
-              <BadgeLevel tingkat="sedang" />
-              <BadgeLevel tingkat="tinggi" />
-            </div>
+      {/* Light Content Card (#edf7f5) for dark/light contrast rhythm */}
+      <section className="rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[48px] sm:p-10">
+        <div className="flex flex-col gap-4 border-b border-fog-border pb-6 sm:flex-row sm:items-end sm:justify-between">
+          <div className="max-w-2xl space-y-2">
+            <h2 className="font-display text-[26px] font-extrabold leading-[1.12] tracking-[-0.03em] text-obsidian-shell sm:text-[34px]">
+              Instansi pada Snapshot Aktif
+            </h2>
+            <p className="text-[15px] font-medium leading-[1.55] text-graphite-fill">
+              Pilih salah satu instansi di bawah untuk langsung membaca kartu
+              indikator, kemungkinan penjelasan lain, atau membuka posisinya di
+              peta graf.
+            </p>
           </div>
+          <Link
+            href="/instansi"
+            className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[56px] bg-obsidian-shell px-6 py-2.5 text-[14px] font-bold text-pure-white transition-opacity hover:opacity-90"
+          >
+            Semua Peringkat ({agencies.length})
+          </Link>
+        </div>
+
+        <div className="mt-6 grid gap-5 md:grid-cols-3">
+          {previewAgencies.map((agency) => {
+            const skor = agency.skor ?? 0;
+            const barColor =
+              agency.tingkat === "tinggi"
+                ? "bg-signal-yellow"
+                : agency.tingkat === "sedang"
+                  ? "bg-mint-whisper"
+                  : "bg-graphite-fill";
+
+            return (
+              <article
+                key={agency.id}
+                className="flex h-full flex-col justify-between gap-5 rounded-[20px] bg-pure-white p-5 sm:p-6"
+              >
+                <div className="space-y-4">
+                  <div className="flex items-center justify-between gap-3">
+                    <EntityEmblem
+                      kind="agency"
+                      id={agency.id}
+                      name={agency.nama}
+                      tingkat={agency.tingkat}
+                      size="md"
+                    />
+                    <BadgeLevel tingkat={agency.tingkat} />
+                  </div>
+
+                  <div className="space-y-1">
+                    <h3 className="font-display text-[19px] font-bold leading-[1.22] tracking-[-0.02em] text-obsidian-shell">
+                      <Link
+                        href={`/instansi/${agency.id}`}
+                        className="hover:underline"
+                      >
+                        {agency.nama}
+                      </Link>
+                    </h3>
+                    <p className="text-[13px] font-semibold text-graphite-fill">
+                      {agency.wilayah ? `${agency.wilayah} · ` : ""}
+                      {agency.n_paket.toLocaleString("id-ID")} paket ·{" "}
+                      {formatRupiahRingkas(agency.total_nilai)}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="space-y-3 border-t border-fog-border pt-4">
+                  <div className="flex items-baseline justify-between text-[13.5px]">
+                    <span className="font-semibold text-graphite-fill">
+                      {isSample ? "Skor pola contoh" : "Skor pola"}
+                    </span>
+                    <span className="font-display text-[16px] font-extrabold tabular-nums text-obsidian-shell">
+                      {agency.skor !== null
+                        ? `${agency.skor} / 100`
+                        : "Belum cukup"}
+                    </span>
+                  </div>
+                  <div
+                    aria-hidden="true"
+                    className="h-2.5 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                  >
+                    <div
+                      className={`h-full rounded-[56px] ${barColor}`}
+                      style={{
+                        width: `${Math.min(Math.max(skor, 6), 100)}%`,
+                      }}
+                    />
+                  </div>
+                  <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                    <Link
+                      href={`/instansi/${agency.id}`}
+                      className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[13px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                    >
+                      Buka Temuan
+                    </Link>
+                    <Link
+                      href={`/graf?node=${encodeURIComponent(agency.id)}`}
+                      className="inline-flex min-h-[44px] items-center rounded-[56px] bg-mint-frost px-4 py-2 text-[13px] font-bold text-obsidian-shell transition-colors hover:bg-mint-whisper"
+                    >
+                      Lihat di Graf
+                    </Link>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </section>
     </main>
