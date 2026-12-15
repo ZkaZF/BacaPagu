@@ -5,16 +5,181 @@ import type {
   AgencyQuickDetail,
   AgencySummary,
   GraphData,
+  IndikatorConfigItem,
+  IndikatorConfigMap,
+  IndikatorMap,
   MetaData,
+  PenjelasanItem,
+  VendorDetail,
   VendorGraphNode,
 } from "@/lib/types";
 
+export { formatRupiahPenuh, formatRupiahRingkas } from "@/lib/format";
+
 const DATA_DIR = path.join(process.cwd(), "public", "data");
+const PIPELINE_CONFIG_DIR = path.resolve(
+  process.cwd(),
+  "..",
+  "data-pipeline",
+  "config"
+);
+const jsonCache = new Map<string, unknown>();
+
+const DEFAULT_INDIKATOR_CONFIG: IndikatorConfigMap = {
+  konsentrasi: { n_min: 8, lo: 0.25, hi: 0.6, bobot: 0.35, aktif: true },
+  rasio_hps: {
+    n_min: 10,
+    lo: 0.2,
+    hi: 0.6,
+    bobot: 0.25,
+    aktif: true,
+    rasio_dekat: 0.99,
+  },
+  peserta_tunggal: { n_min: 10, lo: 0.1, hi: 0.4, bobot: 0.25, aktif: true },
+  bawah_ambang: {
+    n_min: 15,
+    lo: 0.15,
+    hi: 0.5,
+    bobot: 0.15,
+    aktif: false,
+    T: null,
+  },
+};
 
 function readJsonFile<T>(relativePath: string): T {
+  const cached = jsonCache.get(relativePath);
+  if (cached !== undefined) {
+    return cached as T;
+  }
   const fullPath = path.join(DATA_DIR, relativePath);
   const raw = fs.readFileSync(fullPath, "utf-8");
-  return JSON.parse(raw) as T;
+  const parsed = JSON.parse(raw) as T;
+  jsonCache.set(relativePath, parsed);
+  return parsed;
+}
+
+function parseYamlScalar(rawValue: string): string | number | boolean | null {
+  const v = rawValue.trim().replace(/^['"]|['"]$/g, "");
+  if (v === "null" || v === "~") return null;
+  if (v === "true") return true;
+  if (v === "false") return false;
+  const num = Number(v);
+  if (v !== "" && Number.isFinite(num)) return num;
+  return v;
+}
+
+export function getIndikatorConfig(): IndikatorConfigMap {
+  const cacheKey = "__indikator_yaml__";
+  const cached = jsonCache.get(cacheKey);
+  if (cached !== undefined) {
+    return cached as IndikatorConfigMap;
+  }
+
+  const config: IndikatorConfigMap = {
+    konsentrasi: { ...DEFAULT_INDIKATOR_CONFIG.konsentrasi },
+    rasio_hps: { ...DEFAULT_INDIKATOR_CONFIG.rasio_hps },
+    peserta_tunggal: { ...DEFAULT_INDIKATOR_CONFIG.peserta_tunggal },
+    bawah_ambang: { ...DEFAULT_INDIKATOR_CONFIG.bawah_ambang },
+  };
+
+  const yamlPath = path.join(PIPELINE_CONFIG_DIR, "indikator.yaml");
+  if (fs.existsSync(yamlPath)) {
+    const raw = fs.readFileSync(yamlPath, "utf-8");
+    for (const line of raw.split(/\r?\n/)) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith("#")) continue;
+      const match = trimmed.match(/^([a-z_]+)\s*:\s*\{(.+)\}\s*$/);
+      if (!match) continue;
+      const key = match[1] as keyof IndikatorMap;
+      if (!(key in config)) continue;
+
+      const parsedItem: Record<string, string | number | boolean | null> = {};
+      for (const pair of match[2].split(",")) {
+        const kv = pair.match(/^\s*([A-Za-z_]+)\s*:\s*(.+?)\s*$/);
+        if (!kv) continue;
+        parsedItem[kv[1]] = parseYamlScalar(kv[2]);
+      }
+
+      const target: IndikatorConfigItem = { ...config[key] };
+      if (typeof parsedItem.n_min === "number") target.n_min = parsedItem.n_min;
+      if (typeof parsedItem.lo === "number") target.lo = parsedItem.lo;
+      if (typeof parsedItem.hi === "number") target.hi = parsedItem.hi;
+      if (typeof parsedItem.bobot === "number") target.bobot = parsedItem.bobot;
+      if (typeof parsedItem.aktif === "boolean") target.aktif = parsedItem.aktif;
+      if (typeof parsedItem.rasio_dekat === "number") {
+        target.rasio_dekat = parsedItem.rasio_dekat;
+      }
+      if ("T" in parsedItem) {
+        target.T = typeof parsedItem.T === "number" ? parsedItem.T : null;
+      }
+      config[key] = target;
+    }
+  }
+
+  jsonCache.set(cacheKey, config);
+  return config;
+}
+
+export function getPenjelasanConfig(): Partial<
+  Record<keyof IndikatorMap, PenjelasanItem>
+> {
+  const cacheKey = "__penjelasan_yaml__";
+  const cached = jsonCache.get(cacheKey);
+  if (cached !== undefined) {
+    return cached as Partial<Record<keyof IndikatorMap, PenjelasanItem>>;
+  }
+
+  const result: Partial<Record<keyof IndikatorMap, PenjelasanItem>> = {};
+  const yamlPath = path.join(PIPELINE_CONFIG_DIR, "penjelasan.yaml");
+  if (fs.existsSync(yamlPath)) {
+    const raw = fs.readFileSync(yamlPath, "utf-8");
+    let currentKey: keyof IndikatorMap | null = null;
+    const partial: Partial<
+      Record<keyof IndikatorMap, Partial<PenjelasanItem>>
+    > = {};
+
+    for (const line of raw.split(/\r?\n/)) {
+      if (!line.trim() || line.trim().startsWith("#")) continue;
+      const topMatch = line.match(/^([a-z_]+)\s*:\s*$/);
+      if (topMatch) {
+        const k = topMatch[1] as keyof IndikatorMap;
+        if (k in DEFAULT_INDIKATOR_CONFIG) {
+          currentKey = k;
+          partial[k] = partial[k] ?? {};
+        } else {
+          currentKey = null;
+        }
+        continue;
+      }
+      if (currentKey) {
+        const subMatch = line.match(/^\s+([a-z_]+)\s*:\s*(.+?)\s*$/);
+        if (subMatch) {
+          const field = subMatch[1] as keyof PenjelasanItem;
+          const val = subMatch[2].trim().replace(/^['"]|['"]$/g, "");
+          if (
+            field === "pola" ||
+            field === "penjelasan_lain" ||
+            field === "pertanyaan"
+          ) {
+            partial[currentKey]![field] = val;
+          }
+        }
+      }
+    }
+
+    for (const [key, item] of Object.entries(partial)) {
+      if (item?.pola && item.penjelasan_lain && item.pertanyaan) {
+        result[key as keyof IndikatorMap] = {
+          pola: item.pola,
+          penjelasan_lain: item.penjelasan_lain,
+          pertanyaan: item.pertanyaan,
+        };
+      }
+    }
+  }
+
+  jsonCache.set(cacheKey, result);
+  return result;
 }
 
 export function getMeta(): MetaData {
@@ -27,34 +192,94 @@ export function getAgencies(): AgencySummary[] {
 
 export function getAgencyDetail(id: string): AgencyDetail | null {
   const safeId = id.replace(/[^a-zA-Z0-9_-]/g, "");
-  const filePath = path.join(DATA_DIR, "agency", `${safeId}.json`);
+  const relativePath = path.join("agency", `${safeId}.json`);
+  const cached = jsonCache.get(relativePath);
+  if (cached !== undefined) {
+    return cached as AgencyDetail | null;
+  }
+  const filePath = path.join(DATA_DIR, relativePath);
   if (!fs.existsSync(filePath)) {
+    jsonCache.set(relativePath, null);
     return null;
   }
-  return JSON.parse(fs.readFileSync(filePath, "utf-8")) as AgencyDetail;
+  const parsed = JSON.parse(fs.readFileSync(filePath, "utf-8")) as AgencyDetail;
+  jsonCache.set(relativePath, parsed);
+  return parsed;
 }
 
 export function getGraphData(): GraphData {
   return readJsonFile<GraphData>("graph.json");
 }
 
-export function getAgencyQuickDetails(): Record<string, AgencyQuickDetail> {
-  const agencies = getAgencies();
+export function getVendorDetail(id: string): VendorDetail | null {
+  const safeId = id.replace(/[^a-zA-Z0-9_-]/g, "");
+  const relativePath = path.join("vendor", `${safeId}.json`);
+  const cached = jsonCache.get(relativePath);
+  if (cached !== undefined) {
+    return cached as VendorDetail | null;
+  }
+  const filePath = path.join(DATA_DIR, relativePath);
+  if (!fs.existsSync(filePath)) {
+    jsonCache.set(relativePath, null);
+    return null;
+  }
+  const parsed = JSON.parse(fs.readFileSync(filePath, "utf-8")) as VendorDetail;
+  jsonCache.set(relativePath, parsed);
+  return parsed;
+}
+
+export function getAllVendorIds(): string[] {
+  const ids = new Set<string>(getVendorNodes().map((node) => node.id));
+  const vendorDir = path.join(DATA_DIR, "vendor");
+  if (fs.existsSync(vendorDir)) {
+    for (const entry of fs.readdirSync(vendorDir)) {
+      if (entry.endsWith(".json")) {
+        ids.add(entry.slice(0, -5));
+      }
+    }
+  }
+  return [...ids].sort();
+}
+
+export function getVendorLabelMap(): Map<string, string> {
   const graph = getGraphData();
-  const vendorLabelMap = new Map(
+  const map = new Map<string, string>(
     graph.nodes
       .filter((node): node is VendorGraphNode => node.type === "vendor")
       .map((node) => [node.id, node.label])
   );
+  const vendorDir = path.join(DATA_DIR, "vendor");
+  if (fs.existsSync(vendorDir)) {
+    for (const entry of fs.readdirSync(vendorDir)) {
+      if (!entry.endsWith(".json")) continue;
+      const id = entry.slice(0, -5);
+      if (map.has(id)) continue;
+      const detail = getVendorDetail(id);
+      if (detail?.nama) {
+        map.set(id, detail.nama);
+      }
+    }
+  }
+  return map;
+}
+
+export function getAgencyQuickDetails(): Record<string, AgencyQuickDetail> {
+  const graph = getGraphData();
+  const graphAgencyIds = new Set(
+    graph.nodes
+      .filter((node) => node.type === "agency")
+      .map((node) => node.id)
+  );
+  const vendorLabelMap = getVendorLabelMap();
 
   const result: Record<string, AgencyQuickDetail> = {};
-  for (const agency of agencies) {
-    const detail = getAgencyDetail(agency.id);
+  for (const agencyId of graphAgencyIds) {
+    const detail = getAgencyDetail(agencyId);
     if (!detail) continue;
 
     const top = detail.top_vendor[0];
-    result[agency.id] = {
-      id: agency.id,
+    result[agencyId] = {
+      id: agencyId,
       indikator: detail.indikator,
       topVendor: top
         ? {
@@ -79,18 +304,28 @@ export function getVendorNodes(): VendorGraphNode[] {
 
 export function getVendorById(id: string) {
   const graph = getGraphData();
-  const vendor = graph.nodes.find(
-    (node): node is VendorGraphNode => node.type === "vendor" && node.id === id
-  );
-  if (!vendor) {
-    return null;
-  }
-
   const agencyMap = new Map(
     getAgencies().map((agency) => [agency.id, agency])
   );
+  const graphVendor = graph.nodes.find(
+    (node): node is VendorGraphNode => node.type === "vendor" && node.id === id
+  );
+  const detail = getVendorDetail(id);
 
-  const relasi = graph.edges
+  if (!graphVendor && !detail) {
+    return null;
+  }
+
+  const vendor: VendorGraphNode = graphVendor ?? {
+    id: detail!.id,
+    type: "vendor",
+    label: detail!.nama,
+    value: detail!.total_nilai,
+    x: 0,
+    y: 0,
+  };
+
+  const relasiFromGraph = graph.edges
     .filter((edge) => edge.target === id || edge.source === id)
     .map((edge) => {
       const agencyId = edge.source === id ? edge.target : edge.source;
@@ -104,25 +339,20 @@ export function getVendorById(id: string) {
       };
     });
 
+  const relasi =
+    relasiFromGraph.length > 0
+      ? relasiFromGraph
+      : (detail?.instansi ?? []).map((item) => ({
+          agencyId: item.agency_id,
+          agencyNama: agencyMap.get(item.agency_id)?.nama ?? item.agency_id,
+          value: item.nilai,
+          count: item.n,
+          tahun: [] as number[],
+        }));
+
   return {
     vendor,
     relasi,
+    detail,
   };
-}
-
-export function formatRupiahRingkas(nilai: number): string {
-  if (nilai >= 1_000_000_000_000) {
-    return `Rp${(nilai / 1_000_000_000_000).toFixed(1).replace(".", ",")} T`;
-  }
-  if (nilai >= 1_000_000_000) {
-    return `Rp${(nilai / 1_000_000_000).toFixed(1).replace(".", ",")} M`;
-  }
-  if (nilai >= 1_000_000) {
-    return `Rp${(nilai / 1_000_000).toFixed(1).replace(".", ",")} Jt`;
-  }
-  return `Rp${nilai.toLocaleString("id-ID")}`;
-}
-
-export function formatRupiahPenuh(nilai: number): string {
-  return `Rp${nilai.toLocaleString("id-ID")}`;
 }
