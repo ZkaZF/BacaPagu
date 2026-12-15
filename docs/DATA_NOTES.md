@@ -7,7 +7,7 @@ Diisi dari hasil nyata (`audit_kolom.py` dan analisis awal atas berkas CSV di `d
 - Rantai data: LKPP (SPSE/LPSE) → ICW/Opentender → registri Open Contracting Partnership (OCP) → berkas CSV yang kita unduh. Jadi ini sumber turunan, bukan unduhan langsung dari LKPP.
 - Menurut halaman publikasi (dicek 12 Des 2026): rentang data Jan 1970–Jul 2025; terakhir diambil OCP dari Opentender 3 Agu 2026 (diperbarui bulanan); pemeriksaan kualitas terakhir Nov 2021. Tanggal 3 Agu 2026 adalah versi data yang kita pegang.
 - Format: CSV per tahun (arsip `.tar.gz`), tahun 2023, 2024, 2025
-- Tanggal unduh oleh kita: **isi sendiri**
+- Tanggal unduh oleh kita: 13 Des 2026
 - Struktur: `main.csv` plus tabel anak (`awards.csv`, `awards_suppliers.csv`, `parties*.csv`, dll.) yang terhubung lewat kolom `main_ocid`.
 
 | Tahun | Baris `main.csv` | Isi |
