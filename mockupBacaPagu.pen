@@ -146,10 +146,8 @@
           "id": "luvNX",
           "name": "Badge / Tingkat Rendah",
           "reusable": true,
-          "fill": "$mint-frost",
+          "fill": "$graphite-fill",
           "cornerRadius": "$radius-pill",
-          "stroke": "$stone-border",
-          "strokeWidth": 1,
           "gap": 6,
           "padding": [
             6,
@@ -165,17 +163,17 @@
               "height": 14,
               "icon": "circle-check",
               "library": "lucide",
-              "fill": "$graphite-fill"
+              "fill": "$pure-white"
             },
             {
               "type": "text",
               "id": "QgRRl",
               "name": "Text",
-              "fill": "$graphite-fill",
+              "fill": "$pure-white",
               "content": "Rendah",
               "fontFamily": "$font-aeonikfono",
               "fontSize": 12,
-              "fontWeight": "500"
+              "fontWeight": "700"
             }
           ]
         },
@@ -801,7 +799,7 @@
                           "id": "D9bG7M",
                           "name": "Mod Label",
                           "fill": "$obsidian-shell",
-                          "content": "I1 Konsentrasi",
+                          "content": "Konsentrasi",
                           "fontFamily": "$font-aeonikfono",
                           "fontSize": 11,
                           "fontWeight": "500"
@@ -827,7 +825,7 @@
                           "id": "qYRnD",
                           "name": "Mod Label",
                           "fill": "$obsidian-shell",
-                          "content": "I2 Rasio HPS",
+                          "content": "Rasio HPS",
                           "fontFamily": "$font-aeonikfono",
                           "fontSize": 11,
                           "fontWeight": "500"
@@ -853,7 +851,7 @@
                           "id": "sCEhP",
                           "name": "Mod Label",
                           "fill": "$obsidian-shell",
-                          "content": "I3 Peserta Tunggal",
+                          "content": "Peserta Tunggal",
                           "fontFamily": "$font-aeonikfono",
                           "fontSize": 11,
                           "fontWeight": "500"
@@ -7143,8 +7141,6 @@
                   "name": "2023–2025",
                   "fill": "$deep-abyss",
                   "cornerRadius": "$radius-pill",
-                  "stroke": "$graphite-fill",
-                  "strokeWidth": 1,
                   "padding": [
                     8,
                     12
@@ -7158,7 +7154,7 @@
                       "content": "2023–2025",
                       "fontFamily": "$font-aeonik",
                       "fontSize": 12,
-                      "fontWeight": "normal"
+                      "fontWeight": "700"
                     }
                   ]
                 },
@@ -7168,8 +7164,6 @@
                   "name": "Tingkat: Semua",
                   "fill": "$deep-abyss",
                   "cornerRadius": "$radius-pill",
-                  "stroke": "$graphite-fill",
-                  "strokeWidth": 1,
                   "padding": [
                     8,
                     12
@@ -7183,7 +7177,7 @@
                       "content": "Tingkat: Semua",
                       "fontFamily": "$font-aeonik",
                       "fontSize": 12,
-                      "fontWeight": "normal"
+                      "fontWeight": "700"
                     }
                   ]
                 },
@@ -7193,8 +7187,6 @@
                   "name": "Urut: Skor",
                   "fill": "$deep-abyss",
                   "cornerRadius": "$radius-pill",
-                  "stroke": "$graphite-fill",
-                  "strokeWidth": 1,
                   "padding": [
                     8,
                     12
@@ -7208,7 +7200,7 @@
                       "content": "Urut: Skor",
                       "fontFamily": "$font-aeonik",
                       "fontSize": 12,
-                      "fontWeight": "normal"
+                      "fontWeight": "700"
                     }
                   ]
                 }
@@ -7538,11 +7530,11 @@
     },
     "font-aeonik": {
       "type": "string",
-      "value": "Inter"
+      "value": "Plus Jakarta Sans"
     },
     "font-aeonikfono": {
       "type": "string",
-      "value": "Inter"
+      "value": "Archivo"
     },
     "radius-pill": {
       "type": "number",
