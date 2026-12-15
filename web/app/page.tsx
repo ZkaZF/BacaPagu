@@ -1,13 +1,19 @@
 import Link from "next/link";
 import { BadgeLevel } from "@/components/BadgeLevel";
 import { EntityEmblem } from "@/components/EntityEmblem";
-import { getAgencies, getGraphData, getMeta } from "@/lib/data";
+import {
+  getAgencies,
+  getGraphData,
+  getIndikatorConfig,
+  getMeta,
+} from "@/lib/data";
 import { formatRupiahRingkas, isSampleDataset } from "@/lib/format";
 
 export default function HomePage() {
   const meta = getMeta();
   const agencies = getAgencies();
   const graph = getGraphData();
+  const indikatorConfig = getIndikatorConfig();
   const isSample = isSampleDataset(meta.versi_data, meta.sumber);
 
   const tahunMin = meta.tahun.length > 0 ? Math.min(...meta.tahun) : null;
@@ -183,7 +189,7 @@ export default function HomePage() {
               <div className="grid grid-cols-3 gap-2">
                 <Link
                   href="/metodologi#indikator"
-                  className="flex min-h-[42px] items-center justify-center rounded-[12px] bg-neon-pulse px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] text-obsidian-shell transition-opacity hover:opacity-90"
+                  className="flex min-h-[42px] items-center justify-center rounded-[12px] bg-mint-whisper px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] text-obsidian-shell transition-opacity hover:opacity-90"
                 >
                   Konsentrasi
                 </Link>
@@ -195,9 +201,15 @@ export default function HomePage() {
                 </Link>
                 <Link
                   href="/metodologi#indikator"
-                  className="flex min-h-[42px] items-center justify-center rounded-[12px] bg-signal-yellow px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] text-obsidian-shell transition-opacity hover:opacity-90"
+                  className={`flex min-h-[42px] items-center justify-center rounded-[12px] px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] transition-opacity hover:opacity-90 ${
+                    indikatorConfig.peserta_tunggal.aktif
+                      ? "bg-signal-yellow text-obsidian-shell"
+                      : "bg-charcoal text-fog-border"
+                  }`}
                 >
-                  Peserta Tunggal
+                  {indikatorConfig.peserta_tunggal.aktif
+                    ? "Peserta Tunggal"
+                    : "I3 Nonaktif"}
                 </Link>
               </div>
             </aside>
@@ -330,17 +342,19 @@ export default function HomePage() {
                         : "Belum cukup"}
                     </span>
                   </div>
-                  <div
-                    aria-hidden="true"
-                    className="h-2.5 w-full overflow-hidden rounded-[56px] bg-mint-frost"
-                  >
+                  {agency.skor !== null && (
                     <div
-                      className={`h-full rounded-[56px] ${barColor}`}
-                      style={{
-                        width: `${Math.min(Math.max(skor, 6), 100)}%`,
-                      }}
-                    />
-                  </div>
+                      aria-hidden="true"
+                      className="h-2.5 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                    >
+                      <div
+                        className={`h-full rounded-[56px] ${barColor}`}
+                        style={{
+                          width: `${Math.min(Math.max(skor, 6), 100)}%`,
+                        }}
+                      />
+                    </div>
+                  )}
                   <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
                     <Link
                       href={`/instansi/${agency.id}`}

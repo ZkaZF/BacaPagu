@@ -1,0 +1,22 @@
+{
+  "id": "vd-1077",
+  "nama": "CV Sendiko Lancar Langgeng",
+  "n_kontrak": 1,
+  "total_nilai": 3527134773,
+  "rasio_rata_rata": 0.9768,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 3527134773
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Berkala Jalan Keseneng - Candiyasan (118) (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 3527134773,
+      "tahun": 2023
+    }
+  ]
+}

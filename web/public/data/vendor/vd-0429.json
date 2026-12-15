@@ -1,0 +1,34 @@
+{
+  "id": "vd-0429",
+  "nama": "CV. DUTA KINARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1374554863,
+  "rasio_rata_rata": 0.8859,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1374554863
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SDN Cisuru 05 Kec. Cipari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 677335942,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Panikel 01 dan Panikel 03 Kec. Kampunglaut (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 353366305,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Kelas SMPN 3 dan SMPN 6 Kroya (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 343852616,
+      "tahun": 2023
+    }
+  ]
+}

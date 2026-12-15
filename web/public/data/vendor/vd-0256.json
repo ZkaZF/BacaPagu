@@ -1,0 +1,39 @@
+{
+  "id": "vd-0256",
+  "nama": "CV. BERKAH JAYA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 1649837834,
+  "rasio_rata_rata": 0.8831,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 1044876834
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 604961000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan perbaikan jalan rabat beton Gang Kakap Merah dan Gang Mawar Kelurahan Karangasem Utara Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 1044876834,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Jl. Arjuna RT 02-03 RW 12 Karangalit Kelurahan Dukuh",
+      "agency_id": "ag-0032",
+      "nilai": 330658000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RT 04 RW 02 Kelurahan Sidorejo Kidul (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 274303000,
+      "tahun": 2023
+    }
+  ]
+}

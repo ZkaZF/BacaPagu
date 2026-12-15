@@ -103,7 +103,7 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       - run: pytest -q
-      - run: python validate_output.py ../web/public/data
+      - run: python validate_output.py ../web/public/data --require
 
   ci-gate:
     name: CI Gate

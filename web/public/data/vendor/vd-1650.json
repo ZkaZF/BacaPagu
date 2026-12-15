@@ -1,0 +1,28 @@
+{
+  "id": "vd-1650",
+  "nama": "SUMBER MITRA JAYA",
+  "n_kontrak": 2,
+  "total_nilai": 7004756000,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 7004756000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Puskesmas Kramat",
+      "agency_id": "ag-0026",
+      "nilai": 4148757000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Kramat",
+      "agency_id": "ag-0026",
+      "nilai": 2855999000,
+      "tahun": 2023
+    }
+  ]
+}

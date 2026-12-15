@@ -1,0 +1,51 @@
+{
+  "id": "vd-0034",
+  "nama": "BAGAS PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 6278159200,
+  "rasio_rata_rata": 0.8701,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 4365310092
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 1912849108
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Krenceng Kab. Purbalingga (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 2610236365,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Blukar (Kab. Kendal)",
+      "agency_id": "ag-0036",
+      "nilai": 1755073727,
+      "tahun": 2023
+    },
+    {
+      "nama": "KONSTRUKSI GEDUNG LABKESDA",
+      "agency_id": "ag-0021",
+      "nilai": 892497069,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirta Anugerah)",
+      "agency_id": "ag-0021",
+      "nilai": 704432409,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Girirejo Kecamatan Ngombol",
+      "agency_id": "ag-0021",
+      "nilai": 315919630,
+      "tahun": 2023
+    }
+  ]
+}

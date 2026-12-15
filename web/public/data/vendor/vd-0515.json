@@ -1,0 +1,22 @@
+{
+  "id": "vd-0515",
+  "nama": "CV HANAN JAYA",
+  "n_kontrak": 1,
+  "total_nilai": 921017085,
+  "rasio_rata_rata": 0.8503,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 921017085
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyempurnaan Rumah Pompa Gebang 2",
+      "agency_id": "ag-0035",
+      "nilai": 921017085,
+      "tahun": 2023
+    }
+  ]
+}

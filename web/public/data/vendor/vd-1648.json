@@ -1,0 +1,33 @@
+{
+  "id": "vd-1648",
+  "nama": "Subur Makmur",
+  "n_kontrak": 2,
+  "total_nilai": 10149573667,
+  "rasio_rata_rata": 0.9578,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 5271795890
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 4877777777
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Rumah Kemasan",
+      "agency_id": "ag-0023",
+      "nilai": 5271795890,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Praktek Balai Latihan Kerja Dinas Ketenagakerjaan Kabupaten Batang",
+      "agency_id": "ag-0003",
+      "nilai": 4877777777,
+      "tahun": 2023
+    }
+  ]
+}

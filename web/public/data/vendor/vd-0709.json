@@ -1,0 +1,44 @@
+{
+  "id": "vd-0709",
+  "nama": "CV.Mahottama",
+  "n_kontrak": 3,
+  "total_nilai": 1055311526,
+  "rasio_rata_rata": 0.9501,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 435538026
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 332500500
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 287273000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Survey Kondisi Jalan Kabupaten",
+      "agency_id": "ag-0009",
+      "nilai": 435538026,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa konsultansi Penyusunan Peta Jaringan Jalan",
+      "agency_id": "ag-0013",
+      "nilai": 332500500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemutakhiran Data Kondisi Ruas Jalan Kabupaten Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 287273000,
+      "tahun": 2023
+    }
+  ]
+}

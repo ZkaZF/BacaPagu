@@ -1,0 +1,45 @@
+{
+  "id": "vd-1320",
+  "nama": "HASTA WIGUNA TATA",
+  "n_kontrak": 4,
+  "total_nilai": 1545482478,
+  "rasio_rata_rata": 0.9977,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 1146649227
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 398833251
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Pembangunan Kantor Pemerintah Daerah Terpadu Kabupaten Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 897680227,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultan Pengawas Kegiatan Kontraktual (Penugasan) - Tematik 01 (Sentra IKM Batik)",
+      "agency_id": "ag-0024",
+      "nilai": 248969000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Manajemen Konstruksi Rehabilitasi Gor Gelarsena",
+      "agency_id": "ag-0014",
+      "nilai": 199521251,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Manajemen Konstruksi Pembangunan Mojayan (lantas)",
+      "agency_id": "ag-0014",
+      "nilai": 199312000,
+      "tahun": 2023
+    }
+  ]
+}

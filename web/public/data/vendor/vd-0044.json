@@ -1,0 +1,34 @@
+{
+  "id": "vd-0044",
+  "nama": "BINA KARYA GRAHA",
+  "n_kontrak": 3,
+  "total_nilai": 3177483669,
+  "rasio_rata_rata": 0.7969,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 3177483669
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket X",
+      "agency_id": "ag-0034",
+      "nilai": 1095571369,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket IV",
+      "agency_id": "ag-0034",
+      "nilai": 1051903204,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket III",
+      "agency_id": "ag-0034",
+      "nilai": 1030009096,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0055",
+  "nama": "CAKRA UTAMA KARSA",
+  "n_kontrak": 3,
+  "total_nilai": 6190335000,
+  "rasio_rata_rata": 0.9694,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 6190335000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Penggung - Ceper",
+      "agency_id": "ag-0014",
+      "nilai": 2966540000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Selogringging - Cokro",
+      "agency_id": "ag-0014",
+      "nilai": 2013301000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Janti - Cokro",
+      "agency_id": "ag-0014",
+      "nilai": 1210494000,
+      "tahun": 2023
+    }
+  ]
+}

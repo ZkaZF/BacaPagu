@@ -1,0 +1,22 @@
+{
+  "id": "vd-1512",
+  "nama": "PT.JAYA SEMANGGI ENJINIRING",
+  "n_kontrak": 1,
+  "total_nilai": 55777777777,
+  "rasio_rata_rata": 0.8427,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 55777777777
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung B Tahap I RSUD Hj. Anna Lasmanah Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 55777777777,
+      "tahun": 2023
+    }
+  ]
+}

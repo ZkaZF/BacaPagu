@@ -1,0 +1,137 @@
+{
+  "id": "ag-0025",
+  "nama": "Pemda Kabupaten Sukoharjo",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 108,
+  "total_nilai": 166193761264,
+  "skor": 10,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.3078,
+      "skor": 0.1652,
+      "n": 108,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0185,
+      "skor": 0.0,
+      "n": 108,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1513",
+      "nilai": 51160000000,
+      "porsi": 0.3078,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0667",
+      "nilai": 12654190765,
+      "porsi": 0.0761,
+      "n": 7
+    },
+    {
+      "vendor_id": "vd-1396",
+      "nilai": 11918736000,
+      "porsi": 0.0717,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1536",
+      "nilai": 9512184000,
+      "porsi": 0.0572,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1215",
+      "nilai": 8996091000,
+      "porsi": 0.0541,
+      "n": 4
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 108,
+      "nilai": 166193761264
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan GOR Type B Kabupaten Sukoharjo",
+      "vendor_id": "vd-1513",
+      "nilai": 51160000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Taman Budaya Sukoharjo",
+      "vendor_id": "vd-1396",
+      "nilai": 11918736000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Parkir dan Taman Plaza Tahap 2",
+      "vendor_id": "vd-1536",
+      "nilai": 9512184000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Bleki 1 dan 2",
+      "vendor_id": "vd-1215",
+      "nilai": 5940691000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Telukan - Cuplik",
+      "vendor_id": "vd-0565",
+      "nilai": 4985385666,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sidan-Kayuapak",
+      "vendor_id": "vd-0667",
+      "nilai": 3778762000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gentan - Bekonang",
+      "vendor_id": "vd-0241",
+      "nilai": 3508619000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Mulur - Sidan",
+      "vendor_id": "vd-1652",
+      "nilai": 2774699000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bekonang - Mojo",
+      "vendor_id": "vd-0667",
+      "nilai": 2771259000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Wirun - Palur",
+      "vendor_id": "vd-0069",
+      "nilai": 2719074000,
+      "tahun": 2023
+    }
+  ]
+}

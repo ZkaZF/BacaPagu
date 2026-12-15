@@ -1,0 +1,46 @@
+{
+  "id": "vd-1164",
+  "nama": "CV.TAPAK LIMAN",
+  "n_kontrak": 5,
+  "total_nilai": 3862377650,
+  "rasio_rata_rata": 0.9676,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 3862377650
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Pekerjaan Konstruksi Bangunan TIC, termasuk Ruang Serbaguna dan Kantor Pengelola) (Jatimalang) (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 1943970306,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Pekacangan Kecamatan Bener",
+      "agency_id": "ag-0021",
+      "nilai": 764739043,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 39 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 543658068,
+      "tahun": 2023
+    },
+    {
+      "nama": "KONSTRUKSI GEDUNG REHAB GUDANG FARMASI",
+      "agency_id": "ag-0021",
+      "nilai": 397169368,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Tambakrejo Kecamatan Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 212840865,
+      "tahun": 2023
+    }
+  ]
+}

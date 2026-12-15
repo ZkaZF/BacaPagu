@@ -276,17 +276,19 @@ export function AgencyRankingClient({
                     </div>
                   </div>
 
-                  <div
-                    aria-hidden="true"
-                    className="mt-3 h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
-                  >
+                  {agency.skor !== null && (
                     <div
-                      className={`h-full rounded-[56px] ${getScoreBarClass(agency.tingkat)}`}
-                      style={{
-                        width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
-                      }}
-                    />
-                  </div>
+                      aria-hidden="true"
+                      className="mt-3 h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                    >
+                      <div
+                        className={`h-full rounded-[56px] ${getScoreBarClass(agency.tingkat)}`}
+                        style={{
+                          width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
+                        }}
+                      />
+                    </div>
+                  )}
 
                   <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
                     <Link
@@ -379,17 +381,19 @@ export function AgencyRankingClient({
                               ? `${agency.skor} / 100`
                               : "Belum cukup"}
                           </p>
-                          <div
-                            aria-hidden="true"
-                            className="h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
-                          >
+                          {agency.skor !== null && (
                             <div
-                              className={`h-full rounded-[56px] ${getScoreBarClass(agency.tingkat)}`}
-                              style={{
-                                width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
-                              }}
-                            />
-                          </div>
+                              aria-hidden="true"
+                              className="h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                            >
+                              <div
+                                className={`h-full rounded-[56px] ${getScoreBarClass(agency.tingkat)}`}
+                                style={{
+                                  width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
+                                }}
+                              />
+                            </div>
+                          )}
                         </div>
                       </td>
                       <td className="px-5 py-4 font-bold tabular-nums text-obsidian-shell">

@@ -1,32 +1,362 @@
 [
   {
     "id": "ag-0001",
-    "nama": "Dinas Contoh Pekerjaan Umum",
-    "tipe": "kota",
-    "wilayah": "Contoh Wilayah",
-    "n_paket": 128,
-    "total_nilai": 45200000000,
+    "nama": "Pemda Kabupaten Banjarnegara",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 16,
+    "total_nilai": 68951373711,
     "skor": 58,
     "tingkat": "sedang"
   },
   {
     "id": "ag-0002",
-    "nama": "Dinas Contoh Kesehatan",
-    "tipe": "kota",
-    "wilayah": "Contoh Wilayah",
-    "n_paket": 54,
-    "total_nilai": 19800000000,
-    "skor": 24,
+    "nama": "Pemda Kabupaten Banyumas",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 137,
+    "total_nilai": 109892113200,
+    "skor": 16,
     "tingkat": "rendah"
   },
   {
     "id": "ag-0003",
-    "nama": "Dinas Contoh Perhubungan",
-    "tipe": "provinsi",
-    "wilayah": "Contoh Wilayah",
-    "n_paket": 32,
-    "total_nilai": 11400000000,
-    "skor": 72,
+    "nama": "Pemda Kabupaten Batang",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 58,
+    "total_nilai": 42331165557,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0004",
+    "nama": "Pemda Kabupaten Blora",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 188,
+    "total_nilai": 126233065004,
+    "skor": 4,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0005",
+    "nama": "Pemda Kabupaten Boyolali",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 12,
+    "total_nilai": 22725010617,
+    "skor": 27,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0006",
+    "nama": "Pemda Kabupaten Brebes",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 88,
+    "total_nilai": 106105051680,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0007",
+    "nama": "Pemda Kabupaten Cilacap",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 329,
+    "total_nilai": 221980944504,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0008",
+    "nama": "Pemda Kabupaten Demak",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 11,
+    "total_nilai": 11864818447,
+    "skor": 73,
     "tingkat": "tinggi"
+  },
+  {
+    "id": "ag-0009",
+    "nama": "Pemda Kabupaten Grobogan",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 157,
+    "total_nilai": 169487943195,
+    "skor": 4,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0010",
+    "nama": "Pemda Kabupaten Jepara",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 13,
+    "total_nilai": 11550620406,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0011",
+    "nama": "Pemda Kabupaten Karanganyar",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 42,
+    "total_nilai": 84909195732,
+    "skor": 13,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0012",
+    "nama": "Pemda Kabupaten Kebumen",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 3,
+    "total_nilai": 10671549565,
+    "skor": null,
+    "tingkat": null
+  },
+  {
+    "id": "ag-0013",
+    "nama": "Pemda Kabupaten Kendal",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 70,
+    "total_nilai": 191275505780,
+    "skor": 29,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0014",
+    "nama": "Pemda Kabupaten Klaten",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 143,
+    "total_nilai": 249042621622,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0015",
+    "nama": "Pemda Kabupaten Kudus",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 49,
+    "total_nilai": 74472919108,
+    "skor": 5,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0016",
+    "nama": "Pemda Kabupaten Magelang",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 57,
+    "total_nilai": 144871306266,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0017",
+    "nama": "Pemda Kabupaten Pati",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 14,
+    "total_nilai": 27332740106,
+    "skor": 29,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0018",
+    "nama": "Pemda Kabupaten Pekalongan",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 128,
+    "total_nilai": 150842396408,
+    "skor": 49,
+    "tingkat": "sedang"
+  },
+  {
+    "id": "ag-0019",
+    "nama": "Pemda Kabupaten Pemalang",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 65,
+    "total_nilai": 89663254560,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0020",
+    "nama": "Pemda Kabupaten Purbalingga",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 56,
+    "total_nilai": 44465128247,
+    "skor": 5,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0021",
+    "nama": "Pemda Kabupaten Purworejo",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 133,
+    "total_nilai": 177739726728,
+    "skor": 35,
+    "tingkat": "sedang"
+  },
+  {
+    "id": "ag-0022",
+    "nama": "Pemda Kabupaten Rembang",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 79,
+    "total_nilai": 59408080673,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0023",
+    "nama": "Pemda Kabupaten Semarang",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 84,
+    "total_nilai": 78999639981,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0024",
+    "nama": "Pemda Kabupaten Sragen",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 120,
+    "total_nilai": 302518827926,
+    "skor": 13,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0025",
+    "nama": "Pemda Kabupaten Sukoharjo",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 108,
+    "total_nilai": 166193761264,
+    "skor": 10,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0026",
+    "nama": "Pemda Kabupaten Tegal",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 108,
+    "total_nilai": 96331251731,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0027",
+    "nama": "Pemda Kabupaten Temanggung",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 122,
+    "total_nilai": 100241217536,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0028",
+    "nama": "Pemda Kabupaten Wonogiri",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 94,
+    "total_nilai": 222881808605,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0029",
+    "nama": "Pemda Kabupaten Wonosobo",
+    "tipe": "kabupaten",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 67,
+    "total_nilai": 92303764799,
+    "skor": 16,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0030",
+    "nama": "Pemda Kota Magelang",
+    "tipe": "kota",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 53,
+    "total_nilai": 49405590347,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0031",
+    "nama": "Pemda Kota Pekalongan",
+    "tipe": "kota",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 36,
+    "total_nilai": 61645648228,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0032",
+    "nama": "Pemda Kota Salatiga",
+    "tipe": "kota",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 49,
+    "total_nilai": 44727809745,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0033",
+    "nama": "Pemda Kota Semarang",
+    "tipe": "kota",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 107,
+    "total_nilai": 258666239675,
+    "skor": 0,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0034",
+    "nama": "Pemda Kota Surakarta",
+    "tipe": "kota",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 128,
+    "total_nilai": 380923206797,
+    "skor": 19,
+    "tingkat": "rendah"
+  },
+  {
+    "id": "ag-0035",
+    "nama": "Pemda Kota Tegal",
+    "tipe": "kota",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 24,
+    "total_nilai": 40406994253,
+    "skor": 40,
+    "tingkat": "sedang"
+  },
+  {
+    "id": "ag-0036",
+    "nama": "Pemda Provinsi Jawa Tengah",
+    "tipe": "provinsi",
+    "wilayah": "Jawa Tengah",
+    "n_paket": 206,
+    "total_nilai": 594883392581,
+    "skor": 0,
+    "tingkat": "rendah"
   }
 ]

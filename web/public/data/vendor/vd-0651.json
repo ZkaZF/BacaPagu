@@ -1,0 +1,39 @@
+{
+  "id": "vd-0651",
+  "nama": "CV. KURNIA",
+  "n_kontrak": 3,
+  "total_nilai": 1964379387,
+  "rasio_rata_rata": 0.8866,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 1677768688
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 286610699
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 4 BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 1087297111,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI WINDUAJI 03 KEC. PAGUYANGAN",
+      "agency_id": "ag-0006",
+      "nilai": 590471577,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 4 KEMLOKO",
+      "agency_id": "ag-0027",
+      "nilai": 286610699,
+      "tahun": 2023
+    }
+  ]
+}

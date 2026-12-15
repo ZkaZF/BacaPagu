@@ -1,0 +1,39 @@
+{
+  "id": "vd-0432",
+  "nama": "CV. DUTA SUKMA",
+  "n_kontrak": 3,
+  "total_nilai": 10273538442,
+  "rasio_rata_rata": 0.8189,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 6777537615
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 3496000827
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor Batalyon D di Kroya Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 3496039280,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Infrastruktur Pengendali Banjir Sungai Blorong DAS Blorong WS Bodri Kuto (DAK) (Kab. Kendal)",
+      "agency_id": "ag-0036",
+      "nilai": 3496000827,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Pembuang Agung (244) dan Penataan Saluran Pembuang Sentul (229), Rehabilitasi Saluran Pembuang Sentul - RSUD (239)",
+      "agency_id": "ag-0007",
+      "nilai": 3281498335,
+      "tahun": 2023
+    }
+  ]
+}

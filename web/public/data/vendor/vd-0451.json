@@ -1,0 +1,46 @@
+{
+  "id": "vd-0451",
+  "nama": "CV. ENDOSEMOYO",
+  "n_kontrak": 5,
+  "total_nilai": 2597273683,
+  "rasio_rata_rata": 0.9275,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 2597273683
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SDN 3 BANJARSARI KEC. KRADENAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 974999718,
+      "tahun": 2023
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Ngraji dan Desa Warukaranganyar Kecamatan Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 540000468,
+      "tahun": 2023
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Crewek Kecamatan Kradenan (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 469999580,
+      "tahun": 2023
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Ngeluk Kec. Penawangan",
+      "agency_id": "ag-0009",
+      "nilai": 348000011,
+      "tahun": 2023
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Pulokulon Kecamatan Pulokulon (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 264273906,
+      "tahun": 2023
+    }
+  ]
+}

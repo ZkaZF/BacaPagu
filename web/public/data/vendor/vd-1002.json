@@ -1,0 +1,22 @@
+{
+  "id": "vd-1002",
+  "nama": "CV. RENI JAYA MANDIRI",
+  "n_kontrak": 1,
+  "total_nilai": 4190006175,
+  "rasio_rata_rata": 0.9799,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 4190006175
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan gedung Labkesda",
+      "agency_id": "ag-0013",
+      "nilai": 4190006175,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vd-1255",
+  "nama": "Warna Indah, CV",
+  "n_kontrak": 2,
+  "total_nilai": 12394287621,
+  "rasio_rata_rata": 0.9929,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 12394287621
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Mall Pelayanan Publik",
+      "agency_id": "ag-0029",
+      "nilai": 9353163940,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Long Segment Kembaran - Banyumudal (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 3041123681,
+      "tahun": 2023
+    }
+  ]
+}

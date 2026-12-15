@@ -1,0 +1,22 @@
+{
+  "id": "vd-1371",
+  "nama": "LANGGENG MULYO",
+  "n_kontrak": 1,
+  "total_nilai": 2257442319,
+  "rasio_rata_rata": 0.9493,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 2257442319
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sarana dan Prasarana Perpustakaan Penataan Lingkungan Taman dan Talud Dinas Perpustakaan dan Kearsipan Kota Salatiga Tahun 2023",
+      "agency_id": "ag-0032",
+      "nilai": 2257442319,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-1119",
+  "nama": "CV. SOSROBAHU INDO PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 4599896108,
+  "rasio_rata_rata": 0.9293,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 4599896108
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan dan Pembangunan DTW Curugsewu",
+      "agency_id": "ag-0013",
+      "nilai": 2191199800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pembangunan Kantor Makodim 0715/Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 1911233602,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Jaro - Pening",
+      "agency_id": "ag-0013",
+      "nilai": 497462706,
+      "tahun": 2023
+    }
+  ]
+}

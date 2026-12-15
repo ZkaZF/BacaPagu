@@ -1,0 +1,34 @@
+{
+  "id": "vd-0195",
+  "nama": "CV.ASTHA BHAWANA",
+  "n_kontrak": 3,
+  "total_nilai": 607471920,
+  "rasio_rata_rata": 0.945,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 607471920
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja jasa konsultan perencanaan SMP Wilayah Timur (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 241227420,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Perencanaan SD Wilayah Timur (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 190864500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Rehabilitasi Sedang / Berat Ruang Kelas SD Wilayah Eks Distrik Kroya",
+      "agency_id": "ag-0007",
+      "nilai": 175380000,
+      "tahun": 2023
+    }
+  ]
+}

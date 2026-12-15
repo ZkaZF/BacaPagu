@@ -1,0 +1,137 @@
+{
+  "id": "ag-0027",
+  "nama": "Pemda Kabupaten Temanggung",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 122,
+  "total_nilai": 100241217536,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.1227,
+      "skor": 0.0,
+      "n": 122,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0574,
+      "skor": 0.0,
+      "n": 122,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1403",
+      "nilai": 12303798410,
+      "porsi": 0.1227,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-1607",
+      "nilai": 7515981752,
+      "porsi": 0.075,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-0343",
+      "nilai": 4200000000,
+      "porsi": 0.0419,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0278",
+      "nilai": 3550651105,
+      "porsi": 0.0354,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-0043",
+      "nilai": 3165248903,
+      "porsi": 0.0316,
+      "n": 2
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 122,
+      "nilai": 100241217536
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Long Segment Jalan Parakan - Wonosroyo (DAK)",
+      "vendor_id": "vd-1403",
+      "nilai": 6171294000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Long Segment Jalan Manden - Gondangan (DAK)",
+      "vendor_id": "vd-1607",
+      "nilai": 5829957983,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan (Renovasi Puskesmas Tretep)",
+      "vendor_id": "vd-0343",
+      "nilai": 4200000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Long Segment Jalan Plimbungan - Bansari (DAK)",
+      "vendor_id": "vd-1403",
+      "nilai": 3719844000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan (Pembangunan Gedung Kegawatdaruratan Kesehatan (PSC 119))",
+      "vendor_id": "vd-0470",
+      "nilai": 3037963803,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Setro (DAK)",
+      "vendor_id": "vd-1403",
+      "nilai": 2412660410,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Jonggolan (DAK)",
+      "vendor_id": "vd-1417",
+      "nilai": 2060381148,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan (Rehabilitasi Puskesmas Kaloran)",
+      "vendor_id": "vd-0043",
+      "nilai": 1975248895,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Walangkerek (DAK)",
+      "vendor_id": "vd-1374",
+      "nilai": 1897106026,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM jaringan Perpipaan Desa Glapansari Kecamatan Parakan",
+      "vendor_id": "vd-0278",
+      "nilai": 1876372754,
+      "tahun": 2023
+    }
+  ]
+}

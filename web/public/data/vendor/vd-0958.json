@@ -1,0 +1,22 @@
+{
+  "id": "vd-0958",
+  "nama": "CV. PUTRA TUNGGAL BUDI MULYA",
+  "n_kontrak": 1,
+  "total_nilai": 12746878380,
+  "rasio_rata_rata": 0.92,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 12746878380
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Lantai 4 beserta Jembatan PenghubungdanRamp",
+      "agency_id": "ag-0023",
+      "nilai": 12746878380,
+      "tahun": 2023
+    }
+  ]
+}

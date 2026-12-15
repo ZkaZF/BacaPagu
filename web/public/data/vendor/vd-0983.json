@@ -1,0 +1,40 @@
+{
+  "id": "vd-0983",
+  "nama": "cv. rajawali raya",
+  "n_kontrak": 4,
+  "total_nilai": 1911442217,
+  "rasio_rata_rata": 0.9839,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 1911442217
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individu Desa Gandatapa, Kotayasa, Banteran, Sikapat Kec. Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 805440717,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N Karangturi, Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 493201500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan TPS3R Kedungrandu Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 361800000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Area Bermain, Rehabilitasi Ruang Kelas , Rehabilitasi Ruang Guru dan Kepala Sekolah TK Diponegoro 7 Panusupan Kec. Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 251000000,
+      "tahun": 2023
+    }
+  ]
+}

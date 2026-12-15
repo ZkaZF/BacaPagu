@@ -1,0 +1,34 @@
+{
+  "id": "vd-0802",
+  "nama": "CV.NAGA SAKTI",
+  "n_kontrak": 3,
+  "total_nilai": 1602843000,
+  "rasio_rata_rata": 0.9422,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1602843000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 19",
+      "agency_id": "ag-0014",
+      "nilai": 617027000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Lingkar Rawa Jombor",
+      "agency_id": "ag-0014",
+      "nilai": 505770000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sawo",
+      "agency_id": "ag-0014",
+      "nilai": 480046000,
+      "tahun": 2023
+    }
+  ]
+}

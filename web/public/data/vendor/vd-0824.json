@@ -1,0 +1,28 @@
+{
+  "id": "vd-0824",
+  "nama": "CV. NOVIKA ABADI",
+  "n_kontrak": 2,
+  "total_nilai": 5411730000,
+  "rasio_rata_rata": 0.9944,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 5411730000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Wonosari - Tegalontar Kecamatan Siwalan KAB. PEKALONGAN",
+      "agency_id": "ag-0018",
+      "nilai": 5192186000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Toilet dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 07 KEDUNGWUNI",
+      "agency_id": "ag-0018",
+      "nilai": 219544000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "ag-0008",
+  "nama": "Pemda Kabupaten Demak",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 11,
+  "total_nilai": 11864818447,
+  "skor": 73,
+  "tingkat": "tinggi",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.4356,
+      "skor": 0.5304,
+      "n": 11,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.6364,
+      "skor": 1.0,
+      "n": 11,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1358",
+      "nilai": 5168888168,
+      "porsi": 0.4356,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1263",
+      "nilai": 2275454782,
+      "porsi": 0.1918,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1092",
+      "nilai": 1463651103,
+      "porsi": 0.1234,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0632",
+      "nilai": 638095151,
+      "porsi": 0.0538,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0474",
+      "nilai": 593291075,
+      "porsi": 0.05,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 11,
+      "nilai": 11864818447
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENATAAN HALAMAN SPORT CENTER DEMAK",
+      "vendor_id": "vd-1358",
+      "nilai": 5168888168,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG KONI LANJUTAN",
+      "vendor_id": "vd-1263",
+      "nilai": 2275454782,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Onggorawe - Mranggen",
+      "vendor_id": "vd-1092",
+      "nilai": 970000663,
+      "tahun": 2023
+    },
+    {
+      "nama": "Lanjutan Betonisasi Jalan Penghubung Desa jamus dan desa Menur Kecamatan Mranggen",
+      "vendor_id": "vd-0474",
+      "nilai": 593291075,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Desa Dombo - Bulusari",
+      "vendor_id": "vd-0249",
+      "nilai": 493904380,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Desa Margohayu - Desa Teluk",
+      "vendor_id": "vd-1092",
+      "nilai": 493650440,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Barang untuk Dijual/Diserahkan kepada Masyarakat - Pekerjaan lanjutan Pembangunan Gedung Mes Dalmas dan Sat Reskrim Polres Demak",
+      "vendor_id": "vd-0910",
+      "nilai": 468245154,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Fasilitas Umum - Penataan Lingkungan Kawasan WisataTembiring",
+      "vendor_id": "vd-0093",
+      "nilai": 467770753,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Desa Tuwang-Desa Mlekang Kab Demak",
+      "vendor_id": "vd-0632",
+      "nilai": 343844756,
+      "tahun": 2023
+    },
+    {
+      "nama": "pembangunan jalan utama Dusun Siklenting Desa Wedung Kec Wedung",
+      "vendor_id": "vd-1108",
+      "nilai": 295517881,
+      "tahun": 2023
+    }
+  ]
+}

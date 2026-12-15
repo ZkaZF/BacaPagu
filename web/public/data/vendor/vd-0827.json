@@ -1,0 +1,46 @@
+{
+  "id": "vd-0827",
+  "nama": "CV.NUGRAHA SAMODRA SAKTI",
+  "n_kontrak": 5,
+  "total_nilai": 2742240000,
+  "rasio_rata_rata": 0.9807,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 5,
+      "nilai": 2742240000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Kecik, Kecamatan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 555565000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Wonorejo, Kecamatan Kalijambe",
+      "agency_id": "ag-0024",
+      "nilai": 555531000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Gading, Kecamatan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 551790000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Gawan, Kecamatan tanon",
+      "agency_id": "ag-0024",
+      "nilai": 542600000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Karangtalun, Kecamtan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 536754000,
+      "tahun": 2023
+    }
+  ]
+}

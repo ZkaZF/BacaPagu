@@ -1,0 +1,40 @@
+{
+  "id": "vd-0596",
+  "nama": "CV KARYA BHAKTI USAHA",
+  "n_kontrak": 4,
+  "total_nilai": 2334564489,
+  "rasio_rata_rata": 0.9538,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 2334564489
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Desa Karangtejo Kecamatan Jumo Kab. Temanggung (Bankeu Prov)",
+      "agency_id": "ag-0027",
+      "nilai": 884742552,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tegowanuh - Tepusen",
+      "agency_id": "ag-0027",
+      "nilai": 581916261,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ngaliyan - Kali Lutut",
+      "agency_id": "ag-0027",
+      "nilai": 544821975,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 1 GENTAN",
+      "agency_id": "ag-0027",
+      "nilai": 323083701,
+      "tahun": 2023
+    }
+  ]
+}

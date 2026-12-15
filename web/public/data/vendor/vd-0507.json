@@ -1,0 +1,39 @@
+{
+  "id": "vd-0507",
+  "nama": "CV. GUNUNG GAJAH",
+  "n_kontrak": 3,
+  "total_nilai": 2065137500,
+  "rasio_rata_rata": 0.8493,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 1830611500
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 234526000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Kel.Petarukan Kec.Petarukan Kab.Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 1211999500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi D.I. Rowokajar DAK TA. 2023",
+      "agency_id": "ag-0019",
+      "nilai": 618612000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan -  Konstruksi Bangunan Gedung Pendidikan Permanen Sederhana - Penambahan Ruang Kelas Baru",
+      "agency_id": "ag-0014",
+      "nilai": 234526000,
+      "tahun": 2023
+    }
+  ]
+}

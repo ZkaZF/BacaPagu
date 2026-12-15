@@ -1,0 +1,34 @@
+{
+  "id": "vd-0864",
+  "nama": "CV. PELAWANGAN",
+  "n_kontrak": 3,
+  "total_nilai": 1378273406,
+  "rasio_rata_rata": 0.9028,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 1378273406
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Trotoar ,Taman Kota lampu penerangan,Tugu bundaran dan Penataan Lingkungan Kecamatan Reban ( Pagar ,Musohola dan Tempat parkir )",
+      "agency_id": "ag-0003",
+      "nilai": 791421481,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Trotoar Jalan Kabupaten, Ruas Jalan Gapuro - Pandansari, Desa Gapuro s/d Desa Warungasem Kecamatan Warungasem",
+      "agency_id": "ag-0003",
+      "nilai": 379975769,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Jamban Desa Sukorejo Kec. Limpung",
+      "agency_id": "ag-0003",
+      "nilai": 206876156,
+      "tahun": 2023
+    }
+  ]
+}

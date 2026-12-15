@@ -1,0 +1,51 @@
+{
+  "id": "vd-1170",
+  "nama": "cv.technicsi",
+  "n_kontrak": 5,
+  "total_nilai": 26441000000,
+  "rasio_rata_rata": 0.9346,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 23550000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2891000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Pertemuan (Tahap V)",
+      "agency_id": "ag-0014",
+      "nilai": 11040000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Kaliwuluh - Deles",
+      "agency_id": "ag-0014",
+      "nilai": 9242000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Bodri (Kab. Kendal)",
+      "agency_id": "ag-0036",
+      "nilai": 2891000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Lahan Saluran Pembuang Lingkar Rowo Jombor (Bangunan Pembawa Irigasi)",
+      "agency_id": "ag-0014",
+      "nilai": 2335500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Lahan Samping RSUD",
+      "agency_id": "ag-0014",
+      "nilai": 932500000,
+      "tahun": 2023
+    }
+  ]
+}

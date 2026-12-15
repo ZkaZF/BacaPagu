@@ -1,0 +1,137 @@
+{
+  "id": "ag-0007",
+  "nama": "Pemda Kabupaten Cilacap",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 329,
+  "total_nilai": 221980944504,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.0331,
+      "skor": 0.0,
+      "n": 329,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0729,
+      "skor": 0.0,
+      "n": 329,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-0989",
+      "nilai": 7345129541,
+      "porsi": 0.0331,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0954",
+      "nilai": 6802736790,
+      "porsi": 0.0306,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-0432",
+      "nilai": 6777537615,
+      "porsi": 0.0305,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0374",
+      "nilai": 5629591162,
+      "porsi": 0.0254,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-0083",
+      "nilai": 5083771395,
+      "porsi": 0.0229,
+      "n": 2
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 329,
+      "nilai": 221980944504
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Konstruksi Pembangunan UPTD Puskesmas Majenang II Tahap I (Dana Bankeu Provinsi)",
+      "vendor_id": "vd-0083",
+      "nilai": 4575822156,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Rutan Sat Tahti (Lanjutan)",
+      "vendor_id": "vd-1138",
+      "nilai": 4296002138,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Gedung DPRD Kabupaten Cilacap (Lanjutan)",
+      "vendor_id": "vd-0954",
+      "nilai": 4181192535,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan",
+      "vendor_id": "vd-0989",
+      "nilai": 3935430223,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi Pasar Ikan PPC Tahap II Kab. Cilacap (Bankeu)",
+      "vendor_id": "vd-0561",
+      "nilai": 3568379941,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Kantor Batalyon D di Kroya Kabupaten Cilacap",
+      "vendor_id": "vd-0432",
+      "nilai": 3496039280,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Gedung Gizi",
+      "vendor_id": "vd-0989",
+      "nilai": 3409699318,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Pembuang Agung (244) dan Penataan Saluran Pembuang Sentul (229), Rehabilitasi Saluran Pembuang Sentul - RSUD (239)",
+      "vendor_id": "vd-0432",
+      "nilai": 3281498335,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Konstruksi Pembangunan Puskesmas Cilacap Tengah I (Dana DBHCHT)",
+      "vendor_id": "vd-1523",
+      "nilai": 3133962894,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Nyakra - Wanareja (481)",
+      "vendor_id": "vd-0374",
+      "nilai": 2751913221,
+      "tahun": 2023
+    }
+  ]
+}

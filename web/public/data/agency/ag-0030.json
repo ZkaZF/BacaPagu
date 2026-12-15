@@ -1,0 +1,137 @@
+{
+  "id": "ag-0030",
+  "nama": "Pemda Kota Magelang",
+  "tipe": "kota",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 53,
+  "total_nilai": 49405590347,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.1146,
+      "skor": 0.0,
+      "n": 53,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0566,
+      "skor": 0.0,
+      "n": 53,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-0410",
+      "nilai": 5659752012,
+      "porsi": 0.1146,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0818",
+      "nilai": 5331670562,
+      "porsi": 0.1079,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1130",
+      "nilai": 4686872523,
+      "porsi": 0.0949,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0073",
+      "nilai": 2913913947,
+      "porsi": 0.059,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0576",
+      "nilai": 2470052533,
+      "porsi": 0.05,
+      "n": 2
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 53,
+      "nilai": 49405590347
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Pembangunan Shelter Ngesengan",
+      "vendor_id": "vd-0818",
+      "nilai": 5331670562,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 1- Jl. Beringin II, Jl. Beringin IV, Jl. Apel Timur, Jl. Sunan Kalijaga dan Jl. Ciliwung I",
+      "vendor_id": "vd-0410",
+      "nilai": 4124015175,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Saluran Drainase - Jl. Ngentak Murni, Jl. Sumbing, Jl. Perum Citra Mandiri, Jl. Perum Depkes dan Kelurahan Kedungsari",
+      "vendor_id": "vd-1130",
+      "nilai": 3113550589,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pembangunan/Pengembangan Saluran Drainase RW.14 Kampung Malanggaten",
+      "vendor_id": "vd-0073",
+      "nilai": 2465539970,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Talud Gandekan",
+      "vendor_id": "vd-0576",
+      "nilai": 1947124599,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Peningkatan Jalan - Jl. Cempaka",
+      "vendor_id": "vd-0489",
+      "nilai": 1813466920,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Gelangan (6 Lokasi)",
+      "vendor_id": "vd-1045",
+      "nilai": 1625127595,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Trotoar dan Saluran Drainase Kota - Kawasan Jl. Suprapto",
+      "vendor_id": "vd-1130",
+      "nilai": 1573321934,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 2- Jl. Serayu Timur, Jl. Sepur, Jl. Lokomotif, Jl. Mahakam, Jl. Kali Manggis, Jl. Sutoyo, Jl. Potrobangsan I s/d IV dan Jl. Aloon-Aloon Selatan",
+      "vendor_id": "vd-0410",
+      "nilai": 1535736837,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pembangunan Rehabilitasi Rumah Singgah Sosial Jalan Jendral Sudirman, Kelurahan Magersari, Kecamatan Magelang Selatan, Kota Magelang",
+      "vendor_id": "vd-1086",
+      "nilai": 1470061081,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-1599",
+  "nama": "PT. Wastu Anopama",
+  "n_kontrak": 3,
+  "total_nilai": 1806536100,
+  "rasio_rata_rata": 0.9343,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1207857600
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 598678500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Pembangunan Jembatan Ganepo Sragen (Galeh - Ngrampal) dan Bangunan Pelengkap Lanjutan",
+      "agency_id": "ag-0036",
+      "nilai": 758014560,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Cepiring",
+      "agency_id": "ag-0013",
+      "nilai": 598678500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perencanaan DED (10.02.1)",
+      "agency_id": "ag-0036",
+      "nilai": 449843040,
+      "tahun": 2023
+    }
+  ]
+}

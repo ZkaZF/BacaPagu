@@ -1,0 +1,34 @@
+{
+  "id": "vd-1146",
+  "nama": "CV. SURYA BHAKTI",
+  "n_kontrak": 3,
+  "total_nilai": 1381279128,
+  "rasio_rata_rata": 0.9393,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 1381279128
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Tlogo - Plososari",
+      "agency_id": "ag-0027",
+      "nilai": 506463997,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kranggan - Klepu",
+      "agency_id": "ag-0027",
+      "nilai": 487019860,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Petirejo - Katekan",
+      "agency_id": "ag-0027",
+      "nilai": 387795271,
+      "tahun": 2023
+    }
+  ]
+}

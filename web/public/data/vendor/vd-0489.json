@@ -1,0 +1,22 @@
+{
+  "id": "vd-0489",
+  "nama": "cv.gilang sukses mandiri",
+  "n_kontrak": 1,
+  "total_nilai": 1813466920,
+  "rasio_rata_rata": 0.9806,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 1813466920
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Peningkatan Jalan - Jl. Cempaka",
+      "agency_id": "ag-0030",
+      "nilai": 1813466920,
+      "tahun": 2023
+    }
+  ]
+}

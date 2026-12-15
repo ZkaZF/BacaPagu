@@ -1,0 +1,28 @@
+{
+  "id": "vd-0092",
+  "nama": "CV. AFIF",
+  "n_kontrak": 2,
+  "total_nilai": 8109508033,
+  "rasio_rata_rata": 0.9554,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 8109508033
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 4713323451,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan",
+      "agency_id": "ag-0009",
+      "nilai": 3396184582,
+      "tahun": 2023
+    }
+  ]
+}

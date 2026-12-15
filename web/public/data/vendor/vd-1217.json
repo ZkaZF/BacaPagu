@@ -1,0 +1,22 @@
+{
+  "id": "vd-1217",
+  "nama": "Cv.Turfindo farm",
+  "n_kontrak": 1,
+  "total_nilai": 3307305255,
+  "rasio_rata_rata": 0.8268,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 3307305255
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Koridor I Jalan Gajah Mada",
+      "agency_id": "ag-0026",
+      "nilai": 3307305255,
+      "tahun": 2023
+    }
+  ]
+}

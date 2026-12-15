@@ -1,0 +1,195 @@
+"""Jalankan seluruh pipeline dan tulis web/public/data/*.json.
+
+Pakai: python export.py
+"""
+
+import json
+from pathlib import Path
+
+from graf import susun_graf
+from indikator import baca_config, hitung_indikator, skor_instansi
+from ingest import DataBersih, baca_folder
+
+DASAR = Path(__file__).parent
+FOLDER_MENTAH = DASAR / "raw" / "2023"
+FOLDER_HASIL = DASAR.parent / "web" / "public" / "data"
+TAHUN = 2023
+# Ditulis tetap agar hasil pipeline deterministik; ubah saat data diperbarui
+VERSI_DATA = "2026-12-13"
+JUMLAH_TERATAS = 5
+# FR-05: 10 paket terbesar per instansi dan vendor
+JUMLAH_PAKET = 10
+# FR-06: halaman vendor untuk vendor di graf atau dengan minimal 3 kontrak
+MIN_KONTRAK_VENDOR = 3
+
+
+def tulis_json(path: Path, isi) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    teks = json.dumps(isi, ensure_ascii=False, indent=2) + "\n"
+    path.write_text(teks, encoding="utf-8", newline="\n")
+
+
+def beri_id(data: DataBersih):
+    """ID stabil: diurutkan menurut nama pemda dan kunci vendor."""
+    pemda = sorted(data.tender["pemda"].unique())
+    id_pemda = {nama: f"ag-{i:04d}" for i, nama in enumerate(pemda, start=1)}
+    vendor = sorted(data.kontrak["vendor_kunci"].unique())
+    id_vendor = {kunci: f"vd-{i:04d}" for i, kunci in enumerate(vendor, start=1)}
+
+    kontrak = data.kontrak.copy()
+    kontrak["agency_id"] = kontrak["pemda"].map(id_pemda)
+    kontrak["vendor_id"] = kontrak["vendor_kunci"].map(id_vendor)
+    return id_pemda, kontrak
+
+
+def susun_instansi(data: DataBersih, config: dict):
+    id_pemda, kontrak = beri_id(data)
+    daftar, vendor_wajib = [], set()
+
+    for nama, agency_id in id_pemda.items():
+        tender = data.tender[data.tender["pemda"] == nama]
+        milik = kontrak[kontrak["agency_id"] == agency_id]
+        total = int(tender["nilai"].sum())
+        indikator = hitung_indikator(tender, milik, config)
+        skor, tingkat = skor_instansi(indikator, config)
+
+        per_vendor = milik.groupby("vendor_id").agg(nilai=("nilai", "sum"), n=("ocid", "nunique"))
+        per_vendor = per_vendor.reset_index().sort_values(
+            ["nilai", "vendor_id"], ascending=[False, True]
+        )
+        top_vendor = [
+            {
+                "vendor_id": baris.vendor_id,
+                "nilai": int(baris.nilai),
+                "porsi": round(baris.nilai / total, 4),
+                "n": int(baris.n),
+            }
+            for baris in per_vendor.head(JUMLAH_TERATAS).itertuples()
+        ]
+
+        terbesar = tender.sort_values(["nilai", "ocid"], ascending=[False, True])
+        paket_terbesar = []
+        for baris in terbesar.head(JUMLAH_PAKET).itertuples():
+            pemenang = milik[milik["ocid"] == baris.ocid].sort_values("vendor_id")
+            paket_terbesar.append(
+                {
+                    "nama": baris.nama_paket,
+                    "vendor_id": pemenang["vendor_id"].iloc[0],
+                    "nilai": int(baris.nilai),
+                    "tahun": int(baris.tahun),
+                }
+            )
+
+        vendor_wajib.update(item["vendor_id"] for item in top_vendor)
+        vendor_wajib.update(item["vendor_id"] for item in paket_terbesar)
+
+        daftar.append(
+            {
+                "id": agency_id,
+                "nama": nama,
+                "tipe": tender["tipe"].iloc[0],
+                "wilayah": "Jawa Tengah",
+                "n_paket": len(tender),
+                "total_nilai": total,
+                "skor": skor,
+                "tingkat": tingkat,
+                "indikator": indikator,
+                "top_vendor": top_vendor,
+                "per_tahun": [{"tahun": TAHUN, "n": len(tender), "nilai": total}],
+                "paket_terbesar": paket_terbesar,
+            }
+        )
+    return daftar, kontrak, vendor_wajib
+
+
+def susun_vendor(data: DataBersih, di_graf: set[str]) -> list[dict]:
+    """Detail vendor, hanya deskriptif (tanpa skor atau label)."""
+    _, kontrak = beri_id(data)
+    tender = data.tender.set_index("ocid")
+    kontrak["nama_paket"] = kontrak["ocid"].map(tender["nama_paket"])
+    kontrak["rasio"] = kontrak["ocid"].map(tender["nilai"] / tender["hps"])
+
+    daftar = []
+    for vendor_id, milik in kontrak.groupby("vendor_id"):
+        n_kontrak = int(milik["ocid"].nunique())
+        if vendor_id not in di_graf and n_kontrak < MIN_KONTRAK_VENDOR:
+            continue
+        urut = milik.sort_values(["nilai", "ocid"], ascending=[False, True])
+        instansi = [
+            {
+                "agency_id": agency_id,
+                "n": int(kelompok["ocid"].nunique()),
+                "nilai": int(kelompok["nilai"].sum()),
+            }
+            for agency_id, kelompok in milik.groupby("agency_id")
+        ]
+        daftar.append(
+            {
+                "id": vendor_id,
+                "nama": milik["vendor_nama"].iloc[0],
+                "n_kontrak": n_kontrak,
+                "total_nilai": int(milik["nilai"].sum()),
+                "rasio_rata_rata": round(float(milik["rasio"].mean()), 4),
+                "instansi": sorted(instansi, key=lambda i: (-i["nilai"], i["agency_id"])),
+                "paket_terbesar": [
+                    {
+                        "nama": baris.nama_paket,
+                        "agency_id": baris.agency_id,
+                        "nilai": int(baris.nilai),
+                        "tahun": int(baris.tahun),
+                    }
+                    for baris in urut.head(JUMLAH_PAKET).itertuples()
+                ],
+            }
+        )
+    return daftar
+
+
+def export(data: DataBersih, folder: Path, config: dict) -> dict:
+    instansi, kontrak, vendor_wajib = susun_instansi(data, config)
+    meta = {
+        "versi_data": VERSI_DATA,
+        "sumber": "Opentender.net (ICW/LKPP) — OCDS, lisensi ODbL",
+        "tahun": [TAHUN],
+        "cakupan": "Jawa Tengah",
+        "n_paket": len(data.tender),
+        "total_nilai": int(data.tender["nilai"].sum()),
+        "n_instansi": len(instansi),
+        "versi_metodologi": "1.0",
+    }
+    ringkas = ["id", "nama", "tipe", "wilayah", "n_paket", "total_nilai", "skor", "tingkat"]
+
+    # Hapus detail lama (termasuk data "Contoh") sebelum menulis yang baru
+    for lama in [*(folder / "agency").glob("*.json"), *(folder / "vendor").glob("*.json")]:
+        lama.unlink()
+
+    tulis_json(folder / "meta.json", meta)
+    tulis_json(folder / "agencies.json", [{k: item[k] for k in ringkas} for item in instansi])
+    for item in instansi:
+        tulis_json(folder / "agency" / f"{item['id']}.json", item)
+    graf = susun_graf(
+        instansi,
+        kontrak,
+        vendor_wajib,
+        ambang_dominan=config["konsentrasi"]["lo"],
+        minimal_kontrak=config["konsentrasi"]["n_min"],
+    )
+    tulis_json(folder / "graph.json", graf)
+    di_graf = {node["id"] for node in graf["nodes"] if node["type"] == "vendor"}
+    for item in susun_vendor(data, di_graf):
+        tulis_json(folder / "vendor" / f"{item['id']}.json", item)
+    return meta
+
+
+def main() -> None:
+    data = baca_folder(FOLDER_MENTAH, TAHUN)
+    meta = export(data, FOLDER_HASIL, baca_config())
+    print(f"Instansi    : {meta['n_instansi']}")
+    print(f"Paket       : {meta['n_paket']}")
+    print(f"Total nilai : {meta['total_nilai']:,}")
+    print(f"Dibuang     : {data.dibuang['alasan'].value_counts().to_dict()}")
+    print(f"Nama digabung: {len(data.digabung)}, nama mirip (cek manual): {len(data.mirip)}")
+
+
+if __name__ == "__main__":
+    main()

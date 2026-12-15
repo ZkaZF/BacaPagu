@@ -38,6 +38,7 @@ const IGNORED_AGENCY_WORDS = new Set([
   "kabupaten",
   "provinsi",
   "pemerintah",
+  "pemda",
   "sekretariat",
   "bagian",
   "unit",

@@ -1,0 +1,137 @@
+{
+  "id": "ag-0020",
+  "nama": "Pemda Kabupaten Purbalingga",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 56,
+  "total_nilai": 44465128247,
+  "skor": 5,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.2809,
+      "skor": 0.0882,
+      "n": 56,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0,
+      "skor": 0.0,
+      "n": 56,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1216",
+      "nilai": 12488876647,
+      "porsi": 0.2809,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0967",
+      "nilai": 6627208000,
+      "porsi": 0.149,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0543",
+      "nilai": 2468405000,
+      "porsi": 0.0555,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0170",
+      "nilai": 2399351000,
+      "porsi": 0.054,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-1106",
+      "nilai": 2290512000,
+      "porsi": 0.0515,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 56,
+      "nilai": 44465128247
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Ruas Jalan Wirasana - Kalikajar (Lanjutan) (Ban-Gub)",
+      "vendor_id": "vd-1216",
+      "nilai": 12488876647,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyempurnaan Gedung DPRD",
+      "vendor_id": "vd-0967",
+      "nilai": 6627208000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan RKB SMPN 1 Karangjambu (Lanjutan)",
+      "vendor_id": "vd-1106",
+      "nilai": 2290512000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan-Pembangunan gedung Rawat Inap RSUD Panti Nugroho-Dana APBD",
+      "vendor_id": "vd-0543",
+      "nilai": 2148308000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan RTH Kecamatan Bobotsari",
+      "vendor_id": "vd-0499",
+      "nilai": 820000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Negeri 4 Kutasari",
+      "vendor_id": "vd-0877",
+      "nilai": 787095000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Perpustakaan",
+      "vendor_id": "vd-1282",
+      "nilai": 785972000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karangjengkol Kecamatan Kutasari",
+      "vendor_id": "vd-0170",
+      "nilai": 752288000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Binangun Kecamatan Mrebet",
+      "vendor_id": "vd-0170",
+      "nilai": 715802000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung TK Negeri Pembina Padamara",
+      "vendor_id": "vd-0909",
+      "nilai": 709348000,
+      "tahun": 2023
+    }
+  ]
+}

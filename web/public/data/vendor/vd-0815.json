@@ -1,0 +1,34 @@
+{
+  "id": "vd-0815",
+  "nama": "Niata Karya CV",
+  "n_kontrak": 3,
+  "total_nilai": 2146539795,
+  "rasio_rata_rata": 0.9907,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 2146539795
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SD NEGERI 1 JLEGONG",
+      "agency_id": "ag-0027",
+      "nilai": 1203831431,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Wanutengah - Wonotirto",
+      "agency_id": "ag-0027",
+      "nilai": 497245087,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Dalangan - Bagusan",
+      "agency_id": "ag-0027",
+      "nilai": 445463277,
+      "tahun": 2023
+    }
+  ]
+}

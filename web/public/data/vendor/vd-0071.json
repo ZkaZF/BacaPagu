@@ -1,0 +1,46 @@
+{
+  "id": "vd-0071",
+  "nama": "CV.ADHI HUTOMO",
+  "n_kontrak": 5,
+  "total_nilai": 2067711822,
+  "rasio_rata_rata": 0.9003,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 5,
+      "nilai": 2067711822
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Nangsri Kecamatan Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 512658220,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Dayu Kecamatan Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 480488057,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Gebyog Kecamatan Mojogedang",
+      "agency_id": "ag-0011",
+      "nilai": 375268744,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jatipuro Kecamatan Jatipuro",
+      "agency_id": "ag-0011",
+      "nilai": 370207264,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Rejosari Kecamatan Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 329089537,
+      "tahun": 2023
+    }
+  ]
+}

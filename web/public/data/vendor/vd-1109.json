@@ -1,0 +1,28 @@
+{
+  "id": "vd-1109",
+  "nama": "CV. SINDORO SINDARI",
+  "n_kontrak": 2,
+  "total_nilai": 3906190537,
+  "rasio_rata_rata": 0.96,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 3906190537
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN KAMAR RAWAT INAP STANDAR (KRIS) RSUD KI AGENG SELO WIROSARI",
+      "agency_id": "ag-0009",
+      "nilai": 3663033641,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jaringan Irigasi DI Kandangrejo Kec. Klambu",
+      "agency_id": "ag-0009",
+      "nilai": 243156896,
+      "tahun": 2023
+    }
+  ]
+}

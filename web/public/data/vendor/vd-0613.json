@@ -1,0 +1,62 @@
+{
+  "id": "vd-0613",
+  "nama": "CV KARYA PUTRA",
+  "n_kontrak": 6,
+  "total_nilai": 6585029488,
+  "rasio_rata_rata": 0.91,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 3247890000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 2157587488
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 1179552000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Drainase Jl. Merapi Gayamprit",
+      "agency_id": "ag-0014",
+      "nilai": 1686890000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Konstruksi Penambahan Jaringan Air Minum Wosusokas",
+      "agency_id": "ag-0034",
+      "nilai": 1632060940,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Kantor - Pemeliharaan Gedung Tidak Bertingkat - Rehabilitasi Sedang/Berat Ruang Kelas Sekolah (DAU Spesifik Grand) Paket 3",
+      "agency_id": "ag-0014",
+      "nilai": 1561000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Pagar Halaman Mako Polres Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 747139000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konstruksi Pengembangan Jaringan Air Minum Kelurahan Mojosongo Kota Surakarta (DAK Integrasi)",
+      "agency_id": "ag-0034",
+      "nilai": 525526548,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Kantor Kodim 0726/Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 432413000,
+      "tahun": 2023
+    }
+  ]
+}

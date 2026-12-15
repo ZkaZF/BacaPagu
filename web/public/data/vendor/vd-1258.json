@@ -1,0 +1,22 @@
+{
+  "id": "vd-1258",
+  "nama": "CV WIDYA BAKTI UTAMA",
+  "n_kontrak": 1,
+  "total_nilai": 12384886690,
+  "rasio_rata_rata": 0.965,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 12384886690
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung IGD Terpadu Tahap 2",
+      "agency_id": "ag-0033",
+      "nilai": 12384886690,
+      "tahun": 2023
+    }
+  ]
+}

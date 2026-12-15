@@ -1,0 +1,40 @@
+{
+  "id": "vd-0795",
+  "nama": "CV. MUTIARA INDAH",
+  "n_kontrak": 4,
+  "total_nilai": 3923905095,
+  "rasio_rata_rata": 0.785,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 3923905095
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XIV",
+      "agency_id": "ag-0034",
+      "nilai": 1081148029,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket II",
+      "agency_id": "ag-0034",
+      "nilai": 1038514225,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket VI",
+      "agency_id": "ag-0034",
+      "nilai": 1010812156,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Penuntasan Kawasan Klewer dan Jl. Dr. Radjiman",
+      "agency_id": "ag-0034",
+      "nilai": 793430685,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vd-0562",
+  "nama": "CV. JANUR KUNING",
+  "n_kontrak": 2,
+  "total_nilai": 4280001244,
+  "rasio_rata_rata": 0.9629,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 4280001244
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Embung Nglebok Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 3600000814,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi  Pemeliharaan Rutin Jalan Dan Jembatan UPT Wilayah II",
+      "agency_id": "ag-0004",
+      "nilai": 680000430,
+      "tahun": 2023
+    }
+  ]
+}

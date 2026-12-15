@@ -1,0 +1,34 @@
+{
+  "id": "vd-0631",
+  "nama": "CV.KEMBAR DUA",
+  "n_kontrak": 3,
+  "total_nilai": 727634782,
+  "rasio_rata_rata": 0.975,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 727634782
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan dengan Pembangunan Paving RT.001 dan RT.002 RW.002 Kelurahan Karangboyo Kecamatan Cepu KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 290679754,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Paving RT.004/007 Kelurahan Karangboyo Kecamatan Cepu KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 219351393,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Talud RT.04 RW.01 Kelurahan Kedungjenar Kec. Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 217603635,
+      "tahun": 2023
+    }
+  ]
+}

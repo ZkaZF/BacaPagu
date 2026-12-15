@@ -1,0 +1,34 @@
+{
+  "id": "vd-1067",
+  "nama": "CV.SEMANGAT MERAIH CITA ( smartco )",
+  "n_kontrak": 3,
+  "total_nilai": 4229047000,
+  "rasio_rata_rata": 0.9862,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 4229047000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Masjid Al Aqsha",
+      "agency_id": "ag-0014",
+      "nilai": 1964500000,
+      "tahun": 2023
+    },
+    {
+      "nama": ",BELANJA PEMELIHARAAN BANGUNAN GEDUNG- BANGUNAN GEDUNG TEMPAT KERJA- BANGUNAN GEDUNG KANTOR (REHABILITASI SEDANG/BERAT RUANG KELAS DAU SG) SDN 1 KAJEN CEPER, SDN 1 KRADENAN TRUCUK, SDN 2 WANGLU TRUCUK, SDN 2 PALAR TRUCUK, SDN 2 TUGU CAWAS, SDN 3 JOMBORAN KLATEN TENGAH",
+      "agency_id": "ag-0014",
+      "nilai": 1494197000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan-Pembangunan Toilet(Jamban) beserta Sanitasinya SDN (DAK)",
+      "agency_id": "ag-0014",
+      "nilai": 770350000,
+      "tahun": 2023
+    }
+  ]
+}

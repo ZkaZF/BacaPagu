@@ -1,0 +1,22 @@
+{
+  "id": "vd-0258",
+  "nama": "CV. BERKAH LANCAR JAYA",
+  "n_kontrak": 1,
+  "total_nilai": 3759112000,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 3759112000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung LABKESDA",
+      "agency_id": "ag-0026",
+      "nilai": 3759112000,
+      "tahun": 2023
+    }
+  ]
+}

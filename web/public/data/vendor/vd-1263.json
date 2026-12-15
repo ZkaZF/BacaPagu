@@ -1,0 +1,44 @@
+{
+  "id": "vd-1263",
+  "nama": "CV. WIJAYA KUSUMA",
+  "n_kontrak": 3,
+  "total_nilai": 16580700075,
+  "rasio_rata_rata": 0.9909,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 13534075259
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 2275454782
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 771170034
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sarana Fasilitas Pelayanan Kesehatan- Pembangunan IBS (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 13534075259,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG KONI LANJUTAN",
+      "agency_id": "ag-0008",
+      "nilai": 2275454782,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Sedayu Tirta)",
+      "agency_id": "ag-0021",
+      "nilai": 771170034,
+      "tahun": 2023
+    }
+  ]
+}

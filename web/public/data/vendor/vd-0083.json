@@ -1,0 +1,28 @@
+{
+  "id": "vd-0083",
+  "nama": "CV. ADI MULIA",
+  "n_kontrak": 2,
+  "total_nilai": 5083771395,
+  "rasio_rata_rata": 0.8786,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 5083771395
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Konstruksi Pembangunan UPTD Puskesmas Majenang II Tahap I (Dana Bankeu Provinsi)",
+      "agency_id": "ag-0007",
+      "nilai": 4575822156,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Cipari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 507949239,
+      "tahun": 2023
+    }
+  ]
+}

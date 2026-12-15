@@ -1,0 +1,34 @@
+{
+  "id": "vd-0773",
+  "nama": "CV. MONGGO MAS",
+  "n_kontrak": 3,
+  "total_nilai": 1119772404,
+  "rasio_rata_rata": 0.97,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 1119772404
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SD NEGERI BULAN",
+      "agency_id": "ag-0027",
+      "nilai": 453186290,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI LOSARI",
+      "agency_id": "ag-0027",
+      "nilai": 350830250,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 2 KARANGWUNI",
+      "agency_id": "ag-0027",
+      "nilai": 315755864,
+      "tahun": 2023
+    }
+  ]
+}

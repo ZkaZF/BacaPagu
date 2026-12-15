@@ -1,0 +1,28 @@
+{
+  "id": "vd-0365",
+  "nama": "CV. CITRAMAS KENCANA",
+  "n_kontrak": 2,
+  "total_nilai": 8571517819,
+  "rasio_rata_rata": 0.8105,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 8571517819
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": ",pembangunan UPTD puskesmas kagok (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 6567867444,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan TK Negeri Jatibarang Mijen",
+      "agency_id": "ag-0033",
+      "nilai": 2003650375,
+      "tahun": 2023
+    }
+  ]
+}

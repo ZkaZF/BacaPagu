@@ -1,0 +1,22 @@
+{
+  "id": "vd-0555",
+  "nama": "CV. IRFAN PUTRA",
+  "n_kontrak": 1,
+  "total_nilai": 1399781544,
+  "rasio_rata_rata": 0.9755,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 1399781544
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Relokasi Pasar Purworejo Di Jeron Tahap VIII",
+      "agency_id": "ag-0005",
+      "nilai": 1399781544,
+      "tahun": 2023
+    }
+  ]
+}

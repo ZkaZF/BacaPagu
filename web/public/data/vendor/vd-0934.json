@@ -1,0 +1,28 @@
+{
+  "id": "vd-0934",
+  "nama": "CV. PUTRA BERLIAN",
+  "n_kontrak": 2,
+  "total_nilai": 4830431000,
+  "rasio_rata_rata": 0.9955,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 4830431000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Gandil - Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 3696000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Guworejo - Saradan",
+      "agency_id": "ag-0024",
+      "nilai": 1134431000,
+      "tahun": 2023
+    }
+  ]
+}

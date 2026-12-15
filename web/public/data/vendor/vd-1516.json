@@ -1,0 +1,28 @@
+{
+  "id": "vd-1516",
+  "nama": "PT. Kalipelus Raya",
+  "n_kontrak": 2,
+  "total_nilai": 10080000000,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 10080000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bangunan Gedung Kantor Permanen Pembangunan Gedung DPRD Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 7680000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen Pembangunan/ Rehabilitasi Rumah Singgah Sosial Jalan Kertawibawa, Desa Pasir Lor Kecamatan Karanglewas (Tahap II) KAB. BANYUMAS",
+      "agency_id": "ag-0002",
+      "nilai": 2400000000,
+      "tahun": 2023
+    }
+  ]
+}

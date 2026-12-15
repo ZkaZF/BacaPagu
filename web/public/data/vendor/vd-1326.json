@@ -1,0 +1,45 @@
+{
+  "id": "vd-1326",
+  "nama": "INDERA CIPTA KONSULTAN",
+  "n_kontrak": 4,
+  "total_nilai": 1112264400,
+  "rasio_rata_rata": 0.8801,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 965933100
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 146331300
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Konstruksi Irigasi DAK Paket 1",
+      "agency_id": "ag-0036",
+      "nilai": 472909950,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan SPAM Regional Keburejo (DAK) Paket 4",
+      "agency_id": "ag-0036",
+      "nilai": 337789650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan SPAM Regional Keburejo (DAK) Paket 5",
+      "agency_id": "ag-0036",
+      "nilai": 155233500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan KLHS RPJMD",
+      "agency_id": "ag-0007",
+      "nilai": 146331300,
+      "tahun": 2023
+    }
+  ]
+}

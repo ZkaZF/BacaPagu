@@ -1,0 +1,28 @@
+{
+  "id": "vd-0556",
+  "nama": "CV.IZAF JAYA",
+  "n_kontrak": 2,
+  "total_nilai": 8775817200,
+  "rasio_rata_rata": 0.885,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 8775817200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gombong - Belik KAB. PEMALANG",
+      "agency_id": "ag-0019",
+      "nilai": 7999819200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi dan Penambahan Ruang Kerja Kepala Kejaksaan Negeri Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 775998000,
+      "tahun": 2023
+    }
+  ]
+}

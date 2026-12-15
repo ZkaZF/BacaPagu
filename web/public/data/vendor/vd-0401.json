@@ -1,0 +1,28 @@
+{
+  "id": "vd-0401",
+  "nama": "CV. DIAN PURNAMA",
+  "n_kontrak": 2,
+  "total_nilai": 7884345024,
+  "rasio_rata_rata": 0.8877,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 7884345024
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung IBS (Instalasi Bedah Sentral) RSUD dr Gondo Suwarno",
+      "agency_id": "ag-0023",
+      "nilai": 7099828287,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Mendut",
+      "agency_id": "ag-0023",
+      "nilai": 784516737,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-0292",
+  "nama": "CV BLORA MITRA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 1264583931,
+  "rasio_rata_rata": 0.9035,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 683162293
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 581421638
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Produksi dan Drainase Jalan Lingkungan TPI Karanganyar",
+      "agency_id": "ag-0022",
+      "nilai": 581421638,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan jalan ngilen - plosorejo - cungkup",
+      "agency_id": "ag-0004",
+      "nilai": 402194760,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pagar dan Pemasangan Paving SDN 2 Trembulrejo Kec. Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 280967533,
+      "tahun": 2023
+    }
+  ]
+}

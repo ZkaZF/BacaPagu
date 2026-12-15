@@ -1,0 +1,34 @@
+{
+  "id": "vd-1207",
+  "nama": "CV. TRI YOGA",
+  "n_kontrak": 3,
+  "total_nilai": 2731957950,
+  "rasio_rata_rata": 0.8923,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 2731957950
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 SALEM",
+      "agency_id": "ag-0006",
+      "nilai": 1150436974,
+      "tahun": 2023
+    },
+    {
+      "nama": "LAPANGAN TENIS KODIM (DAU-Pendidikan)",
+      "agency_id": "ag-0006",
+      "nilai": 901181336,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 680339640,
+      "tahun": 2023
+    }
+  ]
+}

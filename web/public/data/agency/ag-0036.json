@@ -1,0 +1,137 @@
+{
+  "id": "ag-0036",
+  "nama": "Pemda Provinsi Jawa Tengah",
+  "tipe": "provinsi",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 206,
+  "total_nilai": 594883392581,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.1735,
+      "skor": 0.0,
+      "n": 206,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0146,
+      "skor": 0.0,
+      "n": 206,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1509",
+      "nilai": 103209369556,
+      "porsi": 0.1735,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1527",
+      "nilai": 50290500000,
+      "porsi": 0.0845,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1513",
+      "nilai": 27750000000,
+      "porsi": 0.0466,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1435",
+      "nilai": 25274505448,
+      "porsi": 0.0425,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-1486",
+      "nilai": 18523255361,
+      "porsi": 0.0311,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 206,
+      "nilai": 594883392581
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Critical Center dan Pelayanan Penunjang",
+      "vendor_id": "vd-1509",
+      "nilai": 103209369556,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Belanja Pembangunan Gedung Dialisa dan HCU",
+      "vendor_id": "vd-1527",
+      "nilai": 50290500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung (Rumah Sakit Khusus Mata  Provinsi Jawa Tengah)",
+      "vendor_id": "vd-1513",
+      "nilai": 27750000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Preservasi Jalan Kertek - Kepil - Kemiri (10.04)",
+      "vendor_id": "vd-1486",
+      "nilai": 18523255361,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN BREAKWATER SISI TIMUR PPP TASIKAGUNG (DAK)",
+      "vendor_id": "vd-1497",
+      "nilai": 17278409840,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Regional Keburejo (DAK) Paket 1",
+      "vendor_id": "vd-1553",
+      "nilai": 17133836709,
+      "tahun": 2023
+    },
+    {
+      "nama": "Preservasi Jalan Lasem-Sale/Bts. Jatim (DAK) (10.03)",
+      "vendor_id": "vd-1372",
+      "nilai": 16057483422,
+      "tahun": 2023
+    },
+    {
+      "nama": "Gedung Administrasi & Parkir",
+      "vendor_id": "vd-1473",
+      "nilai": 15816138840,
+      "tahun": 2023
+    },
+    {
+      "nama": "Preservasi Jalan Magelang-Kaliangkrik-Sapuran (10.04)",
+      "vendor_id": "vd-1427",
+      "nilai": 15664526663,
+      "tahun": 2023
+    },
+    {
+      "nama": "Preservasi Jalan Wonosobo - Kejajar - Dieng - Batur (10.04)",
+      "vendor_id": "vd-1570",
+      "nilai": 14569503581,
+      "tahun": 2023
+    }
+  ]
+}

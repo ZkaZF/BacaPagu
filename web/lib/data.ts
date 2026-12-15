@@ -120,10 +120,28 @@ export function getIndikatorConfig(): IndikatorConfigMap {
   return config;
 }
 
+function cleanYamlText(rawValue: string): string {
+  const trimmed = rawValue.trim();
+  if (
+    (trimmed.startsWith('"') && trimmed.endsWith('"')) ||
+    (trimmed.startsWith("'") && trimmed.endsWith("'"))
+  ) {
+    return trimmed.slice(1, -1);
+  }
+  return trimmed;
+}
+
+interface RawPenjelasanSection {
+  pola?: string;
+  mengapa?: string;
+  penjelasan_lain: string[];
+  pertanyaan: string[];
+}
+
 export function getPenjelasanConfig(): Partial<
   Record<keyof IndikatorMap, PenjelasanItem>
 > {
-  const cacheKey = "__penjelasan_yaml__";
+  const cacheKey = "__penjelasan_yaml_v2__";
   const cached = jsonCache.get(cacheKey);
   if (cached !== undefined) {
     return cached as Partial<Record<keyof IndikatorMap, PenjelasanItem>>;
@@ -133,44 +151,145 @@ export function getPenjelasanConfig(): Partial<
   const yamlPath = path.join(PIPELINE_CONFIG_DIR, "penjelasan.yaml");
   if (fs.existsSync(yamlPath)) {
     const raw = fs.readFileSync(yamlPath, "utf-8");
-    let currentKey: keyof IndikatorMap | null = null;
-    const partial: Partial<
-      Record<keyof IndikatorMap, Partial<PenjelasanItem>>
-    > = {};
+    const lines = raw.split(/\r?\n/);
+    const partial: Partial<Record<keyof IndikatorMap, RawPenjelasanSection>> =
+      {};
 
-    for (const line of raw.split(/\r?\n/)) {
-      if (!line.trim() || line.trim().startsWith("#")) continue;
-      const topMatch = line.match(/^([a-z_]+)\s*:\s*$/);
-      if (topMatch) {
-        const k = topMatch[1] as keyof IndikatorMap;
-        if (k in DEFAULT_INDIKATOR_CONFIG) {
-          currentKey = k;
-          partial[k] = partial[k] ?? {};
+    let inIndikatorGroup = false;
+    let currentKey: keyof IndikatorMap | null = null;
+    let currentField:
+      | "pola"
+      | "mengapa"
+      | "penjelasan_lain"
+      | "pertanyaan"
+      | null = null;
+    let blockIndent = -1;
+    let blockLines: string[] = [];
+
+    const flushBlock = () => {
+      if (
+        currentKey &&
+        (currentField === "pola" || currentField === "mengapa") &&
+        blockLines.length > 0
+      ) {
+        partial[currentKey]![currentField] = blockLines
+          .join(" ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+      blockIndent = -1;
+      blockLines = [];
+    };
+
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith("#")) continue;
+      const indent = line.search(/\S/);
+
+      if (blockIndent >= 0) {
+        if (indent > blockIndent) {
+          blockLines.push(trimmed);
+          continue;
+        }
+        flushBlock();
+      }
+
+      if (indent === 0) {
+        currentKey = null;
+        currentField = null;
+        const rootMatch = trimmed.match(/^([a-z_]+)\s*:\s*$/);
+        if (!rootMatch) continue;
+        const rootKey = rootMatch[1];
+        if (rootKey === "indikator") {
+          inIndikatorGroup = true;
+        } else {
+          inIndikatorGroup = false;
+          if (rootKey in DEFAULT_INDIKATOR_CONFIG) {
+            currentKey = rootKey as keyof IndikatorMap;
+            partial[currentKey] = partial[currentKey] ?? {
+              penjelasan_lain: [],
+              pertanyaan: [],
+            };
+          }
+        }
+        continue;
+      }
+
+      if (inIndikatorGroup && indent === 2) {
+        currentField = null;
+        const secMatch = trimmed.match(/^([a-z_]+)\s*:\s*$/);
+        if (secMatch && secMatch[1] in DEFAULT_INDIKATOR_CONFIG) {
+          currentKey = secMatch[1] as keyof IndikatorMap;
+          partial[currentKey] = partial[currentKey] ?? {
+            penjelasan_lain: [],
+            pertanyaan: [],
+          };
         } else {
           currentKey = null;
         }
         continue;
       }
-      if (currentKey) {
-        const subMatch = line.match(/^\s+([a-z_]+)\s*:\s*(.+?)\s*$/);
-        if (subMatch) {
-          const field = subMatch[1] as keyof PenjelasanItem;
-          const val = subMatch[2].trim().replace(/^['"]|['"]$/g, "");
-          if (
-            field === "pola" ||
-            field === "penjelasan_lain" ||
-            field === "pertanyaan"
-          ) {
-            partial[currentKey]![field] = val;
-          }
+
+      if (!currentKey) continue;
+
+      if (
+        (currentField === "penjelasan_lain" || currentField === "pertanyaan") &&
+        trimmed.startsWith("- ")
+      ) {
+        const listVal = cleanYamlText(trimmed.slice(2));
+        if (listVal) partial[currentKey]![currentField].push(listVal);
+        continue;
+      }
+
+      const fieldMatch = trimmed.match(/^([a-z_]+)\s*:\s*(.*)$/);
+      if (!fieldMatch) continue;
+      const rawField = fieldMatch[1];
+      const rawVal = fieldMatch[2].trim();
+
+      const mappedField =
+        rawField === "apa_polanya" || rawField === "pola"
+          ? "pola"
+          : rawField === "mengapa_dilihat" || rawField === "mengapa"
+            ? "mengapa"
+            : rawField === "kemungkinan_penjelasan_lain" ||
+                rawField === "penjelasan_lain"
+              ? "penjelasan_lain"
+              : rawField === "hal_yang_bisa_ditanyakan" ||
+                  rawField === "pertanyaan"
+                ? "pertanyaan"
+                : null;
+
+      currentField = mappedField;
+      if (!mappedField) continue;
+
+      if (rawVal === ">-" || rawVal === ">" || rawVal === "|-" || rawVal === "|") {
+        if (mappedField === "pola" || mappedField === "mengapa") {
+          blockIndent = indent;
+          blockLines = [];
+        }
+        continue;
+      }
+
+      if (rawVal) {
+        const cleaned = cleanYamlText(rawVal);
+        if (mappedField === "pola" || mappedField === "mengapa") {
+          partial[currentKey]![mappedField] = cleaned;
+        } else if (cleaned) {
+          partial[currentKey]![mappedField].push(cleaned);
         }
       }
     }
+    flushBlock();
 
     for (const [key, item] of Object.entries(partial)) {
-      if (item?.pola && item.penjelasan_lain && item.pertanyaan) {
+      if (
+        item?.pola &&
+        item.penjelasan_lain.length > 0 &&
+        item.pertanyaan.length > 0
+      ) {
         result[key as keyof IndikatorMap] = {
           pola: item.pola,
+          mengapa: item.mengapa,
           penjelasan_lain: item.penjelasan_lain,
           pertanyaan: item.pertanyaan,
         };
@@ -354,5 +473,6 @@ export function getVendorById(id: string) {
     vendor,
     relasi,
     detail,
+    inGraph: Boolean(graphVendor),
   };
 }

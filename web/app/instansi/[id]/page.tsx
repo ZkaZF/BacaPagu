@@ -189,7 +189,7 @@ export default async function InstansiDetailPage({
                   {agency.wilayah ?? meta.cakupan}
                 </span>
               </div>
-              <h1 className="font-display text-[32px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[44px]">
+              <h1 className="break-words font-display text-[32px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[44px]">
                 {agency.nama}
               </h1>
             </div>
@@ -329,9 +329,11 @@ export default async function InstansiDetailPage({
             const copy = penjelasanConfig[key];
             const ambangLabel = `lo ${Math.round(cfg.lo * 100)}% – hi ${Math.round(cfg.hi * 100)}%`;
             const polaText = copy?.pola ?? info.pola;
-            const penjelasanLainText =
-              copy?.penjelasan_lain ?? info.penjelasanLain;
-            const pertanyaanText = copy?.pertanyaan ?? info.pertanyaan;
+            const mengapaText = copy?.mengapa ?? info.mengapa;
+            const penjelasanLainList = copy?.penjelasan_lain ?? [
+              info.penjelasanLain,
+            ];
+            const pertanyaanList = copy?.pertanyaan ?? [info.pertanyaan];
             const isOk = item.status === "ok";
             const scorePct =
               isOk && item.skor !== null ? Math.round(item.skor * 100) : 0;
@@ -345,8 +347,10 @@ export default async function InstansiDetailPage({
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div className="min-w-0">
                       <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-                        INDIKATOR {info.kode} · n = {item.n} (min {cfg.n_min}) ·{" "}
-                        {ambangLabel}
+                        INDIKATOR {info.kode} ·{" "}
+                        {cfg.aktif
+                          ? `n = ${item.n} (min ${cfg.n_min}) · ${ambangLabel}`
+                          : "Nonaktif pada snapshot ini"}
                       </p>
                       <h3 className="mt-1 font-display text-[21px] font-extrabold tracking-[-0.02em] text-obsidian-shell">
                         {info.judul}
@@ -366,9 +370,11 @@ export default async function InstansiDetailPage({
                     >
                       {isOk && item.nilai !== null
                         ? `${Math.round(item.nilai * 100)}%`
-                        : item.status === "sampel_kurang"
-                          ? "Sampel kurang"
-                          : "Belum tersedia"}
+                        : !cfg.aktif
+                          ? "Nonaktif"
+                          : item.status === "sampel_kurang"
+                            ? "Sampel kurang"
+                            : "Belum tersedia"}
                     </span>
                   </div>
 
@@ -399,25 +405,47 @@ export default async function InstansiDetailPage({
                           APA POLANYA &amp; MENGAPA DILIHAT
                         </p>
                         <p className="mt-1 font-medium leading-[1.58] text-obsidian-shell">
-                          {polaText} {info.mengapa}
+                          {polaText} {mengapaText}
                         </p>
                       </div>
                       <div className="rounded-[14px] bg-mint-frost p-4">
                         <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
                           KEMUNGKINAN PENJELASAN LAIN
                         </p>
-                        <p className="mt-1 font-medium leading-[1.58] text-obsidian-shell">
-                          {penjelasanLainText}
-                        </p>
+                        {penjelasanLainList.length === 1 ? (
+                          <p className="mt-1 font-medium leading-[1.58] text-obsidian-shell">
+                            {penjelasanLainList[0]}
+                          </p>
+                        ) : (
+                          <ul className="mt-1 list-disc space-y-1.5 pl-4 font-medium leading-[1.58] text-obsidian-shell">
+                            {penjelasanLainList.map((teks, idx) => (
+                              <li key={idx}>{teks}</li>
+                            ))}
+                          </ul>
+                        )}
                       </div>
                       <div className="rounded-[14px] bg-mint-frost p-4">
                         <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
                           HAL YANG BISA DITANYAKAN
                         </p>
-                        <p className="mt-1 font-medium leading-[1.58] text-obsidian-shell">
-                          {pertanyaanText}
-                        </p>
+                        {pertanyaanList.length === 1 ? (
+                          <p className="mt-1 font-medium leading-[1.58] text-obsidian-shell">
+                            {pertanyaanList[0]}
+                          </p>
+                        ) : (
+                          <ul className="mt-1 list-disc space-y-1.5 pl-4 font-medium leading-[1.58] text-obsidian-shell">
+                            {pertanyaanList.map((teks, idx) => (
+                              <li key={idx}>{teks}</li>
+                            ))}
+                          </ul>
+                        )}
                       </div>
+                    </div>
+                  ) : !cfg.aktif ? (
+                    <div className="rounded-[14px] bg-mint-frost p-4 text-[14.5px] font-medium leading-[1.6] text-graphite-fill">
+                      Indikator nonaktif pada rilis ini karena data sumber
+                      terkait belum tersedia. Indikator tidak dimasukkan ke
+                      perhitungan skor instansi.
                     </div>
                   ) : (
                     <div className="rounded-[14px] bg-mint-frost p-4 text-[14.5px] font-medium leading-[1.6] text-graphite-fill">
@@ -570,7 +598,7 @@ export default async function InstansiDetailPage({
                     key={`${paket.tahun}-${paket.vendor_id}-${idx}`}
                     className="rounded-[14px] bg-charcoal p-4"
                   >
-                    <p className="font-display text-[15px] font-bold text-pure-white">
+                    <p className="break-words font-display text-[15px] font-bold text-pure-white">
                       {paket.nama}
                     </p>
                     <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-[13px] font-semibold text-fog-border">

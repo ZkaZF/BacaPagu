@@ -1,0 +1,22 @@
+{
+  "id": "vd-0851",
+  "nama": "CV. PANDU PUTRA WIJAYA",
+  "n_kontrak": 1,
+  "total_nilai": 427950338,
+  "rasio_rata_rata": 0.982,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 427950338
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP BK Musuk",
+      "agency_id": "ag-0005",
+      "nilai": 427950338,
+      "tahun": 2023
+    }
+  ]
+}

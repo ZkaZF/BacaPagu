@@ -1,0 +1,51 @@
+{
+  "id": "vd-1661",
+  "nama": "tigaserangkai",
+  "n_kontrak": 5,
+  "total_nilai": 1930530262,
+  "rasio_rata_rata": 0.8849,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 1173890262
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 756640000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 2 KALIORI (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 756640000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sarimulyo - Pengkolrejo Kec. Ngawen/Japah",
+      "agency_id": "ag-0004",
+      "nilai": 444850627,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Pemasangan Paving SMP Negeri 2 Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 316189635,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Pembangunan Toilet (Jamban) SDN 1 Kajengan Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 206750000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban) SDN 2 Kajengan Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 206100000,
+      "tahun": 2023
+    }
+  ]
+}

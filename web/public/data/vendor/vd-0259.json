@@ -1,0 +1,22 @@
+{
+  "id": "vd-0259",
+  "nama": "CV. BERKAH MANDIRI",
+  "n_kontrak": 1,
+  "total_nilai": 733303544,
+  "rasio_rata_rata": 0.978,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 733303544
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Ledok Desa Cepokosawit Kecamatan Sawit",
+      "agency_id": "ag-0005",
+      "nilai": 733303544,
+      "tahun": 2023
+    }
+  ]
+}

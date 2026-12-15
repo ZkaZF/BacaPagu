@@ -97,8 +97,9 @@ export type IndikatorConfigMap = Record<keyof IndikatorMap, IndikatorConfigItem>
 
 export interface PenjelasanItem {
   pola: string;
-  penjelasan_lain: string;
-  pertanyaan: string;
+  mengapa?: string;
+  penjelasan_lain: string[];
+  pertanyaan: string[];
 }
 
 export interface AgencyGraphNode {

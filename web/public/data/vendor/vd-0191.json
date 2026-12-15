@@ -1,0 +1,33 @@
+{
+  "id": "vd-0191",
+  "nama": "cv.assalamah walbarokah",
+  "n_kontrak": 2,
+  "total_nilai": 2623200000,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 1844000000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 779200000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Fasilitas Rekreasi Penunjang Kegiatan Wisata di Destinasi Wisata Pantai Bandengan - DAK Fisik Bidang Pariwisata (Konsolidasi)",
+      "agency_id": "ag-0010",
+      "nilai": 1844000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP N 3 Gemolong",
+      "agency_id": "ag-0024",
+      "nilai": 779200000,
+      "tahun": 2023
+    }
+  ]
+}

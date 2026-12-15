@@ -1,0 +1,34 @@
+{
+  "id": "vd-1223",
+  "nama": "CV. UPAYA KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1621038991,
+  "rasio_rata_rata": 0.9937,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1621038991
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Simego Kubang",
+      "agency_id": "ag-0018",
+      "nilai": 997008991,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SMP NEGERI 3 KANDANGSERANG",
+      "agency_id": "ag-0018",
+      "nilai": 347209000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 3 KANDANGSERANG",
+      "agency_id": "ag-0018",
+      "nilai": 276821000,
+      "tahun": 2023
+    }
+  ]
+}

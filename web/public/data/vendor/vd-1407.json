@@ -1,0 +1,40 @@
+{
+  "id": "vd-1407",
+  "nama": "NURAGA REKADAYA ASA",
+  "n_kontrak": 4,
+  "total_nilai": 1938478648,
+  "rasio_rata_rata": 0.9598,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 4,
+      "nilai": 1938478648
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Blado - Kambangan",
+      "agency_id": "ag-0003",
+      "nilai": 988452518,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bawang-Purbo Kecamatan Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 474556318,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengaspalan Jalan Kabupaten Ruas Ds. Kaliboyo  Ds. Kebumen Kecamatan Tulis",
+      "agency_id": "ag-0003",
+      "nilai": 238138134,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengaspalan Jalan Kabupaten Ruas Ds. Kebumen  Ds Siberuk Kecamatan Tulis",
+      "agency_id": "ag-0003",
+      "nilai": 237331678,
+      "tahun": 2023
+    }
+  ]
+}

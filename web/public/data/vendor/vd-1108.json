@@ -1,0 +1,22 @@
+{
+  "id": "vd-1108",
+  "nama": "cv.sinar utama",
+  "n_kontrak": 1,
+  "total_nilai": 295517881,
+  "rasio_rata_rata": 0.9939,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 295517881
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pembangunan jalan utama Dusun Siklenting Desa Wedung Kec Wedung",
+      "agency_id": "ag-0008",
+      "nilai": 295517881,
+      "tahun": 2023
+    }
+  ]
+}

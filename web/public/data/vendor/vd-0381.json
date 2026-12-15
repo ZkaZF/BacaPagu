@@ -1,0 +1,22 @@
+{
+  "id": "vd-0381",
+  "nama": "CV DANI",
+  "n_kontrak": 1,
+  "total_nilai": 3423800000,
+  "rasio_rata_rata": 0.9977,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3423800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sapi Peranakan Limousine",
+      "agency_id": "ag-0009",
+      "nilai": 3423800000,
+      "tahun": 2023
+    }
+  ]
+}

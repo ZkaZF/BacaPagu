@@ -1,0 +1,40 @@
+{
+  "id": "vd-0128",
+  "nama": "CV. ANAS PUTRA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 1766011767,
+  "rasio_rata_rata": 0.9758,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 1766011767
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Temurejo - Gempolrejo",
+      "agency_id": "ag-0004",
+      "nilai": 889065953,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Adirejo - Sembungin",
+      "agency_id": "ag-0004",
+      "nilai": 440979770,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan/ Pengembangan Saluran Drainase Lingkungan RT.05 RW.02 Kelurahan Tempelan Kec. Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 218546759,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Paving RT.002/005 Kelurahan Tempelan Kecamatan Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 217419285,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-1095",
+  "nama": "CV. SIDO MAKMUR",
+  "n_kontrak": 3,
+  "total_nilai": 948008761,
+  "rasio_rata_rata": 0.9974,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 948008761
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Cepedak Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 474431639,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Plipiran Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 236860340,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Bruno Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 236716782,
+      "tahun": 2023
+    }
+  ]
+}

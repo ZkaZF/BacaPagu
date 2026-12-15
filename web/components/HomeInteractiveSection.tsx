@@ -620,17 +620,19 @@ export function HomeInteractiveSection({
                           : "Belum cukup"}
                       </span>
                     </div>
-                    <div
-                      aria-hidden="true"
-                      className="h-2.5 w-full overflow-hidden rounded-[56px] bg-mint-frost"
-                    >
+                    {agency.skor !== null && (
                       <div
-                        className={`h-full rounded-[56px] ${getMeterColorClass(agency.tingkat)}`}
-                        style={{
-                          width: `${Math.min(Math.max(skor, 6), 100)}%`,
-                        }}
-                      />
-                    </div>
+                        aria-hidden="true"
+                        className="h-2.5 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                      >
+                        <div
+                          className={`h-full rounded-[56px] ${getMeterColorClass(agency.tingkat)}`}
+                          style={{
+                            width: `${Math.min(Math.max(skor, 6), 100)}%`,
+                          }}
+                        />
+                      </div>
+                    )}
                     <div className="flex flex-wrap items-center justify-between gap-2 pt-1 text-[13px]">
                       <Link
                         href={`/instansi/${agency.id}`}

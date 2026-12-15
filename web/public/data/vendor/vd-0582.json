@@ -1,0 +1,40 @@
+{
+  "id": "vd-0582",
+  "nama": "CV. JEMBAR ARTHA",
+  "n_kontrak": 4,
+  "total_nilai": 1654271524,
+  "rasio_rata_rata": 0.9076,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1654271524
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kawunganten Lor - Sarwadadi (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 598950763,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan D.I. Cihaur Girang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 432806443,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 8 Cilacap (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 333392152,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Perpustakaan SMP Satap 4 Kawunganten (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 289122166,
+      "tahun": 2023
+    }
+  ]
+}

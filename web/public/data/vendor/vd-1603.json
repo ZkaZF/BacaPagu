@@ -1,0 +1,39 @@
+{
+  "id": "vd-1603",
+  "nama": "PT. YUDHA PERKASA KONSULTAN",
+  "n_kontrak": 3,
+  "total_nilai": 779224800,
+  "rasio_rata_rata": 0.72,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 647462250
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 131762550
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Review DED Pembangunan Gedung Pertemuan",
+      "agency_id": "ag-0025",
+      "nilai": 333194250,
+      "tahun": 2023
+    },
+    {
+      "nama": "DED  Pasar Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 314268000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Rehabilitasi Sedang / Berat Ruang Kelas SD Wilayah Eks Distrik Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 131762550,
+      "tahun": 2023
+    }
+  ]
+}

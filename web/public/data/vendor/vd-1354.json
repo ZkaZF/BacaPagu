@@ -1,0 +1,40 @@
+{
+  "id": "vd-1354",
+  "nama": "karya jaya",
+  "n_kontrak": 4,
+  "total_nilai": 3583182863,
+  "rasio_rata_rata": 0.9147,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 3583182863
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket 7 - Rehabilitasi Ruang Kelas, Ruang Perpustakaan, Pembangunan PSB Pendidikan Inklusif, Pembangunan Ruang Laboratorium Komputer SMP Negeri 4 Purwantoro dan Pembangunan Toilet (Jamban) SMP Negeri 2 Purwantoro, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 1400000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 1 - Rehabilitasi Ruang Kelas, Ruang TU, Ruang UKS dan Pembangunan Toilet (Jamban) SMP Negeri 2 Selogiri, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 1050000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 8 - Pembangunan Toilet (Jamban) SMP Negeri 2 Ngadirojo, dan Rehabilitasi Ruang Kelas, Pembangunan Toilet (Jamban), Pembangunan Ruang UKS SMP Negeri 1 Slogohimo, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 769515975,
+      "tahun": 2023
+    },
+    {
+      "nama": "PAKET 7 DAK - Rehabilitasi Ruang Kelas SDN 1 Ronggojati Kec. Batuwarno Keg. DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 363666888,
+      "tahun": 2023
+    }
+  ]
+}

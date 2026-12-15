@@ -1,0 +1,39 @@
+{
+  "id": "vd-0711",
+  "nama": "CV. MAJU JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 8193356897,
+  "rasio_rata_rata": 0.932,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 7758799397
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 434557500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Ngandong - Pijiharjo (Lanjutan) (Dana Banprov) Kecamatan Eromoko/Manyaran Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 4442607397,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Kerdu - Waleng ( DAU) Kecamatan Ngadirojo/Girimarto Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3316192000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan  Kunduran - Bakah",
+      "agency_id": "ag-0004",
+      "nilai": 434557500,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-0419",
+  "nama": "CV. DULONGMAS",
+  "n_kontrak": 1,
+  "total_nilai": 1634600804,
+  "rasio_rata_rata": 0.8638,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 1634600804
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan kapasitas gedung radiologi",
+      "agency_id": "ag-0006",
+      "nilai": 1634600804,
+      "tahun": 2023
+    }
+  ]
+}

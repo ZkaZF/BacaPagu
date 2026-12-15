@@ -1,0 +1,28 @@
+{
+  "id": "vd-1158",
+  "nama": "CV. TAMA BUENA DAHIN",
+  "n_kontrak": 2,
+  "total_nilai": 5432000000,
+  "rasio_rata_rata": 0.8807,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 5432000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan-Pembangunan Tahap 3 RS Sukowati Tangen-Dana DAU",
+      "agency_id": "ag-0024",
+      "nilai": 4933000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP N 2 Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 499000000,
+      "tahun": 2023
+    }
+  ]
+}

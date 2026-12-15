@@ -1,0 +1,57 @@
+{
+  "id": "vd-1233",
+  "nama": "CV.WAHANA KARYA",
+  "n_kontrak": 6,
+  "total_nilai": 4380206483,
+  "rasio_rata_rata": 0.9848,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 2513294483
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 1866912000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Guntur - Ngasinan (1)",
+      "agency_id": "ag-0021",
+      "nilai": 1672003232,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Bandar Pekiringan Desa Pekiringan Ageng Kec. Kajen (DAK Fisik Irigasi)",
+      "agency_id": "ag-0018",
+      "nilai": 1548612000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Pangenrejo Kecamatan Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 327360778,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Toilet dan Rehabilitasi Ruang Kelas SD NEGERI KARANGJATI",
+      "agency_id": "ag-0018",
+      "nilai": 318300000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 35 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 259215089,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi pagar/talud sekolah  SMP Negeri 40 Purworejo (APBD)",
+      "agency_id": "ag-0021",
+      "nilai": 254715384,
+      "tahun": 2023
+    }
+  ]
+}

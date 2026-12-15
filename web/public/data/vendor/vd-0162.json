@@ -1,0 +1,40 @@
+{
+  "id": "vd-0162",
+  "nama": "CV. ARKEYNO",
+  "n_kontrak": 4,
+  "total_nilai": 1532424489,
+  "rasio_rata_rata": 0.8571,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1532424489
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SDN Sarwadadi 01 Kec. Kawunganten (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 522522522,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cigaru - Cijeunjing (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 396537722,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Sarpras SMPN 1 dan SMPN 2 Cipari (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 334834813,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium komputer SMPN 4 Satu Atap Cimanggu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 278529432,
+      "tahun": 2023
+    }
+  ]
+}

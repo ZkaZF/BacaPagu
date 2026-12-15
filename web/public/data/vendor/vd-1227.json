@@ -1,0 +1,62 @@
+{
+  "id": "vd-1227",
+  "nama": "CV. UTAMA KARYA",
+  "n_kontrak": 6,
+  "total_nilai": 3847492052,
+  "rasio_rata_rata": 0.9621,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1929089000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 1627937384
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 290465668
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Pembangunan Laboratorium SD DAK",
+      "agency_id": "ag-0014",
+      "nilai": 1103621000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Kutuk - Batast Pati 01",
+      "agency_id": "ag-0015",
+      "nilai": 1034665900,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Wates - Larikrejo",
+      "agency_id": "ag-0015",
+      "nilai": 593271484,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pagar SPNF SKB Klaten",
+      "agency_id": "ag-0014",
+      "nilai": 414368000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 14",
+      "agency_id": "ag-0014",
+      "nilai": 411100000,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN TOILET (JAMBAN) SMP ISLAM AL HIKMAH MAYONG (DAK 2023)",
+      "agency_id": "ag-0010",
+      "nilai": 290465668,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-1325",
+  "nama": "IDEAS",
+  "n_kontrak": 1,
+  "total_nilai": 6537508469,
+  "rasio_rata_rata": 0.9744,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 6537508469
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor Dinas Pendidikan, Pemuda, dan Olah Raga Kabupaten Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 6537508469,
+      "tahun": 2023
+    }
+  ]
+}

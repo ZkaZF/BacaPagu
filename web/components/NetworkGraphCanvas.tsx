@@ -271,6 +271,8 @@ export default function NetworkGraphCanvas({
         padding: 52,
       },
       userZoomingEnabled: false,
+      minZoom: 0.25,
+      maxZoom: 3.0,
       boxSelectionEnabled: false,
       selectionType: "single",
       style: [
@@ -582,9 +584,24 @@ export default function NetworkGraphCanvas({
     if (!cy || !selectedNodeId || focusNonce === 0) return;
     const el = cy.getElementById(selectedNodeId);
     if (el.nonempty() && !el.hasClass("is-hidden")) {
-      cy.center(el);
+      cy.batch(() => {
+        if (cy.zoom() < 1.05) {
+          cy.zoom(1.15);
+        }
+        cy.center(el);
+      });
     }
   }, [focusNonce, selectedNodeId]);
+
+  const handleZoomStep = (factor: number) => {
+    const cy = cyRef.current;
+    if (!cy) return;
+    const nextZoom = Math.min(Math.max(cy.zoom() * factor, 0.25), 3.0);
+    cy.zoom({
+      level: nextZoom,
+      renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 },
+    });
+  };
 
   const handleResetView = () => {
     const cy = cyRef.current;
@@ -664,6 +681,26 @@ export default function NetworkGraphCanvas({
               </svg>
             )}
             <span>{isAnimated ? "Jeda" : "Aliran"}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => handleZoomStep(1.25)}
+            aria-label="Perbesar peta graf"
+            title="Perbesar peta graf"
+            className="inline-flex min-h-[38px] min-w-[38px] items-center justify-center rounded-[56px] bg-obsidian-shell px-3 text-[13px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+          >
+            +
+          </button>
+
+          <button
+            type="button"
+            onClick={() => handleZoomStep(0.8)}
+            aria-label="Perkecil peta graf"
+            title="Perkecil peta graf"
+            className="inline-flex min-h-[38px] min-w-[38px] items-center justify-center rounded-[56px] bg-obsidian-shell px-3 text-[13px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+          >
+            −
           </button>
 
           <button

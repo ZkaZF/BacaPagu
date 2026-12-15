@@ -1,0 +1,39 @@
+{
+  "id": "vd-0207",
+  "nama": "CV. BAGAMAYA CHAKTI",
+  "n_kontrak": 3,
+  "total_nilai": 3669479480,
+  "rasio_rata_rata": 0.9003,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 2955486401
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 713993079
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Long Segment Ruas Ropoh - Banyumudal (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 2584507755,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Watujagir Kab. Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 713993079,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Balai Penyuluhan Pertanian dan Sarana Pendukungnya di BPP Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 370978646,
+      "tahun": 2023
+    }
+  ]
+}

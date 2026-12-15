@@ -1,0 +1,22 @@
+{
+  "id": "vd-1575",
+  "nama": "PT. SOMATRA POLAREKA SARANA",
+  "n_kontrak": 1,
+  "total_nilai": 4263000000,
+  "rasio_rata_rata": 0.8296,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 4263000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SkyBridge",
+      "agency_id": "ag-0026",
+      "nilai": 4263000000,
+      "tahun": 2023
+    }
+  ]
+}

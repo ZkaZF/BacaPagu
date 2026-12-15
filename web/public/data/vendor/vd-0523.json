@@ -1,0 +1,34 @@
+{
+  "id": "vd-0523",
+  "nama": "CV HARUMABUS",
+  "n_kontrak": 3,
+  "total_nilai": 6418863090,
+  "rasio_rata_rata": 0.9411,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 6418863090
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan ternak sapi dan obat hewan",
+      "agency_id": "ag-0021",
+      "nilai": 3248946090,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan ternak kambing jawa randu dan obat hewan",
+      "agency_id": "ag-0021",
+      "nilai": 2317207320,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan ternak domba dan obat hewan",
+      "agency_id": "ag-0021",
+      "nilai": 852709680,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0552",
+  "nama": "CV. INTI BUMI",
+  "n_kontrak": 3,
+  "total_nilai": 2717271247,
+  "rasio_rata_rata": 0.8827,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 2717271247
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SMPN 4 SATU ATAP KARANGRAYUNG (DAK FISIK)",
+      "agency_id": "ag-0009",
+      "nilai": 1343339944,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 1 PADAS KEC. KEDUNGJATI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1141763232,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 232168071,
+      "tahun": 2023
+    }
+  ]
+}

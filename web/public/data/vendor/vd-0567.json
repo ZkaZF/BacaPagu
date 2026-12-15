@@ -1,0 +1,22 @@
+{
+  "id": "vd-0567",
+  "nama": "CV. JATI INDAH",
+  "n_kontrak": 1,
+  "total_nilai": 4951344121,
+  "rasio_rata_rata": 0.9885,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 4951344121
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Pembangunan Puskesmas Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 4951344121,
+      "tahun": 2023
+    }
+  ]
+}

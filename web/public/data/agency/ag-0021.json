@@ -1,0 +1,137 @@
+{
+  "id": "ag-0021",
+  "nama": "Pemda Kabupaten Purworejo",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 133,
+  "total_nilai": 177739726728,
+  "skor": 35,
+  "tingkat": "sedang",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.135,
+      "skor": 0.0,
+      "n": 133,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.5338,
+      "skor": 0.8346,
+      "n": 133,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1438",
+      "nilai": 23987695275,
+      "porsi": 0.135,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0912",
+      "nilai": 10730043583,
+      "porsi": 0.0604,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0337",
+      "nilai": 10251393748,
+      "porsi": 0.0577,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-1083",
+      "nilai": 9496085972,
+      "porsi": 0.0534,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1003",
+      "nilai": 7138364288,
+      "porsi": 0.0402,
+      "n": 3
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 133,
+      "nilai": 177739726728
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Belanja Modal Bangunan Gedung Tempat Pertemuan (Konstruksi Hotel Bintang 3 Tahap II)",
+      "vendor_id": "vd-1438",
+      "nilai": 23987695275,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Pembangunan Sport Center Lanjutan 2023",
+      "vendor_id": "vd-0912",
+      "nilai": 10730043583,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan/Revitalisasi Pasar Pituruh",
+      "vendor_id": "vd-0337",
+      "nilai": 9685779642,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Pekerjaan Konstruksi Pembangunan Lansekap Mini Zoo)",
+      "vendor_id": "vd-1083",
+      "nilai": 9496085972,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penggantian Jembatan Sedayu 3 (Ruas Jalan Banyuasin-Pagerharjo) KAB. PURWOREJO (BANPROV)",
+      "vendor_id": "vd-0504",
+      "nilai": 6001517173,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Landscape, Pagar Keliling, Sarana Pengamanan, Unit Kemasan dan Unit Administrasi Rumah Kemasan (DAK)",
+      "vendor_id": "vd-1065",
+      "nilai": 4363266356,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Lanjutan Perpustakaaan",
+      "vendor_id": "vd-1046",
+      "nilai": 3917221749,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kemiri - Pakisarum (103) Lanjutan",
+      "vendor_id": "vd-1003",
+      "nilai": 3450306079,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kalimeneng - Purbayan (160)",
+      "vendor_id": "vd-1103",
+      "nilai": 3398431927,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi  SMP Negeri 10 Purworejo",
+      "vendor_id": "vd-1359",
+      "nilai": 3392008945,
+      "tahun": 2023
+    }
+  ]
+}

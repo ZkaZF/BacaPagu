@@ -1,0 +1,52 @@
+{
+  "id": "vd-1300",
+  "nama": "ERMA",
+  "n_kontrak": 6,
+  "total_nilai": 4182294380,
+  "rasio_rata_rata": 0.9443,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 4182294380
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket II",
+      "agency_id": "ag-0034",
+      "nilai": 1169406556,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konstruksi Pembangunan (Tersedianya Prasling Jalan Lingkungan dan Tapak Batas di Kawasan Sains dan Teknologi)",
+      "agency_id": "ag-0034",
+      "nilai": 952335779,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Taruma Negara III",
+      "agency_id": "ag-0034",
+      "nilai": 719657062,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konstruksi Penataan Koridor Tugu Batas Kota Jl Mayor Achmadi",
+      "agency_id": "ag-0034",
+      "nilai": 648362878,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Duwet",
+      "agency_id": "ag-0034",
+      "nilai": 374927513,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMPN 14 Surakarta (DAU)",
+      "agency_id": "ag-0034",
+      "nilai": 317604592,
+      "tahun": 2023
+    }
+  ]
+}

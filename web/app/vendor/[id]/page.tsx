@@ -43,7 +43,7 @@ export default async function VendorDetailPage({
 
   const meta = getMeta();
   const isSample = isSampleDataset(meta.versi_data, meta.sumber);
-  const { vendor, relasi, detail } = data;
+  const { vendor, relasi, detail, inGraph } = data;
   const totalKontrak =
     detail?.n_kontrak ?? relasi.reduce((acc, item) => acc + item.count, 0);
   const namaInstansiMap = new Map(
@@ -87,18 +87,20 @@ export default async function VendorDetailPage({
                 PROFIL DESKRIPTIF PENYEDIA · TANPA SKOR
                 {isSample ? " · DATA CONTOH" : ""}
               </p>
-              <h1 className="font-display text-[32px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[44px]">
+              <h1 className="break-words font-display text-[32px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[44px]">
                 {vendor.label}
               </h1>
             </div>
           </div>
 
-          <Link
-            href={`/graf?node=${encodeURIComponent(vendor.id)}`}
-            className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-6 py-3 text-[14px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
-          >
-            Fokus di Peta Graf
-          </Link>
+          {inGraph && (
+            <Link
+              href={`/graf?node=${encodeURIComponent(vendor.id)}`}
+              className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-6 py-3 text-[14px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+            >
+              Fokus di Peta Graf
+            </Link>
+          )}
         </div>
 
         <p className="max-w-3xl text-[16px] font-medium leading-[1.58] text-fog-border">
@@ -224,7 +226,7 @@ export default async function VendorDetailPage({
                 key={`${paket.tahun}-${paket.agency_id}-${idx}`}
                 className="rounded-[14px] bg-charcoal p-4"
               >
-                <p className="font-display text-[15.5px] font-bold text-pure-white">
+                <p className="break-words font-display text-[15.5px] font-bold text-pure-white">
                   {paket.nama}
                 </p>
                 <p className="mt-2 text-[13px] font-semibold text-fog-border">

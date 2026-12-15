@@ -1,0 +1,40 @@
+{
+  "id": "vd-0688",
+  "nama": "CV. LUMBUNG RIZKI",
+  "n_kontrak": 4,
+  "total_nilai": 1444509780,
+  "rasio_rata_rata": 0.9564,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 1444509780
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan RKB dan Rehabilitasi Ruang Kelas SD N 1 Gunung Lurah, Kec. Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 520000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SD N 1 Paningkaban, Gumelar",
+      "agency_id": "ag-0002",
+      "nilai": 350000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 2 Sumpiuh",
+      "agency_id": "ag-0002",
+      "nilai": 296541015,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 5 Purwokerto",
+      "agency_id": "ag-0002",
+      "nilai": 277968765,
+      "tahun": 2023
+    }
+  ]
+}

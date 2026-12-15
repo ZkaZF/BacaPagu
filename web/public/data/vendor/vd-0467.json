@@ -1,0 +1,34 @@
+{
+  "id": "vd-0467",
+  "nama": "CV. Galuh Cipta Gemilang",
+  "n_kontrak": 3,
+  "total_nilai": 1080700866,
+  "rasio_rata_rata": 0.9796,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1080700866
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Embung Purwosari Kec.Blora KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 597000217,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Mushola, Toilet (Jamban) dan Pemasangan Paving SDN Sendanggayam Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 265400245,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Longsoran Anak Sungai Desa Nglanjuk Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 218300404,
+      "tahun": 2023
+    }
+  ]
+}

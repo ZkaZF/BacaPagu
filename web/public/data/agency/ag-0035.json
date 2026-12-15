@@ -1,0 +1,137 @@
+{
+  "id": "ag-0035",
+  "nama": "Pemda Kota Tegal",
+  "tipe": "kota",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 24,
+  "total_nilai": 40406994253,
+  "skor": 40,
+  "tingkat": "sedang",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.4895,
+      "skor": 0.6842,
+      "n": 24,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0,
+      "skor": 0.0,
+      "n": 24,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1442",
+      "nilai": 19777777777,
+      "porsi": 0.4895,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0325",
+      "nilai": 3726092346,
+      "porsi": 0.0922,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1281",
+      "nilai": 3565867631,
+      "porsi": 0.0882,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-0559",
+      "nilai": 3559780044,
+      "porsi": 0.0881,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-1642",
+      "nilai": 2029592138,
+      "porsi": 0.0502,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 24,
+      "nilai": 40406994253
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung MPP",
+      "vendor_id": "vd-1442",
+      "nilai": 19777777777,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Mintaragen 2 dan 6",
+      "vendor_id": "vd-0325",
+      "nilai": 3726092346,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kalinyamat Kulon 3",
+      "vendor_id": "vd-0559",
+      "nilai": 2066356369,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium IPA SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang laboratorium komputer SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang tata usaha SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang perpustakaan SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang UKS SMPN 17 (DAK Fisik Reguler 2023),Pembangunan toilet (jamban) SMPN 17 (DAK Fisik Reguler 2023)",
+      "vendor_id": "vd-1642",
+      "nilai": 2029592138,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Tegalsari 13",
+      "vendor_id": "vd-1281",
+      "nilai": 1676442297,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Drainase Lingkungan Kelurahan Sumurpanggang",
+      "vendor_id": "vd-0618",
+      "nilai": 1586767269,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Tegalsari 8",
+      "vendor_id": "vd-0559",
+      "nilai": 1493423675,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengendalian Banjir Kel. Pesurungan Kidul, Kel. Keturen, dan Sumurpanggang",
+      "vendor_id": "vd-1281",
+      "nilai": 1038590822,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyempurnaan Rumah Pompa Gebang 2",
+      "vendor_id": "vd-0515",
+      "nilai": 921017085,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas TK Quran Al Haromain Tegal",
+      "vendor_id": "vd-1281",
+      "nilai": 850834512,
+      "tahun": 2023
+    }
+  ]
+}

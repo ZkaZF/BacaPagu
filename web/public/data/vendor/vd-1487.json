@@ -1,0 +1,22 @@
+{
+  "id": "vd-1487",
+  "nama": "PT. GADING MAS SOLUSINDO",
+  "n_kontrak": 1,
+  "total_nilai": 9058426982,
+  "rasio_rata_rata": 0.7549,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 9058426982
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Regional Keburejo (DAK) Paket 3",
+      "agency_id": "ag-0036",
+      "nilai": 9058426982,
+      "tahun": 2023
+    }
+  ]
+}

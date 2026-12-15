@@ -1,0 +1,45 @@
+{
+  "id": "vd-1597",
+  "nama": "PT. Vasa Sarwahita",
+  "n_kontrak": 4,
+  "total_nilai": 1148625459,
+  "rasio_rata_rata": 0.9995,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 587124510
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 561500949
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan RTBL Kawasan Puro Mangkunegaran",
+      "agency_id": "ag-0034",
+      "nilai": 387407760,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perwal tentang ketentuan teknis pemanfaatan dan pengendalian ruang",
+      "agency_id": "ag-0033",
+      "nilai": 375077603,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Dokumen Strategi  dan Pengembangan Inter  Koneksi  Kawasan Pusat dan Sub  Pusat Kegiatan",
+      "agency_id": "ag-0034",
+      "nilai": 199716750,
+      "tahun": 2023
+    },
+    {
+      "nama": "Masterplan Kawasan Kesehatan Terpadu (Sampangan)",
+      "agency_id": "ag-0033",
+      "nilai": 186423346,
+      "tahun": 2023
+    }
+  ]
+}

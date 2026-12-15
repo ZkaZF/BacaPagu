@@ -1,0 +1,22 @@
+{
+  "id": "vd-0033",
+  "nama": "AZZILDA",
+  "n_kontrak": 1,
+  "total_nilai": 1842560161,
+  "rasio_rata_rata": 0.924,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 1842560161
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Tirip",
+      "agency_id": "ag-0023",
+      "nilai": 1842560161,
+      "tahun": 2023
+    }
+  ]
+}

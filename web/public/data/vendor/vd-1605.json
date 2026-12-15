@@ -1,0 +1,28 @@
+{
+  "id": "vd-1605",
+  "nama": "PURISIDI",
+  "n_kontrak": 2,
+  "total_nilai": 6125245281,
+  "rasio_rata_rata": 0.8092,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 6125245281
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Revitalisasi Sentra IKM Logam Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 3957246205,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI RUMAH POMPA LANAL",
+      "agency_id": "ag-0033",
+      "nilai": 2167999076,
+      "tahun": 2023
+    }
+  ]
+}

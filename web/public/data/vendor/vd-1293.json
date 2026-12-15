@@ -1,0 +1,34 @@
+{
+  "id": "vd-1293",
+  "nama": "DUTA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 1982509435,
+  "rasio_rata_rata": 0.8847,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 1982509435
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Bendung Irigasi Doyo Makmur",
+      "agency_id": "ag-0027",
+      "nilai": 894716582,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI TLILIR",
+      "agency_id": "ag-0027",
+      "nilai": 781800663,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Ruang Multifungsi, Lab. Mini, Pembangunan Green House dan Sarana Pendukungnya BPP Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 305992190,
+      "tahun": 2023
+    }
+  ]
+}

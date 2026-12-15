@@ -1,0 +1,34 @@
+{
+  "id": "vd-0767",
+  "nama": "CV. MITRA NIAGA",
+  "n_kontrak": 3,
+  "total_nilai": 2217881804,
+  "rasio_rata_rata": 0.9936,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 2217881804
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 2 Karangjati, Kec. Kemranjen",
+      "agency_id": "ag-0002",
+      "nilai": 1105183004,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individu Desa Datar, Kawungcarang, Karanggintung Kec. Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 800000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 312698800,
+      "tahun": 2023
+    }
+  ]
+}

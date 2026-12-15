@@ -1,0 +1,22 @@
+{
+  "id": "vd-1453",
+  "nama": "PT. BERUANG BANYAK SEKALI",
+  "n_kontrak": 1,
+  "total_nilai": 19111995595,
+  "rasio_rata_rata": 0.9797,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 19111995595
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Jangli - UNDIP",
+      "agency_id": "ag-0033",
+      "nilai": 19111995595,
+      "tahun": 2023
+    }
+  ]
+}

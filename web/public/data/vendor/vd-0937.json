@@ -1,0 +1,57 @@
+{
+  "id": "vd-0937",
+  "nama": "CV. PUTRA GRAHA PERMAI",
+  "n_kontrak": 6,
+  "total_nilai": 10980594513,
+  "rasio_rata_rata": 0.8994,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 8710599000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 2269995513
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Regional Keburejo (DAK) Paket 5",
+      "agency_id": "ag-0036",
+      "nilai": 8710599000,
+      "tahun": 2023
+    },
+    {
+      "nama": "PERLUASAN SPAM JARINGAN PERPIPAAN DESA KARANGBOYO KEC. CEPU",
+      "agency_id": "ag-0004",
+      "nilai": 702792223,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bogorejo - Singonegoro Kec. Bogorejo/Jiken",
+      "agency_id": "ag-0004",
+      "nilai": 431497459,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Balong - Bangkerep - Kedungwaru",
+      "agency_id": "ag-0004",
+      "nilai": 430852542,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan dengan paving Kelurahan Balun Lorong II Barat Kecamatan Cepu KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 386989527,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan dengan Paving RW.001 Kelurahan Ngelo Kecamatan Cepu KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 317863762,
+      "tahun": 2023
+    }
+  ]
+}

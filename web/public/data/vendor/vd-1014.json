@@ -1,0 +1,46 @@
+{
+  "id": "vd-1014",
+  "nama": "CV. RIZKI ARYA MAKMUR",
+  "n_kontrak": 5,
+  "total_nilai": 2734796000,
+  "rasio_rata_rata": 0.9811,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 5,
+      "nilai": 2734796000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Sambirejo, Kecamatan Plupuh",
+      "agency_id": "ag-0024",
+      "nilai": 559873000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Guworejo, Kecamatan Karangmalang",
+      "agency_id": "ag-0024",
+      "nilai": 548298000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Bedoro, Kecamatan Sambungmacan",
+      "agency_id": "ag-0024",
+      "nilai": 543917000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Bandung, Kecamatan Ngrampal",
+      "agency_id": "ag-0024",
+      "nilai": 541884000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Jono, Kecamatan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 540824000,
+      "tahun": 2023
+    }
+  ]
+}

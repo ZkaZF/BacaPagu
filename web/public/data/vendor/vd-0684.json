@@ -1,0 +1,40 @@
+{
+  "id": "vd-0684",
+  "nama": "CV. LISHA JAYA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 1702994000,
+  "rasio_rata_rata": 0.8951,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 4,
+      "nilai": 1702994000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan PSU Perumahan Prajamulya",
+      "agency_id": "ag-0032",
+      "nilai": 660000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RW 01,02,03,04,05,06 Kelurahan Kutowinangun Lor (Lanjutan) (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 409994000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan MCK Bumi Perkemahan",
+      "agency_id": "ag-0032",
+      "nilai": 333000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Sungai RT 03 RW 11 dan RT 01,02 RW 12 Ngaglik Kelurahan Ledok",
+      "agency_id": "ag-0032",
+      "nilai": 300000000,
+      "tahun": 2023
+    }
+  ]
+}

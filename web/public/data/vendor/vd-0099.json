@@ -1,0 +1,34 @@
+{
+  "id": "vd-0099",
+  "nama": "CV AGUNG MORO",
+  "n_kontrak": 3,
+  "total_nilai": 1899775618,
+  "rasio_rata_rata": 0.913,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1899775618
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 5 Teluk, Kec. Purwokerto Selatan",
+      "agency_id": "ag-0002",
+      "nilai": 1107391575,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SD N Wiradadi, Sokaraja",
+      "agency_id": "ag-0002",
+      "nilai": 452352317,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SD N 2 Pekaja, Kalibagor",
+      "agency_id": "ag-0002",
+      "nilai": 340031726,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-1564",
+  "nama": "PT.REKA ESTI UTAMA",
+  "n_kontrak": 1,
+  "total_nilai": 27486851023,
+  "rasio_rata_rata": 0.9375,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 27486851023
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Sentra IKM Mebel Gilingan Lanjutan",
+      "agency_id": "ag-0034",
+      "nilai": 27486851023,
+      "tahun": 2023
+    }
+  ]
+}

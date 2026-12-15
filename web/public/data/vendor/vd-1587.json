@@ -1,0 +1,28 @@
+{
+  "id": "vd-1587",
+  "nama": "PT. TIARA GRAHA",
+  "n_kontrak": 2,
+  "total_nilai": 11765852445,
+  "rasio_rata_rata": 0.788,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 11765852445
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Palir - Mangkang",
+      "agency_id": "ag-0033",
+      "nilai": 10585208470,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Kawasan Permukiman Kumuh berupa Penataan Sarana dan Prasarana Lingkungan Permukiman Kelurahan Kedungmundu Kecamatan Tembalang Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 1180643975,
+      "tahun": 2023
+    }
+  ]
+}

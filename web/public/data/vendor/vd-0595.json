@@ -1,0 +1,28 @@
+{
+  "id": "vd-0595",
+  "nama": "CV. KARYA BERSAMA SEJAHTERA",
+  "n_kontrak": 2,
+  "total_nilai": 6219240000,
+  "rasio_rata_rata": 0.9746,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 6219240000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Pondok - Jenar",
+      "agency_id": "ag-0024",
+      "nilai": 5875897000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Brangkal - Kragilan",
+      "agency_id": "ag-0024",
+      "nilai": 343343000,
+      "tahun": 2023
+    }
+  ]
+}

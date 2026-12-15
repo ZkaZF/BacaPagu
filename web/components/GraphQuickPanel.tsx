@@ -152,7 +152,9 @@ export function GraphQuickPanel({
                         <span className="font-bold tabular-nums text-pure-white">
                           {isOk && item.nilai !== null
                             ? formatPersen(item.nilai)
-                            : "Belum cukup"}
+                            : item.status === "sampel_kurang"
+                              ? "Belum cukup"
+                              : "Belum tersedia"}
                         </span>
                       </div>
                       <div

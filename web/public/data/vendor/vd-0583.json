@@ -1,0 +1,39 @@
+{
+  "id": "vd-0583",
+  "nama": "CV. JODITA KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 5592330500,
+  "rasio_rata_rata": 0.7876,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 4727777000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 864553500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kampoeng Wisata Taman Lele (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 2827777000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMPN 34 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 1900000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium / Ruang Praktek SMKN 2 Purbalingga",
+      "agency_id": "ag-0036",
+      "nilai": 864553500,
+      "tahun": 2023
+    }
+  ]
+}

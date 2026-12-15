@@ -1,0 +1,40 @@
+{
+  "id": "vd-1191",
+  "nama": "CV.TIRTA PERSADA",
+  "n_kontrak": 4,
+  "total_nilai": 2242700000,
+  "rasio_rata_rata": 0.9812,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 2242700000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Desa Patihan, Kecamatan Sidoharjo",
+      "agency_id": "ag-0024",
+      "nilai": 618696000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Sambungmacan, Kecamatan Sambungmacan",
+      "agency_id": "ag-0024",
+      "nilai": 543208000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Mojodoyong, Kecamatan Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 542959000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Jenggrik, Kecamatan Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 537837000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-1106",
+  "nama": "CV. SINAR PUTRA",
+  "n_kontrak": 1,
+  "total_nilai": 2290512000,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 2290512000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan RKB SMPN 1 Karangjambu (Lanjutan)",
+      "agency_id": "ag-0020",
+      "nilai": 2290512000,
+      "tahun": 2023
+    }
+  ]
+}

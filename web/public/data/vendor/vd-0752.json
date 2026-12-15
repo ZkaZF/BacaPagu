@@ -1,0 +1,22 @@
+{
+  "id": "vd-0752",
+  "nama": "CV. MELIWIS PUTIH",
+  "n_kontrak": 1,
+  "total_nilai": 7697856933,
+  "rasio_rata_rata": 0.9746,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 7697856933
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Hargosari - Purwoharjo (Dana DAK) Kecamatan Tirtomoyo/Karangtengah Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 7697856933,
+      "tahun": 2023
+    }
+  ]
+}

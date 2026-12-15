@@ -1,0 +1,51 @@
+{
+  "id": "vd-0410",
+  "nama": "CV. DIPOMAN",
+  "n_kontrak": 5,
+  "total_nilai": 15658269383,
+  "rasio_rata_rata": 0.9574,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 9998517371
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 5659752012
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Daleman - Sumurarum",
+      "agency_id": "ag-0016",
+      "nilai": 6674873603,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 1- Jl. Beringin II, Jl. Beringin IV, Jl. Apel Timur, Jl. Sunan Kalijaga dan Jl. Ciliwung I",
+      "agency_id": "ag-0030",
+      "nilai": 4124015175,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Grabag - Bleder",
+      "agency_id": "ag-0016",
+      "nilai": 1900788247,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 2- Jl. Serayu Timur, Jl. Sepur, Jl. Lokomotif, Jl. Mahakam, Jl. Kali Manggis, Jl. Sutoyo, Jl. Potrobangsan I s/d IV dan Jl. Aloon-Aloon Selatan",
+      "agency_id": "ag-0030",
+      "nilai": 1535736837,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bleder - Tirto",
+      "agency_id": "ag-0016",
+      "nilai": 1422855521,
+      "tahun": 2023
+    }
+  ]
+}

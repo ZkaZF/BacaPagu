@@ -1,0 +1,34 @@
+{
+  "id": "vd-1357",
+  "nama": "KARYA MANDIRI JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 2345479572,
+  "rasio_rata_rata": 0.9764,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 3,
+      "nilai": 2345479572
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Tidar Selatan (6 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 1042322903,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya - Pengadaan/Pemeliharaan/Rehabilitasi Sarana dan Prasarana dalam Pengelolaan Kawasan Wisata Strategis Pariwisata Kabupaten/Kota",
+      "agency_id": "ag-0030",
+      "nilai": 818727035,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi Ruang Laboratorium-Sub Kegiatan Rehabilitasi Sedang/Berat Laboratorium SMP Negeri 13",
+      "agency_id": "ag-0030",
+      "nilai": 484429634,
+      "tahun": 2023
+    }
+  ]
+}

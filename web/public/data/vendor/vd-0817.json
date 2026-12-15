@@ -1,0 +1,22 @@
+{
+  "id": "vd-0817",
+  "nama": "CV. NIRWANA",
+  "n_kontrak": 1,
+  "total_nilai": 332310457,
+  "rasio_rata_rata": 0.95,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 332310457
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Gumukan Desa Jatilawang Kecamatan Wonosamodro",
+      "agency_id": "ag-0005",
+      "nilai": 332310457,
+      "tahun": 2023
+    }
+  ]
+}

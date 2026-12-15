@@ -1,0 +1,58 @@
+{
+  "id": "vd-0667",
+  "nama": "CV. LANGGENG KARYA",
+  "n_kontrak": 7,
+  "total_nilai": 12654190765,
+  "rasio_rata_rata": 0.7743,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 7,
+      "nilai": 12654190765
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sidan-Kayuapak",
+      "agency_id": "ag-0025",
+      "nilai": 3778762000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bekonang - Mojo",
+      "agency_id": "ag-0025",
+      "nilai": 2771259000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Tengklik - Jarum",
+      "agency_id": "ag-0025",
+      "nilai": 1889973000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bekonang - Sidan",
+      "agency_id": "ag-0025",
+      "nilai": 1558042921,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jombor - Ngemul",
+      "agency_id": "ag-0025",
+      "nilai": 1110005000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ngemplak - Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 1109299000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pondok-Ngrombo",
+      "agency_id": "ag-0025",
+      "nilai": 436849844,
+      "tahun": 2023
+    }
+  ]
+}

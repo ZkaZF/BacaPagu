@@ -1,0 +1,34 @@
+{
+  "id": "vd-1403",
+  "nama": "NAFEEZA KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 12303798410,
+  "rasio_rata_rata": 0.975,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 12303798410
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Long Segment Jalan Parakan - Wonosroyo (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 6171294000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Long Segment Jalan Plimbungan - Bansari (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 3719844000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Setro (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 2412660410,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "vd-0174",
+  "nama": "CV. ARTHA GEMILANG ENGINEERING",
+  "n_kontrak": 17,
+  "total_nilai": 5537063190,
+  "rasio_rata_rata": 0.9507,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1110038850
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 890253855
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 830107079
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 599103075
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 549283500
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 428349000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 347890650
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 318403500
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 198800723
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 148185000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 116647958
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Pembangunan SPAM Desa di Kabupaten/kota Wilayah Eks Bakorwil II",
+      "agency_id": "ag-0036",
+      "nilai": 742429605,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Pegandon",
+      "agency_id": "ag-0013",
+      "nilai": 599103075,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Draft Perwal RRTR Kecamatan 1 (RDTR BWK IV Kecamatan Genuk)",
+      "agency_id": "ag-0033",
+      "nilai": 548331914,
+      "tahun": 2023
+    },
+    {
+      "nama": "penyusunan rencana detail tata ruang kecamatan kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 370012950,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Rencana Detail Tata Ruang Kecamatan Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 370012950,
+      "tahun": 2023
+    },
+    {
+      "nama": "penyusunan rencana detail tata ruang kecamatan jepon",
+      "agency_id": "ag-0004",
+      "nilai": 370012950,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultan Perencana Penyusunan Dokumen Rencana Pengamanan Air Minum Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 349539000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Materi Teknis, Naskah Akademis dan Raperbup RDTR Perkotaan Kecamatan Ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 347890650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Rencana Detail Tata Ruang Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 318403500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Kajian Implementasi Insentif dan Disinsentif dalam Pengendalian Pemanfaatan Ruang",
+      "agency_id": "ag-0033",
+      "nilai": 281775165,
+      "tahun": 2023
+    }
+  ]
+}

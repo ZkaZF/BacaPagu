@@ -1,0 +1,33 @@
+{
+  "id": "vd-1344",
+  "nama": "KALIMOSODO",
+  "n_kontrak": 2,
+  "total_nilai": 5792368131,
+  "rasio_rata_rata": 0.9592,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 4908288108
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 884080023
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Saluran Drainase dan Bangunan Pengendali Banjir Sub Sistem Banger Hilir (Bankeu)",
+      "agency_id": "ag-0031",
+      "nilai": 4908288108,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Slomot",
+      "agency_id": "ag-0023",
+      "nilai": 884080023,
+      "tahun": 2023
+    }
+  ]
+}

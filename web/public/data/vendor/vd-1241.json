@@ -1,0 +1,34 @@
+{
+  "id": "vd-1241",
+  "nama": "CV WAHYU MULIA",
+  "n_kontrak": 3,
+  "total_nilai": 4743181230,
+  "rasio_rata_rata": 0.7999,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 4743181230
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kelurahan Mojo",
+      "agency_id": "ag-0034",
+      "nilai": 3781346695,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Lanjutan Gedung Pertemuan Kelurahan Banyuanyar",
+      "agency_id": "ag-0034",
+      "nilai": 562534546,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas",
+      "agency_id": "ag-0034",
+      "nilai": 399299989,
+      "tahun": 2023
+    }
+  ]
+}

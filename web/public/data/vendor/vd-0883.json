@@ -1,0 +1,46 @@
+{
+  "id": "vd-0883",
+  "nama": "CV.PILAR UTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 1861337869,
+  "rasio_rata_rata": 0.9959,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 1861337869
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Muraharjo - Jetak",
+      "agency_id": "ag-0004",
+      "nilai": 628367339,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN SPAM DESA GENENG KECAMATAN JEPON",
+      "agency_id": "ag-0004",
+      "nilai": 491877357,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan di Lingkungan RW 01 Kelurahan Jetis Kecamatan Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 247907788,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Paving RT.003 /001 KelurahanTambahrejo Kecamatan Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 246646778,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Paving RT.003/003 Kelurahan Tambahrejo Kecamatan Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 246538607,
+      "tahun": 2023
+    }
+  ]
+}

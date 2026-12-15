@@ -1,0 +1,28 @@
+{
+  "id": "vd-0337",
+  "nama": "CV. CENDANA",
+  "n_kontrak": 2,
+  "total_nilai": 10251393748,
+  "rasio_rata_rata": 0.988,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 10251393748
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Revitalisasi Pasar Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 9685779642,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirto Mulyo)",
+      "agency_id": "ag-0021",
+      "nilai": 565614106,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-0568",
+  "nama": "CV. JATI KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 2579463995,
+  "rasio_rata_rata": 0.8249,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1468814995
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 1110649000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Rehabilitasi Dinding Penahan Tanah Ruas Boyolali - Selo - Jrakah/Bts. Kab. Magelang  (10.14.1)",
+      "agency_id": "ag-0036",
+      "nilai": 1468814995,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Delegan - Pabelan, Kec. Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 455907000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Gabeng - Pindan, Kec. Weru",
+      "agency_id": "ag-0025",
+      "nilai": 375897000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Blerong - Majasto, Kec. Tawangsari",
+      "agency_id": "ag-0025",
+      "nilai": 278845000,
+      "tahun": 2023
+    }
+  ]
+}

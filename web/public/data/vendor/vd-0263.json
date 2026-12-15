@@ -1,0 +1,34 @@
+{
+  "id": "vd-0263",
+  "nama": "CV BERKAH WIJAYA",
+  "n_kontrak": 3,
+  "total_nilai": 14967732567,
+  "rasio_rata_rata": 0.9578,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 14967732567
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Srumbung",
+      "agency_id": "ag-0016",
+      "nilai": 6681780827,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jambu - Krambetan, Dsn Demesan, Girirejo, Tempuran",
+      "agency_id": "ag-0016",
+      "nilai": 5460675800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Prebutan - Salamsari",
+      "agency_id": "ag-0016",
+      "nilai": 2825275940,
+      "tahun": 2023
+    }
+  ]
+}

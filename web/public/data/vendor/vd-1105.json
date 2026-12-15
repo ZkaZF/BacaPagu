@@ -1,0 +1,34 @@
+{
+  "id": "vd-1105",
+  "nama": "CV. SINAR NUSANTARA",
+  "n_kontrak": 3,
+  "total_nilai": 1603427552,
+  "rasio_rata_rata": 0.9476,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 1603427552
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SDN 1 ASEMRUDUNG KEC. GEYER (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 849279890,
+      "tahun": 2023
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Latak dan Desa Sambung Kecamatan Godong",
+      "agency_id": "ag-0009",
+      "nilai": 384904293,
+      "tahun": 2023
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Tambahrejo Kecamatan Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 369243369,
+      "tahun": 2023
+    }
+  ]
+}

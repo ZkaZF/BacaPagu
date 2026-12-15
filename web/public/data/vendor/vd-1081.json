@@ -1,0 +1,22 @@
+{
+  "id": "vd-1081",
+  "nama": "CV. SETARA JAYA",
+  "n_kontrak": 1,
+  "total_nilai": 423802969,
+  "rasio_rata_rata": 0.9898,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 423802969
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHABILITASI TOILET (JAMBAN) SMPN 1 KEDUNG (DAK 2023)",
+      "agency_id": "ag-0010",
+      "nilai": 423802969,
+      "tahun": 2023
+    }
+  ]
+}

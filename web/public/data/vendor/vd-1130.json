@@ -1,0 +1,28 @@
+{
+  "id": "vd-1130",
+  "nama": "cv sumber agung",
+  "n_kontrak": 2,
+  "total_nilai": 4686872523,
+  "rasio_rata_rata": 0.9847,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 4686872523
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Saluran Drainase - Jl. Ngentak Murni, Jl. Sumbing, Jl. Perum Citra Mandiri, Jl. Perum Depkes dan Kelurahan Kedungsari",
+      "agency_id": "ag-0030",
+      "nilai": 3113550589,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Trotoar dan Saluran Drainase Kota - Kawasan Jl. Suprapto",
+      "agency_id": "ag-0030",
+      "nilai": 1573321934,
+      "tahun": 2023
+    }
+  ]
+}

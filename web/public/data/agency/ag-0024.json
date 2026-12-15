@@ -1,0 +1,137 @@
+{
+  "id": "ag-0024",
+  "nama": "Pemda Kabupaten Sragen",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 120,
+  "total_nilai": 302518827926,
+  "skor": 13,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.3101,
+      "skor": 0.1717,
+      "n": 120,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.225,
+      "skor": 0.0625,
+      "n": 120,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1557",
+      "nilai": 93810231124,
+      "porsi": 0.3101,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1519",
+      "nilai": 15084900084,
+      "porsi": 0.0499,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1151",
+      "nilai": 11868338000,
+      "porsi": 0.0392,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0762",
+      "nilai": 11193521930,
+      "porsi": 0.037,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0772",
+      "nilai": 10731830000,
+      "porsi": 0.0355,
+      "n": 3
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 120,
+      "nilai": 302518827926
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor Pemerintah Daerah Terpadu Kabupaten Sragen",
+      "vendor_id": "vd-1557",
+      "nilai": 93810231124,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan/Revitalisasi IPAL dan Unit Promosi Sentra IKM Batik",
+      "vendor_id": "vd-1519",
+      "nilai": 15084900084,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Long Segment Jalan Lingkar Menara Pandang",
+      "vendor_id": "vd-0772",
+      "nilai": 7484428000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Majenang - Gani - Belukan KAB. SRAGEN",
+      "vendor_id": "vd-0652",
+      "nilai": 7326001000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Saren - Trobayan",
+      "vendor_id": "vd-1421",
+      "nilai": 6668038000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pembangunan, Rehabilitasi dan Pemeliharaan Prasarana Pertanian Lainnya (Rehab Pasar Hewan Sumberlawang)",
+      "vendor_id": "vd-1563",
+      "nilai": 6593400000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ngebuk - Miri",
+      "vendor_id": "vd-1151",
+      "nilai": 6382089000,
+      "tahun": 2023
+    },
+    {
+      "nama": "REKONSTRUKSI JALAN SENTULAN-TUGU/NGRINGIN",
+      "vendor_id": "vd-1444",
+      "nilai": 6050669000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Pondok - Jenar",
+      "vendor_id": "vd-0595",
+      "nilai": 5875897000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jembatan Mungkung - Gambiran",
+      "vendor_id": "vd-0762",
+      "nilai": 5864987930,
+      "tahun": 2023
+    }
+  ]
+}

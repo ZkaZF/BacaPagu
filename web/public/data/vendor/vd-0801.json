@@ -1,0 +1,28 @@
+{
+  "id": "vd-0801",
+  "nama": "CV.NADYA",
+  "n_kontrak": 2,
+  "total_nilai": 1731937757,
+  "rasio_rata_rata": 0.98,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 1731937757
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Ruang Kelas, Pembangunan Ruang TIK, Pembangunan WC SKB Kota Pekalongan (DAK) dan Pembangunan Ruang Guru dan Kepsek SKB Kota Pekalongan (APBD)",
+      "agency_id": "ag-0031",
+      "nilai": 1372613167,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas dan Pembangunan Area Bermain beserta APE luar ruangnya TK Negeri Cempaka Jaya (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 359324590,
+      "tahun": 2023
+    }
+  ]
+}

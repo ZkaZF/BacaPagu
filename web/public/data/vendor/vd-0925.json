@@ -1,0 +1,33 @@
+{
+  "id": "vd-0925",
+  "nama": "CV. PUSPITA",
+  "n_kontrak": 2,
+  "total_nilai": 2099835342,
+  "rasio_rata_rata": 0.9382,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1317900170
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 781935172
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan  - Rehabilitasi Pustu Degayu",
+      "agency_id": "ag-0031",
+      "nilai": 1317900170,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Tritih Lor 03 Kec. Jeruklegi (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 781935172,
+      "tahun": 2023
+    }
+  ]
+}
