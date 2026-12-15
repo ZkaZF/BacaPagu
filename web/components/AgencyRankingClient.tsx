@@ -3,29 +3,28 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { BadgeLevel } from "@/components/BadgeLevel";
+import { EntityEmblem } from "@/components/EntityEmblem";
+import { formatRupiahRingkas } from "@/lib/format";
 import type { AgencySummary, TingkatPerhatian } from "@/lib/types";
 
 interface AgencyRankingClientProps {
   agencies: AgencySummary[];
+  isSample: boolean;
 }
 
 type SortKey = "skor" | "total_nilai" | "n_paket";
 type FilterTingkat = "semua" | TingkatPerhatian;
 
-function formatRupiahRingkas(nilai: number): string {
-  if (nilai >= 1_000_000_000_000) {
-    return `Rp${(nilai / 1_000_000_000_000).toFixed(1).replace(".", ",")} T`;
-  }
-  if (nilai >= 1_000_000_000) {
-    return `Rp${(nilai / 1_000_000_000).toFixed(1).replace(".", ",")} M`;
-  }
-  if (nilai >= 1_000_000) {
-    return `Rp${(nilai / 1_000_000).toFixed(1).replace(".", ",")} Jt`;
-  }
-  return `Rp${nilai.toLocaleString("id-ID")}`;
+function getScoreBarClass(tingkat: TingkatPerhatian | null): string {
+  if (tingkat === "tinggi") return "bg-signal-yellow";
+  if (tingkat === "sedang") return "bg-mint-whisper";
+  return "bg-graphite-fill";
 }
 
-export function AgencyRankingClient({ agencies }: AgencyRankingClientProps) {
+export function AgencyRankingClient({
+  agencies,
+  isSample,
+}: AgencyRankingClientProps) {
   const [query, setQuery] = useState("");
   const [filterTingkat, setFilterTingkat] = useState<FilterTingkat>("semua");
   const [sortBy, setSortBy] = useState<SortKey>("skor");
@@ -73,85 +72,133 @@ export function AgencyRankingClient({ agencies }: AgencyRankingClientProps) {
   }, [agencies, filterTingkat, query, sortAsc, sortBy]);
 
   return (
-    <section className="rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[60px] sm:p-12">
-      <div className="flex flex-col gap-4 border-b border-fog-border pb-6 lg:flex-row lg:items-center lg:justify-between">
-        <div className="flex flex-wrap items-center gap-2">
-          {(
-            [
-              { value: "semua", label: "Semua" },
-              { value: "tinggi", label: "Tinggi" },
-              { value: "sedang", label: "Sedang" },
-              { value: "rendah", label: "Rendah" },
-            ] as const
-          ).map((item) => {
-            const active = filterTingkat === item.value;
-            return (
-              <button
-                key={item.value}
-                type="button"
-                aria-pressed={active}
-                onClick={() => setFilterTingkat(item.value)}
-                className={`cursor-pointer rounded-[56px] px-4 py-2 text-[13px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian-shell ${
-                  active
-                    ? "bg-neon-pulse text-obsidian-shell"
-                    : "border border-stone-border bg-pure-white text-graphite-fill hover:border-obsidian-shell hover:text-obsidian-shell"
-                }`}
-              >
-                {item.label}
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-          <label className="sr-only" htmlFor="cari-instansi">
-            Cari nama instansi
-          </label>
-          <input
-            id="cari-instansi"
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Cari instansi contoh..."
-            className="w-full rounded-[10px] border border-stone-border bg-pure-white px-4 py-2 text-[14px] text-obsidian-shell placeholder:text-graphite-fill focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian-shell sm:w-64"
-          />
-
+    <section className="rounded-[24px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[36px] sm:p-6">
+      {/* Borderless filter & sort toolbar */}
+      <div className="flex flex-col gap-3 border-b border-fog-border pb-4 lg:flex-row lg:items-end lg:justify-between">
+        <div className="space-y-1.5">
+          <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+            Filter tingkat perhatian
+          </p>
           <div
             role="group"
-            aria-label="Urutkan daftar"
-            className="inline-flex w-fit items-center gap-1 rounded-[56px] border border-fog-border bg-pure-white p-1"
+            aria-label="Filter tingkat perhatian"
+            className="inline-flex flex-wrap items-center gap-1 rounded-[56px] bg-pure-white p-1"
           >
             {(
               [
-                { key: "skor", label: "Skor" },
-                { key: "total_nilai", label: "Nilai" },
-                { key: "n_paket", label: "Paket" },
+                { value: "semua", label: "Semua" },
+                { value: "tinggi", label: "Tinggi" },
+                { value: "sedang", label: "Sedang" },
+                { value: "rendah", label: "Rendah" },
               ] as const
-            ).map((opt) => {
-              const active = sortBy === opt.key;
+            ).map((item) => {
+              const active = filterTingkat === item.value;
               return (
                 <button
-                  key={opt.key}
+                  key={item.value}
                   type="button"
-                  onClick={() => handleSort(opt.key)}
-                  className={`cursor-pointer rounded-[56px] px-3.5 py-1.5 text-[13px] font-medium transition-colors ${
+                  aria-pressed={active}
+                  onClick={() => setFilterTingkat(item.value)}
+                  className={`min-h-[42px] rounded-[56px] px-4 py-2 text-[13px] font-bold transition-colors ${
                     active
                       ? "bg-obsidian-shell text-pure-white"
-                      : "text-graphite-fill hover:text-obsidian-shell"
+                      : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
                   }`}
                 >
-                  {opt.label} {active ? (sortAsc ? "↑" : "↓") : ""}
+                  {item.label}
                 </button>
               );
             })}
           </div>
         </div>
+
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+          <div className="space-y-1.5">
+            <label
+              className="block text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill"
+              htmlFor="cari-instansi"
+            >
+              Cari nama instansi
+            </label>
+            <input
+              id="cari-instansi"
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder={
+                isSample
+                  ? "Ketik nama instansi contoh..."
+                  : "Ketik nama instansi..."
+              }
+              className="min-h-[46px] w-full rounded-[56px] bg-pure-white px-4 py-2 text-[14px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill sm:w-64"
+            />
+          </div>
+
+          <div className="space-y-1.5">
+            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+              Urutkan daftar
+            </p>
+            <div
+              role="group"
+              aria-label="Urutkan daftar"
+              className="inline-flex w-fit flex-wrap items-center gap-1 rounded-[56px] bg-pure-white p-1"
+            >
+              {(
+                [
+                  { key: "skor", label: "Skor" },
+                  { key: "total_nilai", label: "Nilai" },
+                  { key: "n_paket", label: "Paket" },
+                ] as const
+              ).map((opt) => {
+                const active = sortBy === opt.key;
+                return (
+                  <button
+                    key={opt.key}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => handleSort(opt.key)}
+                    className={`min-h-[42px] rounded-[56px] px-4 py-2 text-[13px] font-bold transition-colors ${
+                      active
+                        ? "bg-neon-pulse text-obsidian-shell"
+                        : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
+                    }`}
+                  >
+                    <span>{opt.label}</span>
+                    {active && (
+                      <span aria-hidden="true" className="ml-1">
+                        {sortAsc ? "↑" : "↓"}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
       </div>
 
+      <p
+        aria-live="polite"
+        className="mt-3 text-[13px] font-semibold text-graphite-fill"
+      >
+        Menampilkan {rows.length} dari {agencies.length} instansi, diurutkan
+        berdasarkan{" "}
+        {sortBy === "skor"
+          ? "skor pola"
+          : sortBy === "total_nilai"
+            ? "total nilai"
+            : "jumlah paket"}{" "}
+        ({sortAsc ? "terendah ke tertinggi" : "tertinggi ke terendah"}).
+      </p>
+
       {rows.length === 0 ? (
-        <div className="mt-8 rounded-[20px] border border-fog-border bg-pure-white p-8 text-center">
-          <p className="text-[16px] font-medium text-obsidian-shell">
+        <div className="mt-6 rounded-[20px] bg-pure-white p-8 text-center">
+          <p className="font-display text-[17px] font-bold text-obsidian-shell">
             Tidak ada data untuk filter ini
+          </p>
+          <p className="mt-1 text-[14px] font-medium text-graphite-fill">
+            Atur ulang pencarian atau tingkat perhatian untuk melihat seluruh
+            daftar instansi.
           </p>
           <button
             type="button"
@@ -159,98 +206,218 @@ export function AgencyRankingClient({ agencies }: AgencyRankingClientProps) {
               setQuery("");
               setFilterTingkat("semua");
             }}
-            className="mt-4 inline-flex cursor-pointer items-center rounded-[56px] bg-neon-pulse px-5 py-2.5 text-[14px] font-medium text-obsidian-shell"
+            className="mt-4 inline-flex min-h-[44px] items-center rounded-[56px] bg-neon-pulse px-6 py-2.5 text-[14px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
           >
             Reset filter
           </button>
         </div>
       ) : (
         <>
-          <div className="mt-6 grid gap-4 md:hidden">
-            {rows.map((agency) => (
-              <Link
-                key={agency.id}
-                href={`/instansi/${agency.id}`}
-                className="block rounded-[20px] border border-fog-border bg-pure-white p-5 transition-colors hover:border-obsidian-shell"
-              >
-                <div className="flex items-start justify-between gap-2">
-                  <h2 className="text-[17px] font-medium text-obsidian-shell">
-                    {agency.nama}
-                  </h2>
-                  <BadgeLevel tingkat={agency.tingkat} />
-                </div>
-                <div className="mt-4 grid grid-cols-3 gap-2 rounded-[10px] bg-mint-frost p-3 text-[13px]">
-                  <div>
-                    <p className="text-[11px] text-graphite-fill">Skor</p>
-                    <p className="font-medium text-obsidian-shell">
-                      {agency.skor ?? "—"}
-                    </p>
+          {/* Mobile & narrow-tablet cards (zero horizontal clipping) */}
+          <div className="mt-5 grid gap-4 lg:hidden">
+            {rows.map((agency) => {
+              const skorVal = agency.skor ?? 0;
+              return (
+                <article
+                  key={agency.id}
+                  className="rounded-[20px] bg-pure-white p-5"
+                >
+                  <div className="flex flex-wrap items-start justify-between gap-3">
+                    <div className="flex min-w-0 flex-1 items-center gap-3">
+                      <EntityEmblem
+                        kind="agency"
+                        id={agency.id}
+                        name={agency.nama}
+                        tingkat={agency.tingkat}
+                        size="md"
+                      />
+                      <div className="min-w-0">
+                        <h2 className="font-display text-[17px] font-extrabold leading-[1.2] tracking-[-0.015em] text-obsidian-shell">
+                          <Link
+                            href={`/instansi/${agency.id}`}
+                            className="hover:underline"
+                          >
+                            {agency.nama}
+                          </Link>
+                        </h2>
+                        <p className="text-[12px] font-semibold text-graphite-fill">
+                          {agency.wilayah ? `${agency.wilayah} · ` : ""}
+                          {agency.id}
+                        </p>
+                      </div>
+                    </div>
+                    <BadgeLevel tingkat={agency.tingkat} />
                   </div>
-                  <div>
-                    <p className="text-[11px] text-graphite-fill">Nilai</p>
-                    <p className="font-medium text-obsidian-shell">
-                      {formatRupiahRingkas(agency.total_nilai)}
-                    </p>
+
+                  <div className="mt-4 grid grid-cols-3 gap-2 rounded-[14px] bg-mint-frost p-3.5 text-[13px]">
+                    <div>
+                      <p className="text-[11px] font-bold uppercase text-graphite-fill">
+                        Skor
+                      </p>
+                      <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                        {agency.skor !== null ? `${agency.skor}/100` : "N/A"}
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-[11px] font-bold uppercase text-graphite-fill">
+                        Nilai
+                      </p>
+                      <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                        {formatRupiahRingkas(agency.total_nilai)}
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-[11px] font-bold uppercase text-graphite-fill">
+                        Paket
+                      </p>
+                      <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                        {agency.n_paket}
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <p className="text-[11px] text-graphite-fill">Paket</p>
-                    <p className="font-medium text-obsidian-shell">
-                      {agency.n_paket}
-                    </p>
+
+                  <div
+                    aria-hidden="true"
+                    className="mt-3 h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                  >
+                    <div
+                      className={`h-full rounded-[56px] ${getScoreBarClass(agency.tingkat)}`}
+                      style={{
+                        width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
+                      }}
+                    />
                   </div>
-                </div>
-              </Link>
-            ))}
+
+                  <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
+                    <Link
+                      href={`/graf?node=${encodeURIComponent(agency.id)}`}
+                      className="inline-flex min-h-[44px] items-center rounded-[56px] bg-mint-frost px-4 py-2 text-[13px] font-bold text-obsidian-shell transition-colors hover:bg-mint-whisper"
+                    >
+                      Fokus di Graf
+                    </Link>
+                    <Link
+                      href={`/instansi/${agency.id}`}
+                      aria-label={`Lihat detail ${agency.nama}`}
+                      className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-5 py-2 text-[13px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                    >
+                      Buka Detail
+                    </Link>
+                  </div>
+                </article>
+              );
+            })}
           </div>
 
-          <div className="mt-6 hidden overflow-x-auto rounded-[20px] border border-fog-border bg-pure-white md:block">
-            <table className="w-full border-collapse text-left text-[14px]">
+          {/* Desktop ranking table */}
+          <div className="scroll-rail mt-3.5 hidden overflow-x-auto rounded-[18px] bg-pure-white lg:block">
+            <table className="w-full border-collapse text-left text-[13.5px]">
+              <caption className="sr-only">
+                Daftar peringkat pola pengadaan instansi pemerintah
+              </caption>
               <thead>
-                <tr className="border-b border-fog-border bg-mint-frost text-[12px] uppercase tracking-[0.05em] text-graphite-fill">
-                  <th className="px-6 py-4 font-medium">Instansi</th>
-                  <th className="px-6 py-4 font-medium">Tingkat Perhatian</th>
-                  <th className="px-6 py-4 font-medium">Skor Pola</th>
-                  <th className="px-6 py-4 font-medium">Total Nilai</th>
-                  <th className="px-6 py-4 font-medium">Jumlah Paket</th>
-                  <th className="px-6 py-4 font-medium">Aksi</th>
+                <tr className="border-b border-fog-border bg-mint-frost/70 text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                  <th scope="col" className="px-5 py-3">
+                    Instansi
+                  </th>
+                  <th scope="col" className="px-4 py-3">
+                    Tingkat Perhatian
+                  </th>
+                  <th scope="col" className="px-4 py-3">
+                    Skor Pola
+                  </th>
+                  <th scope="col" className="px-4 py-3">
+                    Total Nilai
+                  </th>
+                  <th scope="col" className="px-4 py-3">
+                    Paket
+                  </th>
+                  <th scope="col" className="px-5 py-3 text-right">
+                    Aksi
+                  </th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-fog-border">
-                {rows.map((agency) => (
-                  <tr
-                    key={agency.id}
-                    className="transition-colors hover:bg-mint-frost"
-                  >
-                    <td className="px-6 py-4">
-                      <p className="font-medium text-obsidian-shell">
-                        {agency.nama}
-                      </p>
-                      <p className="text-[12px] text-graphite-fill">
-                        {agency.wilayah ?? "Contoh Wilayah"} · {agency.id}
-                      </p>
-                    </td>
-                    <td className="px-6 py-4">
-                      <BadgeLevel tingkat={agency.tingkat} />
-                    </td>
-                    <td className="px-6 py-4 font-medium text-obsidian-shell">
-                      {agency.skor !== null ? `${agency.skor} / 100` : "—"}
-                    </td>
-                    <td className="px-6 py-4 text-obsidian-shell">
-                      {formatRupiahRingkas(agency.total_nilai)}
-                    </td>
-                    <td className="px-6 py-4 text-obsidian-shell">
-                      {agency.n_paket.toLocaleString("id-ID")}
-                    </td>
-                    <td className="px-6 py-4">
-                      <Link
-                        href={`/instansi/${agency.id}`}
-                        className="inline-flex items-center rounded-[56px] border border-stone-border bg-pure-white px-4 py-1.5 text-[13px] font-medium text-obsidian-shell transition-colors hover:border-obsidian-shell"
-                      >
-                        Detail →
-                      </Link>
-                    </td>
-                  </tr>
-                ))}
+                {rows.map((agency) => {
+                  const skorVal = agency.skor ?? 0;
+                  return (
+                    <tr
+                      key={agency.id}
+                      className="transition-colors hover:bg-mint-frost/60"
+                    >
+                      <td className="px-5 py-3">
+                        <div className="flex items-center gap-3.5">
+                          <EntityEmblem
+                            kind="agency"
+                            id={agency.id}
+                            name={agency.nama}
+                            tingkat={agency.tingkat}
+                            size="sm"
+                          />
+                          <div>
+                            <p className="font-display text-[15.5px] font-extrabold tracking-[-0.015em] text-obsidian-shell">
+                              <Link
+                                href={`/instansi/${agency.id}`}
+                                className="hover:underline"
+                              >
+                                {agency.nama}
+                              </Link>
+                            </p>
+                            <p className="text-[12px] font-semibold text-graphite-fill">
+                              {agency.wilayah ? `${agency.wilayah} · ` : ""}
+                              {agency.id}
+                            </p>
+                          </div>
+                        </div>
+                      </td>
+                      <td className="px-5 py-4">
+                        <BadgeLevel tingkat={agency.tingkat} />
+                      </td>
+                      <td className="px-5 py-4">
+                        <div className="w-28 space-y-1.5">
+                          <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                            {agency.skor !== null
+                              ? `${agency.skor} / 100`
+                              : "Belum cukup"}
+                          </p>
+                          <div
+                            aria-hidden="true"
+                            className="h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                          >
+                            <div
+                              className={`h-full rounded-[56px] ${getScoreBarClass(agency.tingkat)}`}
+                              style={{
+                                width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
+                              }}
+                            />
+                          </div>
+                        </div>
+                      </td>
+                      <td className="px-5 py-4 font-bold tabular-nums text-obsidian-shell">
+                        {formatRupiahRingkas(agency.total_nilai)}
+                      </td>
+                      <td className="px-5 py-4 font-bold tabular-nums text-obsidian-shell">
+                        {agency.n_paket.toLocaleString("id-ID")}
+                      </td>
+                      <td className="px-6 py-4 text-right">
+                        <div className="inline-flex items-center gap-2">
+                          <Link
+                            href={`/graf?node=${encodeURIComponent(agency.id)}`}
+                            className="inline-flex min-h-[40px] items-center rounded-[56px] bg-mint-frost px-3.5 py-2 text-[12.5px] font-bold text-obsidian-shell transition-colors hover:bg-mint-whisper"
+                          >
+                            Graf
+                          </Link>
+                          <Link
+                            href={`/instansi/${agency.id}`}
+                            aria-label={`Lihat detail ${agency.nama}`}
+                            className="inline-flex min-h-[40px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                          >
+                            Detail
+                          </Link>
+                        </div>
+                      </td>
+                    </tr>
+                  );
+                })}
               </tbody>
             </table>
           </div>
