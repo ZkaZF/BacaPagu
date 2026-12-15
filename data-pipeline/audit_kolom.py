@@ -122,6 +122,21 @@ def _jenis(path: Path) -> str:
     return sufiks[-1] if sufiks else ""
 
 
+def _naikkan_batas_kolom_csv() -> None:
+    """Perbesar batas panjang kolom CSV.
+
+    Di Windows, sys.maxsize melebihi tipe long C (32-bit) sehingga memicu OverflowError.
+    Batasnya diturunkan bertahap sampai diterima.
+    """
+    batas = sys.maxsize
+    while True:
+        try:
+            csv.field_size_limit(batas)
+            return
+        except OverflowError:
+            batas //= 10
+
+
 def baca_baris(path: Path, max_baris: int | None = None) -> Iterator[list[tuple[str, object]]]:
     """Hasilkan satu daftar pasangan (nama kolom, nilai) per baris/release."""
     jenis = _jenis(path)
@@ -132,7 +147,7 @@ def baca_baris(path: Path, max_baris: int | None = None) -> Iterator[list[tuple[
 
     with _buka(path) as fh:
         if jenis == ".csv":
-            csv.field_size_limit(sys.maxsize)
+            _naikkan_batas_kolom_csv()
             awalan = _awalan_tabel(path)
             for baris in csv.DictReader(fh):
                 if batas():

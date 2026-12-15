@@ -1,5 +1,6 @@
 import json
 
+import audit_kolom
 from audit_kolom import (
     Hasil,
     audit,
@@ -101,3 +102,17 @@ def test_kolom_bergaris_bawah_dan_awalan_tabel_anak(tmp_path, capsys):
     assert "I1 konsentrasi: semua kelompok ada" in keluar
     assert "I2 rasio HPS: semua kelompok ada" in keluar
     assert "I3 peserta tunggal: belum ada: jumlah_peserta" in keluar
+
+
+def test_batas_kolom_csv_aman_di_windows(monkeypatch):
+    """Tiru Windows: batas di atas 32-bit ditolak dengan OverflowError."""
+    diterima = []
+
+    def tiru(batas):
+        if batas > 2**31 - 1:
+            raise OverflowError
+        diterima.append(batas)
+
+    monkeypatch.setattr(audit_kolom.csv, "field_size_limit", tiru)
+    audit_kolom._naikkan_batas_kolom_csv()
+    assert diterima and diterima[0] > 10**6
