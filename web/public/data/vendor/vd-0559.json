@@ -1,0 +1,45 @@
+{
+  "id": "vd-0559",
+  "nama": "CV. JAGAD RAYA",
+  "n_kontrak": 4,
+  "total_nilai": 5343771244,
+  "rasio_rata_rata": 0.8086,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 3559780044
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 1783991200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kalinyamat Kulon 3",
+      "agency_id": "ag-0035",
+      "nilai": 2066356369,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Tegalsari 8",
+      "agency_id": "ag-0035",
+      "nilai": 1493423675,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 4 ULUJAMI (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 1463992000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SDN 04 Mulyoharjo ( DAU 2023 )",
+      "agency_id": "ag-0019",
+      "nilai": 319999200,
+      "tahun": 2023
+    }
+  ]
+}

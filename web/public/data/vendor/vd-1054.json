@@ -1,0 +1,46 @@
+{
+  "id": "vd-1054",
+  "nama": "CV. SATRIYA PINANDHITA",
+  "n_kontrak": 5,
+  "total_nilai": 7369138836,
+  "rasio_rata_rata": 0.9964,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 7369138836
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyempurnaan Blok C Pasar Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 3978371000,
+      "tahun": 2023
+    },
+    {
+      "nama": "JEMBATAN MIRAH 1",
+      "agency_id": "ag-0018",
+      "nilai": 1919919609,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 01 SINANGOHPRENDENG",
+      "agency_id": "ag-0018",
+      "nilai": 598953000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jembatan Brondong",
+      "agency_id": "ag-0018",
+      "nilai": 496584000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Guru, Kepala Sekolah, UKS dan Area Bermain beserta APE Luar Ruang TK Aisyiyah Ambokembang Desa Ambokembang Kecamatan Kedungwuni (DAK)",
+      "agency_id": "ag-0018",
+      "nilai": 375311227,
+      "tahun": 2023
+    }
+  ]
+}

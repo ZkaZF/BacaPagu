@@ -1,0 +1,46 @@
+{
+  "id": "vd-0463",
+  "nama": "CV.FITRI",
+  "n_kontrak": 5,
+  "total_nilai": 2103158296,
+  "rasio_rata_rata": 0.7937,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 5,
+      "nilai": 2103158296
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Kepala Sekolah dan MCK - TK Negeri Pembina Tarub - DAU Terikat",
+      "agency_id": "ag-0026",
+      "nilai": 573611200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SD Negeri Kedungbanteng 01 Kec. Kedungbanteng, 2 ruang ; Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SDN 01 Kedungbanteng Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 491759686,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kesamiran 02",
+      "agency_id": "ag-0026",
+      "nilai": 451897500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Pangkah 01",
+      "agency_id": "ag-0026",
+      "nilai": 364271276,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rebalitasi Ruang Kelas SDN Dinuk ; Rehabilitasi Sedang/Berat Sarana, Prasarana dan Utilitas Sekolah - SDN 01 Dinuk Kec. Kramat Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 221618634,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0194",
+  "nama": "CV. ASTANA GUMILANG",
+  "n_kontrak": 3,
+  "total_nilai": 717147047,
+  "rasio_rata_rata": 0.973,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 717147047
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SDN 1 Bayem Kecamatan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 254170948,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Botorejo Kecamatan Bayan",
+      "agency_id": "ag-0021",
+      "nilai": 231612209,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kuwurejo Kecamatan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 231363890,
+      "tahun": 2023
+    }
+  ]
+}

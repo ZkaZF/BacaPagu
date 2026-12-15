@@ -1,0 +1,22 @@
+{
+  "id": "vd-0513",
+  "nama": "CV HAKASA",
+  "n_kontrak": 1,
+  "total_nilai": 2989594623,
+  "rasio_rata_rata": 0.997,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 2989594623
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Kuliner dan Creative Center",
+      "agency_id": "ag-0029",
+      "nilai": 2989594623,
+      "tahun": 2023
+    }
+  ]
+}

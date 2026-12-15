@@ -1,0 +1,61 @@
+{
+  "id": "vd-0579",
+  "nama": "CV JAYA SEMPURNA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 24315680287,
+  "rasio_rata_rata": 0.8515,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 10261478597
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 9009870675
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 3145604000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1898727015
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Preservasi Jalan Galeh-Ngrampal (DAK) (10.03)",
+      "agency_id": "ag-0036",
+      "nilai": 9009870675,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Diponegoro R.310 Kecamatan Purwodadi Kabupaten Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 6192111440,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan R. Suprapto Kec. Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 4069367157,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Karangmalang - Grompol",
+      "agency_id": "ag-0024",
+      "nilai": 3145604000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Sawo",
+      "agency_id": "ag-0034",
+      "nilai": 1898727015,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vd-1452",
+  "nama": "PT. BERKAH JAYA CEMERLANG",
+  "n_kontrak": 2,
+  "total_nilai": 5873153000,
+  "rasio_rata_rata": 0.9609,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 5873153000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gudang Logistik BPBD",
+      "agency_id": "ag-0014",
+      "nilai": 4491687000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Karangturi - Kaligayam",
+      "agency_id": "ag-0014",
+      "nilai": 1381466000,
+      "tahun": 2023
+    }
+  ]
+}

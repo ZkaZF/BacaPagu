@@ -1,0 +1,34 @@
+{
+  "id": "vd-0105",
+  "nama": "CV. AKROMAN",
+  "n_kontrak": 3,
+  "total_nilai": 1807623623,
+  "rasio_rata_rata": 0.9295,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1807623623
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI TARABAN 01 KEC. PAGUYANGAN",
+      "agency_id": "ag-0006",
+      "nilai": 711503139,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI WINDUAJI 01 KEC. PAGUYANGAN",
+      "agency_id": "ag-0006",
+      "nilai": 577902913,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI SUTAMAJA 02 KEC. KERSANA",
+      "agency_id": "ag-0006",
+      "nilai": 518217571,
+      "tahun": 2023
+    }
+  ]
+}

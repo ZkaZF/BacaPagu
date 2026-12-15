@@ -1,0 +1,44 @@
+{
+  "id": "vd-1582",
+  "nama": "PT. Tata Nusa Consultant",
+  "n_kontrak": 3,
+  "total_nilai": 1291028235,
+  "rasio_rata_rata": 0.9065,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 582598485
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 461454750
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 246975000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Dokumen Evaluasi Lingkungan Hidup Kawasan Pecinan",
+      "agency_id": "ag-0033",
+      "nilai": 582598485,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Penyusunan Amdal",
+      "agency_id": "ag-0018",
+      "nilai": 461454750,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Studi Kelayakan Pembangunan SIHT Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 246975000,
+      "tahun": 2023
+    }
+  ]
+}

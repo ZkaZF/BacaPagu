@@ -1,0 +1,56 @@
+{
+  "id": "vd-0565",
+  "nama": "CV Jasem Makmur Abadi",
+  "n_kontrak": 5,
+  "total_nilai": 10984631302,
+  "rasio_rata_rata": 0.7983,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 4985385666
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 3150434634
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 2848811002
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Telukan - Cuplik",
+      "agency_id": "ag-0025",
+      "nilai": 4985385666,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Puntukrejo - Ngranten ( No. Ruas 221 ) Kab. Karanganyar",
+      "agency_id": "ag-0011",
+      "nilai": 2848811002,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XII",
+      "agency_id": "ag-0034",
+      "nilai": 1086564736,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket IX",
+      "agency_id": "ag-0034",
+      "nilai": 1077596275,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket VIII",
+      "agency_id": "ag-0034",
+      "nilai": 986273623,
+      "tahun": 2023
+    }
+  ]
+}

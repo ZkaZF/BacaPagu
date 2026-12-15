@@ -1,0 +1,22 @@
+{
+  "id": "vd-1527",
+  "nama": "PT. KRAKATAU INDAH",
+  "n_kontrak": 1,
+  "total_nilai": 50290500000,
+  "rasio_rata_rata": 0.8094,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 50290500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Belanja Pembangunan Gedung Dialisa dan HCU",
+      "agency_id": "ag-0036",
+      "nilai": 50290500000,
+      "tahun": 2023
+    }
+  ]
+}

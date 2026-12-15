@@ -82,6 +82,38 @@ def check_graph(graph, errors):
             errors.append("graph.json: edge menunjuk node yang tidak ada")
 
 
+def check_angka_bulat_positif(value, where, errors):
+    if not isinstance(value, int) or isinstance(value, bool) or value <= 0:
+        errors.append(f"{where}: harus integer lebih dari 0")
+
+
+def check_vendor_rincian(vendor, where, errors):
+    """Cek isi instansi[] dan paket_terbesar[] pada detail vendor."""
+    for i, item in enumerate(vendor["instansi"]):
+        at = f"{where}.instansi[{i}]"
+        if need(item, ["agency_id", "n", "nilai"], at, errors):
+            check_angka_bulat_positif(item["n"], f"{at}.n", errors)
+            check_money(item["nilai"], at, errors)
+    for i, item in enumerate(vendor["paket_terbesar"]):
+        at = f"{where}.paket_terbesar[{i}]"
+        if need(item, ["nama", "agency_id", "nilai", "tahun"], at, errors):
+            check_money(item["nilai"], at, errors)
+
+
+def check_vendor(vendor, where, errors):
+    keys = ["id", "nama", "n_kontrak", "total_nilai", "rasio_rata_rata", "instansi"]
+    if not need(vendor, [*keys, "paket_terbesar"], where, errors):
+        return
+    check_money(vendor["total_nilai"], where, errors)
+    if "skor" in vendor or "tingkat" in vendor:
+        errors.append(f"{where}: vendor tidak boleh punya skor/tingkat")
+    check_angka_bulat_positif(vendor["n_kontrak"], f"{where}.n_kontrak", errors)
+    rasio = vendor["rasio_rata_rata"]
+    if not isinstance(rasio, (int, float)) or isinstance(rasio, bool) or rasio < 0:
+        errors.append(f"{where}: rasio_rata_rata harus angka >= 0")
+    check_vendor_rincian(vendor, where, errors)
+
+
 def validate(folder: Path) -> list[str]:
     errors: list[str] = []
 
@@ -105,6 +137,16 @@ def validate(folder: Path) -> list[str]:
     graph = load(folder / "graph.json")
     if graph is not None:
         check_graph(graph, errors)
+        for node in graph.get("nodes", []):
+            if node.get("type") == "vendor":
+                if not (folder / "vendor" / f"{node.get('id')}.json").is_file():
+                    errors.append(f"graph.json: detail vendor {node.get('id')} tidak ada")
+        for path in sorted((folder / "vendor").glob("*.json")):
+            vendor = load(path)
+            if vendor is not None:
+                check_vendor(vendor, f"vendor/{path.stem}", errors)
+                if vendor.get("id") != path.stem:
+                    errors.append(f"vendor/{path.stem}: id tidak sama dengan nama berkas")
         if (folder / "graph.json").stat().st_size > 2 * MB:
             errors.append("graph.json: lebih dari 2 MB")
     if sum(p.stat().st_size for p in folder.rglob("*") if p.is_file()) > 15 * MB:

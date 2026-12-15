@@ -1,0 +1,40 @@
+{
+  "id": "vd-0724",
+  "nama": "CV. MAPAN JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 2616082000,
+  "rasio_rata_rata": 0.7828,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 2616082000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Kenokorejo - Tepisari",
+      "agency_id": "ag-0025",
+      "nilai": 1469891000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Sonorejo - Sidowarno",
+      "agency_id": "ag-0025",
+      "nilai": 598939000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bekonang - Tegalmade, Kec. Mojolaban",
+      "agency_id": "ag-0025",
+      "nilai": 281735000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bentakan - Jetis, Kec. Baki",
+      "agency_id": "ag-0025",
+      "nilai": 265517000,
+      "tahun": 2023
+    }
+  ]
+}

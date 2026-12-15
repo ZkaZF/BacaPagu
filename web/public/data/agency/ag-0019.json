@@ -1,0 +1,137 @@
+{
+  "id": "ag-0019",
+  "nama": "Pemda Kabupaten Pemalang",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 65,
+  "total_nilai": 89663254560,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.1774,
+      "skor": 0.0,
+      "n": 65,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0154,
+      "skor": 0.0,
+      "n": 65,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1522",
+      "nilai": 15904188354,
+      "porsi": 0.1774,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0312",
+      "nilai": 10706575341,
+      "porsi": 0.1194,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-1296",
+      "nilai": 9285356204,
+      "porsi": 0.1036,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0556",
+      "nilai": 8775817200,
+      "porsi": 0.0979,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-0831",
+      "nilai": 4750000000,
+      "porsi": 0.053,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 65,
+      "nilai": 89663254560
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kapasitas Ruas Jalan Ujunggede - Blimbing",
+      "vendor_id": "vd-1522",
+      "nilai": 15904188354,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Ruas Jalan Moga - Pulosari",
+      "vendor_id": "vd-1296",
+      "nilai": 9285356204,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Gombong - Belik KAB. PEMALANG",
+      "vendor_id": "vd-0556",
+      "nilai": 7999819200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Jalan Petarukan - Klareyan",
+      "vendor_id": "vd-0312",
+      "nilai": 5948085799,
+      "tahun": 2023
+    },
+    {
+      "nama": "pembangunan museum bangunan gedung negara (bangunan gedung tidak sederhana)",
+      "vendor_id": "vd-0831",
+      "nilai": 4750000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Ruas Jalan DI Panjaitan",
+      "vendor_id": "vd-0312",
+      "nilai": 3199984000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemasangan Jaringan Pipa Jl. Brigjen Katamso Pemalang",
+      "vendor_id": "vd-0124",
+      "nilai": 2300082598,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jebed - Kendalsari",
+      "vendor_id": "vd-1458",
+      "nilai": 2239989504,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Tempat Pendaratan Ikan (TPI) Perairan Darat (DAK)",
+      "vendor_id": "vd-0610",
+      "nilai": 2109156488,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstuksi Jalan Kalirandu - Temuireng",
+      "vendor_id": "vd-1278",
+      "nilai": 1855165436,
+      "tahun": 2023
+    }
+  ]
+}

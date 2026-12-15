@@ -1,0 +1,22 @@
+{
+  "id": "vd-0818",
+  "nama": "CV. NISSA KARYA PERSADA",
+  "n_kontrak": 1,
+  "total_nilai": 5331670562,
+  "rasio_rata_rata": 0.9678,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 5331670562
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Pembangunan Shelter Ngesengan",
+      "agency_id": "ag-0030",
+      "nilai": 5331670562,
+      "tahun": 2023
+    }
+  ]
+}

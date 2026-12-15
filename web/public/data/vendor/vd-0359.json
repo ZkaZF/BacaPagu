@@ -1,0 +1,28 @@
+{
+  "id": "vd-0359",
+  "nama": "CV CITRA ABIPRAYA",
+  "n_kontrak": 2,
+  "total_nilai": 5094239000,
+  "rasio_rata_rata": 0.9792,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 5094239000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Gedongan - Butuh",
+      "agency_id": "ag-0024",
+      "nilai": 3442846000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Nglebak - Jambanan",
+      "agency_id": "ag-0024",
+      "nilai": 1651393000,
+      "tahun": 2023
+    }
+  ]
+}

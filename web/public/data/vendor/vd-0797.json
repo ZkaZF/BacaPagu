@@ -1,0 +1,34 @@
+{
+  "id": "vd-0797",
+  "nama": "CV NAAFI ALAM SENTOSA",
+  "n_kontrak": 3,
+  "total_nilai": 2240500000,
+  "rasio_rata_rata": 0.737,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 2240500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Sanggung - Blimbing",
+      "agency_id": "ag-0025",
+      "nilai": 1087000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Wirakarta",
+      "agency_id": "ag-0025",
+      "nilai": 799500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bendosari - Paluhombo, Kec. Bendosari",
+      "agency_id": "ag-0025",
+      "nilai": 354000000,
+      "tahun": 2023
+    }
+  ]
+}

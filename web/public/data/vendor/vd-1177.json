@@ -1,0 +1,34 @@
+{
+  "id": "vd-1177",
+  "nama": "CV. TIARA PERTIWI",
+  "n_kontrak": 3,
+  "total_nilai": 1433472849,
+  "rasio_rata_rata": 0.7931,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 1433472849
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Bumijawa (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 895167855,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rebalitasi Ruang Kelas SDN Bulakpacing 02",
+      "agency_id": "ag-0026",
+      "nilai": 362571763,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 01 Bukateja ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah : SDN 01 Bukateja",
+      "agency_id": "ag-0026",
+      "nilai": 175733231,
+      "tahun": 2023
+    }
+  ]
+}

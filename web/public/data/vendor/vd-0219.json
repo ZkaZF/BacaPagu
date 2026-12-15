@@ -1,0 +1,22 @@
+{
+  "id": "vd-0219",
+  "nama": "CV. BANGUN CIPTA",
+  "n_kontrak": 1,
+  "total_nilai": 1558270265,
+  "rasio_rata_rata": 0.7791,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 1558270265
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Winong - Jakenan Kec. Winong/Jakenan",
+      "agency_id": "ag-0017",
+      "nilai": 1558270265,
+      "tahun": 2023
+    }
+  ]
+}

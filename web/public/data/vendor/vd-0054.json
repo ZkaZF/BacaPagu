@@ -1,0 +1,28 @@
+{
+  "id": "vd-0054",
+  "nama": "cahaya putra baru",
+  "n_kontrak": 2,
+  "total_nilai": 2706662442,
+  "rasio_rata_rata": 0.9647,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 2706662442
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor DPUTARU Kabupaten Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 2322101637,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Sulang Kec. Sulang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 384560805,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vd-0931",
+  "nama": "CV. PUTRA ARDANA SEJAHTERA",
+  "n_kontrak": 2,
+  "total_nilai": 8365458759,
+  "rasio_rata_rata": 0.9834,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 8365458759
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Saluran Drainase dan Bangunan Pengendali Banjir Sub Sistem Banger Lama Kota Pekalongan (Bankeu)",
+      "agency_id": "ag-0031",
+      "nilai": 4939999087,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Samudra Pasai (Bankeu)",
+      "agency_id": "ag-0031",
+      "nilai": 3425459672,
+      "tahun": 2023
+    }
+  ]
+}

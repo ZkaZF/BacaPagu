@@ -1,0 +1,34 @@
+{
+  "id": "vd-1199",
+  "nama": "cv.tri graha megah jaya",
+  "n_kontrak": 3,
+  "total_nilai": 1159766284,
+  "rasio_rata_rata": 0.9864,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1159766284
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gorong- Gorong Ruas Jalan Sumberejo - Ngiyono Kec. Japah",
+      "agency_id": "ag-0004",
+      "nilai": 450350858,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Krocok - Bradak",
+      "agency_id": "ag-0004",
+      "nilai": 442556898,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sambiroto - Bejirejo",
+      "agency_id": "ag-0004",
+      "nilai": 266858528,
+      "tahun": 2023
+    }
+  ]
+}

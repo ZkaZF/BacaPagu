@@ -1,0 +1,39 @@
+{
+  "id": "vd-0086",
+  "nama": "CV.ADITYA",
+  "n_kontrak": 3,
+  "total_nilai": 2799290174,
+  "rasio_rata_rata": 0.897,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 1906500059
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 892790115
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kubangkangkung - Ujungmanik (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 1906500059,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Jogoboyo Kecamatan Purwodadi",
+      "agency_id": "ag-0021",
+      "nilai": 655825519,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi  SDN Jatimalang Kecamatan Purwodadi",
+      "agency_id": "ag-0021",
+      "nilai": 236964596,
+      "tahun": 2023
+    }
+  ]
+}

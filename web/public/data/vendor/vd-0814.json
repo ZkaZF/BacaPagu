@@ -1,0 +1,33 @@
+{
+  "id": "vd-0814",
+  "nama": "CV. NGUPADI JAYA",
+  "n_kontrak": 2,
+  "total_nilai": 6666866803,
+  "rasio_rata_rata": 0.9924,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 5191415000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1475451803
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Timbangsari - Songgodadi Kecamatan Lebakbarang KAB. PEKALONGAN",
+      "agency_id": "ag-0018",
+      "nilai": 5191415000,
+      "tahun": 2023
+    },
+    {
+      "nama": "1.01.02.2.02.12 Pembangunan Ruang Kelas SMPN 6 Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 1475451803,
+      "tahun": 2023
+    }
+  ]
+}

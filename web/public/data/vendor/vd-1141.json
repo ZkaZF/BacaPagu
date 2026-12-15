@@ -1,0 +1,22 @@
+{
+  "id": "vd-1141",
+  "nama": "CV. SUNAN DRAJAT",
+  "n_kontrak": 1,
+  "total_nilai": 2833000000,
+  "rasio_rata_rata": 0.6777,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 2833000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kedung Gede",
+      "agency_id": "ag-0011",
+      "nilai": 2833000000,
+      "tahun": 2023
+    }
+  ]
+}

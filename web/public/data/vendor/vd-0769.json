@@ -1,0 +1,22 @@
+{
+  "id": "vd-0769",
+  "nama": "CV. MITRA TEKNIK",
+  "n_kontrak": 1,
+  "total_nilai": 2614295970,
+  "rasio_rata_rata": 0.9495,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 2614295970
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Stasiun Pompa Banjir Desa Tegaldowo",
+      "agency_id": "ag-0018",
+      "nilai": 2614295970,
+      "tahun": 2023
+    }
+  ]
+}

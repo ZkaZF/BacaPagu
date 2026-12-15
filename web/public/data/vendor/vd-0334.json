@@ -1,0 +1,22 @@
+{
+  "id": "vd-0334",
+  "nama": "cv. caraka kalea mandiri",
+  "n_kontrak": 1,
+  "total_nilai": 4076606687,
+  "rasio_rata_rata": 0.9855,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 4076606687
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jl. Kalices - Sojomerto (DAK)",
+      "agency_id": "ag-0013",
+      "nilai": 4076606687,
+      "tahun": 2023
+    }
+  ]
+}

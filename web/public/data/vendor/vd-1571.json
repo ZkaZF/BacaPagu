@@ -1,0 +1,22 @@
+{
+  "id": "vd-1571",
+  "nama": "PT. SEMARANG MULTI CONS",
+  "n_kontrak": 1,
+  "total_nilai": 24007140495,
+  "rasio_rata_rata": 0.98,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 24007140495
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Olahraga dan Youth Center",
+      "agency_id": "ag-0013",
+      "nilai": 24007140495,
+      "tahun": 2023
+    }
+  ]
+}

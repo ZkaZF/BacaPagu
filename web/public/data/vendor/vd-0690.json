@@ -1,0 +1,22 @@
+{
+  "id": "vd-0690",
+  "nama": "CV. LUSIA",
+  "n_kontrak": 1,
+  "total_nilai": 4338050357,
+  "rasio_rata_rata": 0.9264,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 4338050357
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Tegowanu",
+      "agency_id": "ag-0009",
+      "nilai": 4338050357,
+      "tahun": 2023
+    }
+  ]
+}

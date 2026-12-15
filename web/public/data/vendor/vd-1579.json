@@ -1,0 +1,22 @@
+{
+  "id": "vd-1579",
+  "nama": "PT. SURYA CIPTA SARANA",
+  "n_kontrak": 1,
+  "total_nilai": 13993840000,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 13993840000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor : Pembangunan Gedung SMPN 26 (DAU)",
+      "agency_id": "ag-0034",
+      "nilai": 13993840000,
+      "tahun": 2023
+    }
+  ]
+}

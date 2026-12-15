@@ -1,16 +1,31 @@
 {
   "id": "ag-0003",
-  "nama": "Dinas Contoh Perhubungan",
-  "tipe": "provinsi",
-  "wilayah": "Contoh Wilayah",
-  "n_paket": 32,
-  "total_nilai": 11400000000,
-  "skor": 72,
-  "tingkat": "tinggi",
+  "nama": "Pemda Kabupaten Batang",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 58,
+  "total_nilai": 42331165557,
+  "skor": 0,
+  "tingkat": "rendah",
   "indikator": {
-    "konsentrasi": { "nilai": 0.54, "skor": 0.83, "n": 32, "status": "ok" },
-    "rasio_hps": { "nilai": 0.48, "skor": 0.7, "n": 28, "status": "ok" },
-    "peserta_tunggal": { "nilai": 0.28, "skor": 0.6, "n": 28, "status": "ok" },
+    "konsentrasi": {
+      "nilai": 0.1152,
+      "skor": 0.0,
+      "n": 58,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0862,
+      "skor": 0.0,
+      "n": 58,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
     "bawah_ambang": {
       "nilai": null,
       "skor": null,
@@ -19,19 +34,104 @@
     }
   },
   "top_vendor": [
-    { "vendor_id": "vd-0003", "nilai": 6150000000, "porsi": 0.54, "n": 9 }
+    {
+      "vendor_id": "vd-1648",
+      "nilai": 4877777777,
+      "porsi": 0.1152,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0498",
+      "nilai": 4568470983,
+      "porsi": 0.1079,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0926",
+      "nilai": 2352802371,
+      "porsi": 0.0556,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-1549",
+      "nilai": 2311058408,
+      "porsi": 0.0546,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-0947",
+      "nilai": 2154545797,
+      "porsi": 0.0509,
+      "n": 2
+    }
   ],
   "per_tahun": [
-    { "tahun": 2023, "n": 10, "nilai": 3400000000 },
-    { "tahun": 2024, "n": 12, "nilai": 4500000000 },
-    { "tahun": 2025, "n": 10, "nilai": 3500000000 }
+    {
+      "tahun": 2023,
+      "n": 58,
+      "nilai": 42331165557
+    }
   ],
   "paket_terbesar": [
     {
-      "nama": "Paket Contoh Pemeliharaan Penerangan Jalan Umum",
-      "vendor_id": "vd-0003",
-      "nilai": 3100000000,
-      "tahun": 2025
+      "nama": "Belanja Modal Bangunan Gedung Praktek Balai Latihan Kerja Dinas Ketenagakerjaan Kabupaten Batang",
+      "vendor_id": "vd-1648",
+      "nilai": 4877777777,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan KKO Harun Desa Klidang Wetan Kecamatan Batang",
+      "vendor_id": "vd-0498",
+      "nilai": 4568470983,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Instalasi Bedah Sentral (IBS) dan Penghubung Selasar Rawat Inap - ICU",
+      "vendor_id": "vd-0952",
+      "nilai": 1341944323,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan / Rehabilitasi - SMP Negeri 3 Tersono (Revitalisasi DAK)",
+      "vendor_id": "vd-0687",
+      "nilai": 1227269839,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Kasepuhan 06 Kec. Batang (DAK 2023)",
+      "vendor_id": "vd-1176",
+      "nilai": 1138999792,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Pesaren Kec. Warungasem",
+      "vendor_id": "vd-1549",
+      "nilai": 1100101610,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Karanganyar Kec. Reban (DAK 2023)",
+      "vendor_id": "vd-0947",
+      "nilai": 1097086911,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Tegalsari 03 Kec. Kandeman (DAK 2023)",
+      "vendor_id": "vd-0947",
+      "nilai": 1057458886,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan perbaikan jalan rabat beton Gang Kakap Merah dan Gang Mawar Kelurahan Karangasem Utara Kec. Batang",
+      "vendor_id": "vd-0256",
+      "nilai": 1044876834,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Jalan Blado - Kambangan",
+      "vendor_id": "vd-1407",
+      "nilai": 988452518,
+      "tahun": 2023
     }
   ]
 }

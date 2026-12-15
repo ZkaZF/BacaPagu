@@ -1,0 +1,22 @@
+{
+  "id": "vd-1450",
+  "nama": "PT. AZA BANAR",
+  "n_kontrak": 1,
+  "total_nilai": 30202652596,
+  "rasio_rata_rata": 0.9598,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 30202652596
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Olahraga Pembangunan GOR Keg Sarana Prasarana Olahraga",
+      "agency_id": "ag-0016",
+      "nilai": 30202652596,
+      "tahun": 2023
+    }
+  ]
+}

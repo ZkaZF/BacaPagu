@@ -1,0 +1,34 @@
+{
+  "id": "vd-0198",
+  "nama": "CV ATHAR",
+  "n_kontrak": 3,
+  "total_nilai": 592823139,
+  "rasio_rata_rata": 0.9948,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 592823139
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultan Perencanaan SD Wilayah Barat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 226917300,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Pengawasan SD Wilayah Barat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 183183300,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Rehabilitasi Sedang / Berat Ruang Kelas SD Wilayah Eks Distrik Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 182722539,
+      "tahun": 2023
+    }
+  ]
+}

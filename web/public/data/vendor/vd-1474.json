@@ -1,0 +1,67 @@
+{
+  "id": "vd-1474",
+  "nama": "PT. DARMASRAYA MITRA AMERTA",
+  "n_kontrak": 6,
+  "total_nilai": 1890542010,
+  "rasio_rata_rata": 0.9123,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 669574200
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 449762010
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 409729305
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 361476495
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pertemuan (Belanja Jasa Konsultansi Pengawasan Pekerjaan Konstruksi Hotel Bintang 3 Tahap II)",
+      "agency_id": "ag-0021",
+      "nilai": 479631000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsultan Pengawasan Penataan dan Pembangunan DTW Curugsewu",
+      "agency_id": "ag-0013",
+      "nilai": 449762010,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pengawas Pembangunan RS Khusus Mata Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 409729305,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pengawasan Pembangunan Gedung Kantor",
+      "agency_id": "ag-0028",
+      "nilai": 198779910,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Belanja Jasa Konsultansi Pengawasan Pekerjaan Konstruksi Pembangunan Lansekap Mini Zoo)",
+      "agency_id": "ag-0021",
+      "nilai": 189943200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawas Paket 2 (DAK) Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 162696585,
+      "tahun": 2023
+    }
+  ]
+}

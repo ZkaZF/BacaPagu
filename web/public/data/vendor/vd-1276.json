@@ -1,0 +1,28 @@
+{
+  "id": "vd-1276",
+  "nama": "CV. YOGYA RESITA",
+  "n_kontrak": 2,
+  "total_nilai": 8459832000,
+  "rasio_rata_rata": 0.9626,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 8459832000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Trasan - Bulan",
+      "agency_id": "ag-0014",
+      "nilai": 6052844000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Telukan - Sabranglor",
+      "agency_id": "ag-0014",
+      "nilai": 2406988000,
+      "tahun": 2023
+    }
+  ]
+}

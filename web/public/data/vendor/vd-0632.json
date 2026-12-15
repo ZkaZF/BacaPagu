@@ -1,0 +1,28 @@
+{
+  "id": "vd-0632",
+  "nama": "CV. KEMBAR PUTRA",
+  "n_kontrak": 2,
+  "total_nilai": 638095151,
+  "rasio_rata_rata": 0.9898,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 638095151
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Desa Tuwang-Desa Mlekang Kab Demak",
+      "agency_id": "ag-0008",
+      "nilai": 343844756,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan jalan antar desa Wonorejo - Undaan Lor Kec Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 294250395,
+      "tahun": 2023
+    }
+  ]
+}

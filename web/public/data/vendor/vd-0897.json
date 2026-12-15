@@ -1,0 +1,39 @@
+{
+  "id": "vd-0897",
+  "nama": "PRANAN JAYA, CV",
+  "n_kontrak": 3,
+  "total_nilai": 1262962422,
+  "rasio_rata_rata": 0.8302,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 998524741
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 264437681
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Pagerbarang (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 623955951,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SDN 01 Dukuhdamu ; Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SDN 01 Dukuhdamu",
+      "agency_id": "ag-0026",
+      "nilai": 374568790,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan toilet (jamban) SMPN 18 (DAK Fisik Reguler 2023)",
+      "agency_id": "ag-0035",
+      "nilai": 264437681,
+      "tahun": 2023
+    }
+  ]
+}

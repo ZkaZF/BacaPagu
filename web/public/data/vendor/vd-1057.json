@@ -1,0 +1,22 @@
+{
+  "id": "vd-1057",
+  "nama": "CV. SAWI JAYA",
+  "n_kontrak": 1,
+  "total_nilai": 1309182227,
+  "rasio_rata_rata": 0.9699,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1309182227
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd.Ngulakan Kec.Pamotan ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 1309182227,
+      "tahun": 2023
+    }
+  ]
+}

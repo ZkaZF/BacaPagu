@@ -1,0 +1,28 @@
+{
+  "id": "vd-1292",
+  "nama": "DUA PILAR",
+  "n_kontrak": 2,
+  "total_nilai": 1675093379,
+  "rasio_rata_rata": 0.9582,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 1675093379
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa Pabuaran Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1199224224,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Perdesaan Desa Wanatirta Kecamatan Paguyangan",
+      "agency_id": "ag-0006",
+      "nilai": 475869155,
+      "tahun": 2023
+    }
+  ]
+}

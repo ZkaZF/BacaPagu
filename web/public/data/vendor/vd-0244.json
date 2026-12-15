@@ -1,0 +1,40 @@
+{
+  "id": "vd-0244",
+  "nama": "CV. BAYU SAKTI",
+  "n_kontrak": 4,
+  "total_nilai": 1994109515,
+  "rasio_rata_rata": 0.7986,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 1994109515
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET 8 DAK - Rehabilitasi Ruang Kelas SDN 1 Genukharjo Kec. Wuryantoro dan Rehabilitasi Ruang Kelas SDN 1 Mlopoharjo Kec. Wuryantoro Keg. DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 851833932,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan  SPAM Desa Bero Kecamatan Manyaran (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 454559000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Pucanganom Kecamatan Giritontro (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 404442651,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 1 - Pengadaan Jasa Konstruksi Rehabilitasi Bangunan Gedung Kantor Korwilcam Bidikcam Purwantoro Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 283273932,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-1416",
+  "nama": "PERLAMBANG RIKHAT",
+  "n_kontrak": 3,
+  "total_nilai": 1414336521,
+  "rasio_rata_rata": 0.802,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 1414336521
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 1 Bumijawa (DAU terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 520180000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kedungbungkus 02",
+      "agency_id": "ag-0026",
+      "nilai": 459498883,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Lebaksiu (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 434657638,
+      "tahun": 2023
+    }
+  ]
+}

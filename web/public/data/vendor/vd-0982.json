@@ -1,0 +1,45 @@
+{
+  "id": "vd-0982",
+  "nama": "cv. rajawali mitra utama",
+  "n_kontrak": 4,
+  "total_nilai": 3741144240,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 1906570400
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1834573840
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang  Kelas, Rehabilitasi Ruang Perpustakaan, Rehabilitasi Ruang Laboratorium IPA, Rehabilitasi Ruang Kepala Sekolah, Rehabilitasi Ruang Guru, Rehabilitasi Ruang Tata Usaha, Rehabilitasi Ruang UKS dan Rehabilitasi Ruang Laboratorium Komputer SMP Negeri 3 Pangkah - (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1106573840,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 BREBES",
+      "agency_id": "ag-0006",
+      "nilai": 1022208000,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 1 SIRAMPOG",
+      "agency_id": "ag-0006",
+      "nilai": 884362400,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung UPTD Uji Kompetensi BKPSDM",
+      "agency_id": "ag-0026",
+      "nilai": 728000000,
+      "tahun": 2023
+    }
+  ]
+}

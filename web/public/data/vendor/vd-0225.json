@@ -1,0 +1,61 @@
+{
+  "id": "vd-0225",
+  "nama": "CV. BANGUN SEJAHTERA",
+  "n_kontrak": 5,
+  "total_nilai": 5951692601,
+  "rasio_rata_rata": 0.9473,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 3597951780
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1081315648
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 781025173
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 491400000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kersana - Bandungsari (10.04)",
+      "agency_id": "ag-0036",
+      "nilai": 3597951780,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Pengadaan dan Pemasangan Jaringan Pipa Air Bersih dan Sambungan Rumah Program Hibah Air Minum Perkotaan Cabang Timur Perumda Air Minum Purwa Tirta Dharma Kabupaten Grobogan Tahun Anggaran 2023",
+      "agency_id": "ag-0009",
+      "nilai": 1081315648,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM JP Desa Gandarum",
+      "agency_id": "ag-0018",
+      "nilai": 491400000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Lab IPA SMP Negeri 1 Ungaran (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 469099417,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Ruang Kelas dan Area Bermain beserta APE Luar Ruangan TK Remaja Baru",
+      "agency_id": "ag-0023",
+      "nilai": 311925756,
+      "tahun": 2023
+    }
+  ]
+}

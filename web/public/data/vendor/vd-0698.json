@@ -1,0 +1,40 @@
+{
+  "id": "vd-0698",
+  "nama": "CV MAGIE UTAMA BETON",
+  "n_kontrak": 4,
+  "total_nilai": 2175195100,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 4,
+      "nilai": 2175195100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas dengan tingkat Kerusakan minimal sedang beserta perabotnya (DAK) - SDN Ujungrusi 04 Kec. Adiwerna, 8 Ruang ; Rehabilitasi Ruang Kepala Sekolah ; Rehabilitasi Sedang/Berat Ruang Kepala Sekolah/Pimpinan SD Negeri Ujungrusi 04, Kec. Adiwerna (DAK) ; Rehabilitasi Sarana,Prasarana dan Utilitas Sekolah - Rehabilitasi Toilet (Jamban) dengan tingkat kerusakan minimal sedang (DAK) SD Negeri Ujungrusi 04, Kec.Adiwerna ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah - Pembangunan Sarana, Prasarana dan Utilitas Sekolah SD Negeri Ujungrusi 04 (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 718704800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas dengan tingkat Kerusakan minimal sedang beserta perabotnya (DAK) - SDN Kedungjati 02 Kec. Warureja, 6 Ruang ; Rehabilitasi Ruang Kepala Sekolah - Rehabilitasi Sedang/Berat Ruang Kepala Sekolah/Pimpinan SD Negeri Kedungjati 02, Kec. Warureja (DAK) ; Rehabilitasi Sarana,Prasarana dan Utilitas Sekolah - Rehabilitasi Toilet (Jamban) dengan tingkat kerusakan minimal sedang (DAK) SD Negeri Kedungjati 02, Kec.Warureja",
+      "agency_id": "ag-0026",
+      "nilai": 662600800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Karangjati 01",
+      "agency_id": "ag-0026",
+      "nilai": 458745500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana, Prasarana dan Utilitas Sekolah - Pembangunan Sarana, Prasarana dan Utilitas Sekolah SD Negeri Tembok Luwung 04 (DAK) ; Pembangunan Laboratorium Sekolah Dasar - Pembangunan ruang laboratorium komputer beserta perabotnya (DAK) SDN Tembokluwung 04 ; Rehabilitasi Perpustakaan Sekolah - Rehabilitasi Sedang/Berat Perpustakaan SD Negeri Tembokluwung 04 (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 335144000,
+      "tahun": 2023
+    }
+  ]
+}

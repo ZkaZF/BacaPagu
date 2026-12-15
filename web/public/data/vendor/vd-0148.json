@@ -1,0 +1,51 @@
+{
+  "id": "vd-0148",
+  "nama": "CV. ANUGRAH UTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 2484388781,
+  "rasio_rata_rata": 0.8966,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1270453000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1213935781
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa di Desa Banyumudal Kecamatan Sapuran, Desa Mojosari Kecamatan Mojotengah Kabupaten Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 799912089,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 11",
+      "agency_id": "ag-0014",
+      "nilai": 506946000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Hadiah Barang Bagi Pemenang Lomba Hari Habitat (Juara 1) (Perbaikan dan Pembangunan Prasarana dan Sarana)",
+      "agency_id": "ag-0036",
+      "nilai": 414023692,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Dukuh Kec Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 409879000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) di Desa Kemiri Kec Tulung",
+      "agency_id": "ag-0014",
+      "nilai": 353628000,
+      "tahun": 2023
+    }
+  ]
+}

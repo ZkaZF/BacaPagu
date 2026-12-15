@@ -1,0 +1,39 @@
+{
+  "id": "vd-0865",
+  "nama": "CV PENDEKAR MULYA SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 2001146308,
+  "rasio_rata_rata": 0.8396,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 1377115002
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 624031306
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Majalangu - Danasari dan Jalan Kejene - Gongseng",
+      "agency_id": "ag-0019",
+      "nilai": 962789790,
+      "tahun": 2023
+    },
+    {
+      "nama": "1.01.02.2.02.24 Rehabilitasi Ruang TU, Ruang Kepala Sekolah dan Ruang BK SMPN 17 Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 624031306,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN 03 Ketapang ( DAU 2023 )",
+      "agency_id": "ag-0019",
+      "nilai": 414325212,
+      "tahun": 2023
+    }
+  ]
+}

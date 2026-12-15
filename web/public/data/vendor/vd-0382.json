@@ -1,0 +1,28 @@
+{
+  "id": "vd-0382",
+  "nama": "CV.DANUSAKTI",
+  "n_kontrak": 2,
+  "total_nilai": 7407881409,
+  "rasio_rata_rata": 0.7882,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 7407881409
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Unit Sekolah Baru (USB) SMA Negeri Tawangmangu Tahap III",
+      "agency_id": "ag-0036",
+      "nilai": 3882322776,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Terminal Tipe B Kutoarjo Tahap III",
+      "agency_id": "ag-0036",
+      "nilai": 3525558633,
+      "tahun": 2023
+    }
+  ]
+}

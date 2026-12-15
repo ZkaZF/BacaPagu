@@ -1,0 +1,22 @@
+{
+  "id": "vd-0673",
+  "nama": "LEGRA SEJAHTERA. CV",
+  "n_kontrak": 1,
+  "total_nilai": 5048365080,
+  "rasio_rata_rata": 0.7649,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 5048365080
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Pendem - Ngargoyoso",
+      "agency_id": "ag-0011",
+      "nilai": 5048365080,
+      "tahun": 2023
+    }
+  ]
+}

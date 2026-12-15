@@ -1,0 +1,34 @@
+{
+  "id": "vd-1369",
+  "nama": "Kuat Jaya Karya",
+  "n_kontrak": 3,
+  "total_nilai": 1631275689,
+  "rasio_rata_rata": 0.8906,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1631275689
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Atap Gedung Paripurna DPRD Kabupaten Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 779956233,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI LIMBANGAN WETAN 01 KEC. BREBES",
+      "agency_id": "ag-0006",
+      "nilai": 494527795,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI SIGEMPOL 02 KEC. BREBES",
+      "agency_id": "ag-0006",
+      "nilai": 356791661,
+      "tahun": 2023
+    }
+  ]
+}

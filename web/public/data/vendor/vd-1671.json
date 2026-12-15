@@ -1,0 +1,28 @@
+{
+  "id": "vd-1671",
+  "nama": "USAHA MADANI",
+  "n_kontrak": 2,
+  "total_nilai": 1784441244,
+  "rasio_rata_rata": 0.9507,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 1784441244
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Pulo Kec.Rembang Kab.Rembang (DAK",
+      "agency_id": "ag-0022",
+      "nilai": 1181719687,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan sumur dalam terlindungi/broncaptering Desa Bangunrejo Kecamatan Pamotan Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 602721557,
+      "tahun": 2023
+    }
+  ]
+}

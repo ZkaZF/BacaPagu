@@ -1,0 +1,22 @@
+{
+  "id": "vd-0361",
+  "nama": "CV.CITRA KARYA AMANAH",
+  "n_kontrak": 1,
+  "total_nilai": 2929491075,
+  "rasio_rata_rata": 0.9769,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 2929491075
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Modal Terminal Tipe C Banjarharjo Kabupaten Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 2929491075,
+      "tahun": 2023
+    }
+  ]
+}

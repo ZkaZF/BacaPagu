@@ -1,0 +1,39 @@
+{
+  "id": "vd-0124",
+  "nama": "CV. AMARTA JAYA SENTOSA",
+  "n_kontrak": 3,
+  "total_nilai": 5286461073,
+  "rasio_rata_rata": 0.8715,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 4026664799
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1259796274
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemasangan Jaringan Pipa Jl. Brigjen Katamso Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 2300082598,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan perpipaan SPAM Desa Gunungsari Kec.Pulosari Kab.Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 1726582201,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Pengadaan dan Pemasangan Jaringan Pipa Air Bersih dan Sambungan Rumah Program Hibah Air Minum Perkotaan Cabang Tengah Perumda Air Minum Purwa Tirta Dharma Kabupaten Grobogan Tahun Anggaran 2023",
+      "agency_id": "ag-0009",
+      "nilai": 1259796274,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "vd-0425",
+  "nama": "CV. DUTA KARYA",
+  "n_kontrak": 6,
+  "total_nilai": 3018106991,
+  "rasio_rata_rata": 0.897,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2262850316
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 541365527
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 213891148
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cirelang - Pamulihan (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 1122982296,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Ayamalas 03 Kec. Kroya (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 545454644,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 1 RANDUDONGKAL (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 541365527,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 3 Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 331879205,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SMPN 6 Cilacap (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 262534171,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling, Pemeliharaan Gedung dan Pemeliharaan Sarana Prasarana TK Negeri Purwokerto Barat",
+      "agency_id": "ag-0002",
+      "nilai": 213891148,
+      "tahun": 2023
+    }
+  ]
+}

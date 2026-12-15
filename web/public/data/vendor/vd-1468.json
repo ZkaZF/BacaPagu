@@ -1,0 +1,50 @@
+{
+  "id": "vd-1468",
+  "nama": "PT CITRA BINTANG MATARAM",
+  "n_kontrak": 4,
+  "total_nilai": 1637642629,
+  "rasio_rata_rata": 0.9578,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 1143381030
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 349601404
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 144660195
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Rowosari",
+      "agency_id": "ag-0013",
+      "nilai": 599361705,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Limbangan",
+      "agency_id": "ag-0013",
+      "nilai": 544019325,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Materi Teknis, Naskah Akademis dan Raperbup RDTR Perkotaan Kecamatan Tengaran",
+      "agency_id": "ag-0023",
+      "nilai": 349601404,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Layanan-Jasa Konsultansi Manajemen",
+      "agency_id": "ag-0026",
+      "nilai": 144660195,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1261",
+  "nama": "CV.WIDYATAMA",
+  "n_kontrak": 4,
+  "total_nilai": 3575501932,
+  "rasio_rata_rata": 0.9774,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 3575501932
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Pengendali Banjir Kecamatan Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 1796302413,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Gedung Rawat Jalan RS Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 1120656399,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sambongwangan - Gembyungan",
+      "agency_id": "ag-0004",
+      "nilai": 441654189,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan dengan Paving RT.001/003 Kelurahan Kauman Kecamatan Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 216888931,
+      "tahun": 2023
+    }
+  ]
+}

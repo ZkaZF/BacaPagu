@@ -1,0 +1,45 @@
+{
+  "id": "vd-0994",
+  "nama": "CV REJEKI AGUNG",
+  "n_kontrak": 4,
+  "total_nilai": 3499733616,
+  "rasio_rata_rata": 0.9731,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 2693343000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 806390616
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pancasila (Lingkar Alun-alun Salatiga)",
+      "agency_id": "ag-0032",
+      "nilai": 1524173000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Paket II",
+      "agency_id": "ag-0032",
+      "nilai": 1169170000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Balai Penyuluhan KB Kec. Limbangan",
+      "agency_id": "ag-0013",
+      "nilai": 412521110,
+      "tahun": 2023
+    },
+    {
+      "nama": ",Pembangunan TPI Jomblom",
+      "agency_id": "ag-0013",
+      "nilai": 393869506,
+      "tahun": 2023
+    }
+  ]
+}

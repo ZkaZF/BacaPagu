@@ -1,0 +1,39 @@
+{
+  "id": "vd-1257",
+  "nama": "CV WICAKSONO ABADI WULANTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 5161443237,
+  "rasio_rata_rata": 0.9024,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2889527940
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 2271915297
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perkuatan Tebing Sungai Pemali/ Anak Sungai Pemali (Kab. Brebes)",
+      "agency_id": "ag-0036",
+      "nilai": 2889527940,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri  42 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 1673260019,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat gedung sekolah (APBD) SMP Negeri 18 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 598655278,
+      "tahun": 2023
+    }
+  ]
+}

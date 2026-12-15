@@ -1,0 +1,28 @@
+{
+  "id": "vd-0735",
+  "nama": "CV. MATARAM",
+  "n_kontrak": 2,
+  "total_nilai": 6186414245,
+  "rasio_rata_rata": 0.955,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 6186414245
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Desa Paten, Kec. Dukun",
+      "agency_id": "ag-0016",
+      "nilai": 5714438000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Tundan Desa Kalipucang Kec. Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 471976245,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "vd-1373",
+  "nama": "legacy",
+  "n_kontrak": 3,
+  "total_nilai": 1079280000,
+  "rasio_rata_rata": 0.9733,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 410880000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 364400000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 304000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Sewa Kendaraan Bermotor Penumpang",
+      "agency_id": "ag-0002",
+      "nilai": 410880000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Sewa Kendaraan Darat di Luar Kota Wilayah Jateng dan DIY",
+      "agency_id": "ag-0007",
+      "nilai": 364400000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Sewa Bus untuk Kegiatan Haji Kabupaten Pati Tahun 2023",
+      "agency_id": "ag-0017",
+      "nilai": 304000000,
+      "tahun": 2023
+    }
+  ]
+}

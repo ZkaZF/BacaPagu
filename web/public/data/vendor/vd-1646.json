@@ -1,0 +1,28 @@
+{
+  "id": "vd-1646",
+  "nama": "SONGO JAYA MANDIRI",
+  "n_kontrak": 2,
+  "total_nilai": 9610343860,
+  "rasio_rata_rata": 0.9731,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 9610343860
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sarana Prasarana Penunjang di Daya Tarik Wisata/DTW Gunung Sewu UNESCO Global Geopark, Kawasan Pantai Sembukan (BANPROV)",
+      "agency_id": "ag-0028",
+      "nilai": 4881734000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Kawasan Wisata Pantai Klothok Paranggupito (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 4728609860,
+      "tahun": 2023
+    }
+  ]
+}

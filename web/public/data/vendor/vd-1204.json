@@ -1,0 +1,40 @@
+{
+  "id": "vd-1204",
+  "nama": "CV. TRI MULIA",
+  "n_kontrak": 4,
+  "total_nilai": 2150790698,
+  "rasio_rata_rata": 0.99,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 2150790698
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individu Desa Sumbang, Kebanggan, Ciberem Kec. Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 794256750,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 4 Kalibagor",
+      "agency_id": "ag-0002",
+      "nilai": 545571635,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Glempang dan Desa Krajan Kec. Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 497537810,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Kembaran",
+      "agency_id": "ag-0002",
+      "nilai": 313424503,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-0163",
+  "nama": "CV. ARLA NAYATAMA",
+  "n_kontrak": 4,
+  "total_nilai": 1295897244,
+  "rasio_rata_rata": 0.8483,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1295897244
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Binangun- Widarapayung Wetan (Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 438799520,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan D.I Cibeber, Peningkatan D.I Cijulang II",
+      "agency_id": "ag-0007",
+      "nilai": 313604496,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Karangreja 01 dan Karangreja 05 Kec. Cimanggu (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 281672390,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Maos Kidul - Kalijaran (Maos)",
+      "agency_id": "ag-0007",
+      "nilai": 261820838,
+      "tahun": 2023
+    }
+  ]
+}

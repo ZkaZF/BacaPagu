@@ -1,0 +1,34 @@
+{
+  "id": "vd-1168",
+  "nama": "CV. TATA KONSTRUKSI",
+  "n_kontrak": 3,
+  "total_nilai": 877906366,
+  "rasio_rata_rata": 0.9526,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 877906366
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Gegunung Kulon Kec. Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 377610871,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Tasikharjo Kec. Kaliori (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 253965390,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Doropayung Kec. Pancur (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 246330105,
+      "tahun": 2023
+    }
+  ]
+}

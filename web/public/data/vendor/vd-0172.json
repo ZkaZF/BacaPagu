@@ -1,0 +1,34 @@
+{
+  "id": "vd-0172",
+  "nama": "CV. ARTA MAJU PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 2017149239,
+  "rasio_rata_rata": 0.8601,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 2017149239
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N Pasirwetan, Kec. Karanglewas",
+      "agency_id": "ag-0002",
+      "nilai": 1126615159,
+      "tahun": 2023
+    },
+    {
+      "nama": "[#] Pembangunan Drainase Jalan Lingkungan Wilayah Kel Kober Kec. Purwokerto Barat",
+      "agency_id": "ag-0002",
+      "nilai": 677241636,
+      "tahun": 2023
+    },
+    {
+      "nama": "[#] Peningkatan Jalan Lingkungan di Wilayah Kel. Kober Kec. Purwokerto Barat",
+      "agency_id": "ag-0002",
+      "nilai": 213292444,
+      "tahun": 2023
+    }
+  ]
+}

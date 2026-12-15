@@ -1,0 +1,34 @@
+{
+  "id": "vd-1291",
+  "nama": "DINAMIKA KONSTRUKSI",
+  "n_kontrak": 3,
+  "total_nilai": 1620857432,
+  "rasio_rata_rata": 0.8046,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 1620857432
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas dengan tingkat Kerusakan minimal sedang beserta perabotnya (DAK) - SDN Kertaharja 03 Kec. Pagerbarang, 6 Ruang ; Rehabilitasi Ruang Guru - Rehabilitasi Sedang/Berat Ruang Guru SD Negeri Kertaharja 03, Kec. Pagerbarang (DAK) ; Rehabilitasi Ruang Kepala Sekolah - Rehabilitasi Sedang/Berat Ruang Kepala Sekolah/Pimpinan SD Negeri Kertaharja 03, Kec. Pagerbarang (DAK) ; Rehabilitasi Sarana,Prasarana dan Utilitas Sekolah - Rehabilitasi Toilet (Jamban) dengan tingkat kerusakan minimal sedang (DAK) SD Negeri Kertaharja 3, Kec. Pagerbarang ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah - Pembangunan Sarana, Prasarana dan Utilitas Sekolah SD Negeri Kertaharja 03 (DAK) ;  Pembangunan Laboratorium Sekolah Dasar - Pembangunan ruang laboratorium komputer beserta perabotnya (DAK) SDN Kertaharja 03 ; Rehabilitasi Ruang UKS - Rehabilitasi Sedang/Berat Ruang UKS SD Negeri Kertaharja 03 (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 979232207,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Laboratorium Sekolah Dasar - Pembangunan ruang laboratorium komputer beserta perabotnya (DAK) SDN Ujungrusi 04 ; Pembangunan Ruang Guru/Kepala Sekolah/TU - SD Negeri Ujungrusi 04 (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 321625225,
+      "tahun": 2023
+    },
+    {
+      "nama": ",Pembangunan RKB TK Negeri Pembina Tarub ; Pembangunan Ruang Guru TK Negeri Pembina Tarub",
+      "agency_id": "ag-0026",
+      "nilai": 320000000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-1048",
+  "nama": "CV. SARI AGUNG",
+  "n_kontrak": 4,
+  "total_nilai": 1847516864,
+  "rasio_rata_rata": 0.9869,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1428947000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 418569864
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Halaman dan Rehabilitasi Ruang Kelas SD NEGERI 02 BLACANAN",
+      "agency_id": "ag-0018",
+      "nilai": 541220000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI KARANGJOMPO",
+      "agency_id": "ag-0018",
+      "nilai": 495556000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Pasar Ikan (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 418569864,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Toilet dan Rehabilitasi Ruang Kelas SD NEGERI 02 SIMEGO",
+      "agency_id": "ag-0018",
+      "nilai": 392171000,
+      "tahun": 2023
+    }
+  ]
+}

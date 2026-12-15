@@ -1,0 +1,34 @@
+{
+  "id": "vd-0468",
+  "nama": "CV.GALUR",
+  "n_kontrak": 3,
+  "total_nilai": 827504638,
+  "rasio_rata_rata": 0.9934,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 827504638
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kambangan Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 353928704,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Paitan Kecamatan Kemiri",
+      "agency_id": "ag-0021",
+      "nilai": 237900168,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kemiri Kecamatan Kemiri",
+      "agency_id": "ag-0021",
+      "nilai": 235675766,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "ag-0012",
+  "nama": "Pemda Kabupaten Kebumen",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 3,
+  "total_nilai": 10671549565,
+  "skor": null,
+  "tingkat": null,
+  "indikator": {
+    "konsentrasi": {
+      "nilai": null,
+      "skor": null,
+      "n": 3,
+      "status": "sampel_kurang"
+    },
+    "rasio_hps": {
+      "nilai": null,
+      "skor": null,
+      "n": 3,
+      "status": "sampel_kurang"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-0362",
+      "nilai": 6105000483,
+      "porsi": 0.5721,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0844",
+      "nilai": 4109219647,
+      "porsi": 0.3851,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0139",
+      "nilai": 457329435,
+      "porsi": 0.0429,
+      "n": 1
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 3,
+      "nilai": 10671549565
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan puskesmas alian",
+      "vendor_id": "vd-0362",
+      "nilai": 6105000483,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Bangunan Kesehatan Ruang TB Paru (RSUD dr. Soedirman)",
+      "vendor_id": "vd-0844",
+      "nilai": 4109219647,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Bantuan Teknik Penyusunan Dokumen Perencanaan:- Penyusunan Dokumen Survey Kondisi Jalan",
+      "vendor_id": "vd-0139",
+      "nilai": 457329435,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0328",
+  "nama": "CV. Cakra Buana Mandiri",
+  "n_kontrak": 3,
+  "total_nilai": 945609087,
+  "rasio_rata_rata": 0.9959,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 945609087
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penambahan Ruang Kelas Baru dan Pembangunan Pagar SMP NEGERI 5 SRAGI",
+      "agency_id": "ag-0018",
+      "nilai": 398211000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas  SD NEGERI 02 DOMIYANG",
+      "agency_id": "ag-0018",
+      "nilai": 299038087,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP NEGERI 3 SRAGI",
+      "agency_id": "ag-0018",
+      "nilai": 248360000,
+      "tahun": 2023
+    }
+  ]
+}

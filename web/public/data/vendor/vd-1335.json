@@ -1,0 +1,46 @@
+{
+  "id": "vd-1335",
+  "nama": "JAYA ABADI KONTRUKSI",
+  "n_kontrak": 5,
+  "total_nilai": 2312472542,
+  "rasio_rata_rata": 0.9863,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 2312472542
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Drainase Ngareng Kelurahan Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 713731676,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Keser  Nglangitan",
+      "agency_id": "ag-0004",
+      "nilai": 450087048,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Karangjati  Temurejo",
+      "agency_id": "ag-0004",
+      "nilai": 444949857,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi  Pemeliharaan Rutin Jalan Dan Jembatan UPT Wilayah IV",
+      "agency_id": "ag-0004",
+      "nilai": 353353373,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi  Pemeliharaan Rutin Jalan Dan Jembatan UPT Wilayah III",
+      "agency_id": "ag-0004",
+      "nilai": 350350588,
+      "tahun": 2023
+    }
+  ]
+}

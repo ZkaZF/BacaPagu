@@ -1,0 +1,39 @@
+{
+  "id": "vd-0284",
+  "nama": "CV.BINTANG HARAPAN",
+  "n_kontrak": 3,
+  "total_nilai": 3472133991,
+  "rasio_rata_rata": 0.8342,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 2947872766
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 524261225
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Puskesmas Bumijawa",
+      "agency_id": "ag-0026",
+      "nilai": 2536184766,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi D.I.Butuh II Ds.Butuh Kec.Sawangan",
+      "agency_id": "ag-0016",
+      "nilai": 524261225,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Sigedong 01",
+      "agency_id": "ag-0026",
+      "nilai": 411688000,
+      "tahun": 2023
+    }
+  ]
+}

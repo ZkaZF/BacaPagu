@@ -1,0 +1,34 @@
+{
+  "id": "vd-0309",
+  "nama": "CV. BUMI ARTHA",
+  "n_kontrak": 3,
+  "total_nilai": 2824661000,
+  "rasio_rata_rata": 0.7913,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 2824661000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pajang - Parangtejo",
+      "agency_id": "ag-0025",
+      "nilai": 1952040000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Normalisasi Sungai Ambil-ambil (Pekerjaan Lanjutan)",
+      "agency_id": "ag-0025",
+      "nilai": 457887000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Embung Sedang di KT. Cendono Sari, Desa Pandeyan, Kecamatan Grogol",
+      "agency_id": "ag-0025",
+      "nilai": 414734000,
+      "tahun": 2023
+    }
+  ]
+}

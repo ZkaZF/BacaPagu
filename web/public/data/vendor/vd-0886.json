@@ -1,0 +1,96 @@
+{
+  "id": "vd-0886",
+  "nama": "CV. PIRAMIDA KREASI MANDIRI",
+  "n_kontrak": 12,
+  "total_nilai": 4112351838,
+  "rasio_rata_rata": 0.9925,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 2506523718
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 934824240
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 275427630
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 249861000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 145715250
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyusunan Draft Perwal RRTR Kecamatan 3 (RDTR BWK I Kecamatan Semarang Tengah, Kecamatan Semarang Timur, dan Kecamatan Semarang Selatan)",
+      "agency_id": "ag-0033",
+      "nilai": 548384067,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Draft Perwal RRTR Kecamatan 4 (RDTR BWK III Kecamatan Semarang Barat dan Kecamatan Semarang Utara)",
+      "agency_id": "ag-0033",
+      "nilai": 548384067,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan RTBL Jl Radjiman - Tugu Lilin - Pasar Jongke",
+      "agency_id": "ag-0034",
+      "nilai": 435768240,
+      "tahun": 2023
+    },
+    {
+      "nama": "Kajian Pengaruh Pertumbuhan Ekonomi Kawasan",
+      "agency_id": "ag-0033",
+      "nilai": 390214950,
+      "tahun": 2023
+    },
+    {
+      "nama": "Kajian Penilaian Kesesuaian Pemanfaatan Ruang",
+      "agency_id": "ag-0033",
+      "nilai": 375074578,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan RTBL",
+      "agency_id": "ag-0033",
+      "nilai": 353952915,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Dokumen RISPK",
+      "agency_id": "ag-0033",
+      "nilai": 290513141,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi (Pekerjaan Pemeriksaan Keandalan Fisik Bangunan Gedung Milik Daerah di Dinas Perhubungan, DP3AP2KB, Badan KESBANGLINMAS dan DINPORAPAR)",
+      "agency_id": "ag-0036",
+      "nilai": 275427630,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan Dokumen Review Rencana  Aksi  Daerah  (RAD) Perubahan Iklim",
+      "agency_id": "ag-0034",
+      "nilai": 249916500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penataan Ruang-Jasa Perencanaan dan Perancangan Perkotaan (Penyusunan Materi Teknis dan Draft Ranperbup RDTR Kecamatan Tayu)",
+      "agency_id": "ag-0017",
+      "nilai": 249861000,
+      "tahun": 2023
+    }
+  ]
+}

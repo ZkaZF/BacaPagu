@@ -1,0 +1,34 @@
+{
+  "id": "vd-1044",
+  "nama": "CV. SAPTA JAYA TEKNOLOGI",
+  "n_kontrak": 3,
+  "total_nilai": 1851365654,
+  "rasio_rata_rata": 0.9945,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1851365654
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Pusat Sumber Pendidikan Inklusif dan Pembangunan Ruang Laboratorium beserta perabotnya serta Pembangunan Toilet (jamban) beserta Sanitasinya SMP NEGERI 2 KESESI (DAK)",
+      "agency_id": "ag-0018",
+      "nilai": 862750794,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 1 KESESI",
+      "agency_id": "ag-0018",
+      "nilai": 696779848,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Area Bermain beserta APE Luar Ruang dan Toilet (Jamban) beserta Sanitasinya TK Pratiwi Desa Kemplong Kecamatan Wiradesa (DAK)",
+      "agency_id": "ag-0018",
+      "nilai": 291835012,
+      "tahun": 2023
+    }
+  ]
+}

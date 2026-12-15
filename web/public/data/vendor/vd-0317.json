@@ -1,0 +1,40 @@
+{
+  "id": "vd-0317",
+  "nama": "CV. Cahaya Barokah",
+  "n_kontrak": 4,
+  "total_nilai": 4136116141,
+  "rasio_rata_rata": 0.9491,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 4136116141
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SMPN 4 PURWODADI (DAK FISIK)",
+      "agency_id": "ag-0009",
+      "nilai": 2147906148,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 1 SELO KEC. TAWANGHARJO (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 953524836,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Penawangan Kec. Penawangan (DAU Tahun 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 553272310,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Bangunan Gedung Negara Sederhana Kategori Rusak Ringan (Rehabilitasi Gedung LVRI)",
+      "agency_id": "ag-0009",
+      "nilai": 481412847,
+      "tahun": 2023
+    }
+  ]
+}

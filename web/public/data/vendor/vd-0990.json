@@ -1,0 +1,34 @@
+{
+  "id": "vd-0990",
+  "nama": "CV. RATU",
+  "n_kontrak": 3,
+  "total_nilai": 3211348887,
+  "rasio_rata_rata": 0.7908,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 3211348887
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Kawasan Permukiman Kumuh Kelurahan Jebres, Kecamatan Jebres, Kota Surakarta (Bantuan Keuangan Provinsi Jawa Tengah)",
+      "agency_id": "ag-0034",
+      "nilai": 1571983200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket I",
+      "agency_id": "ag-0034",
+      "nilai": 1001664087,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Saluran Primer Perkotaan",
+      "agency_id": "ag-0034",
+      "nilai": 637701600,
+      "tahun": 2023
+    }
+  ]
+}

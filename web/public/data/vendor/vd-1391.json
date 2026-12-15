@@ -1,0 +1,45 @@
+{
+  "id": "vd-1391",
+  "nama": "METAL GROUP CONSTRUCTION",
+  "n_kontrak": 4,
+  "total_nilai": 4795791008,
+  "rasio_rata_rata": 0.781,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 3996991208
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 798799800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN SALURAN KAWASAN KLIPANG",
+      "agency_id": "ag-0033",
+      "nilai": 2286581817,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN SALURAN IMAM BONJOL",
+      "agency_id": "ag-0033",
+      "nilai": 1394206991,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Lapangan Panahan",
+      "agency_id": "ag-0036",
+      "nilai": 798799800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sport Center Kel. Podorejo",
+      "agency_id": "ag-0033",
+      "nilai": 316202400,
+      "tahun": 2023
+    }
+  ]
+}

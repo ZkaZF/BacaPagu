@@ -1,0 +1,22 @@
+{
+  "id": "vd-1040",
+  "nama": "CV. SANI BISONO",
+  "n_kontrak": 1,
+  "total_nilai": 5190500000,
+  "rasio_rata_rata": 0.9651,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 5190500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN AMENITAS DAN ATRAKSI KAWASAN WISATA BAHARI DAN PERAIRAN OMAC (DAK FISIK 2023)",
+      "agency_id": "ag-0014",
+      "nilai": 5190500000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0722",
+  "nama": "CV.MANUNGGAL",
+  "n_kontrak": 3,
+  "total_nilai": 1732351283,
+  "rasio_rata_rata": 0.9754,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 1732351283
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Poros Desa Jatirejo Kecamatan Kaligesing, Kab. Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 665118941,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 6 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 608886926,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Lugosobo Kecamatan Gebang",
+      "agency_id": "ag-0021",
+      "nilai": 458345416,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vd-0415",
+  "nama": "CV DUA DAYA PRATAMA",
+  "n_kontrak": 2,
+  "total_nilai": 9025088392,
+  "rasio_rata_rata": 0.9974,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 9025088392
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Amenitas dan Atraksi Taman Rekreasi Kalianget",
+      "agency_id": "ag-0029",
+      "nilai": 8045798792,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 2 Besuki Kec. Wadaslintang",
+      "agency_id": "ag-0029",
+      "nilai": 979289600,
+      "tahun": 2023
+    }
+  ]
+}

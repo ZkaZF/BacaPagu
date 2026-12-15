@@ -1,0 +1,39 @@
+{
+  "id": "vd-0943",
+  "nama": "CV. PUTRA KALINGGA",
+  "n_kontrak": 3,
+  "total_nilai": 2754689529,
+  "rasio_rata_rata": 0.7706,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 1899422000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 855267529
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Gadingan - Palur",
+      "agency_id": "ag-0025",
+      "nilai": 1132321000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan S. Sambas",
+      "agency_id": "ag-0034",
+      "nilai": 855267529,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ngreco - Karangwuni",
+      "agency_id": "ag-0025",
+      "nilai": 767101000,
+      "tahun": 2023
+    }
+  ]
+}

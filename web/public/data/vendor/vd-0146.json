@@ -1,0 +1,28 @@
+{
+  "id": "vd-0146",
+  "nama": "cv. anugerah lima utama",
+  "n_kontrak": 2,
+  "total_nilai": 4239413000,
+  "rasio_rata_rata": 0.9904,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 4239413000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan JAMBANGAN - RINGINANOM KECAMATAN KEDAWUNG KAB. SRAGEN",
+      "agency_id": "ag-0024",
+      "nilai": 2951338000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Long Segment Jalan Kedungringin - Manyarejo",
+      "agency_id": "ag-0024",
+      "nilai": 1288075000,
+      "tahun": 2023
+    }
+  ]
+}

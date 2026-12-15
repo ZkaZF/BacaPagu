@@ -1,0 +1,44 @@
+{
+  "id": "vd-1090",
+  "nama": "cvsetyamukti",
+  "n_kontrak": 3,
+  "total_nilai": 3297437808,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1434001808
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 1337840000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 525596000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Kelurahan Wates (DAU)",
+      "agency_id": "ag-0033",
+      "nilai": 1434001808,
+      "tahun": 2023
+    },
+    {
+      "nama": ",Belanja Modal Gedung dan Bangunan Puskemas Pucakwangi II",
+      "agency_id": "ag-0017",
+      "nilai": 1337840000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Karangharjo Kec. Sulang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 525596000,
+      "tahun": 2023
+    }
+  ]
+}

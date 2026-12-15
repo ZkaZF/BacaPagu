@@ -1,0 +1,22 @@
+{
+  "id": "vd-1331",
+  "nama": "jajarbuanaperkasa",
+  "n_kontrak": 1,
+  "total_nilai": 5093666666,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 5093666666
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN SDN BROMANTAKAN (Regrouping SDN Bromantakan dan SDN Ketelan) - DAU PENDIDIKAN",
+      "agency_id": "ag-0034",
+      "nilai": 5093666666,
+      "tahun": 2023
+    }
+  ]
+}

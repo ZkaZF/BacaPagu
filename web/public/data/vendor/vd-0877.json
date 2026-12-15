@@ -1,0 +1,28 @@
+{
+  "id": "vd-0877",
+  "nama": "CV.PERWIRA KARYA",
+  "n_kontrak": 2,
+  "total_nilai": 1014095000,
+  "rasio_rata_rata": 0.7433,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 1014095000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemenuhan Prasarana SMP Negeri 4 Kutasari",
+      "agency_id": "ag-0020",
+      "nilai": 787095000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMPN 2 Bobotsari (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 227000000,
+      "tahun": 2023
+    }
+  ]
+}

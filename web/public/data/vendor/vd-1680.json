@@ -1,0 +1,22 @@
+{
+  "id": "vd-1680",
+  "nama": "widyatama",
+  "n_kontrak": 1,
+  "total_nilai": 1241278122,
+  "rasio_rata_rata": 0.9195,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 1241278122
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan Rehabilitasi SMP Islam Sudirman Banyubiru (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 1241278122,
+      "tahun": 2023
+    }
+  ]
+}

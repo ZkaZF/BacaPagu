@@ -1,0 +1,34 @@
+{
+  "id": "vd-0855",
+  "nama": "PANJI KARYA MANDIRI, CV",
+  "n_kontrak": 3,
+  "total_nilai": 6975999217,
+  "rasio_rata_rata": 0.8672,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 6975999217
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Purwokerto Timur I",
+      "agency_id": "ag-0002",
+      "nilai": 5379999217,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 1 Karanganyar, Kec. Jatilawang",
+      "agency_id": "ag-0002",
+      "nilai": 950000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan TPS3R Kel. Sumampir Kec. Purwokerto Utara",
+      "agency_id": "ag-0002",
+      "nilai": 646000000,
+      "tahun": 2023
+    }
+  ]
+}

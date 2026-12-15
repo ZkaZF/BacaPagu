@@ -1,0 +1,52 @@
+{
+  "id": "vd-0327",
+  "nama": "CV. CAKRA BERLIAN",
+  "n_kontrak": 6,
+  "total_nilai": 1985313260,
+  "rasio_rata_rata": 0.9557,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 6,
+      "nilai": 1985313260
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Desa Karanggeneng Kec. Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 491000892,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN SPAM DESA MOJOWETAN KECAMATAN BANJAREJO",
+      "agency_id": "ag-0004",
+      "nilai": 482632082,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kamolan  Jipangrejo - Badong",
+      "agency_id": "ag-0004",
+      "nilai": 337000938,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ketuwan - Gondel - Mojorembun Kecamatan Kedungtuban/Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 262691069,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pagar dan Pemasangan Paving SDN Bacem Kec. Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 214158966,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Gedung dan Pembangunan Pagar TK Negeri 2 Blora",
+      "agency_id": "ag-0004",
+      "nilai": 197829313,
+      "tahun": 2023
+    }
+  ]
+}

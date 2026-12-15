@@ -1,0 +1,50 @@
+{
+  "id": "vd-0766",
+  "nama": "CV. Mitra Muda Rekayasa",
+  "n_kontrak": 4,
+  "total_nilai": 1776256537,
+  "rasio_rata_rata": 0.9472,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 1254870112
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 401265000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 120121425
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Masterplan Sumber Daya Air",
+      "agency_id": "ag-0033",
+      "nilai": 881643712,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penataan Ruang-Jasa Perencanaan Wilayah - DED SPAM Wosusokas",
+      "agency_id": "ag-0025",
+      "nilai": 401265000,
+      "tahun": 2023
+    },
+    {
+      "nama": "DED Rechanneling The City",
+      "agency_id": "ag-0033",
+      "nilai": 373226400,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan D3TLH",
+      "agency_id": "ag-0035",
+      "nilai": 120121425,
+      "tahun": 2023
+    }
+  ]
+}

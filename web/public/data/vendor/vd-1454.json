@@ -1,0 +1,40 @@
+{
+  "id": "vd-1454",
+  "nama": "PT. BHAGAWANTA AZZAHRA INTECH",
+  "n_kontrak": 4,
+  "total_nilai": 10654266000,
+  "rasio_rata_rata": 0.9596,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 10654266000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Mojayan (lantas)",
+      "agency_id": "ag-0014",
+      "nilai": 5880062000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan -  Konstruksi Bangunan Gedung Pendidikan Permanen Sederhana - Pembangunan Sarana Prasarana Utilitas (DAU  Spesifik Grand)",
+      "agency_id": "ag-0014",
+      "nilai": 2441251000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Pembangunan Sarana Prasarana dan Utilitas Sekolah (DAK Paket 2)",
+      "agency_id": "ag-0014",
+      "nilai": 1968475000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Plaosan",
+      "agency_id": "ag-0014",
+      "nilai": 364478000,
+      "tahun": 2023
+    }
+  ]
+}

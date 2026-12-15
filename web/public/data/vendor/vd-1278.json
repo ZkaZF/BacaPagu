@@ -1,0 +1,22 @@
+{
+  "id": "vd-1278",
+  "nama": "CV. YOTHAN PERKASA",
+  "n_kontrak": 1,
+  "total_nilai": 1855165436,
+  "rasio_rata_rata": 0.9276,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1855165436
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstuksi Jalan Kalirandu - Temuireng",
+      "agency_id": "ag-0019",
+      "nilai": 1855165436,
+      "tahun": 2023
+    }
+  ]
+}

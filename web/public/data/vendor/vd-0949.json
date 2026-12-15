@@ -1,0 +1,28 @@
+{
+  "id": "vd-0949",
+  "nama": "CV. PUTRA PACIFIK",
+  "n_kontrak": 2,
+  "total_nilai": 2217500869,
+  "rasio_rata_rata": 0.9783,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 2,
+      "nilai": 2217500869
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Lampu Stadion",
+      "agency_id": "ag-0005",
+      "nilai": 1490844290,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tempat Olahraga Panjat Dinding",
+      "agency_id": "ag-0005",
+      "nilai": 726656579,
+      "tahun": 2023
+    }
+  ]
+}

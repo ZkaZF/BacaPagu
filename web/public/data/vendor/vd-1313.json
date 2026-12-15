@@ -1,0 +1,45 @@
+{
+  "id": "vd-1313",
+  "nama": "GOEDANK SATRIA",
+  "n_kontrak": 4,
+  "total_nilai": 2050026160,
+  "rasio_rata_rata": 0.9636,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 1565220585
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 484805575
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SD NEGERI 2 PENDOWO",
+      "agency_id": "ag-0027",
+      "nilai": 575800000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ngipik - Karangwuni (M)",
+      "agency_id": "ag-0027",
+      "nilai": 494926091,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kandangan - Dakaran",
+      "agency_id": "ag-0027",
+      "nilai": 494494494,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Dersalam - Conge",
+      "agency_id": "ag-0015",
+      "nilai": 484805575,
+      "tahun": 2023
+    }
+  ]
+}

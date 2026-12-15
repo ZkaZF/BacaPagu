@@ -1,0 +1,22 @@
+{
+  "id": "vd-0941",
+  "nama": "CV. PUTRA JIMBUNG",
+  "n_kontrak": 1,
+  "total_nilai": 5497409000,
+  "rasio_rata_rata": 0.9577,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 5497409000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyiapan Lahan Sport Center Rowo Jombor",
+      "agency_id": "ag-0014",
+      "nilai": 5497409000,
+      "tahun": 2023
+    }
+  ]
+}

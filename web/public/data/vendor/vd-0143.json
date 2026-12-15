@@ -1,0 +1,28 @@
+{
+  "id": "vd-0143",
+  "nama": "CV. ANTAR DESIGN",
+  "n_kontrak": 2,
+  "total_nilai": 4998241000,
+  "rasio_rata_rata": 0.9645,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 4998241000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kecamatan Ceper (Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 4404575000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 6",
+      "agency_id": "ag-0014",
+      "nilai": 593666000,
+      "tahun": 2023
+    }
+  ]
+}

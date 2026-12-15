@@ -1,0 +1,28 @@
+{
+  "id": "vd-0473",
+  "nama": "CV. GANGSAR PADOS REJEKI",
+  "n_kontrak": 2,
+  "total_nilai": 16111517830,
+  "rasio_rata_rata": 0.98,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 16111517830
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jembatan Bendosari",
+      "agency_id": "ag-0033",
+      "nilai": 11571162923,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Diponegoro",
+      "agency_id": "ag-0033",
+      "nilai": 4540354907,
+      "tahun": 2023
+    }
+  ]
+}

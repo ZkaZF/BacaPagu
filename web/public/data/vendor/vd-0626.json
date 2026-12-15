@@ -1,0 +1,34 @@
+{
+  "id": "vd-0626",
+  "nama": "CV. Karya Utami",
+  "n_kontrak": 3,
+  "total_nilai": 1357022945,
+  "rasio_rata_rata": 0.869,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 3,
+      "nilai": 1357022945
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 2 RANDUDONGKAL (DAU 2023),Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 2 RANDUDONGKAL (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 671998400,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 6 TAMAN (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 395191655,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN 02 Jatirejo ( DAU 2023 )",
+      "agency_id": "ag-0019",
+      "nilai": 289832890,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0972",
+  "nama": "CV. RAFI JAYA BERKARYA",
+  "n_kontrak": 3,
+  "total_nilai": 7282417953,
+  "rasio_rata_rata": 0.9913,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 7282417953
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Lanjutan Gedung IBS",
+      "agency_id": "ag-0004",
+      "nilai": 5915934146,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Todanan - Karanganyar Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 920454921,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ngumbul - Sambeng",
+      "agency_id": "ag-0004",
+      "nilai": 446028886,
+      "tahun": 2023
+    }
+  ]
+}

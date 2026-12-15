@@ -1,0 +1,34 @@
+{
+  "id": "vd-0823",
+  "nama": "CV. NORMA KARYA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 9306449317,
+  "rasio_rata_rata": 0.8795,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 9306449317
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Slogoretno - Kembang ( DAU Fiskal) Kecamatan Jatipurno Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 4705826089,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Kerdu - Waleng Segmen 2  (DAU Fiskal) Kecamatan Ngadirojo/Girimarto Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2744889228,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Pembuang Pengaman Sungai   Peningkatan Saluran Drainase Kali Krawang, Kelurahan Giriwono Kecamatan Wonogiri   (Bantuan Keuangan Provinsi Jawa Tengah - Bantuan Sarana Prasarana)",
+      "agency_id": "ag-0028",
+      "nilai": 1855734000,
+      "tahun": 2023
+    }
+  ]
+}

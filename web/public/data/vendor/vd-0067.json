@@ -1,0 +1,61 @@
+{
+  "id": "vd-0067",
+  "nama": "CV ADHI BAYU MUSTIKA",
+  "n_kontrak": 5,
+  "total_nilai": 1981562698,
+  "rasio_rata_rata": 0.8239,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 848912425
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 457530000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 451120273
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 224000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Punduhsari Kecamatan Manyaran (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 457530000,
+      "tahun": 2023
+    },
+    {
+      "nama": "PERLUASAN SPAM JARINGAN PERPIPAAN DESA SITIREJO KEC.TUNJUNGAN",
+      "agency_id": "ag-0004",
+      "nilai": 451120273,
+      "tahun": 2023
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Mayahan Kecamatan Tawangharjo (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 434760659,
+      "tahun": 2023
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Dimoro Kecamatan Toroh (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 414151766,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konstruksi Pengembangan Jaringan Air Minum Kelurahan Mojosongo Kota Surakarta (DAK Stunting)",
+      "agency_id": "ag-0034",
+      "nilai": 224000000,
+      "tahun": 2023
+    }
+  ]
+}

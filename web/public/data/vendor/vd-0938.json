@@ -1,0 +1,40 @@
+{
+  "id": "vd-0938",
+  "nama": "CV PUTRA HARAPAN",
+  "n_kontrak": 4,
+  "total_nilai": 4988515000,
+  "rasio_rata_rata": 0.9492,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 4988515000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Trucuk 1",
+      "agency_id": "ag-0014",
+      "nilai": 2741500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kalikebo",
+      "agency_id": "ag-0014",
+      "nilai": 915635000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan -  Belanja Modal Bangunan Gedung Tidak Bertingkat Tempat Pendidikan (DAK) - Pembangunan Laboratorium Paket 1",
+      "agency_id": "ag-0014",
+      "nilai": 891380000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 440000000,
+      "tahun": 2023
+    }
+  ]
+}

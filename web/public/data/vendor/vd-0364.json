@@ -1,0 +1,45 @@
+{
+  "id": "vd-0364",
+  "nama": "CV.CITRA MANDIRI UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 10879136310,
+  "rasio_rata_rata": 0.9823,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 6911569557
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 3967566753
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN RUMAH KEMASAN DAN PUSAT PENGEMBANGAN SENTRA IKM KABUPATEN WONOSOBO",
+      "agency_id": "ag-0029",
+      "nilai": 3967566753,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Kecamatan Kaliwungu Selatan",
+      "agency_id": "ag-0013",
+      "nilai": 3642987917,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Tamanrejo Kecamatan Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 1846766775,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Plososari Kecamatan Patean",
+      "agency_id": "ag-0013",
+      "nilai": 1421814865,
+      "tahun": 2023
+    }
+  ]
+}

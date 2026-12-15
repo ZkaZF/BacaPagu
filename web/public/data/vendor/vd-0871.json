@@ -1,0 +1,51 @@
+{
+  "id": "vd-0871",
+  "nama": "CV PERJUANGAN MANDIRI",
+  "n_kontrak": 5,
+  "total_nilai": 2319598937,
+  "rasio_rata_rata": 0.9812,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 2070270000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 249328937
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "TENOGO - WANGKELANG",
+      "agency_id": "ag-0018",
+      "nilai": 897320000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Serba Guna Polres Pekalongan",
+      "agency_id": "ag-0018",
+      "nilai": 477845000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 2 PANINGGARAN",
+      "agency_id": "ag-0018",
+      "nilai": 417200000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 1 PANINGGARAN",
+      "agency_id": "ag-0018",
+      "nilai": 277905000,
+      "tahun": 2023
+    },
+    {
+      "nama": "42_11_01 Rehab Gedung Kantor KBH Karanganyar",
+      "agency_id": "ag-0036",
+      "nilai": 249328937,
+      "tahun": 2023
+    }
+  ]
+}

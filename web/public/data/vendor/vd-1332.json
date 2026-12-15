@@ -1,0 +1,39 @@
+{
+  "id": "vd-1332",
+  "nama": "JAKON PRIMA",
+  "n_kontrak": 3,
+  "total_nilai": 1446756411,
+  "rasio_rata_rata": 0.7563,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1113756411
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 333000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Nglasep (Lanjutan) Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 701978392,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas Sekolah Cabdindikwil V",
+      "agency_id": "ag-0036",
+      "nilai": 411778019,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Gedung BPP DAK FISIK (BPP MIJEN)",
+      "agency_id": "ag-0033",
+      "nilai": 333000000,
+      "tahun": 2023
+    }
+  ]
+}

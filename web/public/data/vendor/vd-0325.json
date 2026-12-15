@@ -1,0 +1,45 @@
+{
+  "id": "vd-0325",
+  "nama": "CV. CAHAYA UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 5478837346,
+  "rasio_rata_rata": 0.9215,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 3726092346
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1752745000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Mintaragen 2 dan 6",
+      "agency_id": "ag-0035",
+      "nilai": 3726092346,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0014",
+      "nilai": 822083000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Wijaya Kusuma (Penataan Trotoar)",
+      "agency_id": "ag-0014",
+      "nilai": 681770000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Bendung Neketan",
+      "agency_id": "ag-0014",
+      "nilai": 248892000,
+      "tahun": 2023
+    }
+  ]
+}

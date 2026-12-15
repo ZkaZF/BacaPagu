@@ -1,0 +1,22 @@
+{
+  "id": "vd-0499",
+  "nama": "CV GREEN GARDEN",
+  "n_kontrak": 1,
+  "total_nilai": 820000000,
+  "rasio_rata_rata": 0.8497,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 820000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan RTH Kecamatan Bobotsari",
+      "agency_id": "ag-0020",
+      "nilai": 820000000,
+      "tahun": 2023
+    }
+  ]
+}

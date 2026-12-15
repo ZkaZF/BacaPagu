@@ -1,0 +1,56 @@
+{
+  "id": "vd-0700",
+  "nama": "CV MAHA INTI SAMUDERA",
+  "n_kontrak": 5,
+  "total_nilai": 4765267283,
+  "rasio_rata_rata": 0.9388,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 2900502703
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 1075248627
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 789515953
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I.Karanglo",
+      "agency_id": "ag-0023",
+      "nilai": 2457979810,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa Sitiluhur Kecamatan Gembong , Desa Sukolilo Kecamatan Sukolilo Kabupaten Pati",
+      "agency_id": "ag-0036",
+      "nilai": 789515953,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kedungsari Kecamatan Gebog",
+      "agency_id": "ag-0015",
+      "nilai": 558199681,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Gondoharum Kecamatan Jekulo",
+      "agency_id": "ag-0015",
+      "nilai": 517048946,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Penawangan Kec. Pringapus (DAK Integrasi)",
+      "agency_id": "ag-0023",
+      "nilai": 442522893,
+      "tahun": 2023
+    }
+  ]
+}

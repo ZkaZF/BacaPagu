@@ -1,0 +1,39 @@
+{
+  "id": "vd-1210",
+  "nama": "CV. TULUS KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 2584473609,
+  "rasio_rata_rata": 0.8323,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 2038085609
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 546388000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SMPN 3 AMPELGADING (DAK 2023),Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 3 AMPELGADING (DAK 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 1635720000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Gedung Sekolah Rusak Berat SMP Negeri 1 Grogol",
+      "agency_id": "ag-0025",
+      "nilai": 546388000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Guru/Kepala Sekolah, Ruang Area Bermain dan Pembangunan Pagar dan Penataan Lingkungan TKN Pembina Ulujami",
+      "agency_id": "ag-0019",
+      "nilai": 402365609,
+      "tahun": 2023
+    }
+  ]
+}

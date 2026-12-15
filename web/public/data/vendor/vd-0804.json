@@ -1,0 +1,22 @@
+{
+  "id": "vd-0804",
+  "nama": "CV. NALENDRA PUTRA",
+  "n_kontrak": 1,
+  "total_nilai": 5116384135,
+  "rasio_rata_rata": 0.97,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 5116384135
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngetuk - Ngelo",
+      "agency_id": "ag-0015",
+      "nilai": 5116384135,
+      "tahun": 2023
+    }
+  ]
+}

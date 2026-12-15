@@ -1,0 +1,34 @@
+{
+  "id": "vd-1607",
+  "nama": "putra permata",
+  "n_kontrak": 3,
+  "total_nilai": 7515981752,
+  "rasio_rata_rata": 0.9768,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 7515981752
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Long Segment Jalan Manden - Gondangan (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 5829957983,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Koramil 16/Gemawang",
+      "agency_id": "ag-0027",
+      "nilai": 1052023769,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Menuju Standar Ruas Gilingsari - Langgeng (M)",
+      "agency_id": "ag-0027",
+      "nilai": 634000000,
+      "tahun": 2023
+    }
+  ]
+}

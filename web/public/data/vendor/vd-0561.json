@@ -1,0 +1,22 @@
+{
+  "id": "vd-0561",
+  "nama": "CV. JAKASUTRA JAYA",
+  "n_kontrak": 1,
+  "total_nilai": 3568379941,
+  "rasio_rata_rata": 0.8709,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 3568379941
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Ikan PPC Tahap II Kab. Cilacap (Bankeu)",
+      "agency_id": "ag-0007",
+      "nilai": 3568379941,
+      "tahun": 2023
+    }
+  ]
+}

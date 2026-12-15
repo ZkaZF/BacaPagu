@@ -1,0 +1,51 @@
+{
+  "id": "vd-1092",
+  "nama": "CV. SHINTA",
+  "n_kontrak": 5,
+  "total_nilai": 2669083103,
+  "rasio_rata_rata": 0.8474,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 1463651103
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 1205432000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Onggorawe - Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 970000663,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Malangan",
+      "agency_id": "ag-0025",
+      "nilai": 657260000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Desa Margohayu - Desa Teluk",
+      "agency_id": "ag-0008",
+      "nilai": 493650440,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Rusak Sedang Beserta Perabotnya SMP Negeri 1 Baki (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 282220000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Laboratorium IPA Rusak Sedang Beserta Perabotnya SMP Negeri 1 Baki (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 265952000,
+      "tahun": 2023
+    }
+  ]
+}

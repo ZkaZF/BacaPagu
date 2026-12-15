@@ -1,0 +1,33 @@
+{
+  "id": "vd-0228",
+  "nama": "CV Banowati Enco",
+  "n_kontrak": 2,
+  "total_nilai": 3766338084,
+  "rasio_rata_rata": 0.9781,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1950353375
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1815984709
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Stasiun Pompa Pasirkratonkramat Sisi Barat Sungai Bremi",
+      "agency_id": "ag-0031",
+      "nilai": 1950353375,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Longsoran Anak Sungai Lusi Desa Ngampel Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1815984709,
+      "tahun": 2023
+    }
+  ]
+}

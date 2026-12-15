@@ -1,0 +1,45 @@
+{
+  "id": "vd-1376",
+  "nama": "Lumintuning Dhamar",
+  "n_kontrak": 4,
+  "total_nilai": 1639952579,
+  "rasio_rata_rata": 0.8349,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 874250150
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 765702429
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SD NEGERI 2 GONDANGWAYANG",
+      "agency_id": "ag-0027",
+      "nilai": 552065873,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Sekolah SMP N 2 Sambirejo",
+      "agency_id": "ag-0024",
+      "nilai": 438206000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Sekolah SMP N 2 Mondokan",
+      "agency_id": "ag-0024",
+      "nilai": 436044150,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN RUANG LABORATORIUM KOMPUTER SD NEGERI CARUBAN",
+      "agency_id": "ag-0027",
+      "nilai": 213636556,
+      "tahun": 2023
+    }
+  ]
+}

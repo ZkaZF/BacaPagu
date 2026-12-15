@@ -1,0 +1,28 @@
+{
+  "id": "vd-0646",
+  "nama": "CV. KREASI PRATAMA KARYA",
+  "n_kontrak": 2,
+  "total_nilai": 8185786003,
+  "rasio_rata_rata": 0.9977,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 8185786003
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gembong-Klasem-Lengsar KAB. PEKALONGAN",
+      "agency_id": "ag-0018",
+      "nilai": 7488306003,
+      "tahun": 2023
+    },
+    {
+      "nama": "JERUKSARI - MULYOREJO",
+      "agency_id": "ag-0018",
+      "nilai": 697480000,
+      "tahun": 2023
+    }
+  ]
+}

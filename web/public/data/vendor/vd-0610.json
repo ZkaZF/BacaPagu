@@ -1,0 +1,55 @@
+{
+  "id": "vd-0610",
+  "nama": "CV. KARYA NUGRAHA",
+  "n_kontrak": 4,
+  "total_nilai": 3463400965,
+  "rasio_rata_rata": 0.9277,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 2109156488
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 866666666
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 265561724
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 222016087
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Tempat Pendaratan Ikan (TPI) Perairan Darat (DAK)",
+      "agency_id": "ag-0019",
+      "nilai": 2109156488,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Kuning Jalan Keong Mas RT 04 RW 12 (Mertasinga)(Cilacap Utara), Rehabilitasi Jembatan Lebeng (Kesugihan)",
+      "agency_id": "ag-0007",
+      "nilai": 866666666,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bangunan Penampung dan Saluran Irigasi M.A.Kalisari, Desa Ngluwar Kec.Ngluwar",
+      "agency_id": "ag-0016",
+      "nilai": 265561724,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Gedung Balai KB Kecamatan Getasan",
+      "agency_id": "ag-0023",
+      "nilai": 222016087,
+      "tahun": 2023
+    }
+  ]
+}

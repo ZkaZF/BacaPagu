@@ -1,0 +1,56 @@
+{
+  "id": "vd-0068",
+  "nama": "CV. ADHI BERKAH UTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 3944049025,
+  "rasio_rata_rata": 0.8325,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2654162068
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 797393600
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 492493357
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 1554886990,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Ruang Kelas Baru (RKB) 4 Unit/Ruang SMK Negeri 1 Jati Kabupaten Blora",
+      "agency_id": "ag-0036",
+      "nilai": 799299224,
+      "tahun": 2023
+    },
+    {
+      "nama": ",Rehabilitasi Gedung LBK",
+      "agency_id": "ag-0026",
+      "nilai": 797393600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Ganesha I",
+      "agency_id": "ag-0015",
+      "nilai": 492493357,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat 3 Ruang Kelas SMAN 1 Kradenan Kabupaten Grobogan",
+      "agency_id": "ag-0036",
+      "nilai": 299975854,
+      "tahun": 2023
+    }
+  ]
+}

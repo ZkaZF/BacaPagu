@@ -1,0 +1,28 @@
+{
+  "id": "vd-0073",
+  "nama": "CV. ADHI KARYA NUGRAHA",
+  "n_kontrak": 2,
+  "total_nilai": 2913913947,
+  "rasio_rata_rata": 0.9824,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 2913913947
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Pembangunan/Pengembangan Saluran Drainase RW.14 Kampung Malanggaten",
+      "agency_id": "ag-0030",
+      "nilai": 2465539970,
+      "tahun": 2023
+    },
+    {
+      "nama": "DID Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Magersari  (3 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 448373977,
+      "tahun": 2023
+    }
+  ]
+}

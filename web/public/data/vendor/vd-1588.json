@@ -1,0 +1,22 @@
+{
+  "id": "vd-1588",
+  "nama": "PT. TOLERANSI ACEH",
+  "n_kontrak": 1,
+  "total_nilai": 11758372137,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 11758372137
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan RS IGD/PONEK",
+      "agency_id": "ag-0026",
+      "nilai": 11758372137,
+      "tahun": 2023
+    }
+  ]
+}

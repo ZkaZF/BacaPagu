@@ -1,0 +1,137 @@
+{
+  "id": "ag-0016",
+  "nama": "Pemda Kabupaten Magelang",
+  "tipe": "kabupaten",
+  "wilayah": "Jawa Tengah",
+  "n_paket": 57,
+  "total_nilai": 144871306266,
+  "skor": 0,
+  "tingkat": "rendah",
+  "indikator": {
+    "konsentrasi": {
+      "nilai": 0.2085,
+      "skor": 0.0,
+      "n": 57,
+      "status": "ok"
+    },
+    "rasio_hps": {
+      "nilai": 0.0877,
+      "skor": 0.0,
+      "n": 57,
+      "status": "ok"
+    },
+    "peserta_tunggal": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    },
+    "bawah_ambang": {
+      "nilai": null,
+      "skor": null,
+      "n": 0,
+      "status": "data_tidak_tersedia"
+    }
+  },
+  "top_vendor": [
+    {
+      "vendor_id": "vd-1450",
+      "nilai": 30202652596,
+      "porsi": 0.2085,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0040",
+      "nilai": 17246974440,
+      "porsi": 0.1191,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-1134",
+      "nilai": 16957858132,
+      "porsi": 0.1171,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-0263",
+      "nilai": 14967732567,
+      "porsi": 0.1033,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-1140",
+      "nilai": 10437968277,
+      "porsi": 0.072,
+      "n": 4
+    }
+  ],
+  "per_tahun": [
+    {
+      "tahun": 2023,
+      "n": 57,
+      "nilai": 144871306266
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Olahraga Pembangunan GOR Keg Sarana Prasarana Olahraga",
+      "vendor_id": "vd-1450",
+      "nilai": 30202652596,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Sarana Prasarana Daya Tarik Wisata Taman Wisata Air Kalibening",
+      "vendor_id": "vd-0040",
+      "nilai": 9953936336,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Sawangan",
+      "vendor_id": "vd-1134",
+      "nilai": 7617000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Tegalrejo",
+      "vendor_id": "vd-1134",
+      "nilai": 6931073507,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Srumbung",
+      "vendor_id": "vd-0263",
+      "nilai": 6681780827,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Daleman - Sumurarum",
+      "vendor_id": "vd-0410",
+      "nilai": 6674873603,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Secang",
+      "vendor_id": "vd-0040",
+      "nilai": 6419538104,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Desa Paten, Kec. Dukun",
+      "vendor_id": "vd-0735",
+      "nilai": 5714438000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jambu - Krambetan, Dsn Demesan, Girirejo, Tempuran",
+      "vendor_id": "vd-0263",
+      "nilai": 5460675800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Bandongan",
+      "vendor_id": "vd-1102",
+      "nilai": 5441587880,
+      "tahun": 2023
+    }
+  ]
+}

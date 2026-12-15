@@ -1,0 +1,61 @@
+{
+  "id": "vd-0176",
+  "nama": "CV ARTHA SAMUDERA PRATAMA",
+  "n_kontrak": 5,
+  "total_nilai": 16730191254,
+  "rasio_rata_rata": 0.9296,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 8194588839
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 7095855000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 1015363832
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 424383583
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Regional Petanglong Paket 1",
+      "agency_id": "ag-0036",
+      "nilai": 8194588839,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Jaringan SPAM Kaligojek Jaringan Kel. Kumpulrejo",
+      "agency_id": "ag-0032",
+      "nilai": 7095855000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kedungdowo Kecamatan Kaliwungu",
+      "agency_id": "ag-0015",
+      "nilai": 519292090,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jepang Pakis Kecamatan Jati",
+      "agency_id": "ag-0015",
+      "nilai": 496071742,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Semowo Kec. Pabelan",
+      "agency_id": "ag-0023",
+      "nilai": 424383583,
+      "tahun": 2023
+    }
+  ]
+}

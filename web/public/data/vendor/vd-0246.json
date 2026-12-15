@@ -1,0 +1,22 @@
+{
+  "id": "vd-0246",
+  "nama": "BEJO LUMINTU, CV",
+  "n_kontrak": 1,
+  "total_nilai": 6688097000,
+  "rasio_rata_rata": 0.9639,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 6688097000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Ngemplakseneng - Panggang",
+      "agency_id": "ag-0014",
+      "nilai": 6688097000,
+      "tahun": 2023
+    }
+  ]
+}

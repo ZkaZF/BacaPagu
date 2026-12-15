@@ -1,0 +1,28 @@
+{
+  "id": "vd-0652",
+  "nama": "CV. KURNIA JAYA",
+  "n_kontrak": 2,
+  "total_nilai": 9771001000,
+  "rasio_rata_rata": 0.984,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 9771001000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Majenang - Gani - Belukan KAB. SRAGEN",
+      "agency_id": "ag-0024",
+      "nilai": 7326001000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Towo - Pule KAB. SRAGEN",
+      "agency_id": "ag-0024",
+      "nilai": 2445000000,
+      "tahun": 2023
+    }
+  ]
+}

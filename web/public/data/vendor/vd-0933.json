@@ -1,0 +1,34 @@
+{
+  "id": "vd-0933",
+  "nama": "CV. PUTRA BEJAGAN",
+  "n_kontrak": 3,
+  "total_nilai": 1284302726,
+  "rasio_rata_rata": 0.877,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1284302726
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMPN 1 Satu Atap Kampunglaut (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 541151935,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Panikel - Ujunggagak (Kampung Laut)",
+      "agency_id": "ag-0007",
+      "nilai": 419358000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 2 Kampunglaut (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 323792791,
+      "tahun": 2023
+    }
+  ]
+}

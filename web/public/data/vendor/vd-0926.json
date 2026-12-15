@@ -1,0 +1,46 @@
+{
+  "id": "vd-0926",
+  "nama": "CV. PUSPITA DHARMA PERTIWI",
+  "n_kontrak": 5,
+  "total_nilai": 2352802371,
+  "rasio_rata_rata": 0.8635,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 5,
+      "nilai": 2352802371
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Halaman Parkir dan Saluran Drainase",
+      "agency_id": "ag-0003",
+      "nilai": 903884542,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Sigelap, Klatak dan Bibit Kec. Limpung",
+      "agency_id": "ag-0003",
+      "nilai": 519635006,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud dan Drainase Jalan DPU Tanjungsari - Kranggan Kecamatan Tersono",
+      "agency_id": "ag-0003",
+      "nilai": 384978635,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan jalan penghubung Desa Timbang ke Desa Ketanggan Kecamatan Banyuputih",
+      "agency_id": "ag-0003",
+      "nilai": 346303441,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Kijing Desa Kalangsono Kec. Banyuputih",
+      "agency_id": "ag-0003",
+      "nilai": 198000747,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "vd-0509",
+  "nama": "cv.gunung muria asri",
+  "n_kontrak": 2,
+  "total_nilai": 2383139920,
+  "rasio_rata_rata": 0.9561,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 1492860035
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 890279885
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Lanjutan Pembangunan Minigor Disdikpora",
+      "agency_id": "ag-0010",
+      "nilai": 1492860035,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE PPP TASIKAGUNG (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 890279885,
+      "tahun": 2023
+    }
+  ]
+}

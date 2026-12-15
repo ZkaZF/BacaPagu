@@ -1,0 +1,39 @@
+{
+  "id": "vd-0728",
+  "nama": "CV. MARGO ASRI",
+  "n_kontrak": 3,
+  "total_nilai": 953990886,
+  "rasio_rata_rata": 0.9388,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 550438000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 403552886
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN SALURAN INSTALASI PENGELOLAAN AIR LIMBAH (IPAL) PPP TASIKAGUNG (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 403552886,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Celep, Kecamatan Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 304035000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Kliwonan, Kecamatan Masaran",
+      "agency_id": "ag-0024",
+      "nilai": 246403000,
+      "tahun": 2023
+    }
+  ]
+}

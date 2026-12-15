@@ -1,0 +1,22 @@
+{
+  "id": "vd-0837",
+  "nama": "CV. PAKU ALAM",
+  "n_kontrak": 1,
+  "total_nilai": 5927569282,
+  "rasio_rata_rata": 0.8468,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 5927569282
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Asrama Atlet",
+      "agency_id": "ag-0036",
+      "nilai": 5927569282,
+      "tahun": 2023
+    }
+  ]
+}

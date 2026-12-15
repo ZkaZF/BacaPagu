@@ -1,0 +1,39 @@
+{
+  "id": "vd-1364",
+  "nama": "KELAPA GADING",
+  "n_kontrak": 3,
+  "total_nilai": 2534449460,
+  "rasio_rata_rata": 0.944,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1789716460
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 744733000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar Darurat Pasar Jongke",
+      "agency_id": "ag-0034",
+      "nilai": 1789716460,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Kantor Kecamatan Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 485000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kemujan",
+      "agency_id": "ag-0014",
+      "nilai": 259733000,
+      "tahun": 2023
+    }
+  ]
+}

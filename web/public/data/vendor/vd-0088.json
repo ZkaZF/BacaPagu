@@ -1,0 +1,28 @@
+{
+  "id": "vd-0088",
+  "nama": "CV. ADI WIRASTAMA",
+  "n_kontrak": 2,
+  "total_nilai": 10909343439,
+  "rasio_rata_rata": 0.9823,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 10909343439
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bulungcangkring - Batas Pati KAB. KUDUS",
+      "agency_id": "ag-0015",
+      "nilai": 7817008459,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Puskesmas Rendeng",
+      "agency_id": "ag-0015",
+      "nilai": 3092334980,
+      "tahun": 2023
+    }
+  ]
+}
