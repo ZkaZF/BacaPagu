@@ -3,10 +3,15 @@
 import cytoscape, {
   type Core,
   type Css,
+  type EdgeCollection,
   type ElementDefinition,
   type EventObject,
 } from "cytoscape";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  buildAgencyNodeLogoUri,
+  buildVendorNodeLogoUri,
+} from "@/lib/entityEmblems";
 import { formatRupiahRingkas } from "@/lib/format";
 import type {
   AgencySummary,
@@ -25,8 +30,11 @@ type ExtendedEdgeStyle = Omit<Css.Edge, "curve-style" | "taxi-direction"> & {
 export interface NetworkGraphCanvasProps {
   graph: GraphData;
   agencies: AgencySummary[];
-  filterTingkat: "semua" | TingkatPerhatian;
+  visibleNodeIds: Set<string>;
+  visibleEdgeKeys: Set<string>;
   selectedNodeId: string | null;
+  focusNonce: number;
+  isSample: boolean;
   onSelectNode: (nodeId: string) => void;
   onResetFilter?: () => void;
 }
@@ -39,16 +47,6 @@ interface TooltipState {
   subtitle: string;
   meta: string;
   badge?: string;
-}
-
-interface NodeMotionState {
-  anchorX: number;
-  anchorY: number;
-  phase: number;
-  radiusX: number;
-  radiusY: number;
-  speedX: number;
-  speedY: number;
 }
 
 function scaleValue(
@@ -89,7 +87,6 @@ function resolveTaxiDirection(
   if (!source || !target) return "auto";
   const dx = target.x - source.x;
   const dy = target.y - source.y;
-  // Force a clear elbow bend even when nodes sit nearly on the same axis
   if (Math.abs(dy) < 42) {
     return index % 2 === 0 ? "upward" : "downward";
   }
@@ -99,26 +96,32 @@ function resolveTaxiDirection(
   return "auto";
 }
 
+export function buildEdgeKey(edge: GraphEdge, idx: number): string {
+  return `edge-${idx}-${edge.source}-${edge.target}`;
+}
+
 export default function NetworkGraphCanvas({
   graph,
   agencies,
-  filterTingkat,
+  visibleNodeIds,
+  visibleEdgeKeys,
   selectedNodeId,
+  focusNonce,
+  isSample,
   onSelectNode,
   onResetFilter,
 }: NetworkGraphCanvasProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const cyRef = useRef<Core | null>(null);
   const onSelectNodeRef = useRef(onSelectNode);
-  const motionMapRef = useRef<Map<string, NodeMotionState>>(new Map());
-  const hoveredNodeIdRef = useRef<string | null>(null);
-  const grabbedNodeIdRef = useRef<string | null>(null);
-  const isAnimatedRef = useRef<boolean>(true);
+  const isAnimatedRef = useRef<boolean>(false);
+  const normalEdgesRef = useRef<EdgeCollection | null>(null);
+  const dominantEdgesRef = useRef<EdgeCollection | null>(null);
 
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
-  const [zoomPercent, setZoomPercent] = useState<number>(100);
   const [isAnimated, setIsAnimated] = useState<boolean>(() => {
-    if (typeof window === "undefined") return true;
+    if (typeof window === "undefined") return false;
+    if (graph.edges.length > 400) return false;
     return !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   });
 
@@ -129,7 +132,7 @@ export default function NetworkGraphCanvas({
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
     const handleChange = (event: MediaQueryListEvent) => {
-      setIsAnimated(!event.matches);
+      if (event.matches) setIsAnimated(false);
     };
     media.addEventListener("change", handleChange);
     return () => media.removeEventListener("change", handleChange);
@@ -148,40 +151,6 @@ export default function NetworkGraphCanvas({
     () => new Map(graph.nodes.map((node) => [node.id, node])),
     [graph.nodes]
   );
-
-  const visibleCounts = useMemo(() => {
-    if (filterTingkat === "semua") {
-      return {
-        nodes: graph.nodes.length,
-        edges: graph.edges.length,
-      };
-    }
-
-    const visibleAgencyIds = new Set(
-      graph.nodes
-        .filter(
-          (node): node is Extract<GraphNode, { type: "agency" }> =>
-            node.type === "agency" && node.tingkat === filterTingkat
-        )
-        .map((node) => node.id)
-    );
-
-    const visibleEdges = graph.edges.filter(
-      (edge) =>
-        visibleAgencyIds.has(edge.source) || visibleAgencyIds.has(edge.target)
-    );
-
-    const visibleVendorIds = new Set<string>();
-    for (const edge of visibleEdges) {
-      if (!visibleAgencyIds.has(edge.source)) visibleVendorIds.add(edge.source);
-      if (!visibleAgencyIds.has(edge.target)) visibleVendorIds.add(edge.target);
-    }
-
-    return {
-      nodes: visibleAgencyIds.size + visibleVendorIds.size,
-      edges: visibleEdges.length,
-    };
-  }, [filterTingkat, graph.edges, graph.nodes]);
 
   const elements = useMemo<ElementDefinition[]>(() => {
     const agencyValues = graph.nodes
@@ -202,8 +171,13 @@ export default function NetworkGraphCanvas({
     const nodeElements: ElementDefinition[] = graph.nodes.map((node) => {
       const size =
         node.type === "agency"
-          ? scaleValue(node.value, minAgency, maxAgency, 38, 60)
-          : scaleValue(node.value, minVendor, maxVendor, 24, 38);
+          ? scaleValue(node.value, minAgency, maxAgency, 56, 72)
+          : scaleValue(node.value, minVendor, maxVendor, 44, 56);
+
+      const logoUri =
+        node.type === "agency"
+          ? buildAgencyNodeLogoUri(node.label, node.tingkat)
+          : buildVendorNodeLogoUri(node.id, node.label);
 
       return {
         group: "nodes",
@@ -216,6 +190,7 @@ export default function NetworkGraphCanvas({
           tingkat:
             node.type === "agency" ? (node.tingkat ?? "unknown") : "vendor",
           size,
+          logoUri,
         },
         position: { x: node.x, y: node.y },
       };
@@ -228,14 +203,14 @@ export default function NetworkGraphCanvas({
       return {
         group: "edges",
         data: {
-          id: `edge-${idx}-${edge.source}-${edge.target}`,
+          id: buildEdgeKey(edge, idx),
           source: edge.source,
           target: edge.target,
           value: edge.value,
           count: edge.count,
           dominan: edge.dominan ? "true" : "false",
           tahun: edge.tahun,
-          width: scaleValue(edge.value, minEdge, maxEdge, 2.2, 5.0),
+          width: scaleValue(edge.value, minEdge, maxEdge, 2.4, 5.2),
           taxiDir: resolveTaxiDirection(sourceNode, targetNode, idx),
         },
       };
@@ -250,45 +225,24 @@ export default function NetworkGraphCanvas({
       if (!container) return { x: rawX, y: rawY };
       const width = container.clientWidth;
       const height = container.clientHeight;
-      const padX = 132;
-      const padY = 16;
+      const padX = Math.min(136, Math.floor(width / 2) - 12);
+      const padY = 92;
       const clampedX = Math.min(
         Math.max(rawX, padX),
         Math.max(padX, width - padX)
       );
       const clampedY = Math.min(
-        Math.max(rawY - 14, padY),
-        Math.max(padY, height - 110)
+        Math.max(rawY - 18, padY),
+        Math.max(padY, height - 24)
       );
       return { x: clampedX, y: clampedY };
     },
     []
   );
 
-  // Initialize deterministic node motion anchors from preset (x, y)
-  const resetMotionAnchors = useCallback(() => {
-    const map = new Map<string, NodeMotionState>();
-    graph.nodes.forEach((node, index) => {
-      const isAgency = node.type === "agency";
-      map.set(node.id, {
-        anchorX: node.x,
-        anchorY: node.y,
-        phase: index * 1.37,
-        radiusX: isAgency ? 7.5 : 10,
-        radiusY: isAgency ? 6 : 8.5,
-        speedX: 0.72 + (index % 4) * 0.14,
-        speedY: 0.56 + (index % 3) * 0.15,
-      });
-    });
-    motionMapRef.current = map;
-  }, [graph.nodes]);
-
-  // Initialize Cytoscape instance with preset layout, rounded elbow edges & live flow
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
-
-    resetMotionAnchors();
 
     const baseEdgeStyle: ExtendedEdgeStyle = {
       width: "data(width)",
@@ -304,7 +258,7 @@ export default function NetworkGraphCanvas({
       "target-arrow-shape": "triangle",
       "target-arrow-color": "#828786",
       "arrow-scale": 0.9,
-      opacity: 0.82,
+      opacity: 0.84,
       "overlay-opacity": 0,
     };
 
@@ -314,11 +268,9 @@ export default function NetworkGraphCanvas({
       layout: {
         name: "preset",
         fit: true,
-        padding: 54,
+        padding: 52,
       },
-      minZoom: 0.35,
-      maxZoom: 2.6,
-      wheelSensitivity: 0.2,
+      userZoomingEnabled: false,
       boxSelectionEnabled: false,
       selectionType: "single",
       style: [
@@ -327,19 +279,22 @@ export default function NetworkGraphCanvas({
           style: {
             label: "data(label)",
             color: "#ffffff",
-            "font-size": 11,
-            "font-weight": 500,
+            "font-size": 12,
+            "font-weight": 700,
             "text-valign": "bottom",
             "text-halign": "center",
-            "text-margin-y": 8,
+            "text-margin-y": 10,
             "text-background-color": "#070f0f",
-            "text-background-opacity": 0.88,
-            "text-background-padding": "3px",
+            "text-background-opacity": 0.92,
+            "text-background-padding": "4px",
             "text-background-shape": "roundrectangle",
-            "text-max-width": "136px",
+            "text-max-width": "148px",
             "text-wrap": "ellipsis",
             width: "data(size)",
             height: "data(size)",
+            "background-image": "data(logoUri)",
+            "background-fit": "contain",
+            "background-clip": "node",
             "overlay-opacity": 0,
             "transition-property": "border-color, border-width, opacity",
             "transition-duration": 140,
@@ -350,6 +305,8 @@ export default function NetworkGraphCanvas({
           style: {
             shape: "round-rectangle",
             "background-color": "#424f4f",
+            "background-width": "84%",
+            "background-height": "84%",
             "border-color": "#b2b6b4",
             "border-width": 2,
           },
@@ -368,6 +325,9 @@ export default function NetworkGraphCanvas({
             "background-color": "#ffcd48",
             "border-color": "#ffcd48",
             "border-width": 2,
+            "underlay-color": "#ffcd48",
+            "underlay-opacity": 0.16,
+            "underlay-padding": 9,
           },
         },
         {
@@ -375,6 +335,8 @@ export default function NetworkGraphCanvas({
           style: {
             shape: "ellipse",
             "background-color": "#ffffff",
+            "background-width": "94%",
+            "background-height": "94%",
             "border-color": "#d0d3d3",
             "border-width": 2,
           },
@@ -427,36 +389,21 @@ export default function NetworkGraphCanvas({
     });
 
     cyRef.current = cy;
-    setZoomPercent(Math.round(cy.zoom() * 100));
+    normalEdgesRef.current = cy.edges('[dominan = "false"]');
+    dominantEdgesRef.current = cy.edges('[dominan = "true"]');
 
     cy.on("tap", "node", (evt: EventObject) => {
       const targetId = evt.target.id();
       onSelectNodeRef.current(targetId);
     });
 
-    cy.on("grab", "node", (evt: EventObject) => {
-      grabbedNodeIdRef.current = evt.target.id();
+    cy.on("grab", "node", () => {
       setTooltip(null);
-    });
-
-    cy.on("free", "node", (evt: EventObject) => {
-      const target = evt.target;
-      const id = target.id();
-      const pos = target.position();
-      const motion = motionMapRef.current.get(id);
-      if (motion) {
-        motion.anchorX = pos.x;
-        motion.anchorY = pos.y;
-      }
-      if (grabbedNodeIdRef.current === id) {
-        grabbedNodeIdRef.current = null;
-      }
     });
 
     cy.on("mouseover", "node", (evt: EventObject) => {
       const target = evt.target;
       const id = target.id();
-      hoveredNodeIdRef.current = id;
       const node = nodeMap.get(id);
       if (!node) return;
 
@@ -518,25 +465,17 @@ export default function NetworkGraphCanvas({
     });
 
     const hideTooltip = () => {
-      hoveredNodeIdRef.current = null;
       container.style.cursor = "grab";
       setTooltip(null);
     };
 
     cy.on("mouseout", "node, edge", hideTooltip);
     cy.on("pan drag", hideTooltip);
-    cy.on("zoom", () => {
-      setTooltip(null);
-      setZoomPercent(Math.round(cy.zoom() * 100));
-    });
 
-    // Smooth ~30fps animation loop: flowing elbow dashes + gentle ambient node drift
     let rafId = 0;
     let lastTick = 0;
-    let elapsedSec = 0;
     let dashOffsetNormal = 0;
     let dashOffsetDominant = 0;
-    const allowNodeDrift = graph.nodes.length <= 160;
 
     const animateFrame = (now: number) => {
       rafId = window.requestAnimationFrame(animateFrame);
@@ -549,108 +488,78 @@ export default function NetworkGraphCanvas({
         return;
       }
       const deltaMs = now - lastTick;
-      if (deltaMs < 32) return; // cap at ~30fps for low CPU even on large graphs
+      if (deltaMs < 32) return;
       lastTick = now;
 
       const dt = Math.min(deltaMs, 100) / 1000;
-      elapsedSec += dt;
       dashOffsetNormal = (dashOffsetNormal - dt * 16 + 1500) % 15;
       dashOffsetDominant = (dashOffsetDominant - dt * 24 + 1800) % 18;
 
       cy.batch(() => {
-        const visibleNormalEdges = cy.edges(
-          '[dominan = "false"]:not(.is-hidden)'
-        );
-        const visibleDominantEdges = cy.edges(
-          '[dominan = "true"]:not(.is-hidden)'
-        );
-        visibleNormalEdges.style("line-dash-offset", dashOffsetNormal);
-        visibleDominantEdges.style("line-dash-offset", dashOffsetDominant);
-
-        if (allowNodeDrift) {
-          cy.nodes(":not(.is-hidden)").forEach((ele) => {
-            const id = ele.id();
-            if (
-              id === grabbedNodeIdRef.current ||
-              id === hoveredNodeIdRef.current
-            ) {
-              return;
-            }
-            const motion = motionMapRef.current.get(id);
-            if (!motion) return;
-
-            const nextX =
-              motion.anchorX +
-              Math.sin(elapsedSec * motion.speedX + motion.phase) *
-                motion.radiusX;
-            const nextY =
-              motion.anchorY +
-              Math.cos(elapsedSec * motion.speedY + motion.phase * 1.25) *
-                motion.radiusY;
-            ele.position({ x: nextX, y: nextY });
-          });
-        }
+        normalEdgesRef.current
+          ?.not(".is-hidden")
+          .style("line-dash-offset", dashOffsetNormal);
+        dominantEdgesRef.current
+          ?.not(".is-hidden")
+          .style("line-dash-offset", dashOffsetDominant);
       });
     };
 
     rafId = window.requestAnimationFrame(animateFrame);
 
     let lastWidth = container.clientWidth;
+    let lastHeight = container.clientHeight;
     const resizeObserver = new ResizeObserver(() => {
       const nextWidth = container.clientWidth;
-      if (nextWidth <= 0) return;
-      cy.resize();
-      if (lastWidth === 0 && nextWidth > 0) {
-        const visible = cy.elements(":not(.is-hidden)");
-        cy.fit(visible.nonempty() ? visible : cy.elements(), 54);
-        setZoomPercent(Math.round(cy.zoom() * 100));
+      const nextHeight = container.clientHeight;
+      if (nextWidth <= 0 || nextHeight <= 0) return;
+      if (nextWidth !== lastWidth || nextHeight !== lastHeight) {
+        cy.resize();
+        const visible = cy.elements().not(".is-hidden");
+        cy.fit(visible.nonempty() ? visible : cy.elements(), 52);
+        lastWidth = nextWidth;
+        lastHeight = nextHeight;
       }
-      lastWidth = nextWidth;
     });
     resizeObserver.observe(container);
 
     return () => {
       window.cancelAnimationFrame(rafId);
       resizeObserver.disconnect();
+      normalEdgesRef.current = null;
+      dominantEdgesRef.current = null;
       cy.destroy();
       cyRef.current = null;
     };
-  }, [
-    agencyMap,
-    computeClampedPosition,
-    elements,
-    graph.nodes.length,
-    nodeMap,
-    resetMotionAnchors,
-  ]);
+  }, [agencyMap, computeClampedPosition, elements, nodeMap]);
 
-  // Show/hide elements based on filterTingkat WITHOUT recalculating layout
   useEffect(() => {
     const cy = cyRef.current;
     if (!cy) return;
 
     cy.batch(() => {
-      if (filterTingkat === "semua") {
-        cy.elements().removeClass("is-hidden");
-        return;
-      }
-
-      const matchingAgencies = cy
-        .nodes('[nodeType = "agency"]')
-        .filter((node) => node.data("tingkat") === filterTingkat);
-      const connectedEdges = matchingAgencies.connectedEdges();
-      const connectedVendors = connectedEdges.connectedNodes(
-        '[nodeType = "vendor"]'
-      );
-
-      cy.elements().addClass("is-hidden");
-      matchingAgencies.removeClass("is-hidden");
-      connectedEdges.removeClass("is-hidden");
-      connectedVendors.removeClass("is-hidden");
+      cy.nodes().forEach((node) => {
+        if (visibleNodeIds.has(node.id())) {
+          node.removeClass("is-hidden");
+        } else {
+          node.addClass("is-hidden");
+        }
+      });
+      cy.edges().forEach((edge) => {
+        if (visibleEdgeKeys.has(edge.id())) {
+          edge.removeClass("is-hidden");
+        } else {
+          edge.addClass("is-hidden");
+        }
+      });
     });
-  }, [filterTingkat]);
 
-  // Highlight selected node & connected edges
+    const visible = cy.elements().not(".is-hidden");
+    if (visible.nonempty()) {
+      cy.fit(visible, 52);
+    }
+  }, [visibleEdgeKeys, visibleNodeIds]);
+
   useEffect(() => {
     const cy = cyRef.current;
     if (!cy) return;
@@ -668,39 +577,19 @@ export default function NetworkGraphCanvas({
     });
   }, [selectedNodeId]);
 
-  const handleZoomIn = () => {
+  useEffect(() => {
     const cy = cyRef.current;
-    if (!cy) return;
-    const nextZoom = Math.min(cy.zoom() * 1.25, cy.maxZoom());
-    cy.zoom({
-      level: nextZoom,
-      renderedPosition: {
-        x: cy.width() / 2,
-        y: cy.height() / 2,
-      },
-    });
-  };
-
-  const handleZoomOut = () => {
-    const cy = cyRef.current;
-    if (!cy) return;
-    const nextZoom = Math.max(cy.zoom() / 1.25, cy.minZoom());
-    cy.zoom({
-      level: nextZoom,
-      renderedPosition: {
-        x: cy.width() / 2,
-        y: cy.height() / 2,
-      },
-    });
-  };
+    if (!cy || !selectedNodeId || focusNonce === 0) return;
+    const el = cy.getElementById(selectedNodeId);
+    if (el.nonempty() && !el.hasClass("is-hidden")) {
+      cy.center(el);
+    }
+  }, [focusNonce, selectedNodeId]);
 
   const handleResetView = () => {
     const cy = cyRef.current;
     if (!cy) return;
 
-    resetMotionAnchors();
-
-    // Restore preset coordinates in case user dragged nodes, then fit visible graph
     cy.batch(() => {
       for (const node of graph.nodes) {
         const el = cy.getElementById(node.id);
@@ -710,29 +599,28 @@ export default function NetworkGraphCanvas({
       }
     });
 
-    const visible = cy.elements(":not(.is-hidden)");
-    cy.fit(visible.nonempty() ? visible : cy.elements(), 54);
-    setZoomPercent(Math.round(cy.zoom() * 100));
+    const visible = cy.elements().not(".is-hidden");
+    cy.fit(visible.nonempty() ? visible : cy.elements(), 52);
   };
 
   return (
-    <div className="relative flex flex-col overflow-hidden rounded-[20px] border border-graphite-fill bg-charcoal">
-      {/* Top Meta & Controls Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-graphite-fill bg-deep-abyss px-4 py-3 text-[12px] text-fog-border">
+    <div className="relative flex h-full flex-col justify-between overflow-hidden rounded-[20px] bg-charcoal">
+      {/* Borderless dark canvas toolbar */}
+      <div className="flex flex-wrap items-center justify-between gap-2 bg-deep-abyss px-4 py-2 text-[12px] text-fog-border">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="font-medium uppercase tracking-[0.06em] text-mint-whisper">
+          <span className="font-display text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
             Kanvas Graf Preset
           </span>
           <span aria-hidden="true" className="text-graphite-fill">
             ·
           </span>
-          <span>
-            {visibleCounts.nodes} node · {visibleCounts.edges} relasi
+          <span className="font-semibold tabular-nums text-fog-border">
+            {visibleNodeIds.size} node · {visibleEdgeKeys.size} relasi
           </span>
         </div>
 
         <div
-          className="flex flex-wrap items-center gap-1.5"
+          className="flex flex-wrap items-center gap-1.5 rounded-[56px] bg-charcoal p-1"
           role="group"
           aria-label="Kontrol kanvas graf"
         >
@@ -740,11 +628,11 @@ export default function NetworkGraphCanvas({
             type="button"
             onClick={() => setIsAnimated((prev) => !prev)}
             aria-pressed={isAnimated}
-            title={isAnimated ? "Jeda animasi graf" : "Putar animasi graf"}
-            className={`inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-[56px] border px-3 text-[12px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse ${
+            title={isAnimated ? "Jeda animasi garis" : "Putar animasi garis"}
+            className={`inline-flex min-h-[38px] items-center gap-1.5 rounded-[56px] px-3.5 text-[12px] font-bold transition-colors ${
               isAnimated
-                ? "border-mint-whisper bg-charcoal text-mint-whisper hover:border-neon-pulse"
-                : "border-graphite-fill bg-charcoal text-fog-border hover:border-stone-border hover:text-pure-white"
+                ? "bg-neon-pulse text-obsidian-shell hover:opacity-90"
+                : "bg-obsidian-shell text-fog-border hover:bg-graphite-fill hover:text-pure-white"
             }`}
           >
             {isAnimated ? (
@@ -753,7 +641,7 @@ export default function NetworkGraphCanvas({
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2"
+                strokeWidth="2.4"
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 className="h-3.5 w-3.5"
@@ -767,7 +655,7 @@ export default function NetworkGraphCanvas({
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2"
+                strokeWidth="2.4"
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 className="h-3.5 w-3.5"
@@ -775,66 +663,20 @@ export default function NetworkGraphCanvas({
                 <polygon points="6 3 20 12 6 21 6 3" />
               </svg>
             )}
-            <span>{isAnimated ? "Jeda" : "Putar"}</span>
+            <span>{isAnimated ? "Jeda" : "Aliran"}</span>
           </button>
-          <button
-            type="button"
-            onClick={handleZoomOut}
-            aria-label="Perkecil graf"
-            title="Perkecil"
-            className="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-[56px] border border-graphite-fill bg-charcoal text-pure-white transition-colors hover:border-stone-border focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse"
-          >
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="h-3.5 w-3.5"
-            >
-              <line x1="5" x2="19" y1="12" y2="12" />
-            </svg>
-          </button>
-          <span
-            aria-live="polite"
-            className="min-w-[44px] text-center text-[12px] tabular-nums text-fog-border"
-          >
-            {zoomPercent}%
-          </span>
-          <button
-            type="button"
-            onClick={handleZoomIn}
-            aria-label="Perbesar graf"
-            title="Perbesar"
-            className="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-[56px] border border-graphite-fill bg-charcoal text-pure-white transition-colors hover:border-stone-border focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse"
-          >
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="h-3.5 w-3.5"
-            >
-              <line x1="12" x2="12" y1="5" y2="19" />
-              <line x1="5" x2="19" y1="12" y2="12" />
-            </svg>
-          </button>
+
           <button
             type="button"
             onClick={handleResetView}
-            className="ml-0.5 inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-[56px] border border-stone-border bg-charcoal px-3 text-[12px] font-medium text-pure-white transition-colors hover:border-neon-pulse hover:text-neon-pulse focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse"
+            className="inline-flex min-h-[38px] items-center gap-1.5 rounded-[56px] bg-obsidian-shell px-3.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
           >
             <svg
               aria-hidden="true"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              strokeWidth="2"
+              strokeWidth="2.2"
               strokeLinecap="round"
               strokeLinejoin="round"
               className="h-3.5 w-3.5"
@@ -847,30 +689,36 @@ export default function NetworkGraphCanvas({
         </div>
       </div>
 
-      {/* Cytoscape Canvas Stage */}
-      <div className="relative h-[400px] w-full sm:h-[460px]">
+      {/* Explicit inline + CSS height adapts to 100% laptop viewport so entire console + Pilih Cepat fit */}
+      <div
+        className="graph-stage relative w-full"
+        style={{
+          height: "clamp(235px, calc(100dvh - 445px), 400px)",
+          minHeight: "235px",
+        }}
+      >
         <div
           ref={containerRef}
           aria-label="Peta jaringan interaktif instansi dan penyedia"
           role="img"
+          style={{ width: "100%", height: "100%", minHeight: "235px" }}
           className="h-full w-full cursor-grab active:cursor-grabbing"
         />
 
-        {/* Empty filter overlay */}
-        {visibleCounts.nodes === 0 && (
-          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-charcoal/90 p-6 text-center">
-            <p className="text-[16px] font-medium text-pure-white">
+        {visibleNodeIds.size === 0 && (
+          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-charcoal/95 p-6 text-center">
+            <p className="font-display text-[18px] font-bold text-pure-white">
               Tidak ada data untuk filter ini
             </p>
-            <p className="mt-1 max-w-sm text-[13px] text-fog-border">
-              Tidak ditemukan instansi dengan tingkat perhatian terpilih pada
-              dataset contoh ini.
+            <p className="mt-1.5 max-w-sm text-[13.5px] font-medium text-fog-border">
+              Tidak ditemukan instansi yang cocok dengan kombinasi filter
+              {isSample ? " pada dataset contoh ini" : " saat ini"}.
             </p>
             {onResetFilter && (
               <button
                 type="button"
                 onClick={onResetFilter}
-                className="mt-4 inline-flex cursor-pointer items-center justify-center rounded-[56px] bg-neon-pulse px-5 py-2.5 text-[13px] font-medium text-obsidian-shell transition-opacity hover:opacity-90"
+                className="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-[56px] bg-neon-pulse px-6 py-2.5 text-[13.5px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
               >
                 Reset filter
               </button>
@@ -878,7 +726,6 @@ export default function NetworkGraphCanvas({
           </div>
         )}
 
-        {/* Hover Tooltip */}
         {tooltip && (
           <div
             role="tooltip"
@@ -887,19 +734,19 @@ export default function NetworkGraphCanvas({
               top: `${tooltip.y}px`,
               transform: "translate(-50%, -100%)",
             }}
-            className="pointer-events-none absolute z-30 w-60 rounded-[10px] border border-stone-border bg-deep-abyss px-3.5 py-2.5 text-left shadow-[var(--shadow-md)]"
+            className="pointer-events-none absolute z-30 w-64 max-w-[calc(100%-1.5rem)] rounded-[14px] bg-deep-abyss px-4 py-3 text-left shadow-[var(--shadow-md)]"
           >
-            <div className="flex items-start justify-between gap-2">
-              <p className="text-[13px] font-medium leading-[1.35] text-pure-white">
-                {tooltip.title}
-              </p>
-            </div>
-            <p className="mt-1 text-[12px] text-mint-whisper">
+            <p className="font-display text-[13.5px] font-bold leading-[1.3] text-pure-white">
+              {tooltip.title}
+            </p>
+            <p className="mt-1 text-[12px] font-semibold text-mint-whisper">
               {tooltip.subtitle}
             </p>
-            <p className="mt-0.5 text-[11px] text-fog-border">{tooltip.meta}</p>
+            <p className="mt-0.5 text-[11.5px] font-medium text-fog-border">
+              {tooltip.meta}
+            </p>
             {tooltip.badge && (
-              <span className="mt-1.5 inline-flex rounded-[56px] bg-signal-yellow px-2.5 py-0.5 text-[11px] font-medium text-obsidian-shell">
+              <span className="mt-2 inline-flex rounded-[56px] bg-signal-yellow px-2.5 py-0.5 text-[11px] font-bold text-obsidian-shell">
                 {tooltip.badge}
               </span>
             )}
@@ -907,42 +754,42 @@ export default function NetworkGraphCanvas({
         )}
       </div>
 
-      {/* Legend Strip */}
-      <div className="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-graphite-fill bg-deep-abyss px-4 py-3 text-[12px] text-fog-border">
-        <span className="inline-flex items-center gap-2">
+      {/* Compact single-row legend explaining emblems, shapes, and dominant lines */}
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 bg-deep-abyss px-4 py-2 text-[11px] font-semibold text-fog-border">
+        <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
             className="inline-block h-3 w-3 rounded-[3px] bg-signal-yellow"
           />
-          <span>Persegi kuning: Instansi Tinggi</span>
+          <span>Instansi Tinggi</span>
         </span>
-        <span className="inline-flex items-center gap-2">
+        <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
             className="inline-block h-3 w-3 rounded-[3px] bg-mint-whisper"
           />
-          <span>Persegi mint: Instansi Sedang</span>
+          <span>Instansi Sedang</span>
         </span>
-        <span className="inline-flex items-center gap-2">
+        <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
-            className="inline-block h-3 w-3 rounded-[3px] border border-stone-border bg-graphite-fill"
+            className="inline-block h-3 w-3 rounded-[3px] bg-graphite-fill"
           />
-          <span>Persegi gelap: Instansi Rendah</span>
+          <span>Instansi Rendah</span>
         </span>
-        <span className="inline-flex items-center gap-2">
+        <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
-            className="inline-block h-3 w-3 rounded-full border border-fog-border bg-pure-white"
+            className="inline-block h-3 w-3 rounded-full bg-pure-white"
           />
-          <span>Lingkaran: Penyedia (tanpa skor)</span>
+          <span>Penyedia (tanpa skor)</span>
         </span>
-        <span className="inline-flex items-center gap-2">
+        <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
-            className="inline-block h-0.5 w-5 border-t-2 border-dashed border-signal-yellow"
+            className="inline-block h-0.5 w-4 border-t-2 border-dashed border-signal-yellow"
           />
-          <span>Garis siku kuning: Hubungan dominan</span>
+          <span>Relasi dominan</span>
         </span>
       </div>
     </div>
