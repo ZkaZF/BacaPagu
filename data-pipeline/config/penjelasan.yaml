@@ -1,0 +1,103 @@
+# Sumber kebenaran teks kartu temuan (FR-07, docs/PRD.md §8 & §13.4).
+# Seluruh teks bersifat netral: menampilkan pola yang perlu dicek, bukan tuduhan.
+# Wajib lolos `python .github/scripts/hygiene.py` (copy-lint).
+
+umum:
+  label_temuan: "Pola yang perlu dicek"
+  disclaimer: >-
+    Temuan hanya menunjukkan pola statistik yang layak ditanyakan; kemungkinan
+    penjelasan lain yang wajar selalu ada. Indikator ini bukan kesimpulan
+    pelanggaran maupun tuduhan terhadap instansi atau penyedia mana pun.
+  tautan_metodologi: "/metodologi"
+  status_pesan:
+    sampel_kurang: >-
+      Data belum cukup untuk menilai indikator ini karena jumlah paket yang
+      memenuhi syarat masih di bawah batas minimum sampel. Indikator ini tidak
+      dimasukkan ke perhitungan skor instansi.
+    data_tidak_tersedia: >-
+      Data belum cukup untuk menilai indikator ini karena kolom sumber yang
+      dibutuhkan tidak tersedia pada arsip data terbuka. Nilai tidak diperkirakan
+      dan indikator tidak dimasukkan ke perhitungan skor instansi.
+    nonaktif: >-
+      Indikator ini belum diaktifkan pada rilis saat ini karena parameter ambang
+      regulasi atau data paket non-tender terkait belum tersedia.
+
+indikator:
+  konsentrasi:
+    kode: "I1"
+    judul: "Konsentrasi Pemenang"
+    apa_polanya: >-
+      Mengukur seberapa besar porsi total nilai kontrak di instansi ini yang
+      terpusat pada satu penyedia (vendor) terbesar dibandingkan total seluruh
+      kontrak tercatat.
+    mengapa_dilihat: >-
+      Pola konsentrasi tinggi perlu dicek untuk memahami apakah pasar penyedia di
+      sektor atau wilayah tersebut memang terbatas, atau perlu ditanyakan
+      bagaimana keterbukaan akses persaingan antarpenyedia.
+    kemungkinan_penjelasan_lain:
+      - "Hanya segelintir penyedia lokal atau regional yang memiliki kualifikasi teknis, peralatan, atau izin khusus untuk pekerjaan berskala besar."
+      - "Terdapat paket pekerjaan berkesinambungan atau proyek utama pada tahun anggaran yang sama yang nilainya jauh lebih besar dibanding paket lainnya."
+      - "Penyedia tersebut mengajukan penawaran paling kompetitif secara harga dan teknis pada beberapa tender berbeda."
+    hal_yang_bisa_ditanyakan:
+      - "Berapa banyak penyedia yang mendaftar dan memasukkan penawaran pada paket-paket bernilai besar di instansi ini?"
+      - "Apakah persyaratan kualifikasi atau spesifikasi teknis pada dokumen pemilihan masih memberi ruang persaingan yang wajar?"
+      - "Bagaimana riwayat evaluasi pemenang pada paket-paket dengan nilai kontrak terbesar tersebut?"
+
+  rasio_hps:
+    kode: "I2"
+    judul: "Kontrak Mendekati HPS"
+    apa_polanya: >-
+      Mengukur porsi paket tender yang nilai kontrak menurut arsip tahap Pemenang
+      Opentender sangat dekat dengan Harga Perkiraan Sendiri (nilai kontrak
+      dibagi HPS >= 0,99). Nilai tersebut dapat sedikit berbeda dari Harga
+      Negosiasi pada tahap Pemenang Berkontrak LPSE.
+    mengapa_dilihat: >-
+      Ketika banyak kontrak berakhir sangat dekat dengan Harga Perkiraan Sendiri,
+      pola ini layak ditanyakan untuk memahami dinamika penawaran dan cara
+      penyusunan perkiraan harga acuan.
+    kemungkinan_penjelasan_lain:
+      - "Penyusunan HPS sudah mengacu pada harga pasar aktual, e-katalog, atau standar harga satuan daerah yang akurat sehingga ruang penurunan harga memang tipis."
+      - "Kenaikan harga material atau ongkos logistik mendekati waktu pelaksanaan membuat penawaran wajar peserta berada dekat dengan batas HPS."
+      - "Persaingan terjadi pada komponen teknis atau layanan purnajual sementara komponen utama mengikuti standar biaya baku."
+    hal_yang_bisa_ditanyakan:
+      - "Bagaimana metode survei harga pasar yang digunakan instansi saat menyusun HPS pada paket-paket terkait?"
+      - "Berapa selisih harga penawaran antarpeserta pada tender yang nilai kontraknya >= 99% dari HPS?"
+      - "Apakah terdapat penyesuaian spesifikasi atau volume selama tahap klarifikasi dan evaluasi?"
+
+  peserta_tunggal:
+    kode: "I3"
+    judul: "Peserta Tunggal"
+    apa_polanya: >-
+      Mengukur porsi paket tender terbuka yang hanya diikuti oleh satu penyedia
+      yang memasukkan penawaran hingga tahap evaluasi.
+    mengapa_dilihat: >-
+      Tender dengan satu penawar mengurangi pembanding harga dari mekanisme
+      lelang terbuka, sehingga pola yang berulang perlu dicek sebab
+      partisipasinya.
+    kemungkinan_penjelasan_lain:
+      - "Pekerjaan bersifat sangat spesifik, berlisensi tertentu, atau berlokasi di wilayah terpencil sehingga minat penyedia lain rendah."
+      - "Jadwal pengumuman dan pemasukan penawaran berdekatan dengan masa padat proyek atau akhir tahun anggaran."
+      - "Nilai paket dinilai kurang ekonomis oleh penyedia lain setelah memperhitungkan biaya mobilisasi dan risiko pelaksanaan."
+    hal_yang_bisa_ditanyakan:
+      - "Apakah masa pengumuman tender dan penjelasan dokumen memberi waktu cukup bagi calon penyedia untuk menyusun penawaran?"
+      - "Berapa penyedia yang mengunduh dokumen lelang dibandingkan yang akhirnya memasukkan penawaran?"
+      - "Bagaimana hasil evaluasi kewajaran harga dan teknis ketika hanya terdapat satu penawar?"
+
+  bawah_ambang:
+    kode: "I4"
+    judul: "Menumpuk di Bawah Ambang"
+    apa_polanya: >-
+      Mengukur porsi paket pengadaan non-tender yang nilainya berkumpul tepat di
+      bawah batas maksimal metode pengadaan langsung ([0,9T, T)).
+    mengapa_dilihat: >-
+      Akumulasi paket tepat di bawah ambang metode tertentu merupakan pola yang
+      perlu dicek untuk melihat apakah pengelompokan kebutuhan sudah
+      mempertimbangkan efisiensi anggaran.
+    kemungkinan_penjelasan_lain:
+      - "Kebutuhan operasional memang tersebar pada beberapa unit kerja, lokasi, atau jadwal kegiatan yang berbeda dan tidak dapat digabung."
+      - "Batas pagu kegiatan atau standar harga satuan memang menempatkan nilai wajar pekerjaan di rentang tersebut."
+      - "Pelaksanaan bertahap mengikuti pencairan anggaran atau kesiapan teknis lapangan di tiap periode."
+    hal_yang_bisa_ditanyakan:
+      - "Apa dasar pertimbangan teknis atau jadwal sehingga paket-paket bernilai berdekatan tidak digabungkan menjadi satu paket lelang?"
+      - "Apakah paket tersebut berada pada unit kerja atau lokasi pelaksanaan yang berbeda?"
+      - "Bagaimana rencana umum pengadaan awal mengelompokkan kegiatan-kegiatan terkait?"

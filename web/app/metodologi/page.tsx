@@ -68,7 +68,7 @@ const GLOSARIUM = [
   },
   {
     istilah: "Nilai kontrak",
-    arti: "Harga akhir yang disepakati antara instansi dengan pemenang tender.",
+    arti: "Harga pada tahap pemenang tender di arsip sumber OCDS Opentender (dapat berbeda dari harga negosiasi final berkontrak di LPSE).",
   },
   {
     istilah: "Penyedia / vendor",
@@ -386,7 +386,8 @@ export default function MetodologiPage() {
             <p className="text-[14px] font-medium leading-[1.6] text-fog-border">
               <span className="font-bold text-pure-white">Snapshot aktif:</span>{" "}
               {sumberPublik} · Versi data {meta.versi_data} · Cakupan{" "}
-              {meta.cakupan}.
+              {meta.cakupan} ({meta.n_instansi} pemda,{" "}
+              {meta.n_paket.toLocaleString("id-ID")} paket).
             </p>
             <div className="rounded-[14px] bg-charcoal p-4 text-[13.5px] font-medium leading-[1.6] text-fog-border">
               <p className="font-display font-bold text-pure-white">
@@ -394,25 +395,63 @@ export default function MetodologiPage() {
               </p>
               <ul className="mt-2 list-disc space-y-1.5 pl-4">
                 <li>
-                  Data berupa snapshot statis (bukan pembaruan real-time) dan
-                  tidak mencakup seluruh wilayah Indonesia.
+                  Data berupa snapshot statis untuk 36 pemerintah daerah di Jawa
+                  Tengah tahun 2023 (data Jawa Tengah tahun 2024–2025 kosong
+                  pada arsip sumber yang diunduh) dan tidak mencakup seluruh
+                  Indonesia.
                 </li>
                 <li>
-                  Nilai atau tahapan tender pada agregasi OCDS dapat berbeda
-                  dengan kontrak final di portal LPSE setempat bila terdapat
-                  adendum atau pembaruan pasca-pengumuman pemenang.
+                  Kolom jumlah peserta tidak tersedia pada arsip OCDS Opentender
+                  sehingga indikator I3 (Peserta tunggal) berstatus nonaktif dan
+                  tidak diperkirakan.
                 </li>
                 <li>
-                  Normalisasi nama penyedia dilakukan otomatis dan dapat
-                  menyisakan variasi penulisan badan usaha.
+                  Nilai kontrak dan nama pemenang berasal dari tahap{" "}
+                  <span className="font-bold text-pure-white">Pemenang</span>{" "}
+                  (Harga Terkoreksi) pada arsip Opentender, sehingga dapat
+                  berbeda dari{" "}
+                  <span className="font-bold text-pure-white">
+                    Pemenang Berkontrak
+                  </span>{" "}
+                  (Harga Negosiasi atau pergantian pemenang) di portal LPSE
+                  setempat. Audit dua putaran terhadap 40 paket sampel acak
+                  menunjukkan selisih nilai negosiasi hingga 3,5% serta 1
+                  perbedaan pemenang berkontrak; seluruh nilai ditampilkan apa
+                  adanya dari sumber.
+                </li>
+                <li>
+                  Normalisasi nama penyedia hanya menyatukan variasi huruf
+                  besar/kecil, spasi, tanda baca, dan letak bentuk badan usaha
+                  (PT/CV/UD/PD/FA).
+                </li>
+                <li>
+                  Ambang{" "}
+                  <span className="font-mono font-semibold text-pure-white">
+                    lo
+                  </span>{" "}
+                  dan{" "}
+                  <span className="font-mono font-semibold text-pure-white">
+                    hi
+                  </span>{" "}
+                  adalah heuristik tim yang bersifat relatif terhadap cakupan
+                  data, bukan standar hukum maupun kesimpulan pelanggaran.
                 </li>
               </ul>
             </div>
             <p className="text-[14px] font-medium leading-[1.6] text-fog-border">
               <span className="font-bold text-pure-white">Koreksi data:</span>{" "}
-              Bila terdapat ketidakcocokan angka dengan dokumen resmi instansi,
-              sampaikan koreksi ke tim pengelola (melalui repositori proyek atau
-              kontak resmi tim saat publikasi rilis) untuk verifikasi ulang.
+              Bila terdapat ketidakcocokan angka dengan dokumen resmi instansi
+              atau LPSE, sampaikan laporan koreksi melalui{" "}
+              <a
+                href="https://github.com/ZkaZF/BacaPagu/issues"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-mint-whisper underline underline-offset-4 hover:text-pure-white"
+              >
+                Issues repositori BacaPagu
+              </a>{" "}
+              dengan menyertakan kode tender dan tautan sumber resmi untuk
+              verifikasi ulang.
             </p>
             <div className="rounded-[14px] bg-charcoal p-4 text-[13px] text-fog-border">
               <p className="font-display font-bold text-pure-white">
