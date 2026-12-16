@@ -20,7 +20,7 @@ Berlaku untuk semua asisten/agen AI yang membantu proyek **Radar Pola Pengadaan*
 ```bash
 python .github/scripts/hygiene.py
 cd web && npm run lint && npm run typecheck && npm run build
-cd data-pipeline && ruff check . && ruff format --check . && pytest -q && python validate_output.py ../web/public/data
+cd data-pipeline && ruff check . && ruff format --check . && pytest -q && python validate_output.py ../web/public/data --require
 ```
 Jika sebuah perintah tidak bisa dijalankan, katakan terus terang. Jangan mengaku sudah diuji.
 
@@ -35,7 +35,7 @@ Jika sebuah perintah tidak bisa dijalankan, katakan terus terang. Jangan mengaku
 - **Static export** (`output: 'export'`): tanpa API route dinamis, cookies/headers, atau optimisasi gambar (`images.unoptimized: true`).
 - Route dinamis wajib `generateStaticParams`; `useSearchParams` dibungkus `Suspense`.
 - Cytoscape hanya di client component, dimuat `dynamic(..., { ssr: false })`; posisi node dari `x,y` (layout `preset`).
-- Warna, tipografi (`Inter` substitusi Aeonik/AeonikFono, bobot maks 500), radius (tombol/tab pil `56px`, kartu `20px`/`60px`), dan ritme gelap/terang (`#132322` berseling `#edf7f5`) wajib mengikuti design token PRD §13.3. Tingkat perhatian = warna + ikon + teks.
+- Warna, tipografi (`Plus Jakarta Sans` untuk body bobot `500`, `Archivo` untuk display/judul bobot `700–800`, dan `IBM Plex Mono` bobot `600`, seluruhnya lokal `.woff2`), radius (tombol/tab pil `56px`, kartu `20px`/`60px`), dan ritme gelap/terang (`#132322` berseling `#edf7f5`) wajib mengikuti design token PRD §13.3. Tingkat perhatian = warna + ikon + teks.
 - `#3ddc91` hanya dipakai untuk CTA primer, tab aktif, banner pengumuman, sorotan angka statistik, dan penanda seleksi aktif; tanpa gradien warna dan tanpa bayangan lebih berat dari `--shadow-md`.
 - Cek lebar 360 px dan ≥ 1280 px, keyboard, serta state loading/kosong/error.
 - Tidak ada request pihak ketiga saat runtime, tanpa analytics, tanpa template UI.

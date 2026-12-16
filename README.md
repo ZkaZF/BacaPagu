@@ -23,7 +23,8 @@ Proyek ini dikembangkan oleh tim 3 orang untuk **Techcomfest 2027 — Web Applic
 
 | Rute | Halaman | Ringkasan |
 |---|---|---|
-| `/` | Beranda + Konsol Graf | Ringkasan statistik snapshot, disclaimer, graf jaringan interaktif instansi–vendor (`≤ 400` node, layout deterministik), filter URL, pencarian cepat, dan panel detail ringkas |
+| `/` | Beranda | Ringkasan statistik snapshot, disclaimer, pratinjau graf jaringan, dan panduan pembacaan tiga langkah |
+| `/graf` | Peta Graf Jaringan | Konsol graf jaringan interaktif instansi–vendor (`≤ 400` node, layout preset deterministik), filter URL, pencarian cepat, dan panel ringkas |
 | `/instansi` | Peringkat Instansi | Tabel peringkat instansi (*sortable* per skor, nilai, jumlah paket); menjadi tampilan default pada layar mobile `360 px` dengan tombol *"Lihat graf"* |
 | `/instansi/[id]` | Detail Instansi & Temuan | Skor (0–100), tingkat perhatian (*Rendah / Sedang / Tinggi*), kartu indikator I1–I4 lengkap dengan penjelasan alternatif, 5 vendor teratas, tren tahunan, dan 10 paket terbesar |
 | `/vendor/[id]` | Detail Vendor | Ringkasan deskriptif kontrak penyedia, instansi pemberi kerja, rasio rata-rata, dan paket terbesar (tanpa skor) |
@@ -40,7 +41,7 @@ Parameter indikator dikendalikan dari satu sumber kebenaran di [`data-pipeline/c
 |---|---|---|---|---|---|---|
 | **I1** | Konsentrasi pemenang | Porsi nilai kontrak terbesar oleh satu vendor di instansi tersebut | `8` | `0.25 – 0.60` | `0.35` | Aktif |
 | **I2** | Kontrak mendekati HPS | Porsi tender dengan `nilai_kontrak / HPS ≥ 0.99` | `10` | `0.20 – 0.60` | `0.25` | Aktif |
-| **I3** | Peserta tunggal | Porsi tender dengan hanya 1 peserta/penawar | `10` | `0.10 – 0.40` | `0.25` | Aktif |
+| **I3** | Peserta tunggal | Porsi tender dengan hanya 1 peserta/penawar | `10` | `0.10 – 0.40` | `0.25` | Nonaktif sementara (berkas OCDS Opentender tidak memuat jumlah peserta) |
 | **I4** | Menumpuk di bawah ambang | Porsi paket non-tender pada rentang `[0.9T, T)` | `15` | `0.15 – 0.50` | `0.15` | Nonaktif (`T: null`, wajib verifikasi regulasi terbaru sebelum diaktifkan) |
 
 Tingkat perhatian instansi: **Rendah** (`< 34`) · **Sedang** (`34–66`) · **Tinggi** (`≥ 67`), selalu ditampilkan dengan **warna + ikon + teks**.
@@ -55,8 +56,8 @@ Opentender OCDS ──► data-pipeline/ (Python 3.12) ──► web/public/data
 
 | Jalur | Isi | Status Saat Ini |
 |---|---|---|
-| `data-pipeline/` | Konfigurasi `indikator.yaml`, validasi skema `validate_output.py`, unit test `pytest`, dan pipeline ingest/indikator/graf | Kerangka validasi & config tersedia (`T-04`, `T-06`, `T-09` dalam pengerjaan) |
-| `web/` | Aplikasi Next.js (App Router, TypeScript strict, Tailwind CSS v4, Cytoscape.js, Recharts) | Belum di-scaffold (`T-05`) |
+| `data-pipeline/` | Konfigurasi `indikator.yaml`, pipeline ingest/indikator/graf/export, validasi skema `validate_output.py`, dan unit test `pytest` | Aktif (snapshot 36 pemda Jawa Tengah 2023, 3.154 tender bersih) |
+| `web/` | Aplikasi Next.js (App Router, TypeScript strict, Tailwind CSS v4, Cytoscape.js) | Aktif (`output: 'export'`, `/graf`, `/instansi`, 635 halaman `/vendor/[id]`) |
 | `docs/` | [PRD](docs/PRD.md), [Style Guide](docs/STYLE.md), [Panduan Tim](docs/PANDUAN_TIM.md), [Progres Sprint](docs/PROGRESS.md) | Tersedia |
 | `.github/` | Workflow CI (`ci.yml`), script cek keamanan & `copy-lint` (`hygiene.py`), template Issue & PR | Aktif (`CI Gate` hijau) |
 | `mockupBacaPagu.pen` | Mockup desain UI 5 layar (Desktop `1440px` + Mobile `360px`) bergaya *Obsidian Engineering Console* | Tersedia (buka di Pencil / pen.dev) |
@@ -97,17 +98,8 @@ pip install -r requirements.txt -r requirements-dev.txt
 
 ### 2. Aplikasi Web (`web/`)
 
-**Langkah scaffold awal (sekali oleh Frontend Lead, tugas `T-05`):**
-```bash
-npx create-next-app@latest web --ts --tailwind --eslint --app
-```
-Lalu di dalam `web/`:
-1. Tambahkan skrip `"typecheck": "next typegen && tsc --noEmit"` di `web/package.json`.
-2. Atur `output: 'export'` dan `images: { unoptimized: true }` di `web/next.config.*`.
-3. Pasang token `@theme` Tailwind v4 sesuai [`docs/STYLE.md`](docs/STYLE.md) dan font `Inter` via `next/font/google`.
-4. Bersihkan halaman bawaan template, pasang data fixture berlabel `"Contoh"`, dan commit `web/package-lock.json`.
+Aplikasi Next.js berada di `web/` dengan `output: 'export'`, `images: { unoptimized: true }`, skrip `typecheck`, token Tailwind v4 (`web/app/globals.css`), serta font lokal `.woff2` via `next/font/local`.
 
-**Setelah `web/` tersedia di repo:**
 ```bash
 cd web
 npm ci
@@ -121,9 +113,9 @@ npm run dev    # http://localhost:3000
 python .github/scripts/hygiene.py
 
 # 2. Data pipeline (di dalam data-pipeline/ dengan .venv aktif)
-ruff check . && ruff format --check . && pytest -q && python validate_output.py ../web/public/data
+ruff check . && ruff format --check . && pytest -q && python validate_output.py ../web/public/data --require
 
-# 3. Web (di dalam web/ setelah T-05 selesai)
+# 3. Web (di dalam web/)
 npm run lint && npm run typecheck && npm run build
 ```
 
@@ -150,9 +142,9 @@ Seluruh tampilan antarmuka dirancang mandiri di [`mockupBacaPagu.pen`](mockupBac
 | Komponen / Aset | Sumber | Lisensi |
 |---|---|---|
 | Desain UI, logo & tata letak layar | Karya tim sendiri (`mockupBacaPagu.pen`) | Milik tim (orisinal) |
-| Ikon antarmuka | [Lucide](https://lucide.dev) | ISC |
-| Tipografi (`Inter` sebagai substitusi OFL `Aeonik` / `AeonikFono`) | Google Fonts (di-*self-host* lewat `next/font`) | SIL Open Font License (OFL) |
-| Web framework & UI | Next.js, React, Tailwind CSS, Cytoscape.js, Recharts | MIT |
+| Ikon antarmuka | Ikon SVG inline buatan/adaptasi internal (tanpa paket ikon eksternal) | Milik tim |
+| Tipografi (`Plus Jakarta Sans`, `Archivo`, `IBM Plex Mono`) | Berkas lokal `.woff2` via `next/font/local` | SIL Open Font License (OFL) |
+| Web framework & UI | Next.js, React, Tailwind CSS, Cytoscape.js | MIT |
 | Pipeline data | Python, pandas, PyYAML (BSD-3 / MIT), NetworkX (BSD-3), RapidFuzz, Ruff, pytest (MIT) | Open-source (BSD / MIT) |
 
 ---

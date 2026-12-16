@@ -38,9 +38,9 @@ Sistem ini menciptakan ritme melalui **kontras luminans**, bukan lewat ornamen, 
 
 Penanda tingkat selalu **warna + ikon + teks** (tanpa menambah hue baru di luar 13 token):
 
-| Tingkat | Latar | Border | Teks & Ikon | Ikon (Lucide) | Node Graf (`#070f0f`) |
+| Tingkat | Latar | Border | Teks & Ikon | Ikon (SVG inline) | Node Graf (`#070f0f`) |
 |---|---|---|---|---|---|
-| **Rendah** | `#edf7f5` | `1px solid #b2b6b4` | `#424f4f` | `circle-check` | Persegi `#424f4f`, stroke `#b2b6b4` |
+| **Rendah** | `#424f4f` | — | `#ffffff` | `circle-check` | Persegi `#424f4f`, stroke `#b2b6b4` |
 | **Sedang** | `#97ddbc` | — | `#132322` | `info` | Persegi `#97ddbc`, stroke `#3ddc91` saat terpilih |
 | **Tinggi** | `#ffcd48` | — | `#132322` | `triangle-alert` | Persegi `#ffcd48` + halo `#ffcd4822` |
 
@@ -49,30 +49,31 @@ Penanda tingkat selalu **warna + ikon + teks** (tanpa menambah hue baru di luar 
 ### Kontras Terverifikasi (WCAG 2.1 AA+ & APCA)
 - **Di atas `#132322` / `#0e1a19`:** `#ffffff` (16,26:1), `#d0d3d3` (10,80:1), `#97ddbc` (10,37:1), `#3ddc91` (9,17:1), `#ffcd48` (10,90:1).
 - **Di atas `#edf7f5` / `#ffffff`:** `#132322` (14,89:1 / 16,26:1), `#424f4f` (7,81:1 / 8,53:1).
-- **Teks di atas tombol/badge:** `#132322` di atas `#3ddc91` (9,17:1), `#132322` di atas `#ffcd48` (10,90:1), `#132322` di atas `#97ddbc` (10,37:1).
+- **Teks di atas tombol/badge:** `#132322` di atas `#3ddc91` (9,17:1), `#132322` di atas `#ffcd48` (10,90:1), `#132322` di atas `#97ddbc` (10,37:1), `#ffffff` di atas `#424f4f` (8,53:1).
 
 ---
 
 ## 3. Tokens — Tipografi
 
-Semua font di-*self-host* melalui `next/font/google` (tanpa request ke pihak ketiga saat runtime).
+Semua font di-*self-host* secara lokal dalam format `.woff2` melalui `next/font/local` (tanpa request ke pihak ketiga saat runtime).
 
-| Peran | Font (`--font-*`) | Substitusi OFL | Bobot | Tracking / Line Height | Pemakaian |
+| Peran | Font (`--font-*`) | Berkas Lokal OFL | Bobot | Tracking / Line Height | Pemakaian |
 |---|---|---|---|---|---|
-| Body & UI | `--font-aeonik` | `Inter` | `400` (`500` hanya label tombol/baris tabel) | `-0.08px` pada `16px`, LH `1.45–1.50` | Paragraf, tabel, label tombol, nav (`15px`), input |
-| Display, Heading & Eyebrow | `--font-aeonikfono` | `Inter` / `Inter Display` | `500` (`40–64px`), `400` (`14–32px` & `9px`) | `0.45px` / `0.05em` pada `9px` all-caps | Display, judul section, label eyebrow uppercase, angka statistik (`48px`) |
+| Body & UI | `--font-sans` (`--font-aeonik`) | `Plus Jakarta Sans` (`PlusJakartaSans-latin.woff2`) | `500` (`600–700` untuk tombol/penekanan) | `-0.01em` pada `16px`, LH `1.48–1.50` | Paragraf, tabel, label tombol, nav, input |
+| Display & Heading | `--font-display` (`--font-aeonikfono`) | `Archivo` (`Archivo-latin.woff2`) | `700` (`h1–h3`), `800` (display/CTA/merek) | `-0.02em` s.d. `-0.028em` | Display, judul section, angka statistik, merek |
+| Mono | `--font-mono` | `IBM Plex Mono` (`IBMPlexMono-600-latin.woff2`) | `600` | tabular | Kode indikator, ID entitas, metrik teknis |
 
-> **Larangan bobot:** jangan memakai bobot di atas `500` pada judul/display atau di atas `400` pada teks paragraf panjang.
+> **Catatan bobot:** body memakai `500` dan judul/display memakai `700–800` untuk kontras yang jelas pada latar gelap `#132322`.
 
 ### Skala Ukuran
 - `--text-body-sm`: `14px` / `1.45`
-- `--text-body`: `16px` / `1.5` (tracking `-0.08px`)
+- `--text-body`: `16px` / `1.5` (tracking `-0.01em`)
 - `--text-body-lg`: `18px` / `1.45`
-- `--text-subheading`: `24px` / `1.4` (tracking `0.96px`)
-- `--text-heading-sm`: `32px` / `1.22`
-- `--text-heading`: `40px` / `1.2`
-- `--text-heading-lg`: `48px` / `1.12`
-- `--text-display`: `64px` / `1.1`
+- `--text-subheading`: `24px` / `1.3` (tracking `-0.02em`)
+- `--text-heading-sm`: `32px` / `1.18`
+- `--text-heading`: `40px` / `1.14`
+- `--text-heading-lg`: `48px` / `1.08`
+- `--text-display`: `64px` / `1.04`
 
 ---
 
@@ -92,10 +93,10 @@ Semua font di-*self-host* melalui `next/font/google` (tanpa request ke pihak ket
 ## 5. Komponen Utama
 
 1. **Announcement Banner (`#3ddc91`):** Strip penuh di paling atas halaman (`padding: 10px 24px`, teks `#132322` `13–14px`), menampilkan tanggal snapshot data Opentender & penegasan *"pola untuk ditanyakan, bukan tuduhan"*.
-2. **Navigation Bar (`#132322`):** Tinggi `72px`, tanpa border bawah. Logo kiri (`RadarPagu`), tautan tengah (`Peta Graf`, `Peringkat`, `Metodologi`, `Draf PPID`), tautan sekunder + tombol CTA pil `#3ddc91` kanan.
+2. **Navigation Bar (`#132322`):** Tinggi `62px`, border bawah halus. Logo kiri (`RadarPagu`), tautan tengah (`Beranda`, `Peta Graf`, `Peringkat`, `Metodologi`), dan tombol CTA pil `#3ddc91` kanan (`Buat Draf PPID`).
 3. **Primary CTA Pill:** Radius `56px`, latar `#3ddc91`, teks `#132322`, padding `14px 28px`, tanpa border.
 4. **Ghost CTA Pill:** Radius `56px`, latar transparan, border `1.5px solid #ffffff`, teks `#ffffff`, padding `14px 28px`.
-5. **Stat Block:** Angka `#3ddc91` (`48px`, bobot `500`), label di bawah `#d0d3d3` (`9px`, uppercase, tracking `0.45px`), tanpa kotak pembungkus.
+5. **Stat Block:** Angka `#3ddc91` (`48px`, `Archivo` bobot `700–800`), label di bawah `#d0d3d3` (`9px`, uppercase, tracking `0.45px`), tanpa kotak pembungkus.
 6. **Light Content Card (`#edf7f5`):** Radius `60px`, padding `48px`, `--shadow-md`. Menampung header section, **Tab Pill Navigation** (`56px`, aktif `#3ddc91` / `#132322`, non-aktif transparan / `#424f4f`), dan panel produk/tabel `#ffffff` atau konsol `#0e1a19`.
 7. **Kartu Indikator & Temuan (FR-07):** Kartu `#ffffff` radius `20px` + border `1px solid #d0d3d3` di dalam kartu `#edf7f5`, memuat 3 blok `#edf7f5` radius `10px`: *Apa polanya*, *Kemungkinan penjelasan lain*, dan *Hal yang bisa ditanyakan*.
 
@@ -114,7 +115,7 @@ Semua font di-*self-host* melalui `next/font/google` (tanpa request ke pihak ket
 - **Jangan** memakai gradien warna atau bayangan lebih berat dari `--shadow-md`.
 - **Jangan** memakai `#3ddc91` pada elemen dekoratif pasif atau badge yang berulang puluhan kali di tabel.
 - **Jangan** menaruh dua kartu terang bersebelahan tanpa pita gelap `#132322` di antaranya.
-- **Jangan** memakai bobot font > `500` (atau > `400` di body) atau sudut tombol kotak.
+- **Jangan** memakai sudut tombol kotak atau mencampur keluarga font di luar token.
 - **Jangan** menambah warna baru di luar 13 token tanpa persetujuan PM.
 - **Jangan** memakai kata terlarang (`PRD §13.4` / `hygiene.py`) di teks UI.
 
@@ -142,26 +143,29 @@ Semua font di-*self-host* melalui `next/font/google` (tanpa request ke pihak ket
   --color-signal-yellow: #ffcd48;
 
   /* Typography */
-  --font-aeonik: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-aeonikfono: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: var(--font-archivo), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-aeonik: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-aeonikfono: var(--font-archivo), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 
   /* Type Scale */
   --text-body-sm: 14px;
   --leading-body-sm: 1.45;
   --text-body: 16px;
   --leading-body: 1.5;
-  --tracking-body: -0.08px;
+  --tracking-body: -0.01em;
   --text-body-lg: 18px;
   --leading-body-lg: 1.45;
   --text-subheading: 24px;
-  --leading-subheading: 1.4;
-  --tracking-subheading: 0.96px;
+  --leading-subheading: 1.3;
+  --tracking-subheading: -0.02em;
   --text-heading-sm: 32px;
-  --leading-heading-sm: 1.22;
+  --leading-heading-sm: 1.18;
   --text-heading: 40px;
-  --leading-heading: 1.2;
+  --leading-heading: 1.14;
   --text-heading-lg: 48px;
-  --leading-heading-lg: 1.12;
+  --leading-heading-lg: 1.08;
   --text-display: 64px;
   --leading-display: 1.1;
 

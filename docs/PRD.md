@@ -72,7 +72,7 @@
 | 1 | Karya orisinal, belum dipublikasikan, belum diikutkan lomba sejenis | Repo **private** sampai submit; tidak diunggah ke lomba lain | PM |
 | 2 | Sesuai salah satu sub-tema | Sub-tema 1; SDG 16 eksplisit | PM |
 | 3 | Framework bebas; **dilarang** website builder (Wix/WordPress) | Next.js + kode sendiri | FE |
-| 4 | Ikon, logo, font, aset disediakan peserta | Lucide (ISC), font OFL, logo dan ilustrasi buatan sendiri; daftar lisensi di README | PM |
+| 4 | Ikon, logo, font, aset disediakan peserta | Ikon SVG inline, font lokal SIL OFL (`Plus Jakarta Sans`, `Archivo`, `IBM Plex Mono`), logo dan lambang entitas SVG buatan sendiri; daftar lisensi di README | PM |
 | 5 | **Dilarang menggunakan template** | Desain sendiri di Pencil (`mockupBacaPagu.pen`) / Figma; boilerplate `create-next-app` dibersihkan; tidak memakai template dashboard | FE, PM |
 | 6 | Dilarang SARA, pornografi, promosi; patuh hukum RI | Copy-lint di CI; tanpa iklan; disclaimer; vendor hanya ditampilkan sebagai data publik | Semua |
 | 7 | AI boleh, dengan syarat paham kode dan bertanggung jawab atas keamanan data | Bagian "Transparansi AI" di tiap PR; tidak ada data pengguna; tidak ada secret | Semua |
@@ -141,10 +141,12 @@ Seluruh indikator dihitung **per instansi** untuk rentang tahun terpilih. Parame
 |---|---|---|---|---|---|---|---|
 | I1 | Konsentrasi pemenang | Porsi nilai kontrak terbesar yang dipegang satu vendor di instansi itu | 8 kontrak | 0,25 | 0,60 | 0,35 | Must |
 | I2 | Kontrak mendekati HPS | Porsi tender dengan `nilai_kontrak / HPS ≥ 0,99` | 10 tender | 0,20 | 0,60 | 0,25 | Must |
-| I3 | Peserta tunggal | Porsi tender dengan hanya 1 peserta/penawar | 10 tender | 0,10 | 0,40 | 0,25 | Must |
-| I4 | Menumpuk di bawah ambang | Porsi paket non-tender bernilai pada rentang `[0,9T, T)` dengan `T` = ambang metode pengadaan langsung | 15 paket | 0,15 | 0,50 | 0,15 | Could |
+| I3 | Peserta tunggal | Porsi tender dengan hanya 1 peserta/penawar | 10 tender | 0,10 | 0,40 | 0,25 | Must (nonaktif sementara) |
+| I4 | Menumpuk di bawah ambang | Porsi paket non-tender bernilai pada rentang `[0,9T, T)` dengan `T` = ambang metode pengadaan langsung | 15 paket | 0,15 | 0,50 | 0,15 | Could (nonaktif) |
 
 > **Verifikasi `T` sebelum dipakai.** Isi dari regulasi pengadaan yang berlaku saat ini (ambang pernah berubah). Jangan memakai angka dari ingatan atau dokumen ini. I4 hanya aktif bila data non-tender tersedia.
+>
+> **Status implementasi di `data-pipeline/config/indikator.yaml`:** **I1** dan **I2** aktif; **I3** (`peserta_tunggal`) dinonaktifkan sementara karena berkas OCDS Opentender 2023–2025 tidak memuat jumlah peserta; **I4** (`bawah_ambang`) nonaktif karena data non-tender belum tersedia.
 
 **Skor indikator:** `s_i = clamp((x_i − lo_i) / (hi_i − lo_i), 0, 1)`
 **Skor instansi (0–100):** `100 × Σ(w_i · s_i) / Σ(w_i)` hanya atas indikator yang `status = ok` (sampel cukup dan data tersedia).
@@ -172,6 +174,8 @@ Aturan wajib:
 | 3 | Sampel nasional (50 instansi terbesar) | Jika data daerah terlalu tipis |
 | 4 | Scraping satu portal LPSE | Jika OCDS tidak memuat kolom wajib |
 | **No-go** | **Pivot ide** (kandidat: Sidang Warga Real-time) | Jika tidak ada tingkat yang layak pada **G0, Kam 10 Des 22:00** |
+
+> **Keputusan G0 aktual:** Cakupan snapshot aktif adalah **36 pemda di Jawa Tengah tahun 2023** (3.154 tender bersih senilai `Rp4.685.945.684.584`; rincian di `docs/DATA_NOTES.md`).
 
 ### 10.3 Alur pipeline (`data-pipeline/`)
 
@@ -242,7 +246,20 @@ Semua uang berupa **integer rupiah**. Semua nilai yang tak tersedia `null` + `st
 }
 ```
 
-Anggaran ukuran: `graph.json` ≤ 2 MB, seluruh `public/data` ≤ 15 MB. Halaman vendor hanya dibuat untuk vendor dengan ≥ 3 kontrak atau yang tampil di graf.
+`web/public/data/vendor/{id}.json`
+```json
+{
+  "id": "vd-0009",
+  "nama": "AESAR MITRA UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 3330004800,
+  "rasio_rata_rata": 0.8,
+  "instansi": [{ "agency_id": "ag-0026", "n": 3, "nilai": 2702005600 }],
+  "paket_terbesar": [{ "nama": "…", "agency_id": "ag-0026", "nilai": 1039216000, "tahun": 2023 }]
+}
+```
+
+Anggaran ukuran: `graph.json` ≤ 2 MB, seluruh `public/data` ≤ 15 MB. Halaman statis `/vendor/[id]` dibuat untuk semua vendor dengan ≥ 3 kontrak atau yang tampil di graf (635 vendor pada snapshot aktif).
 
 ### 10.5 Kualitas data
 - Audit 20 paket acak melawan sumber (G1 dan G3), hasilnya dicatat di `docs/DATA_NOTES.md`.
@@ -279,14 +296,14 @@ Opentender OCDS ──► data-pipeline (Python) ──► web/public/data/*.jso
 | 06 | **Monorepo** | Disyaratkan rulebook bila ada lebih dari satu proyek |
 | 07 | **CI gate wajib hijau** sebelum merge | Menjaga `main` selalu bisa di-deploy |
 
-**Stack:** Next.js (App Router, TypeScript strict) · Tailwind CSS v4 · Cytoscape.js (client component, `dynamic(..., { ssr: false })`) · Recharts (bar/tren) · Lucide · Inter (substitusi OFL untuk Aeonik & AeonikFono) via `next/font` · Python 3.12 + pandas + networkx + rapidfuzz + ruff + pytest · GitHub Actions · Nginx + Let's Encrypt.
+**Stack:** Next.js (App Router, TypeScript strict) · Tailwind CSS v4 · Cytoscape.js (client component, `dynamic(..., { ssr: false })`) · Komponen bar/ikon SVG inline (tanpa library chart/ikon eksternal saat runtime) · Plus Jakarta Sans, Archivo & IBM Plex Mono (OFL) via `next/font/local` (`.woff2`) · Python 3.12 + pandas + networkx + rapidfuzz + ruff + pytest · GitHub Actions · Nginx + Let's Encrypt.
 
 **Batasan static export yang harus diingat:** semua route dinamis wajib `generateStaticParams`; tanpa route handler dinamis, cookies/headers, atau optimisasi gambar bawaan (`images.unoptimized: true`); `useSearchParams` harus dibungkus `Suspense`.
 
 ## 13. UX/UI
 
 ### 13.1 Peta situs
-`/` Beranda + graf · `/instansi` Peringkat · `/instansi/[id]` Detail · `/vendor/[id]` Detail vendor · `/metodologi` Metodologi & sumber · `/permohonan` Generator draf PPID · `404`.
+`/` Beranda (ringkasan & pratinjau graf) · `/graf` Peta graf jaringan penuh · `/instansi` Peringkat · `/instansi/[id]` Detail · `/vendor/[id]` Detail vendor · `/metodologi` Metodologi & sumber · `/permohonan` Generator draf PPID · `404`.
 
 ### 13.2 Alur utama
 1. **Temukan:** Beranda → graf → klik node instansi berwarna kuning sinyal (`#ffcd48`) atau mint (`#97ddbc`) → panel ringkas → "Lihat detail".
@@ -317,15 +334,15 @@ Opentender OCDS ──► data-pipeline (Python) ──► web/public/data/*.jso
 
 #### Pemetaan Tingkat Perhatian & Aturan Kontras
 Penanda tingkat selalu **warna + ikon + teks** (tidak hanya warna), tanpa menambah hue baru di luar 13 token di atas:
-- **Rendah:** Latar `#edf7f5` + border `#b2b6b4` + teks/ikon `#424f4f` (`circle-check`, teks `"Rendah"`). Di graf gelap: isi `#424f4f` + stroke `#b2b6b4`.
+- **Rendah:** Latar `#424f4f` (`--color-graphite-fill`) + teks/ikon `#ffffff` (`circle-check`, teks `"Rendah"`). Di graf gelap: isi `#424f4f` + stroke `#b2b6b4`.
 - **Sedang:** Latar `#97ddbc` (`--color-mint-whisper`) + teks/ikon `#132322` (`info`, teks `"Sedang"`).
 - **Tinggi:** Latar `#ffcd48` (`--color-signal-yellow`) + teks/ikon `#132322` (`triangle-alert`, teks `"Tinggi"`).
 - **Kepatuhan kontras (teruji WCAG AA & APCA):** Di atas `#132322`/`#0e1a19` gunakan `#ffffff`, `#d0d3d3`, `#97ddbc`, `#3ddc91`, atau `#ffcd48`. Di atas `#edf7f5`/`#ffffff` gunakan `#132322` atau `#424f4f`.
 
 #### Tipografi
-- **Body & UI (`--font-aeonik`):** `Aeonik` dengan substitusi terbuka **Inter** (OFL, di-*self-host* lewat `next/font`). Bobot **400** (`500` hanya untuk label tombol/penekanan ringkas), tracking `-0.08px` pada `16px`.
-- **Display, Heading & Eyebrow (`--font-aeonikfono`):** `AeonikFono` dengan substitusi terbuka **Inter Display / Inter** (OFL). Bobot **500** untuk display/heading besar (`40–64px`), bobot **400** untuk heading kecil (`14–32px`) dan label *eyebrow* uppercase `9px` (`letter-spacing: 0.45px` / `0.05em`). **Dilarang** memakai bobot di atas `500` pada display atau di atas `400` pada body paragraf.
-- **Skala:** `--text-body-sm` (`14px` / `1.45`), `--text-body` (`16px` / `1.5`), `--text-body-lg` (`18px` / `1.45`), `--text-subheading` (`24px` / `1.4`, tracking `0.96px`), `--text-heading-sm` (`32px` / `1.22`), `--text-heading` (`40px` / `1.2`), `--text-heading-lg` (`48px` / `1.12`), `--text-display` (`64px` / `1.1`).
+- **Body & UI (`--font-sans` / alias `--font-aeonik`):** `Plus Jakarta Sans` (OFL, berkas lokal `PlusJakartaSans-latin.woff2` via `next/font/local`). Bobot dasar **500** (`600–700` untuk label tombol/penekanan), tracking `-0.01em` pada `16px`, line-height `1.48`.
+- **Display, Heading & Mono (`--font-display` / alias `--font-aeonikfono`, `--font-mono`):** `Archivo` (`Archivo-latin.woff2`, bobot **700** untuk heading `h1–h3` dan **800** untuk display/judul utama) serta `IBM Plex Mono` (`IBMPlexMono-600-latin.woff2`, bobot **600**) untuk kode/ID.
+- **Skala:** `--text-body-sm` (`14px` / `1.45`), `--text-body` (`16px` / `1.5`, tracking `-0.01em`), `--text-body-lg` (`18px` / `1.45`), `--text-subheading` (`24px` / `1.3`, tracking `-0.02em`), `--text-heading-sm` (`32px` / `1.18`), `--text-heading` (`40px` / `1.14`), `--text-heading-lg` (`48px` / `1.08`), `--text-display` (`64px` / `1.04`).
 
 #### Spasi, Bentuk & Larangan Gaya
 - **Layout & Spasi:** unit dasar `8px` (`--spacing-8` s.d. `--spacing-96`), lebar maks kontainer `1200px`, jarak antar-section `80px`, padding kartu `24px` (`48px` untuk kartu konten besar), jarak elemen `24px`.
@@ -349,8 +366,11 @@ Penanda tingkat selalu **warna + ikon + teks** (tidak hanya warna), tanpa menamb
   --color-mint-whisper: #97ddbc;
   --color-signal-yellow: #ffcd48;
 
-  --font-aeonik: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-aeonikfono: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-archivo), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-aeonik: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-aeonikfono: var(--font-archivo), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 
   --radius-smallelements: 10px;
   --radius-cards: 20px;
