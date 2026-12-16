@@ -6,7 +6,7 @@ Diisi dari hasil nyata (`audit_kolom.py` dan analisis awal atas berkas CSV di `d
 - Sumber: Indonesia Corruption Watch (ICW) lewat Opentender.net, format OCDS, lisensi ODbL. Halaman: https://data.open-contracting.org/en/publication/101
 - Rantai data: LKPP (SPSE/LPSE) → ICW/Opentender → registri Open Contracting Partnership (OCP) → berkas CSV yang kita unduh. Jadi ini sumber turunan, bukan unduhan langsung dari LKPP.
 - Menurut halaman publikasi (dicek 12 Des 2026): rentang data Jan 1970–Jul 2025; terakhir diambil OCP dari Opentender 3 Agu 2026 (diperbarui bulanan); pemeriksaan kualitas terakhir Nov 2021. Tanggal 3 Agu 2026 adalah versi data yang kita pegang.
-- Format: CSV per tahun (arsip `.tar.gz`), tahun 2023, 2024, 2025
+- Format: CSV per tahun (arsip `.tar.gz`), tahun 2023, 2024, 2025 (tambahan 2019–2022 untuk tren, lihat §8)
 - Tanggal unduh oleh kita: 13 Des 2026
 - Struktur: `main.csv` plus tabel anak (`awards.csv`, `awards_suppliers.csv`, `parties*.csv`, dll.) yang terhubung lewat kolom `main_ocid`.
 
@@ -240,21 +240,52 @@ Ringkasan audit kedua: pemda 20/20, nama paket 20/20, HPS 20/20, pemenang 20/20 
 - "Hubungan dominan" pada graf: porsi vendor >= `konsentrasi.lo` (0,25) pada pemda dengan >= `n_min` paket. PRD tidak menetapkan angkanya; **disetujui PM** (review PR #22, 15 Des 2026).
 
 ## 8. Perluasan tahun 2019–2023 (permintaan PM untuk tren)
-Status: **kode siap, data 2019–2022 belum diunduh dan belum diaudit.** Tidak ada angka hasil di bagian ini sebelum dijalankan pada data nyata.
 
-- Alasan rentang: berkas 2024 hanya 2.629 baris dan 2025 hanya 1 baris (§1), jadi tidak cukup untuk tren. Halaman publikasi (dicek 16 Des 2026) menyediakan CSV per tahun untuk 2014–2023, antara lain 2019 (26 MB), 2020 (18 MB), 2021 (36 MB), dan 2022 (31 MB).
-- Cara unduh dan jalan: unduh `2019.csv.tar.gz` sampai `2022.csv.tar.gz`, ekstrak ke `data-pipeline/raw/<tahun>/` (sama seperti 2023), lalu jalankan `python audit_kolom.py raw/<tahun>` untuk tiap tahun sebelum `python export.py`. `export.py` berhenti dengan pesan jelas bila ada berkas atau kolom wajib yang hilang.
-- Aturan baru di pipeline: tahun tender = tahun berkas; tender dengan `ocid` sama di dua berkas hanya dipakai sekali (berkas tahun lebih awal) dan dicatat di tabel dibuang; nama vendor disatukan lintas tahun; pagu RUP hanya dibandingkan bila rencananya ada di berkas tahun yang sama.
-- Perubahan arti skor: skor dan indikator kini dihitung atas **seluruh rentang tahun**, bukan satu tahun. Tren per tahun yang tampil di web hanya jumlah paket dan total nilai (`per_tahun`). Skor per tahun belum ada dan akan mengubah kontrak data (perlu persetujuan PM).
-- Setelah dijalankan, isi tabel di bawah dan perbarui §1, §3, §5, §6, dan §7 (angka total, tender dibuang, nama digabung, sebaran tingkat) dari hasil nyata.
+Data 2019–2023 sudah diproses: 36 pemda, 22.762 paket, total nilai Rp33.918.372.630.652. Dibuang 191 tender (180 HPS di atas pagu RUP, 11 tanggal mulai janggal).
 
-| Tahun | Baris `main.csv` | Kolom wajib lengkap | Tender dibuang | Catatan |
-|---|---|---|---|---|
-| 2019 | belum dicek | belum dicek | belum dicek | |
-| 2020 | belum dicek | belum dicek | belum dicek | |
-| 2021 | belum dicek | belum dicek | belum dicek | |
-| 2022 | belum dicek | belum dicek | belum dicek | |
-| 2023 | 133.846 | ya | 19 | lihat §5 |
+- Alasan rentang: berkas 2024 hanya 2.629 baris dan 2025 hanya 1 baris (§1), jadi tidak cukup untuk tren.
+- Aturan pipeline: tahun tender = tahun berkas; `ocid` yang sama di dua berkas hanya dipakai sekali; nama vendor disatukan lintas tahun (155 nama digabung, 184 nama mirip tidak digabung); pagu RUP hanya dibandingkan bila rencananya ada di berkas tahun yang sama.
+- Skor dan indikator dihitung atas seluruh rentang tahun. Tren per tahun hanya jumlah paket dan total nilai (`per_tahun`).
+- Angka di §1–§7 dan lampiran adalah hasil untuk 2023 saja, kecuali disebut lain.
+
+| Tahun | Baris `main.csv` | Tender Jateng sebelum dibersihkan | Pemda | Pagu RUP | Tender dibuang | Paket dipakai |
+|---|---|---|---|---|---|---|
+| 2019 | 115.354 | 6.656 | 36/36 | tidak ada | 2 | 6.654 |
+| 2020 | 84.673 | 3.312 | 35/36 (tanpa Kab. Kebumen) | ada, 10,5% baris | 2 | 3.310 |
+| 2021 | 175.170 | 5.193 | 36/36 | ada, 45,0% baris | 76 | 5.117 |
+| 2022 | 156.377 | 4.619 | 36/36 | ada, 45,1% baris | 92 | 4.527 |
+| 2023 | 133.846 | 3.173 | 36/36 | ada | 19 | 3.154 |
+
+- Cek HPS vs pagu tidak berjalan pada 2019 dan kemungkinan terbatas pada 2020, sehingga pembersihan antartahun tidak setara.
+- Perbedaan jumlah paket antartahun belum tentu perubahan nyata; kelengkapan sumber per tahun belum dibuktikan.
+- Sebaran tingkat bila skor dihitung gabungan 5 tahun: 35 rendah, 1 sedang, 0 tinggi (menunggu keputusan PM).
+
+### Audit sampel 12 paket 2019–2022 (`random_state=42`, 3 per tahun)
+Dicek 16 Des 2026 lewat tab Pengumuman, Pemenang, dan Pemenang Berkontrak di LPSE.
+
+| No | Tahun | Kode | Pemda | Kontrak di data (Rp) | Kontrak di LPSE (Rp) | Hasil kontrak |
+|---|---|---|---|---|---|---|
+| 1 | 2019 | 4498094 | Kab. Kudus | 1.623.834.460 | kosong | Tidak dapat diverifikasi |
+| 2 | 2019 | 14387042 | Prov. Jawa Tengah | 239.626.400 | kosong | Tidak dapat diverifikasi |
+| 3 | 2019 | 2571051 | Kab. Klaten | 434.588.000 | kosong | Tidak dapat diverifikasi |
+| 4 | 2020 | 17654042 | Prov. Jawa Tengah | 1.090.914.000 | kosong | Tidak dapat diverifikasi |
+| 5 | 2020 | 2426280 | Kab. Boyolali | 419.540.000 | kosong | Tidak dapat diverifikasi |
+| 6 | 2020 | 3346060 | Kab. Banyumas | 486.386.249 | 486.386.000 | Pembulatan (+249) |
+| 7 | 2021 | 22706042 | Prov. Jawa Tengah | 4.990.495.350 | 4.620.243.000 | **Tidak cocok** (+370.252.350); LPSE = hasil Reverse Auction |
+| 8 | 2021 | 8329423 | Kab. Demak | 997.711.336 | 997.500.000 | **Tidak cocok** (+211.336); LPSE = Harga Negosiasi |
+| 9 | 2021 | 8277423 | Kab. Demak | 998.942.114 | 998.733.000 | **Tidak cocok** (+209.114); LPSE = Harga Negosiasi |
+| 10 | 2022 | 5560146 | Kab. Purworejo | 254.783.813 | 254.338.000 | **Tidak cocok** (+445.813); penyebab tidak tertera |
+| 11 | 2022 | 4556314 | Kab. Wonogiri | 800.000.312 | 800.000.000 | Pembulatan (+312) |
+| 12 | 2022 | 3290287 | Kab. Tegal | 1.128.009.698 | 1.128.009.698 | Cocok |
+
+Ringkasan:
+- Pemda, nama paket, HPS, dan pemenang (tab Pemenang): 12 dari 12 cocok.
+- Nilai kontrak: 7 dapat diverifikasi (3 cocok atau pembulatan, 4 tidak cocok), 5 tidak dapat diverifikasi karena tab Pemenang Berkontrak kosong.
+- Seluruh nilai kontrak di data sama dengan Harga Terkoreksi di tab Pemenang (setelah pembulatan).
+- Selisih terbesar 7,4% dari nilai data (no. 7), lebih besar dari temuan 2023 (3,5%). Reverse Auction adalah sumber selisih yang belum tercatat pada audit 2023.
+- HPS tiga paket 2019 tidak melebihi pagu di LPSE.
+- Pada paket yang dapat diverifikasi, tidak ada yang berpindah kategori I2 (kontrak/HPS >= 0,99).
+- No. 1: tab Pemenang juga menampilkan nilai Reverse Auction Rp1.622.046.960 (di bawah nilai data Rp1.623.834.460), padahal Pengumuman menyebut tender tanpa Reverse Auction. Harga kontrak final tidak tersedia.
 
 ## Lampiran A. 36 pemda Jawa Tengah di data 2023
 Pencocokan persis nama `buyer_name`; tender berstatus `complete`; nilai = jumlah `awards_value_amount`, dibulatkan ke rupiah (total dihitung dari nilai tak dibulatkan, jadi bisa selisih beberapa rupiah dari jumlah baris).
