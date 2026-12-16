@@ -6,14 +6,17 @@ Pakai: python export.py
 import json
 from pathlib import Path
 
+import pandas as pd
+
 from graf import susun_graf
 from indikator import baca_config, hitung_indikator, skor_instansi
-from ingest import DataBersih, baca_folder
+from ingest import DataBersih, baca_banyak_tahun
 
 DASAR = Path(__file__).parent
-FOLDER_MENTAH = DASAR / "raw" / "2023"
+FOLDER_MENTAH = DASAR / "raw"
 FOLDER_HASIL = DASAR.parent / "web" / "public" / "data"
-TAHUN = 2023
+# Tahun yang dibaca dari raw/<tahun>. Data 2024-2025 hampir kosong (docs/DATA_NOTES.md §1)
+TAHUN_DATA = (2019, 2020, 2021, 2022, 2023)
 # Ditulis tetap agar hasil pipeline deterministik; ubah saat data diperbarui
 VERSI_DATA = "2026-12-13"
 JUMLAH_TERATAS = 5
@@ -40,6 +43,15 @@ def beri_id(data: DataBersih):
     kontrak["agency_id"] = kontrak["pemda"].map(id_pemda)
     kontrak["vendor_id"] = kontrak["vendor_kunci"].map(id_vendor)
     return id_pemda, kontrak
+
+
+def susun_per_tahun(tender: pd.DataFrame) -> list[dict]:
+    """Jumlah paket dan total nilai per tahun, diurutkan dari tahun terlama."""
+    ringkasan = tender.groupby("tahun").agg(n=("ocid", "count"), nilai=("nilai", "sum"))
+    return [
+        {"tahun": int(tahun), "n": int(baris.n), "nilai": int(baris.nilai)}
+        for tahun, baris in ringkasan.sort_index().iterrows()
+    ]
 
 
 def susun_instansi(data: DataBersih, config: dict):
@@ -95,7 +107,7 @@ def susun_instansi(data: DataBersih, config: dict):
                 "tingkat": tingkat,
                 "indikator": indikator,
                 "top_vendor": top_vendor,
-                "per_tahun": [{"tahun": TAHUN, "n": len(tender), "nilai": total}],
+                "per_tahun": susun_per_tahun(tender),
                 "paket_terbesar": paket_terbesar,
             }
         )
@@ -150,7 +162,7 @@ def export(data: DataBersih, folder: Path, config: dict) -> dict:
     meta = {
         "versi_data": VERSI_DATA,
         "sumber": "Opentender.net (ICW/LKPP) — OCDS, lisensi ODbL",
-        "tahun": [TAHUN],
+        "tahun": sorted(int(tahun) for tahun in data.tender["tahun"].unique()),
         "cakupan": "Jawa Tengah",
         "n_paket": len(data.tender),
         "total_nilai": int(data.tender["nilai"].sum()),
@@ -182,8 +194,9 @@ def export(data: DataBersih, folder: Path, config: dict) -> dict:
 
 
 def main() -> None:
-    data = baca_folder(FOLDER_MENTAH, TAHUN)
+    data = baca_banyak_tahun(FOLDER_MENTAH, TAHUN_DATA)
     meta = export(data, FOLDER_HASIL, baca_config())
+    print(f"Tahun       : {meta['tahun']}")
     print(f"Instansi    : {meta['n_instansi']}")
     print(f"Paket       : {meta['n_paket']}")
     print(f"Total nilai : {meta['total_nilai']:,}")

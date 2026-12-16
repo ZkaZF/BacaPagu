@@ -239,6 +239,23 @@ Ringkasan audit kedua: pemda 20/20, nama paket 20/20, HPS 20/20, pemenang 20/20 
 - Perubahan `lo`/`hi` di `config/indikator.yaml`: belum ada. Perubahan lain (13 Des 2026): `peserta_tunggal` diberi `aktif: false` dan ambang `rasio_dekat: 0.99` pindah dari kode ke config. Sebaran sudah sesuai target PRD (mayoritas Rendah). **Disetujui PM** (review PR #22, 15 Des 2026), termasuk I3 nonaktif.
 - "Hubungan dominan" pada graf: porsi vendor >= `konsentrasi.lo` (0,25) pada pemda dengan >= `n_min` paket. PRD tidak menetapkan angkanya; **disetujui PM** (review PR #22, 15 Des 2026).
 
+## 8. Perluasan tahun 2019–2023 (permintaan PM untuk tren)
+Status: **kode siap, data 2019–2022 belum diunduh dan belum diaudit.** Tidak ada angka hasil di bagian ini sebelum dijalankan pada data nyata.
+
+- Alasan rentang: berkas 2024 hanya 2.629 baris dan 2025 hanya 1 baris (§1), jadi tidak cukup untuk tren. Halaman publikasi (dicek 16 Des 2026) menyediakan CSV per tahun untuk 2014–2023, antara lain 2019 (26 MB), 2020 (18 MB), 2021 (36 MB), dan 2022 (31 MB).
+- Cara unduh dan jalan: unduh `2019.csv.tar.gz` sampai `2022.csv.tar.gz`, ekstrak ke `data-pipeline/raw/<tahun>/` (sama seperti 2023), lalu jalankan `python audit_kolom.py raw/<tahun>` untuk tiap tahun sebelum `python export.py`. `export.py` berhenti dengan pesan jelas bila ada berkas atau kolom wajib yang hilang.
+- Aturan baru di pipeline: tahun tender = tahun berkas; tender dengan `ocid` sama di dua berkas hanya dipakai sekali (berkas tahun lebih awal) dan dicatat di tabel dibuang; nama vendor disatukan lintas tahun; pagu RUP hanya dibandingkan bila rencananya ada di berkas tahun yang sama.
+- Perubahan arti skor: skor dan indikator kini dihitung atas **seluruh rentang tahun**, bukan satu tahun. Tren per tahun yang tampil di web hanya jumlah paket dan total nilai (`per_tahun`). Skor per tahun belum ada dan akan mengubah kontrak data (perlu persetujuan PM).
+- Setelah dijalankan, isi tabel di bawah dan perbarui §1, §3, §5, §6, dan §7 (angka total, tender dibuang, nama digabung, sebaran tingkat) dari hasil nyata.
+
+| Tahun | Baris `main.csv` | Kolom wajib lengkap | Tender dibuang | Catatan |
+|---|---|---|---|---|
+| 2019 | belum dicek | belum dicek | belum dicek | |
+| 2020 | belum dicek | belum dicek | belum dicek | |
+| 2021 | belum dicek | belum dicek | belum dicek | |
+| 2022 | belum dicek | belum dicek | belum dicek | |
+| 2023 | 133.846 | ya | 19 | lihat §5 |
+
 ## Lampiran A. 36 pemda Jawa Tengah di data 2023
 Pencocokan persis nama `buyer_name`; tender berstatus `complete`; nilai = jumlah `awards_value_amount`, dibulatkan ke rupiah (total dihitung dari nilai tak dibulatkan, jadi bisa selisih beberapa rupiah dari jumlah baris).
 
