@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { GlossaryTerm } from "@/components/GlossaryTerm";
 import { PermohonanForm } from "@/components/PermohonanForm";
 import { getAgencies } from "@/lib/data";
 
@@ -22,8 +23,9 @@ export default function PermohonanPage() {
           Generator Draf Permohonan Informasi Publik
         </h1>
         <p className="max-w-3xl text-[14.5px] font-medium leading-[1.52] text-fog-border">
-          Susun draf surat pertanyaan resmi ke PPID instansi terkait secara
-          langsung di browser tanpa login dan tanpa penyimpanan data.
+          Susun draf surat pertanyaan resmi ke <GlossaryTerm term="PPID" />{" "}
+          instansi terkait secara langsung di browser tanpa login dan tanpa
+          penyimpanan data.
         </p>
       </section>
 
@@ -32,7 +34,7 @@ export default function PermohonanPage() {
           <div
             role="status"
             aria-live="polite"
-            className="flex min-h-[360px] items-center justify-center rounded-[28px] bg-mint-frost p-8 font-display text-[16px] font-bold text-obsidian-shell sm:rounded-[48px]"
+            className="flex min-h-[360px] items-center justify-center rounded-[28px] bg-mint-frost p-8 font-display text-[16px] font-bold text-obsidian-shell lg:rounded-[60px]"
           >
             Memuat formulir draf permohonan…
           </div>

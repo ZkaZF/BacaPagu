@@ -42,7 +42,7 @@ export default function InstansiPage() {
 
         <Link
           href="/graf"
-          className="inline-flex min-h-[42px] w-fit items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-5 py-2.5 text-[13.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+          className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-5 py-2.5 text-[13.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
         >
           Buka Peta Graf
         </Link>

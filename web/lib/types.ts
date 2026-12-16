@@ -102,6 +102,16 @@ export interface PenjelasanItem {
   pertanyaan: string[];
 }
 
+export interface PenjelasanUmum {
+  label_temuan: string;
+  disclaimer: string;
+  status_pesan: {
+    sampel_kurang: string;
+    data_tidak_tersedia: string;
+    nonaktif: string;
+  };
+}
+
 export interface AgencyGraphNode {
   id: string;
   type: "agency";

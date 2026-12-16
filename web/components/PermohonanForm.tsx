@@ -44,6 +44,13 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
   const [namaPemohon, setNamaPemohon] = useState("");
   const [instansiId, setInstansiId] = useState(resolvedInitialAgencyId);
   const [namaPaket, setNamaPaket] = useState(initialPaketParam);
+  const paramKey = `${resolvedInitialAgencyId}::${initialPaketParam}`;
+  const [syncedParamKey, setSyncedParamKey] = useState(paramKey);
+  if (paramKey !== syncedParamKey) {
+    setSyncedParamKey(paramKey);
+    setInstansiId(resolvedInitialAgencyId);
+    setNamaPaket(initialPaketParam);
+  }
   const [alasan, setAlasan] = useState<string>(TUJUAN_PRESETS[0].text);
   const [copyStatus, setCopyStatus] = useState<"idle" | "copied" | "error">(
     "idle"
@@ -121,7 +128,7 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
   };
 
   return (
-    <section className="rounded-[24px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[36px] sm:p-6">
+    <section className="rounded-[28px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-6 lg:rounded-[60px] lg:p-8">
       <div className="grid gap-5 lg:grid-cols-2 lg:items-stretch lg:gap-6">
         <form
           onSubmit={(e) => e.preventDefault()}
@@ -150,7 +157,7 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
               value={namaPemohon}
               onChange={(e) => setNamaPemohon(e.target.value)}
               placeholder="Nama lengkap Anda"
-              className="min-h-[42px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
             />
           </div>
 
@@ -165,7 +172,7 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
               id="instansi-tujuan"
               value={instansiId}
               onChange={(e) => setInstansiId(e.target.value)}
-              className="min-h-[42px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell"
+              className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell"
             >
               {agencies.map((agency) => (
                 <option key={agency.id} value={agency.id}>
@@ -188,7 +195,7 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
               value={namaPaket}
               onChange={(e) => setNamaPaket(e.target.value)}
               placeholder="Nama paket atau nomor tender yang ingin ditanyakan"
-              className="min-h-[42px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
             />
           </div>
 
@@ -200,7 +207,6 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
               Tujuan penggunaan informasi
             </label>
 
-            {/* Borderless quick preset pills */}
             <div
               role="group"
               aria-label="Template tujuan penggunaan informasi"
@@ -214,7 +220,7 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
                     type="button"
                     aria-pressed={isSelected}
                     onClick={() => setAlasan(preset.text)}
-                    className={`min-h-[34px] rounded-[56px] px-3 py-1 text-[11.5px] font-bold transition-colors ${
+                    className={`min-h-[44px] rounded-[56px] px-3 py-1 text-[11.5px] font-bold transition-colors ${
                       isSelected
                         ? "bg-obsidian-shell text-pure-white"
                         : "bg-transparent text-graphite-fill hover:bg-pure-white hover:text-obsidian-shell"
@@ -246,7 +252,6 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
           </div>
         </form>
 
-        {/* Live preview matched to form height so both cards align bottom-to-bottom on 100% laptop screens */}
         <div className="flex h-full flex-col justify-between gap-4 rounded-[20px] bg-deep-abyss p-5 text-pure-white">
           <div className="flex flex-1 flex-col space-y-2.5">
             <div className="flex items-center justify-between gap-2">
@@ -268,14 +273,14 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
               <button
                 type="button"
                 onClick={handleCopy}
-                className="inline-flex min-h-[42px] items-center justify-center rounded-[56px] bg-neon-pulse px-6 py-2.5 text-[13.5px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-[56px] bg-neon-pulse px-6 py-2.5 text-[13.5px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
               >
                 {copyStatus === "copied" ? "Draf Tersalin" : "Salin Draf"}
               </button>
               <button
                 type="button"
                 onClick={handleDownload}
-                className="inline-flex min-h-[42px] items-center justify-center rounded-[56px] bg-obsidian-shell px-6 py-2.5 text-[13.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-[56px] bg-obsidian-shell px-6 py-2.5 text-[13.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
               >
                 Unduh .txt
               </button>

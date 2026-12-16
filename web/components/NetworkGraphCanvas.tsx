@@ -6,13 +6,14 @@ import cytoscape, {
   type EdgeCollection,
   type ElementDefinition,
   type EventObject,
+  type NodeSingular,
 } from "cytoscape";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   buildAgencyNodeLogoUri,
   buildVendorNodeLogoUri,
 } from "@/lib/entityEmblems";
-import { formatRupiahRingkas } from "@/lib/format";
+import { buildEdgeKey, formatRupiahRingkas } from "@/lib/format";
 import type {
   AgencySummary,
   GraphData,
@@ -20,12 +21,6 @@ import type {
   GraphNode,
   TingkatPerhatian,
 } from "@/lib/types";
-
-type ExtendedEdgeStyle = Omit<Css.Edge, "curve-style" | "taxi-direction"> & {
-  "curve-style"?: Css.Edge["curve-style"] | "round-taxi";
-  "taxi-direction"?: Css.Edge["taxi-direction"] | string;
-  "taxi-radius"?: number;
-};
 
 export interface NetworkGraphCanvasProps {
   graph: GraphData;
@@ -79,25 +74,169 @@ function formatTingkatLabel(tingkat: TingkatPerhatian | null): string {
   return "Belum cukup";
 }
 
-function resolveTaxiDirection(
-  source: GraphNode | undefined,
-  target: GraphNode | undefined,
-  index: number
-): string {
-  if (!source || !target) return "auto";
-  const dx = target.x - source.x;
-  const dy = target.y - source.y;
-  if (Math.abs(dy) < 42) {
-    return index % 2 === 0 ? "upward" : "downward";
-  }
-  if (Math.abs(dx) < 42) {
-    return index % 2 === 0 ? "rightward" : "leftward";
-  }
-  return "auto";
+interface StructuredLayoutResult {
+  positions: Map<string, { x: number; y: number }>;
+  vendorDegree: Map<string, number>;
 }
 
-export function buildEdgeKey(edge: GraphEdge, idx: number): string {
-  return `edge-${idx}-${edge.source}-${edge.target}`;
+/** Arrange agency hubs in a staggered grid with exclusive vendors on radial rings and shared vendors at agency centroids. */
+function computeStructuredPositions(
+  nodes: GraphNode[],
+  edges: GraphEdge[]
+): StructuredLayoutResult {
+  const nodeById = new Map(nodes.map((n) => [n.id, n]));
+  const agencies = nodes.filter((n) => n.type === "agency");
+  const vendors = nodes.filter((n) => n.type === "vendor");
+
+  const agencyVendors = new Map<string, string[]>();
+  const vendorAgencies = new Map<string, string[]>();
+  const vendorDegree = new Map<string, number>();
+
+  for (const edge of edges) {
+    const src = nodeById.get(edge.source);
+    const dst = nodeById.get(edge.target);
+    if (!src || !dst) continue;
+    if (src.type === "agency" && dst.type === "vendor") {
+      const av = agencyVendors.get(src.id) ?? [];
+      if (!av.includes(dst.id)) av.push(dst.id);
+      agencyVendors.set(src.id, av);
+      const va = vendorAgencies.get(dst.id) ?? [];
+      if (!va.includes(src.id)) va.push(src.id);
+      vendorAgencies.set(dst.id, va);
+    } else if (src.type === "vendor" && dst.type === "agency") {
+      const av = agencyVendors.get(dst.id) ?? [];
+      if (!av.includes(src.id)) av.push(src.id);
+      agencyVendors.set(dst.id, av);
+      const va = vendorAgencies.get(src.id) ?? [];
+      if (!va.includes(dst.id)) va.push(dst.id);
+      vendorAgencies.set(src.id, va);
+    }
+  }
+
+  for (const v of vendors) {
+    vendorDegree.set(v.id, vendorAgencies.get(v.id)?.length ?? 0);
+  }
+
+  const pos = new Map<string, { x: number; y: number }>();
+  const sortedByY = [...agencies].sort((a, b) => a.y - b.y || a.x - b.x);
+  const cols = Math.max(2, Math.ceil(Math.sqrt(Math.max(agencies.length, 1) * 1.55)));
+  const rows = Math.max(1, Math.ceil(agencies.length / cols));
+  const cellX = 380;
+  const cellY = 340;
+
+  for (let r = 0; r < rows; r++) {
+    const band = sortedByY
+      .slice(r * cols, (r + 1) * cols)
+      .sort((a, b) => a.x - b.x);
+    const offsetX = r % 2 === 1 ? cellX * 0.35 : 0;
+    band.forEach((ag, c) => {
+      pos.set(ag.id, { x: c * cellX + offsetX, y: r * cellY });
+    });
+  }
+
+  for (const ag of agencies) {
+    const center = pos.get(ag.id) ?? { x: 0, y: 0 };
+    const exclusive = (agencyVendors.get(ag.id) ?? [])
+      .filter((vid) => (vendorDegree.get(vid) ?? 0) === 1)
+      .sort((a, b) => (nodeById.get(b)?.value ?? 0) - (nodeById.get(a)?.value ?? 0));
+
+    const rings = [exclusive.slice(0, 10), exclusive.slice(10, 26), exclusive.slice(26)];
+    rings.forEach((ring, ringIdx) => {
+      if (ring.length === 0) return;
+      const radius = 88 + ringIdx * 38;
+      const startAngle = -Math.PI / 2 + ringIdx * 0.3;
+      ring.forEach((vid, idx) => {
+        const angle = startAngle + (2 * Math.PI * idx) / ring.length;
+        pos.set(vid, {
+          x: center.x + Math.cos(angle) * radius,
+          y: center.y + Math.sin(angle) * radius,
+        });
+      });
+    });
+  }
+
+  let sharedIdx = 0;
+  let orphanIdx = 0;
+  for (const v of vendors) {
+    const connected = vendorAgencies.get(v.id) ?? [];
+    if (connected.length >= 2) {
+      let cx = 0;
+      let cy = 0;
+      for (const aid of connected) {
+        const ap = pos.get(aid) ?? { x: 0, y: 0 };
+        cx += ap.x;
+        cy += ap.y;
+      }
+      cx /= connected.length;
+      cy /= connected.length;
+      const angle = sharedIdx * 2.39996;
+      sharedIdx++;
+      pos.set(v.id, {
+        x: cx + Math.cos(angle) * 28,
+        y: cy + Math.sin(angle) * 28,
+      });
+    } else if (connected.length === 0) {
+      pos.set(v.id, {
+        x: orphanIdx * 60,
+        y: rows * cellY + 120,
+      });
+      orphanIdx++;
+    }
+  }
+
+  const radiusById = new Map<string, number>();
+  for (const n of nodes) {
+    if (n.type === "agency") {
+      radiusById.set(n.id, 32);
+    } else if ((vendorDegree.get(n.id) ?? 0) >= 2) {
+      radiusById.set(n.id, 17);
+    } else {
+      radiusById.set(n.id, 13);
+    }
+  }
+
+  const ids = nodes.map((n) => n.id);
+  for (let pass = 0; pass < 18; pass++) {
+    for (let i = 0; i < ids.length; i++) {
+      const id1 = ids[i];
+      const p1 = pos.get(id1);
+      if (!p1) continue;
+      const isAgency1 = nodeById.get(id1)?.type === "agency";
+      const r1 = radiusById.get(id1) ?? 14;
+
+      for (let j = i + 1; j < ids.length; j++) {
+        const id2 = ids[j];
+        const p2 = pos.get(id2);
+        if (!p2) continue;
+        const isAgency2 = nodeById.get(id2)?.type === "agency";
+        if (isAgency1 && isAgency2) continue;
+
+        const dx = p2.x - p1.x;
+        const dy = p2.y - p1.y;
+        const dist = Math.hypot(dx, dy) || 0.01;
+        const minDist = r1 + (radiusById.get(id2) ?? 14) + 6;
+        if (dist >= minDist) continue;
+
+        const push = (minDist - dist) * 0.55;
+        const ux = dx / dist;
+        const uy = dy / dist;
+        if (!isAgency1 && !isAgency2) {
+          p1.x -= ux * push;
+          p1.y -= uy * push;
+          p2.x += ux * push;
+          p2.y += uy * push;
+        } else if (isAgency1) {
+          p2.x += ux * push * 1.8;
+          p2.y += uy * push * 1.8;
+        } else {
+          p1.x -= ux * push * 1.8;
+          p1.y -= uy * push * 1.8;
+        }
+      }
+    }
+  }
+
+  return { positions: pos, vendorDegree };
 }
 
 export default function NetworkGraphCanvas({
@@ -112,13 +251,17 @@ export default function NetworkGraphCanvas({
   onResetFilter,
 }: NetworkGraphCanvasProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
+  const stageRef = useRef<HTMLDivElement | null>(null);
   const cyRef = useRef<Core | null>(null);
   const onSelectNodeRef = useRef(onSelectNode);
-  const isAnimatedRef = useRef<boolean>(false);
   const normalEdgesRef = useRef<EdgeCollection | null>(null);
   const dominantEdgesRef = useRef<EdgeCollection | null>(null);
+  const isZoomedLabelsRef = useRef<boolean>(false);
+  const prevVisibleKeyRef = useRef<string | null>(null);
+  const isPointerInsideRef = useRef<boolean>(false);
 
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
+  const [focusNeighborsOnly, setFocusNeighborsOnly] = useState<boolean>(false);
   const [isAnimated, setIsAnimated] = useState<boolean>(() => {
     if (typeof window === "undefined") return false;
     if (graph.edges.length > 400) return false;
@@ -138,10 +281,6 @@ export default function NetworkGraphCanvas({
     return () => media.removeEventListener("change", handleChange);
   }, []);
 
-  useEffect(() => {
-    isAnimatedRef.current = isAnimated;
-  }, [isAnimated]);
-
   const agencyMap = useMemo(
     () => new Map(agencies.map((agency) => [agency.id, agency])),
     [agencies]
@@ -150,6 +289,11 @@ export default function NetworkGraphCanvas({
   const nodeMap = useMemo(
     () => new Map(graph.nodes.map((node) => [node.id, node])),
     [graph.nodes]
+  );
+
+  const structuredLayout = useMemo(
+    () => computeStructuredPositions(graph.nodes, graph.edges),
+    [graph.edges, graph.nodes]
   );
 
   const elements = useMemo<ElementDefinition[]>(() => {
@@ -169,22 +313,35 @@ export default function NetworkGraphCanvas({
     const maxEdge = edgeValues.length ? Math.max(...edgeValues) : 1;
 
     const nodeElements: ElementDefinition[] = graph.nodes.map((node) => {
+      const degree = structuredLayout.vendorDegree.get(node.id) ?? 0;
       const size =
         node.type === "agency"
-          ? scaleValue(node.value, minAgency, maxAgency, 56, 72)
-          : scaleValue(node.value, minVendor, maxVendor, 44, 56);
+          ? scaleValue(node.value, minAgency, maxAgency, 46, 62)
+          : degree >= 2
+            ? scaleValue(node.value, minVendor, maxVendor, 24, 32)
+            : scaleValue(node.value, minVendor, maxVendor, 16, 22);
+
+      const canvasLabel =
+        node.type === "agency"
+          ? truncateLabel(node.label.replace(/^Pemda\s+/i, ""), 22)
+          : truncateLabel(node.label, 22);
 
       const logoUri =
         node.type === "agency"
           ? buildAgencyNodeLogoUri(node.label, node.tingkat)
           : buildVendorNodeLogoUri(node.id, node.label);
 
+      const computedPos = structuredLayout.positions.get(node.id) ?? {
+        x: node.x,
+        y: node.y,
+      };
+
       return {
         group: "nodes",
         data: {
           id: node.id,
           nodeType: node.type,
-          label: truncateLabel(node.label),
+          label: canvasLabel,
           fullLabel: node.label,
           value: node.value,
           tingkat:
@@ -192,32 +349,35 @@ export default function NetworkGraphCanvas({
           size,
           logoUri,
         },
-        position: { x: node.x, y: node.y },
+        position: { x: computedPos.x, y: computedPos.y },
       };
     });
 
-    const edgeElements: ElementDefinition[] = graph.edges.map((edge, idx) => {
-      const sourceNode = nodeMap.get(edge.source);
-      const targetNode = nodeMap.get(edge.target);
-
-      return {
-        group: "edges",
-        data: {
-          id: buildEdgeKey(edge, idx),
-          source: edge.source,
-          target: edge.target,
-          value: edge.value,
-          count: edge.count,
-          dominan: edge.dominan ? "true" : "false",
-          tahun: edge.tahun,
-          width: scaleValue(edge.value, minEdge, maxEdge, 2.4, 5.2),
-          taxiDir: resolveTaxiDirection(sourceNode, targetNode, idx),
-        },
-      };
-    });
+    const edgeElements: ElementDefinition[] = graph.edges.map((edge, idx) => ({
+      group: "edges",
+      data: {
+        id: buildEdgeKey(edge, idx),
+        source: edge.source,
+        target: edge.target,
+        value: edge.value,
+        count: edge.count,
+        dominan: edge.dominan ? "true" : "false",
+        tahun: edge.tahun,
+        width: scaleValue(edge.value, minEdge, maxEdge, 1.2, 3.0),
+      },
+    }));
 
     return [...nodeElements, ...edgeElements];
-  }, [graph.edges, graph.nodes, nodeMap]);
+  }, [graph.edges, graph.nodes, structuredLayout]);
+
+  const focusOnElement = useCallback((cy: Core, el: NodeSingular) => {
+    const targetZoom = Math.max(cy.zoom(), 1.05);
+    cy.stop();
+    cy.batch(() => {
+      cy.zoom(targetZoom);
+      cy.center(el);
+    });
+  }, []);
 
   const computeClampedPosition = useCallback(
     (rawX: number, rawY: number): { x: number; y: number } => {
@@ -244,21 +404,15 @@ export default function NetworkGraphCanvas({
     const container = containerRef.current;
     if (!container) return;
 
-    const baseEdgeStyle: ExtendedEdgeStyle = {
+    const baseEdgeStyle: Css.Edge = {
       width: "data(width)",
       "line-color": "#828786",
-      "curve-style": "round-taxi",
-      "taxi-direction": "data(taxiDir)",
-      "taxi-turn": "50%",
-      "taxi-turn-min-distance": 36,
-      "taxi-radius": 18,
-      "line-style": "dashed",
-      "line-dash-pattern": [9, 6],
+      "curve-style": "bezier",
+      "control-point-step-size": 20,
+      "line-style": "solid",
       "line-dash-offset": 0,
-      "target-arrow-shape": "triangle",
-      "target-arrow-color": "#828786",
-      "arrow-scale": 0.9,
-      opacity: 0.84,
+      "target-arrow-shape": "none",
+      opacity: 0.28,
       "overlay-opacity": 0,
     };
 
@@ -268,10 +422,10 @@ export default function NetworkGraphCanvas({
       layout: {
         name: "preset",
         fit: true,
-        padding: 52,
+        padding: 36,
       },
-      userZoomingEnabled: false,
-      minZoom: 0.25,
+      userZoomingEnabled: true,
+      minZoom: 0.15,
       maxZoom: 3.0,
       boxSelectionEnabled: false,
       selectionType: "single",
@@ -281,16 +435,16 @@ export default function NetworkGraphCanvas({
           style: {
             label: "data(label)",
             color: "#ffffff",
-            "font-size": 12,
+            "font-size": 11,
             "font-weight": 700,
             "text-valign": "bottom",
             "text-halign": "center",
-            "text-margin-y": 10,
+            "text-margin-y": 8,
             "text-background-color": "#070f0f",
             "text-background-opacity": 0.92,
             "text-background-padding": "4px",
             "text-background-shape": "roundrectangle",
-            "text-max-width": "148px",
+            "text-max-width": "136px",
             "text-wrap": "ellipsis",
             width: "data(size)",
             height: "data(size)",
@@ -311,6 +465,7 @@ export default function NetworkGraphCanvas({
             "background-height": "84%",
             "border-color": "#b2b6b4",
             "border-width": 2,
+            "z-index": 12,
           },
         },
         {
@@ -340,7 +495,18 @@ export default function NetworkGraphCanvas({
             "background-width": "94%",
             "background-height": "94%",
             "border-color": "#d0d3d3",
-            "border-width": 2,
+            "border-width": 1.5,
+            "font-size": 10,
+            "text-margin-y": 6,
+            "text-opacity": 0,
+            "z-index": 8,
+          },
+        },
+        {
+          selector:
+            'node[nodeType = "vendor"].is-selected, node[nodeType = "vendor"].is-neighbor, node[nodeType = "vendor"].is-hovered, node[nodeType = "vendor"].is-zoomed',
+          style: {
+            "text-opacity": 1,
           },
         },
         {
@@ -352,16 +518,28 @@ export default function NetworkGraphCanvas({
           },
         },
         {
+          selector: "node.is-neighbor",
+          style: {
+            "border-color": "#97ddbc",
+            "border-width": 2.5,
+            "z-index": 24,
+          },
+        },
+        {
           selector: "edge",
-          style: baseEdgeStyle as Css.Edge,
+          style: baseEdgeStyle,
         },
         {
           selector: 'edge[dominan = "true"]',
           style: {
             "line-color": "#ffcd48",
+            "line-style": "dashed",
+            "line-dash-pattern": [10, 5],
+            width: 3.2,
+            "target-arrow-shape": "triangle",
             "target-arrow-color": "#ffcd48",
-            "line-dash-pattern": [12, 6],
-            opacity: 0.96,
+            "arrow-scale": 0.85,
+            opacity: 0.94,
             "z-index": 15,
           },
         },
@@ -369,7 +547,12 @@ export default function NetworkGraphCanvas({
           selector: 'edge.is-connected[dominan = "false"]',
           style: {
             "line-color": "#97ddbc",
+            "line-style": "dashed",
+            "line-dash-pattern": [8, 5],
+            width: 2.6,
+            "target-arrow-shape": "triangle",
             "target-arrow-color": "#97ddbc",
+            "arrow-scale": 0.85,
             opacity: 1,
             "z-index": 20,
           },
@@ -378,7 +561,16 @@ export default function NetworkGraphCanvas({
           selector: 'edge.is-connected[dominan = "true"]',
           style: {
             opacity: 1,
+            width: 3.6,
             "z-index": 22,
+          },
+        },
+        {
+          selector: ".is-dimmed",
+          style: {
+            opacity: 0.12,
+            "text-opacity": 0,
+            "z-index": 1,
           },
         },
         {
@@ -405,6 +597,7 @@ export default function NetworkGraphCanvas({
 
     cy.on("mouseover", "node", (evt: EventObject) => {
       const target = evt.target;
+      target.addClass("is-hovered");
       const id = target.id();
       const node = nodeMap.get(id);
       if (!node) return;
@@ -471,8 +664,75 @@ export default function NetworkGraphCanvas({
       setTooltip(null);
     };
 
-    cy.on("mouseout", "node, edge", hideTooltip);
+    cy.on("mouseout", "node", (evt: EventObject) => {
+      evt.target.removeClass("is-hovered");
+      hideTooltip();
+    });
+    cy.on("mouseout", "edge", hideTooltip);
     cy.on("pan drag", hideTooltip);
+
+    isZoomedLabelsRef.current = cy.zoom() >= 0.75;
+    if (isZoomedLabelsRef.current) {
+      cy.nodes('[nodeType = "vendor"]').addClass("is-zoomed");
+    }
+    cy.on("zoom", () => {
+      const zoomed = cy.zoom() >= 0.75;
+      if (zoomed !== isZoomedLabelsRef.current) {
+        isZoomedLabelsRef.current = zoomed;
+        const vendors = cy.nodes('[nodeType = "vendor"]');
+        if (zoomed) vendors.addClass("is-zoomed");
+        else vendors.removeClass("is-zoomed");
+      }
+    });
+
+    const handleWheel = (event: WheelEvent) => {
+      if (event.deltaY === 0) return;
+      event.preventDefault();
+      event.stopPropagation();
+      setTooltip(null);
+      const factor = event.deltaY < 0 ? 1.14 : 1 / 1.14;
+      const nextZoom = Math.min(Math.max(cy.zoom() * factor, 0.15), 3.0);
+      const rect = container.getBoundingClientRect();
+      cy.zoom({
+        level: nextZoom,
+        renderedPosition: {
+          x: event.clientX - rect.left,
+          y: event.clientY - rect.top,
+        },
+      });
+    };
+    container.addEventListener("wheel", handleWheel, {
+      passive: false,
+      capture: true,
+    });
+
+    let lastWidth = container.clientWidth;
+    let lastHeight = container.clientHeight;
+    const resizeObserver = new ResizeObserver(() => {
+      const nextWidth = container.clientWidth;
+      const nextHeight = container.clientHeight;
+      if (nextWidth <= 0 || nextHeight <= 0) return;
+      if (nextWidth !== lastWidth || nextHeight !== lastHeight) {
+        cy.resize();
+        lastWidth = nextWidth;
+        lastHeight = nextHeight;
+      }
+    });
+    resizeObserver.observe(container);
+
+    return () => {
+      container.removeEventListener("wheel", handleWheel, { capture: true });
+      resizeObserver.disconnect();
+      prevVisibleKeyRef.current = null;
+      normalEdgesRef.current = null;
+      dominantEdgesRef.current = null;
+      cy.destroy();
+      cyRef.current = null;
+    };
+  }, [agencyMap, computeClampedPosition, elements, nodeMap]);
+
+  useEffect(() => {
+    if (!isAnimated) return;
 
     let rafId = 0;
     let lastTick = 0;
@@ -481,11 +741,8 @@ export default function NetworkGraphCanvas({
 
     const animateFrame = (now: number) => {
       rafId = window.requestAnimationFrame(animateFrame);
-      if (!isAnimatedRef.current || document.hidden) {
-        lastTick = now;
-        return;
-      }
-      if (lastTick === 0) {
+      const cy = cyRef.current;
+      if (!cy || document.hidden || lastTick === 0) {
         lastTick = now;
         return;
       }
@@ -508,36 +765,14 @@ export default function NetworkGraphCanvas({
     };
 
     rafId = window.requestAnimationFrame(animateFrame);
-
-    let lastWidth = container.clientWidth;
-    let lastHeight = container.clientHeight;
-    const resizeObserver = new ResizeObserver(() => {
-      const nextWidth = container.clientWidth;
-      const nextHeight = container.clientHeight;
-      if (nextWidth <= 0 || nextHeight <= 0) return;
-      if (nextWidth !== lastWidth || nextHeight !== lastHeight) {
-        cy.resize();
-        const visible = cy.elements().not(".is-hidden");
-        cy.fit(visible.nonempty() ? visible : cy.elements(), 52);
-        lastWidth = nextWidth;
-        lastHeight = nextHeight;
-      }
-    });
-    resizeObserver.observe(container);
-
-    return () => {
-      window.cancelAnimationFrame(rafId);
-      resizeObserver.disconnect();
-      normalEdgesRef.current = null;
-      dominantEdgesRef.current = null;
-      cy.destroy();
-      cyRef.current = null;
-    };
-  }, [agencyMap, computeClampedPosition, elements, nodeMap]);
+    return () => window.cancelAnimationFrame(rafId);
+  }, [isAnimated]);
 
   useEffect(() => {
     const cy = cyRef.current;
     if (!cy) return;
+
+    const nextVisibleKey = `${visibleNodeIds.size}:${visibleEdgeKeys.size}:${[...visibleNodeIds].join(",")}`;
 
     cy.batch(() => {
       cy.nodes().forEach((node) => {
@@ -556,10 +791,17 @@ export default function NetworkGraphCanvas({
       });
     });
 
-    const visible = cy.elements().not(".is-hidden");
-    if (visible.nonempty()) {
-      cy.fit(visible, 52);
+    if (
+      prevVisibleKeyRef.current !== null &&
+      prevVisibleKeyRef.current !== nextVisibleKey
+    ) {
+      const visible = cy.elements().not(".is-hidden");
+      if (visible.nonempty()) {
+        cy.stop();
+        cy.fit(visible, 36);
+      }
     }
+    prevVisibleKeyRef.current = nextVisibleKey;
   }, [visibleEdgeKeys, visibleNodeIds]);
 
   useEffect(() => {
@@ -567,66 +809,120 @@ export default function NetworkGraphCanvas({
     if (!cy) return;
 
     cy.batch(() => {
-      cy.nodes().removeClass("is-selected");
-      cy.edges().removeClass("is-connected");
+      cy.nodes().removeClass("is-selected is-neighbor is-dimmed");
+      cy.edges().removeClass("is-connected is-dimmed");
       if (!selectedNodeId) return;
 
       const selected = cy.getElementById(selectedNodeId);
       if (selected.nonempty()) {
         selected.addClass("is-selected");
         selected.connectedEdges().addClass("is-connected");
+        selected.neighborhood("node").addClass("is-neighbor");
+        if (focusNeighborsOnly) {
+          cy.elements()
+            .difference(selected.closedNeighborhood())
+            .addClass("is-dimmed");
+        }
       }
     });
-  }, [selectedNodeId]);
+
+    if (focusNeighborsOnly && selectedNodeId) {
+      const selected = cy.getElementById(selectedNodeId);
+      if (selected.nonempty() && !selected.hasClass("is-hidden")) {
+        focusOnElement(cy, selected);
+      }
+    }
+  }, [focusNeighborsOnly, focusOnElement, selectedNodeId]);
 
   useEffect(() => {
     const cy = cyRef.current;
     if (!cy || !selectedNodeId || focusNonce === 0) return;
     const el = cy.getElementById(selectedNodeId);
     if (el.nonempty() && !el.hasClass("is-hidden")) {
-      cy.batch(() => {
-        if (cy.zoom() < 1.05) {
-          cy.zoom(1.15);
-        }
-        cy.center(el);
-      });
+      focusOnElement(cy, el);
     }
-  }, [focusNonce, selectedNodeId]);
+  }, [focusNonce, focusOnElement, selectedNodeId]);
 
-  const handleZoomStep = (factor: number) => {
+  const handleZoomStep = useCallback((factor: number) => {
     const cy = cyRef.current;
     if (!cy) return;
-    const nextZoom = Math.min(Math.max(cy.zoom() * factor, 0.25), 3.0);
+    const nextZoom = Math.min(Math.max(cy.zoom() * factor, 0.15), 3.0);
     cy.zoom({
       level: nextZoom,
       renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 },
     });
-  };
+  }, []);
 
-  const handleResetView = () => {
+  const handleResetView = useCallback(() => {
     const cy = cyRef.current;
     if (!cy) return;
 
     cy.batch(() => {
       for (const node of graph.nodes) {
         const el = cy.getElementById(node.id);
+        const computedPos = structuredLayout.positions.get(node.id) ?? {
+          x: node.x,
+          y: node.y,
+        };
         if (el.nonempty()) {
-          el.position({ x: node.x, y: node.y });
+          el.position(computedPos);
         }
       }
     });
 
+    setFocusNeighborsOnly(false);
     const visible = cy.elements().not(".is-hidden");
-    cy.fit(visible.nonempty() ? visible : cy.elements(), 52);
-  };
+    cy.fit(visible.nonempty() ? visible : cy.elements(), 36);
+  }, [graph.nodes, structuredLayout]);
+
+  useEffect(() => {
+    const handleKeyDown = (event: KeyboardEvent) => {
+      const activeEl = document.activeElement as HTMLElement | null;
+      if (
+        activeEl &&
+        (activeEl.tagName === "INPUT" ||
+          activeEl.tagName === "TEXTAREA" ||
+          activeEl.tagName === "SELECT" ||
+          activeEl.isContentEditable)
+      ) {
+        return;
+      }
+
+      const insideStage =
+        isPointerInsideRef.current ||
+        Boolean(stageRef.current?.contains(activeEl));
+      if (!insideStage) return;
+
+      if (
+        event.key === "+" ||
+        event.key === "=" ||
+        event.code === "NumpadAdd"
+      ) {
+        event.preventDefault();
+        handleZoomStep(1.2);
+      } else if (
+        event.key === "-" ||
+        event.key === "_" ||
+        event.code === "NumpadSubtract"
+      ) {
+        event.preventDefault();
+        handleZoomStep(1 / 1.2);
+      } else if (event.key === "0" || event.code === "Numpad0") {
+        event.preventDefault();
+        handleResetView();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [handleResetView, handleZoomStep]);
 
   return (
     <div className="relative flex h-full flex-col justify-between overflow-hidden rounded-[20px] bg-charcoal">
-      {/* Borderless dark canvas toolbar */}
       <div className="flex flex-wrap items-center justify-between gap-2 bg-deep-abyss px-4 py-2 text-[12px] text-fog-border">
         <div className="flex flex-wrap items-center gap-2">
           <span className="font-display text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
-            Kanvas Graf Preset
+            Peta Jaringan
           </span>
           <span aria-hidden="true" className="text-graphite-fill">
             ·
@@ -639,14 +935,28 @@ export default function NetworkGraphCanvas({
         <div
           className="flex flex-wrap items-center gap-1.5 rounded-[56px] bg-charcoal p-1"
           role="group"
-          aria-label="Kontrol kanvas graf"
+          aria-label="Kontrol peta jaringan"
         >
+          <button
+            type="button"
+            onClick={() => setFocusNeighborsOnly((prev) => !prev)}
+            aria-pressed={focusNeighborsOnly}
+            title="Sorot hanya instansi dan penyedia yang terhubung dengan node terpilih"
+            className={`inline-flex min-h-[44px] items-center rounded-[56px] px-3.5 text-[12px] font-bold transition-colors ${
+              focusNeighborsOnly
+                ? "bg-neon-pulse text-obsidian-shell hover:opacity-90"
+                : "bg-obsidian-shell text-fog-border hover:bg-graphite-fill hover:text-pure-white"
+            }`}
+          >
+            Fokus Relasi
+          </button>
+
           <button
             type="button"
             onClick={() => setIsAnimated((prev) => !prev)}
             aria-pressed={isAnimated}
             title={isAnimated ? "Jeda animasi garis" : "Putar animasi garis"}
-            className={`inline-flex min-h-[38px] items-center gap-1.5 rounded-[56px] px-3.5 text-[12px] font-bold transition-colors ${
+            className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-[56px] px-3.5 text-[12px] font-bold transition-colors ${
               isAnimated
                 ? "bg-neon-pulse text-obsidian-shell hover:opacity-90"
                 : "bg-obsidian-shell text-fog-border hover:bg-graphite-fill hover:text-pure-white"
@@ -688,7 +998,7 @@ export default function NetworkGraphCanvas({
             onClick={() => handleZoomStep(1.25)}
             aria-label="Perbesar peta graf"
             title="Perbesar peta graf"
-            className="inline-flex min-h-[38px] min-w-[38px] items-center justify-center rounded-[56px] bg-obsidian-shell px-3 text-[13px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[56px] bg-obsidian-shell px-3 text-[13px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
           >
             +
           </button>
@@ -698,7 +1008,7 @@ export default function NetworkGraphCanvas({
             onClick={() => handleZoomStep(0.8)}
             aria-label="Perkecil peta graf"
             title="Perkecil peta graf"
-            className="inline-flex min-h-[38px] min-w-[38px] items-center justify-center rounded-[56px] bg-obsidian-shell px-3 text-[13px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[56px] bg-obsidian-shell px-3 text-[13px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
           >
             −
           </button>
@@ -706,7 +1016,7 @@ export default function NetworkGraphCanvas({
           <button
             type="button"
             onClick={handleResetView}
-            className="inline-flex min-h-[38px] items-center gap-1.5 rounded-[56px] bg-obsidian-shell px-3.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[56px] bg-obsidian-shell px-3.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
           >
             <svg
               aria-hidden="true"
@@ -726,19 +1036,27 @@ export default function NetworkGraphCanvas({
         </div>
       </div>
 
-      {/* Explicit inline + CSS height adapts to 100% laptop viewport so entire console + Pilih Cepat fit */}
       <div
+        ref={stageRef}
+        tabIndex={0}
+        aria-label="Area peta jaringan, gunakan scroll mouse atau tombol plus dan minus untuk zoom"
+        onPointerEnter={() => {
+          isPointerInsideRef.current = true;
+        }}
+        onPointerLeave={() => {
+          isPointerInsideRef.current = false;
+        }}
         className="graph-stage relative w-full"
         style={{
-          height: "clamp(235px, calc(100dvh - 445px), 400px)",
-          minHeight: "235px",
+          height: "clamp(320px, calc(100dvh - 340px), 520px)",
+          minHeight: "320px",
         }}
       >
         <div
           ref={containerRef}
           aria-label="Peta jaringan interaktif instansi dan penyedia"
           role="img"
-          style={{ width: "100%", height: "100%", minHeight: "235px" }}
+          style={{ width: "100%", height: "100%", minHeight: "320px" }}
           className="h-full w-full cursor-grab active:cursor-grabbing"
         />
 
@@ -791,7 +1109,6 @@ export default function NetworkGraphCanvas({
         )}
       </div>
 
-      {/* Compact single-row legend explaining emblems, shapes, and dominant lines */}
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1 bg-deep-abyss px-4 py-2 text-[11px] font-semibold text-fog-border">
         <span className="inline-flex items-center gap-1.5">
           <span

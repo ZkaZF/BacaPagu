@@ -55,6 +55,27 @@
   --section-gap: 80px;
   --card-padding: 24px;
   --element-gap: 24px;
+  --focus-ring-color: var(--color-neon-pulse);
+}
+
+:is(.bg-mint-frost, .bg-pure-white, .bg-neon-pulse):not(
+    a,
+    button,
+    input,
+    select,
+    textarea
+  ) {
+  --focus-ring-color: var(--color-obsidian-shell);
+}
+
+:is(.bg-obsidian-shell, .bg-deep-abyss, .bg-charcoal):not(
+    a,
+    button,
+    input,
+    select,
+    textarea
+  ) {
+  --focus-ring-color: var(--color-neon-pulse);
 }
 
 @layer base {
@@ -114,7 +135,7 @@
   input:focus-visible,
   select:focus-visible,
   textarea:focus-visible {
-    outline: 2px solid var(--color-neon-pulse);
+    outline: 2px solid var(--focus-ring-color);
     outline-offset: 2px;
   }
 
@@ -157,8 +178,8 @@
 }
 
 .graph-stage {
-  height: clamp(235px, calc(100dvh - 445px), 400px);
-  min-height: 235px;
+  height: clamp(320px, calc(100dvh - 340px), 520px);
+  min-height: 320px;
 }
 
 @media (prefers-reduced-motion: reduce) {

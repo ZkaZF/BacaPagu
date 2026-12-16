@@ -31,10 +31,8 @@ export default function HomePage() {
 
   return (
     <main className="mx-auto max-w-[1200px] space-y-12 px-4 pb-16 pt-4 sm:px-6 sm:pt-6">
-      {/* First viewport locks Hero + Pratinjau + 4 Stats cleanly so the Mint Frost card never peeks half-cut */}
       <div className="flex flex-col justify-center space-y-6 lg:min-h-[calc(100dvh-118px)] lg:space-y-7">
         <section className="space-y-3">
-          {/* Single-line metadata sits above both columns so H1 and Pratinjau card align at top */}
           <p className="text-[11.5px] font-bold uppercase tracking-[0.06em] text-mint-whisper sm:text-[12px]">
             SMART GOVERNANCE · SDG 16 · {meta.cakupan} · SNAPSHOT{" "}
             {meta.versi_data}
@@ -74,7 +72,6 @@ export default function HomePage() {
                 </div>
               </div>
 
-              {/* Disclaimer bottom edge aligns cleanly with Pratinjau card bottom edge */}
               <div
                 role="note"
                 className="rounded-[14px] bg-deep-abyss px-5 py-3.5 text-[13px] font-medium leading-[1.52] text-fog-border"
@@ -91,7 +88,6 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Hero Visual Console aligned top-to-H1 and bottom-to-Catatan */}
             <aside
               aria-label="Pratinjau konsol jaringan"
               className="flex h-full flex-col justify-between gap-3.5 rounded-[24px] bg-deep-abyss p-5 lg:col-span-5"
@@ -178,7 +174,7 @@ export default function HomePage() {
                     </span>
                     <Link
                       href={`/graf?node=${encodeURIComponent(topAgency.id)}`}
-                      className="font-bold text-neon-pulse hover:underline"
+                      className="inline-flex min-h-[44px] items-center font-bold text-neon-pulse hover:underline"
                     >
                       Fokus di graf
                     </Link>
@@ -189,19 +185,19 @@ export default function HomePage() {
               <div className="grid grid-cols-3 gap-2">
                 <Link
                   href="/metodologi#indikator"
-                  className="flex min-h-[42px] items-center justify-center rounded-[12px] bg-mint-whisper px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] text-obsidian-shell transition-opacity hover:opacity-90"
+                  className="flex min-h-[44px] items-center justify-center rounded-[12px] bg-mint-whisper px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] text-obsidian-shell transition-opacity hover:opacity-90"
                 >
                   Konsentrasi
                 </Link>
                 <Link
                   href="/metodologi#indikator"
-                  className="flex min-h-[42px] items-center justify-center rounded-[12px] bg-mint-whisper px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] text-obsidian-shell transition-opacity hover:opacity-90"
+                  className="flex min-h-[44px] items-center justify-center rounded-[12px] bg-mint-whisper px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] text-obsidian-shell transition-opacity hover:opacity-90"
                 >
                   Rasio HPS
                 </Link>
                 <Link
                   href="/metodologi#indikator"
-                  className={`flex min-h-[42px] items-center justify-center rounded-[12px] px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] transition-opacity hover:opacity-90 ${
+                  className={`flex min-h-[44px] items-center justify-center rounded-[12px] px-2 py-1.5 text-center text-[11.5px] font-bold leading-[1.2] transition-opacity hover:opacity-90 ${
                     indikatorConfig.peserta_tunggal.aktif
                       ? "bg-signal-yellow text-obsidian-shell"
                       : "bg-charcoal text-fog-border"
@@ -216,7 +212,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 4-column Stats Band pulled up cleanly into first viewport */}
         <section
           aria-label="Ringkasan statistik snapshot"
           className="grid grid-cols-2 gap-x-6 gap-y-5 border-y border-graphite-fill/70 py-5 md:grid-cols-4"
@@ -266,8 +261,7 @@ export default function HomePage() {
         </section>
       </div>
 
-      {/* Light Content Card (#edf7f5) for dark/light contrast rhythm */}
-      <section className="rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[48px] sm:p-10">
+      <section className="rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-10 lg:rounded-[60px]">
         <div className="flex flex-col gap-4 border-b border-fog-border pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-2xl space-y-2">
             <h2 className="font-display text-[26px] font-extrabold leading-[1.12] tracking-[-0.03em] text-obsidian-shell sm:text-[34px]">

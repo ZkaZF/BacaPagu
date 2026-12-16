@@ -3,12 +3,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BadgeLevel } from "@/components/BadgeLevel";
 import { EntityEmblem } from "@/components/EntityEmblem";
+import { GlossaryTerm } from "@/components/GlossaryTerm";
 import {
   getAgencies,
   getAgencyDetail,
   getIndikatorConfig,
   getMeta,
   getPenjelasanConfig,
+  getPenjelasanUmum,
   getVendorLabelMap,
 } from "@/lib/data";
 import {
@@ -16,7 +18,7 @@ import {
   formatRupiahRingkas,
   isSampleDataset,
 } from "@/lib/format";
-import type { IndikatorMap, StatusIndikator } from "@/lib/types";
+import type { IndikatorMap } from "@/lib/types";
 
 export function generateStaticParams() {
   return getAgencies().map((agency) => ({ id: agency.id }));
@@ -105,13 +107,6 @@ const INDIKATOR_META: Record<
   },
 };
 
-function formatStatusLabel(status: StatusIndikator): string {
-  if (status === "sampel_kurang") {
-    return "Jumlah paket belum mencapai batas sampel minimum";
-  }
-  return "Kolom data sumber belum tersedia pada snapshot ini";
-}
-
 export default async function InstansiDetailPage({
   params,
 }: {
@@ -129,6 +124,7 @@ export default async function InstansiDetailPage({
   const vendorLabelMap = getVendorLabelMap();
   const indikatorConfig = getIndikatorConfig();
   const penjelasanConfig = getPenjelasanConfig();
+  const penjelasanUmum = getPenjelasanUmum();
   const indikatorKeys = Object.keys(INDIKATOR_META) as (keyof IndikatorMap)[];
 
   const maxVendorNilai = Math.max(
@@ -217,32 +213,31 @@ export default async function InstansiDetailPage({
           </div>
         </div>
 
-        {/* Borderless quick section jump strip */}
         <nav
           aria-label="Lompat ke bagian halaman instansi"
           className="scroll-rail flex items-center gap-1.5 overflow-x-auto rounded-[56px] bg-deep-abyss p-1.5"
         >
           <a
             href="#indikator-temuan"
-            className="inline-flex min-h-[40px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
           >
             Indikator I1–I4
           </a>
           <a
             href="#penyedia-teratas"
-            className="inline-flex min-h-[40px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
           >
             5 Penyedia Teratas
           </a>
           <a
             href="#tren-tahunan"
-            className="inline-flex min-h-[40px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
           >
             Tren Tahunan
           </a>
           <a
             href="#paket-terbesar"
-            className="inline-flex min-h-[40px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
           >
             Paket Terbesar
           </a>
@@ -301,7 +296,7 @@ export default async function InstansiDetailPage({
 
       <section
         id="indikator-temuan"
-        className="scroll-mt-28 rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[48px] sm:p-10"
+        className="scroll-mt-28 rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-10 lg:rounded-[60px]"
       >
         <div className="space-y-2 border-b border-fog-border pb-6">
           <h2 className="font-display text-[26px] font-extrabold leading-[1.12] tracking-[-0.03em] text-obsidian-shell sm:text-[34px]">
@@ -341,7 +336,7 @@ export default async function InstansiDetailPage({
             return (
               <article
                 key={key}
-                className="flex flex-col justify-between rounded-[20px] bg-pure-white p-6"
+                className="flex flex-col justify-between rounded-[20px] border border-fog-border bg-pure-white p-6"
               >
                 <div className="space-y-4">
                   <div className="flex flex-wrap items-start justify-between gap-3">
@@ -355,6 +350,11 @@ export default async function InstansiDetailPage({
                       <h3 className="mt-1 font-display text-[21px] font-extrabold tracking-[-0.02em] text-obsidian-shell">
                         {info.judul}
                       </h3>
+                      {key === "rasio_hps" && (
+                        <p className="text-[13px] font-medium text-graphite-fill">
+                          <GlossaryTerm term="HPS" label="Apa itu HPS?" />
+                        </p>
+                      )}
                     </div>
 
                     <span
@@ -400,15 +400,26 @@ export default async function InstansiDetailPage({
 
                   {isOk ? (
                     <div className="space-y-3 text-[14.5px]">
-                      <div className="rounded-[14px] bg-mint-frost p-4">
+                      <span className="inline-flex w-fit rounded-[56px] bg-mint-frost px-3 py-1 text-[12px] font-bold text-obsidian-shell">
+                        {penjelasanUmum.label_temuan}
+                      </span>
+                      <div className="rounded-[10px] bg-mint-frost p-4">
                         <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-                          APA POLANYA &amp; MENGAPA DILIHAT
+                          APA POLANYA
                         </p>
                         <p className="mt-1 font-medium leading-[1.58] text-obsidian-shell">
-                          {polaText} {mengapaText}
+                          {polaText}
                         </p>
                       </div>
-                      <div className="rounded-[14px] bg-mint-frost p-4">
+                      <div className="rounded-[10px] bg-mint-frost p-4">
+                        <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                          MENGAPA DILIHAT
+                        </p>
+                        <p className="mt-1 font-medium leading-[1.58] text-obsidian-shell">
+                          {mengapaText}
+                        </p>
+                      </div>
+                      <div className="rounded-[10px] bg-mint-frost p-4">
                         <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
                           KEMUNGKINAN PENJELASAN LAIN
                         </p>
@@ -424,7 +435,7 @@ export default async function InstansiDetailPage({
                           </ul>
                         )}
                       </div>
-                      <div className="rounded-[14px] bg-mint-frost p-4">
+                      <div className="rounded-[10px] bg-mint-frost p-4">
                         <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
                           HAL YANG BISA DITANYAKAN
                         </p>
@@ -442,16 +453,14 @@ export default async function InstansiDetailPage({
                       </div>
                     </div>
                   ) : !cfg.aktif ? (
-                    <div className="rounded-[14px] bg-mint-frost p-4 text-[14.5px] font-medium leading-[1.6] text-graphite-fill">
-                      Indikator nonaktif pada rilis ini karena data sumber
-                      terkait belum tersedia. Indikator tidak dimasukkan ke
-                      perhitungan skor instansi.
+                    <div className="rounded-[10px] bg-mint-frost p-4 text-[14.5px] font-medium leading-[1.6] text-graphite-fill">
+                      {penjelasanUmum.status_pesan.nonaktif}
                     </div>
                   ) : (
-                    <div className="rounded-[14px] bg-mint-frost p-4 text-[14.5px] font-medium leading-[1.6] text-graphite-fill">
-                      Data belum cukup untuk menilai indikator ini (
-                      {formatStatusLabel(item.status)}). Indikator tidak
-                      dimasukkan ke perhitungan skor instansi.
+                    <div className="rounded-[10px] bg-mint-frost p-4 text-[14.5px] font-medium leading-[1.6] text-graphite-fill">
+                      {item.status === "sampel_kurang"
+                        ? penjelasanUmum.status_pesan.sampel_kurang
+                        : penjelasanUmum.status_pesan.data_tidak_tersedia}
                     </div>
                   )}
                 </div>
@@ -588,6 +597,8 @@ export default async function InstansiDetailPage({
             </h2>
             <p className="mt-1 text-[13.5px] font-medium text-fog-border">
               Daftar paket dengan nilai kontrak tertinggi pada instansi ini.
+              Pilih paket untuk menyusun draf permohonan ke{" "}
+              <GlossaryTerm term="PPID" />.
             </p>
             <div className="mt-5 space-y-3">
               {agency.paket_terbesar.slice(0, 10).map((paket, idx) => {
@@ -615,6 +626,12 @@ export default async function InstansiDetailPage({
                         {formatRupiahPenuh(paket.nilai)}
                       </span>
                     </div>
+                    <Link
+                      href={`/permohonan?instansi=${encodeURIComponent(agency.id)}&paket=${encodeURIComponent(`${paket.nama} (${paket.tahun})`)}`}
+                      className="mt-2 inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+                    >
+                      Tanyakan via PPID
+                    </Link>
                   </div>
                 );
               })}

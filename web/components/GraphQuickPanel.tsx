@@ -9,6 +9,7 @@ import type {
   AgencySummary,
   GraphData,
   GraphNode,
+  IndikatorConfigMap,
   IndikatorMap,
 } from "@/lib/types";
 
@@ -17,6 +18,7 @@ interface GraphQuickPanelProps {
   agencyMap: Map<string, AgencySummary>;
   agencyQuickDetails: Record<string, AgencyQuickDetail>;
   graph: GraphData;
+  indikatorConfig: IndikatorConfigMap;
   isSample: boolean;
 }
 
@@ -34,6 +36,7 @@ export function GraphQuickPanel({
   agencyMap,
   agencyQuickDetails,
   graph,
+  indikatorConfig,
   isSample,
 }: GraphQuickPanelProps) {
   if (!selectedNode) {
@@ -140,6 +143,7 @@ export function GraphQuickPanel({
               <div className="space-y-1.5">
                 {INDICATOR_ROWS.map((row) => {
                   const item = detail.indikator[row.key];
+                  const isActive = indikatorConfig[row.key].aktif;
                   const isOk = item.status === "ok" && item.nilai !== null;
                   const pct = isOk ? Math.round((item.skor ?? 0) * 100) : 0;
 
@@ -150,7 +154,9 @@ export function GraphQuickPanel({
                           {row.label}
                         </span>
                         <span className="font-bold tabular-nums text-pure-white">
-                          {isOk && item.nilai !== null
+                          {!isActive
+                            ? "Nonaktif"
+                            : isOk && item.nilai !== null
                             ? formatPersen(item.nilai)
                             : item.status === "sampel_kurang"
                               ? "Belum cukup"
@@ -213,13 +219,13 @@ export function GraphQuickPanel({
         <div className="space-y-1 border-t border-graphite-fill/60 pt-2">
           <Link
             href={`/instansi/${selectedNode.id}`}
-            className="inline-flex min-h-[38px] w-full items-center justify-center rounded-[56px] bg-neon-pulse px-4 py-1.5 text-[12.5px] font-bold tracking-[-0.01em] text-obsidian-shell transition-opacity hover:opacity-90"
+            className="inline-flex min-h-[44px] w-full items-center justify-center rounded-[56px] bg-neon-pulse px-4 py-1.5 text-[12.5px] font-bold tracking-[-0.01em] text-obsidian-shell transition-opacity hover:opacity-90"
           >
             Buka Detail &amp; Kartu Temuan
           </Link>
           <Link
             href="/metodologi"
-            className="inline-flex min-h-[24px] w-full items-center justify-center text-center text-[11px] font-semibold text-fog-border underline decoration-graphite-fill underline-offset-4 transition-colors hover:text-pure-white hover:decoration-pure-white"
+            className="inline-flex min-h-[44px] w-full items-center justify-center text-center text-[11px] font-semibold text-fog-border underline decoration-graphite-fill underline-offset-4 transition-colors hover:text-pure-white hover:decoration-pure-white"
           >
             Mengapa skor ini muncul? Baca Metodologi
           </Link>
