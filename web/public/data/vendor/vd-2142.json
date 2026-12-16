@@ -1,0 +1,101 @@
+{
+  "id": "vd-2142",
+  "nama": "CV. Langit Biru",
+  "n_kontrak": 22,
+  "total_nilai": 20079499809,
+  "rasio_rata_rata": 0.9777,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 10079446296
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 4,
+      "nilai": 4346542631
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 2400066574
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 1872694815
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 872092153
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 508657340
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pembuatan saluran irigasi Desa Jogoyitnan Kecamatan Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 2917252951,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan TPU Waru Kemiri",
+      "agency_id": "ag-0005",
+      "nilai": 2436970039,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Instalasi Pengolahan Air Limbah dan Jaringannya",
+      "agency_id": "ag-0033",
+      "nilai": 2400066574,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pembangunan/Relokasi Pasar Ampel Tahap II",
+      "agency_id": "ag-0005",
+      "nilai": 2014776520,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lahan Sepanjang Depan Kantor DLH",
+      "agency_id": "ag-0005",
+      "nilai": 1562104915,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Cepogo Tahap V ( Penataan Lahan )",
+      "agency_id": "ag-0005",
+      "nilai": 1073099052,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sarana Air Bersih Paket III Desa Keling, Klepu dan Bandungharjo",
+      "agency_id": "ag-0010",
+      "nilai": 872092153,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Aspal Jalan dari Kembaran - Tegalombo (ruas 151)",
+      "agency_id": "ag-0029",
+      "nilai": 695707637,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan di Jalan Duren",
+      "agency_id": "ag-0005",
+      "nilai": 641223390,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Lingkungan Taman Kridanggo",
+      "agency_id": "ag-0005",
+      "nilai": 557543810,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1419",
+  "nama": "CV. FAJAR PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 3121507045,
+  "rasio_rata_rata": 0.8987,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 3121507045
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan sarana dan prasarana instalasi farmasi (sarana Gedung IPK) (DAK FISIK)",
+      "agency_id": "ag-0007",
+      "nilai": 1715368240,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMPN 3 Kesugihan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 529141517,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Prapagan - Citepus (Prapagan)(Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 444216821,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan DI. Pranji",
+      "agency_id": "ag-0007",
+      "nilai": 432780467,
+      "tahun": 2020
+    }
+  ]
+}

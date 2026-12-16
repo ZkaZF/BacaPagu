@@ -1,0 +1,52 @@
+{
+  "id": "vd-3244",
+  "nama": "CV. Samudra Inti Perkasa",
+  "n_kontrak": 6,
+  "total_nilai": 7213602228,
+  "rasio_rata_rata": 0.9858,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 6,
+      "nilai": 7213602228
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Getas - Kaliputih Kec. Singorojo Kab. Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 4984916714,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Laban - Jungsemi",
+      "agency_id": "ag-0013",
+      "nilai": 989849818,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jl. Cepiring - Botomulyo",
+      "agency_id": "ag-0013",
+      "nilai": 497540005,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi D.I Geblok Desa Purwogondo Kec. Boja",
+      "agency_id": "ag-0013",
+      "nilai": 293390000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Monggang Desa Kliris Kec. Boja",
+      "agency_id": "ag-0013",
+      "nilai": 247702817,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi D.I Srengat Desa Pucakwangi Kec. Pageruyung",
+      "agency_id": "ag-0013",
+      "nilai": 200202874,
+      "tahun": 2020
+    }
+  ]
+}

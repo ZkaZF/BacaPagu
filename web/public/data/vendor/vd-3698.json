@@ -1,0 +1,61 @@
+{
+  "id": "vd-3698",
+  "nama": "CV TIERENT",
+  "n_kontrak": 5,
+  "total_nilai": 2663938298,
+  "rasio_rata_rata": 0.9658,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 1617137500
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 409900000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 336413000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 300487798
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Electric Generating Set Gedung Wanita",
+      "agency_id": "ag-0030",
+      "nilai": 1078935000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Electric Senerating Set",
+      "agency_id": "ag-0030",
+      "nilai": 538202500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Alat Kantor Lainnya (Genset 150 - 170 Kva)",
+      "agency_id": "ag-0036",
+      "nilai": 409900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Genset Puskesmas Margadana",
+      "agency_id": "ag-0035",
+      "nilai": 336413000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan genset",
+      "agency_id": "ag-0033",
+      "nilai": 300487798,
+      "tahun": 2019
+    }
+  ]
+}

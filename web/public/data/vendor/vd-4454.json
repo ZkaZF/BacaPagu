@@ -1,0 +1,40 @@
+{
+  "id": "vd-4454",
+  "nama": "PT. ADI BIMA PRATAMA",
+  "n_kontrak": 4,
+  "total_nilai": 14788736547,
+  "rasio_rata_rata": 0.9644,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 14788736547
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pamulihan - Karangsari Kec. Karangpucung",
+      "agency_id": "ag-0007",
+      "nilai": 4800003469,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Panimbang-Cibalung (rigid) (304) Kec. Cimanggu",
+      "agency_id": "ag-0007",
+      "nilai": 4781031007,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Babakan - Karangsari (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 3813701711,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ciruyung - Sidamulya(418)(Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 1394000360,
+      "tahun": 2022
+    }
+  ]
+}

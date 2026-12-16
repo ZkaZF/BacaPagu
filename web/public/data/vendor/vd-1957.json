@@ -1,0 +1,81 @@
+{
+  "id": "vd-1957",
+  "nama": "CV. KARYA MUDA",
+  "n_kontrak": 10,
+  "total_nilai": 7343778647,
+  "rasio_rata_rata": 0.9336,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 7,
+      "nilai": 6034525717
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 1309252930
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Kertek - Selomerto (ruas 58)",
+      "agency_id": "ag-0029",
+      "nilai": 2492851395,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Bronjong Penahan Banjir Kali Galuh Tanggalan Desa Karangrejo Kecamatan Selomerto Kab. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 961927178,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung SMP N 4 Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 893244453,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kumisik I Desa Traju Kec. Bumijawa",
+      "agency_id": "ag-0026",
+      "nilai": 501501468,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Mangli",
+      "agency_id": "ag-0029",
+      "nilai": 496395560,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Wringin",
+      "agency_id": "ag-0029",
+      "nilai": 495516126,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kepunduhan - Ketileng",
+      "agency_id": "ag-0026",
+      "nilai": 487325306,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Pustu Wringinanom Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 399000441,
+      "tahun": 2019
+    },
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP NU Sunan Kalijaga Adiwerna, 3 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 320426156,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Atap Bangunan Gedung SMP N 3 Kaliwiro",
+      "agency_id": "ag-0029",
+      "nilai": 295590564,
+      "tahun": 2022
+    }
+  ]
+}

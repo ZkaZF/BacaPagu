@@ -1,0 +1,40 @@
+{
+  "id": "vd-0011",
+  "nama": "Adhi Jaya",
+  "n_kontrak": 4,
+  "total_nilai": 2175876577,
+  "rasio_rata_rata": 0.962,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 2175876577
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Drainase Kawasan Nglangon",
+      "agency_id": "ag-0024",
+      "nilai": 817514081,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan Ex Gedung Koperasi",
+      "agency_id": "ag-0024",
+      "nilai": 620655794,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan RTH Eks Pasar Joko Tingkir Nglangon",
+      "agency_id": "ag-0024",
+      "nilai": 440898000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Trotoar Lingkungan Kantor Kecamatan Gesi",
+      "agency_id": "ag-0024",
+      "nilai": 296808702,
+      "tahun": 2021
+    }
+  ]
+}

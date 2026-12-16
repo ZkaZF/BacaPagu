@@ -1,0 +1,34 @@
+{
+  "id": "vd-2396",
+  "nama": "CV MILAN SAKHI",
+  "n_kontrak": 3,
+  "total_nilai": 1679611000,
+  "rasio_rata_rata": 0.9807,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 1679611000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 1 Mojolaban",
+      "agency_id": "ag-0025",
+      "nilai": 969279000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Lawu - Ngasinan",
+      "agency_id": "ag-0025",
+      "nilai": 490835000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Kp.Krenen Ngluwang dan Bangsri Gede,  Rehabilitasi Jalan Kp. Ngluwang  RT 4 RW 4 Kelurahan Kriwen",
+      "agency_id": "ag-0025",
+      "nilai": 219497000,
+      "tahun": 2019
+    }
+  ]
+}

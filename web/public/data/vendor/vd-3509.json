@@ -1,0 +1,34 @@
+{
+  "id": "vd-3509",
+  "nama": "CV. SRI JAYA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 2988237397,
+  "rasio_rata_rata": 0.811,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 2988237397
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": " Pembangunan Ruang Kelas Baru SMP Negeri 3 Bumijawa, 1 ruang (DAK);  Rehabilitasi Ruang Kelas SMP Negeri 3 Bumijawa, 4 ruang (DAK);  Rehabilitasi Laboratorium IPA SMP Negeri 3 Bumijawa, 1 ruang (DAK);  Rehabilitasi Ruang Guru SMP Negeri 3 Bumijawa, 1 ruang (DAK);  Reahbilitasi Ruang Tata Usaha SMP Negeri 3 Bumijawa, 1 ruang (DAK);  Rehabilitasi Ruang KepalaSekolah SMP Negeri 3 Bumijawa, 1 ruang (DAK);  Rehabilitasi toilet (jamban) SMP Negeri 3 Bumijawa, 3 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1382489000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas dengan tingkat Kerusakan minimal sedang beserta perabotnya (DAK) - SDN Cerih 01 Kec. Jatinegara, 6 Ruang ; Rehabilitasi Ruang Guru ; Rehabilitasi Sedang/Berat Ruang Guru SD Negeri Cerih 01 Kec. Jatinegara (DAK) ; Rehabilitasi Ruang Kepala Sekolah - Rehabilitasi Sedang/Berat Ruang Kepala Sekolah/Pimpinan SD Negeri Cerih 01 Kec. Jatinegara (DAK) ; Rehabilitasi Sedang/Berat Laboratorium Sekolah Dasar - Rehabilitasi ruang laboratorium komputer dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK) SDN Cerih 01 Kec. Jatinegara ; Rehabilitasi Sarana,Prasarana dan Utilitas Sekolah - Rehabilitasi Toilet (Jamban) dengan tingkat kerusakan minimal sedang (DAK) SD Negeri Cerih 01, Kec Jatinegara ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah - Pembangunan Sarana, Prasarana dan Utilitas Sekolah SD Negeri Cerih 01 (DAK) ; Pembangunan Ruang Unit Kesehatan Sekolah - Pembangunan Ruang Unit Kesehatan Sekolah SDN Cerih 01 (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 981828300,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Talang (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 623920097,
+      "tahun": 2023
+    }
+  ]
+}

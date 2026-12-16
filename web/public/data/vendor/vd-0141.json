@@ -1,40 +1,50 @@
 {
   "id": "vd-0141",
-  "nama": "CV. ANNAFA PUTRA",
+  "nama": "BIMA AGUNG",
   "n_kontrak": 4,
-  "total_nilai": 1509860576,
-  "rasio_rata_rata": 0.969,
+  "total_nilai": 90829722409,
+  "rasio_rata_rata": 0.7925,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 4,
-      "nilai": 1509860576
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 56888121423
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 20600000000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 13341600986
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Tempel - Jiworejo - Singonegoro",
-      "agency_id": "ag-0004",
-      "nilai": 450381067,
-      "tahun": 2023
+      "nama": "PENGGANTIAN JEMBATAN GANEPO (GALEH - NGRAMPAL) (Kab. Sragen)",
+      "agency_id": "ag-0036",
+      "nilai": 29623624555,
+      "tahun": 2020
     },
     {
-      "nama": "Peningkatan Jalan Gabus - Buluroto",
-      "agency_id": "ag-0004",
-      "nilai": 355488316,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Kedunglegok (sungai  serayu)",
+      "agency_id": "ag-0036",
+      "nilai": 27264496868,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Badong - Kenduruhan",
-      "agency_id": "ag-0004",
-      "nilai": 354536159,
-      "tahun": 2023
+      "nama": "Pembangunan Jalan Sugihan - Paluhombo",
+      "agency_id": "ag-0025",
+      "nilai": 20600000000,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas dan Pemasangan Paving SDN 3 Tempurejo Kec. Blora",
-      "agency_id": "ag-0004",
-      "nilai": 349455034,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Ngadirgo - Palir",
+      "agency_id": "ag-0033",
+      "nilai": 13341600986,
+      "tahun": 2021
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "vd-4395",
+  "nama": "PACIFIC KARYATAMA",
+  "n_kontrak": 3,
+  "total_nilai": 1960096620,
+  "rasio_rata_rata": 0.9633,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 1960096620
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Gadingrejo - Rejosari Ruas No. 180",
+      "agency_id": "ag-0029",
+      "nilai": 984553459,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Jalan Sempol - Wonosroyo (234) Kecamatan Sukoharjo/Watumalang KAB. WONOSOBO  (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 745511161,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Senderan Jalan Ruas Kyuni - Tempurejo di Desa Bogoran Kecamatan Sapuran",
+      "agency_id": "ag-0029",
+      "nilai": 230032000,
+      "tahun": 2021
+    }
+  ]
+}

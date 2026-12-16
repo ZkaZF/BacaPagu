@@ -1,0 +1,45 @@
+{
+  "id": "vd-4114",
+  "nama": "GEMAH PRAKOSA",
+  "n_kontrak": 4,
+  "total_nilai": 1526024223,
+  "rasio_rata_rata": 0.9641,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 1148535223
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 377489000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Bandingan Sigaluh",
+      "agency_id": "ag-0001",
+      "nilai": 494746244,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Pangempon Kecamatan Kejobong",
+      "agency_id": "ag-0020",
+      "nilai": 377489000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Bantar Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 346530332,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Balun Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 307258647,
+      "tahun": 2022
+    }
+  ]
+}

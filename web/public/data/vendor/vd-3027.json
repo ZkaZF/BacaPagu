@@ -1,0 +1,58 @@
+{
+  "id": "vd-3027",
+  "nama": "CV. Putro Sembodo",
+  "n_kontrak": 7,
+  "total_nilai": 3523640130,
+  "rasio_rata_rata": 0.9689,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 7,
+      "nilai": 3523640130
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bangunan Gedung PATEN",
+      "agency_id": "ag-0004",
+      "nilai": 1367436322,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi dan Pembangunan Talud Sungai Glandangan Kec. Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 572521668,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ketuwan - Gondel - Mojorembun Kec. kedungtuban/Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 533319151,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pagar TPA Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 365998304,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Perpustakaan SMPN 1 Sambong (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 236504390,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tanggul Pengendali Banjir Kel. Karangboyo Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 224519079,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 2 Sambong (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 223341216,
+      "tahun": 2021
+    }
+  ]
+}

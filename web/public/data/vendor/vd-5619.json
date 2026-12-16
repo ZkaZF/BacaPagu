@@ -1,0 +1,101 @@
+{
+  "id": "vd-5619",
+  "nama": "PT. YUDHA PERKASA KONSULTAN",
+  "n_kontrak": 11,
+  "total_nilai": 2111057450,
+  "rasio_rata_rata": 0.7031,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 882713750
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 433449450
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 360087350
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 180950000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 152856000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 101000900
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Review DED Pembangunan Gedung Pertemuan",
+      "agency_id": "ag-0025",
+      "nilai": 333194250,
+      "tahun": 2023
+    },
+    {
+      "nama": "DED  Pasar Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 314268000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Perencanaan Pembuatan DED Taman Budaya",
+      "agency_id": "ag-0025",
+      "nilai": 235251500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Perencanaan Wilayah Timur SMP (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 228324800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Jalan wilayah 4 tahun 2022",
+      "agency_id": "ag-0001",
+      "nilai": 191752500,
+      "tahun": 2022
+    },
+    {
+      "nama": "DED Pembangunan Gedung Dindikpora",
+      "agency_id": "ag-0021",
+      "nilai": 180950000,
+      "tahun": 2019
+    },
+    {
+      "nama": "DED Pasaraya 1",
+      "agency_id": "ag-0032",
+      "nilai": 152856000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Rehabilitasi Sedang / Berat Ruang Kelas SD Wilayah Eks Distrik Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 131762550,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Jalan wilayah 3 tahun 2022",
+      "agency_id": "ag-0001",
+      "nilai": 129315000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Jalan wilayah 1 tahun 2023",
+      "agency_id": "ag-0001",
+      "nilai": 112381950,
+      "tahun": 2022
+    }
+  ]
+}

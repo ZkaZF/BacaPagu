@@ -1,0 +1,34 @@
+{
+  "id": "vd-2547",
+  "nama": "CV. NAD GROUP",
+  "n_kontrak": 3,
+  "total_nilai": 1234152893,
+  "rasio_rata_rata": 0.7944,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1234152893
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sidamulya - Ciklapa (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 595055269,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Cor Beton, Jalan Satria RW. 10, Tritihkulon",
+      "agency_id": "ag-0007",
+      "nilai": 460293034,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Setapak RW 05 Kelurahan Tritih Kulon Kec. Cilacap Utara Kab. Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 178804590,
+      "tahun": 2022
+    }
+  ]
+}

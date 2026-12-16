@@ -1,0 +1,45 @@
+{
+  "id": "vd-4026",
+  "nama": "ZONA MULYA PERSADA, CV",
+  "n_kontrak": 4,
+  "total_nilai": 1385769194,
+  "rasio_rata_rata": 0.8976,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 1124246512
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 261522682
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP NU 01 Jatinegara, 3 ruang (DAK);  Rehabilitasi toilet (jamban) SMP Maarif NU 01 Jatinegara, 2 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 473410792,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi kantor administrasi  SKB SPNF Negeri Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 331580710,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Singkup",
+      "agency_id": "ag-0026",
+      "nilai": 319255010,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan ruang UKS SDN Randugunting 5 (DAK Fisik Reguler 2023),Pembangunan toilet (jamban) SDN Randugunting 5 (DAK Fisik Reguler 2023)",
+      "agency_id": "ag-0035",
+      "nilai": 261522682,
+      "tahun": 2023
+    }
+  ]
+}

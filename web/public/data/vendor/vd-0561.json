@@ -1,22 +1,58 @@
 {
   "id": "vd-0561",
-  "nama": "CV. JAKASUTRA JAYA",
-  "n_kontrak": 1,
-  "total_nilai": 3568379941,
-  "rasio_rata_rata": 0.8709,
+  "nama": "CV.ARISTA KARYA",
+  "n_kontrak": 7,
+  "total_nilai": 9627232298,
+  "rasio_rata_rata": 0.8961,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 1,
-      "nilai": 3568379941
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 9627232298
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi Pasar Ikan PPC Tahap II Kab. Cilacap (Bankeu)",
-      "agency_id": "ag-0007",
-      "nilai": 3568379941,
-      "tahun": 2023
+      "nama": "Peningkatan Ruas TANGGUNGHARJO - PADANG",
+      "agency_id": "ag-0009",
+      "nilai": 3141819457,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas GADOH - GUNUNGTUMPENG",
+      "agency_id": "ag-0009",
+      "nilai": 2272018996,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Sedah   Kemadohbatur R. 48",
+      "agency_id": "ag-0009",
+      "nilai": 1670530644,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Manggarmas-Pahesan R.7 (Bantuan Provinsi Tahun Anggaran 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 988337936,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Glapan - Penadaran R. 322 Kec. Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 590647606,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bangsri   Batas Sragen R. 201",
+      "agency_id": "ag-0009",
+      "nilai": 532149659,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jeketro - Karangrayung Kec. Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 431728000,
+      "tahun": 2021
     }
   ]
 }

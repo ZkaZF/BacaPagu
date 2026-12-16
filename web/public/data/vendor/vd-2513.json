@@ -1,0 +1,51 @@
+{
+  "id": "vd-2513",
+  "nama": "CV. MURAKABI",
+  "n_kontrak": 5,
+  "total_nilai": 4208275924,
+  "rasio_rata_rata": 0.871,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 2939988424
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1268287500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Podourip-Sugihwaras",
+      "agency_id": "ag-0012",
+      "nilai": 1564966095,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Sidomukti Ds. Sidomukti Kec. Kuwarasan",
+      "agency_id": "ag-0012",
+      "nilai": 851509010,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pakan Jadi Ayam Layer",
+      "agency_id": "ag-0036",
+      "nilai": 670687500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Sapi Bakalan",
+      "agency_id": "ag-0036",
+      "nilai": 597600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Bumirejo Ds Bumirejo Kec. Puring ( 177 Ha )",
+      "agency_id": "ag-0012",
+      "nilai": 523513319,
+      "tahun": 2019
+    }
+  ]
+}

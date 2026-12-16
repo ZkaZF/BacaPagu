@@ -1,0 +1,34 @@
+{
+  "id": "vd-3859",
+  "nama": "CV. VIESTHA WIDYA TAMA",
+  "n_kontrak": 3,
+  "total_nilai": 999586157,
+  "rasio_rata_rata": 0.9656,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 999586157
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Susukan 01 Ungaran Timur (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 415269469,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Grompol Desa Jembrak - Dusun Ngesrep Desa  Bendungan Kec. Pabelan Kab. Semarang (PBL. 015)",
+      "agency_id": "ag-0023",
+      "nilai": 296076116,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 1 Bancak (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 288240572,
+      "tahun": 2023
+    }
+  ]
+}

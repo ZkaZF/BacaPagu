@@ -1,44 +1,69 @@
 {
   "id": "vd-0568",
-  "nama": "CV. JATI KARYA",
-  "n_kontrak": 4,
-  "total_nilai": 2579463995,
-  "rasio_rata_rata": 0.8249,
+  "nama": "CV. ARLA NAYATAMA",
+  "n_kontrak": 9,
+  "total_nilai": 4744529159,
+  "rasio_rata_rata": 0.8736,
   "instansi": [
     {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 1468814995
-    },
-    {
-      "agency_id": "ag-0025",
-      "n": 3,
-      "nilai": 1110649000
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 4744529159
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pekerjaan Rehabilitasi Dinding Penahan Tanah Ruas Boyolali - Selo - Jrakah/Bts. Kab. Magelang  (10.14.1)",
-      "agency_id": "ag-0036",
-      "nilai": 1468814995,
+      "nama": "Peningkatan Jalan Cipesing - Garawangi (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 908269721,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Danasri - Mergawati(462)(Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 735456141,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Danasri - Rawaglagah (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 698309453,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Cibatu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 611193653,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SDN Sidakaya 09 Kec. Cilacap Selatan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 495402947,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Binangun- Widarapayung Wetan (Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 438799520,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jalan Delegan - Pabelan, Kec. Kartasura",
-      "agency_id": "ag-0025",
-      "nilai": 455907000,
+      "nama": "Peningkatan D.I Cibeber, Peningkatan D.I Cijulang II",
+      "agency_id": "ag-0007",
+      "nilai": 313604496,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jalan Gabeng - Pindan, Kec. Weru",
-      "agency_id": "ag-0025",
-      "nilai": 375897000,
+      "nama": "Rehabilitasi Ruang Kelas SDN Karangreja 01 dan Karangreja 05 Kec. Cimanggu (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 281672390,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jalan Blerong - Majasto, Kec. Tawangsari",
-      "agency_id": "ag-0025",
-      "nilai": 278845000,
+      "nama": "Peningkatan Jalan Maos Kidul - Kalijaran (Maos)",
+      "agency_id": "ag-0007",
+      "nilai": 261820838,
       "tahun": 2023
     }
   ]

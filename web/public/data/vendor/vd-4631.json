@@ -1,0 +1,34 @@
+{
+  "id": "vd-4631",
+  "nama": "PT. BINA CIPTA RAYA",
+  "n_kontrak": 3,
+  "total_nilai": 7140124273,
+  "rasio_rata_rata": 0.8111,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 3,
+      "nilai": 7140124273
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Petarukan - Klareyan",
+      "agency_id": "ag-0019",
+      "nilai": 2500000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Mulyoharjo (DAK Penugasan Penurunan AKI-AKB)",
+      "agency_id": "ag-0019",
+      "nilai": 2400134769,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jebed - Kendalsari",
+      "agency_id": "ag-0019",
+      "nilai": 2239989504,
+      "tahun": 2023
+    }
+  ]
+}

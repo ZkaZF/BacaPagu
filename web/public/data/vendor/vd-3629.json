@@ -1,0 +1,62 @@
+{
+  "id": "vd-3629",
+  "nama": "CV. SYANUR MANDIRI",
+  "n_kontrak": 6,
+  "total_nilai": 14832957373,
+  "rasio_rata_rata": 0.8901,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 7576858758
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 5580159729
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 1675938886
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan gedung kantor kelurahan sondakan dan Pembangunan rumah dinas kelurahan sondakan",
+      "agency_id": "ag-0034",
+      "nilai": 4177204339,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Konstruksi Taman Cerdas (KEL.PANULARAN)",
+      "agency_id": "ag-0034",
+      "nilai": 3399654419,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Lurah Ngembat Padas",
+      "agency_id": "ag-0024",
+      "nilai": 2912963000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi Pasar Plupuh ( Fisik Bangunan Pasar Plupuh )",
+      "agency_id": "ag-0024",
+      "nilai": 2086896174,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Puskesmas Kutamendala",
+      "agency_id": "ag-0006",
+      "nilai": 1675938886,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Gonggang ( Fisik Bangunan Pasar Gonggang)",
+      "agency_id": "ag-0024",
+      "nilai": 580300555,
+      "tahun": 2020
+    }
+  ]
+}

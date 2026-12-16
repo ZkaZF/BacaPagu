@@ -1,0 +1,28 @@
+{
+  "id": "vd-5391",
+  "nama": "PT. SEMANGAT MUDA",
+  "n_kontrak": 2,
+  "total_nilai": 42047655742,
+  "rasio_rata_rata": 0.9745,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 42047655742
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan dan pelebaran jalan se Kecamatan. Pagedongan",
+      "agency_id": "ag-0001",
+      "nilai": 29182936257,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan se Kecamatan. Bawang",
+      "agency_id": "ag-0001",
+      "nilai": 12864719485,
+      "tahun": 2020
+    }
+  ]
+}

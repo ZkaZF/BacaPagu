@@ -1,51 +1,81 @@
 {
   "id": "vd-1121",
-  "nama": "CV. SRIKANDI",
-  "n_kontrak": 5,
-  "total_nilai": 3558508814,
-  "rasio_rata_rata": 0.862,
+  "nama": "CV. CIPTA KARYA",
+  "n_kontrak": 12,
+  "total_nilai": 13990413753,
+  "rasio_rata_rata": 0.8782,
   "instansi": [
     {
-      "agency_id": "ag-0021",
-      "n": 2,
-      "nilai": 1951169788
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 7600725428
     },
     {
-      "agency_id": "ag-0026",
-      "n": 3,
-      "nilai": 1607339026
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 6389688325
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi SMP Negeri 32 Purworejo",
-      "agency_id": "ag-0021",
-      "nilai": 1512173945,
+      "nama": "Pengadaan Material Wilayah I,Pengadaan Material Wilayah II,Pengadaan Material Wilayah III,Pengadaan Material Wilayah IV,Pengadaan Material Wilayah V",
+      "agency_id": "ag-0029",
+      "nilai": 2825633954,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN LEKSONO - KURIPAN RUAS 250",
+      "agency_id": "ag-0029",
+      "nilai": 1863985117,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI JEMBATAN LUK ULA (WANAYASA-BATUR)",
+      "agency_id": "ag-0036",
+      "nilai": 1807654257,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Wadaslintang - Selokromo",
+      "agency_id": "ag-0036",
+      "nilai": 1417496300,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngadikerso - Rimpak Ruas 138",
+      "agency_id": "ag-0029",
+      "nilai": 1319363241,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Dinding Penahan Tanah Ruas Purbalingga - Bobotsari",
+      "agency_id": "ag-0036",
+      "nilai": 1287997809,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Kapulogo (Ruas Sapuran-Kaliangkrik) Pelebaran",
+      "agency_id": "ag-0036",
+      "nilai": 1202801399,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Long Segment Jl. Resimen 18 (Pekerjaan Non-Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 1121170867,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 4 Bumijawa (DAU Terikat)",
-      "agency_id": "ag-0026",
-      "nilai": 597180000,
-      "tahun": 2023
+      "nama": "Pengaspalan Jalan Kalikarung Kecamatan Kalibawang Kabupaten Wonosobo (Ruas Kalikarung - Jangkrikan No. 175)",
+      "agency_id": "ag-0029",
+      "nilai": 470572249,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Ruang Kelas Baru SD Negeri Tembokluwung 01 Kec. Adiwerna",
-      "agency_id": "ag-0026",
-      "nilai": 561447216,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Wotgalih 02",
-      "agency_id": "ag-0026",
-      "nilai": 448711810,
-      "tahun": 2023
-    },
-    {
-      "nama": "Revitalisasi  SDN Rowodadi Kecamatan Grabag",
-      "agency_id": "ag-0021",
-      "nilai": 438995843,
-      "tahun": 2023
+      "nama": "Belanja Bahan  Jalan Kab. Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 271291350,
+      "tahun": 2021
     }
   ]
 }

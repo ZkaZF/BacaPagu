@@ -1,0 +1,40 @@
+{
+  "id": "vd-4252",
+  "nama": "KARYA PUTRA PEMBINA",
+  "n_kontrak": 4,
+  "total_nilai": 16235634893,
+  "rasio_rata_rata": 0.9855,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 16235634893
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Penungkulan",
+      "agency_id": "ag-0021",
+      "nilai": 5255979700,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Kapasitas Jalan Kemiri  - Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 4390007112,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi  SMP Negeri 10 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 3392008945,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHAB GEDUNG SEKRETARIAT DPRD KABUPATEN PURWOREJO",
+      "agency_id": "ag-0021",
+      "nilai": 3197639136,
+      "tahun": 2023
+    }
+  ]
+}

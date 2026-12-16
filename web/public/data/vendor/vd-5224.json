@@ -1,0 +1,50 @@
+{
+  "id": "vd-5224",
+  "nama": "PT. PEMALANG GEMILANG",
+  "n_kontrak": 4,
+  "total_nilai": 3497644000,
+  "rasio_rata_rata": 0.9516,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 2606644000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 651200000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 239800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan alat antropometri",
+      "agency_id": "ag-0014",
+      "nilai": 1332800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Antropometri KIT",
+      "agency_id": "ag-0014",
+      "nilai": 1273844000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja modal alat laboratorium kesehatan - pengadaan sanitarian kit (DAK Penugasan Stunting)",
+      "agency_id": "ag-0034",
+      "nilai": 651200000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Central Monitor",
+      "agency_id": "ag-0005",
+      "nilai": 239800000,
+      "tahun": 2019
+    }
+  ]
+}

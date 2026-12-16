@@ -1,0 +1,39 @@
+{
+  "id": "vd-0407",
+  "nama": "CV. ALTARA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 2083564051,
+  "rasio_rata_rata": 0.825,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1119990430
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 963573621
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Kedungsapen Kab. Rembang",
+      "agency_id": "ag-0036",
+      "nilai": 1119990430,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna SMP N 1 Kragan",
+      "agency_id": "ag-0022",
+      "nilai": 533880000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium komputer SMP NEGERI 6 REMBANG (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 429693621,
+      "tahun": 2023
+    }
+  ]
+}

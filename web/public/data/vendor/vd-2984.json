@@ -1,0 +1,80 @@
+{
+  "id": "vd-2984",
+  "nama": "CV PUTRA PERKASA",
+  "n_kontrak": 9,
+  "total_nilai": 4355062669,
+  "rasio_rata_rata": 0.9089,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 1914941000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 4,
+      "nilai": 1772294985
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 667826684
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Komplek Batalyon 413",
+      "agency_id": "ag-0025",
+      "nilai": 809597000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Tawangsari - Bulu",
+      "agency_id": "ag-0025",
+      "nilai": 740644000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Kaponan Desa Kaponan Kecamatan Pakis (DAK)",
+      "agency_id": "ag-0016",
+      "nilai": 701279372,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan jar.jalan-bangunan pelengkap kawasan permukiman kumuh Bintaro",
+      "agency_id": "ag-0016",
+      "nilai": 402000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bolomitro",
+      "agency_id": "ag-0016",
+      "nilai": 400000355,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja modal Pengadaan konstruksi/pembelian gedung kantor (Pembangunan gedung kantor)",
+      "agency_id": "ag-0031",
+      "nilai": 387712966,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Mandan - Tanjung",
+      "agency_id": "ag-0025",
+      "nilai": 364700000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Laboratorium SMPN 8 Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 280113718,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Bendung dan Saluran Irigasi D.I. Semantenan",
+      "agency_id": "ag-0016",
+      "nilai": 269015258,
+      "tahun": 2019
+    }
+  ]
+}

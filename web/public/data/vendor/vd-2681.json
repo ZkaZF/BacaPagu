@@ -1,0 +1,39 @@
+{
+  "id": "vd-2681",
+  "nama": "CV PALUGADA SENTOSA",
+  "n_kontrak": 3,
+  "total_nilai": 4603756023,
+  "rasio_rata_rata": 0.8902,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 3224070646
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1379685377
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 3 Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 2586552492,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kutoarjo Bruno/ Bts. Kab.Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 1379685377,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyelesaian Jalan Lingkungan MAKO POLRES Temanggung Tahap II pada tahun 2022",
+      "agency_id": "ag-0027",
+      "nilai": 637518154,
+      "tahun": 2022
+    }
+  ]
+}

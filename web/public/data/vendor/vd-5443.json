@@ -1,0 +1,89 @@
+{
+  "id": "vd-5443",
+  "nama": "PT. STACOPA RAYA",
+  "n_kontrak": 8,
+  "total_nilai": 5253796485,
+  "rasio_rata_rata": 0.9633,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1941202450
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 1059700521
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 948238434
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 495850080
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 429000000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 379805000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja cetak blanko dan formulir adminduk",
+      "agency_id": "ag-0002",
+      "nilai": 1463361350,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan blanko Kartu Keluarga dan Kartu Identitas Anak",
+      "agency_id": "ag-0006",
+      "nilai": 948238434,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Blangko dan Formulir Kependudukan dan Pencatatan Sipil",
+      "agency_id": "ag-0012",
+      "nilai": 742405521,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Cetak",
+      "agency_id": "ag-0004",
+      "nilai": 495850080,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja cetak Kartu Identitas Anak",
+      "agency_id": "ag-0002",
+      "nilai": 477841100,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Cetak Blangko Kartu Identitas Anak (KIA)",
+      "agency_id": "ag-0010",
+      "nilai": 429000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Blangko Kependudukan dan Pencatatan Sipil",
+      "agency_id": "ag-0018",
+      "nilai": 379805000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Cetak Kartu Identitas Anak (KIA)",
+      "agency_id": "ag-0012",
+      "nilai": 317295000,
+      "tahun": 2021
+    }
+  ]
+}

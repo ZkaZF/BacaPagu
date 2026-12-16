@@ -1,0 +1,76 @@
+{
+  "id": "vd-2196",
+  "nama": "CV. LUMAKSANA LOKA",
+  "n_kontrak": 10,
+  "total_nilai": 15225083065,
+  "rasio_rata_rata": 0.9716,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 15225083065
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kapasitas Struktur Jalan Bade - Batangan (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 4394615483,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan menjaga dunia ekonomi agar tetap berjalan melalui pekerjaan pembangunan gedung sarana pendukung fasilitas di perkantoran alun alun utara",
+      "agency_id": "ag-0005",
+      "nilai": 2449400515,
+      "tahun": 2020
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Kacangan Tahap IV",
+      "agency_id": "ag-0005",
+      "nilai": 2183009650,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Fisik Gedung Volley",
+      "agency_id": "ag-0005",
+      "nilai": 1607887265,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan paras - Gedangan - Wonodoyo",
+      "agency_id": "ag-0005",
+      "nilai": 1442438913,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Mliwis - Kluntung",
+      "agency_id": "ag-0005",
+      "nilai": 938600525,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Ampel - Jetis",
+      "agency_id": "ag-0005",
+      "nilai": 931990353,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Lantai Futsal dan Tribun",
+      "agency_id": "ag-0005",
+      "nilai": 459529376,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jaringan Perpipaan SPAM di Desa Karanggatak Kec Klego (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 445000646,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas  SD NEGERI 1 SANGGE",
+      "agency_id": "ag-0005",
+      "nilai": 372610339,
+      "tahun": 2021
+    }
+  ]
+}

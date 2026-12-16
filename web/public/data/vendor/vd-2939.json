@@ -1,0 +1,46 @@
+{
+  "id": "vd-2939",
+  "nama": "CV.PUTRA HARTONO MANDIRI",
+  "n_kontrak": 5,
+  "total_nilai": 3895089339,
+  "rasio_rata_rata": 0.8754,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 3895089339
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Patukgawemulyo - Patukrejomulyo",
+      "agency_id": "ag-0012",
+      "nilai": 2483296792,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Fasilitas TPA Kaligending",
+      "agency_id": "ag-0012",
+      "nilai": 533700297,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Seboro Kecamatan Sadang (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 344913308,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Triwarno Kecamatan Kutowinangun (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 292973548,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium komputer SMPN 3 Kebumen 1 ruang (DAK",
+      "agency_id": "ag-0012",
+      "nilai": 240205394,
+      "tahun": 2022
+    }
+  ]
+}

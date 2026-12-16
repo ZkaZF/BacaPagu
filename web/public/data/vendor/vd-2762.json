@@ -1,0 +1,81 @@
+{
+  "id": "vd-2762",
+  "nama": "CV PERJUANGAN MANDIRI",
+  "n_kontrak": 12,
+  "total_nilai": 5712504165,
+  "rasio_rata_rata": 0.971,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 11,
+      "nilai": 5463175228
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 249328937
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas Ruang Guru Toilet dan Ruang Kepala Sekolah dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 1 Petungkriyono",
+      "agency_id": "ag-0018",
+      "nilai": 1044257000,
+      "tahun": 2022
+    },
+    {
+      "nama": "TENOGO - WANGKELANG",
+      "agency_id": "ag-0018",
+      "nilai": 897320000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer beserta Perabotnya SMPN 1 Petungkriyono",
+      "agency_id": "ag-0018",
+      "nilai": 489947000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Ruang Guru SD Negeri 01 Batursari",
+      "agency_id": "ag-0018",
+      "nilai": 486783000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Serba Guna Polres Pekalongan",
+      "agency_id": "ag-0018",
+      "nilai": 477845000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan pintu pengendali Rob Boyomati",
+      "agency_id": "ag-0018",
+      "nilai": 460000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SMP Satu Atap Mesoyi",
+      "agency_id": "ag-0018",
+      "nilai": 442700238,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 2 PANINGGARAN",
+      "agency_id": "ag-0018",
+      "nilai": 417200000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 1 PANINGGARAN",
+      "agency_id": "ag-0018",
+      "nilai": 277905000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban)  SD Negeri 01 Mesoyi",
+      "agency_id": "ag-0018",
+      "nilai": 254742173,
+      "tahun": 2021
+    }
+  ]
+}

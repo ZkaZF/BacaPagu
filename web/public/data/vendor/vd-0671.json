@@ -1,0 +1,34 @@
+{
+  "id": "vd-0671",
+  "nama": "CV. Atrium Arsitek Konsultan Perancang",
+  "n_kontrak": 3,
+  "total_nilai": 1374384240,
+  "rasio_rata_rata": 0.8866,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1374384240
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "DD DI Bakalan (Kab. Jepara)",
+      "agency_id": "ag-0036",
+      "nilai": 492403770,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perencanaan Konservasi Das Kali Waridin (Kab. Kendal), Kali Welo (Kab. Pekalongan) dan Groundsil Jembatan Kesesi Kali Layangan (Kab. Pemalang dan Kab. Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 452299470,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Zonasi Sungai Bodri",
+      "agency_id": "ag-0036",
+      "nilai": 429681000,
+      "tahun": 2023
+    }
+  ]
+}

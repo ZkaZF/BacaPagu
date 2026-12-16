@@ -1,21 +1,45 @@
 {
   "id": "vd-1102",
-  "nama": "cv. sinar hadi",
-  "n_kontrak": 1,
-  "total_nilai": 5441587880,
-  "rasio_rata_rata": 0.9701,
+  "nama": "CV. CHAKRA BHASKARA",
+  "n_kontrak": 5,
+  "total_nilai": 2320016462,
+  "rasio_rata_rata": 0.9208,
   "instansi": [
     {
-      "agency_id": "ag-0016",
-      "n": 1,
-      "nilai": 5441587880
+      "agency_id": "ag-0027",
+      "n": 5,
+      "nilai": 2320016462
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Bandongan",
-      "agency_id": "ag-0016",
-      "nilai": 5441587880,
+      "nama": "Revitalisasi Zona 1 dan Zona 2 TPA Sanggrahan",
+      "agency_id": "ag-0027",
+      "nilai": 690564414,
+      "tahun": 2020
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI MUNTUNG",
+      "agency_id": "ag-0027",
+      "nilai": 623774022,
+      "tahun": 2023
+    },
+    {
+      "nama": "BELANJA HIBAH BARANG KEPADA BADAN DAN LEMBAGA NIRLABA, SUKARELA DAN SOSIAL YANG TELAH MEMILIKI SURAT KETERANGAN TERDAFTAR DAK AIR MINUM DANUPAYAN",
+      "agency_id": "ag-0027",
+      "nilai": 396190050,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUNG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG SD NEGERI BLIMBING",
+      "agency_id": "ag-0027",
+      "nilai": 364398040,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI RUNG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG SD NEGERI GUNUNGSARI",
+      "agency_id": "ag-0027",
+      "nilai": 245089936,
       "tahun": 2023
     }
   ]

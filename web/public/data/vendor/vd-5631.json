@@ -1,0 +1,57 @@
+{
+  "id": "vd-5631",
+  "nama": "purnama putra wijaya",
+  "n_kontrak": 6,
+  "total_nilai": 67263783722,
+  "rasio_rata_rata": 0.9221,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 4,
+      "nilai": 60293763722
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 6970020000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan se Kecamatan Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 20583821437,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan se Kecamatan Punggelan",
+      "agency_id": "ag-0001",
+      "nilai": 13590033224,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Karangkobar",
+      "agency_id": "ag-0001",
+      "nilai": 13548908134,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 12571000927,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi / Peningkatan Kapasitas Struktur Jalan Panican - Linggamas (DAK)",
+      "agency_id": "ag-0020",
+      "nilai": 4480020000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi / Peningkatan Kapasitas Struktur Jalan Panican - Kemojing (DAK)",
+      "agency_id": "ag-0020",
+      "nilai": 2490000000,
+      "tahun": 2021
+    }
+  ]
+}

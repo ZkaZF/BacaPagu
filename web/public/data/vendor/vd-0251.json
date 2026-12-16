@@ -1,39 +1,61 @@
 {
   "id": "vd-0251",
-  "nama": "CV. BERINGIN JAYA",
-  "n_kontrak": 3,
-  "total_nilai": 9933217435,
-  "rasio_rata_rata": 0.8331,
+  "nama": "CV. ADHI KARYA PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 3320724825,
+  "rasio_rata_rata": 0.8324,
   "instansi": [
     {
-      "agency_id": "ag-0033",
+      "agency_id": "ag-0010",
       "n": 2,
-      "nilai": 9714527435
+      "nilai": 1979738937
     },
     {
-      "agency_id": "ag-0020",
+      "agency_id": "ag-0036",
       "n": 1,
-      "nilai": 218690000
+      "nilai": 614274110
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 490326245
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 236385533
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Rumah Sakit Tipe D Tahap IV (DAU)",
-      "agency_id": "ag-0033",
-      "nilai": 6835680548,
+      "nama": "Peningkatan Fasilitas Docking",
+      "agency_id": "ag-0010",
+      "nilai": 1270849543,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Plajan Kec. Pakisaji Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 708889394,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Sekolah SMK Cabdin V",
+      "agency_id": "ag-0036",
+      "nilai": 614274110,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan pustu kaligawe menjadi puskesmas",
-      "agency_id": "ag-0033",
-      "nilai": 2878846887,
-      "tahun": 2023
+      "nama": "Belanja Hibah Perluasan SPAM Desa Baleharjo Kecamatan Eromoko",
+      "agency_id": "ag-0028",
+      "nilai": 490326245,
+      "tahun": 2022
     },
     {
-      "nama": "Pemenuhan Prasarana SMPN 1 Kejobong (DAU)",
-      "agency_id": "ag-0020",
-      "nilai": 218690000,
-      "tahun": 2023
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Kel. Sawah Besar Kec. Gayamsari",
+      "agency_id": "ag-0033",
+      "nilai": 236385533,
+      "tahun": 2022
     }
   ]
 }

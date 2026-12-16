@@ -1,0 +1,91 @@
+{
+  "id": "vd-5265",
+  "nama": "PT. PRIMA MITRA LAKSANA",
+  "n_kontrak": 16,
+  "total_nilai": 20881637606,
+  "rasio_rata_rata": 0.9551,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 9,
+      "nilai": 10671905267
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 8609549049
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 1206839856
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 393343434
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Kebersihan",
+      "agency_id": "ag-0015",
+      "nilai": 4982265338,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Jasa Cleaning Service Zona 1",
+      "agency_id": "ag-0017",
+      "nilai": 2111922000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Jasa Cleaning Servis RSUD RAA Soewondo Pati Zona 1",
+      "agency_id": "ag-0017",
+      "nilai": 1961971909,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Cleaning Service Zona 2",
+      "agency_id": "ag-0017",
+      "nilai": 1770009803,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Keamanan",
+      "agency_id": "ag-0015",
+      "nilai": 1657045866,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Jasa Cleaning Servis RSUD RAA Soewondo Pati Zona 2",
+      "agency_id": "ag-0017",
+      "nilai": 1631945601,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Security",
+      "agency_id": "ag-0029",
+      "nilai": 1206839856,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Jasa Cleaning Service Zona 1",
+      "agency_id": "ag-0017",
+      "nilai": 1052177267,
+      "tahun": 2021
+    },
+    {
+      "nama": "Biaya Jasa Keamanan",
+      "agency_id": "ag-0015",
+      "nilai": 946148770,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Cleaning Service Zona 2",
+      "agency_id": "ag-0017",
+      "nilai": 873825483,
+      "tahun": 2021
+    }
+  ]
+}

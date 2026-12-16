@@ -1,0 +1,22 @@
+{
+  "id": "vd-5250",
+  "nama": "PT. PP URBAN",
+  "n_kontrak": 1,
+  "total_nilai": 28230511000,
+  "rasio_rata_rata": 0.999,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 28230511000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Terpadu Kabupaten Sukoharjo Tahun 2019",
+      "agency_id": "ag-0025",
+      "nilai": 28230511000,
+      "tahun": 2019
+    }
+  ]
+}

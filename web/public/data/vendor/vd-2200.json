@@ -1,0 +1,52 @@
+{
+  "id": "vd-2200",
+  "nama": "CV. LUMINTU JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 3268636924,
+  "rasio_rata_rata": 0.9236,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 6,
+      "nilai": 3268636924
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pagar",
+      "agency_id": "ag-0004",
+      "nilai": 795855817,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor",
+      "agency_id": "ag-0004",
+      "nilai": 781762829,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan pasar burung Jl. Tuntang Kel. Kedungjenar",
+      "agency_id": "ag-0004",
+      "nilai": 605495000,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI GEDUNG KPU KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 412422995,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja modal rehabilitasi/pemeliharaan gedung kantor yg dikapitalisasi",
+      "agency_id": "ag-0004",
+      "nilai": 339736274,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Sarana dan Prasarana Permukiman Wilayah Blora",
+      "agency_id": "ag-0004",
+      "nilai": 333364009,
+      "tahun": 2019
+    }
+  ]
+}

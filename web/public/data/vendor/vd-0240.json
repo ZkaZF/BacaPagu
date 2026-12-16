@@ -1,0 +1,46 @@
+{
+  "id": "vd-0240",
+  "nama": "CV. ADELLA",
+  "n_kontrak": 5,
+  "total_nilai": 3298382613,
+  "rasio_rata_rata": 0.9613,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 3298382613
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Lingkar Gejlig Kabupaten Pekalongan",
+      "agency_id": "ag-0018",
+      "nilai": 976500000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi sungai buangan tratebang dan buntet",
+      "agency_id": "ag-0018",
+      "nilai": 697618000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet dan Ruang Guru dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 1 Kandangserang",
+      "agency_id": "ag-0018",
+      "nilai": 663097000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Karanganyar - Lolong",
+      "agency_id": "ag-0018",
+      "nilai": 482170000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri 02 Werdi",
+      "agency_id": "ag-0018",
+      "nilai": 478997613,
+      "tahun": 2021
+    }
+  ]
+}

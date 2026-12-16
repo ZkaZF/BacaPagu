@@ -1,0 +1,68 @@
+{
+  "id": "vd-5647",
+  "nama": "PUTRA TIGA SAUDARA",
+  "n_kontrak": 7,
+  "total_nilai": 10924718927,
+  "rasio_rata_rata": 0.8075,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 4973112176
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3991920485
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1959686266
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN SALURAN DEPOK",
+      "agency_id": "ag-0033",
+      "nilai": 2312908023,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 9 Di Kota Salatiga (SMAS Muhammadiyah (Plus) Salatiga) dan Di Kota Semarang (SMAN 6 Semarang) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 2040043851,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Banjarejo - Mojowetan",
+      "agency_id": "ag-0004",
+      "nilai": 1959686266,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Muhammadiyah Kudus dan SMKS NU Hasyim Asyari 2 Kab. Kudus",
+      "agency_id": "ag-0036",
+      "nilai": 1951876634,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN SALURAN JL. TENTARA PELAJAR",
+      "agency_id": "ag-0033",
+      "nilai": 1796611200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambangan",
+      "agency_id": "ag-0033",
+      "nilai": 489031284,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas Sekolah SMP NEGERI 24 SEMARANG (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 374561669,
+      "tahun": 2021
+    }
+  ]
+}

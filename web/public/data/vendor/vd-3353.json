@@ -1,0 +1,52 @@
+{
+  "id": "vd-3353",
+  "nama": "CV. SEKAWAN SENTOSA",
+  "n_kontrak": 6,
+  "total_nilai": 6416664112,
+  "rasio_rata_rata": 0.9171,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 6416664112
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket VII",
+      "agency_id": "ag-0034",
+      "nilai": 1479491565,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Lingkungan dan Drainase Lingkungan Kelurahan Mojosongo (DAK Tematik Pengentasan Permukiman Kumuh Terpadu)",
+      "agency_id": "ag-0034",
+      "nilai": 1448841819,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Jalan Lingkungan",
+      "agency_id": "ag-0034",
+      "nilai": 967172682,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XI",
+      "agency_id": "ag-0034",
+      "nilai": 907232735,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Lingkungan dan Drainase Lingkungan Kelurahan Pajang - DAK Tematik Pengentasan Permukiman Kumuh Terpadu",
+      "agency_id": "ag-0034",
+      "nilai": 878820065,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Peningkatan Saluran Sekunder Perkotaan",
+      "agency_id": "ag-0034",
+      "nilai": 735105246,
+      "tahun": 2022
+    }
+  ]
+}

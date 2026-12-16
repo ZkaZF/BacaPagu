@@ -1,0 +1,46 @@
+{
+  "id": "vd-4995",
+  "nama": "PT. KARUNIA JAYA ELECTRIKA",
+  "n_kontrak": 5,
+  "total_nilai": 1675506449,
+  "rasio_rata_rata": 0.9717,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 1675506449
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Meterisasi LPJU Jalan Nasional ruas Jalan dari Kec. Sidareja sampai dengan Simpang Tiga Kec. Jeruklegi; Rehabilitasi LPJU di Kabupaten Cilacap Ruas Jalan Proliman Tritih sampai dengan Batas Banyumas Jambusari; Rehabilitasi LPJU di Kabupaten Cilacap Ruas Jalan Urip Sumoharjo sampai Sokarno-Hatta; Rehabilitasi LPJU Jl. Stasiun Kec. Maos",
+      "agency_id": "ag-0007",
+      "nilai": 619350000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Abonemen di Kecamatan Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 345499379,
+      "tahun": 2019
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap, di Kecamatan Jeruklegi; Meterisasi LPJU Jl. Tritih Wetan - Gunung Gembor Kec. Jeruklegi, Ds. Tritih Wetan",
+      "agency_id": "ag-0007",
+      "nilai": 242265832,
+      "tahun": 2021
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Sidareja (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Sidareja Kec. Patimuan; Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Sidareja Kec. Kedungreja; Meterisasi LPJU Kec. Patimuan, Ds. Sidamukti)",
+      "agency_id": "ag-0007",
+      "nilai": 236240443,
+      "tahun": 2020
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Sidareja (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Sidareja Kec. Sidareja; Meterisasi LPJU Kec. Sidareja, Ds. Gunungreja, Jl. Klapa Sawit)",
+      "agency_id": "ag-0007",
+      "nilai": 232150795,
+      "tahun": 2020
+    }
+  ]
+}

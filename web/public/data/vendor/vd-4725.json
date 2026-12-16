@@ -1,0 +1,57 @@
+{
+  "id": "vd-4725",
+  "nama": "PT Citra Tunas Medika",
+  "n_kontrak": 6,
+  "total_nilai": 8841944500,
+  "rasio_rata_rata": 0.9356,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 5,
+      "nilai": 8139935300
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 702009200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Habis Pakai (BHP)-Obat",
+      "agency_id": "ag-0014",
+      "nilai": 2474088100,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Obat-obatan",
+      "agency_id": "ag-0014",
+      "nilai": 2037390570,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan Habis Pakai (BHP)- Obat",
+      "agency_id": "ag-0014",
+      "nilai": 1960091800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Obat-obatan sub Kegiatan Pengadaan Obat, Vaksin",
+      "agency_id": "ag-0014",
+      "nilai": 1078740850,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan Obat-obatan",
+      "agency_id": "ag-0024",
+      "nilai": 702009200,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Obat dan Perbekalan Kesehatan RSUD",
+      "agency_id": "ag-0014",
+      "nilai": 589623980,
+      "tahun": 2019
+    }
+  ]
+}

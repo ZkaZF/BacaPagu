@@ -1,0 +1,46 @@
+{
+  "id": "vd-2929",
+  "nama": "CV PUTRA BLORA",
+  "n_kontrak": 5,
+  "total_nilai": 3009642364,
+  "rasio_rata_rata": 0.9645,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 3009642364
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Embung Kelurahan Wulung Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 1308613273,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Sendangrejo Kecamatan Bogorejo (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 483410594,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Gembol Kecamatan Bogorejo (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 475946216,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Kawengan Kecamatan Jepon (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 475660142,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Laboratorium IPA SMPN 2 Tunjungan (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 266012139,
+      "tahun": 2021
+    }
+  ]
+}

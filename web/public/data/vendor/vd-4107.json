@@ -1,0 +1,44 @@
+{
+  "id": "vd-4107",
+  "nama": "GAEBRILIA",
+  "n_kontrak": 3,
+  "total_nilai": 791987166,
+  "rasio_rata_rata": 0.8257,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 306336299
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 286735000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 198915867
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kabukan 02",
+      "agency_id": "ag-0026",
+      "nilai": 306336299,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Perlengkapan Budidaya Ikan dan Benih Ikan untuk Kegiatan Optimalisasi Pemanfaatan Pekarangan",
+      "agency_id": "ag-0036",
+      "nilai": 286735000,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI DAERAH IRIGASI SINDANGHEULA KEC. BANJARHARJO",
+      "agency_id": "ag-0006",
+      "nilai": 198915867,
+      "tahun": 2020
+    }
+  ]
+}

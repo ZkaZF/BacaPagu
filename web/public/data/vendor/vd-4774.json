@@ -1,0 +1,40 @@
+{
+  "id": "vd-4774",
+  "nama": "PT. DWI SEJATI",
+  "n_kontrak": 4,
+  "total_nilai": 14961968096,
+  "rasio_rata_rata": 0.9148,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 14961968096
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Madura - Langensari (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 4540000030,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tritih Lor-Lebeng (Rigid) (53) Kec. Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 4484000471,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan  Wanareja - Serang (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 3587967153,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Saluran Pembuang Manunggal Karangcengis CS (Pembuang Sentul-RSUD (647), Saluran Pembuang Manunggal (644))",
+      "agency_id": "ag-0007",
+      "nilai": 2350000442,
+      "tahun": 2019
+    }
+  ]
+}

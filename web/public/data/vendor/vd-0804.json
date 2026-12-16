@@ -1,22 +1,52 @@
 {
   "id": "vd-0804",
-  "nama": "CV. NALENDRA PUTRA",
-  "n_kontrak": 1,
-  "total_nilai": 5116384135,
-  "rasio_rata_rata": 0.97,
+  "nama": "CV. BEJA SENTOSA",
+  "n_kontrak": 6,
+  "total_nilai": 4115959831,
+  "rasio_rata_rata": 0.9407,
   "instansi": [
     {
-      "agency_id": "ag-0015",
-      "n": 1,
-      "nilai": 5116384135
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 4115959831
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Ngetuk - Ngelo",
-      "agency_id": "ag-0015",
-      "nilai": 5116384135,
+      "nama": "Pengadaan Ternak Kambing",
+      "agency_id": "ag-0007",
+      "nilai": 1745572500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Panawareng - Nusawangkal(523)(Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 484091346,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Jl. Lingkar Kota Adipala  (Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 474359556,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Nusawangkal - Klumprit (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 474124179,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Gandrungmanis - Layansari (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 473471283,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkar Cisagu - Kunci (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 464340967,
+      "tahun": 2021
     }
   ]
 }

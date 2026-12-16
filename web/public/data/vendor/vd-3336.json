@@ -1,0 +1,46 @@
+{
+  "id": "vd-3336",
+  "nama": "CV. SEIA CONS",
+  "n_kontrak": 5,
+  "total_nilai": 3254069500,
+  "rasio_rata_rata": 0.9568,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 3254069500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pra Studi Kelayakan Waduk Bantarkawung Kab. Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 957484000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengawasan Konstruksi Air Baku P.2",
+      "agency_id": "ag-0036",
+      "nilai": 669900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "DD. Sragi Baru (Kab. Pekalongan), S. Bremi dan S. Meduri (Lanjutan) (Kota & Kab. Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 629700500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Alokasi Air di Tiap-tiap Sumber Air di Wilayah Sungai Pemali Comal dan Wilayah Sungai Bodri Kuto",
+      "agency_id": "ag-0036",
+      "nilai": 617006500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perencanaan Embung Plumbon 2 dan Embung Balerante (Kota Semarang, Kab. Klaten)",
+      "agency_id": "ag-0036",
+      "nilai": 379978500,
+      "tahun": 2020
+    }
+  ]
+}

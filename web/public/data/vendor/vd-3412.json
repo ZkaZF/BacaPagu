@@ -1,0 +1,76 @@
+{
+  "id": "vd-3412",
+  "nama": "CV. SETYA BUDI",
+  "n_kontrak": 12,
+  "total_nilai": 9608181665,
+  "rasio_rata_rata": 0.9918,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 12,
+      "nilai": 9608181665
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas JAMBON - JATIHARJO",
+      "agency_id": "ag-0009",
+      "nilai": 3222601046,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SDN 1 NGABENREJO KEC. GROBOGAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1036910834,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 1 SAMBIREJO KEC. WIROSARI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 909366405,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 3 KARANGANYAR (DAK),REHABILITASI BERAT/SEDANG PERPUSTAKAAN SEKOLAH SD NEGERI 3 KARANGANYAR (DAK),REHABILITASI SEDANG/BERAT RUANG GURU SD NEGERI 3 KARANGANYAR KEC. PURWODADI  (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 674500076,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Jatilor Tempuran Kec. Godong (DAK Bidang Irigasi Tahun 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 588153220,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN RUANG UKS SDN WERDOYO KEC. GODONG,PEMBANGUNAN RUANG LABORATORIUM TIK SDN 1 WERDOYO KEC. GODONG,REHABILITASI RUANG JAMBAN/TOILET SDN WERDOYO KEC. GODONG,REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN WEDOYO KEC. GODONG",
+      "agency_id": "ag-0009",
+      "nilai": 570973150,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Ngrijo Kec. Pulokulon (DAK Bidang Irigasi 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 491319671,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Ngrandah - Kenteng",
+      "agency_id": "ag-0009",
+      "nilai": 484680410,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Toroh - Dimoro R.30",
+      "agency_id": "ag-0009",
+      "nilai": 483999376,
+      "tahun": 2020
+    },
+    {
+      "nama": "REVITALISASI SDN 5 PURWODADI KEC. PURWODADI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 426887731,
+      "tahun": 2023
+    }
+  ]
+}

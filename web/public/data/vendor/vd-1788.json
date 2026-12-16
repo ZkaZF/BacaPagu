@@ -1,0 +1,34 @@
+{
+  "id": "vd-1788",
+  "nama": "CV. JASA MUKTI",
+  "n_kontrak": 3,
+  "total_nilai": 1765807623,
+  "rasio_rata_rata": 0.8597,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1765807623
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Salem - Tembongraja",
+      "agency_id": "ag-0006",
+      "nilai": 972003622,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sembunggrugul Kec. Salem (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 397692947,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI JARINGAN IRIGASI DI SUBUH KEC. SIRAMPOG (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 396111054,
+      "tahun": 2021
+    }
+  ]
+}

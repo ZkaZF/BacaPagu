@@ -1,0 +1,74 @@
+{
+  "id": "vd-4146",
+  "nama": "Hokage",
+  "n_kontrak": 8,
+  "total_nilai": 24133234507,
+  "rasio_rata_rata": 0.8925,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 17152971236
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 5,
+      "nilai": 6643708940
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 336554331
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Lasem-Sale/Bts. Prov. Jatim",
+      "agency_id": "ag-0036",
+      "nilai": 8977031785,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Pati-Kayen-Sukolilo",
+      "agency_id": "ag-0036",
+      "nilai": 8175939451,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan RPH Ruminansia dan sarana pendukung RPH Ruminansia (DAK Fisik Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 2758480000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi D.I Lenggi Ds. Dukuhseti, Ds. Banyutowo Kec. Dukuhseti - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 1901818810,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Drainase dan Trotoar Ruas Jalan Wr. Supratman Kec. Juwana Kab. Pati (DID)",
+      "agency_id": "ag-0017",
+      "nilai": 1533557572,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Langgar, Kecamatan Sluke",
+      "agency_id": "ag-0022",
+      "nilai": 336554331,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Pakem Kec. Sukolilo (DAK Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 244955951,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Jimbaran Kec. Kayen (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 204896607,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-3962",
+  "nama": "CV. WIRA BERSAUDARA",
+  "n_kontrak": 5,
+  "total_nilai": 2444184916,
+  "rasio_rata_rata": 0.9098,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 2444184916
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bantuan Sosial Yang Direncanakan Kepada Keluarga - Bantuan Jambanisasi Desa Karangsari Kec. Sruweng, Desa Sidoagung Kec. Sruweng, Desa Plarangan Kec. Karanganyar, Desa Grenggeng Kec. Karanganyar, Desa Kalirejo Kec. Karanggayam, Desa Wonosari Kec. Kebumen, Desa Jatisari Kec. Kebumen, Desa Tanahsari Kec. Kebumen, Desa Tunjungseto Kec. Sempor, Desa Kedungjati Kec. Sempor, Desa Kedungwringin Kec. Sempor",
+      "agency_id": "ag-0012",
+      "nilai": 710006403,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kecot I Desa Wadasmalang, Kec. Karangsambung",
+      "agency_id": "ag-0012",
+      "nilai": 700000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Trotoar di Seputaran Polres Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 530410504,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Widoro Kecamatan Karangsambung (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 263038428,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kalijering Kecamatan Padureso (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 240729581,
+      "tahun": 2021
+    }
+  ]
+}

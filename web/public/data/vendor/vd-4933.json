@@ -1,0 +1,34 @@
+{
+  "id": "vd-4933",
+  "nama": "PT.INTEGRITAS TATA INSANI",
+  "n_kontrak": 3,
+  "total_nilai": 1063210721,
+  "rasio_rata_rata": 0.9811,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 1063210721
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan Jasa Kebersihan dan Keamanan",
+      "agency_id": "ag-0029",
+      "nilai": 419104711,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Kebersihan",
+      "agency_id": "ag-0029",
+      "nilai": 416804960,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Pihak Ketiga Tenaga Teknis Dinas Kearsipan dan Perpustakaan Daerah",
+      "agency_id": "ag-0029",
+      "nilai": 227301050,
+      "tahun": 2021
+    }
+  ]
+}

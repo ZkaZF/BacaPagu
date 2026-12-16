@@ -1,0 +1,57 @@
+{
+  "id": "vd-0577",
+  "nama": "CV. AR ROZAQ",
+  "n_kontrak": 6,
+  "total_nilai": 7863245405,
+  "rasio_rata_rata": 0.8802,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 5,
+      "nilai": 5421011888
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2442233517
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Tinggal Lainnya",
+      "agency_id": "ag-0013",
+      "nilai": 2584659630,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN TERMINAL TIPE B KUTOARJO",
+      "agency_id": "ag-0036",
+      "nilai": 2442233517,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pemeliharaan Tanah-Tanah Non Persil-Tanah Pertanian",
+      "agency_id": "ag-0013",
+      "nilai": 1308497000,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Revitalisasi Pasar Kangkung",
+      "agency_id": "ag-0013",
+      "nilai": 784000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Taman Ungup - ungup Weleri",
+      "agency_id": "ag-0013",
+      "nilai": 431855258,
+      "tahun": 2019
+    },
+    {
+      "nama": "Controlled Landfill TPA Darupono Baru",
+      "agency_id": "ag-0013",
+      "nilai": 312000000,
+      "tahun": 2023
+    }
+  ]
+}

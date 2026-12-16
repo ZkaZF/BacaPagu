@@ -1,0 +1,22 @@
+{
+  "id": "vd-4743",
+  "nama": "PT. DECO CIPTA PRATAMA",
+  "n_kontrak": 1,
+  "total_nilai": 17640459000,
+  "rasio_rata_rata": 0.98,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 17640459000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan dan Pemasangan Penerangan Jalan Umum Tenaga Surya Kabupaten Klaten",
+      "agency_id": "ag-0014",
+      "nilai": 17640459000,
+      "tahun": 2019
+    }
+  ]
+}

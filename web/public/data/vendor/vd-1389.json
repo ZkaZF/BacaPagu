@@ -1,0 +1,45 @@
+{
+  "id": "vd-1389",
+  "nama": "CV. Elektra Anugerah",
+  "n_kontrak": 4,
+  "total_nilai": 3215131501,
+  "rasio_rata_rata": 0.7542,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 2598752652
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 616378849
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "KONSOLIDASI PENGADAAN BELANJA ALAT TULIS KANTOR  PEMERINTAH KOTA SEMARANG  TAHUN 2021(TENDER ITEMIZED ULANG KHUSUS LOT B & LOT C)",
+      "agency_id": "ag-0033",
+      "nilai": 2598752652,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Alat Tulis Kantor Sekrtariat",
+      "agency_id": "ag-0036",
+      "nilai": 227180968,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsolidasi Belanja Alat Tulis Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 200634799,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Alat Tulis Kantor (ATK) Sekretariat Dinas PU SDA TARU Prov. Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 188563082,
+      "tahun": 2020
+    }
+  ]
+}

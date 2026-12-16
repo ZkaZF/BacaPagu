@@ -1,0 +1,78 @@
+{
+  "id": "vd-4545",
+  "nama": "PT ARMADA INTERNATIONAL MOTOR",
+  "n_kontrak": 7,
+  "total_nilai": 10075459997,
+  "rasio_rata_rata": 0.9676,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 8350059997
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 485400000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 465000000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 390000000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 385000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Kendaraan Angkutan Sampah Armroll Truck",
+      "agency_id": "ag-0012",
+      "nilai": 5480999997,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Kendaraan Operasional Kantor dan/atau Lapangan Roda 4 (empat) : Minibus",
+      "agency_id": "ag-0012",
+      "nilai": 2397060000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Alat Angkutan Darat Bermotor Lainnya - Mobil Pelayanan",
+      "agency_id": "ag-0008",
+      "nilai": 485400000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Chassis Kendaraan Operasional ( Amrol dan Kontainer )",
+      "agency_id": "ag-0012",
+      "nilai": 472000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peralatan dan mesin | Kendaraan roda empat Pengadaan kendaraan roda 4",
+      "agency_id": "ag-0016",
+      "nilai": 465000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Dump Truck Standard (APBD Perubahan)",
+      "agency_id": "ag-0007",
+      "nilai": 390000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Dump Truck Pengangkut Sampah",
+      "agency_id": "ag-0006",
+      "nilai": 385000000,
+      "tahun": 2019
+    }
+  ]
+}

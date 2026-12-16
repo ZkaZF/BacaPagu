@@ -1,0 +1,64 @@
+{
+  "id": "vd-2978",
+  "nama": "CV. PUTRA PANDAWA",
+  "n_kontrak": 8,
+  "total_nilai": 6922125987,
+  "rasio_rata_rata": 0.949,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 8,
+      "nilai": 6922125987
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Gedung dan Bangunan Puskesmas Kesesi I",
+      "agency_id": "ag-0018",
+      "nilai": 1865000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi/Penambahan Ruang Puskesmas Kandangserang",
+      "agency_id": "ag-0018",
+      "nilai": 1388931000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungwuni - Karangdadap",
+      "agency_id": "ag-0018",
+      "nilai": 1349268656,
+      "tahun": 2019
+    },
+    {
+      "nama": "Drainase Kepatihan - Wonokerto",
+      "agency_id": "ag-0018",
+      "nilai": 687734000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Banguna RSUD Kesesi Kabupaten Pekalongan",
+      "agency_id": "ag-0018",
+      "nilai": 648262000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pengadaan Pembuatan Gedung Pelayanan Laboratorium Dan TB Puskesmas Bojong II",
+      "agency_id": "ag-0018",
+      "nilai": 396002183,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Toilet dan Rehabilitasi Ruang Kelas SD NEGERI 01 PONOLAWEN",
+      "agency_id": "ag-0018",
+      "nilai": 318000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja modal pengadaan konstruksi/pembelian bangunan Puskesmas Kajen I (Pembangunan Dak Lantai 2 dan RB)",
+      "agency_id": "ag-0018",
+      "nilai": 268928148,
+      "tahun": 2020
+    }
+  ]
+}

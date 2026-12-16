@@ -1,0 +1,46 @@
+{
+  "id": "vd-2823",
+  "nama": "CV PRAMUDITA KANAKA",
+  "n_kontrak": 5,
+  "total_nilai": 3170104485,
+  "rasio_rata_rata": 0.951,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 3170104485
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi DI. Karanglo Kec. Bringin",
+      "agency_id": "ag-0023",
+      "nilai": 1100087000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN BAPI - SUKOHARJO KECAMATAN PABELAN",
+      "agency_id": "ag-0023",
+      "nilai": 1024873000,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI GEDUNG KANTOR KELURAHAN TAMBAKBOYO AMBARAWA",
+      "agency_id": "ag-0023",
+      "nilai": 460126490,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Poncoruso Desa Poncoruso - Dusun Kalikembar Desa Pakopen Kec. Bandungan (BWN 017)",
+      "agency_id": "ag-0023",
+      "nilai": 342874202,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jalan Poros Desa Klero - Desa Butuh - Desa Patemon",
+      "agency_id": "ag-0023",
+      "nilai": 242143793,
+      "tahun": 2022
+    }
+  ]
+}

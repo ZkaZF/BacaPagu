@@ -1,0 +1,68 @@
+{
+  "id": "vd-2305",
+  "nama": "CV. MARGA TRESNA",
+  "n_kontrak": 7,
+  "total_nilai": 9979069399,
+  "rasio_rata_rata": 0.7369,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 5618136224
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 3735125730
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 625807445
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Pati - Gabus Kec. Pati/ Gabus (DAK Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 3763426056,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Damarjati - Damaran",
+      "agency_id": "ag-0010",
+      "nilai": 3198639315,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Tambakromo - Kayen Kec. Tambakromo/Kayen",
+      "agency_id": "ag-0017",
+      "nilai": 664922976,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Winong - Gempolsari Kec. Winong/Gabus",
+      "agency_id": "ag-0017",
+      "nilai": 650332390,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengaspalan Jalan Ds. Wonomerto - Ds. Tombo (Ruas Jalan Pesalakan - Tombo)",
+      "agency_id": "ag-0003",
+      "nilai": 625807445,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Tambakromo - Kayen Kec. Tambakromo/Kayen",
+      "agency_id": "ag-0017",
+      "nilai": 539454802,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN BAWU - MINDAHAN",
+      "agency_id": "ag-0010",
+      "nilai": 536486415,
+      "tahun": 2021
+    }
+  ]
+}

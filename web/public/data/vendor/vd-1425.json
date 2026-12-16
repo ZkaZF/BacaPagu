@@ -1,0 +1,46 @@
+{
+  "id": "vd-1425",
+  "nama": "CV. FANY JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 3469322415,
+  "rasio_rata_rata": 0.9786,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 3469322415
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN GUWOSOBOKERTO - WELAHAN",
+      "agency_id": "ag-0010",
+      "nilai": 970001000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Desa Ngetuk Kec. Nalumsari Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 655350440,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Rajekwesi Kec. Mayong Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 646901789,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Datar Kec. Mayong Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 599063280,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Desa Klepu Kec. Keling Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 598005906,
+      "tahun": 2021
+    }
+  ]
+}

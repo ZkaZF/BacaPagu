@@ -1,0 +1,55 @@
+{
+  "id": "vd-1026",
+  "nama": "CV. CAHAYA ASAZA",
+  "n_kontrak": 4,
+  "total_nilai": 11148845621,
+  "rasio_rata_rata": 0.9155,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 7089906414
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1928118400
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 1824460807
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 306360000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Aset Tetap Dalam Renovasi-Pembangunan RTH Boja",
+      "agency_id": "ag-0013",
+      "nilai": 7089906414,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Halaman Gedung Pandanaran",
+      "agency_id": "ag-0033",
+      "nilai": 1928118400,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Bunderan Underpass",
+      "agency_id": "ag-0002",
+      "nilai": 1824460807,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Spot Taman Krajan Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 306360000,
+      "tahun": 2022
+    }
+  ]
+}

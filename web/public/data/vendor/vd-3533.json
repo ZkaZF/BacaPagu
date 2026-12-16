@@ -1,0 +1,70 @@
+{
+  "id": "vd-3533",
+  "nama": "CV.SUKA MULIA",
+  "n_kontrak": 9,
+  "total_nilai": 7457175941,
+  "rasio_rata_rata": 0.9954,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 9,
+      "nilai": 7457175941
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN BALEROMO-KUNIR ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997548290,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Desa Pilangwetan Kec. Kebonagung Kab. Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 997262433,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Desa Doreng Menuju Desa Solowire (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 997218892,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sarimulyo - Prigi Kecamatan Kebonagung Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997198181,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN DESA SIDOREJO, KARANGAWEN (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 996320790,
+      "tahun": 2020
+    },
+    {
+      "nama": "BETONISASI JALAN POROS DESA TRIMULYO KECAMATAN GUNTUR ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 742499967,
+      "tahun": 2019
+    },
+    {
+      "nama": "BETONISASI JALAN POROS DESA PUNDENARUM KEC KARANGAWEN ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 742445829,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN BALEROMO-BALEREJO KEC. DEMPET KAB. DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 498086512,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Gajah - Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 488595047,
+      "tahun": 2022
+    }
+  ]
+}

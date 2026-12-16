@@ -1,39 +1,34 @@
 {
   "id": "vd-1613",
-  "nama": "RADJA",
+  "nama": "CV. HANGENGUWIWUT",
   "n_kontrak": 3,
-  "total_nilai": 5418113075,
-  "rasio_rata_rata": 0.8842,
+  "total_nilai": 916508624,
+  "rasio_rata_rata": 0.8905,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 1,
-      "nilai": 2726552775
-    },
-    {
-      "agency_id": "ag-0034",
-      "n": 2,
-      "nilai": 2691560300
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 916508624
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Modular Operating Theater (MOT) dan Tata Udara Ruang Operasi Tahap III (RSUD Dr. R. Soedjati S)",
-      "agency_id": "ag-0009",
-      "nilai": 2726552775,
-      "tahun": 2023
+      "nama": "Pengadaan Pembangunan ruang laboratorium komputer beserta perabotnya SMPN 1 Donorojo (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 380776976,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Saluran SMP 3 dan Drainase Kota Lainnya",
-      "agency_id": "ag-0034",
-      "nilai": 1433248176,
-      "tahun": 2023
+      "nama": "Pembangunan Saluran Pembuang Jobokuto",
+      "agency_id": "ag-0010",
+      "nilai": 314531152,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XI",
-      "agency_id": "ag-0034",
-      "nilai": 1258312124,
-      "tahun": 2023
+      "nama": "Rehabilitasi ruang Tata Usaha SMPN 3 Kembang  (DAK SMP 2021)",
+      "agency_id": "ag-0010",
+      "nilai": 221200496,
+      "tahun": 2021
     }
   ]
 }

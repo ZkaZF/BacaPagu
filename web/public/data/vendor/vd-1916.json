@@ -1,0 +1,40 @@
+{
+  "id": "vd-1916",
+  "nama": "CV. KARYA ANGKASA",
+  "n_kontrak": 4,
+  "total_nilai": 13430049952,
+  "rasio_rata_rata": 0.9643,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 13430049952
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Gedong - Kerjo Kidul  (Dana DAK) Kecamatan Ngadirojo Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 5516711000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Mlopoharjo - Pulutan Kulon Kecamatan Wuryantoro (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 3905680952,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN 6 LOKASI HALAMAN PASAR RAKYAT (DID PAKET I) KEGIATAN PENYEDIAAN SARANA DISTRIBUSI PERDAGANGAN  DINAS KUKM DAN PERINDAG KABUPATEN WONOGIRI TAHUN 2021",
+      "agency_id": "ag-0028",
+      "nilai": 2157565000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 3 - REHABILITASI RUANG KELAS, RUANG LABORATORIUM IPA DAN JAMBAN PADA SMPN 3 SIDOHARJO DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 1850093000,
+      "tahun": 2021
+    }
+  ]
+}

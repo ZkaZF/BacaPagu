@@ -1,39 +1,45 @@
 {
   "id": "vd-0507",
-  "nama": "CV. GUNUNG GAJAH",
-  "n_kontrak": 3,
-  "total_nilai": 2065137500,
-  "rasio_rata_rata": 0.8493,
+  "nama": "CV. ANUGRAH ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 1657375977,
+  "rasio_rata_rata": 0.9665,
   "instansi": [
     {
-      "agency_id": "ag-0019",
-      "n": 2,
-      "nilai": 1830611500
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1393475977
     },
     {
-      "agency_id": "ag-0014",
+      "agency_id": "ag-0010",
       "n": 1,
-      "nilai": 234526000
+      "nilai": 263900000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengembangan Jaringan Perpipaan SPAM Kel.Petarukan Kec.Petarukan Kab.Pemalang",
-      "agency_id": "ag-0019",
-      "nilai": 1211999500,
+      "nama": "Revitalisasi SMPN 2 Dayeuhluhur (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 653131589,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi D.I. Rowokajar DAK TA. 2023",
-      "agency_id": "ag-0019",
-      "nilai": 618612000,
+      "nama": "Revitalisasi SMPN Satu Atap 1 Wanareja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 487381412,
       "tahun": 2023
     },
     {
-      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan -  Konstruksi Bangunan Gedung Pendidikan Permanen Sederhana - Penambahan Ruang Kelas Baru",
-      "agency_id": "ag-0014",
-      "nilai": 234526000,
-      "tahun": 2023
+      "nama": "Rehab Rusunawa Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 263900000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SDN Sadahayu 02 Kec. Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 252962976,
+      "tahun": 2022
     }
   ]
 }

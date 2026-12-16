@@ -1,0 +1,34 @@
+{
+  "id": "vd-5795",
+  "nama": "TAPAL KUDA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 1777299839,
+  "rasio_rata_rata": 0.9075,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 1777299839
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "02.2.02.14-Rehabilitasi Ruang Kelas SMPN 9 Pekalongan (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 915901189,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab ruang kelas dan Ruang Guru SDN Sokorejo",
+      "agency_id": "ag-0031",
+      "nilai": 531872650,
+      "tahun": 2021
+    },
+    {
+      "nama": "02.2.01.08 Rehab Ruang Kelas SD Negeri Jenggot (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 329526000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-2634",
+  "nama": "CV. NUR ABADI SEJAHTERA",
+  "n_kontrak": 4,
+  "total_nilai": 1483474819,
+  "rasio_rata_rata": 0.8197,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 1483474819
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Pandean Lamper 01",
+      "agency_id": "ag-0033",
+      "nilai": 478407480,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Pleburan 01 (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 345586852,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Bangetayu Wetan 01",
+      "agency_id": "ag-0033",
+      "nilai": 337434518,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Tambakharjo (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 322045969,
+      "tahun": 2021
+    }
+  ]
+}

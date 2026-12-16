@@ -1,0 +1,76 @@
+{
+  "id": "vd-3779",
+  "nama": "CV. TRI MULIA",
+  "n_kontrak": 12,
+  "total_nilai": 11632032773,
+  "rasio_rata_rata": 0.9913,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 12,
+      "nilai": 11632032773
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gentawangi - Gerduren",
+      "agency_id": "ag-0002",
+      "nilai": 3482483269,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Danayuda",
+      "agency_id": "ag-0002",
+      "nilai": 2177000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Tambak",
+      "agency_id": "ag-0002",
+      "nilai": 1001000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Bantar - Kedungwringin",
+      "agency_id": "ag-0002",
+      "nilai": 895500324,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individu Desa Sumbang, Kebanggan, Ciberem Kec. Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 794256750,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jembatan Kali Kawung No. 24.278.011 Desa Banjaranyar Kec. Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 696500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 4 Kalibagor",
+      "agency_id": "ag-0002",
+      "nilai": 545571635,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Glempang dan Desa Krajan Kec. Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 497537810,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Sungai Arus No. 24.498.002 Desa Sambeng Wetan dan Sambeng Kulon Kec. Kembaran",
+      "agency_id": "ag-0002",
+      "nilai": 496257482,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Rawalo",
+      "agency_id": "ag-0002",
+      "nilai": 485000000,
+      "tahun": 2022
+    }
+  ]
+}

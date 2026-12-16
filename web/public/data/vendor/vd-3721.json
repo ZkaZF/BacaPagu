@@ -1,0 +1,58 @@
+{
+  "id": "vd-3721",
+  "nama": "CV TINAMPI BAROKAH",
+  "n_kontrak": 7,
+  "total_nilai": 2119620000,
+  "rasio_rata_rata": 0.9025,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 7,
+      "nilai": 2119620000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 671932000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kelop",
+      "agency_id": "ag-0014",
+      "nilai": 342992000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 16",
+      "agency_id": "ag-0014",
+      "nilai": 288199000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kalicino",
+      "agency_id": "ag-0014",
+      "nilai": 263249000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Bendung Melikan dan Jetak",
+      "agency_id": "ag-0014",
+      "nilai": 214438000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jaringan Irigasi Paket II",
+      "agency_id": "ag-0014",
+      "nilai": 169715000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jaringan Irigasi Paket III",
+      "agency_id": "ag-0014",
+      "nilai": 169095000,
+      "tahun": 2019
+    }
+  ]
+}

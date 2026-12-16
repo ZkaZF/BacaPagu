@@ -1,0 +1,81 @@
+{
+  "id": "vd-4126",
+  "nama": "GRAHAESTETIKA",
+  "n_kontrak": 13,
+  "total_nilai": 6303322295,
+  "rasio_rata_rata": 0.9212,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 11,
+      "nilai": 5494237452
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 809084843
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Obat Dinas Kesehatan Kota Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 1465643300,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab gedung untuk laboratorium dan garasi",
+      "agency_id": "ag-0036",
+      "nilai": 588638762,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gedung Yos Sudarso",
+      "agency_id": "ag-0032",
+      "nilai": 582707000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja",
+      "agency_id": "ag-0032",
+      "nilai": 535830000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Hanggar TPS3R Bulu Kelurahan Tegalrejo",
+      "agency_id": "ag-0032",
+      "nilai": 492262000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pagar dan Penataan Areal Makam Ngemplak Sisi Timur",
+      "agency_id": "ag-0032",
+      "nilai": 378582152,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan Randuacir (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 364040000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pendopo Kelurahan Kalibening (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 362529000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Shelter UMKM Lanjutan",
+      "agency_id": "ag-0032",
+      "nilai": 361882000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung Kantor BKD",
+      "agency_id": "ag-0032",
+      "nilai": 360075000,
+      "tahun": 2020
+    }
+  ]
+}

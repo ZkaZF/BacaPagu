@@ -1,34 +1,85 @@
 {
   "id": "vd-1146",
-  "nama": "CV. SURYA BHAKTI",
-  "n_kontrak": 3,
-  "total_nilai": 1381279128,
-  "rasio_rata_rata": 0.9393,
+  "nama": "CV. CITRA BERSAMA",
+  "n_kontrak": 9,
+  "total_nilai": 11153364423,
+  "rasio_rata_rata": 0.8183,
   "instansi": [
     {
-      "agency_id": "ag-0027",
-      "n": 3,
-      "nilai": 1381279128
+      "agency_id": "ag-0035",
+      "n": 5,
+      "nilai": 5519225943
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 4581160000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 572978480
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 480000000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Tlogo - Plososari",
-      "agency_id": "ag-0027",
-      "nilai": 506463997,
-      "tahun": 2023
+      "nama": "Rekonstruksi SDN Debong Tengah 2",
+      "agency_id": "ag-0035",
+      "nilai": 2510750037,
+      "tahun": 2019
     },
     {
-      "nama": "Pemeliharaan Berkala Jalan Kranggan - Klepu",
-      "agency_id": "ag-0027",
-      "nilai": 487019860,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Gizi",
+      "agency_id": "ag-0026",
+      "nilai": 2387800000,
+      "tahun": 2022
     },
     {
-      "nama": "Pemeliharaan Berkala Jalan Petirejo - Katekan",
-      "agency_id": "ag-0027",
-      "nilai": 387795271,
-      "tahun": 2023
+      "nama": "Perluasan Gedung Layanan Perpustakaan",
+      "agency_id": "ag-0026",
+      "nilai": 2193360000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Kaligangsa 4",
+      "agency_id": "ag-0035",
+      "nilai": 1361577600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan Genangan Rw I Kel. Kaligangsa",
+      "agency_id": "ag-0035",
+      "nilai": 864380306,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Toilet (jamban) Beserta Sanitasinya SMPN 37",
+      "agency_id": "ag-0033",
+      "nilai": 572978480,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Kejaksaan Negeri Batang",
+      "agency_id": "ag-0003",
+      "nilai": 480000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Paket 7 - Pembangunan Saluran RT.03 - RT.04 RW.1 Kel. Margadana",
+      "agency_id": "ag-0035",
+      "nilai": 396583000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket 27 - Rehabilitasi / Normalisasi Saluran ( Got ) lingkungan di RT 04 / VII Kelurahan Mintaragen",
+      "agency_id": "ag-0035",
+      "nilai": 385935000,
+      "tahun": 2019
     }
   ]
 }

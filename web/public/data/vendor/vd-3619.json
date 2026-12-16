@@ -1,0 +1,52 @@
+{
+  "id": "vd-3619",
+  "nama": "CV. SUSANTO PUTRA",
+  "n_kontrak": 6,
+  "total_nilai": 10940592335,
+  "rasio_rata_rata": 0.8052,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 10940592335
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Lingkungan dan Drainase Lingkungan Tahap II HP. 00001 Kel. Mojo Kec. Pasarkliwon (DAK Reguler)",
+      "agency_id": "ag-0034",
+      "nilai": 6162901136,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung SDN Dadapsari Tahap III (APBD)",
+      "agency_id": "ag-0034",
+      "nilai": 1186087578,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Sarana dan Prasarana TPU Bonoloyo dan TPU Purwoloyo",
+      "agency_id": "ag-0034",
+      "nilai": 1176605764,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Saluran Jl. Mr. Sartono dan Drainase Kota Lainnya",
+      "agency_id": "ag-0034",
+      "nilai": 1143880433,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Rehabilitasi Sedang/Berat Ruang Kelas SMP N 6, SMP N 9 Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 681768729,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Dan Peningkatan Prasarana Rumah Pompa Stasiun Banjir",
+      "agency_id": "ag-0034",
+      "nilai": 589348695,
+      "tahun": 2020
+    }
+  ]
+}

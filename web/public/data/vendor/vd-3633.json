@@ -1,0 +1,68 @@
+{
+  "id": "vd-3633",
+  "nama": "CV. TAKDIR DJAYA",
+  "n_kontrak": 7,
+  "total_nilai": 3880550724,
+  "rasio_rata_rata": 0.8673,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 2088895561
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1268395501
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 523259662
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung SMPN 4 Ampelgading (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 1268395501,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Ketawang 1 Grabag (Paket 4)",
+      "agency_id": "ag-0016",
+      "nilai": 523259662,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dermaji - Sirongge",
+      "agency_id": "ag-0002",
+      "nilai": 496214428,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan Lumbir - Karanggayam",
+      "agency_id": "ag-0002",
+      "nilai": 496026202,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Lab. IPA SMP N 3 Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 465689485,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Baru TK Negeri Tambak",
+      "agency_id": "ag-0002",
+      "nilai": 397191808,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tembok Makam Bantarmangu, Karangmalang Kel. Teluk Kec. Purwokerto Selatan",
+      "agency_id": "ag-0002",
+      "nilai": 233773638,
+      "tahun": 2021
+    }
+  ]
+}

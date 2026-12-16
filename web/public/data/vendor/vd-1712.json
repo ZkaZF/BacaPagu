@@ -1,0 +1,52 @@
+{
+  "id": "vd-1712",
+  "nama": "CV. INDARU",
+  "n_kontrak": 6,
+  "total_nilai": 5191980121,
+  "rasio_rata_rata": 0.8753,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 6,
+      "nilai": 5191980121
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 1 Pekaja, Kec. Kalibagor",
+      "agency_id": "ag-0002",
+      "nilai": 2020593783,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Notog - Jatisaba",
+      "agency_id": "ag-0002",
+      "nilai": 1098163096,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna SMP N 2 Jatilawang",
+      "agency_id": "ag-0002",
+      "nilai": 839330958,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Prasarana Lingkungan RSKMP",
+      "agency_id": "ag-0002",
+      "nilai": 613612957,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru SD Negeri Danaraja",
+      "agency_id": "ag-0002",
+      "nilai": 343857019,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna SMPN 1 Sumbang Tahap 2",
+      "agency_id": "ag-0002",
+      "nilai": 276422308,
+      "tahun": 2022
+    }
+  ]
+}

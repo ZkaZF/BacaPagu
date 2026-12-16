@@ -1,0 +1,46 @@
+{
+  "id": "vd-3899",
+  "nama": "CV WAHYU MULIA",
+  "n_kontrak": 5,
+  "total_nilai": 5530316346,
+  "rasio_rata_rata": 0.8204,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 5530316346
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kelurahan Mojo",
+      "agency_id": "ag-0034",
+      "nilai": 3781346695,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Lanjutan Gedung Pertemuan Kelurahan Banyuanyar",
+      "agency_id": "ag-0034",
+      "nilai": 562534546,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Kawasan Permukiman Kumuh Paket II",
+      "agency_id": "ag-0034",
+      "nilai": 509900417,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas",
+      "agency_id": "ag-0034",
+      "nilai": 399299989,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan (Pembangunan Area Bermain beserta APE Luar Ruang TK PAUD Negeri Pembina Bhineka (DAK),Pembangunan Toilet (jamban) beserta sanitasinya TK Negeri Pembina Banjarsari, TK PAUD Negeri Pembina Bhineka (DAK))",
+      "agency_id": "ag-0034",
+      "nilai": 277234699,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vd-5437",
+  "nama": "PT. SOMATRA POLAREKA SARANA",
+  "n_kontrak": 2,
+  "total_nilai": 16563000244,
+  "rasio_rata_rata": 0.8168,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 16563000244
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Pengembangan Layanan Geriatri, Rehab Medik, Anak dan Tumbuh Kembang Terpadu Tahap 2",
+      "agency_id": "ag-0026",
+      "nilai": 12300000244,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SkyBridge",
+      "agency_id": "ag-0026",
+      "nilai": 4263000000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,56 +1,34 @@
 {
   "id": "vd-1480",
-  "nama": "PT. DUTA BHUANA JAYA",
-  "n_kontrak": 5,
-  "total_nilai": 2052873960,
-  "rasio_rata_rata": 0.8264,
+  "nama": "CV. GARUDA KANUGRAHA",
+  "n_kontrak": 3,
+  "total_nilai": 1732848574,
+  "rasio_rata_rata": 0.8906,
   "instansi": [
     {
-      "agency_id": "ag-0025",
-      "n": 2,
-      "nilai": 872460000
-    },
-    {
-      "agency_id": "ag-0036",
-      "n": 2,
-      "nilai": 843739860
-    },
-    {
-      "agency_id": "ag-0004",
-      "n": 1,
-      "nilai": 336674100
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 1732848574
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penyusunan Dokumen DED Kawasan Wisata Waduk Mulur",
-      "agency_id": "ag-0025",
-      "nilai": 593184000,
-      "tahun": 2023
+      "nama": "Penataan Kawasan Lapangan Tirto",
+      "agency_id": "ag-0031",
+      "nilai": 929217943,
+      "tahun": 2019
     },
     {
-      "nama": "JASA KONSULTAN PENGAWAS PEMBANGUNAN BREAKWATER SISI TIMUR PPP TASIKAGUNG (DAK)",
-      "agency_id": "ag-0036",
-      "nilai": 591880860,
-      "tahun": 2023
+      "nama": "Pembangunan Ruang Kantor  SMP N 11 Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 563989812,
+      "tahun": 2019
     },
     {
-      "nama": "Pengawasan Peningkatan jalan Kunduran - Goa terawang",
-      "agency_id": "ag-0004",
-      "nilai": 336674100,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Jasa Konsultansi Pengawasan Pembangunan Taman Budaya Sukoharjo",
-      "agency_id": "ag-0025",
-      "nilai": 279276000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Jasa Konsultansi Pengawasan Pembangunan SPAM Regional Keburejo (DAK) Paket 3",
-      "agency_id": "ag-0036",
-      "nilai": 251859000,
-      "tahun": 2023
+      "nama": "Perbaikan Saluran Asembinatur Medono",
+      "agency_id": "ag-0031",
+      "nilai": 239640819,
+      "tahun": 2021
     }
   ]
 }

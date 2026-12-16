@@ -1,0 +1,52 @@
+{
+  "id": "vd-3977",
+  "nama": "CV Wishnu Pratama",
+  "n_kontrak": 6,
+  "total_nilai": 7156790252,
+  "rasio_rata_rata": 0.974,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 7156790252
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kontruksi Pemeliharaan Akses Jalan RSUD Semanggi",
+      "agency_id": "ag-0034",
+      "nilai": 2329045150,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket VI",
+      "agency_id": "ag-0034",
+      "nilai": 1482048161,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin / Berkala Jalan Kota",
+      "agency_id": "ag-0034",
+      "nilai": 980279800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket IX",
+      "agency_id": "ag-0034",
+      "nilai": 890565711,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konstruksi Penataan Kawasan Papan Kawruh Tirta",
+      "agency_id": "ag-0034",
+      "nilai": 808808504,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket II",
+      "agency_id": "ag-0034",
+      "nilai": 666042926,
+      "tahun": 2019
+    }
+  ]
+}

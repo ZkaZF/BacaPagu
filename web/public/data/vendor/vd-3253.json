@@ -1,0 +1,63 @@
+{
+  "id": "vd-3253",
+  "nama": "CV. SANI BISONO",
+  "n_kontrak": 7,
+  "total_nilai": 28117909474,
+  "rasio_rata_rata": 0.9186,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 21719904183
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 6398005291
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Jatiroto - Duren - Sidorejo Kecamatan Jatiroto (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 7845826226,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Kopen - Jeporo - Mangunharjo Kecamatan Jatipurno  (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 7653290957,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Dalam Kota Wonogiri Kecamatan Wonogiri (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 6220787000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN AMENITAS DAN ATRAKSI KAWASAN WISATA BAHARI DAN PERAIRAN OMAC (DAK FISIK 2023)",
+      "agency_id": "ag-0014",
+      "nilai": 5190500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Konstruksi gedung 3R beserta sarana pendukung paket 1",
+      "agency_id": "ag-0014",
+      "nilai": 490000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Timbang Sampah",
+      "agency_id": "ag-0014",
+      "nilai": 399527000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja rehab bangunan pasar Puluhwatu",
+      "agency_id": "ag-0014",
+      "nilai": 317978291,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,40 +1,58 @@
 {
   "id": "vd-0724",
-  "nama": "CV. MAPAN JAYA",
-  "n_kontrak": 4,
-  "total_nilai": 2616082000,
-  "rasio_rata_rata": 0.7828,
+  "nama": "CV. BANGKIT KONSTRUKSI",
+  "n_kontrak": 7,
+  "total_nilai": 8595651947,
+  "rasio_rata_rata": 0.976,
   "instansi": [
     {
-      "agency_id": "ag-0025",
-      "n": 4,
-      "nilai": 2616082000
+      "agency_id": "ag-0005",
+      "n": 7,
+      "nilai": 8595651947
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Jalan Kenokorejo - Tepisari",
-      "agency_id": "ag-0025",
-      "nilai": 1469891000,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Bersalin dan Perinatologi (DBHCHT)",
+      "agency_id": "ag-0005",
+      "nilai": 2219350200,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Jalan Sonorejo - Sidowarno",
-      "agency_id": "ag-0025",
-      "nilai": 598939000,
-      "tahun": 2023
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Hewan Purworejo di Jeron Tahap VI ( Drainase )",
+      "agency_id": "ag-0005",
+      "nilai": 1850424934,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi Jalan Bekonang - Tegalmade, Kec. Mojolaban",
-      "agency_id": "ag-0025",
-      "nilai": 281735000,
-      "tahun": 2023
+      "nama": "Pembangunan Lanjutan Gedung Rawat Inap Tahap 2",
+      "agency_id": "ag-0005",
+      "nilai": 1664477125,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Jalan Bentakan - Jetis, Kec. Baki",
-      "agency_id": "ag-0025",
-      "nilai": 265517000,
-      "tahun": 2023
+      "nama": "Pembangunan GEdung Serba Guna Desa Kenteng Kec. Nogosari",
+      "agency_id": "ag-0005",
+      "nilai": 993550193,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Ngegek - Jlarem",
+      "agency_id": "ag-0005",
+      "nilai": 938662661,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Butul",
+      "agency_id": "ag-0005",
+      "nilai": 685368545,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI GEJUGAN",
+      "agency_id": "ag-0005",
+      "nilai": 243818289,
+      "tahun": 2021
     }
   ]
 }

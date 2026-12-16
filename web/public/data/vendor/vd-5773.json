@@ -1,0 +1,34 @@
+{
+  "id": "vd-5773",
+  "nama": "Sumber Agung",
+  "n_kontrak": 3,
+  "total_nilai": 1317413911,
+  "rasio_rata_rata": 0.9928,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 1317413911
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor dan Sarana Prasarana TPU Bonoloyo Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 693853404,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemindahan Makam dan Biaya Bongkar Bong Mojo",
+      "agency_id": "ag-0034",
+      "nilai": 355069000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Pavingisasi Jalan dan Saluran",
+      "agency_id": "ag-0034",
+      "nilai": 268491507,
+      "tahun": 2019
+    }
+  ]
+}

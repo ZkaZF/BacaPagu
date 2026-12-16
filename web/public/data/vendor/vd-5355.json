@@ -1,0 +1,22 @@
+{
+  "id": "vd-5355",
+  "nama": "PT SALIM PERKASA CONSTRUCTION",
+  "n_kontrak": 1,
+  "total_nilai": 28103460099,
+  "rasio_rata_rata": 0.937,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 28103460099
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Mojo Ruas Jalan Kyai Mojo (No. Ruas 50) Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 28103460099,
+      "tahun": 2022
+    }
+  ]
+}

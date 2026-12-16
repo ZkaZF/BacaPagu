@@ -1,0 +1,34 @@
+{
+  "id": "vd-2537",
+  "nama": "cv. mutiara kasih",
+  "n_kontrak": 3,
+  "total_nilai": 2501575431,
+  "rasio_rata_rata": 0.9609,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 2501575431
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket VIII",
+      "agency_id": "ag-0034",
+      "nilai": 1472812215,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Prasling",
+      "agency_id": "ag-0034",
+      "nilai": 818888394,
+      "tahun": 2019
+    },
+    {
+      "nama": "Betonisasi RW III, RW VII, VIII",
+      "agency_id": "ag-0034",
+      "nilai": 209874822,
+      "tahun": 2019
+    }
+  ]
+}

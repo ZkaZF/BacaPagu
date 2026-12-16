@@ -1,0 +1,34 @@
+{
+  "id": "vd-3184",
+  "nama": "CV. ROMAN SRI KUMENYAR",
+  "n_kontrak": 3,
+  "total_nilai": 2341705000,
+  "rasio_rata_rata": 0.8835,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 2341705000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 2 Baki",
+      "agency_id": "ag-0025",
+      "nilai": 1166860000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Garotan",
+      "agency_id": "ag-0025",
+      "nilai": 594070000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi DI Kajoran",
+      "agency_id": "ag-0025",
+      "nilai": 580775000,
+      "tahun": 2019
+    }
+  ]
+}

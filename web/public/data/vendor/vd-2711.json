@@ -1,0 +1,58 @@
+{
+  "id": "vd-2711",
+  "nama": "cv.pangestu",
+  "n_kontrak": 7,
+  "total_nilai": 1862644000,
+  "rasio_rata_rata": 0.875,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 7,
+      "nilai": 1862644000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 17",
+      "agency_id": "ag-0014",
+      "nilai": 379000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi Paket 3",
+      "agency_id": "ag-0014",
+      "nilai": 356000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase/Gorong-gorong Kec. Klaten Utara",
+      "agency_id": "ag-0014",
+      "nilai": 299000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Sarimulyo",
+      "agency_id": "ag-0014",
+      "nilai": 291344000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kopral Sayom (Penataan Trotoar)",
+      "agency_id": "ag-0014",
+      "nilai": 207300000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 11",
+      "agency_id": "ag-0014",
+      "nilai": 165000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jaringan Irigasi Paket IV",
+      "agency_id": "ag-0014",
+      "nilai": 165000000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,22 +1,51 @@
 {
   "id": "vd-1575",
-  "nama": "PT. SOMATRA POLAREKA SARANA",
-  "n_kontrak": 1,
-  "total_nilai": 4263000000,
-  "rasio_rata_rata": 0.8296,
+  "nama": "CV. GUNA MULYA TAMA",
+  "n_kontrak": 5,
+  "total_nilai": 13467030393,
+  "rasio_rata_rata": 0.9402,
   "instansi": [
     {
-      "agency_id": "ag-0026",
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 13117697013
+    },
+    {
+      "agency_id": "ag-0036",
       "n": 1,
-      "nilai": 4263000000
+      "nilai": 349333380
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan SkyBridge",
-      "agency_id": "ag-0026",
-      "nilai": 4263000000,
+      "nama": "Penggantian Jembatan Sedayu 3 (Ruas Jalan Banyuasin-Pagerharjo) KAB. PURWOREJO (BANPROV)",
+      "agency_id": "ag-0021",
+      "nilai": 6001517173,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jenar - Angkrukketip (39) Lanjutan",
+      "agency_id": "ag-0021",
+      "nilai": 3720127641,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tamansari-Sidomulyo (74)",
+      "agency_id": "ag-0021",
+      "nilai": 2541343480,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan jalan kelurahan paket 1",
+      "agency_id": "ag-0021",
+      "nilai": 854708719,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jbt. Kamasan (Ruas Jalan Kutoarjo - Bruno/ bts. Kab. Wonosobo)",
+      "agency_id": "ag-0036",
+      "nilai": 349333380,
+      "tahun": 2019
     }
   ]
 }

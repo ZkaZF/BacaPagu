@@ -1,21 +1,39 @@
 {
   "id": "vd-1077",
-  "nama": "CV Sendiko Lancar Langgeng",
-  "n_kontrak": 1,
-  "total_nilai": 3527134773,
-  "rasio_rata_rata": 0.9768,
+  "nama": "CV. CAMAL ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 3470769422,
+  "rasio_rata_rata": 0.9414,
   "instansi": [
     {
-      "agency_id": "ag-0029",
-      "n": 1,
-      "nilai": 3527134773
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 3470769422
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi/Pemeliharaan Berkala Jalan Keseneng - Candiyasan (118) (Non Aspal)",
-      "agency_id": "ag-0029",
-      "nilai": 3527134773,
+      "nama": "Rehabilitasi Daerah Irigasi Demong",
+      "agency_id": "ag-0002",
+      "nilai": 1715451553,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sawangan - Kaliwedi Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 799008165,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Bahu Jalan , Talud dan Drainase  Jalan Tambak sogra - Ciberem",
+      "agency_id": "ag-0002",
+      "nilai": 749102704,
+      "tahun": 2019
+    },
+    {
+      "nama": "[#] Penanganan Jalan Lingkungan di Wilayah Kel. Rejasari Kec. Purwokerto Barat",
+      "agency_id": "ag-0002",
+      "nilai": 207207000,
       "tahun": 2023
     }
   ]

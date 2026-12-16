@@ -1,0 +1,70 @@
+{
+  "id": "vd-2816",
+  "nama": "CV. Pradhana Surya Tehnik",
+  "n_kontrak": 9,
+  "total_nilai": 6839816000,
+  "rasio_rata_rata": 0.8637,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 9,
+      "nilai": 6839816000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Tegalan - Karangwungu",
+      "agency_id": "ag-0014",
+      "nilai": 3587123000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 23",
+      "agency_id": "ag-0014",
+      "nilai": 662000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 9",
+      "agency_id": "ag-0014",
+      "nilai": 573000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan (Sub. Keg. Rehabilitasi Sedang/Berat Laboratorium SMP)",
+      "agency_id": "ag-0014",
+      "nilai": 466000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 5",
+      "agency_id": "ag-0014",
+      "nilai": 455000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Konstruksi Bangunan Sederhana (Pembangunan Sarana dan Prasarana SMP)",
+      "agency_id": "ag-0014",
+      "nilai": 340110000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Paket Budidaya Pokdakan Lele)",
+      "agency_id": "ag-0014",
+      "nilai": 339300000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Dan Jembatan Paket 13",
+      "agency_id": "ag-0014",
+      "nilai": 249282000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Rutin Bangunan Pelengkap Jalan Paket 4",
+      "agency_id": "ag-0014",
+      "nilai": 168001000,
+      "tahun": 2022
+    }
+  ]
+}

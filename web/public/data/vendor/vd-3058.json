@@ -1,0 +1,40 @@
+{
+  "id": "vd-3058",
+  "nama": "cv.rahayuputra",
+  "n_kontrak": 4,
+  "total_nilai": 3070131252,
+  "rasio_rata_rata": 0.8083,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 4,
+      "nilai": 3070131252
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Drainase dan dan Trotoar Wilayah KR Santri (Pendukung Adipura)",
+      "agency_id": "ag-0016",
+      "nilai": 1199916048,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Balerejo - Mangli",
+      "agency_id": "ag-0016",
+      "nilai": 903575381,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Selomerah - Babrik",
+      "agency_id": "ag-0016",
+      "nilai": 729081603,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Desa Kalipucang Kec. Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 237558220,
+      "tahun": 2022
+    }
+  ]
+}

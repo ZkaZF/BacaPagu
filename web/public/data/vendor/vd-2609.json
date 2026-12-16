@@ -1,0 +1,46 @@
+{
+  "id": "vd-2609",
+  "nama": "CV. NISSA KARYA PERSADA",
+  "n_kontrak": 5,
+  "total_nilai": 7653030805,
+  "rasio_rata_rata": 0.9547,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 5,
+      "nilai": 7653030805
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Pembangunan Shelter Ngesengan",
+      "agency_id": "ag-0030",
+      "nilai": 5331670562,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Talud Saluran Kota",
+      "agency_id": "ag-0030",
+      "nilai": 889799262,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Pembangunan Talud dan Jalan Lingkungan Kampung Nambangan (BANPROV)",
+      "agency_id": "ag-0030",
+      "nilai": 595617312,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Instalasi",
+      "agency_id": "ag-0030",
+      "nilai": 512940667,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataaan Taman Aloon - aloon",
+      "agency_id": "ag-0030",
+      "nilai": 323003002,
+      "tahun": 2019
+    }
+  ]
+}

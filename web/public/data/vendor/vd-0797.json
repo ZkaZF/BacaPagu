@@ -1,34 +1,64 @@
 {
   "id": "vd-0797",
-  "nama": "CV NAAFI ALAM SENTOSA",
-  "n_kontrak": 3,
-  "total_nilai": 2240500000,
-  "rasio_rata_rata": 0.737,
+  "nama": "CV.BAYU",
+  "n_kontrak": 8,
+  "total_nilai": 9366521130,
+  "rasio_rata_rata": 0.9744,
   "instansi": [
     {
-      "agency_id": "ag-0025",
-      "n": 3,
-      "nilai": 2240500000
+      "agency_id": "ag-0009",
+      "n": 8,
+      "nilai": 9366521130
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Jalan Sanggung - Blimbing",
-      "agency_id": "ag-0025",
-      "nilai": 1087000000,
+      "nama": "Peningkatan Ruas GLAPAN - PENADARAN",
+      "agency_id": "ag-0009",
+      "nilai": 2560361124,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Jambon   Jatiharjo R. 202",
+      "agency_id": "ag-0009",
+      "nilai": 1721203086,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas KAPUNG - GLAPAN",
+      "agency_id": "ag-0009",
+      "nilai": 1601762457,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Turab Beton Penanganan longsor di Kali Sogo Desa Geyer kecamatan Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 1433294948,
       "tahun": 2023
     },
     {
-      "nama": "Pemeliharaan Berkala Jalan Wirakarta",
-      "agency_id": "ag-0025",
-      "nilai": 799500000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Simo Kec. Kradenan (DAK Bidang Irigasi 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 1140134130,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Jalan Bendosari - Paluhombo, Kec. Bendosari",
-      "agency_id": "ag-0025",
-      "nilai": 354000000,
-      "tahun": 2023
+      "nama": "Peningkatan Jl. Tanggungharjo - Ringinpitu R. 327",
+      "agency_id": "ag-0009",
+      "nilai": 337723413,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gabus - Karangrejo R.75 Kec. Gabus",
+      "agency_id": "ag-0009",
+      "nilai": 287875913,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Drainase Ruas Jalan Tuko - Kropak Kec. Pulokulon",
+      "agency_id": "ag-0009",
+      "nilai": 284166059,
+      "tahun": 2021
     }
   ]
 }

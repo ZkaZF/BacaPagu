@@ -1,0 +1,45 @@
+{
+  "id": "vd-1608",
+  "nama": "cv.hanandita hutama",
+  "n_kontrak": 4,
+  "total_nilai": 3597624074,
+  "rasio_rata_rata": 0.7776,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 3,
+      "nilai": 2648563253
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 949060821
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Instalasi Pengolah Air Limbah Domestik ( IPAL - D) Sekala 150-200 SR Dk. Gambiran Ds. Sukoharjo Kec. Margorejo (sAIIG)",
+      "agency_id": "ag-0017",
+      "nilai": 1135410984,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I.Bd.Woro Kec.Kragan ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 949060821,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Inovasi Pengolahan Sampah di TPA Sukoharjo (DID)",
+      "agency_id": "ag-0017",
+      "nilai": 832868053,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. PAKIS Desa Margomulyo Desa Tayu (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 680284216,
+      "tahun": 2019
+    }
+  ]
+}

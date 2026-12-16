@@ -1,0 +1,33 @@
+{
+  "id": "vd-5417",
+  "nama": "PT.Sinar Cerah Sempurna",
+  "n_kontrak": 2,
+  "total_nilai": 159134211618,
+  "rasio_rata_rata": 0.8511,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 99132148219
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 60002063399
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung",
+      "agency_id": "ag-0033",
+      "nilai": 99132148219,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Pengadaan Gedung Bedah Sentral Terpadu - Pembangunan Gedung Bedah Sentral Terpadu",
+      "agency_id": "ag-0002",
+      "nilai": 60002063399,
+      "tahun": 2021
+    }
+  ]
+}

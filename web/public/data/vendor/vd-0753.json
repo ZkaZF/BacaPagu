@@ -1,0 +1,34 @@
+{
+  "id": "vd-0753",
+  "nama": "BANGUN PUTRA MANDIRI CV",
+  "n_kontrak": 3,
+  "total_nilai": 919567524,
+  "rasio_rata_rata": 0.939,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 919567524
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Irigasi D.I.Ngaglik I Ds.Sucen Kec.Salam",
+      "agency_id": "ag-0016",
+      "nilai": 335355159,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Puskeswan Sawangan",
+      "agency_id": "ag-0016",
+      "nilai": 305293626,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya ( Pengadaan Gedung / Alih Fungsi Balai Penyuluhan KB dan KS )",
+      "agency_id": "ag-0016",
+      "nilai": 278918739,
+      "tahun": 2022
+    }
+  ]
+}

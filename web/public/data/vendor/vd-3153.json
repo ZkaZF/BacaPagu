@@ -1,0 +1,91 @@
+{
+  "id": "vd-3153",
+  "nama": "CV.RINJANI",
+  "n_kontrak": 17,
+  "total_nilai": 15513238213,
+  "rasio_rata_rata": 0.8853,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 5,
+      "nilai": 8314912878
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 2911664345
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 5,
+      "nilai": 2628883212
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 1657777778
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Kalirandu - Temuireng",
+      "agency_id": "ag-0019",
+      "nilai": 3555555556,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan DI Panjaitan",
+      "agency_id": "ag-0019",
+      "nilai": 1900000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Ruang Kelas SDN Tegalsari 8",
+      "agency_id": "ag-0035",
+      "nilai": 1657777778,
+      "tahun": 2022
+    },
+    {
+      "nama": "Renovasi/Penambahan Ruang Puskesmas Randudongkal",
+      "agency_id": "ag-0019",
+      "nilai": 1199600083,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Gedung Makodim 0711 Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 1166666667,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMP SMPN 2 Pulokulon",
+      "agency_id": "ag-0009",
+      "nilai": 875576063,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyelesaian Pembangunan Puskesmas Sigaluh 1",
+      "agency_id": "ag-0001",
+      "nilai": 778661104,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Bongoh II Desa Ampelsari Kec. Banjarnegara Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 682038808,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan Kerusakan Jembatan Asemrudung Ruas Jalan Kenteng - Bangsri",
+      "agency_id": "ag-0009",
+      "nilai": 552303841,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Kios Cinderamata (DAK)",
+      "agency_id": "ag-0019",
+      "nilai": 493090572,
+      "tahun": 2020
+    }
+  ]
+}

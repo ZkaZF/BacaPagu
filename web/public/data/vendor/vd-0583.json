@@ -1,39 +1,69 @@
 {
   "id": "vd-0583",
-  "nama": "CV. JODITA KARYA",
-  "n_kontrak": 3,
-  "total_nilai": 5592330500,
-  "rasio_rata_rata": 0.7876,
+  "nama": "CV. ARSHAKA PUTRA",
+  "n_kontrak": 8,
+  "total_nilai": 5614733573,
+  "rasio_rata_rata": 0.821,
   "instansi": [
     {
-      "agency_id": "ag-0033",
-      "n": 2,
-      "nilai": 4727777000
+      "agency_id": "ag-0016",
+      "n": 6,
+      "nilai": 4592507427
     },
     {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 864553500
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 1022226146
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Kampoeng Wisata Taman Lele (DAK)",
-      "agency_id": "ag-0033",
-      "nilai": 2827777000,
+      "nama": "Belanja Bangunan Gedung Kantor Rehabilitasi RSUD",
+      "agency_id": "ag-0016",
+      "nilai": 1735973456,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jaringan Drainase dan Trotoar Lingkungan IKK Kec. Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 799742322,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Rakyat yang Dikelola Oleh Koperasi",
+      "agency_id": "ag-0016",
+      "nilai": 689384494,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pasar Sub Terminal Agrobisnis (STA) Kaliangkrik",
+      "agency_id": "ag-0016",
+      "nilai": 639773617,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 2 KALIMANGGIS",
+      "agency_id": "ag-0027",
+      "nilai": 612530265,
       "tahun": 2023
     },
     {
-      "nama": "Penambahan Ruang Kelas Baru SMPN 34 Semarang",
-      "agency_id": "ag-0033",
-      "nilai": 1900000000,
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bojong",
+      "agency_id": "ag-0016",
+      "nilai": 476899200,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 1 KALIMANGGIS",
+      "agency_id": "ag-0027",
+      "nilai": 409695881,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Ruang Laboratorium / Ruang Praktek SMKN 2 Purbalingga",
-      "agency_id": "ag-0036",
-      "nilai": 864553500,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bogangan",
+      "agency_id": "ag-0016",
+      "nilai": 250734338,
+      "tahun": 2021
     }
   ]
 }

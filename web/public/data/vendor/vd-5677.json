@@ -1,0 +1,34 @@
+{
+  "id": "vd-5677",
+  "nama": "RESTU IBUKU",
+  "n_kontrak": 3,
+  "total_nilai": 810952298,
+  "rasio_rata_rata": 0.8959,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 810952298
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 4 Kebumen (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 332408267,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Wadasmalang Kecamatan Karangsambung (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 268970140,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kalibeji Kecamatan Sempor (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 209573891,
+      "tahun": 2022
+    }
+  ]
+}

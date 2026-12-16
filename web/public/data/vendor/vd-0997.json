@@ -1,0 +1,46 @@
+{
+  "id": "vd-0997",
+  "nama": "CV BUKIT TEHNIK",
+  "n_kontrak": 5,
+  "total_nilai": 3448909788,
+  "rasio_rata_rata": 0.9526,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 3448909788
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Lanjutan Pembangunan Kantor BPBD",
+      "agency_id": "ag-0010",
+      "nilai": 1782056366,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penambahan Ruang Kantor Bakesbangpol Kab. Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 533111912,
+      "tahun": 2022
+    },
+    {
+      "nama": "Lanjutan Penataan Lingkungan PMI Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 499383488,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 6 NGABUL (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 362273022,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri 3 Muryolobo (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 272085000,
+      "tahun": 2022
+    }
+  ]
+}

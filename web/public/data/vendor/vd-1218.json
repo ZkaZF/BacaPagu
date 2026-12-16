@@ -1,0 +1,34 @@
+{
+  "id": "vd-1218",
+  "nama": "CV Delisia",
+  "n_kontrak": 3,
+  "total_nilai": 2826684000,
+  "rasio_rata_rata": 0.8743,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2826684000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsumsi harian peserta, widyaiswara dan panitia LATSAR APBD PROV dan BIP di BKK SUPRIYADI Tahap 1",
+      "agency_id": "ag-0036",
+      "nilai": 1495368000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsumsi harian peserta, widyaiswara dan panitia LATSAR APBD PROV dan BIP di BLPP SOROPADAN Tahap 1",
+      "agency_id": "ag-0036",
+      "nilai": 793044000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsumsi harian peserta, widyaiswara dan panitia LATSAR APBD PROV dan BIP di ISLAMIC CENTER Tahap 1",
+      "agency_id": "ag-0036",
+      "nilai": 538272000,
+      "tahun": 2019
+    }
+  ]
+}

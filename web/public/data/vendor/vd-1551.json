@@ -1,0 +1,46 @@
+{
+  "id": "vd-1551",
+  "nama": "CV. GRAHA JATI TIRTA",
+  "n_kontrak": 5,
+  "total_nilai": 4189446000,
+  "rasio_rata_rata": 0.9861,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 4189446000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN NGABUL - NGELING KEC. PECANGAAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1228725000,
+      "tahun": 2020
+    },
+    {
+      "nama": "LANJUTAN PENINGKATAN JALAN KEDUNGCINO - BANDENGAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 987683000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PELEBARAN JALAN WONOREJO - BULUNGAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 741983000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN KEDUNGCINO - BANDENGAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 737232000,
+      "tahun": 2020
+    },
+    {
+      "nama": "LANJUTAN PENINGKATAN JALAN KUWASEN - TPA BANDENGAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 493823000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "vd-3816",
+  "nama": "CV. TUNJUNG JAYA",
+  "n_kontrak": 17,
+  "total_nilai": 33948954966,
+  "rasio_rata_rata": 0.7905,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 12488876647
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 12460651000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 12,
+      "nilai": 8459239386
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 540187933
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Ruas Jalan Wirasana - Kalikajar (Lanjutan) (Ban-Gub)",
+      "agency_id": "ag-0020",
+      "nilai": 12488876647,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Tambakboyo, Kec. Tawangsari",
+      "agency_id": "ag-0025",
+      "nilai": 10886822000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jalan Beji - Pojok",
+      "agency_id": "ag-0011",
+      "nilai": 2237487221,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Gebyok - Munggur",
+      "agency_id": "ag-0011",
+      "nilai": 1390313540,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dungdowo - Losari",
+      "agency_id": "ag-0011",
+      "nilai": 1164792369,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Plumbon - Beton",
+      "agency_id": "ag-0025",
+      "nilai": 916769000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Sejugil Jalan Puntuk Rejo Ngranten",
+      "agency_id": "ag-0011",
+      "nilai": 813528301,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Ngabeyan",
+      "agency_id": "ag-0025",
+      "nilai": 657060000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Rusun Semanggi",
+      "agency_id": "ag-0034",
+      "nilai": 540187933,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Paulan (Bekas TPS)",
+      "agency_id": "ag-0011",
+      "nilai": 464071461,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-5769",
+  "nama": "SUBUR",
+  "n_kontrak": 3,
+  "total_nilai": 3358894590,
+  "rasio_rata_rata": 0.9255,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 2633410800
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 725483790
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Saluran Drainase Jalan Langenharjo",
+      "agency_id": "ag-0025",
+      "nilai": 2306998000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Lanjutan Pembangunan Gedung Dinas Sosial",
+      "agency_id": "ag-0034",
+      "nilai": 725483790,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jatingarang - Krajan, Kec. Weru",
+      "agency_id": "ag-0025",
+      "nilai": 326412800,
+      "tahun": 2023
+    }
+  ]
+}

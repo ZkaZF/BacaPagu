@@ -1,0 +1,62 @@
+{
+  "id": "vd-1515",
+  "nama": "CV. GHAISSAN MULYA UTAMA",
+  "n_kontrak": 6,
+  "total_nilai": 13454504091,
+  "rasio_rata_rata": 0.8078,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 6519406050
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 3,
+      "nilai": 6072307234
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 862790807
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kebonagung - Bts. Kab. Batang",
+      "agency_id": "ag-0036",
+      "nilai": 6519406050,
+      "tahun": 2022
+    },
+    {
+      "nama": "Lanjutan Pembangunan Gedung Kantor Kecamatan Terpadu",
+      "agency_id": "ag-0019",
+      "nilai": 3240649482,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Klareyan - Pesantren",
+      "agency_id": "ag-0019",
+      "nilai": 2539455748,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi TPI Pelabuhan",
+      "agency_id": "ag-0035",
+      "nilai": 562767700,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi TPI Tegalsari",
+      "agency_id": "ag-0035",
+      "nilai": 300023107,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Rumah Sejarah/Ndalem Notonegoro (Dana Insentif Daerah/DID)",
+      "agency_id": "ag-0019",
+      "nilai": 292202004,
+      "tahun": 2020
+    }
+  ]
+}

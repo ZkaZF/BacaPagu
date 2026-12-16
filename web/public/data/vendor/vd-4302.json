@@ -1,0 +1,76 @@
+{
+  "id": "vd-4302",
+  "nama": "LIMA SEKAWAN MOTOR",
+  "n_kontrak": 10,
+  "total_nilai": 5825340253,
+  "rasio_rata_rata": 0.9453,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 10,
+      "nilai": 5825340253
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Service, Penggantian Suku Cadang, dan Oli/Minyak Pelumas",
+      "agency_id": "ag-0034",
+      "nilai": 974871252,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Service, Suku Cadang Kendaraan Dinas Operasional, dan Oli/Pelumas Tahap II",
+      "agency_id": "ag-0034",
+      "nilai": 819868600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Service Dan Suku Cadang Kendaraan Dinas Operasional Dan Oli/Pelumas Tahap II",
+      "agency_id": "ag-0034",
+      "nilai": 761452700,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Service Mobil dan Alat Berat dan Penggantian Suku Cadang Mobil dan Alat Berat, dan Oli/Pelumas",
+      "agency_id": "ag-0034",
+      "nilai": 722762500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Service, Penggantian Suku Cadang, dan Oli/Minyak Pelumas",
+      "agency_id": "ag-0034",
+      "nilai": 668978650,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Perawatan kendaraan bermotor pemeliharaan rutin / berkala kendaran dinas/operasional : Jasa service kendaraan dinas/opersaional, jasa service toilet/kontainer, suku cadang kendaraan dinas/operasional, suku cadang toilet/kontainer, suku cadang ban, oli dan minyak pelumas",
+      "agency_id": "ag-0034",
+      "nilai": 625893290,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Service, Suku Cadang Kendaraan Dinas Operasional dan Oli/Pelumas",
+      "agency_id": "ag-0034",
+      "nilai": 424921350,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa service, penggantian suku cadang dan pelumas kendaraan roda empat",
+      "agency_id": "ag-0034",
+      "nilai": 344401973,
+      "tahun": 2020
+    },
+    {
+      "nama": "Service Mobil dan Penggantian Suku Cadang Mobil Pemeliharaan Kendaraan Roda 4,Belanja Minyak Pelumas/Olie Pemeliharaan Kendaraan Roda 4",
+      "agency_id": "ag-0034",
+      "nilai": 252685910,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pemeliharaan Kendaraan Roda 4",
+      "agency_id": "ag-0034",
+      "nilai": 229504028,
+      "tahun": 2022
+    }
+  ]
+}

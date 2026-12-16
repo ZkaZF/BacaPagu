@@ -1,0 +1,63 @@
+{
+  "id": "vd-0558",
+  "nama": "CV ARI MULYA",
+  "n_kontrak": 7,
+  "total_nilai": 33993542202,
+  "rasio_rata_rata": 0.9687,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 6,
+      "nilai": 30924293653
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3069248549
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Mulyorejo - Ngloram Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 11102726759,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kunduran -Doplang Kec.Kunduran/Jati Kab.Blora",
+      "agency_id": "ag-0004",
+      "nilai": 6916362011,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Panolan - Klagen Kecamatan Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 4160938034,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngliron - kalisari",
+      "agency_id": "ag-0004",
+      "nilai": 3528049498,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ngraho - Ketuwan",
+      "agency_id": "ag-0004",
+      "nilai": 3521432378,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas KARANGLANGU - PANIMBO",
+      "agency_id": "ag-0009",
+      "nilai": 3069248549,
+      "tahun": 2022
+    },
+    {
+      "nama": "pemeliharaan jalan MALUKU",
+      "agency_id": "ag-0004",
+      "nilai": 1694784973,
+      "tahun": 2020
+    }
+  ]
+}

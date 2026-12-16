@@ -1,0 +1,96 @@
+{
+  "id": "vd-5175",
+  "nama": "PT. NASMOCO MAJAPAHIT",
+  "n_kontrak": 12,
+  "total_nilai": 6692970001,
+  "rasio_rata_rata": 0.9826,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 4129875001
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 882090000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 767800000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 470950000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 442255000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Mobil Ambulans Emergency (118) dan Ambulans Transport",
+      "agency_id": "ag-0009",
+      "nilai": 1593000001,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan sarana dan prasarana KB   Pengadaan Mobil Station Wagon   Toyota  HILUX D CAB 2.4L G (4X4) M/T DIESEL",
+      "agency_id": "ag-0027",
+      "nilai": 882090000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kendaraan Dinas/ Operasional",
+      "agency_id": "ag-0009",
+      "nilai": 638000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Jabatan",
+      "agency_id": "ag-0009",
+      "nilai": 497400000,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENGADAAN MOBIL PROMKES  STUNTING (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 470950000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Double Cabin",
+      "agency_id": "ag-0009",
+      "nilai": 461200000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Mobil Penerangan (MUPEN)",
+      "agency_id": "ag-0034",
+      "nilai": 442255000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kendaraan (Mobil)",
+      "agency_id": "ag-0008",
+      "nilai": 410000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Kendaraan Dinas Roda (4) Empat",
+      "agency_id": "ag-0008",
+      "nilai": 357800000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat Angkut Sampah Dump Truck (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 354475000,
+      "tahun": 2019
+    }
+  ]
+}

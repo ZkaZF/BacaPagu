@@ -1,0 +1,39 @@
+{
+  "id": "vd-4238",
+  "nama": "KARYA CATUR PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 926548441,
+  "rasio_rata_rata": 0.9465,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 536975422
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 389573019
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Pembangunan Ruang Pusat Sumber Pendidikan Inklusif- sub kegiatan Penambahan Ruang Kelas Baru SMP Negeri 13",
+      "agency_id": "ag-0030",
+      "nilai": 389573019,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bangunan Pelengkap Jalan : Trotoar Ruas Jalan Tegalrejo - Candimulyo",
+      "agency_id": "ag-0016",
+      "nilai": 274949067,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelengkap Jalan Sukoyoso - Butuh",
+      "agency_id": "ag-0016",
+      "nilai": 262026355,
+      "tahun": 2023
+    }
+  ]
+}

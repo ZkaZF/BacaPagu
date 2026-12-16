@@ -1,27 +1,43 @@
 {
   "id": "vd-1109",
-  "nama": "CV. SINDORO SINDARI",
-  "n_kontrak": 2,
-  "total_nilai": 3906190537,
-  "rasio_rata_rata": 0.96,
+  "nama": "CV. CIAGENG SURYA KENCANA",
+  "n_kontrak": 3,
+  "total_nilai": 13793924853,
+  "rasio_rata_rata": 0.8162,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 2,
-      "nilai": 3906190537
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 4895177633
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 4698747220
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 4200000000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "PEMBANGUNAN KAMAR RAWAT INAP STANDAR (KRIS) RSUD KI AGENG SELO WIROSARI",
-      "agency_id": "ag-0009",
-      "nilai": 3663033641,
+      "nama": "Pembangunan Makodim 0718/Pati",
+      "agency_id": "ag-0017",
+      "nilai": 4895177633,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Jaringan Irigasi DI Kandangrejo Kec. Klambu",
-      "agency_id": "ag-0009",
-      "nilai": 243156896,
+      "nama": "PEMBANGUNAN GEDUNG RAMP RSUD BREBES",
+      "agency_id": "ag-0006",
+      "nilai": 4698747220,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan (Renovasi Puskesmas Tretep)",
+      "agency_id": "ag-0027",
+      "nilai": 4200000000,
       "tahun": 2023
     }
   ]

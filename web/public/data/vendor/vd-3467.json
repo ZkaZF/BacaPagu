@@ -1,0 +1,50 @@
+{
+  "id": "vd-3467",
+  "nama": "CV. SINAR TIGA MITRA",
+  "n_kontrak": 4,
+  "total_nilai": 6824473261,
+  "rasio_rata_rata": 0.8717,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 5019656866
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1557038617
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 247777778
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Alun alun Kajen (Tahap 2)",
+      "agency_id": "ag-0018",
+      "nilai": 4762227477,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 1 JEPON KABUPATEN BLORA",
+      "agency_id": "ag-0036",
+      "nilai": 1557038617,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang UKS dan Area Bermain beserta APE Luar Ruang TK Pertiwi Doro Desa Doro Kecamatan Doro (DAK)",
+      "agency_id": "ag-0018",
+      "nilai": 257429389,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan dan penanganan sarpras lingkungan permukiman Kel Jabungan Kec Banyumanik Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 247777778,
+      "tahun": 2020
+    }
+  ]
+}

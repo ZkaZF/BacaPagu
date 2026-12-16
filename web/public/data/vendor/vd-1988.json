@@ -1,0 +1,86 @@
+{
+  "id": "vd-1988",
+  "nama": "KARYA SEJAHTERA CV",
+  "n_kontrak": 14,
+  "total_nilai": 7275022831,
+  "rasio_rata_rata": 0.9515,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 6,
+      "nilai": 4365922269
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 2092573707
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 816526855
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Bulu - Wanutengah (M)",
+      "agency_id": "ag-0027",
+      "nilai": 1393073370,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Gambasan - Selopampang",
+      "agency_id": "ag-0027",
+      "nilai": 928040163,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Siwesi",
+      "agency_id": "ag-0027",
+      "nilai": 720634853,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Murung",
+      "agency_id": "ag-0027",
+      "nilai": 628660699,
+      "tahun": 2019
+    },
+    {
+      "nama": "Hibah pembangunan tambahan sumur dalam kapasitas 1,5 liter/detik kepada LKM Tirto Raharjo Desa Puyoh Kecamatan Dawe Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 470402020,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Tanjungrejo Kecamatan Jekulo Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 453533617,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi kepada BKM BHAKTI SEJAHTERA Desa Padurenan Kecamatan Gebog Kabupaten Kudus. Sumur  1.5 liter/detik, Pompa 1 Unit, reservoir 16 meter kubik, Jaringan Perpipaan 761 meter, Sambungan Rumah 75 unit SR",
+      "agency_id": "ag-0015",
+      "nilai": 403140995,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi kepada LKM TIRTA BAROKAH Desa Jetis Kapuan Kecamatan Jati Kabupaten Kudus. Sumur  1.5 liter/detik, Pompa 1 Unit, reservoir 16 meter kubik, Jaringan Perpipaan 460 meter, Sambungan Rumah 65 unit SR",
+      "agency_id": "ag-0015",
+      "nilai": 395361434,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kantor Kejaksaan",
+      "agency_id": "ag-0027",
+      "nilai": 380108004,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Pasuruhan Kidul Kecamatan Jati Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 370135641,
+      "tahun": 2019
+    }
+  ]
+}

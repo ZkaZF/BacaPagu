@@ -1,0 +1,40 @@
+{
+  "id": "vd-5710",
+  "nama": "Sari Bahagia",
+  "n_kontrak": 4,
+  "total_nilai": 2671319395,
+  "rasio_rata_rata": 0.9294,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 2671319395
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jaringan irigasi Sepandan Desa Geneng Kec. Batealit Kab. Jepara ( BANPROV )",
+      "agency_id": "ag-0010",
+      "nilai": 1548499000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan Kelurahan Saripan (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 497020026,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Dung Barus",
+      "agency_id": "ag-0010",
+      "nilai": 371251361,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang Guru SMPN 1 Nalumsari (DAK SMP 2021)",
+      "agency_id": "ag-0010",
+      "nilai": 254549008,
+      "tahun": 2021
+    }
+  ]
+}

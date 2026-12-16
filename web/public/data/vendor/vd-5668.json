@@ -1,0 +1,39 @@
+{
+  "id": "vd-5668",
+  "nama": "RAMA SUKSES MANDIRI",
+  "n_kontrak": 3,
+  "total_nilai": 4179398084,
+  "rasio_rata_rata": 0.9466,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 2219810904
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1959587180
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sarana dan Prasarana Gedung Serbaguna Dewi Sri",
+      "agency_id": "ag-0009",
+      "nilai": 1959587180,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Rusun Mangunharjo Tugu",
+      "agency_id": "ag-0033",
+      "nilai": 1482179217,
+      "tahun": 2023
+    },
+    {
+      "nama": "PERBAIKAN GEDUNG KANTOR DINAS PERDAGANGAN",
+      "agency_id": "ag-0033",
+      "nilai": 737631687,
+      "tahun": 2023
+    }
+  ]
+}

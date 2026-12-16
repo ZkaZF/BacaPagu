@@ -1,40 +1,40 @@
 {
   "id": "vd-1059",
-  "nama": "CV. SECERCAH HARAPAN",
+  "nama": "CV. CAHYA ADITAMA",
   "n_kontrak": 4,
-  "total_nilai": 1459945469,
-  "rasio_rata_rata": 0.98,
+  "total_nilai": 1845242129,
+  "rasio_rata_rata": 0.9039,
   "instansi": [
     {
-      "agency_id": "ag-0024",
+      "agency_id": "ag-0007",
       "n": 4,
-      "nilai": 1459945469
+      "nilai": 1845242129
     }
   ],
   "paket_terbesar": [
     {
-      "nama": ",Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Jenalas, Kecamatan Gemolong",
-      "agency_id": "ag-0024",
-      "nilai": 481171000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Bangkal-Jepara Wetan (Lanjutan) (191) Kec. Binangun",
+      "agency_id": "ag-0007",
+      "nilai": 855179439,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Sidoharjo, Kecamatan Sidoharjo",
-      "agency_id": "ag-0024",
-      "nilai": 379032000,
-      "tahun": 2023
+      "nama": "Pembangunan Talud Penahan Tebing Sirkuit BMX",
+      "agency_id": "ag-0007",
+      "nilai": 544500015,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Jabung, Kecamatan Plupuh",
-      "agency_id": "ag-0024",
-      "nilai": 364800469,
-      "tahun": 2023
+      "nama": "Penyediaan Pangan Berbasis Sumber Daya Lokal (Pengadaan Pupuk Pabrikan Untuk Pekerjaan Perkebunan Organik dan Ramah Lingkungan; Pengembangan Tanaman Perkebunan dan Peremajaan Tanaman Perkebunan)",
+      "agency_id": "ag-0007",
+      "nilai": 227629875,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Cemeng, Kecamatan Sambungmacan",
-      "agency_id": "ag-0024",
-      "nilai": 234942000,
-      "tahun": 2023
+      "nama": "Penyediaan Pangan Berbasis Sumber Daya Lokal (Pengadaan Pupuk Kandang Untuk Pekerjaan Perkebunan Organik dan Ramah Lingkungan; Pengembangan Tanaman Perkebunan dan Peremajaan Tanaman Perkebunan)",
+      "agency_id": "ag-0007",
+      "nilai": 217932800,
+      "tahun": 2021
     }
   ]
 }

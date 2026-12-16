@@ -1,0 +1,46 @@
+{
+  "id": "vd-4363",
+  "nama": "MITRA USAHA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 1255488317,
+  "rasio_rata_rata": 0.9387,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 1255488317
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sumur Bor dan Tower Air untuk Kelompok Masyarakat Kecamatan Ngaliyan Kota Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 303915387,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Bor dan Tower Air untuk Pokmas Tirta Mulya, Desa Banjararjo, Kecamatan Ayah, Kabupaten Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 253848870,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Bor dan Bak Penampungan Air di Kab. Grobogan",
+      "agency_id": "ag-0036",
+      "nilai": 250797085,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Bor Dalam Untuk Pokmas Kec. Purwojati Kabupaten Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 224675385,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sumur Bor Dalam Untuk Pokmas Kecamatan Cimanggu Kabupaten Cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 222251590,
+      "tahun": 2020
+    }
+  ]
+}

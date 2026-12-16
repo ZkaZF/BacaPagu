@@ -1,0 +1,39 @@
+{
+  "id": "vd-1028",
+  "nama": "CV. CAHAYA BINTANG",
+  "n_kontrak": 3,
+  "total_nilai": 1563706913,
+  "rasio_rata_rata": 0.9838,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 1273623968
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 290082945
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Kelurahan Mlatinorowito Gang 8",
+      "agency_id": "ag-0015",
+      "nilai": 717694410,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan saluran air drainase jalan mlati norowito - rendeng 2",
+      "agency_id": "ag-0015",
+      "nilai": 555929558,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Barang untuk Dijual/Diserahkan kepada Masyarakat - Pembangunan Gedung MWC NU Desa Bakung Kecamatan Mijen",
+      "agency_id": "ag-0008",
+      "nilai": 290082945,
+      "tahun": 2022
+    }
+  ]
+}

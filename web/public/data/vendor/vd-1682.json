@@ -1,39 +1,69 @@
 {
   "id": "vd-1682",
-  "nama": "WISA ENGINEERING PERSADA",
-  "n_kontrak": 3,
-  "total_nilai": 1874013796,
-  "rasio_rata_rata": 0.8345,
+  "nama": "CV. HUTAMA KARYA",
+  "n_kontrak": 8,
+  "total_nilai": 9352664767,
+  "rasio_rata_rata": 0.9161,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 2,
-      "nilai": 1120099555
+      "agency_id": "ag-0028",
+      "n": 7,
+      "nilai": 8684659470
     },
     {
-      "agency_id": "ag-0036",
+      "agency_id": "ag-0006",
       "n": 1,
-      "nilai": 753914241
+      "nilai": 668005297
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi SMPN 2 Kawunganten (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 878737708,
-      "tahun": 2023
+      "nama": "Pembangunan Jalan Juwangi - Widoro Kecamatan Paranggupito (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 2874007217,
+      "tahun": 2021
     },
     {
-      "nama": "42_13_01 Belanja Modal Bangunan Gedung Kantor LPHP Wilayah Banyumas (DAK)",
-      "agency_id": "ag-0036",
-      "nilai": 753914241,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Nadi - Talesan  Kecamatan Purwantoro",
+      "agency_id": "ag-0028",
+      "nilai": 1977653799,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi dan pembangunan Jaringan  Irigasi Usaha Tani Desa  Tambakreja Kecamatan Kedungreja",
-      "agency_id": "ag-0007",
-      "nilai": 241361847,
-      "tahun": 2023
+      "nama": "Rekonstruksi Jembatan Pidekso, Desa Pidekso, Kecamatan Giriwoyo, Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 1358512454,
+      "tahun": 2019
+    },
+    {
+      "nama": "PAKET 4 - REHABILITASI RUANG KELAS DAN JAMBAN PADA SMPN 2 MANYARAN DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 755526000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Paket 2-Rehabilitasi Ruang Kelas SMP Negeri 5 Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 690000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 BULAKAMBA",
+      "agency_id": "ag-0006",
+      "nilai": 668005297,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Saluran Drainase Jl. Yudistira IV Kelurahan Wonokarto, Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 620000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Renovasi Bangunan Balai Penyuluh Pertanian (BPP) Kecamatan Nguntoronadi.",
+      "agency_id": "ag-0028",
+      "nilai": 408960000,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,83 @@
+{
+  "id": "vd-4907",
+  "nama": "PT. ILHAM AKBAR BERSAMA",
+  "n_kontrak": 7,
+  "total_nilai": 4536849572,
+  "rasio_rata_rata": 0.8694,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1191484000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1168200000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 825000000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 604175572
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 492800000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 255190000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Reagen PCR",
+      "agency_id": "ag-0004",
+      "nilai": 1168200000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Mesin Printing Semen Beku/Minijet Printer.43.05",
+      "agency_id": "ag-0036",
+      "nilai": 948384000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Alat Penunjang untuk Transfusi Darah Paket 2",
+      "agency_id": "ag-0018",
+      "nilai": 825000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Alat Kesehatan Umum Lainnya (Posbindu Kit-DAK)",
+      "agency_id": "ag-0019",
+      "nilai": 604175572,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Alat Laboratorium Umum",
+      "agency_id": "ag-0002",
+      "nilai": 492800000,
+      "tahun": 2021
+    },
+    {
+      "nama": "BELANJA SUKU CADANG-SUKU CADANG ALAT KEDOKTERAN (REFOCUSING) PAKET XII  SARUNG TANGAN OBGYN NON STERIL",
+      "agency_id": "ag-0025",
+      "nilai": 255190000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Milk Analyzer",
+      "agency_id": "ag-0036",
+      "nilai": 243100000,
+      "tahun": 2019
+    }
+  ]
+}

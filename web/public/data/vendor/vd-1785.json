@@ -1,0 +1,45 @@
+{
+  "id": "vd-1785",
+  "nama": "CV. JASA AGUNG",
+  "n_kontrak": 4,
+  "total_nilai": 1261793378,
+  "rasio_rata_rata": 0.9549,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 719571378
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 542222000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dusun Magersari Desa Sumogawe - Dusun Pongangan Desa Samirono (GTS 001)",
+      "agency_id": "ag-0023",
+      "nilai": 448000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RT 01 RW 09 Kelurahan Sidorejo Lor (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 300000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Sewakul Kec. Sumowono",
+      "agency_id": "ag-0023",
+      "nilai": 271571378,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase RT.1 RW.7 Tingkir Tengah",
+      "agency_id": "ag-0032",
+      "nilai": 242222000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-2343",
+  "nama": "CV. Mega Buana",
+  "n_kontrak": 4,
+  "total_nilai": 4460060925,
+  "rasio_rata_rata": 0.8963,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 2716662957
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 1743397968
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Mesin Produksi IKM Pengolahan Susu",
+      "agency_id": "ag-0005",
+      "nilai": 1743397968,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pasar Kemukusan",
+      "agency_id": "ag-0002",
+      "nilai": 1266798791,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Panembangan - Gununglurah",
+      "agency_id": "ag-0002",
+      "nilai": 737737166,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Aula Gedung Korwilcam Dindik Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 712127000,
+      "tahun": 2020
+    }
+  ]
+}

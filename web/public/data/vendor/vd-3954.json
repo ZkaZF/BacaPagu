@@ -1,0 +1,101 @@
+{
+  "id": "vd-3954",
+  "nama": "CV. WIJAYA KUSUMA",
+  "n_kontrak": 23,
+  "total_nilai": 40502297661,
+  "rasio_rata_rata": 0.9042,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 8,
+      "nilai": 14437338845
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 13534075259
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 6,
+      "nilai": 6725761076
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 6,
+      "nilai": 4500437781
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 723262320
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 581422380
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sarana Fasilitas Pelayanan Kesehatan- Pembangunan IBS (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 13534075259,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konstruksi Gedung Fasilitas Layanan Perpustakaan Umum Kabupaten Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 9757352102,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Fasad depan dan Poliklinik",
+      "agency_id": "ag-0023",
+      "nilai": 4682651683,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pasar Khusus Beras di Kecamatan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 2493255303,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG KONI LANJUTAN",
+      "agency_id": "ag-0008",
+      "nilai": 2275454782,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Sedayu Tirta)",
+      "agency_id": "ag-0021",
+      "nilai": 771170034,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Sarana Kerja PPKBD dan Sub PPKBD",
+      "agency_id": "ag-0027",
+      "nilai": 723262320,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bantuan Material Pembangunan Rumah Baru di Kabupaten Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 581422380,
+      "tahun": 2020
+    },
+    {
+      "nama": "Renovasi Gedung Kantor Kecamatan Wonosalam",
+      "agency_id": "ag-0008",
+      "nilai": 577110581,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0008",
+      "nilai": 556766036,
+      "tahun": 2022
+    }
+  ]
+}

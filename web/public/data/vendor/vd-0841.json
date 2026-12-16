@@ -1,0 +1,34 @@
+{
+  "id": "vd-0841",
+  "nama": "CV. BERKAH KALUNA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 1416559887,
+  "rasio_rata_rata": 0.9153,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1416559887
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHABILITASI / PEMELIHARAAN JARINGAN IRIGASI DI. GONDANG PETE DESA KLESEM KECAMATAN KANDANGSERANG",
+      "agency_id": "ag-0018",
+      "nilai": 553428130,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Keruh Dukuh Sukoyoso Desa Gembong",
+      "agency_id": "ag-0018",
+      "nilai": 456821989,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Sirandu",
+      "agency_id": "ag-0018",
+      "nilai": 406309768,
+      "tahun": 2020
+    }
+  ]
+}

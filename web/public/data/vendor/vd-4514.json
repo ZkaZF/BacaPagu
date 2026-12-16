@@ -1,0 +1,79 @@
+{
+  "id": "vd-4514",
+  "nama": "PT. Antera Jaya Abadi",
+  "n_kontrak": 8,
+  "total_nilai": 5076948901,
+  "rasio_rata_rata": 0.8633,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 1882578885
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 1387765546
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 1375249370
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 431355100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan konstruksi optimalisasi LPJU se eks wilayah  Kawedanan weleri",
+      "agency_id": "ag-0013",
+      "nilai": 1387765546,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan LPJU Paket III",
+      "agency_id": "ag-0018",
+      "nilai": 934055450,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Dan Pemasangan LPJU Ruas Jalan Cik Di Tiro, Jalan Juanda, Kec Tegal Selatan Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 734384640,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Dan Pemasangan LPJU Ruas Jalan Wisanggeni, Jalan Nakula Kec. Tegal Timur Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 640864730,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan LPJU Paket II",
+      "agency_id": "ag-0018",
+      "nilai": 576414665,
+      "tahun": 2019
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang, di Kecamatan Wanareja; Meterisasi LPJU Jalan Desa On Jaringan PLN di Kec.Wanareja, Ds. Purwasari, Cigintung, Palugon, Jambu; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Wanareja, Ruas Cigintung - Palugon; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Wanareja, Ruas Wanareja - Jambu",
+      "agency_id": "ag-0007",
+      "nilai": 431355100,
+      "tahun": 2021
+    },
+    {
+      "nama": "Paket 1-PJU Desa Kesesi-Ujungnegoro Kec.Kesesi",
+      "agency_id": "ag-0018",
+      "nilai": 187088648,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket 3-PJU Desa Langkap Kec.Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 185020122,
+      "tahun": 2020
+    }
+  ]
+}

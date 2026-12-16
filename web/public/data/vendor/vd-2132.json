@@ -1,0 +1,67 @@
+{
+  "id": "vd-2132",
+  "nama": "CV. LANCAR MULYA BUWANA",
+  "n_kontrak": 6,
+  "total_nilai": 26941192968,
+  "rasio_rata_rata": 0.839,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 14455836326
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 8593962470
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 2891534099
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 999860073
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Palir - Kaliancar",
+      "agency_id": "ag-0033",
+      "nilai": 10779610344,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemb jalan dan drainase kawasan kumuh Penawangan Kec. Pringapus Tahap II",
+      "agency_id": "ag-0023",
+      "nilai": 5147487172,
+      "tahun": 2023
+    },
+    {
+      "nama": "peningkatan jembatan mangkang",
+      "agency_id": "ag-0033",
+      "nilai": 3676225982,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Ngasinan Susukan (SSK 003)",
+      "agency_id": "ag-0023",
+      "nilai": 3446475298,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas TEMON - LEMAHPUTIH",
+      "agency_id": "ag-0009",
+      "nilai": 2891534099,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Demaan cs (Jbt. Platar dan Jbt. Demaan) Ruas Jalan Jepara-Kedungmalang-Pecangaan (204)",
+      "agency_id": "ag-0036",
+      "nilai": 999860073,
+      "tahun": 2022
+    }
+  ]
+}

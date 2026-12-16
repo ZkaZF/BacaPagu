@@ -1,0 +1,34 @@
+{
+  "id": "vd-2022",
+  "nama": "CV. Kembangarum",
+  "n_kontrak": 3,
+  "total_nilai": 1863538256,
+  "rasio_rata_rata": 0.9694,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 1863538256
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Sendangkulon Kecamatan Kangkung",
+      "agency_id": "ag-0013",
+      "nilai": 830324499,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Sidomakmur Kecamatan Kaliwungu Selatan",
+      "agency_id": "ag-0013",
+      "nilai": 653148833,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab. Rumah Dinas kasie",
+      "agency_id": "ag-0013",
+      "nilai": 380064924,
+      "tahun": 2022
+    }
+  ]
+}

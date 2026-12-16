@@ -1,0 +1,63 @@
+{
+  "id": "vd-2382",
+  "nama": "CV.Mentari Abadi",
+  "n_kontrak": 7,
+  "total_nilai": 1885321880,
+  "rasio_rata_rata": 0.9735,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 1685293480
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 200028400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsultan Pendataan Rumah di Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 562409250,
+      "tahun": 2023
+    },
+    {
+      "nama": "Database Drainase Lingkungan",
+      "agency_id": "ag-0034",
+      "nilai": 429919650,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Database Jalan Lingkungan Kec. Jebres",
+      "agency_id": "ag-0034",
+      "nilai": 248215000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Survey Kondisi Jembatan",
+      "agency_id": "ag-0005",
+      "nilai": 200028400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyusunan Database Jalan Lingkungan Kec. Pasar Kliwon",
+      "agency_id": "ag-0034",
+      "nilai": 148775000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsultan Sistem Informasi Manajemen Data RTLH Kecamatan Banjarsari",
+      "agency_id": "ag-0034",
+      "nilai": 148574580,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konsultan Sistem Informasi Manajemen Data RTLH Kecamatan Jebres",
+      "agency_id": "ag-0034",
+      "nilai": 147400000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,28 +1,34 @@
 {
   "id": "vd-0862",
-  "nama": "CV. PELANGI CIPTA MANDIRI",
-  "n_kontrak": 2,
-  "total_nilai": 4832700000,
-  "rasio_rata_rata": 0.9928,
+  "nama": "CV. BERLIANA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1453001812,
+  "rasio_rata_rata": 0.9277,
   "instansi": [
     {
-      "agency_id": "ag-0018",
-      "n": 2,
-      "nilai": 4832700000
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1453001812
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Perluasan Gedung Layanan Perpustakaan Umum Kabupaten/ Kota",
-      "agency_id": "ag-0018",
-      "nilai": 4335000000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Mekarsari - Pegadingan(509)(Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 734400729,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 03 PAIT",
-      "agency_id": "ag-0018",
-      "nilai": 497700000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Tambaksari - Seukeut(490)(Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 484600471,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DI Kalimati Desa Cibalung kec. Cimanggu (436)",
+      "agency_id": "ag-0007",
+      "nilai": 234000612,
+      "tahun": 2019
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2693",
+  "nama": "CV.PANCA MITRA KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1907465200,
+  "rasio_rata_rata": 0.9761,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1907465200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan (Rigid) Kubangkangkung - Ujungmanik (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 959569600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cinangsi - Kertajaya(21)(Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 727893600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SMPN 3 Bantarsari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 220002000,
+      "tahun": 2023
+    }
+  ]
+}

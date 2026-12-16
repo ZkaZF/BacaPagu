@@ -1,0 +1,51 @@
+{
+  "id": "vd-3355",
+  "nama": "CV. SELAKSA PRADA",
+  "n_kontrak": 5,
+  "total_nilai": 7803173210,
+  "rasio_rata_rata": 0.8668,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 4375373242
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 3427799968
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fasilitasi Pelayanan Dasar (DAK) - Rehabilitasi Puskesmas Pekalongan Selatan",
+      "agency_id": "ag-0031",
+      "nilai": 2727600146,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Wismasari",
+      "agency_id": "ag-0033",
+      "nilai": 2426548763,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan RPH Ruminansia Kota Pekalongan (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 1647773096,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 35",
+      "agency_id": "ag-0033",
+      "nilai": 729118255,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Fitnes TLJ",
+      "agency_id": "ag-0033",
+      "nilai": 272132950,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,40 +1,76 @@
 {
   "id": "vd-0317",
-  "nama": "CV. Cahaya Barokah",
-  "n_kontrak": 4,
-  "total_nilai": 4136116141,
-  "rasio_rata_rata": 0.9491,
+  "nama": "CV. AFIF",
+  "n_kontrak": 10,
+  "total_nilai": 15968250656,
+  "rasio_rata_rata": 0.9651,
   "instansi": [
     {
       "agency_id": "ag-0009",
-      "n": 4,
-      "nilai": 4136116141
+      "n": 10,
+      "nilai": 15968250656
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "REVITALISASI SMPN 4 PURWODADI (DAK FISIK)",
+      "nama": "Pembangunan Gedung Kantor Kecamatan Geyer",
       "agency_id": "ag-0009",
-      "nilai": 2147906148,
+      "nilai": 4713323451,
       "tahun": 2023
     },
     {
-      "nama": "REVITALISASI SDN 1 SELO KEC. TAWANGHARJO (DAU MANDATORY TAHUN 2023)",
+      "nama": "Belanja Modal Gedung dan Bangunan",
       "agency_id": "ag-0009",
-      "nilai": 953524836,
+      "nilai": 3396184582,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN 2 Penawangan Kec. Penawangan (DAU Tahun 2023)",
+      "nama": "Penataan Jalan dan trotoar Gatot Subroto",
       "agency_id": "ag-0009",
-      "nilai": 553272310,
-      "tahun": 2023
+      "nilai": 2557905022,
+      "tahun": 2022
     },
     {
-      "nama": "Rehab Bangunan Gedung Negara Sederhana Kategori Rusak Ringan (Rehabilitasi Gedung LVRI)",
+      "nama": "Rehabilitasi Trotoar Jl. MT Haryono",
       "agency_id": "ag-0009",
-      "nilai": 481412847,
-      "tahun": 2023
+      "nilai": 1946584996,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan gedung/ruang baru Puskesmas Brati (DAK TA. 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 1170758189,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Pengadilan Negeri Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 846166584,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Ruas Jalan Jambon - Jatiharjo",
+      "agency_id": "ag-0009",
+      "nilai": 385503691,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Avour Tinanding Ds Tinanding Kec. Godong",
+      "agency_id": "ag-0009",
+      "nilai": 380500124,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan SD Negeri 2 Sumurgede Kec. Godong",
+      "agency_id": "ag-0009",
+      "nilai": 295769302,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl A. Yani Bawah",
+      "agency_id": "ag-0009",
+      "nilai": 275554715,
+      "tahun": 2019
     }
   ]
 }

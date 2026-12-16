@@ -1,0 +1,52 @@
+{
+  "id": "vd-3667",
+  "nama": "CV. TATI KARYA",
+  "n_kontrak": 6,
+  "total_nilai": 6342510351,
+  "rasio_rata_rata": 0.9258,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 6342510351
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Utama Technopark Pangan",
+      "agency_id": "ag-0009",
+      "nilai": 2421598124,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Karangwader Kec. Penawangan (DAU Tahun 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1740215595,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi Sarana dan Prasarana SMPN 3 Pulokulon (DAK FISIK) SMP",
+      "agency_id": "ag-0009",
+      "nilai": 1124753066,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pakaian Dinas DPRD Kabupaten Grobogan Tahun 2021",
+      "agency_id": "ag-0009",
+      "nilai": 481735650,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tanggul Sungai Ploso Kec. Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 368738772,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 3 MLOWOKARANGTALUN (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 205469144,
+      "tahun": 2022
+    }
+  ]
+}

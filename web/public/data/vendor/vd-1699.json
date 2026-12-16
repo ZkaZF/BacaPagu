@@ -1,0 +1,39 @@
+{
+  "id": "vd-1699",
+  "nama": "CV.INA",
+  "n_kontrak": 3,
+  "total_nilai": 8023689783,
+  "rasio_rata_rata": 0.8775,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 4887128619
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 3136561164
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Margadana",
+      "agency_id": "ag-0035",
+      "nilai": 4655126219,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan / Rehabilitasi Gedung / bangunan Puskesmas Suradadi",
+      "agency_id": "ag-0026",
+      "nilai": 3136561164,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling SDN Sumurpanggang 1",
+      "agency_id": "ag-0035",
+      "nilai": 232002400,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-4610",
+  "nama": "PT. BERKAH JAYA CEMERLANG",
+  "n_kontrak": 4,
+  "total_nilai": 12224001399,
+  "rasio_rata_rata": 0.8809,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 12224001399
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gudang Logistik BPBD",
+      "agency_id": "ag-0014",
+      "nilai": 4491687000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Mipitan - Kadilaju",
+      "agency_id": "ag-0014",
+      "nilai": 3624351399,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngemplakseneng - Panggang",
+      "agency_id": "ag-0014",
+      "nilai": 2726497000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Karangturi - Kaligayam",
+      "agency_id": "ag-0014",
+      "nilai": 1381466000,
+      "tahun": 2023
+    }
+  ]
+}

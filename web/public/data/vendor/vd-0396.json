@@ -1,0 +1,52 @@
+{
+  "id": "vd-0396",
+  "nama": "CV AL JAZEERA",
+  "n_kontrak": 6,
+  "total_nilai": 3331475985,
+  "rasio_rata_rata": 0.9912,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 6,
+      "nilai": 3331475985
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Lanjutan Pembangunan Gedung PMI",
+      "agency_id": "ag-0010",
+      "nilai": 743641576,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Kematian Ibu dan Stunting Desa Buaran Kec. Mayong Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 649663402,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Banjar Agung Kec. Bangsri Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 607350856,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Balai Penyuluhan Pertanian (BPP) di Kecamatan Welahan",
+      "agency_id": "ag-0010",
+      "nilai": 588407007,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Pengembangan dan Penataan Gedung DP3AP2KB",
+      "agency_id": "ag-0010",
+      "nilai": 498877818,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 1 SENGONBUGEL (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 243535326,
+      "tahun": 2021
+    }
+  ]
+}

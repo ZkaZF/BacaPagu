@@ -1,0 +1,68 @@
+{
+  "id": "vd-2809",
+  "nama": "CV. POLARIS",
+  "n_kontrak": 7,
+  "total_nilai": 2582572730,
+  "rasio_rata_rata": 0.9511,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 2020462830
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 441945900
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 120164000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Makan Minuman Pasien Bahan Makanan Basah Paket I RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2020",
+      "agency_id": "ag-0036",
+      "nilai": 652240500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan SPAM Regional Keburejo (DAK) Paket 1",
+      "agency_id": "ag-0036",
+      "nilai": 501054000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Makanan dan minuman pada Fasilitas Pelayanan Urusan Kesehatan,Belanja Makanan dan Minuman pada Fasilitas Pelayanan Urusan Kesehatan",
+      "agency_id": "ag-0029",
+      "nilai": 441945900,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Paket Sembako Murah Menjelang Lebaran",
+      "agency_id": "ag-0036",
+      "nilai": 362625000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan SPAM Regional Petanglong Paket 1",
+      "agency_id": "ag-0036",
+      "nilai": 253083330,
+      "tahun": 2023
+    },
+    {
+      "nama": "Supervisi Pembangunan Jaringan Distribusi Utama (JDU ) SPAM Regional Keburejo (Jasa Konsultansi)",
+      "agency_id": "ag-0036",
+      "nilai": 251460000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Survey Kondisi Jembatan (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 120164000,
+      "tahun": 2021
+    }
+  ]
+}

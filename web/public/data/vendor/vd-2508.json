@@ -1,0 +1,62 @@
+{
+  "id": "vd-2508",
+  "nama": "CV. MULYO JOYO BERKAH",
+  "n_kontrak": 6,
+  "total_nilai": 12922908193,
+  "rasio_rata_rata": 0.9618,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 5959110429
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 3867261355
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3096536409
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Gulingan Ruas Jalan Patalan - Tempurejo Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 3867261355,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Temon - Tanggungharjo R.213 Kecamatan Grobogan Kabupaten Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 3096536409,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Sidorejo - Brambang ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1995081369,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Drainase Jalan Bungo - Pasir Kec. Wedung Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1496167907,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Norowito - Undaan Lor (Ruas No. 164) (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1495239561,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Jl. Gebang-Margolinduk",
+      "agency_id": "ag-0008",
+      "nilai": 972621592,
+      "tahun": 2022
+    }
+  ]
+}

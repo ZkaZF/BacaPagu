@@ -1,0 +1,22 @@
+{
+  "id": "vd-2864",
+  "nama": "Prima Mitra Perkasa, CV",
+  "n_kontrak": 1,
+  "total_nilai": 10730043583,
+  "rasio_rata_rata": 0.9991,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 10730043583
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Pembangunan Sport Center Lanjutan 2023",
+      "agency_id": "ag-0021",
+      "nilai": 10730043583,
+      "tahun": 2023
+    }
+  ]
+}

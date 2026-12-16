@@ -1,0 +1,46 @@
+{
+  "id": "vd-5705",
+  "nama": "sarana mitra sentosa",
+  "n_kontrak": 5,
+  "total_nilai": 4323863484,
+  "rasio_rata_rata": 0.9713,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 4323863484
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sumbang - Wanawisata",
+      "agency_id": "ag-0002",
+      "nilai": 1449368591,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kalisube - Binangun",
+      "agency_id": "ag-0002",
+      "nilai": 832057910,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Bahu Jalan , Talud dan Drainase Jalan Desa Banteran - Kotayasa",
+      "agency_id": "ag-0002",
+      "nilai": 729453177,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Bahu Jalan , Talud dan Drainase jalan Kalisari - Karangklesem",
+      "agency_id": "ag-0002",
+      "nilai": 680807787,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Bahu Jalan , Talud dan Drainase Jalan Sumbang - Wanawisata",
+      "agency_id": "ag-0002",
+      "nilai": 632176019,
+      "tahun": 2019
+    }
+  ]
+}

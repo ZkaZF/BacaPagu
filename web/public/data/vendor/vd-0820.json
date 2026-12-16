@@ -1,0 +1,34 @@
+{
+  "id": "vd-0820",
+  "nama": "BEREKAT,CV",
+  "n_kontrak": 3,
+  "total_nilai": 1933673137,
+  "rasio_rata_rata": 0.925,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1933673137
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sidomulyo - Ketingkrang",
+      "agency_id": "ag-0018",
+      "nilai": 916916917,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kepatihan - Bebel",
+      "agency_id": "ag-0018",
+      "nilai": 556295326,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyempurnaan Gedung UMKM Center",
+      "agency_id": "ag-0018",
+      "nilai": 460460894,
+      "tahun": 2019
+    }
+  ]
+}

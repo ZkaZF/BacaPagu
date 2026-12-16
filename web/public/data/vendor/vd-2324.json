@@ -1,0 +1,101 @@
+{
+  "id": "vd-2324",
+  "nama": "CV MATRA MANDIRI",
+  "n_kontrak": 10,
+  "total_nilai": 4322311500,
+  "rasio_rata_rata": 0.9313,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 1459424500
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 840317500
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 605172000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 517880000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 460095000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 439422500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyusunan Dokumen Lingkungan Taman Budaya Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 605172000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan AMDAL RSUD Pandan Arang Kabupaten Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 517880000,
+      "tahun": 2021
+    },
+    {
+      "nama": "AMDAL Pasar Borobudur",
+      "agency_id": "ag-0016",
+      "nilai": 460095000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsultan Penyusun AMDAL Pembangunan Rumah Susun Semanggi",
+      "agency_id": "ag-0034",
+      "nilai": 450549000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan AMDAL TPA Bokong Semar",
+      "agency_id": "ag-0035",
+      "nilai": 439422500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Amdal Rumah Susun dan Fasilitas Pendukung Kawasan Sawah Besar",
+      "agency_id": "ag-0033",
+      "nilai": 434830000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Dokumen AMDAL Minapolitan",
+      "agency_id": "ag-0033",
+      "nilai": 405487500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyusunan Dokumen Lingkungan Penataan HP.00001 Kel. Mojo",
+      "agency_id": "ag-0034",
+      "nilai": 347541000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultasi Penelitian Kajian AMDAL Rusun Mojosongo",
+      "agency_id": "ag-0034",
+      "nilai": 340433500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penyusunan AMDAL Benteng Vastenburg",
+      "agency_id": "ag-0034",
+      "nilai": 320901000,
+      "tahun": 2022
+    }
+  ]
+}

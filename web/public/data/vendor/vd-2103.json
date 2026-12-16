@@ -1,0 +1,57 @@
+{
+  "id": "vd-2103",
+  "nama": "CV. KURNIA TEKNIK",
+  "n_kontrak": 6,
+  "total_nilai": 10277731243,
+  "rasio_rata_rata": 0.781,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 3,
+      "nilai": 8532305000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1745426243
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Layanan Perpustakaan",
+      "agency_id": "ag-0020",
+      "nilai": 7300226000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Pakualam Kec. Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 891000839,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Kali Nutug Jalan Sumampir - Karangnangka",
+      "agency_id": "ag-0020",
+      "nilai": 673908000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ciporos - Cidadap (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 647424682,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penggantian Jembatan Ruas Jalan Sirandu - Karangjambu",
+      "agency_id": "ag-0020",
+      "nilai": 558171000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Mekarsari Kecamatan Cipari (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 207000722,
+      "tahun": 2019
+    }
+  ]
+}

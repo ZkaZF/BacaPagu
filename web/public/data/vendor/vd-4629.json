@@ -1,0 +1,34 @@
+{
+  "id": "vd-4629",
+  "nama": "PT. BIMA PUTRA YASA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 2179816306,
+  "rasio_rata_rata": 0.9517,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 2179816306
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pucung Kidul - Pucung Lor (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 1456095479,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Bulusari Kecamatan Gandrungmangu",
+      "agency_id": "ag-0007",
+      "nilai": 432767321,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gentasari - Paberasan (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 290953506,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-5401",
+  "nama": "PT. SENJABAR PERKASA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 7400876175,
+  "rasio_rata_rata": 0.8308,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 7400876175
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Material Batu Belah, Pasir Muntilan, & Portland Cement (terkirim lokasi) (Kegiatan Pengadaan Material Pemeliharaan Drainase dan Sungai)",
+      "agency_id": "ag-0033",
+      "nilai": 2971347500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Batu Belah - Semen - Pasir (quarry - terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 2329819800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Material Non aspal",
+      "agency_id": "ag-0033",
+      "nilai": 2099708875,
+      "tahun": 2019
+    }
+  ]
+}

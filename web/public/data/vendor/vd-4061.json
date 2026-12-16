@@ -1,0 +1,34 @@
+{
+  "id": "vd-4061",
+  "nama": "DULONGMAS",
+  "n_kontrak": 3,
+  "total_nilai": 1747452698,
+  "rasio_rata_rata": 0.98,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1747452698
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI JAMASIH 03 KECAMATAN KETANGGUNGAN",
+      "agency_id": "ag-0006",
+      "nilai": 797060682,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP MUHAMMADIYAH 2 SIRAMPOG",
+      "agency_id": "ag-0006",
+      "nilai": 608547221,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI DUKUHTURI 03  KECAMATAN BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 341844795,
+      "tahun": 2021
+    }
+  ]
+}

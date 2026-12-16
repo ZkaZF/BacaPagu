@@ -1,0 +1,56 @@
+{
+  "id": "vd-5405",
+  "nama": "PT. SERAYU PUTRA PERSADA",
+  "n_kontrak": 5,
+  "total_nilai": 15950900200,
+  "rasio_rata_rata": 0.7847,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 6183557749
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 5799118433
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 3968224018
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Dermaga PPP Tasikagung (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 4124570396,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tambaksari - Rejamulya Kec. Kedungreja",
+      "agency_id": "ag-0007",
+      "nilai": 3968224018,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan dan Drainase RSUD dr. Soedirman Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 3024736858,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Bumiagung - Demangsari (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 2774381575,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Tangsi Kab. Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 2058987353,
+      "tahun": 2021
+    }
+  ]
+}

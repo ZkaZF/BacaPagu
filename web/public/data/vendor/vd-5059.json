@@ -1,0 +1,33 @@
+{
+  "id": "vd-5059",
+  "nama": "PT. LESTARI NAULI JAYA",
+  "n_kontrak": 2,
+  "total_nilai": 67570487860,
+  "rasio_rata_rata": 0.8881,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 54973890000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 12596597860
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Poli RSUD",
+      "agency_id": "ag-0014",
+      "nilai": 54973890000,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENGGANTIAN JEMBATAN BLANDONGAN (GUBUG - KAPUNG - KEDUNJATI/BTS.KAB.SEMARANG) (Kab. Grobogan)",
+      "agency_id": "ag-0036",
+      "nilai": 12596597860,
+      "tahun": 2020
+    }
+  ]
+}

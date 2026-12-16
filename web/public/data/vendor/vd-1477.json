@@ -1,0 +1,101 @@
+{
+  "id": "vd-1477",
+  "nama": "CV. GANGSAR PADOS REJEKI",
+  "n_kontrak": 22,
+  "total_nilai": 60209895284,
+  "rasio_rata_rata": 0.8564,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 19748004551
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 16468793759
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 10039503974
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 5776007400
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 4180954992
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 3996630608
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jembatan Bendosari",
+      "agency_id": "ag-0033",
+      "nilai": 11571162923,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penggantian Jembatan (Khusus Kabupaten) Weleri - Sedayu (DAK Reguler)",
+      "agency_id": "ag-0013",
+      "nilai": 8819970049,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Diponegoro",
+      "agency_id": "ag-0033",
+      "nilai": 4540354907,
+      "tahun": 2023
+    },
+    {
+      "nama": "Preservasi Jalan Godong-Purwodadi-Geyer",
+      "agency_id": "ag-0036",
+      "nilai": 4037400556,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas DADABONG - KARANGANYAR",
+      "agency_id": "ag-0009",
+      "nilai": 3573997091,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Geyer - Jambangan R.193",
+      "agency_id": "ag-0009",
+      "nilai": 3462332560,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas KEDUNGREJO - NAMBUHAN",
+      "agency_id": "ag-0009",
+      "nilai": 3003174323,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Kalices-Sojomerto Kec. Patean/Kec. Gemuh",
+      "agency_id": "ag-0013",
+      "nilai": 2995001101,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Sojomerto-Kalibareng Kec. Gemuh/Kec. Patean",
+      "agency_id": "ag-0013",
+      "nilai": 2597300799,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan (Khusus Kabupaten) Nolokerto - Protomulyo",
+      "agency_id": "ag-0013",
+      "nilai": 2056521810,
+      "tahun": 2021
+    }
+  ]
+}

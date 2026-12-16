@@ -1,0 +1,39 @@
+{
+  "id": "vd-3380",
+  "nama": "CV. SENDANGMULYO",
+  "n_kontrak": 3,
+  "total_nilai": 2420004475,
+  "rasio_rata_rata": 0.8666,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 1303432431
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1116572044
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan kolam dan saluran minapolitan di Kecamatan Gunungpati",
+      "agency_id": "ag-0033",
+      "nilai": 1116572044,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 3 Woro Kec. Kragan (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 713862245,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Pulo Kec. Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 589570186,
+      "tahun": 2023
+    }
+  ]
+}

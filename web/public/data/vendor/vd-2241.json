@@ -1,0 +1,40 @@
+{
+  "id": "vd-2241",
+  "nama": "CV. MAHESYIA PUJI UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 1959836372,
+  "rasio_rata_rata": 0.8862,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 4,
+      "nilai": 1959836372
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Jaringan Irigasi Jetis Kecamatan Banyuputih dan Kecamatan Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 679904333,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan bangunan Perbaikan Kantor BPP Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 430150325,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan bangunan Perbaikan Kantor BPP Kec. Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 425594660,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan bangunan Perbaikan Kantor BPP Kec. Limpung",
+      "agency_id": "ag-0003",
+      "nilai": 424187054,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,22 +1,64 @@
 {
   "id": "vd-1278",
-  "nama": "CV. YOTHAN PERKASA",
-  "n_kontrak": 1,
-  "total_nilai": 1855165436,
-  "rasio_rata_rata": 0.9276,
+  "nama": "CV. Dimensi Cipta Gemilang",
+  "n_kontrak": 8,
+  "total_nilai": 12873454989,
+  "rasio_rata_rata": 0.9466,
   "instansi": [
     {
-      "agency_id": "ag-0019",
-      "n": 1,
-      "nilai": 1855165436
+      "agency_id": "ag-0009",
+      "n": 8,
+      "nilai": 12873454989
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstuksi Jalan Kalirandu - Temuireng",
-      "agency_id": "ag-0019",
-      "nilai": 1855165436,
+      "nama": "pembangunan  Taman Tugu Adipura Kuripan",
+      "agency_id": "ag-0009",
+      "nilai": 4842539904,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Taman Segi Tiga Emas Jl. S. Parman",
+      "agency_id": "ag-0009",
+      "nilai": 4800148855,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pematangan Lahan Taman Lansia",
+      "agency_id": "ag-0009",
+      "nilai": 979999578,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembagunan Akses Jalan Gedung Serbaguna Jl. Kapten Rusdiyat",
+      "agency_id": "ag-0009",
+      "nilai": 747969915,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBUATAN PATUNG AJISOKO DAN TAMAN DI BLEDUG KUWU",
+      "agency_id": "ag-0009",
+      "nilai": 579996712,
+      "tahun": 2019
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Manggarwetan Kecamatan Godong (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 444999120,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM dan Jaringan Perpipaan Desa Ginggangtani Kecamatan Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 260800870,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM dan Jaringan Perpipaan Desa Watupawon Kecamatan Penawangan",
+      "agency_id": "ag-0009",
+      "nilai": 217000035,
+      "tahun": 2022
     }
   ]
 }

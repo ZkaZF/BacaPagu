@@ -1,0 +1,81 @@
+{
+  "id": "vd-2565",
+  "nama": "CV. NAKULA SADEWA",
+  "n_kontrak": 11,
+  "total_nilai": 29791292761,
+  "rasio_rata_rata": 0.9879,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 10,
+      "nilai": 27815195281
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 1976097480
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan MPP Kabupaten Demak (Pembangunan Gedung Negara Sederhana)",
+      "agency_id": "ag-0008",
+      "nilai": 5799058134,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Revitalisasi Pembangunan Pasar Wonopolo Kec. Dempet Kab. Demak (BAN GUB)",
+      "agency_id": "ag-0008",
+      "nilai": 4939450062,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan jalan Kudus-Demak (Ruas No.101) Kab. Demak, KELURAHAN BINTORO, KECAMATAN DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 4911583199,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Pembangunan Bappelitbangda Kabupaten Demak",
+      "agency_id": "ag-0008",
+      "nilai": 4866691385,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Pembangunan Gedung Aula dan Arsip Dinsos P2PA",
+      "agency_id": "ag-0008",
+      "nilai": 2897924175,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Embung Poktan Mekarsari Desa Bangunsari Kec. Pageruyung Kab. Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 1976097480,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Karangrejo - Wonosalam Ruas Tlogopandan Kec. Wonosalam Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1975982257,
+      "tahun": 2022
+    },
+    {
+      "nama": "-     Revitalisasi Pasar Rakyat yang dikelola oleh Koperasi  [1 UNIT x 1 KL]",
+      "agency_id": "ag-0008",
+      "nilai": 860650912,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngegot-Jleper ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 832976484,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan gedung Koramil Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 469487688,
+      "tahun": 2020
+    }
+  ]
+}

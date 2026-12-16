@@ -1,0 +1,101 @@
+{
+  "id": "vd-4959",
+  "nama": "PT. JAYA SEMPURNA SAKTI",
+  "n_kontrak": 16,
+  "total_nilai": 118804645028,
+  "rasio_rata_rata": 0.8057,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 8,
+      "nilai": 76094080370
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 17887729827
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 7800055339
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 6928203256
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 6233602122
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3860974114
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN LASEM - SALE / BTS.PROV. JATIM (Kab. Rembang)",
+      "agency_id": "ag-0036",
+      "nilai": 23107158290,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN SURAKARTA-GEMOLONG-GEYER / BTS.KAB. GROBOGAN (Kab. Sragen)",
+      "agency_id": "ag-0036",
+      "nilai": 17825036966,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Mojosongo - Wonosari",
+      "agency_id": "ag-0011",
+      "nilai": 9705834688,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngadirojo - Giriwoyo",
+      "agency_id": "ag-0036",
+      "nilai": 9590089884,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Yos Sudarso (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 7800055339,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Semarang - Godong ( Kota Semarang )",
+      "agency_id": "ag-0036",
+      "nilai": 7760352982,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngargotirto - Ngargosari - Ngasinan (Lanjutan), Kec. Sumberlawang",
+      "agency_id": "ag-0024",
+      "nilai": 6233602122,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Salatiga - Kedungjati/Bts. Kab. Grobogan ( Kab. Semarang )",
+      "agency_id": "ag-0036",
+      "nilai": 5040485941,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kuwu - Galeh Bts. Kab. Sragen ( Kab. Grobogan )",
+      "agency_id": "ag-0036",
+      "nilai": 5000543599,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pati - Kayen - Sukolilo Bts. Kab. Grobogan ( Kab. Pati )",
+      "agency_id": "ag-0036",
+      "nilai": 4980310986,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "vd-2335",
+  "nama": "cv. mazda",
+  "n_kontrak": 9,
+  "total_nilai": 4958858857,
+  "rasio_rata_rata": 0.9964,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 9,
+      "nilai": 4958858857
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PELEBARAN JALAN POROS DESA TLOGOWERU KEC GUNTUR KAB DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1494948628,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN TUGU - TIMBULSLOKO Sayung, Kab. Demak, Sayung, Timbulsloko",
+      "agency_id": "ag-0008",
+      "nilai": 497720114,
+      "tahun": 2022
+    },
+    {
+      "nama": "Betonisasi Jalan Poros Tikung Karangklopo Desa Blerong Kec. Guntur",
+      "agency_id": "ag-0008",
+      "nilai": 490847975,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Mbadong Menuju Bedono Kecamatan Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 478784500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Betonisasi Jalan Protokol Desa Werdoyo Kecamatan Kebonagung",
+      "agency_id": "ag-0008",
+      "nilai": 478718380,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sidorejo - Gemulak",
+      "agency_id": "ag-0008",
+      "nilai": 478381224,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan ; Pembangunan Ruang kelas Baru TK Negeri Kecamatan Gajah Jl. Gajah - Dempet, RT. 05 RW. 01 Gajah Demak (1 Paket /2 Unit)",
+      "agency_id": "ag-0008",
+      "nilai": 370434199,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan ; Rehabilitasi RUANG AULA / RUANG PERTEMUAN SPNF SKB Demak Jl. Sultan Trenggono Kec. Demak Kab, Demak",
+      "agency_id": "ag-0008",
+      "nilai": 370421374,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan talud dilingkungan Desa Kuwu Kec. Dempet Kab. Demak",
+      "agency_id": "ag-0008",
+      "nilai": 298602463,
+      "tahun": 2022
+    }
+  ]
+}

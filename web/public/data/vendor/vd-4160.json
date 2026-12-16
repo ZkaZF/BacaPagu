@@ -1,0 +1,40 @@
+{
+  "id": "vd-4160",
+  "nama": "INDO BETON RAYA",
+  "n_kontrak": 4,
+  "total_nilai": 1045788360,
+  "rasio_rata_rata": 0.8709,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 1045788360
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Guru, dan Ruang Tata Usaha SMPN 2 Puring (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 408320772,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Geblug Kecamatan Buayan (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 240690634,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pustu Kaligending",
+      "agency_id": "ag-0012",
+      "nilai": 205118250,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi D.I. Purwosari Desa Purwosari Kecamatan Puring",
+      "agency_id": "ag-0012",
+      "nilai": 191658704,
+      "tahun": 2022
+    }
+  ]
+}

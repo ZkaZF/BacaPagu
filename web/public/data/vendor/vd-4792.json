@@ -1,0 +1,111 @@
+{
+  "id": "vd-4792",
+  "nama": "PT. Environesia Global Saraya",
+  "n_kontrak": 10,
+  "total_nilai": 3902710992,
+  "rasio_rata_rata": 0.9005,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 1157793992
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 512098500
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 422785000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 420172500
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 415486500
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 400422000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 288750000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 285202500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "AMDAL Pembangunan Fly Over Tirus",
+      "agency_id": "ag-0035",
+      "nilai": 512098500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Dokumen Lingkungan TPA Putri Cempo",
+      "agency_id": "ag-0034",
+      "nilai": 506382000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Penyusunan Kajian Lingkungan Hidup Strategis Rencana Pembangunan Jangka Panjang Daerah (KLHS RPJPD)",
+      "agency_id": "ag-0034",
+      "nilai": 425352000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan AMDAL Rencana Pengembangan Obyek Wisata Waduk Gajah Mungkur Sub Kegiatan Pengadaan/Pemeliharaan/Rehabilitasi Sarana dan Prasaranadalam Pengelolaan Kawasan Wisata Strategis Pariwisata Kabupaten/Kota DISPORA Kab. Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 422785000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perencanaan AMDAL Peningkatan Jalan Randublatung - Getas - Perbatasan Kab. Ngawi",
+      "agency_id": "ag-0004",
+      "nilai": 420172500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Dokumen Lingkungan Pembangunan Terminal Tipe B di Kutoarjo",
+      "agency_id": "ag-0036",
+      "nilai": 415486500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultan penyusunan dokumen AMDAL Pasar Banjarsari",
+      "agency_id": "ag-0031",
+      "nilai": 400422000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Studi Informasi Kerusakan Lahan/Tanah",
+      "agency_id": "ag-0013",
+      "nilai": 288750000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan amdal pasar bung karno",
+      "agency_id": "ag-0019",
+      "nilai": 285202500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Penyusunan Dokumen RPPLHD",
+      "agency_id": "ag-0034",
+      "nilai": 226059992,
+      "tahun": 2022
+    }
+  ]
+}

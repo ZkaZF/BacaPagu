@@ -1,0 +1,34 @@
+{
+  "id": "vd-3237",
+  "nama": "CV Sami' Elektrikal Konstruksindo",
+  "n_kontrak": 3,
+  "total_nilai": 2079979785,
+  "rasio_rata_rata": 0.9945,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 2079979785
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI.  Gintung III",
+      "agency_id": "ag-0002",
+      "nilai": 835978260,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pekuncen - Winduaji Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 747000781,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kranggan - Krajan",
+      "agency_id": "ag-0002",
+      "nilai": 497000744,
+      "tahun": 2020
+    }
+  ]
+}

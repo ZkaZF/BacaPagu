@@ -1,0 +1,58 @@
+{
+  "id": "vd-3439",
+  "nama": "CV. SIMENDU MULYA",
+  "n_kontrak": 7,
+  "total_nilai": 5098001119,
+  "rasio_rata_rata": 0.9717,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 7,
+      "nilai": 5098001119
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jl. Caruban - Tejorejo (DAK)",
+      "agency_id": "ag-0013",
+      "nilai": 2062757026,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Kendal - TPI Bandengan Paket 2",
+      "agency_id": "ag-0013",
+      "nilai": 1237300000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Afvour Sat Desa Sumberejo Kec. Kaliwungu",
+      "agency_id": "ag-0013",
+      "nilai": 470889265,
+      "tahun": 2020
+    },
+    {
+      "nama": "pembangunan Skatepark / skate board",
+      "agency_id": "ag-0013",
+      "nilai": 408075647,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Sungai Ludud",
+      "agency_id": "ag-0013",
+      "nilai": 376800332,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehablitasi Ruang Kelas SDN Medono  Kecamatan Boja",
+      "agency_id": "ag-0013",
+      "nilai": 276210000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Perpustakaan SDN 1 Korowelangkulon Kecamatan Cepiring",
+      "agency_id": "ag-0013",
+      "nilai": 265968849,
+      "tahun": 2021
+    }
+  ]
+}

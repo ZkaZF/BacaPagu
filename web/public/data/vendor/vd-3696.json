@@ -1,0 +1,69 @@
+{
+  "id": "vd-3696",
+  "nama": "CV. TIARA PERTIWI",
+  "n_kontrak": 8,
+  "total_nilai": 3722898185,
+  "rasio_rata_rata": 0.8518,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 6,
+      "nilai": 3089589698
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 633308487
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Bumijawa (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 895167855,
+      "tahun": 2023
+    },
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP Negeri 2 Adiwerna, 5 ruang (DAK);  Rehabilitasi Perpustakaan SMP Negeri 2 Adiwerna, 1 ruang (DAK);  Rehabilitasi toilet (jamban) SMP Negeri 2 Adiwerna, 2 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 856351707,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Pakulaut 01 - DAK",
+      "agency_id": "ag-0026",
+      "nilai": 475829000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium IPA SMPIT Usamah (DAK Fisik Reguler 2022)",
+      "agency_id": "ag-0035",
+      "nilai": 411162269,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rebalitasi Ruang Kelas SDN Bulakpacing 02",
+      "agency_id": "ag-0026",
+      "nilai": 362571763,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan di Ruas Yamansari-Babakan di desa Lebakgoah",
+      "agency_id": "ag-0026",
+      "nilai": 323936142,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan ruang pusat sumber pendidikan inklusif SMP Negeri 9 (DAK Fisik Reguler 2021)",
+      "agency_id": "ag-0035",
+      "nilai": 222146218,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 01 Bukateja ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah : SDN 01 Bukateja",
+      "agency_id": "ag-0026",
+      "nilai": 175733231,
+      "tahun": 2023
+    }
+  ]
+}

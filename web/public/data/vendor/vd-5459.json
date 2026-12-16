@@ -1,0 +1,51 @@
+{
+  "id": "vd-5459",
+  "nama": "PT Sumber Cakung",
+  "n_kontrak": 5,
+  "total_nilai": 2464345535,
+  "rasio_rata_rata": 0.9599,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1785694790
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 678650745
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Blangko KIA",
+      "agency_id": "ag-0033",
+      "nilai": 926134000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Cetak Blanko KK, Blanko KTP WNA, Blanko SKPNP, Blanko KIA, Blanko KIA_2",
+      "agency_id": "ag-0033",
+      "nilai": 573560790,
+      "tahun": 2019
+    },
+    {
+      "nama": "pengadaan cetak blanko dokumen kependudukan",
+      "agency_id": "ag-0001",
+      "nilai": 434400747,
+      "tahun": 2019
+    },
+    {
+      "nama": "Formulir Permohonan KIA (Kartu Identitas Anak)",
+      "agency_id": "ag-0033",
+      "nilai": 286000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan belanja cetak blangko adminduk dan KIA",
+      "agency_id": "ag-0001",
+      "nilai": 244249998,
+      "tahun": 2020
+    }
+  ]
+}

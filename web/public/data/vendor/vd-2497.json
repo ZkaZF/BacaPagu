@@ -1,0 +1,34 @@
+{
+  "id": "vd-2497",
+  "nama": "CV.MULYA LESTARI",
+  "n_kontrak": 3,
+  "total_nilai": 1440353194,
+  "rasio_rata_rata": 0.9743,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1440353194
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pesawahan - Pagubugan (Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 483687705,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan  Doplang - Adiraja (Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 479469467,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karangjati - Paberasan(468)(Sampang)",
+      "agency_id": "ag-0007",
+      "nilai": 477196022,
+      "tahun": 2022
+    }
+  ]
+}

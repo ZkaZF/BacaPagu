@@ -1,0 +1,52 @@
+{
+  "id": "vd-1990",
+  "nama": "CV. KARYA SRIJAYA",
+  "n_kontrak": 6,
+  "total_nilai": 5846434935,
+  "rasio_rata_rata": 0.9391,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 5846434935
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas KARANGSARI - MENDURAN",
+      "agency_id": "ag-0009",
+      "nilai": 3185931939,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan gedung kantor Sekda",
+      "agency_id": "ag-0009",
+      "nilai": 688613830,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Asemrudung-Karanganyar R. 71 Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 657065742,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Ngrejeng Kecamatan Gabus (DAK Bidang Irigasi 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 473714478,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Bangsri - Batas Sragen Kecamatan Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 442175738,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Pakuwon Kiri Kecamatan Ngaringan (DAK Bidang Irigasi 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 398933208,
+      "tahun": 2020
+    }
+  ]
+}

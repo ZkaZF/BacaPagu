@@ -1,0 +1,22 @@
+{
+  "id": "vd-5375",
+  "nama": "PT. SATRIA BUANA PAMULA SAKTI",
+  "n_kontrak": 1,
+  "total_nilai": 16500000000,
+  "rasio_rata_rata": 0.9176,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 16500000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Sungai Serayu Pegalongan - Mandirancan Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 16500000000,
+      "tahun": 2021
+    }
+  ]
+}

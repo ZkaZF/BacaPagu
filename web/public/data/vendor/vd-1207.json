@@ -1,33 +1,51 @@
 {
   "id": "vd-1207",
-  "nama": "CV. TRI YOGA",
-  "n_kontrak": 3,
-  "total_nilai": 2731957950,
-  "rasio_rata_rata": 0.8923,
+  "nama": "CV. DEA PUTRI MANDIRI",
+  "n_kontrak": 6,
+  "total_nilai": 5021077634,
+  "rasio_rata_rata": 0.8489,
   "instansi": [
     {
-      "agency_id": "ag-0006",
-      "n": 3,
-      "nilai": 2731957950
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 5021077634
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 SALEM",
-      "agency_id": "ag-0006",
-      "nilai": 1150436974,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Dayeuhluhur - Wanasuka (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 1229000065,
+      "tahun": 2020
     },
     {
-      "nama": "LAPANGAN TENIS KODIM (DAU-Pendidikan)",
-      "agency_id": "ag-0006",
-      "nilai": 901181336,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Balukbuk (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 1186356265,
+      "tahun": 2020
     },
     {
-      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 BUMIAYU",
-      "agency_id": "ag-0006",
-      "nilai": 680339640,
+      "nama": "( 541 ) Rehabilitasi D.I. Tipar Desa Bener Kec. Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 933895799,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Mulyadadi-Bojongsari (513) Desa Mulyadadi Kec. Cipari",
+      "agency_id": "ag-0007",
+      "nilai": 902343714,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Suratman Kec. Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 405186249,
+      "tahun": 2019
+    },
+    {
+      "nama": "HIBAH SANITASI (AIR LIMBAH SETEMPAT)",
+      "agency_id": "ag-0007",
+      "nilai": 364295542,
       "tahun": 2023
     }
   ]

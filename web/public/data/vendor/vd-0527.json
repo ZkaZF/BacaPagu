@@ -1,0 +1,61 @@
+{
+  "id": "vd-0527",
+  "nama": "CV. AQIBAH RIZQI JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 4569328681,
+  "rasio_rata_rata": 0.812,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1875491048
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1476549328
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 640514400
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 576773905
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 1 TONJONG KABUPATEN BREBES",
+      "agency_id": "ag-0036",
+      "nilai": 1476549328,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Kramat 01, 4 ruang, Rehabilitasi Ruang Kelas  SD Negeri Kramat 02, 3 ruang, Rehabilitasi Ruang Kelasa SD Negeri Bongkok 02, 4 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 951157327,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Draenase Utama",
+      "agency_id": "ag-0026",
+      "nilai": 924333721,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KUBANGWUNGU 01 KEC. KETANGGUNGAN",
+      "agency_id": "ag-0006",
+      "nilai": 640514400,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jembatan Saluran Siwatu",
+      "agency_id": "ag-0035",
+      "nilai": 576773905,
+      "tahun": 2020
+    }
+  ]
+}

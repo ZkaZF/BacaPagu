@@ -1,0 +1,74 @@
+{
+  "id": "vd-5140",
+  "nama": "PT. MOHANDAS OELOENG",
+  "n_kontrak": 8,
+  "total_nilai": 66573730315,
+  "rasio_rata_rata": 0.9059,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 4,
+      "nilai": 24706729000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 22048201000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 19818800315
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN WONOTUNGGAL - Bts.Kab.PEKALONGAN (Kab. Batang)",
+      "agency_id": "ag-0036",
+      "nilai": 19818800315,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Paket I (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 13798600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN KAPASITAS DAN STRUKTUR JALAN SURUH - BONOMERTO (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 11680001000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN KAWASAN DTW RAWA PENING RUAS TAMBAKBOYO - TUNTANG ( NO. RUAS 46 )",
+      "agency_id": "ag-0023",
+      "nilai": 5639400000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan kapasitas struktur jalan (khusus kota) jalan tritis asri kec.tingkir (1054)",
+      "agency_id": "ag-0032",
+      "nilai": 5080100000,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN KAPASITAS DAN STRUKTUR JALAN TUNTANG - KARANGLO (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 4728800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala/ Rehabilitasi Jalan (Khusus Kota) Jl. Jendral Sudirman",
+      "agency_id": "ag-0032",
+      "nilai": 3235000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan paket I",
+      "agency_id": "ag-0032",
+      "nilai": 2593029000,
+      "tahun": 2020
+    }
+  ]
+}

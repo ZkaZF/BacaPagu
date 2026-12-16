@@ -1,0 +1,106 @@
+{
+  "id": "vd-3564",
+  "nama": "CV. SUMBER MAS",
+  "n_kontrak": 12,
+  "total_nilai": 17585285745,
+  "rasio_rata_rata": 0.8395,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 9650518115
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 2399998400
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1708854331
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1422242776
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 1306995031
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 774544462
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 322132630
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Rutan Sat Tahti (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 4296002138,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Rutan Sat Tahti",
+      "agency_id": "ag-0007",
+      "nilai": 2764412021,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Minum Rw 1 DESA SOMOSARI, KECAMATAN BATEALIT - Rw 1, DESA DUDAKAWU, KECAMATAN KEMBANG (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 2399998400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Olahraga Lapangan Kridaloka Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 1708854331,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DI. Serang (IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 1683674002,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan dan Penanganan Sarpras Lingkungan Permukiman di Kelurahan Penggaron Lor",
+      "agency_id": "ag-0033",
+      "nilai": 1422242776,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Jragan Kecamatan Tembarak",
+      "agency_id": "ag-0027",
+      "nilai": 1306995031,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Plumbon Kab. Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 774544462,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Bolang Kecamatan Dayeuhluhur",
+      "agency_id": "ag-0007",
+      "nilai": 389500714,
+      "tahun": 2019
+    },
+    {
+      "nama": "Prasarana Air Bersih Dsn. Gedad Ds. Wates Kec. Getasan",
+      "agency_id": "ag-0023",
+      "nilai": 322132630,
+      "tahun": 2021
+    }
+  ]
+}

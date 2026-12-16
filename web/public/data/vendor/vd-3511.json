@@ -1,0 +1,40 @@
+{
+  "id": "vd-3511",
+  "nama": "cv. sri kandi karya",
+  "n_kontrak": 4,
+  "total_nilai": 1996644713,
+  "rasio_rata_rata": 0.9857,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 1996644713
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Rehab Gedung Puskesmas Karangdadap",
+      "agency_id": "ag-0018",
+      "nilai": 648338008,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Ruang Guru SD Negeri 01 Simego",
+      "agency_id": "ag-0018",
+      "nilai": 496782946,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Perpustakaan  SD Negeri Mendolo",
+      "agency_id": "ag-0018",
+      "nilai": 473472000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Kantor Setda",
+      "agency_id": "ag-0018",
+      "nilai": 378051759,
+      "tahun": 2023
+    }
+  ]
+}

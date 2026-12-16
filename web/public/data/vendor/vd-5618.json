@@ -1,0 +1,56 @@
+{
+  "id": "vd-5618",
+  "nama": "PT. YODYA KARYA (PERSERO) WILAYAH I",
+  "n_kontrak": 5,
+  "total_nilai": 6942899095,
+  "rasio_rata_rata": 0.8926,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 4609128095
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2077900000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 255871000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyusunan Lanjutan DED Masjid Raya",
+      "agency_id": "ag-0033",
+      "nilai": 3398158995,
+      "tahun": 2023
+    },
+    {
+      "nama": "DED/perencanaan (Belanja Jasa Konsultansi Penyusunan Dokumen Perencanaan/ DED Pembangunan MAJT di Kab. Magelang)",
+      "agency_id": "ag-0036",
+      "nilai": 2077900000,
+      "tahun": 2020
+    },
+    {
+      "nama": "MK Pembangunan Kawasan Pasar Johar Tahap III/Segmen Alun-Alun Pasar Johar",
+      "agency_id": "ag-0033",
+      "nilai": 611627500,
+      "tahun": 2019
+    },
+    {
+      "nama": "MK Pembangunan Sirkuit Mijen Tahap II",
+      "agency_id": "ag-0033",
+      "nilai": 599341600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan DED Pembangunan Gedung Olahraga Tipe B",
+      "agency_id": "ag-0025",
+      "nilai": 255871000,
+      "tahun": 2019
+    }
+  ]
+}

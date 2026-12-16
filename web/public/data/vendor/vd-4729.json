@@ -1,0 +1,34 @@
+{
+  "id": "vd-4729",
+  "nama": "PT. CULA MEGA ALBAROKAH",
+  "n_kontrak": 3,
+  "total_nilai": 1291992850,
+  "rasio_rata_rata": 0.8877,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1291992850
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat Untuk Keluarga Kurang Mampu di Kab. Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 522467400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat Untuk Masyarakat Kurang Mampu di Kabupaten Purbalingga",
+      "agency_id": "ag-0036",
+      "nilai": 425697300,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga Kurang Mampu di Kab. Brebes, Kab Pemalang dan Kab. Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 343828150,
+      "tahun": 2019
+    }
+  ]
+}

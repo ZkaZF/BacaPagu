@@ -1,0 +1,63 @@
+{
+  "id": "vd-3106",
+  "nama": "CV REJO MAKMUR",
+  "n_kontrak": 7,
+  "total_nilai": 6690082378,
+  "rasio_rata_rata": 0.956,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 4792912040
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1897170338
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas TOROH - NGEBOK",
+      "agency_id": "ag-0009",
+      "nilai": 2090882131,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Stasiun Pompa Panjang Baru Timur",
+      "agency_id": "ag-0031",
+      "nilai": 1897170338,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Tempel Kec. Purwodadi (DAK Bidang Irigasi 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 1185146182,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Gubug - Trisari R. 176",
+      "agency_id": "ag-0009",
+      "nilai": 487706944,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Jeketro - Karangrayung R.14",
+      "agency_id": "ag-0009",
+      "nilai": 484676783,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perkuatan Tebing Avour Warukaranganyar Kec. Toroh",
+      "agency_id": "ag-0009",
+      "nilai": 341000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN PAGAR SDN 3 NGRANDU KEC. GEYER ( DAU 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 203500000,
+      "tahun": 2023
+    }
+  ]
+}

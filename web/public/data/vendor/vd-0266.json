@@ -1,0 +1,76 @@
+{
+  "id": "vd-0266",
+  "nama": "CV. ADI GUNA",
+  "n_kontrak": 12,
+  "total_nilai": 11575969722,
+  "rasio_rata_rata": 0.9702,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 12,
+      "nilai": 11575969722
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jembatan Tegalwire 2",
+      "agency_id": "ag-0005",
+      "nilai": 2210757357,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Cepogo Tahap IV Kabupaten Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 1789140771,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna Ds. Denggungan Kec. Banyudono",
+      "agency_id": "ag-0005",
+      "nilai": 1124161959,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ngaren-Wonoharjo",
+      "agency_id": "ag-0005",
+      "nilai": 951390934,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ngemplak-Kliwonan",
+      "agency_id": "ag-0005",
+      "nilai": 938609549,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tikungan Jalan Mojosongo - Kragilan",
+      "agency_id": "ag-0005",
+      "nilai": 932860112,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kalitlawah-Juwangi",
+      "agency_id": "ag-0005",
+      "nilai": 930599286,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jalan Mrico-Bawang",
+      "agency_id": "ag-0005",
+      "nilai": 727500573,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas SMP NEGERI 2 NGEMPLAK",
+      "agency_id": "ag-0005",
+      "nilai": 645550386,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Dlimas (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 494921645,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "vd-0510",
+  "nama": "CV.Anugrah Jaya",
+  "n_kontrak": 14,
+  "total_nilai": 12134724093,
+  "rasio_rata_rata": 0.8762,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 5755691893
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1529860000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 1384020000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 1321163200
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 615135000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 461742000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 379512000
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 347600000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 340000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Pagutan - Jatibedug Kecamatan Manyaran Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3421428000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Karangtengan (Pule) - Ngaseman Kecamatan Selogiri Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2334263893,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Alat Kesenian Tradisional",
+      "agency_id": "ag-0016",
+      "nilai": 1055340000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat Kesenian Tradisional SD (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 801780000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Ternak Sapi, Kambing, Domba dan Ayam",
+      "agency_id": "ag-0029",
+      "nilai": 615135000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Itik",
+      "agency_id": "ag-0036",
+      "nilai": 614400000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Ternak Kambing Untuk Karesidenan Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 596960000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Ternak Kambing",
+      "agency_id": "ag-0007",
+      "nilai": 519383200,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Karanganyar Cilik - Boga, Kec. Mojolaban",
+      "agency_id": "ag-0025",
+      "nilai": 461742000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja bahan/material",
+      "agency_id": "ag-0014",
+      "nilai": 379512000,
+      "tahun": 2020
+    }
+  ]
+}

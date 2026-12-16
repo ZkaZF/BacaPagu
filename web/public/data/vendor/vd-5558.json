@@ -1,0 +1,61 @@
+{
+  "id": "vd-5558",
+  "nama": "PT. Tri Tunggal Utama Jaya",
+  "n_kontrak": 5,
+  "total_nilai": 26881448934,
+  "rasio_rata_rata": 0.9323,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 10669916983
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 9538619079
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 3703479872
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 2969433000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Alun-Alun (TWSS)",
+      "agency_id": "ag-0032",
+      "nilai": 9538619079,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jembatan Senowo di Ruas Jalan Tlatar - Talun",
+      "agency_id": "ag-0016",
+      "nilai": 6722861180,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Puskesmas Salaman 2",
+      "agency_id": "ag-0016",
+      "nilai": 3947055803,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN BALEPANJANG - GIRIMULYO KECAMATAN JATIPURNO",
+      "agency_id": "ag-0028",
+      "nilai": 3703479872,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Bojong II",
+      "agency_id": "ag-0018",
+      "nilai": 2969433000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "vd-3747",
+  "nama": "CV. TLOGO MAKMUR",
+  "n_kontrak": 12,
+  "total_nilai": 10009668130,
+  "rasio_rata_rata": 0.8944,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 8,
+      "nilai": 7697680000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 2311988130
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Tritis Baru (Penghubung Kel. Ledok dan Kel. Sidorejo Kidul)",
+      "agency_id": "ag-0032",
+      "nilai": 2197862000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan ( Khusus Kota) Jl. Batu Tulis",
+      "agency_id": "ag-0032",
+      "nilai": 1381010000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Puskesmas Cebongan Kel. Cebongan dan Jembatan Kalisawo Kel. Salatiga (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 1337543000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala/ Rehabilitasi Jalan (Khusus Kota) Jl. Tritis Asri",
+      "agency_id": "ag-0032",
+      "nilai": 1242560000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Klumpit Desa Boto - Dusun Tunggul Desa Nyemoh (BNC 001)",
+      "agency_id": "ag-0023",
+      "nilai": 781444736,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Losari - Keseneng",
+      "agency_id": "ag-0023",
+      "nilai": 699711192,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Jl. Joko Tingkir",
+      "agency_id": "ag-0032",
+      "nilai": 620437000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Papringan - Pager (KAB 98)",
+      "agency_id": "ag-0023",
+      "nilai": 516515495,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Paket I",
+      "agency_id": "ag-0032",
+      "nilai": 423163000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Nalen Desa Watuagung - Dusun Kadimulyo Desa Karangtengah (TNT 014)",
+      "agency_id": "ag-0023",
+      "nilai": 314316707,
+      "tahun": 2021
+    }
+  ]
+}

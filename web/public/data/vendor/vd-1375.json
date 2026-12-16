@@ -1,0 +1,58 @@
+{
+  "id": "vd-1375",
+  "nama": "CV. EDELWEISH",
+  "n_kontrak": 7,
+  "total_nilai": 3822171171,
+  "rasio_rata_rata": 0.9476,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 3822171171
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cijeunjing - Cigintung (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 956058006,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dayeuhluhur - Wanasuka(70)(Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 742234719,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Nyakra - Ciheulet (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 487800333,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dayeuhluhur - Datar (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 480005082,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cijeunjing - Cigintung (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 445426974,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Cijeunjing-Cigintung (482) Kec. Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 406450276,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SMP Muhammadiyah Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 304195781,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "vd-5136",
+  "nama": "PT. MITRA PRATAMA MOBILINDO",
+  "n_kontrak": 34,
+  "total_nilai": 27433599665,
+  "rasio_rata_rata": 0.9721,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 5,
+      "nilai": 7002743000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 4817870001
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 4,
+      "nilai": 3291989400
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 2304009961
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 2263520602
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 1478428000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 1453090200
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 1316200501
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 843900000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 824900000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 637540000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 405900000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 398863000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 394645000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Truk Arm Roll dan Dump Truk untuk Sub Kegiatan Penyediaan Sarana dan Prasarana Pengelolaan Persampahan di TPA/TPST/SPA Kabupaten/Kota",
+      "agency_id": "ag-0030",
+      "nilai": 3937560000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Hauler (Dump Truck)",
+      "agency_id": "ag-0025",
+      "nilai": 2914849000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Sarana dan Prasarana Pengelolaan Persampahan di TPA/TPST/SPA Kabupaten/Kota - Belanja Modal Hauler",
+      "agency_id": "ag-0025",
+      "nilai": 2345000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Skylift",
+      "agency_id": "ag-0034",
+      "nilai": 1343300001,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Kendaraan Dinas Operasional atau Lapangan-Kendaraan Crane",
+      "agency_id": "ag-0020",
+      "nilai": 1075590000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Truck Arm Roll",
+      "agency_id": "ag-0009",
+      "nilai": 1008898000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Hauler (Pengadaan Chasis Truck Amroll Lengkap)",
+      "agency_id": "ag-0025",
+      "nilai": 971034000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Sanderlift (Skylift)",
+      "agency_id": "ag-0005",
+      "nilai": 967490000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Truck Sampah Amroll",
+      "agency_id": "ag-0005",
+      "nilai": 938000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Truk Tinja",
+      "agency_id": "ag-0014",
+      "nilai": 931040000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "vd-3574",
+  "nama": "CV SUMBER WIJAYA SAKTI I",
+  "n_kontrak": 15,
+  "total_nilai": 49958838689,
+  "rasio_rata_rata": 0.9136,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 14,
+      "nilai": 48624575017
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1334263672
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Biru di Ruas Jalan Bandongan-Salamkanci",
+      "agency_id": "ag-0016",
+      "nilai": 11578053320,
+      "tahun": 2022
+    },
+    {
+      "nama": "Ruas Jalan Japunan-Dudan",
+      "agency_id": "ag-0016",
+      "nilai": 5826143944,
+      "tahun": 2022
+    },
+    {
+      "nama": "Ruas Jalan Ketep-Pogalan",
+      "agency_id": "ag-0016",
+      "nilai": 5470584293,
+      "tahun": 2022
+    },
+    {
+      "nama": "Ruas jalan Japunan-Banjarnegoro",
+      "agency_id": "ag-0016",
+      "nilai": 4770530361,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Muntilan - Talun",
+      "agency_id": "ag-0016",
+      "nilai": 3900099941,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Salaman - Pancar",
+      "agency_id": "ag-0016",
+      "nilai": 3569359682,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dalam Kota Borobudur",
+      "agency_id": "ag-0016",
+      "nilai": 3017017533,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Mejing - Punduhan",
+      "agency_id": "ag-0016",
+      "nilai": 2658082253,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Mendut - Paremono",
+      "agency_id": "ag-0016",
+      "nilai": 2593360279,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kemutuk - Pringombo",
+      "agency_id": "ag-0016",
+      "nilai": 1947659005,
+      "tahun": 2023
+    }
+  ]
+}

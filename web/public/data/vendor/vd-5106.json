@@ -1,0 +1,44 @@
+{
+  "id": "vd-5106",
+  "nama": "PT. Mayobi Multi Prima",
+  "n_kontrak": 3,
+  "total_nilai": 3009282000,
+  "rasio_rata_rata": 0.8826,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1591590000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 1176600000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 241092000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket Pengadaan Bantuan Hibah Alat Tangkap Bubu Kotak Tahun 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1591590000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Kapal Penumpang",
+      "agency_id": "ag-0002",
+      "nilai": 1176600000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Alat Angkutan Apung Bermotor, Jaring Trammel nett ( 3 Lapis ) dan Mesin/motor tempel untuk KUB Mina Tapang Satu Kel. Tegalkamulyan Kec. Cilacap Selatan",
+      "agency_id": "ag-0007",
+      "nilai": 241092000,
+      "tahun": 2022
+    }
+  ]
+}

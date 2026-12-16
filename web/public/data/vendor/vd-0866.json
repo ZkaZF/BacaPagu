@@ -1,0 +1,40 @@
+{
+  "id": "vd-0866",
+  "nama": "CV.BERLIAN TEHNIC",
+  "n_kontrak": 4,
+  "total_nilai": 1456635933,
+  "rasio_rata_rata": 0.9548,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 4,
+      "nilai": 1456635933
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Kandangwangi II Desa Kandangwangi Kec. Wanadadi",
+      "agency_id": "ag-0001",
+      "nilai": 485183053,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan Ruas jalan Bantar   Suwidak",
+      "agency_id": "ag-0001",
+      "nilai": 482915946,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling SMPN 2 KALIBENING",
+      "agency_id": "ag-0001",
+      "nilai": 283950468,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana dan Utilitas SDN 1 Krandegan, Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 204586466,
+      "tahun": 2022
+    }
+  ]
+}

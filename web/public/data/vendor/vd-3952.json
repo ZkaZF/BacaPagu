@@ -1,0 +1,46 @@
+{
+  "id": "vd-3952",
+  "nama": "CV. WIJAYA BERLIAN CIPTA",
+  "n_kontrak": 5,
+  "total_nilai": 6954616523,
+  "rasio_rata_rata": 0.9287,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 5,
+      "nilai": 6954616523
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Angkatan 66 (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 3995949232,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Distribusi dan Sambungan Rumah (SR) di Kelurahan Pringrejo, Kecamatan Pekalongan Barat (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 1437902230,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Drainase Patriot Utara",
+      "agency_id": "ag-0031",
+      "nilai": 689501814,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Saluran Pematus Jalan Veteran",
+      "agency_id": "ag-0031",
+      "nilai": 449454020,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Saluran Pematus Jalan WR. Supratman",
+      "agency_id": "ag-0031",
+      "nilai": 381809227,
+      "tahun": 2021
+    }
+  ]
+}

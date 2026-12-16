@@ -1,0 +1,75 @@
+{
+  "id": "vd-5395",
+  "nama": "PT. SEMBILAN SEMBILAN CAHAYA",
+  "n_kontrak": 9,
+  "total_nilai": 162970393759,
+  "rasio_rata_rata": 0.9888,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 8,
+      "nilai": 142170394268
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 20799999491
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Rawat Inap RSUD Karangawen",
+      "agency_id": "ag-0008",
+      "nilai": 42586780017,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Poliklinik Tahap I",
+      "agency_id": "ag-0008",
+      "nilai": 29075999804,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Intensive Care Unit (ICU) & Kamar Operasi beserta kelengkapannya",
+      "agency_id": "ag-0015",
+      "nilai": 20799999491,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Lapangan Olahraga Stadion Pancasila",
+      "agency_id": "ag-0008",
+      "nilai": 17818999124,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Ruang Gizi, Dapur IPRS, Ruang Jenazah RSUD Karangawen",
+      "agency_id": "ag-0008",
+      "nilai": 15849999564,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Mapolres Demak (Lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 11196999018,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung NICU Rumah Sakit",
+      "agency_id": "ag-0008",
+      "nilai": 10889999862,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan gedung Mapolres",
+      "agency_id": "ag-0008",
+      "nilai": 9819999970,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Mranggen - Bulusari ( DAK Reguler )",
+      "agency_id": "ag-0008",
+      "nilai": 4931616909,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-3221",
+  "nama": "CV.SAKA ANUGRAH",
+  "n_kontrak": 3,
+  "total_nilai": 1603083187,
+  "rasio_rata_rata": 0.9656,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 1603083187
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Pembantu Sapen",
+      "agency_id": "ag-0023",
+      "nilai": 680493000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Tlompakan 01 Tuntang (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 461686187,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Sorogeneng Desa Samban - Dusun Kebonan Desa Randugunting Kec. Bergas (BWN 012)",
+      "agency_id": "ag-0023",
+      "nilai": 460904000,
+      "tahun": 2019
+    }
+  ]
+}

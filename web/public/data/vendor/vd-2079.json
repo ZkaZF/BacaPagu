@@ -1,0 +1,46 @@
+{
+  "id": "vd-2079",
+  "nama": "CV. KRESNA DUTA",
+  "n_kontrak": 5,
+  "total_nilai": 4269412200,
+  "rasio_rata_rata": 0.9356,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 4269412200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Desa Botoreco Kec. Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 963074226,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Sumber Kec. Kradenan (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 946908360,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Muhammadiyah 5 Randublatung (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 834063912,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Drainase/Talud Jalan Ketileng - Kutukan Todanan Kecamatan Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 813413783,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Kios Beran",
+      "agency_id": "ag-0004",
+      "nilai": 711951919,
+      "tahun": 2019
+    }
+  ]
+}

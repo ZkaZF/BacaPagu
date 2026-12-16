@@ -1,0 +1,39 @@
+{
+  "id": "vd-5294",
+  "nama": "PT. PUTRA MATARAM PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 10888096935,
+  "rasio_rata_rata": 0.857,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 6501543718
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 4386553217
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 4386553217,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Karangasem",
+      "agency_id": "ag-0014",
+      "nilai": 3700640718,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kunto Wijoyodanu",
+      "agency_id": "ag-0014",
+      "nilai": 2800903000,
+      "tahun": 2019
+    }
+  ]
+}

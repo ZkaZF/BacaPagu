@@ -1,0 +1,33 @@
+{
+  "id": "vd-4707",
+  "nama": "PT. CIPTA PRIMA SELARAS",
+  "n_kontrak": 2,
+  "total_nilai": 20567388540,
+  "rasio_rata_rata": 0.9177,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 17718991787
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2848396753
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Stadion Joyokusumo",
+      "agency_id": "ag-0017",
+      "nilai": 17718991787,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Terminal tipe B Purwodadi",
+      "agency_id": "ag-0036",
+      "nilai": 2848396753,
+      "tahun": 2019
+    }
+  ]
+}

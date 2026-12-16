@@ -1,0 +1,64 @@
+{
+  "id": "vd-0720",
+  "nama": "CV Bangkir Raya",
+  "n_kontrak": 8,
+  "total_nilai": 4021033161,
+  "rasio_rata_rata": 0.9803,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 8,
+      "nilai": 4021033161
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karanggayam - Canduk Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 798959256,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Kantor Administrasi beserta Perabotnya dan Pembangunan Toilet (jamban) beserta Sanitasinya SKB Kalibagor",
+      "agency_id": "ag-0002",
+      "nilai": 504097000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cingebul - Kertajaya",
+      "agency_id": "ag-0002",
+      "nilai": 499666444,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan  Karangrau - Kedunggede Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 499327304,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sibalung - Pandak",
+      "agency_id": "ag-0002",
+      "nilai": 496333247,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungpring - Lebeng",
+      "agency_id": "ag-0002",
+      "nilai": 493333886,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 1 Lumbir",
+      "agency_id": "ag-0002",
+      "nilai": 410000024,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 3 Kedunggede",
+      "agency_id": "ag-0002",
+      "nilai": 319316000,
+      "tahun": 2021
+    }
+  ]
+}

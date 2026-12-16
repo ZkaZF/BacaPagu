@@ -1,0 +1,40 @@
+{
+  "id": "vd-2325",
+  "nama": "CV. MATRIX",
+  "n_kontrak": 4,
+  "total_nilai": 3305555093,
+  "rasio_rata_rata": 0.9908,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 3305555093
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar Umum Suru",
+      "agency_id": "ag-0009",
+      "nilai": 1395003138,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sepreh Kec. Ngaringan (DAK Bidang Irigasi 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 1084996660,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung BPP Kecamatan Tawangharjo",
+      "agency_id": "ag-0009",
+      "nilai": 610055231,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam kapasitas 1 lt/dtk Desa Dorolegi Kecamatan Godong",
+      "agency_id": "ag-0009",
+      "nilai": 215500064,
+      "tahun": 2019
+    }
+  ]
+}

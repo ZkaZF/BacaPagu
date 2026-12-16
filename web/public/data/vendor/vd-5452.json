@@ -1,0 +1,50 @@
+{
+  "id": "vd-5452",
+  "nama": "PT.Sulthon Titian Perkasa",
+  "n_kontrak": 4,
+  "total_nilai": 2844385383,
+  "rasio_rata_rata": 0.9573,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 1656415375
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 768397236
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 419572772
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Pengadaan dan Penggantian LPJU di Ruas Jalan Protokol Kecamatan Slawi Kab. Tegal,Pengadaan dan Penggantian LPJU Prof. Moh. Yamin (Slawi) - Batas Kota Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 1656415375,
+      "tahun": 2019
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang Kec. Majenang; Materisasi LPJU Kec. Majenang, Ds. Cilopadang, Dsn. Cipabeasan; Meterisasi LPJU Kec. Majenang, Ds. Mulyasari, Jl. Mulyadadi - Mulyasari dan Jl. Kapten Supoyo; Meterisasi LPJU Kec. Majenang, Ds. Pangadegan; Meterisasi LPJU Kec. Majenang, Ds. Sepatnunggal, Jl. Sepatnunggal Sadahayu RT 01 RW 01; Meterisasi LPJU Kec. Majenang, Ds. Pangadegan, Dsn. Kadununggal)",
+      "agency_id": "ag-0007",
+      "nilai": 459849800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Konstruksi Penataan PJU Jalan Pemuda dan Pahlawan II",
+      "agency_id": "ag-0013",
+      "nilai": 419572772,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Abonemen di Kecamatan Cilacap Utara)",
+      "agency_id": "ag-0007",
+      "nilai": 308547436,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "vd-2279",
+  "nama": "CV. MANDIRI PUTRA PRIMA",
+  "n_kontrak": 9,
+  "total_nilai": 19983512228,
+  "rasio_rata_rata": 0.9623,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 8,
+      "nilai": 18253447960
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1730064268
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Pembangunan Gedung Fraksi Lanjutan",
+      "agency_id": "ag-0015",
+      "nilai": 4437391523,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung MPP Lt. 3 dan Sarpras Gedung",
+      "agency_id": "ag-0015",
+      "nilai": 4017151042,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Colo - Dukuh  Waringin",
+      "agency_id": "ag-0015",
+      "nilai": 3673799015,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase dan Trotoar Jalan Sunan Kudus (Sisi Sebelah Selatan)",
+      "agency_id": "ag-0015",
+      "nilai": 2621467536,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Museum Patiayam",
+      "agency_id": "ag-0015",
+      "nilai": 1775284732,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Pasar Pamotan",
+      "agency_id": "ag-0022",
+      "nilai": 1730064268,
+      "tahun": 2019
+    },
+    {
+      "nama": ",Rehabilitasi Gedung  Pengadilan Negeri Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 1071218658,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan  BPP Undaan Lanjutan",
+      "agency_id": "ag-0015",
+      "nilai": 376397657,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 1 Jepang Pakis",
+      "agency_id": "ag-0015",
+      "nilai": 280737797,
+      "tahun": 2021
+    }
+  ]
+}

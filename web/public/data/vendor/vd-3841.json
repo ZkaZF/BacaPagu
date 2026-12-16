@@ -1,0 +1,39 @@
+{
+  "id": "vd-3841",
+  "nama": "CV.USAHA MANDIRI",
+  "n_kontrak": 3,
+  "total_nilai": 844987393,
+  "rasio_rata_rata": 0.9035,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 554429138
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 290558255
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Hadiah Barang Bagi Pemenang Lomba Hari Habitat (Hadiah lomba peringatan  hari habitat juara harapan 1)",
+      "agency_id": "ag-0036",
+      "nilai": 290558255,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium SKB (DAK)",
+      "agency_id": "ag-0016",
+      "nilai": 277937616,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Pringombo",
+      "agency_id": "ag-0016",
+      "nilai": 276491522,
+      "tahun": 2022
+    }
+  ]
+}

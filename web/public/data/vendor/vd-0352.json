@@ -1,0 +1,39 @@
+{
+  "id": "vd-0352",
+  "nama": "CV. AJI SOKO",
+  "n_kontrak": 3,
+  "total_nilai": 3826194921,
+  "rasio_rata_rata": 0.9589,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 2836299621
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 989895300
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Sentra Pelayanan Kepolisian Terpadu (SPKT)",
+      "agency_id": "ag-0002",
+      "nilai": 1987001764,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Penataan Kebun Pembibitan Balekambang DLH Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 989895300,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cikakak - Windunegara Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 849297857,
+      "tahun": 2019
+    }
+  ]
+}

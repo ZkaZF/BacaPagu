@@ -1,0 +1,34 @@
+{
+  "id": "vd-1710",
+  "nama": "CV INDAH LESTARI",
+  "n_kontrak": 3,
+  "total_nilai": 1688897071,
+  "rasio_rata_rata": 0.9869,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 1688897071
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengeluaran Pembangunan Gedung - Pembuatan Pagar Rumah Sakit",
+      "agency_id": "ag-0008",
+      "nilai": 970006279,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Barang untuk Dijual/Diserahkan kepada Masyarakat - Pembangunan Gapura Desa Kuwu Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 472105078,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Utama Penghubung RW.01 Menuju RW.03 Ds. Karangsari Kec. Karangtengah",
+      "agency_id": "ag-0008",
+      "nilai": 246785714,
+      "tahun": 2019
+    }
+  ]
+}

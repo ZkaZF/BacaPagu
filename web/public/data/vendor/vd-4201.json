@@ -1,0 +1,45 @@
+{
+  "id": "vd-4201",
+  "nama": "Jaya Lestari",
+  "n_kontrak": 4,
+  "total_nilai": 2112479002,
+  "rasio_rata_rata": 0.9003,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1792461328
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 320017674
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 2 Cilongok, Kec. Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 1156548550,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SD N 3 Karangnanas, Sokaraja",
+      "agency_id": "ag-0002",
+      "nilai": 340497739,
+      "tahun": 2023
+    },
+    {
+      "nama": "Hadiah Barang Bagi Pemenang Lomba Hari Habitat (Juara 2) (Perbaikan dan Pembangunan Prasarana dan Sarana)",
+      "agency_id": "ag-0036",
+      "nilai": 320017674,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Area Bermain, Rehabilitasi Ruang Kelas, Rehabilitasi Ruang Guru dan Kepala Sekolah dan Rehabilitasi Toilet TK Veteran 265 Teluk Kec. Purwokerto Selatan",
+      "agency_id": "ag-0002",
+      "nilai": 295415039,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "vd-4574",
+  "nama": "PT. AZKA MANDIRI PRATAMA",
+  "n_kontrak": 12,
+  "total_nilai": 3893629020,
+  "rasio_rata_rata": 0.9577,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 12,
+      "nilai": 3893629020
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan Jasa Tenaga Kebersihan dan Tenaga Lainnya",
+      "agency_id": "ag-0018",
+      "nilai": 503872151,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Kebersihan /Tenaga Outsourcing Dinas Kesehatan",
+      "agency_id": "ag-0018",
+      "nilai": 435030313,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENYEDIAAN JASA OUTSOURCHING KECAMATAN WIRADESA TAHUN 2022",
+      "agency_id": "ag-0018",
+      "nilai": 412259033,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Tenaga Outsourcing, Petugas Kebersihan, Petugas Administrasi Pelayanan, Sopir dan Petugas Jaga Malam",
+      "agency_id": "ag-0018",
+      "nilai": 366452474,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Tenaga Outsourcing",
+      "agency_id": "ag-0018",
+      "nilai": 365924474,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Jasa Kebersihan Kantor dan Jasa Tenaga Lainnya",
+      "agency_id": "ag-0018",
+      "nilai": 338109672,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Jasa Tenaga Outsourcing",
+      "agency_id": "ag-0018",
+      "nilai": 303319635,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Jasa Tenaga Administrasi PBB",
+      "agency_id": "ag-0018",
+      "nilai": 297742645,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Tenaga Outsourching",
+      "agency_id": "ag-0018",
+      "nilai": 251936075,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Jasa Pelayanan Umum Kantor",
+      "agency_id": "ag-0018",
+      "nilai": 206723516,
+      "tahun": 2021
+    }
+  ]
+}

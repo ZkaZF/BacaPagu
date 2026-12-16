@@ -1,0 +1,22 @@
+{
+  "id": "vd-4194",
+  "nama": "Jati Raya",
+  "n_kontrak": 1,
+  "total_nilai": 8881662240,
+  "rasio_rata_rata": 0.8887,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 8881662240
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kolam Retensi Tegalsari - Pengadaan dan Pemasangan Mekanikal",
+      "agency_id": "ag-0035",
+      "nilai": 8881662240,
+      "tahun": 2019
+    }
+  ]
+}

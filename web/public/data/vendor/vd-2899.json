@@ -1,0 +1,34 @@
+{
+  "id": "vd-2899",
+  "nama": "CV. PURWA KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 2401322695,
+  "rasio_rata_rata": 0.8761,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 3,
+      "nilai": 2401322695
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Pusk.Banyumudal",
+      "agency_id": "ag-0019",
+      "nilai": 1374822174,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan tambahan mata air kapasitas 2,5 lt/dtk Desa Belik Kecamatan Belik Kab.Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 598000486,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan IPAL Puskesmas Sarwodadi",
+      "agency_id": "ag-0019",
+      "nilai": 428500035,
+      "tahun": 2021
+    }
+  ]
+}

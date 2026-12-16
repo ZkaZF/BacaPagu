@@ -1,0 +1,51 @@
+{
+  "id": "vd-0082",
+  "nama": "Argya Carya Cilpawangsa",
+  "n_kontrak": 5,
+  "total_nilai": 1841876516,
+  "rasio_rata_rata": 0.8379,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 1054099516
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 787777000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan toilet (jamban) beserta sanitasinya dan Pembangunan ruang praktik beserta perabotnya SKB Sukoharjo (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 414866000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Puskeswan",
+      "agency_id": "ag-0025",
+      "nilai": 372911000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan IPAL Komunal di Kelurahan Kadipiro Kec. Banjarsari",
+      "agency_id": "ag-0034",
+      "nilai": 364219334,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DAN MUSHOLA SDN TIRTOYOSO (DAU PENDIDIKAN)",
+      "agency_id": "ag-0034",
+      "nilai": 356210121,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Pasar Triwindu, Nongko dan Penumping",
+      "agency_id": "ag-0034",
+      "nilai": 333670061,
+      "tahun": 2022
+    }
+  ]
+}

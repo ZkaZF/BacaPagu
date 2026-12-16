@@ -1,0 +1,52 @@
+{
+  "id": "vd-2810",
+  "nama": "CV. POLA TEKNIK",
+  "n_kontrak": 6,
+  "total_nilai": 2508159509,
+  "rasio_rata_rata": 0.9462,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 6,
+      "nilai": 2508159509
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Material UPT Pemeliharaan Jalan dan Irigasi Wilayah Kemiri",
+      "agency_id": "ag-0021",
+      "nilai": 683817475,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan Puskesmas Ngombol",
+      "agency_id": "ag-0021",
+      "nilai": 490824415,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Drainase Semengit",
+      "agency_id": "ag-0021",
+      "nilai": 421847869,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja modal jalan di desa Jelok kec. Kaligesing lokasi 2",
+      "agency_id": "ag-0021",
+      "nilai": 402665155,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Material Pembangunan Rabat Beton Kegiatan Sarpras DAU Tambahan Kelurahan Paduroso",
+      "agency_id": "ag-0021",
+      "nilai": 260939745,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material untuk Pembangunan Jalan Permukiman Kelurahan Lugosobo",
+      "agency_id": "ag-0021",
+      "nilai": 248064850,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "vd-5037",
+  "nama": "PT. KRIDA KARYA ADVISORY",
+  "n_kontrak": 36,
+  "total_nilai": 12077268728,
+  "rasio_rata_rata": 0.914,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 8,
+      "nilai": 4142656469
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1244551000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 1052679100
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 693000000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 669246750
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 629900000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 629089836
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 544025900
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 509645950
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 383102500
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 372150043
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 210925000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 198880000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 181693380
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 168520000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 158235000
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 155705000
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 133262800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Kegiatan Pra PTSL Paket 1",
+      "agency_id": "ag-0033",
+      "nilai": 1490478000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Konstruksi DED RSUD  Provinsi Jawa Tengah dengan Unggulan Kanker",
+      "agency_id": "ag-0036",
+      "nilai": 879477500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penataan Ruang-Jasa Perencanaan dan Perancangan Perkotaan",
+      "agency_id": "ag-0014",
+      "nilai": 749689600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Kajian Pemeriksaan Kelaikan Fungsi Bangunan Gedung Negara di Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 731347032,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Rencana Detail Tata Ruang Kecamatan Blora dan Penyusunan Rencana Detail Tata Ruang Kecamatan Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 669246750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Draft Perwal RRTR Kecamatan 2 (RDTR BWK V Kecamatan Gayamsari dan Kecamatan Pedurungan)",
+      "agency_id": "ag-0033",
+      "nilai": 547795823,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi DED Taman Wisata Religi",
+      "agency_id": "ag-0032",
+      "nilai": 401100000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Rencana Detail Tata Ruang (RDTR) Kecamatan Kaliwungu",
+      "agency_id": "ag-0013",
+      "nilai": 394509500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Review Masterplan Kantor Pusat Pemerintahan",
+      "agency_id": "ag-0033",
+      "nilai": 365915000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Rencana Detail Tata Ruang dan Peraturan Zonasi Kota Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 348462950,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-2140",
+  "nama": "CV LANGGENG MULYO ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 2451081186,
+  "rasio_rata_rata": 0.891,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 5,
+      "nilai": 2451081186
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Tleter - Wonokerso (M)",
+      "agency_id": "ag-0027",
+      "nilai": 645054072,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD Negeri Gilingsari Kec. Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 520833314,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan berkala Jalan Paponan - Tuksari (M)",
+      "agency_id": "ag-0027",
+      "nilai": 477403707,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sengonpandak - Banaran",
+      "agency_id": "ag-0027",
+      "nilai": 425256809,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Tleter - Wonokerso",
+      "agency_id": "ag-0027",
+      "nilai": 382533284,
+      "tahun": 2023
+    }
+  ]
+}

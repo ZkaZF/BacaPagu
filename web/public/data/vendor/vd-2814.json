@@ -1,0 +1,40 @@
+{
+  "id": "vd-2814",
+  "nama": "CV.PRADANA",
+  "n_kontrak": 4,
+  "total_nilai": 3906204381,
+  "rasio_rata_rata": 0.8339,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 4,
+      "nilai": 3906204381
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Pemeliharaan Berkala Jalan (Peningkatan Ruas Jalan Merak Slawi); Pemeliharaan Berkala Jalan (Peningkatan Ruas Jalan Prenjak Slawi); Pengaspalan jalan ruas jalan Semeru Kecamatan Slawi; Peningkatan Jalan Jalan anggrek Kel. Pakembaran Rt 4 rw 7; peningkatan jalan jawa kec.slawi; Peningkatan JalanJl. Anoa Trayeman; Peningkatan Jalan Jl. Semboja Kel. Pakembaran; dan Peningkatan jalan ruas Dr Wahidin kec.Slawi",
+      "agency_id": "ag-0026",
+      "nilai": 1097599200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Sukareja 04, 4 ruang, Rehabilitasi Ruang Kelas SD Negeri Sukareja 02, 4 ruang, Rehabilitasi Ruang Kelas SD Negeri Sidamulya, 3 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 1096122502,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Margasari 01, 6 ruang, Rehabilitasi Ruang Kelas SD Negeri Jembayat 01, 4 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 977715832,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Pakembaran 02, 3 ruang, Rehabilitasi Ruang Kelas  SD Negeri Procot 01, 5 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 734766847,
+      "tahun": 2021
+    }
+  ]
+}

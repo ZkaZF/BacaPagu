@@ -1,46 +1,76 @@
 {
   "id": "vd-0269",
-  "nama": "CV. Bhakti Pertiwi",
-  "n_kontrak": 5,
-  "total_nilai": 1500195258,
-  "rasio_rata_rata": 0.9896,
+  "nama": "CV. ADIKA JAYA SAKTI",
+  "n_kontrak": 12,
+  "total_nilai": 15428217339,
+  "rasio_rata_rata": 0.9635,
   "instansi": [
     {
-      "agency_id": "ag-0021",
-      "n": 5,
-      "nilai": 1500195258
+      "agency_id": "ag-0005",
+      "n": 12,
+      "nilai": 15428217339
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi  SDN Karangrejo Kecamatan Kutoarjo",
-      "agency_id": "ag-0021",
-      "nilai": 374325185,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung PMI",
+      "agency_id": "ag-0005",
+      "nilai": 2399418499,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Kaliwatu Kecamatan Butuh",
-      "agency_id": "ag-0021",
-      "nilai": 352802975,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung CSSD, Loundry, Gizi dan Jenazah",
+      "agency_id": "ag-0005",
+      "nilai": 1927722155,
+      "tahun": 2019
     },
     {
-      "nama": "Pemeliharaan Talud Bronjong Ruas Jalan Soko - Semagung",
-      "agency_id": "ag-0021",
-      "nilai": 351679909,
-      "tahun": 2023
+      "nama": "Rigid Pavement Cepogo - Gajihan (Ruas Jalan Tompak Cepogo)",
+      "agency_id": "ag-0005",
+      "nilai": 1923151372,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi ruang laboratorium IPA beserta perabotnya  SMP Negeri 23 Purworejo (APBD)",
-      "agency_id": "ag-0021",
-      "nilai": 219738548,
-      "tahun": 2023
+      "nama": "Rehabilitasi ruang kelas, ruang Kepala Sekolah/Pimpinan,  ruang laboratorium komputer dan toilet (jamban) SMP NEGERI 1 AMPEL",
+      "agency_id": "ag-0005",
+      "nilai": 1759160992,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Ruang Laboratorium Komputer SDN Krendetan Kecamatan Bagelen",
-      "agency_id": "ag-0021",
-      "nilai": 201648641,
-      "tahun": 2023
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Hewan Sunggingan di Jelok Tahap V",
+      "agency_id": "ag-0005",
+      "nilai": 1578130644,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyempurnaan Lingkungan Gedung Kesatuan Bangsa",
+      "agency_id": "ag-0005",
+      "nilai": 1483311733,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Kuncen - Winong",
+      "agency_id": "ag-0005",
+      "nilai": 1161426311,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi jaringan Irigasi D.I Ngledok I (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 1020255159,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Karangduren - Pengging",
+      "agency_id": "ag-0005",
+      "nilai": 760387026,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Simaron (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 692154958,
+      "tahun": 2020
     }
   ]
 }

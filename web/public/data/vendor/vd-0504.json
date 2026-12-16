@@ -1,22 +1,73 @@
 {
   "id": "vd-0504",
-  "nama": "CV. GUNA MULYA TAMA",
-  "n_kontrak": 1,
-  "total_nilai": 6001517173,
-  "rasio_rata_rata": 0.9848,
+  "nama": "CV. ANUGERAH SURYA LINTANG",
+  "n_kontrak": 7,
+  "total_nilai": 2708616484,
+  "rasio_rata_rata": 0.823,
   "instansi": [
     {
-      "agency_id": "ag-0021",
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 1390345617
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 849004363
+    },
+    {
+      "agency_id": "ag-0030",
       "n": 1,
-      "nilai": 6001517173
+      "nilai": 276574704
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 192691800
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penggantian Jembatan Sedayu 3 (Ruas Jalan Banyuasin-Pagerharjo) KAB. PURWOREJO (BANPROV)",
-      "agency_id": "ag-0021",
-      "nilai": 6001517173,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi DI Pancuran Kecamatan Bringin (No. DI 219)",
+      "agency_id": "ag-0023",
+      "nilai": 737994861,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Wahana Air, Drainase Water Park Muncul",
+      "agency_id": "ag-0023",
+      "nilai": 462369144,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Saluran Irigasi D.I. Tampingan",
+      "agency_id": "ag-0016",
+      "nilai": 457194314,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Saluran Irigasi D.I. Mrawu",
+      "agency_id": "ag-0016",
+      "nilai": 391810049,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Persediaan untuk Dijual/Diserahkan-Persediaan untuk Dijual/Diserahkan kepada Masyarakat Paket Sayuran dan Pangan Alternatif",
+      "agency_id": "ag-0030",
+      "nilai": 276574704,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bangunan Gedung Balai Penyuluhan KB Kecamatan",
+      "agency_id": "ag-0014",
+      "nilai": 192691800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Pasar Hewan Ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 189981612,
+      "tahun": 2020
     }
   ]
 }

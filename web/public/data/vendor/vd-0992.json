@@ -1,0 +1,51 @@
+{
+  "id": "vd-0992",
+  "nama": "CV. BUDI SANTOSO",
+  "n_kontrak": 5,
+  "total_nilai": 1691605642,
+  "rasio_rata_rata": 0.9579,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 1226501548
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 465104094
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Banaran Kec. Banyuputih Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 411359571,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Kalangsono Kec. Banyuputih Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 408433421,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Luwung Kec. Banyuputih Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 406708556,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Bor Di Dusun Cilulu, Desa Dayeuhluhur, Kec. Dayeuhluhur",
+      "agency_id": "ag-0007",
+      "nilai": 235437162,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan sumur bor di Kec. Cipari",
+      "agency_id": "ag-0007",
+      "nilai": 229666932,
+      "tahun": 2019
+    }
+  ]
+}

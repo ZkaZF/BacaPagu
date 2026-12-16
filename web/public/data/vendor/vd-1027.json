@@ -1,0 +1,76 @@
+{
+  "id": "vd-1027",
+  "nama": "CV. Cahaya Barokah",
+  "n_kontrak": 12,
+  "total_nilai": 11025368823,
+  "rasio_rata_rata": 0.9367,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 12,
+      "nilai": 11025368823
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SMPN 4 PURWODADI (DAK FISIK)",
+      "agency_id": "ag-0009",
+      "nilai": 2147906148,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pembangunan IPALD Komunal (sAIIG)",
+      "agency_id": "ag-0009",
+      "nilai": 2122509199,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkatkerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Tawangharjo,Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Tawangharjo",
+      "agency_id": "ag-0009",
+      "nilai": 1526720795,
+      "tahun": 2021
+    },
+    {
+      "nama": "REAHBILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 4 KARANGSONO KEC. KARANGRAYUNG,PEMBANGUNAN RUANG UKS SDN 4 KARANGSONO KEC. KARANGRAYUNG,PEMBANGUNAN RUANG PERPUSTAKAAN SDN 4 KARANGSONO KEC. KARANGRAYUNG,PEMBANGUNAN RUANG GURU SDN 4 KARANGSONO KEC. KARANGRAYUNG",
+      "agency_id": "ag-0009",
+      "nilai": 996600052,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI SDN 1 SELO KEC. TAWANGHARJO (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 953524836,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS SDN 1 TANJUNGREJO KEC. WIROSARI,PEMBANGUNAN RUANG UKS SDN 1 TANJUNGREJO KEC. WIROSARI,PEMBANGUNAN RUANG GURU SDN 1 TANJUNGREJO KEC. WIROSARI,PEMBANGUNAN RUANG LABORATORIUM TIK SDN 1 TANJUNGREJO KEC. WIROSARI",
+      "agency_id": "ag-0009",
+      "nilai": 692046218,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS SDN 2 JONO KEC. TAWANGHARJO (DAU)",
+      "agency_id": "ag-0009",
+      "nilai": 644808342,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Penawangan Kec. Penawangan (DAU Tahun 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 553272310,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Bangunan Gedung Negara Sederhana Kategori Rusak Ringan (Rehabilitasi Gedung LVRI)",
+      "agency_id": "ag-0009",
+      "nilai": 481412847,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS SDN KECIL POJOK KEC. PULOKULON (DAU)",
+      "agency_id": "ag-0009",
+      "nilai": 317731833,
+      "tahun": 2022
+    }
+  ]
+}

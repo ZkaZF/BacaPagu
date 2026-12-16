@@ -1,0 +1,80 @@
+{
+  "id": "vd-1766",
+  "nama": "CV. JADANG JAYA",
+  "n_kontrak": 9,
+  "total_nilai": 4930648894,
+  "rasio_rata_rata": 0.8497,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 7,
+      "nilai": 3242945567
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1402139457
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 285563870
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 25 Di Kabupaten Banyumas (SMAN 1 Wangon dan SMAS Muhammadiyah 1 Purwokerto) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1402139457,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Area Terbuka di DTW Palagan Ambarawa (Toilet, Tempat Ibadah dan Pembangunan TIC)",
+      "agency_id": "ag-0023",
+      "nilai": 1200959041,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN AMENITAS DI DTW BUKIT CINTA",
+      "agency_id": "ag-0023",
+      "nilai": 673500540,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan ruang Lab IPA SMP ISLAM PLUS AT TOHARI TUNTANG (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 392602534,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SDN 1 Manggungmangu Kecamatan Platungan",
+      "agency_id": "ag-0013",
+      "nilai": 285563870,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP NEGERI 2 BRINGIN (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 284297938,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Laboratorium Komputer SMPN 2 Sumowono (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 248435720,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Sumogawe 03 Getasan",
+      "agency_id": "ag-0023",
+      "nilai": 222240725,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan tingkat kerusakan sedang atau berat beserta perabotnya SDN Kalongan 02 Ungaran Timur",
+      "agency_id": "ag-0023",
+      "nilai": 220909069,
+      "tahun": 2020
+    }
+  ]
+}

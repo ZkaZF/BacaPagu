@@ -1,28 +1,81 @@
 {
   "id": "vd-1516",
-  "nama": "PT. Kalipelus Raya",
-  "n_kontrak": 2,
-  "total_nilai": 10080000000,
-  "rasio_rata_rata": 0.8,
+  "nama": "CV. GHIFARI SUKSES MAKMUR",
+  "n_kontrak": 10,
+  "total_nilai": 4892291353,
+  "rasio_rata_rata": 0.7631,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 2,
-      "nilai": 10080000000
+      "agency_id": "ag-0017",
+      "n": 9,
+      "nilai": 4576620145
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 315671208
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Bangunan Gedung Kantor Permanen Pembangunan Gedung DPRD Tahap III",
-      "agency_id": "ag-0002",
-      "nilai": 7680000000,
+      "nama": "Rehabilitasi D.I CABEAN Ds.Guyangan, Ds. Karang Sumber Kec. Winong - (Kegiatan IPDMIP )",
+      "agency_id": "ag-0017",
+      "nilai": 2019207191,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi D.I. SEPADU Desa Kedalingan Kec. Tambakromo",
+      "agency_id": "ag-0017",
+      "nilai": 657342725,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang - SMPN 2 Winong",
+      "agency_id": "ag-0017",
+      "nilai": 361822463,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Laboratorium Kultur Embrio (APBD KAB)",
+      "agency_id": "ag-0017",
+      "nilai": 355683171,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bangunan Kesehatan Lain - Rehab Gudang DKK DINAS KESEHATAN",
+      "agency_id": "ag-0017",
+      "nilai": 334527652,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Gunungsari Kec. Kaliori (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 315671208,
       "tahun": 2023
     },
     {
-      "nama": "Bangunan Gedung Kantor Permanen Pembangunan/ Rehabilitasi Rumah Singgah Sosial Jalan Kertawibawa, Desa Pasir Lor Kecamatan Karanglewas (Tahap II) KAB. BANYUMAS",
-      "agency_id": "ag-0002",
-      "nilai": 2400000000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang - SMPN 1 GABUS",
+      "agency_id": "ag-0017",
+      "nilai": 287938982,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pagar BPP Wedarijaksa (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 192760199,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya - SMPN 1 Jakenan",
+      "agency_id": "ag-0017",
+      "nilai": 191462522,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang - SMPN 2 GABUS",
+      "agency_id": "ag-0017",
+      "nilai": 175875240,
+      "tahun": 2021
     }
   ]
 }

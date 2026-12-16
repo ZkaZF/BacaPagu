@@ -1,0 +1,81 @@
+{
+  "id": "vd-2151",
+  "nama": "LEGRA SEJAHTERA. CV",
+  "n_kontrak": 13,
+  "total_nilai": 34476162704,
+  "rasio_rata_rata": 0.8774,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 12,
+      "nilai": 28876162704
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 5600000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Kayuloko - Gemawang Kecamatan Sidoharjo/Ngadirojo (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 5600000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan Sudimoro-Ngargoyoso (Ruas 41)",
+      "agency_id": "ag-0011",
+      "nilai": 5186097469,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Pendem - Ngargoyoso",
+      "agency_id": "ag-0011",
+      "nilai": 5048365080,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen-Pembangunan Rumah Dinas Bupati",
+      "agency_id": "ag-0011",
+      "nilai": 4942774628,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala/ Rehabilitasi Jalan Beruk - Wonokeling ( DAK Reguler )",
+      "agency_id": "ag-0011",
+      "nilai": 2852556012,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Macanan - Pulosari",
+      "agency_id": "ag-0011",
+      "nilai": 2603598210,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fasilitasi Kegiatan Jamban Komunal Program SAIIG Kabupaten Karanganyar.",
+      "agency_id": "ag-0011",
+      "nilai": 2316268176,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekontruksi/ Peningkatan Kapasitas Jalan Dungdowo - Losari ( DAK Reguler )",
+      "agency_id": "ag-0011",
+      "nilai": 1934356293,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kebak-Simo",
+      "agency_id": "ag-0011",
+      "nilai": 1079201327,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket Sembako Isolasi Covid 19",
+      "agency_id": "ag-0011",
+      "nilai": 942162500,
+      "tahun": 2021
+    }
+  ]
+}

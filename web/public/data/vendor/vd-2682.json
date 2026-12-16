@@ -1,0 +1,40 @@
+{
+  "id": "vd-2682",
+  "nama": "CV PAMBUDI ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 4109388650,
+  "rasio_rata_rata": 0.8862,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 4,
+      "nilai": 4109388650
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jln Sedan - Lodan",
+      "agency_id": "ag-0022",
+      "nilai": 1971660226,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jln Jape - Clangapan",
+      "agency_id": "ag-0022",
+      "nilai": 1144489158,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Mondoteko Kec.Rembang Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 497207406,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Ngadem Kec.Rembang Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 496031860,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "vd-5519",
+  "nama": "PT . THREE DIAN PUTRA",
+  "n_kontrak": 7,
+  "total_nilai": 7127089000,
+  "rasio_rata_rata": 0.9712,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 7127089000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bantuan Sosial Barang yang Direncanakan kepada Individu (Sambungan Rumah Listrik Murah  Dan Hemat Untuk Rumah Tangga Miskin  Di Kabupaten Grobogan, Rembang Dan Blora)",
+      "agency_id": "ag-0036",
+      "nilai": 1691400000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemasangan Sambungan Listrik Murah di Wilayah Kendeng Selatan",
+      "agency_id": "ag-0036",
+      "nilai": 1639458000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemasangan Sambungan Listrik Murah di Wilayah Kendeng Muria",
+      "agency_id": "ag-0036",
+      "nilai": 839638900,
+      "tahun": 2022
+    },
+    {
+      "nama": "Sambungan Listrik Murah untuk Rumah Tangga Miskin di Kab. Tegal dan Kab. Pemalang (Paket 2)",
+      "agency_id": "ag-0036",
+      "nilai": 792538400,
+      "tahun": 2022
+    },
+    {
+      "nama": "sambungan rumah listrik murah dan hemat untuk keluarga kurang mampu di kab. kudus, kab. jepara dan kab. pati",
+      "agency_id": "ag-0036",
+      "nilai": 780222500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan Rumah untuk Keluarga Kurang Mampu di Kab. Grobogan, Rembang dan Blora",
+      "agency_id": "ag-0036",
+      "nilai": 711933000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga Kurang Mampu di Kab. Demak, Kab Kendal dan Kota Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 671898200,
+      "tahun": 2021
+    }
+  ]
+}

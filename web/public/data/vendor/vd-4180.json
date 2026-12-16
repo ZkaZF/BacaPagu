@@ -1,0 +1,62 @@
+{
+  "id": "vd-4180",
+  "nama": "ishana kokka",
+  "n_kontrak": 6,
+  "total_nilai": 3912240905,
+  "rasio_rata_rata": 0.9128,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2006902690
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 1647064170
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 258274045
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket Sound system Aula Disdik dan Kampung Jawa dan Paket  Sound System Rapat Korwil Kecamatan/Disdik",
+      "agency_id": "ag-0012",
+      "nilai": 981360560,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kendaraan Dinas /Operasional",
+      "agency_id": "ag-0036",
+      "nilai": 936901800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Belanja Modal Peralatan dan Mesin - Pengadaan Electric Generating Set dan Belanja Modal Jalan, Irigasi dan Jaringan - Pengadaan Jaringan Distribusi",
+      "agency_id": "ag-0012",
+      "nilai": 665703610,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Genset dan Panel ATS DPMPTSP Provinsi Jawa Tengah TA. 2019",
+      "agency_id": "ag-0036",
+      "nilai": 619509990,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Genset",
+      "agency_id": "ag-0036",
+      "nilai": 450490900,
+      "tahun": 2019
+    },
+    {
+      "nama": "pengadaan semen",
+      "agency_id": "ag-0027",
+      "nilai": 258274045,
+      "tahun": 2019
+    }
+  ]
+}

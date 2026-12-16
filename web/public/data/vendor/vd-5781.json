@@ -1,0 +1,34 @@
+{
+  "id": "vd-5781",
+  "nama": "Supranet Visindo Sinergi",
+  "n_kontrak": 3,
+  "total_nilai": 1708682322,
+  "rasio_rata_rata": 0.9796,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1708682322
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemasangan Jaringan Fiber Optik Antar OPD Dalam Wilayah Kota Purwokerto Paket III (Data Center - Dinkes - Dinsos - Dinhub - Dinperkim dan DLH)",
+      "agency_id": "ag-0002",
+      "nilai": 882165942,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemasangan Jaringan Fiber Optik Antar OPD dalam Wilayah Purwokerto (Data Center - Komplek DPU -  Mal Pelayanan Publik)",
+      "agency_id": "ag-0002",
+      "nilai": 498991141,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemasangan Jaringan Fiber Optik Antar OPD Dalam Wilayah Purwokerto Paket I (DPU - Komplek Bappeda)",
+      "agency_id": "ag-0002",
+      "nilai": 327525239,
+      "tahun": 2020
+    }
+  ]
+}

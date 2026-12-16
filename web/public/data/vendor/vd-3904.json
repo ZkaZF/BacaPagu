@@ -1,0 +1,34 @@
+{
+  "id": "vd-3904",
+  "nama": "cv wahyu utama",
+  "n_kontrak": 3,
+  "total_nilai": 2776675903,
+  "rasio_rata_rata": 0.9904,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 2776675903
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Pusung Sidodadi",
+      "agency_id": "ag-0005",
+      "nilai": 1267371217,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemb. Jembatan Kebun Raya Tahap II",
+      "agency_id": "ag-0005",
+      "nilai": 1237042186,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bibit Tanaman Rempah Penyegar",
+      "agency_id": "ag-0005",
+      "nilai": 272262500,
+      "tahun": 2019
+    }
+  ]
+}

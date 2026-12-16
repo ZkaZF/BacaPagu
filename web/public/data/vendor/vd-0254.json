@@ -1,0 +1,44 @@
+{
+  "id": "vd-0254",
+  "nama": "CV. ADHINATA KARYA SENTOSA",
+  "n_kontrak": 3,
+  "total_nilai": 6978511579,
+  "rasio_rata_rata": 0.9259,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 4596063513
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 1383703000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 998745066
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Ujunggagak Kec. Kampunglaut",
+      "agency_id": "ag-0007",
+      "nilai": 4596063513,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Legok kalong",
+      "agency_id": "ag-0018",
+      "nilai": 1383703000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (DAK Penugasan)",
+      "agency_id": "ag-0034",
+      "nilai": 998745066,
+      "tahun": 2021
+    }
+  ]
+}

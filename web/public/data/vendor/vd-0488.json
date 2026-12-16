@@ -1,0 +1,39 @@
+{
+  "id": "vd-0488",
+  "nama": "CV. ANNISA TAMA",
+  "n_kontrak": 3,
+  "total_nilai": 3531189204,
+  "rasio_rata_rata": 0.8783,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 3267906204
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 263283000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Drainase Jl. Marditomo",
+      "agency_id": "ag-0021",
+      "nilai": 2027679873,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penggantian Jembatan Kesawen (Kesawen-Kaliglagah)",
+      "agency_id": "ag-0021",
+      "nilai": 1240226331,
+      "tahun": 2022
+    },
+    {
+      "nama": "Material Jembatan Kab. Purworejo",
+      "agency_id": "ag-0036",
+      "nilai": 263283000,
+      "tahun": 2019
+    }
+  ]
+}

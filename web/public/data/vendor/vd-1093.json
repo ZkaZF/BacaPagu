@@ -1,0 +1,52 @@
+{
+  "id": "vd-1093",
+  "nama": "CV. CENDANA JAYA KONSTRUKSI",
+  "n_kontrak": 6,
+  "total_nilai": 2058463493,
+  "rasio_rata_rata": 0.8677,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 2058463493
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ciheleut-Cigintung (486) Kec. Wanareja",
+      "agency_id": "ag-0007",
+      "nilai": 406972707,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ciheulet - Cigintung (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 396477831,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK) SMP MUHAMMADIYAH 2 WANAREJA",
+      "agency_id": "ag-0007",
+      "nilai": 365112433,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi  Ruang Kelas SDN Limbangan 03 dan Limbangan 05 Kec. Wanareja (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 340533012,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan ruang perpustakaan SMPN 4 Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 335225879,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP MUHAMMADIYAH 1 WANAREJA (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 214141631,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-3772",
+  "nama": "CV. TRI MAKARYA UTAMI",
+  "n_kontrak": 3,
+  "total_nilai": 4603390000,
+  "rasio_rata_rata": 0.9974,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 3560590000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 1042800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Mobil Ambulance Layanan IVA Test",
+      "agency_id": "ag-0034",
+      "nilai": 2406800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Ambulance UPT RSUD Bung Karno Dinas Kesehatan Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 1153790000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Mobil Ambulance Pusk. Gringsing 1,Mobil Ambulance Pusk. Gringsing 2,Mobil Ambulance Pusk Subah",
+      "agency_id": "ag-0003",
+      "nilai": 1042800000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "vd-0808",
+  "nama": "BEJO LUMINTU, CV",
+  "n_kontrak": 11,
+  "total_nilai": 56860654047,
+  "rasio_rata_rata": 0.9058,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 5,
+      "nilai": 37507113800
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 11472203725
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 7383696522
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 497640000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Pasekan - Pucung - Basuhan  Kecamatan Eromoko (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 9886471000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan  Tirtomoyo - Jatiroto Kecamatan Tirtomoyo/Jatiroto (Dana Banprov)",
+      "agency_id": "ag-0028",
+      "nilai": 9786982000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Baturetno - Batuwarno Kecamatan Baturetno/Batuwarno (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 7786925000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala/ Rehabilitasi Jalan Tasikmadu -Kebakkramat ( DAK Penugasan )",
+      "agency_id": "ag-0011",
+      "nilai": 7383696522,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ngemplakseneng - Panggang",
+      "agency_id": "ag-0014",
+      "nilai": 6688097000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Suci - Gambirmanis - Joho Kecamatan Pracimantoro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 5384360800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Baleharjo - Tawangharjo Kecamatan Eromoko/Giriwoyo Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 4662375000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Samben - Daleman",
+      "agency_id": "ag-0014",
+      "nilai": 4499427000,
+      "tahun": 2021
+    },
+    {
+      "nama": "CAP Untuk Jalan Kabupaten Karanganyar",
+      "agency_id": "ag-0036",
+      "nilai": 302016000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 7",
+      "agency_id": "ag-0014",
+      "nilai": 284679725,
+      "tahun": 2021
+    }
+  ]
+}

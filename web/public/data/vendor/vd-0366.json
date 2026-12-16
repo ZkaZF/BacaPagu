@@ -1,0 +1,56 @@
+{
+  "id": "vd-0366",
+  "nama": "CV. Alam Lestari",
+  "n_kontrak": 5,
+  "total_nilai": 1593755035,
+  "rasio_rata_rata": 0.8994,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1061449835
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 268312500
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 263992700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Kaliwedi Kecamatan Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 393460287,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Rondokuning Kecamatan Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 344496932,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Jembangan Kecamatan Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 323492616,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Bibit Cengkeh",
+      "agency_id": "ag-0016",
+      "nilai": 268312500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bibit Durian Kegiatan Pengembangan BIbit Unggul Pertanian/Perkebunan",
+      "agency_id": "ag-0007",
+      "nilai": 263992700,
+      "tahun": 2021
+    }
+  ]
+}

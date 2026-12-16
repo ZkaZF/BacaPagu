@@ -1,0 +1,56 @@
+{
+  "id": "vd-1878",
+  "nama": "CV KARIDA SEJAHTERA",
+  "n_kontrak": 5,
+  "total_nilai": 2300353927,
+  "rasio_rata_rata": 0.9019,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1178034388
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 668276035
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 454043504
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jembatan Badodon 2 Ruas Jalan Bandungsari - Salem (136)",
+      "agency_id": "ag-0036",
+      "nilai": 668276035,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP MUHAMMADIYAH 3 SIRAMPOG",
+      "agency_id": "ag-0006",
+      "nilai": 631784337,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Ponowareng 01 Kec. Tulis",
+      "agency_id": "ag-0003",
+      "nilai": 454043504,
+      "tahun": 2021
+    },
+    {
+      "nama": "DAK Fisik  Pembangunan ruang lab. komputer  SMP ASSALAFIYAH ADISANA BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 326732348,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP DARUL ULUM TONJONG",
+      "agency_id": "ag-0006",
+      "nilai": 219517703,
+      "tahun": 2023
+    }
+  ]
+}

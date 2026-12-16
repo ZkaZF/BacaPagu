@@ -1,0 +1,34 @@
+{
+  "id": "vd-4337",
+  "nama": "MEGA DAYA REKSA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 11175039055,
+  "rasio_rata_rata": 0.8521,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 11175039055
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Pedestrian Kawasan Sekitar UNS Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 4640706445,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Kontruksi Penataan Koridor Jl. Ki Hajar Dewantoro (Lanjutan)",
+      "agency_id": "ag-0034",
+      "nilai": 3272870527,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN SDN TUGU JEBRES (DAU PENDIDIKAN)",
+      "agency_id": "ag-0034",
+      "nilai": 3261462083,
+      "tahun": 2023
+    }
+  ]
+}

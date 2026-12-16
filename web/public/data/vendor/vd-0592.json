@@ -1,0 +1,156 @@
+{
+  "id": "vd-0592",
+  "nama": "CV. ARTHA GEMILANG ENGINEERING",
+  "n_kontrak": 51,
+  "total_nilai": 13894172086,
+  "rasio_rata_rata": 0.9234,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 6,
+      "nilai": 2362286671
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 1938168855
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 1463908850
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 7,
+      "nilai": 1365958300
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1118252079
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 4,
+      "nilai": 887583458
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 698093000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 641033500
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 552054250
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 549283500
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 501056850
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 484900500
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 480680750
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 237259000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 215325000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 199526800
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 198800723
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Pembangunan SPAM Desa di Kabupaten/kota Wilayah Eks Bakorwil II",
+      "agency_id": "ag-0036",
+      "nilai": 742429605,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Pegandon",
+      "agency_id": "ag-0013",
+      "nilai": 599103075,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Draft Perwal RRTR Kecamatan 1 (RDTR BWK IV Kecamatan Genuk)",
+      "agency_id": "ag-0033",
+      "nilai": 548331914,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan dokumen RP3KP",
+      "agency_id": "ag-0013",
+      "nilai": 520300000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Rencana Detail Tata Ruang  Kecamatan Tanjung dan Penyusunan Rencana Detail Tata Ruang Kecamatan Bulakamba",
+      "agency_id": "ag-0006",
+      "nilai": 480680750,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Dokumen Perencanaan Teknis Penataan Koridor Jl. Pahlawan, Jl. Sutoyo dan Jl. Kusuma Kebumen (Paket 4)",
+      "agency_id": "ag-0012",
+      "nilai": 479028000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Database Infrastruktur Lingkungan",
+      "agency_id": "ag-0035",
+      "nilai": 444620000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Perencanaan Digitasi Peta 1:5000 Kab.Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 409667500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa konsultasi pendataan dan pemetaan digital PLP2B tingkat persil/ bidang sawah 5 kecamatan (Boja, Patebon, Kendal, Weleri, dan Rowosari)",
+      "agency_id": "ag-0013",
+      "nilai": 383845000,
+      "tahun": 2019
+    },
+    {
+      "nama": "penyusunan rencana detail tata ruang kecamatan kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 370012950,
+      "tahun": 2023
+    }
+  ]
+}

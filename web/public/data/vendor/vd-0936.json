@@ -1,34 +1,101 @@
 {
   "id": "vd-0936",
-  "nama": "CV. PUTRA GAZINEX",
-  "n_kontrak": 3,
-  "total_nilai": 1515199406,
-  "rasio_rata_rata": 0.9947,
+  "nama": "CV. Bintang Permana",
+  "n_kontrak": 13,
+  "total_nilai": 5557037186,
+  "rasio_rata_rata": 0.9403,
   "instansi": [
     {
-      "agency_id": "ag-0018",
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 2884002520
+    },
+    {
+      "agency_id": "ag-0033",
       "n": 3,
-      "nilai": 1515199406
+      "nilai": 837695466
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 745965450
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 513700000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 313683750
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 261990000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Ruang Laboratorium Komputer beserta perabotnya dan Pembangunan Toilet (Jamban) beserta Sanitasinya SMP NEGERI 3 WONOKERTO (DAK)",
-      "agency_id": "ag-0018",
-      "nilai": 696609021,
-      "tahun": 2023
+      "nama": "Bantuan sarana produksi sayuran # Bekerja",
+      "agency_id": "ag-0036",
+      "nilai": 1023566520,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Sistem Drainase Sipacar",
-      "agency_id": "ag-0018",
-      "nilai": 493205385,
-      "tahun": 2023
+      "nama": "Pengadaan Saprodi Bawang Merah [DID]",
+      "agency_id": "ag-0004",
+      "nilai": 745965450,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan Jalan Produksi Usaha Nelayan II",
-      "agency_id": "ag-0018",
-      "nilai": 325385000,
-      "tahun": 2023
+      "nama": "Pengadaan Bibit Tanaman Buah-buahan Unggulan",
+      "agency_id": "ag-0015",
+      "nilai": 513700000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fasilitasi Gabah sebagai Sarana Pengembangan Distribusi Pangan",
+      "agency_id": "ag-0036",
+      "nilai": 512400000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Fasilitasi Alat Pengembanag Industri Pangan Lokal (PIPL)",
+      "agency_id": "ag-0036",
+      "nilai": 484651000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hibah Barang Yang Akan Diserahkan Kepada Pihak Ketiga/Masyarakat Pengadaan APPO",
+      "agency_id": "ag-0036",
+      "nilai": 397760000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Saprodi UPTD Kebun Dinas",
+      "agency_id": "ag-0033",
+      "nilai": 379320966,
+      "tahun": 2022
+    },
+    {
+      "nama": "Demplot Melon dan Pisang Penyuluh Pertanian Swadaya",
+      "agency_id": "ag-0009",
+      "nilai": 313683750,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Perlengkapan Pertanian (Hidroponik/Aquaponik, Vertikal Horisontal dan Sarana Persemaian Bibit)",
+      "agency_id": "ag-0033",
+      "nilai": 268992000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Persediaan Makanan Pokok (Gabah Kering Giling)",
+      "agency_id": "ag-0017",
+      "nilai": 261990000,
+      "tahun": 2020
     }
   ]
 }

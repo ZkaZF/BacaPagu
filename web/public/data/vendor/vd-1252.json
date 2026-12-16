@@ -1,0 +1,52 @@
+{
+  "id": "vd-1252",
+  "nama": "DIAN DEWI, CV",
+  "n_kontrak": 6,
+  "total_nilai": 2227033512,
+  "rasio_rata_rata": 0.9736,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 6,
+      "nilai": 2227033512
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK ) Desa Waru Kec Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 448708182,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Desa  Alastuwo  Kecamatan Kebakkramat.",
+      "agency_id": "ag-0011",
+      "nilai": 370743264,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Desa  Brujul  Kecamatan Jaten.",
+      "agency_id": "ag-0011",
+      "nilai": 367740829,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM melalui penambahan kapasitas dan/atau volume dari sarana dan prasarana SPAM terbangun (Untuk desa pasca pamsimas kategori hijau) Desa Krendowahono Kec Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 354287827,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Desa Krendowahono Kecamatan Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 345039962,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Desa Macanan Kecamatan Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 340513448,
+      "tahun": 2020
+    }
+  ]
+}

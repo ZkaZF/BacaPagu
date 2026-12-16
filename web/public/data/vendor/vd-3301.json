@@ -1,0 +1,76 @@
+{
+  "id": "vd-3301",
+  "nama": "CV.SASMITA",
+  "n_kontrak": 12,
+  "total_nilai": 5645439147,
+  "rasio_rata_rata": 0.8771,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 12,
+      "nilai": 5645439147
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Korowelang - Mulyosri",
+      "agency_id": "ag-0012",
+      "nilai": 1265182816,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Pasar Rakyat Sidomulyo ( DAK )",
+      "agency_id": "ag-0012",
+      "nilai": 1047767381,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan Baku Bangunan Padat Karya Pembuatan Jalan Usaha Tani",
+      "agency_id": "ag-0012",
+      "nilai": 550149600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SMPN 1 Klirong 5 ruang (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 524570656,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Bangsal jiwa Puskesmas Pejagoan",
+      "agency_id": "ag-0012",
+      "nilai": 500501099,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gudang Penyimpanan Garam dan Gedung Pengolahan Garam Desa Karangrejo Kecamatan Petanahan (DID)",
+      "agency_id": "ag-0012",
+      "nilai": 318842286,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas untuk SDN Rogodadi Kec. Buayan (DID)",
+      "agency_id": "ag-0012",
+      "nilai": 285336278,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Langse Kecamatan Karangsambung (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 254513083,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembuatan Toilet Obyek Wisata Pantai Petanahan",
+      "agency_id": "ag-0012",
+      "nilai": 250983408,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Gedung Kantor Aula Dinas Pendidikan",
+      "agency_id": "ag-0012",
+      "nilai": 241535540,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "vd-0155",
+  "nama": "Bintang Toedjoe",
+  "n_kontrak": 17,
+  "total_nilai": 18093305400,
+  "rasio_rata_rata": 0.9225,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 5792950400
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 5139955000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 3462820000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1990000000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 888300000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 819280000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar - Hibah Peternakan (Sapi)",
+      "agency_id": "ag-0024",
+      "nilai": 4435994400,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah   Barang   kepada   Badan   dan Lembaga  yang Bersifat  Nirlaba, Sukarela  dan Sosial yang  Dibentuk Berdasarkan  Peraturan Perundang-Undangan",
+      "agency_id": "ag-0004",
+      "nilai": 1990000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan ternak Kambing jawarandu",
+      "agency_id": "ag-0009",
+      "nilai": 1792365000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Ternak kambing Pemulihan Ekonomi (20 kelompok)",
+      "agency_id": "ag-0036",
+      "nilai": 1353600000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Ternak Kambing Jawarandu",
+      "agency_id": "ag-0009",
+      "nilai": 1168900000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar - Hibah Peternakan (Kambing)",
+      "agency_id": "ag-0024",
+      "nilai": 1135056000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Bibit Ternak Kambing Jawarandu",
+      "agency_id": "ag-0009",
+      "nilai": 935200000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Ternak Kambing Kacang",
+      "agency_id": "ag-0009",
+      "nilai": 895525000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Barang untuk Dijual/Diserahkan kepada Masyarakat (Sapi PO Betina Bunting)",
+      "agency_id": "ag-0008",
+      "nilai": 888300000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Kambing Betina",
+      "agency_id": "ag-0015",
+      "nilai": 819280000,
+      "tahun": 2021
+    }
+  ]
+}

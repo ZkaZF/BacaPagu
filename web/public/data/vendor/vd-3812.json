@@ -1,0 +1,66 @@
+{
+  "id": "vd-3812",
+  "nama": "CV. TUNGGAL OPTIMA",
+  "n_kontrak": 5,
+  "total_nilai": 2199500226,
+  "rasio_rata_rata": 0.8903,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 519970000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 490490000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 477180000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 465405226
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 246455000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Peralatan Seni Budaya (DAK SD)",
+      "agency_id": "ag-0017",
+      "nilai": 519970000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat Uji Udara dan Ambient 2 Unit Alat AQM (Air Quality Monitoring)",
+      "agency_id": "ag-0034",
+      "nilai": 490490000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadan Peralatan Seni Budaya",
+      "agency_id": "ag-0006",
+      "nilai": 477180000,
+      "tahun": 2020
+    },
+    {
+      "nama": "OBAT KOLAM RENANG UPTD GELANGGANG OLAHRAGA",
+      "agency_id": "ag-0033",
+      "nilai": 465405226,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal pengadaan Videotron",
+      "agency_id": "ag-0004",
+      "nilai": 246455000,
+      "tahun": 2019
+    }
+  ]
+}

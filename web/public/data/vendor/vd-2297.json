@@ -1,0 +1,40 @@
+{
+  "id": "vd-2297",
+  "nama": "CV MARAN TAMA",
+  "n_kontrak": 4,
+  "total_nilai": 2399056537,
+  "rasio_rata_rata": 0.9,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2399056537
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jl. Gatot Subroto (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 1331554619,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Citengah ( lanjutan ) Kec. Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 512751719,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Mulyadadi 02 dan SDN Mulyadadi 03 Kec. Cipari (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 351586450,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Jenderal Sudirman Kedungreja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 203163749,
+      "tahun": 2023
+    }
+  ]
+}

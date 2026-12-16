@@ -1,0 +1,91 @@
+{
+  "id": "vd-3455",
+  "nama": "CV SINAR HARAPAN",
+  "n_kontrak": 19,
+  "total_nilai": 23816785676,
+  "rasio_rata_rata": 0.8971,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 11965296932
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 4611948254
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 3739361490
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 9,
+      "nilai": 3500179000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kalimeneng - Purbayan (160)",
+      "agency_id": "ag-0021",
+      "nilai": 3398431927,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Disdukcapil Tahap 1",
+      "agency_id": "ag-0011",
+      "nilai": 3028939755,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penggantian Jembatan Sigondok (Ruas Jl. Cangkrep - Kemanukan)",
+      "agency_id": "ag-0021",
+      "nilai": 2882273989,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Brigjend. Katamso",
+      "agency_id": "ag-0021",
+      "nilai": 2371000987,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Triwarno (Ruas Jalan Kenteng - Bencorejo)",
+      "agency_id": "ag-0021",
+      "nilai": 1999914806,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Negeri 5 Sukoharjo Dan SMK Negeri 1 Bulukerto Kab. Wonogiri DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1824306091,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Negeri 1 Sale Dan SMK Negeri 1 Sumber Kab. Rembang DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1805111127,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penggantian Jembatan Jogotamu (Ruas Jalan Purworejo - Loano)",
+      "agency_id": "ag-0021",
+      "nilai": 1313675223,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Muhammadiyah 1 Pati DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 982531036,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Sekolah SMPN 1 Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 879785000,
+      "tahun": 2019
+    }
+  ]
+}

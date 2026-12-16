@@ -1,0 +1,45 @@
+{
+  "id": "vd-4329",
+  "nama": "MANUNGGAL JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 2274064423,
+  "rasio_rata_rata": 0.8882,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 2039564000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 234500423
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab gedung sekretariat kecamatan ( 2 lantai ) kegiatan bangunan gedung kantor permanen kecamatan",
+      "agency_id": "ag-0013",
+      "nilai": 1282000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan tambahan sumur kapasitas 1,5 liter/detik, Desa Gempolsewu Kecamatan Rowosari Kabupaten Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 535364000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Saluran U-30 dan Pengecoran Jalan Gg. 3 Rw. 02 Kelurahan Klego",
+      "agency_id": "ag-0031",
+      "nilai": 234500423,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Tuk Suruh Desa Manggungsari Kec. Weleri",
+      "agency_id": "ag-0013",
+      "nilai": 222200000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-3717",
+  "nama": "CV TIKA MAPINDO DESAIN",
+  "n_kontrak": 6,
+  "total_nilai": 2561036440,
+  "rasio_rata_rata": 0.9886,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 2561036440
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pendampingan Pengembangan dan Diversifikasi Produk ( DAK Non Fisik )",
+      "agency_id": "ag-0034",
+      "nilai": 921447630,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelatihan Peningkatan Kapasitas SDM/Soft Skill Bagi Karyawan dan Pekerja Industri Hasil Tembakau (DBHCHT)",
+      "agency_id": "ag-0034",
+      "nilai": 445156250,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelatihan Pengelolaan Bisnis dan Manajemen Wirausaha ( DAK Non Fisik )",
+      "agency_id": "ag-0034",
+      "nilai": 444166500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelatihan Penumbuhan Wira Usaha Baru Pengolahan Makanan Bagi Karyawan dan Pekerja IHT (DBHCHT)",
+      "agency_id": "ag-0034",
+      "nilai": 306987560,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Promosi Produk IKM untuk Menjalin Kemitraan ( DAK Non Fisik )",
+      "agency_id": "ag-0034",
+      "nilai": 236901750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Informasi dan Analisis Pasar IKM Ekspor ( DAK Non Fisik )",
+      "agency_id": "ag-0034",
+      "nilai": 206376750,
+      "tahun": 2022
+    }
+  ]
+}

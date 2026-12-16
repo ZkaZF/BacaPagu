@@ -1,0 +1,57 @@
+{
+  "id": "vd-5038",
+  "nama": "PT. KRIDA MEKAR SEJATI",
+  "n_kontrak": 6,
+  "total_nilai": 7103335871,
+  "rasio_rata_rata": 0.8305,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 4427193990
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 2676141881
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab pasar sayur dan buah (tahun ke 2) (MTL)",
+      "agency_id": "ag-0019",
+      "nilai": 2676141881,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor  ( 1 paket (Pembangunan Ruang Kelas Baru)) Pekerjaan Konstruksi Ruang Kelas Baru Paket 8",
+      "agency_id": "ag-0036",
+      "nilai": 1246314273,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Muhammadiyah Larangan Kab. Brebes DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1128423872,
+      "tahun": 2021
+    },
+    {
+      "nama": "PekerJaan Konstruksi Laboratorium Komputer/ TIK",
+      "agency_id": "ag-0036",
+      "nilai": 963126468,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 593512000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan gedung ruang kelas baru (RKB) SMA Negeri 12 Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 495817377,
+      "tahun": 2023
+    }
+  ]
+}

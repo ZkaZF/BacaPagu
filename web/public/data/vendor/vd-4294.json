@@ -1,0 +1,85 @@
+{
+  "id": "vd-4294",
+  "nama": "langgeng sejahtera",
+  "n_kontrak": 9,
+  "total_nilai": 5553691781,
+  "rasio_rata_rata": 0.9562,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2110639338
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1420778914
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 1050676000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 971597529
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Shelter Portable BRT Trans Jateng Koridor I Subosukowonosraten (pembangunan gedung)",
+      "agency_id": "ag-0036",
+      "nilai": 1528210055,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan dan Pengecatan Marka Jalan dan Zona Selamat Sekolah",
+      "agency_id": "ag-0025",
+      "nilai": 1050676000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pemeliharan Bangunan Rambu-Rambu - Marka Jalan Termoplastic T :2,0 mm",
+      "agency_id": "ag-0014",
+      "nilai": 774563000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Perlengkapan Jalan Pengadaan dan Pemasangan Rambu Lalu Lintas",
+      "agency_id": "ag-0036",
+      "nilai": 582429283,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Rambu Tidak Bersuar",
+      "agency_id": "ag-0014",
+      "nilai": 399579000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Rambu-Rambu Lalu Lintas",
+      "agency_id": "ag-0005",
+      "nilai": 391887337,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Pagar Pengaman Jalan",
+      "agency_id": "ag-0005",
+      "nilai": 289873100,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Pagar Pengaman Jalan",
+      "agency_id": "ag-0005",
+      "nilai": 289837092,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pemasangan Rambu Lalu Lintas  Pagar Pengaman Jalan (Guardrail)",
+      "agency_id": "ag-0014",
+      "nilai": 246636914,
+      "tahun": 2019
+    }
+  ]
+}

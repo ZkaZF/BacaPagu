@@ -1,0 +1,39 @@
+{
+  "id": "vd-4165",
+  "nama": "Indo Waterland",
+  "n_kontrak": 3,
+  "total_nilai": 2089454575,
+  "rasio_rata_rata": 0.9733,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 1405000000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 684454575
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "IPAL Puskesmas Bojong 2, Sragi 2, Doro 2 ( 3 unit Alat IPAL ) Banprov",
+      "agency_id": "ag-0018",
+      "nilai": 1405000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Prasarana Limbah Laboratorium Kesehatan Daerah (DAK TA. 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 344539518,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Instalasi Pengolahan Air Limbah Puskesmas Gubug 1",
+      "agency_id": "ag-0009",
+      "nilai": 339915057,
+      "tahun": 2021
+    }
+  ]
+}

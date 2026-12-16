@@ -1,0 +1,96 @@
+{
+  "id": "vd-0662",
+  "nama": "CV ATHAR",
+  "n_kontrak": 13,
+  "total_nilai": 3081507360,
+  "rasio_rata_rata": 0.9685,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 8,
+      "nilai": 1409708632
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 782100000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 585601720
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 154948860
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 149148148
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Pembangunan Jalan Bandungsari - Salem Bts. Kab. Brebes (Relokasi)",
+      "agency_id": "ag-0036",
+      "nilai": 782100000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Lainnya-Jasa Manajemen Proyek Terkait Konstruksi Pekerjaan Teknik Sipil Lainnya - Pembuatan sistem database irigasi tambak",
+      "agency_id": "ag-0008",
+      "nilai": 297313500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Arsitektur-Jasa Desain Arsitektural-DED Rumah Dinas Bupati Kabupaten Demak",
+      "agency_id": "ag-0008",
+      "nilai": 288288220,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultan Pengawas Rehabilitasi Gedung Kantor BPPKAD",
+      "agency_id": "ag-0007",
+      "nilai": 236635350,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Perencanaan SD Wilayah Barat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 226917300,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Pengawasan SD Wilayah Barat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 183183300,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Rehabilitasi Sedang / Berat Ruang Kelas SD Wilayah Eks Distrik Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 182722539,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Perencanaan Wilayah Barat SMP (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 161161000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGAWASAN PENINGKATAN JALAN WRINGINPUTIH - KALONGAN (Ruas 10) KEC. UNGARAN TIMUR",
+      "agency_id": "ag-0023",
+      "nilai": 154948860,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsyultan Pengawasan Pembangunan Alun Alun Timur Kalidoro",
+      "agency_id": "ag-0017",
+      "nilai": 149148148,
+      "tahun": 2021
+    }
+  ]
+}

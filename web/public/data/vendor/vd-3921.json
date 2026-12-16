@@ -1,0 +1,40 @@
+{
+  "id": "vd-3921",
+  "nama": "CV. WARAS LANGGENG SEMESTA",
+  "n_kontrak": 4,
+  "total_nilai": 1435942000,
+  "rasio_rata_rata": 0.8818,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 4,
+      "nilai": 1435942000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Drainase RW.8 Blotongan (Blotongan 2)",
+      "agency_id": "ag-0032",
+      "nilai": 541999000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase RT 01 RW 02 Tingkir Tengah",
+      "agency_id": "ag-0032",
+      "nilai": 393255000,
+      "tahun": 2023
+    },
+    {
+      "nama": "belanja modal pengadaan bangunan gedung kantor",
+      "agency_id": "ag-0032",
+      "nilai": 300851000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jl. Sukoharjo RT 01-02 RW 06 Kelurahan Cebongan (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 199837000,
+      "tahun": 2023
+    }
+  ]
+}

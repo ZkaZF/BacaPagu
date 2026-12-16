@@ -1,0 +1,64 @@
+{
+  "id": "vd-0742",
+  "nama": "CV BANGUN KARYA MANDIRI",
+  "n_kontrak": 8,
+  "total_nilai": 3000364597,
+  "rasio_rata_rata": 0.8433,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 8,
+      "nilai": 3000364597
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Sedayu Kecamatan Jumantono",
+      "agency_id": "ag-0011",
+      "nilai": 481483042,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Krendowahono Kecamatan Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 417832561,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Tuban",
+      "agency_id": "ag-0011",
+      "nilai": 397297548,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Lalung",
+      "agency_id": "ag-0011",
+      "nilai": 397184261,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK ) Desa Jati Kec Jaten",
+      "agency_id": "ag-0011",
+      "nilai": 382239409,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jatikuwung Kecamatan Jatipuro",
+      "agency_id": "ag-0011",
+      "nilai": 333742077,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK ) Desa Kalijirak Kec Tasikmadu.",
+      "agency_id": "ag-0011",
+      "nilai": 318180992,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Dusun Kedungbarung Desa Karangturi Kecamatan Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 272404707,
+      "tahun": 2020
+    }
+  ]
+}

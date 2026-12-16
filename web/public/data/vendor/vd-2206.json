@@ -1,0 +1,106 @@
+{
+  "id": "vd-2206",
+  "nama": "CV. Madani Callysta Saibuyun",
+  "n_kontrak": 20,
+  "total_nilai": 5089643500,
+  "rasio_rata_rata": 0.9418,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 11,
+      "nilai": 2918018000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 715617000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 451936500
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 373148000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 311704000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 209495000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 109725000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultan Penyusunan Kajian Lingkungan Hidup Strategis Rencana Pembangunan Jangka Menengah Daerah (KLHS RPJMD)",
+      "agency_id": "ag-0034",
+      "nilai": 451936500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemetaan Potensi Air Tanah pada CAT Banyumudal",
+      "agency_id": "ag-0036",
+      "nilai": 369996000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Zona pemanfaatan dan Konservasi Air Tanah pada CAT Subah",
+      "agency_id": "ag-0036",
+      "nilai": 369512000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Bidang-Keuangan - Kajian Potensi Pajak Daerah",
+      "agency_id": "ag-0016",
+      "nilai": 362970000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Layanan - Jasa Konsultasi Manajemen  Kajian Potensi Retribusi Daerah dan Penyertaan Modal",
+      "agency_id": "ag-0016",
+      "nilai": 352647000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Zona Pemanfaatan dan Konservasi Air Tanah pada Cekungan Air tanah (CAT) Jepara",
+      "agency_id": "ag-0036",
+      "nilai": 343816000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Zona Pemanfaatan dan Konservasi Air Tanah pada Cekungan Air tanah (CAT) Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 341286000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Kajian Hidrogeologi Kawasan Merapi",
+      "agency_id": "ag-0036",
+      "nilai": 289927000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Tata Batas Kawasan Hutan",
+      "agency_id": "ag-0036",
+      "nilai": 262959000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Zona Pemanfaatan dan Konservasi CAT Majenang",
+      "agency_id": "ag-0036",
+      "nilai": 239767000,
+      "tahun": 2020
+    }
+  ]
+}

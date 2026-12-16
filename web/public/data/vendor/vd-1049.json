@@ -1,0 +1,50 @@
+{
+  "id": "vd-1049",
+  "nama": "CV. CAHAYA NUSANTARA",
+  "n_kontrak": 4,
+  "total_nilai": 25394127564,
+  "rasio_rata_rata": 0.8231,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 17155197840
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 5703021000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 2535908724
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan dan Pedestrian Jalan Menteri Supeno dan Jalan KS Tubun",
+      "agency_id": "ag-0034",
+      "nilai": 11821316800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Kantor Kecamatan Tulung",
+      "agency_id": "ag-0014",
+      "nilai": 5703021000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konstruksi Pembangunan Gedung SDN Bayan",
+      "agency_id": "ag-0034",
+      "nilai": 5333881040,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Kampung Jawi",
+      "agency_id": "ag-0033",
+      "nilai": 2535908724,
+      "tahun": 2022
+    }
+  ]
+}

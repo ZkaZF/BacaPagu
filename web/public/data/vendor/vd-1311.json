@@ -1,0 +1,40 @@
+{
+  "id": "vd-1311",
+  "nama": "CV.DUA PUTRA SUNFAZAM",
+  "n_kontrak": 4,
+  "total_nilai": 1822906076,
+  "rasio_rata_rata": 0.829,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 1822906076
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Kejayan - Pantai",
+      "agency_id": "ag-0012",
+      "nilai": 838223422,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bahan baku bangunan untuk Sengkuyung II ( Desa Sawangan Kec. Alian)  dan Reguler  ( Ds. Rahayu Kec. Padureso)",
+      "agency_id": "ag-0012",
+      "nilai": 444444704,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Fasilitas TPI Argopeni",
+      "agency_id": "ag-0012",
+      "nilai": 336277634,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan BPP Kecamatan Buayan (Paket DAK 02)",
+      "agency_id": "ag-0012",
+      "nilai": 203960316,
+      "tahun": 2019
+    }
+  ]
+}

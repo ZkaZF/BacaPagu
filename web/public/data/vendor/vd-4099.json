@@ -1,0 +1,34 @@
+{
+  "id": "vd-4099",
+  "nama": "FAJAR LESTARI",
+  "n_kontrak": 3,
+  "total_nilai": 1158302310,
+  "rasio_rata_rata": 0.9086,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1158302310
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Ruang Guru SD Negeri 02 Lemahabang",
+      "agency_id": "ag-0018",
+      "nilai": 485295829,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengaspalan dan Betonisasi Jalan Lingkungan Kelurahan",
+      "agency_id": "ag-0018",
+      "nilai": 362560000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengaspalan dan Betonisasi Jalan Kelurahan Bener",
+      "agency_id": "ag-0018",
+      "nilai": 310446481,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "vd-3373",
+  "nama": "CV. SEMESTA KARYA",
+  "n_kontrak": 11,
+  "total_nilai": 10350109513,
+  "rasio_rata_rata": 0.8809,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 11,
+      "nilai": 10350109513
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi /Peningkatan Kapasitas Struktur Jalan Gandrungmanis - Bulusari (DAK) (Reguler)",
+      "agency_id": "ag-0007",
+      "nilai": 2956259648,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Brokeh ruas jalan 173. Jeruklegi Kulon - Sawangan (Sawangan)(Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 2861875857,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Pucung Kidul - Pucung Lor Kec. Kroya",
+      "agency_id": "ag-0007",
+      "nilai": 936098118,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi DI. Buniasih (IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 700582508,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Lengkong (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 560560067,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan D.I Bowong",
+      "agency_id": "ag-0007",
+      "nilai": 460741624,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Palayangan Kecamatan Cimanggu",
+      "agency_id": "ag-0007",
+      "nilai": 454500091,
+      "tahun": 2020
+    },
+    {
+      "nama": "( 119 ) Rehabilitasi D.I. Cidawuh 38 Ha Desa Sadabumi Kec. Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 399590216,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPALDT Desa Negarajati Kecamatan Cimanggu",
+      "agency_id": "ag-0007",
+      "nilai": 369000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan  Karangmangu - Pucung Kidul (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 337310386,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-5720",
+  "nama": "SATRIA PRIMA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1153988000,
+  "rasio_rata_rata": 0.9544,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 1153988000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Candirejo 02 Pringapus (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 710000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI Piyanggang",
+      "agency_id": "ag-0023",
+      "nilai": 225288000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jl. MT. Haryono sistem Kaligung",
+      "agency_id": "ag-0023",
+      "nilai": 218700000,
+      "tahun": 2022
+    }
+  ]
+}

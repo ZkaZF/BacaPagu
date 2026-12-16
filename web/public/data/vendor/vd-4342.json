@@ -1,0 +1,55 @@
+{
+  "id": "vd-4342",
+  "nama": "MEGA TEKNIK",
+  "n_kontrak": 4,
+  "total_nilai": 1324837828,
+  "rasio_rata_rata": 0.7476,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 626455500
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 254752190
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 227484400
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 216145738
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan AC Split",
+      "agency_id": "ag-0036",
+      "nilai": 626455500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Peralatan Personal Komputer",
+      "agency_id": "ag-0021",
+      "nilai": 254752190,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Peralatan Listrik dan Elektronik",
+      "agency_id": "ag-0012",
+      "nilai": 227484400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan peralatan gedung kantor",
+      "agency_id": "ag-0027",
+      "nilai": 216145738,
+      "tahun": 2019
+    }
+  ]
+}

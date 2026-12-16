@@ -1,0 +1,34 @@
+{
+  "id": "vd-4589",
+  "nama": "PT. BANGKIT CIPTA SAKTI",
+  "n_kontrak": 3,
+  "total_nilai": 8518357965,
+  "rasio_rata_rata": 0.8107,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 8518357965
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konservasi DAS Gung Kabupaten Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 3375000781,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Gubug - Kapung - Kedungjati (Pancang Beton)",
+      "agency_id": "ag-0036",
+      "nilai": 2768022330,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Akses Puncak Telomoyo",
+      "agency_id": "ag-0036",
+      "nilai": 2375334854,
+      "tahun": 2019
+    }
+  ]
+}

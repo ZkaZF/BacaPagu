@@ -1,0 +1,34 @@
+{
+  "id": "vd-0963",
+  "nama": "CV. BONINDO CIPTA DAYA",
+  "n_kontrak": 3,
+  "total_nilai": 7918990230,
+  "rasio_rata_rata": 0.8103,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 7918990230
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Normalisasi Saluran Kawasan Simpang Lima",
+      "agency_id": "ag-0033",
+      "nilai": 3790067692,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan & Saluran Tumpang Raya",
+      "agency_id": "ag-0033",
+      "nilai": 2986368882,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Kecamatan Semarang Tengah",
+      "agency_id": "ag-0033",
+      "nilai": 1142553656,
+      "tahun": 2019
+    }
+  ]
+}

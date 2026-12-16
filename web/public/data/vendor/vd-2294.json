@@ -1,0 +1,34 @@
+{
+  "id": "vd-2294",
+  "nama": "MANUNGGAL SAKTI CV",
+  "n_kontrak": 3,
+  "total_nilai": 2077762999,
+  "rasio_rata_rata": 0.8734,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 2077762999
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 5 Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 1327678319,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 1 CANDIROTO",
+      "agency_id": "ag-0027",
+      "nilai": 410943036,
+      "tahun": 2023
+    },
+    {
+      "nama": ",Pembangunan Area Bermain beserta APE Luar Ruangan TK Al Hasanah Nguwet Kranggan",
+      "agency_id": "ag-0027",
+      "nilai": 339141644,
+      "tahun": 2023
+    }
+  ]
+}

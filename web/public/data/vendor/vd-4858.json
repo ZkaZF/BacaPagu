@@ -1,0 +1,58 @@
+{
+  "id": "vd-4858",
+  "nama": "PT. GRAHA KREASINDO UTAMA",
+  "n_kontrak": 7,
+  "total_nilai": 65295127428,
+  "rasio_rata_rata": 0.987,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 7,
+      "nilai": 65295127428
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Perawatan Kelas 1 dan 2 Gedung Rawat Inap Lantai 2 - 4",
+      "agency_id": "ag-0005",
+      "nilai": 17953670953,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Embung Ringinlarik",
+      "agency_id": "ag-0005",
+      "nilai": 14391906315,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Embung Pusporenggo (Pembangunan Fisik)",
+      "agency_id": "ag-0005",
+      "nilai": 13212491414,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Embung Watugajah, Desa Jelok Kec. Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 8892026674,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Fisik Drainase Stadion Disporapar",
+      "agency_id": "ag-0005",
+      "nilai": 4409724017,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Revitalisasi Gedung Produksi Di dalam Sentra IKM Kayu Industri Kayu/Meubeler - Desa Ketitang Kec. Nogosari",
+      "agency_id": "ag-0005",
+      "nilai": 3491112632,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Operasi Tahap 2 (DBHCHT)",
+      "agency_id": "ag-0005",
+      "nilai": 2944195423,
+      "tahun": 2019
+    }
+  ]
+}

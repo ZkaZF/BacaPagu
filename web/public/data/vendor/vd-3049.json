@@ -1,0 +1,81 @@
+{
+  "id": "vd-3049",
+  "nama": "CV. RAFI PUTRA",
+  "n_kontrak": 18,
+  "total_nilai": 12497857563,
+  "rasio_rata_rata": 0.9625,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 16,
+      "nilai": 11659468871
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 838388692
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kunduran - Goa Terawang Kec.Kunduran/Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 2264345839,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI JARINGAN IRIGASI D.I EMBUNG KALANGREJO KEC.KUNDURAN KAB BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 976569520,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN PLOSOREJO - CUNGKUP KEC.KUNDURAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 962501234,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Todanan - Ketileng Kec.Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 923211689,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Bicak Kec. Todanan, Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 922338846,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kacangan - Bicak Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 919949018,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sendangwungu - Balongrejo Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 768499932,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Bogorejo Kec. Japah (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 752364682,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 2 Kunduran (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 722524844,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Bedingin Kec. Todanan (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 501587942,
+      "tahun": 2021
+    }
+  ]
+}

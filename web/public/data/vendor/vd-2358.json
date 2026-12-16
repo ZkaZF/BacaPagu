@@ -1,0 +1,70 @@
+{
+  "id": "vd-2358",
+  "nama": "CV. MEKAR BUANA",
+  "n_kontrak": 9,
+  "total_nilai": 5031423979,
+  "rasio_rata_rata": 0.9825,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 9,
+      "nilai": 5031423979
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Simo-Pentur",
+      "agency_id": "ag-0005",
+      "nilai": 973300471,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Simo - Klego",
+      "agency_id": "ag-0005",
+      "nilai": 937703348,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kedung Asem (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 593542695,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas, ruang laboratorium Ilmu pengetahuan alam (IPA) dan Rehabilitasi toilet (jamban) SMP NEGERI 1 SIMO",
+      "agency_id": "ag-0005",
+      "nilai": 548421882,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Gedung PUSDALOPS",
+      "agency_id": "ag-0005",
+      "nilai": 487130436,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kolam UPT BBI (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 481013543,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang perpustakaan , Rehabilitasi ruang Kepala Sekolah/Pimpinan , dan Rehabilitasi toilet (jamban)  SMP NEGERI 3 TERAS",
+      "agency_id": "ag-0005",
+      "nilai": 396031336,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/ Rehab Kolam Air Pasok dan Buang",
+      "agency_id": "ag-0005",
+      "nilai": 320980369,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rigid Pavement Ketitang - Donohudan",
+      "agency_id": "ag-0005",
+      "nilai": 293299899,
+      "tahun": 2021
+    }
+  ]
+}

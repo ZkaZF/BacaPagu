@@ -1,0 +1,76 @@
+{
+  "id": "vd-3238",
+  "nama": "CV. SAMI JAYA",
+  "n_kontrak": 10,
+  "total_nilai": 10938413624,
+  "rasio_rata_rata": 0.9804,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 10938413624
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah agar Tetap Berjalan melalui Pekerjaan Pembangunan/Relokasi Pasar Cepogo Tahap VII  (Los Bawah)",
+      "agency_id": "ag-0005",
+      "nilai": 2424223154,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Den Mas Said 1",
+      "agency_id": "ag-0005",
+      "nilai": 1948711266,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Randu-Penggung",
+      "agency_id": "ag-0005",
+      "nilai": 1172600216,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Serba Guna Desa Ketaon Kec. Banyudono",
+      "agency_id": "ag-0005",
+      "nilai": 992900308,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pembangunan Rumah Singgah",
+      "agency_id": "ag-0005",
+      "nilai": 974673550,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Nogosari - Tegalgiri",
+      "agency_id": "ag-0005",
+      "nilai": 937649182,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ketitang - Dibal",
+      "agency_id": "ag-0005",
+      "nilai": 933718006,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM melalui Penambahan Kapasitas dan/atau volume dari sarana dan prasarana SPAM Terbangun (untuk desa Pasca PAMSIMAS Kategori Hijau) Desa Tlawong Kecamatan Sawit",
+      "agency_id": "ag-0005",
+      "nilai": 611814064,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas, ruang guru, dan ruang UKS SMP NEGERI 1 SAMBI",
+      "agency_id": "ag-0005",
+      "nilai": 569954914,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI JERON",
+      "agency_id": "ag-0005",
+      "nilai": 372168964,
+      "tahun": 2021
+    }
+  ]
+}

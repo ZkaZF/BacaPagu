@@ -1,0 +1,56 @@
+{
+  "id": "vd-4691",
+  "nama": "PT. CERYA RIAU MANDIRI PRINTING",
+  "n_kontrak": 5,
+  "total_nilai": 2572685000,
+  "rasio_rata_rata": 0.9675,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 1493855000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 685080000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 393750000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Cetak blangko dan formulir pendaftaran penduduk (penerbitan dokumen kependudukan dan identitas resmi anak)",
+      "agency_id": "ag-0008",
+      "nilai": 938960000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Cetak blangko dan formulir pendaftaran penduduk ( DAK Non Fisik)",
+      "agency_id": "ag-0008",
+      "nilai": 554895000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Cetak Blangko Pencatatan Sipil dan Blangko Pendaftaran Penduduk",
+      "agency_id": "ag-0034",
+      "nilai": 454707000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Blangko Kartu Keluarga (KK).",
+      "agency_id": "ag-0026",
+      "nilai": 393750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Cetak dan Pengandaan / Pengadaan Blangko Pendaftaran Penduduk dan Blangko Pencatatan Sipil (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 230373000,
+      "tahun": 2019
+    }
+  ]
+}

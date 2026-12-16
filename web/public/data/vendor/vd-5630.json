@@ -1,0 +1,70 @@
+{
+  "id": "vd-5630",
+  "nama": "PURISIDI",
+  "n_kontrak": 9,
+  "total_nilai": 30521150437,
+  "rasio_rata_rata": 0.8037,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 9,
+      "nilai": 30521150437
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Lapangan Sidodadi",
+      "agency_id": "ag-0033",
+      "nilai": 9159591265,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Publik (Pencak Silat)",
+      "agency_id": "ag-0033",
+      "nilai": 6117029468,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sport Center Kelurahan 2",
+      "agency_id": "ag-0033",
+      "nilai": 5835369559,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan/Revitalisasi Sentra IKM Logam Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 3957246205,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI RUMAH POMPA LANAL",
+      "agency_id": "ag-0033",
+      "nilai": 2167999076,
+      "tahun": 2023
+    },
+    {
+      "nama": "Sport Center Kelurahan 2 (Pembangunan Lapangan Volly Kelurahan Tlogosari Kulon)",
+      "agency_id": "ag-0033",
+      "nilai": 1317762409,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Lapangan Futsal Akpol",
+      "agency_id": "ag-0033",
+      "nilai": 1217573236,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sport Center Kelurahan 2",
+      "agency_id": "ag-0033",
+      "nilai": 450358503,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sport Center Kelurahan 1",
+      "agency_id": "ag-0033",
+      "nilai": 298220716,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "vd-0918",
+  "nama": "CV.BINATAMA",
+  "n_kontrak": 6,
+  "total_nilai": 7978059746,
+  "rasio_rata_rata": 0.8119,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 6413411187
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 1564648559
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Panti Eks Psikotik dan Perbatasan Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 2552903453,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 12 Di Kabupaten Demak (SMAN 1 Demak) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1947745876,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 1 KEDAWUNG KABUPATEN SRAGEN",
+      "agency_id": "ag-0036",
+      "nilai": 1585465145,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SDN Bandarharjo 02",
+      "agency_id": "ag-0033",
+      "nilai": 1203040309,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Toilet (Jamban) beserta Sanitasinya SMPN 12 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 361608250,
+      "tahun": 2023
+    },
+    {
+      "nama": "FASILITASI PENGELOLAAN SAMPAH BERUPA BANGUNAN TPS3R KAB. DEMAK (BID2PSLB3_16_01)",
+      "agency_id": "ag-0036",
+      "nilai": 327296713,
+      "tahun": 2023
+    }
+  ]
+}

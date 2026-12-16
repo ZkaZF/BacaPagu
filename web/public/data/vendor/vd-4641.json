@@ -1,0 +1,69 @@
+{
+  "id": "vd-4641",
+  "nama": "PT. BINTANG CEMERLANG SEMESTA",
+  "n_kontrak": 8,
+  "total_nilai": 10386197693,
+  "rasio_rata_rata": 0.9111,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 8085342283
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 2300855410
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Kebersihan (Tenaga Kebersihan) Gedung Kantor Th. 2019",
+      "agency_id": "ag-0036",
+      "nilai": 2032584432,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Kebersihan (Cleaning Service Zona A)",
+      "agency_id": "ag-0036",
+      "nilai": 1713037130,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Jasa Kebersihan RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 1374813805,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Cleaning Service Zona 1",
+      "agency_id": "ag-0017",
+      "nilai": 1225273145,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Kebersihan ( Cleaning Service ) Zona B RSUD Tugurejo Prov. Jateng TA 2019",
+      "agency_id": "ag-0036",
+      "nilai": 1218294941,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Kebersihan (Cleaning Service) Zona C RSUD Tugurejo Prov. Jateng TA 2019",
+      "agency_id": "ag-0036",
+      "nilai": 1217275975,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Cleaning Service Zona 2",
+      "agency_id": "ag-0017",
+      "nilai": 1075582265,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan Gedung Kantor DPRD Prov. Jateng",
+      "agency_id": "ag-0036",
+      "nilai": 529336000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "vd-2514",
+  "nama": "CV. MURNI",
+  "n_kontrak": 17,
+  "total_nilai": 25541454303,
+  "rasio_rata_rata": 0.8154,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 10,
+      "nilai": 14525329088
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 7,
+      "nilai": 11016125215
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Kraton",
+      "agency_id": "ag-0035",
+      "nilai": 4250000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Rumah Dinas Kejaksaan",
+      "agency_id": "ag-0026",
+      "nilai": 3008000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Exterior",
+      "agency_id": "ag-0026",
+      "nilai": 2905891200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Sumurpanggang 3",
+      "agency_id": "ag-0035",
+      "nilai": 1945112000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan gedung serbaguna tahap III",
+      "agency_id": "ag-0035",
+      "nilai": 1750000000,
+      "tahun": 2019
+    },
+    {
+      "nama": " Pembangunan Ruang Laboratorium Komputer SMP Negeri 4 Adiwerna, 1 ruang (DAK); Rehabilitasi Ruang Kelas SMP Negeri 4 Adiwerna, 10 ruang (DAK);  Rehabilitasi Perpustakaan SMP Negeri 4 Adiwerna, 1 ruang (DAK);  Rehabilitasi Ruang Kepala Sekolah SMP Negeri 4 Adiwerna, 1 ruang (DAK);  Rehabilitasi Ruang Tata Usaha SMP Negeri 4 Adiwerna (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1739657726,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 1 Tarub, 15 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1546956783,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru (RKB) SMPN 2 Kramat (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 1367958000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 1 Pangkah, 13 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1335696106,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Instalasi Pengujian Tangki Ukur Mobil (TUM)",
+      "agency_id": "ag-0035",
+      "nilai": 1180073215,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "vd-4142",
+  "nama": "HASTA WIGUNA TATA",
+  "n_kontrak": 7,
+  "total_nilai": 2488319728,
+  "rasio_rata_rata": 0.9957,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 1395881727
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 1092438001
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Pembangunan Kantor Pemerintah Daerah Terpadu Kabupaten Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 897680227,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsultansi Manajemen Konstruksi Pembangunan Gedung Pertemuan (Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 398406000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsultansi Manajemen Konstruksi Pembangunan Gedung Pertemuan",
+      "agency_id": "ag-0014",
+      "nilai": 295198750,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Kesehatan  ( Konsultan Pengawas )",
+      "agency_id": "ag-0024",
+      "nilai": 249232500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultan Pengawas Kegiatan Kontraktual (Penugasan) - Tematik 01 (Sentra IKM Batik)",
+      "agency_id": "ag-0024",
+      "nilai": 248969000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Manajemen Konstruksi Rehabilitasi Gor Gelarsena",
+      "agency_id": "ag-0014",
+      "nilai": 199521251,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Manajemen Konstruksi Pembangunan Mojayan (lantas)",
+      "agency_id": "ag-0014",
+      "nilai": 199312000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "vd-0405",
+  "nama": "cv. alsabil tirta mandiri",
+  "n_kontrak": 7,
+  "total_nilai": 2381379424,
+  "rasio_rata_rata": 0.9612,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 961556336
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 518652000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 510757050
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 390414038
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan tambahan sumur dalam KKM/POKMAS BANYU PANGURIPAN Desa Ambowetan Kec. Ulujami",
+      "agency_id": "ag-0019",
+      "nilai": 510757050,
+      "tahun": 2021
+    },
+    {
+      "nama": "Eksplorasi Air Tanah untuk Konservasi di Zona Merah Cekungan Air Tanah (CAT) Wilayah Semarang Demak",
+      "agency_id": "ag-0036",
+      "nilai": 480649266,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Desa Kebonsari Kec.Karangdadap",
+      "agency_id": "ag-0018",
+      "nilai": 390414038,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih Ds. Timpik Kec. Susukan (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 293294000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Bor dan Bak penampungan Air di Kabupaten Blora",
+      "agency_id": "ag-0036",
+      "nilai": 265155236,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB. Dsn. Susukan Dan Gajian Ds. Sukoharjo Kec. Pabelan",
+      "agency_id": "ag-0023",
+      "nilai": 225358000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Bor dan Tower Air untuk Pokmas Kec. Masaran, Kab. Sragen Pekerjaan",
+      "agency_id": "ag-0036",
+      "nilai": 215751834,
+      "tahun": 2020
+    }
+  ]
+}

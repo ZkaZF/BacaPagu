@@ -1,0 +1,57 @@
+{
+  "id": "vd-3905",
+  "nama": "CV. WAHYU WIJAYA",
+  "n_kontrak": 6,
+  "total_nilai": 2496159217,
+  "rasio_rata_rata": 0.8745,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 1751388259
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 744770958
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Aji Kawah (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 815000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Menuju Standar Ruas Bengkal - Gambasan (M)",
+      "agency_id": "ag-0027",
+      "nilai": 440980797,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Lingkar Kota Adipala (Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 397132233,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ketapang 3 RW 10 Kel. Kebonmanis Kec. Cilacap Utara",
+      "agency_id": "ag-0007",
+      "nilai": 347638725,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Dawuhan",
+      "agency_id": "ag-0027",
+      "nilai": 258652639,
+      "tahun": 2019
+    },
+    {
+      "nama": "Instalasi Air Limbah - Revitalisasi IPAL Komunal Sekrikil Parakan Kauman",
+      "agency_id": "ag-0027",
+      "nilai": 236754823,
+      "tahun": 2019
+    }
+  ]
+}

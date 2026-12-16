@@ -1,0 +1,76 @@
+{
+  "id": "vd-2580",
+  "nama": "CV. NARO WIJAYA",
+  "n_kontrak": 10,
+  "total_nilai": 20018365413,
+  "rasio_rata_rata": 0.9763,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 10,
+      "nilai": 20018365413
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kalijambe - Cacaban Lor",
+      "agency_id": "ag-0021",
+      "nilai": 3648791656,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konstruksi Gedung (Rehab Gedung Art center)",
+      "agency_id": "ag-0021",
+      "nilai": 3449534902,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Semawung - Semawung Daleman (173)",
+      "agency_id": "ag-0021",
+      "nilai": 2840227164,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penggantian Jembatan Hargorojo (Ruas Jalan Bagelen - Hargorojo)",
+      "agency_id": "ag-0021",
+      "nilai": 2814836328,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 8 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 2210003809,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Museum (Konstruksi Gedung_Art Center)",
+      "agency_id": "ag-0021",
+      "nilai": 1938746888,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kelurahan Keseneng",
+      "agency_id": "ag-0021",
+      "nilai": 1745814870,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Ruang Command Center",
+      "agency_id": "ag-0021",
+      "nilai": 642321989,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Bangunan Pendukung Pengamanan Kantor Kejaksaan Negeri Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 395340520,
+      "tahun": 2019
+    },
+    {
+      "nama": ",Belanja Modal Bangunan Gedung Kantor (Rehabilitasi Gedung Art Center)",
+      "agency_id": "ag-0021",
+      "nilai": 332747287,
+      "tahun": 2023
+    }
+  ]
+}

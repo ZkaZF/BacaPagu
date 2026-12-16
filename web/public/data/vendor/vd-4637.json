@@ -1,0 +1,34 @@
+{
+  "id": "vd-4637",
+  "nama": "PT. BINA MITRA ANALITIKA",
+  "n_kontrak": 3,
+  "total_nilai": 1008200100,
+  "rasio_rata_rata": 0.8211,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 1008200100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Alat Laboratorium Mikrobiologi",
+      "agency_id": "ag-0011",
+      "nilai": 470000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat Laboratorium Kimia",
+      "agency_id": "ag-0011",
+      "nilai": 294000100,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Alat Laboratorium Kesehatan (Refrigerator, Shaker, Turbidymeter, Smart Flame, Hootplate & Strirer)",
+      "agency_id": "ag-0011",
+      "nilai": 244200000,
+      "tahun": 2021
+    }
+  ]
+}

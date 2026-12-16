@@ -1,0 +1,40 @@
+{
+  "id": "vd-0456",
+  "nama": "CV. ANEKA JASA",
+  "n_kontrak": 4,
+  "total_nilai": 1930776303,
+  "rasio_rata_rata": 0.9725,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 1930776303
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kutukan - Kalisari Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 777227499,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kutukan - Kalisari Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 500884728,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kutukan - Sumberejo Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 364292506,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase/Talud Jalan Wulung - Klatak",
+      "agency_id": "ag-0004",
+      "nilai": 288371570,
+      "tahun": 2021
+    }
+  ]
+}

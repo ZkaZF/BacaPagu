@@ -1,0 +1,69 @@
+{
+  "id": "vd-4381",
+  "nama": "NACITA TEKNIK",
+  "n_kontrak": 8,
+  "total_nilai": 7233989610,
+  "rasio_rata_rata": 0.8164,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 7,
+      "nilai": 6564206730
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 669782880
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": " Pembanguan Ruang Kelas Baru SMP N 1 Bojong, 3 ruang (DAK);  Rehabilitasi Ruang Kelas SMP N 1 Bojong, 12 ruang (DAK);  Rehabilitasi Perpustakaan SMP N 1 Bojong, 1 ruang (DAK);  Rehabilitasi Ruang Laboratorium IPA SMP N 1 Bojong, 1 ruang (DAK);  Rehabilitasi Ruang Unit Kesehatan Sekolah SMP N 1 Bojong (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 2279001081,
+      "tahun": 2022
+    },
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP Negeri 1 Balapulang, 8 ruang (DAK);  Rehabilitasi Perpustakaan Sekolah SMP N 1 Balapulang (DAK);  Rehabilitasi Ruang Unit Kesehatan Sekolah SMP N 1 Balapulang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1012350444,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kepel - Kesadikan",
+      "agency_id": "ag-0026",
+      "nilai": 883383000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kalijambu - Kajenengan Kec. Bojong",
+      "agency_id": "ag-0026",
+      "nilai": 750000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SD Negeri 01 Pagiyanten, Rehabilitasi MCK/Sanitasi SD Negeri Pagiyanten 01 - DAK",
+      "agency_id": "ag-0026",
+      "nilai": 676037232,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium komputer SDN Kaligangsa 4 (DAK Fisik Reguler 2023),Pembangunan ruang UKS SDN Kaligangsa 4 (DAK Fisik Reguler 2023),Pembangunan toilet (jamban) SDN Kaligangsa 4 (DAK Fisik Reguler 2023),Pembangunan ruang perpustakaan SDN Kaligangsa 4 (DAK Fisik Reguler 2023)",
+      "agency_id": "ag-0035",
+      "nilai": 669782880,
+      "tahun": 2023
+    },
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP Negeri 2 Lebaksiu, 6 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 591469373,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SD Negeri Slawi Kulon 03 Kec. Slawi",
+      "agency_id": "ag-0026",
+      "nilai": 371965600,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "vd-2434",
+  "nama": "CV. MITRA SARANA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 11924385554,
+  "rasio_rata_rata": 0.8563,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 8022173652
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2258343446
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1643868456
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sarpras Penyandang Cacat dan Trauma",
+      "agency_id": "ag-0033",
+      "nilai": 8022173652,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pusk.Belik",
+      "agency_id": "ag-0019",
+      "nilai": 1643868456,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor  ( 1 paket (Pembangunan Ruang Kelas Baru)) Pekerjaan Konstruksi Ruang Kelas Baru Paket 9",
+      "agency_id": "ag-0036",
+      "nilai": 1297580243,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Kantor (perbaikan  dan pembangunan gedung kantor/upt)",
+      "agency_id": "ag-0036",
+      "nilai": 960763203,
+      "tahun": 2019
+    }
+  ]
+}

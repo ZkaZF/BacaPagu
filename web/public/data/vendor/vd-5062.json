@@ -1,0 +1,52 @@
+{
+  "id": "vd-5062",
+  "nama": "PT. LINGGAR JATI",
+  "n_kontrak": 6,
+  "total_nilai": 33361575000,
+  "rasio_rata_rata": 0.9629,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 6,
+      "nilai": 33361575000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Instalasi",
+      "agency_id": "ag-0002",
+      "nilai": 11039275000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Rumah Sakit Khusus  Mata Purwokerto Tahap I",
+      "agency_id": "ag-0002",
+      "nilai": 6996000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas Baturraden I",
+      "agency_id": "ag-0002",
+      "nilai": 4989000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Rumah Sakit Khusus Mata Purwokerto Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 3836000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Gedung IPJ dan CSSD Lantai 1 dan 2",
+      "agency_id": "ag-0002",
+      "nilai": 3366900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Gedung Radiologi lantai 1 dan 2",
+      "agency_id": "ag-0002",
+      "nilai": 3134400000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-5410",
+  "nama": "PT. SETYA DARMA",
+  "n_kontrak": 4,
+  "total_nilai": 16983040392,
+  "rasio_rata_rata": 0.9469,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 16983040392
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Sambungan Air Limbah",
+      "agency_id": "ag-0034",
+      "nilai": 5655757732,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Koridor Akses Masuk Taman Balekambang",
+      "agency_id": "ag-0034",
+      "nilai": 4360542734,
+      "tahun": 2020
+    },
+    {
+      "nama": "Normalisasi Pematus Air Kawasan Manahan Hilir - Mangkubumen",
+      "agency_id": "ag-0034",
+      "nilai": 3664033437,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konstruksi Pengembangan Sambungan Air Limbah",
+      "agency_id": "ag-0034",
+      "nilai": 3302706489,
+      "tahun": 2020
+    }
+  ]
+}

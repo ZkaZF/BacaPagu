@@ -1,0 +1,58 @@
+{
+  "id": "vd-3048",
+  "nama": "CV. RAFI JAYA BERKARYA",
+  "n_kontrak": 7,
+  "total_nilai": 12822861496,
+  "rasio_rata_rata": 0.9834,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 7,
+      "nilai": 12822861496
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Lanjutan Gedung IBS",
+      "agency_id": "ag-0004",
+      "nilai": 5915934146,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Pengendali Banjir Desa Bekutuk Kecamatan Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 1837416765,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Pengendali Banjir Kel. Kunduran Kec. Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 1802458287,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN NGRONGGAH - BULOH KEC.KUNDURAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 966394440,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Ketileng, Kec Todanan, Blora",
+      "agency_id": "ag-0004",
+      "nilai": 934174051,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Todanan - Karanganyar Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 920454921,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ngumbul - Sambeng",
+      "agency_id": "ag-0004",
+      "nilai": 446028886,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "vd-5609",
+  "nama": "PT. WINDI KEMBAR ABADI",
+  "n_kontrak": 7,
+  "total_nilai": 3479390674,
+  "rasio_rata_rata": 0.8646,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 2235634128
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1243756546
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "SAMBUNGAN RUMAH LISTRIK MURAH DAN HEMAT UNTUK KELUARGA KURANG MAMPU DI KAB. BANYUMAS",
+      "agency_id": "ag-0036",
+      "nilai": 920624250,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan rumah listrik murah dan hemat untuk keluarga kurang mampu di Kabupaten Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 608476050,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Konstruksi Meterisasi LPJU Abonemen di Kec. Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 424159775,
+      "tahun": 2019
+    },
+    {
+      "nama": "Meterisasi LPJU Kec. Kroya, Ds. Pesanggrahan ; Meterisasi LPJU Kec. Kroya, Ds. Bajing ; Meterisasi LPJU Kec. Kroya, Ds. Bajing Kulon, Jl. Kepudang ; Meterisasi LPJU Kec. Kroya, Ds. Buntu ; Meterisasi LPJU Kec. Kroya, Ds. Karangturi, Jl. Badak",
+      "agency_id": "ag-0007",
+      "nilai": 413331813,
+      "tahun": 2022
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Kroya (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Kroya Kec. Kroya; Meterisasi LPJU Kec. Kroya, Ds. Sikampuh, Jl. Kima; Meterisasi LPJU Kec. Kroya, Ds. Sikampuh, Jl. Sikampuh - Sampang; Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Kroya Kec. Sampang)",
+      "agency_id": "ag-0007",
+      "nilai": 406264958,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat Untuk Keluarga Kurang Mampu di Kabupaten Purbalingga",
+      "agency_id": "ag-0036",
+      "nilai": 398531328,
+      "tahun": 2022
+    },
+    {
+      "nama": "Sambungan rumah listrik murah dan hemat untuk keluarga kurang mampu di Kabupaten Cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 308002500,
+      "tahun": 2019
+    }
+  ]
+}

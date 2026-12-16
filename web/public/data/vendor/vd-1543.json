@@ -1,0 +1,40 @@
+{
+  "id": "vd-1543",
+  "nama": "CV GRAHA ABI PRAGA",
+  "n_kontrak": 4,
+  "total_nilai": 1805138378,
+  "rasio_rata_rata": 0.9746,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 1805138378
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Arsip BPN",
+      "agency_id": "ag-0027",
+      "nilai": 587246054,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Candiroto",
+      "agency_id": "ag-0027",
+      "nilai": 517432894,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan/Material",
+      "agency_id": "ag-0027",
+      "nilai": 479995450,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bahan baku Bangunan Kelurahan Butuh",
+      "agency_id": "ag-0027",
+      "nilai": 220463980,
+      "tahun": 2019
+    }
+  ]
+}

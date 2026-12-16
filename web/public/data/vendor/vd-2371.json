@@ -1,0 +1,76 @@
+{
+  "id": "vd-2371",
+  "nama": "CV. MELATI INDAH",
+  "n_kontrak": 14,
+  "total_nilai": 12948146436,
+  "rasio_rata_rata": 0.9339,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 14,
+      "nilai": 12948146436
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan berkala/Rehabilitasi Jalan + Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Sumbang - Wanawisata (Dana Alokasi Khusus)",
+      "agency_id": "ag-0002",
+      "nilai": 2350000075,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Piasa - Plana Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 1450000141,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pageralang - Alasmalang",
+      "agency_id": "ag-0002",
+      "nilai": 1360000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungwringin - Dukuhsanya",
+      "agency_id": "ag-0002",
+      "nilai": 1274000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ciberung - Kracak Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1132500706,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan Kuntili - Kemiri Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 990000123,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bantar - Kedungwringin",
+      "agency_id": "ag-0002",
+      "nilai": 990000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Pekaja - Wlahar Wetan",
+      "agency_id": "ag-0002",
+      "nilai": 762000896,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan Karangkemojing - Derak",
+      "agency_id": "ag-0002",
+      "nilai": 598500904,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungwringin - Sidabowa",
+      "agency_id": "ag-0002",
+      "nilai": 498500019,
+      "tahun": 2020
+    }
+  ]
+}

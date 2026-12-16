@@ -1,0 +1,40 @@
+{
+  "id": "vd-4402",
+  "nama": "pandawa dieman",
+  "n_kontrak": 4,
+  "total_nilai": 2675899799,
+  "rasio_rata_rata": 0.9122,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 2675899799
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHABILITASI JARINGAN IRIGASI DI WUNGKALBALE KEC.TONJONG (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 967860346,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI TARABAN 06 KEC. PAGUYANGAN",
+      "agency_id": "ag-0006",
+      "nilai": 849821709,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl.Parasi - Karangpari (Perb. Cilacap)",
+      "agency_id": "ag-0006",
+      "nilai": 482451517,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Dedali Kec. Bantarkawung",
+      "agency_id": "ag-0006",
+      "nilai": 375766227,
+      "tahun": 2019
+    }
+  ]
+}

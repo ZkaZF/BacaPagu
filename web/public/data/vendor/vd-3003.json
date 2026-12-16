@@ -1,0 +1,40 @@
+{
+  "id": "vd-3003",
+  "nama": "CV. PUTRA TUNGGAL BUDI MULYA",
+  "n_kontrak": 4,
+  "total_nilai": 15163598114,
+  "rasio_rata_rata": 0.9333,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 15163598114
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Lantai 4 beserta Jembatan PenghubungdanRamp",
+      "agency_id": "ag-0023",
+      "nilai": 12746878380,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung dan Halaman Kantor Kec. Kaliwungu",
+      "agency_id": "ag-0023",
+      "nilai": 1357490000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Gumuk Desa Klero (Jalan K.H. Bakri) - Desa Ngadirojo Kec. Ampel Kab. Boyolali (TGR 004)",
+      "agency_id": "ag-0023",
+      "nilai": 613336734,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Ngringin Desa Batur - Dusun Getasan Desa Getasan (GTS 009)",
+      "agency_id": "ag-0023",
+      "nilai": 445893000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "vd-2108",
+  "nama": "CV. KUSTOMO PUTRA MANDIRI",
+  "n_kontrak": 11,
+  "total_nilai": 11631168519,
+  "rasio_rata_rata": 0.9842,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 11,
+      "nilai": 11631168519
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung Labkes",
+      "agency_id": "ag-0005",
+      "nilai": 2355137006,
+      "tahun": 2020
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pemeliharaan Berkala Jalan Ngegek - Jlarem",
+      "agency_id": "ag-0005",
+      "nilai": 1939321084,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan dan Pembangunan Gedung Kantor Kec Wonosamodro Tahap 3",
+      "agency_id": "ag-0005",
+      "nilai": 1852667279,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Embung Ngaren, Desa Ngaren Kec. Juwangi",
+      "agency_id": "ag-0005",
+      "nilai": 1439500392,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kalitlawah-Genengsari",
+      "agency_id": "ag-0005",
+      "nilai": 931886213,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Pasar Rakyat Desa Bolo Kec. Wonosegoro Kab. Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 858900905,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kauman Desa Kauman Kecamatan Kemusu (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 596250300,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Pandeyan (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 506406914,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pendopo Kecamatan",
+      "agency_id": "ag-0005",
+      "nilai": 496448078,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 1 GONDANGLEGI",
+      "agency_id": "ag-0005",
+      "nilai": 372299765,
+      "tahun": 2021
+    }
+  ]
+}

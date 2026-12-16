@@ -1,0 +1,72 @@
+{
+  "id": "vd-4225",
+  "nama": "Karsa Wira Utama",
+  "n_kontrak": 6,
+  "total_nilai": 3995342875,
+  "rasio_rata_rata": 0.9814,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 1653761875
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 771936000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 674685000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 495000000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 399960000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja cetak",
+      "agency_id": "ag-0014",
+      "nilai": 963591845,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Blangko Kartu Identitas Anak (KIA) dan Formulir Surat Pernyataan Tanggung Jawab Mutlak (SPTJM) Kebenaran Data Kelahiran",
+      "agency_id": "ag-0026",
+      "nilai": 771936000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja cetak",
+      "agency_id": "ag-0014",
+      "nilai": 690170030,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Blangko KK (Kartu Keluarga)",
+      "agency_id": "ag-0024",
+      "nilai": 674685000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Cetak Blangko Kartu Identitas Anak (KIA)",
+      "agency_id": "ag-0011",
+      "nilai": 495000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Cetak Blangko KIA Penerbitan Dokumen Kependudukan dan Identitas Anak (Penerbitan Pendaftaran Penduduk) Kegiatan Dana Pelayanan Administrasi Kependudukan (DAK NON FISIK)",
+      "agency_id": "ag-0028",
+      "nilai": 399960000,
+      "tahun": 2020
+    }
+  ]
+}

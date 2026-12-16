@@ -1,0 +1,40 @@
+{
+  "id": "vd-3552",
+  "nama": "CV SUMBER BAROKAH",
+  "n_kontrak": 4,
+  "total_nilai": 1411075491,
+  "rasio_rata_rata": 0.8605,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 1411075491
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SD Negeri Sidoarum",
+      "agency_id": "ag-0017",
+      "nilai": 519530407,
+      "tahun": 2021
+    },
+    {
+      "nama": "rehab pustu sambirejo",
+      "agency_id": "ag-0017",
+      "nilai": 338801942,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Rumah Dinas KODIM",
+      "agency_id": "ag-0017",
+      "nilai": 290732854,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Banjarsari 01 (pembangunan ruang perpustakaan dan rehabilitasi ruang guru dengan tingkat kerusakan minimal sedang)",
+      "agency_id": "ag-0017",
+      "nilai": 262010288,
+      "tahun": 2021
+    }
+  ]
+}

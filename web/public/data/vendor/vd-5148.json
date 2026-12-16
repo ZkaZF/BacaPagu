@@ -1,0 +1,50 @@
+{
+  "id": "vd-5148",
+  "nama": "PT. MULTI MAJU SEJAHTERA",
+  "n_kontrak": 4,
+  "total_nilai": 1657262709,
+  "rasio_rata_rata": 0.6146,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 997615534
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 449138250
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 210508925
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Cetak Formulir Kegiatan Harian Siswa",
+      "agency_id": "ag-0014",
+      "nilai": 773592600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggandaan Materi & KMR dalam rangka Sosialisasi gerakan deteksi dini FR PTM di tingkat kecamatan",
+      "agency_id": "ag-0036",
+      "nilai": 449138250,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Cetak",
+      "agency_id": "ag-0014",
+      "nilai": 224022934,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Cetak",
+      "agency_id": "ag-0009",
+      "nilai": 210508925,
+      "tahun": 2019
+    }
+  ]
+}

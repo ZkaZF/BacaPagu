@@ -1,0 +1,45 @@
+{
+  "id": "vd-4251",
+  "nama": "karya pratama sejati",
+  "n_kontrak": 4,
+  "total_nilai": 7824478214,
+  "rasio_rata_rata": 0.9842,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 6798787191
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1025691023
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENATAAN HALAMAN SPORT CENTER DEMAK",
+      "agency_id": "ag-0008",
+      "nilai": 5168888168,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan taman Jl. Sultan Trenggono (Jalur lambat)",
+      "agency_id": "ag-0008",
+      "nilai": 1167301616,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Getasrabi Kecamatan Gebog Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 1025691023,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Taman Pramuka",
+      "agency_id": "ag-0008",
+      "nilai": 462597407,
+      "tahun": 2019
+    }
+  ]
+}

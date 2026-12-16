@@ -1,0 +1,40 @@
+{
+  "id": "vd-1911",
+  "nama": "Cv Karya Agung Sejahtera",
+  "n_kontrak": 4,
+  "total_nilai": 2403824384,
+  "rasio_rata_rata": 0.8814,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 4,
+      "nilai": 2403824384
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Giripurno - Giritengah",
+      "agency_id": "ag-0016",
+      "nilai": 1071697314,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jembatan Pereng di Ruas Jalan Jamuskauman-Sirahan",
+      "agency_id": "ag-0016",
+      "nilai": 559667050,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Dusun Ngadirejo Desa Ngadiwongso Kec. Salaman",
+      "agency_id": "ag-0016",
+      "nilai": 486050273,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jembatan Nalan I Desa Kenalan Kec. Borobudur",
+      "agency_id": "ag-0016",
+      "nilai": 286409747,
+      "tahun": 2023
+    }
+  ]
+}

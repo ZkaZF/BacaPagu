@@ -1,34 +1,64 @@
 {
   "id": "vd-0379",
-  "nama": "CV. DANA REJA",
-  "n_kontrak": 3,
-  "total_nilai": 5520481711,
-  "rasio_rata_rata": 0.783,
+  "nama": "CV.ALDEN",
+  "n_kontrak": 8,
+  "total_nilai": 8649117429,
+  "rasio_rata_rata": 0.9055,
   "instansi": [
     {
-      "agency_id": "ag-0033",
-      "n": 3,
-      "nilai": 5520481711
+      "agency_id": "ag-0023",
+      "n": 8,
+      "nilai": 8649117429
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Veteran - Sriwijaya",
-      "agency_id": "ag-0033",
-      "nilai": 2809202411,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Kalirejo - Kalongan (Ruas 002)",
+      "agency_id": "ag-0023",
+      "nilai": 2732109228,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Kolam Renang Agro Sodong",
-      "agency_id": "ag-0033",
-      "nilai": 1999913600,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Butuh - Getasan Kec. Getasan Kab. Semarang (No.Ruas 76)",
+      "agency_id": "ag-0023",
+      "nilai": 2273068602,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan dan Perbaikan Sarana dan Prasarana Lingkungan Permukiman Kumuh Kawasan Wonosari",
-      "agency_id": "ag-0033",
-      "nilai": 711365700,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Kemasan - Mendiro (KAB 15)",
+      "agency_id": "ag-0023",
+      "nilai": 1228451839,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Canggal Desa Kaliwungu - Dusun Jolodriyan Desa Mukiran (KLW 003)",
+      "agency_id": "ag-0023",
+      "nilai": 1185650000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Karangduren Desa Karangduren - Dusun Kaligintung Desa Klero (TGR 010)",
+      "agency_id": "ag-0023",
+      "nilai": 418184138,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan, Dusun Kalijali, Dusun Kadilobo Desa Tegalwaton - Dusun Bambangan Desa Kebowan Kec. Suruh (TGR 015)",
+      "agency_id": "ag-0023",
+      "nilai": 376555967,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pagar Rusunawa Pringapus",
+      "agency_id": "ag-0023",
+      "nilai": 248921000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Karangtengah Desa Payungan - Dusun Mukiran Desa Mukiran (KLW 020)",
+      "agency_id": "ag-0023",
+      "nilai": 186176655,
+      "tahun": 2021
     }
   ]
 }

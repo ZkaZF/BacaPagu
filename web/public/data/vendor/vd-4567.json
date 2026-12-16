@@ -1,0 +1,101 @@
+{
+  "id": "vd-4567",
+  "nama": "PT ASURANSI SINAR MAS",
+  "n_kontrak": 18,
+  "total_nilai": 9086004473,
+  "rasio_rata_rata": 0.8637,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 3159636882
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 3,
+      "nilai": 2774343414
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 4,
+      "nilai": 1098776000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 791720727
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 669895864
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 591631586
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Asuransi Barang Milik Daerah",
+      "agency_id": "ag-0035",
+      "nilai": 1074607000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan jasa jaminan barang milik daerah",
+      "agency_id": "ag-0035",
+      "nilai": 939000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Asuransi Barang Milik Daerah - Asuransi Gedung dan Bangunan",
+      "agency_id": "ag-0034",
+      "nilai": 901493680,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Asuransi Barang Milik Daerah - Kegiatan Penaksiran, Penjualan dan Penghapusan BMD serta Asuransi BMD - Asuransi Gedung Pemerintah",
+      "agency_id": "ag-0034",
+      "nilai": 860415403,
+      "tahun": 2021
+    },
+    {
+      "nama": "BELANJA ASURANSI GEDUNG",
+      "agency_id": "ag-0033",
+      "nilai": 791720727,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Asuransi Barang Milik Daerah - Belanja Premi Asuransi Gedung dan Bangunan",
+      "agency_id": "ag-0034",
+      "nilai": 790851663,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Asuransi Barang Milik Daerah",
+      "agency_id": "ag-0035",
+      "nilai": 760736414,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyediaan Jasa Asuransi 158 Unit Kendaraan Dinas Milik Pemerintah Kabupaten Purbalingga Tahun 2021",
+      "agency_id": "ag-0020",
+      "nilai": 419456000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Asuransi Barang Milik Daerah - Asuransi Kendaraan Dinas",
+      "agency_id": "ag-0034",
+      "nilai": 359740753,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Jasa Asuransi Pasar",
+      "agency_id": "ag-0001",
+      "nilai": 295815793,
+      "tahun": 2019
+    }
+  ]
+}

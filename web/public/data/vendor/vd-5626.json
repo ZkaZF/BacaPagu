@@ -1,0 +1,22 @@
+{
+  "id": "vd-5626",
+  "nama": "PULAU INTAN PERDANA",
+  "n_kontrak": 1,
+  "total_nilai": 15164394198,
+  "rasio_rata_rata": 0.85,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 15164394198
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Botani dan Pintu Gerbang",
+      "agency_id": "ag-0002",
+      "nilai": 15164394198,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-3116",
+  "nama": "CV. REKSA UTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 25016000000,
+  "rasio_rata_rata": 0.9472,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 25016000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET 1 INDRAPRANA",
+      "agency_id": "ag-0002",
+      "nilai": 12739000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bangunan Parkir Tertutup Permanen Pembangunan Area Parkir Komplek Menara Pandang Gerilya -  Sudirman",
+      "agency_id": "ag-0002",
+      "nilai": 7779000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas Sokaraja I",
+      "agency_id": "ag-0002",
+      "nilai": 2900000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 2 Pageralang, Kec. Kemranjen",
+      "agency_id": "ag-0002",
+      "nilai": 1099000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENGADAAN DAN PEMASANGAN HOSPITAL LIFT RUMAH SAKIT KHUSUS MATA PURWOKERTO KABUPATEN BANYUMAS",
+      "agency_id": "ag-0002",
+      "nilai": 499000000,
+      "tahun": 2020
+    }
+  ]
+}

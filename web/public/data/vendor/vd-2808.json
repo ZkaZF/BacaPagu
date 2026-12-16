@@ -1,0 +1,34 @@
+{
+  "id": "vd-2808",
+  "nama": "CV. POLA PRISMA",
+  "n_kontrak": 3,
+  "total_nilai": 1242664500,
+  "rasio_rata_rata": 0.9691,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 1242664500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar Bantuan Provinsi (Penyusunan DED Pasar Banjarsari)",
+      "agency_id": "ag-0031",
+      "nilai": 877415000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Analisis Struktur Bangunan Gedung Eks. Sri Ratu",
+      "agency_id": "ag-0031",
+      "nilai": 196762500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan DED Zona IV TPA Degayu",
+      "agency_id": "ag-0031",
+      "nilai": 168487000,
+      "tahun": 2020
+    }
+  ]
+}

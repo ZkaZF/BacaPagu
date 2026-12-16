@@ -1,0 +1,58 @@
+{
+  "id": "vd-0306",
+  "nama": "cv.adjima",
+  "n_kontrak": 7,
+  "total_nilai": 12560052229,
+  "rasio_rata_rata": 0.9023,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 7,
+      "nilai": 12560052229
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Pecangaan",
+      "agency_id": "ag-0010",
+      "nilai": 3458934812,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan lingkungan di pantai pungkruk ( Banprov )",
+      "agency_id": "ag-0010",
+      "nilai": 2966252341,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gudang Garam Nasional",
+      "agency_id": "ag-0010",
+      "nilai": 2369821369,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN GUWOSOBOKERTO - WELAHAN (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 1900000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Dung Pabrik ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 780884000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan TPST Pasar",
+      "agency_id": "ag-0010",
+      "nilai": 620561719,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sampok ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 463597988,
+      "tahun": 2020
+    }
+  ]
+}

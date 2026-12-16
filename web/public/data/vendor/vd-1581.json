@@ -1,0 +1,81 @@
+{
+  "id": "vd-1581",
+  "nama": "CV. GUNUNG GAJAH",
+  "n_kontrak": 11,
+  "total_nilai": 6060305990,
+  "rasio_rata_rata": 0.8093,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 10,
+      "nilai": 5825779990
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 234526000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Kel.Petarukan Kec.Petarukan Kab.Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 1211999500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi DI. Munding",
+      "agency_id": "ag-0019",
+      "nilai": 900145488,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi D.I. Rowokajar DAK TA. 2023",
+      "agency_id": "ag-0019",
+      "nilai": 618612000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembuatan Jalur Pejalan Kaki (Pedestrian)",
+      "agency_id": "ag-0019",
+      "nilai": 612229391,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan tembahan mata air/boncaptering KKM/POKMAS SIKASUR Desa Sikasur Kec. Belik",
+      "agency_id": "ag-0019",
+      "nilai": 470351903,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan tambahan mata air/Broncaptering KKM/POKMAS TIRTA LANGGENG Desa Suru Kec. Bantarbolang",
+      "agency_id": "ag-0019",
+      "nilai": 459739386,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan IPAL Puskesmas Losari",
+      "agency_id": "ag-0019",
+      "nilai": 395590771,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan IPAL Puskesmas Kebondalem (DAK YANDAS)",
+      "agency_id": "ag-0019",
+      "nilai": 387999612,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan IPAL Puskesmas Cikadu ",
+      "agency_id": "ag-0019",
+      "nilai": 384760452,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan IPAL Puskesmas Banjardawa",
+      "agency_id": "ag-0019",
+      "nilai": 384351487,
+      "tahun": 2021
+    }
+  ]
+}

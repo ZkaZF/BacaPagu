@@ -1,0 +1,58 @@
+{
+  "id": "vd-2162",
+  "nama": "CV. LESTARI KONSTRUKSI",
+  "n_kontrak": 7,
+  "total_nilai": 14987127815,
+  "rasio_rata_rata": 0.7278,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 7,
+      "nilai": 14987127815
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Hangtuah Kec. Juwana",
+      "agency_id": "ag-0017",
+      "nilai": 6998220000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Tambakromo - Batas Grobogan Kec. Tambakromo",
+      "agency_id": "ag-0017",
+      "nilai": 5269433058,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Bulumanis - Ngemplak Kidul Kec. Margoyoso",
+      "agency_id": "ag-0017",
+      "nilai": 1101007000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Kedumulyo - Tompegunung Kec. Sukolilo",
+      "agency_id": "ag-0017",
+      "nilai": 588168053,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Tlogowungu - Lahar Kec. Tlogowungu",
+      "agency_id": "ag-0017",
+      "nilai": 368163587,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Hang Tuah Kec. Juwana",
+      "agency_id": "ag-0017",
+      "nilai": 343927242,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan WR. Supratman Kec. Juwana",
+      "agency_id": "ag-0017",
+      "nilai": 318208875,
+      "tahun": 2021
+    }
+  ]
+}

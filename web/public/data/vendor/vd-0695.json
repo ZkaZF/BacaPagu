@@ -1,0 +1,63 @@
+{
+  "id": "vd-0695",
+  "nama": "CV. BAGAMAYA CHAKTI",
+  "n_kontrak": 7,
+  "total_nilai": 14136353104,
+  "rasio_rata_rata": 0.9446,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 6,
+      "nilai": 13422360025
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 713993079
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Kalibeber - Depok",
+      "agency_id": "ag-0029",
+      "nilai": 5314966050,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan ruas jalan Depok - Mergolangu Ruas No. 225",
+      "agency_id": "ag-0029",
+      "nilai": 3354372200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Long Segment Ruas Ropoh - Banyumudal (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 2584507755,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan dari Pertigaan Tekek Paras - Pertigaan Cangkring Kel.Wadaslintang Wadaslintang",
+      "agency_id": "ag-0029",
+      "nilai": 1451493732,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Watujagir Kab. Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 713993079,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Balai Penyuluhan Pertanian dan Sarana Pendukungnya di BPP Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 370978646,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Tandu",
+      "agency_id": "ag-0029",
+      "nilai": 346041642,
+      "tahun": 2020
+    }
+  ]
+}

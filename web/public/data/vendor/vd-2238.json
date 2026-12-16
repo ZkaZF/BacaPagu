@@ -1,0 +1,76 @@
+{
+  "id": "vd-2238",
+  "nama": "CV Maheswara",
+  "n_kontrak": 10,
+  "total_nilai": 4911967787,
+  "rasio_rata_rata": 0.9579,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 10,
+      "nilai": 4911967787
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Purwokerto Selatan",
+      "agency_id": "ag-0002",
+      "nilai": 1298466000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Cindaga, Desa Tumiyang dan Desa Kaliwedi Kec. Kebasen",
+      "agency_id": "ag-0002",
+      "nilai": 628919080,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kajiluwing",
+      "agency_id": "ag-0002",
+      "nilai": 534070010,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan jalan Banyumas - Binangun",
+      "agency_id": "ag-0002",
+      "nilai": 497818187,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 1 Purwojati",
+      "agency_id": "ag-0002",
+      "nilai": 415250000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 1 Kranji, Purwokerto Timur",
+      "agency_id": "ag-0002",
+      "nilai": 396445575,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 3 Karangmangu",
+      "agency_id": "ag-0002",
+      "nilai": 310310528,
+      "tahun": 2021
+    },
+    {
+      "nama": "[#] Pembangunan Drainase Lingkungan Wilayah Kel. Purwokerto Wetan Kec. Purwokerto Timur",
+      "agency_id": "ag-0002",
+      "nilai": 297489878,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Individual Kec. Sumbang (HALS)",
+      "agency_id": "ag-0002",
+      "nilai": 289000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Kramat Kec. Kembaran",
+      "agency_id": "ag-0002",
+      "nilai": 244198529,
+      "tahun": 2023
+    }
+  ]
+}

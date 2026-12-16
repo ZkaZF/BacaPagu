@@ -1,0 +1,40 @@
+{
+  "id": "vd-0403",
+  "nama": "CV. ALMAS PUTRI RAHAYU",
+  "n_kontrak": 4,
+  "total_nilai": 2038328730,
+  "rasio_rata_rata": 0.8558,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2038328730
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Terpadu Sabilunnajah Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 614295853,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Usaha Tani Desa Patimuan Kecamatan Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 538899262,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Serang - Adimulya (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 513264000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Sampang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 371869615,
+      "tahun": 2021
+    }
+  ]
+}

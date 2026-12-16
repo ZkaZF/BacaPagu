@@ -1,0 +1,45 @@
+{
+  "id": "vd-2752",
+  "nama": "CV. PENJALIN INDAH",
+  "n_kontrak": 4,
+  "total_nilai": 9288957212,
+  "rasio_rata_rata": 0.9166,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 5312011999
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 3976945213
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Puskesmas Kambangan",
+      "agency_id": "ag-0026",
+      "nilai": 3976945213,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab/Renovasi Puskesmas Paguyangan",
+      "agency_id": "ag-0006",
+      "nilai": 3802870433,
+      "tahun": 2020
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI BUMIAYU 02  KECAMATAN BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 856625917,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 5 SATU ATAP BANTARKAWUNG",
+      "agency_id": "ag-0006",
+      "nilai": 652515649,
+      "tahun": 2021
+    }
+  ]
+}

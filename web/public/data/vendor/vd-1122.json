@@ -1,0 +1,39 @@
+{
+  "id": "vd-1122",
+  "nama": "CV CIPTA KARYA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 1314280896,
+  "rasio_rata_rata": 0.8805,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 814280898
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 499999998
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Perpustakaan, Toilet (Jamban) dan Ruang Guru SD Negeri 01 Kalijoyo",
+      "agency_id": "ag-0018",
+      "nilai": 534263000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Sidomulyo 01 Kec. Limpung",
+      "agency_id": "ag-0003",
+      "nilai": 499999998,
+      "tahun": 2021
+    },
+    {
+      "nama": "RKB SD Muhammadiyah Bligo (2 Unit)",
+      "agency_id": "ag-0018",
+      "nilai": 280017898,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "vd-5597",
+  "nama": "PT. Wastu Anopama",
+  "n_kontrak": 24,
+  "total_nilai": 8991949670,
+  "rasio_rata_rata": 0.9519,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 8,
+      "nilai": 4694517700
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 1064260120
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 870850500
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 783655250
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 646211500
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 472280600
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 241054000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 219120000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi DED Outer Ring Road Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 921211500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Penggantian Jembatan Ganepo",
+      "agency_id": "ag-0036",
+      "nilai": 776240300,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengawasan Pembangunan Jembatan Ganepo Sragen (Galeh - Ngrampal) dan Bangunan Pelengkap Lanjutan",
+      "agency_id": "ag-0036",
+      "nilai": 758014560,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Pati",
+      "agency_id": "ag-0036",
+      "nilai": 716155000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Penggantian Jembatan Progo Tempuran",
+      "agency_id": "ag-0036",
+      "nilai": 683694000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Penggantian Jembatan Progo Tempuran",
+      "agency_id": "ag-0036",
+      "nilai": 618307800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Cepiring",
+      "agency_id": "ag-0013",
+      "nilai": 598678500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengawasan Konstruksi Irigasi APBD Paket-2",
+      "agency_id": "ag-0036",
+      "nilai": 574673000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pelaksana Penyusunan Masterplan Ducting Utilitas",
+      "agency_id": "ag-0034",
+      "nilai": 472280600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perencanaan DED (10.02.1)",
+      "agency_id": "ag-0036",
+      "nilai": 449843040,
+      "tahun": 2023
+    }
+  ]
+}

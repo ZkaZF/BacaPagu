@@ -1,0 +1,52 @@
+{
+  "id": "vd-4077",
+  "nama": "ECO TERRA DINAMIKA",
+  "n_kontrak": 6,
+  "total_nilai": 5742455835,
+  "rasio_rata_rata": 0.8463,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 5742455835
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan PLTS Rooftop di Kabupaten Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 1831290230,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga Kurang Mampu di Kabupaten Kebumen, Kabupaten Purworejo, dan Kabupaten Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 1248354328,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan PLTS Rooftop di Kabupaten Sukoharjo",
+      "agency_id": "ag-0036",
+      "nilai": 820298547,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan PLTS Rooftop di Kabupaten Jepara",
+      "agency_id": "ag-0036",
+      "nilai": 690144796,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan PLTS Rooftop untuk Pondok Pesantren di Kabupaten Rembang (Al Anwar 4)",
+      "agency_id": "ag-0036",
+      "nilai": 638651200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemasangan Pompa Air Tenaga Surya di Desa Kaliwungu Lor Kec. Ngombol Kab. Purworejo",
+      "agency_id": "ag-0036",
+      "nilai": 513716734,
+      "tahun": 2020
+    }
+  ]
+}

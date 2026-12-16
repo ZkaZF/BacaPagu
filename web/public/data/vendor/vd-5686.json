@@ -1,0 +1,58 @@
+{
+  "id": "vd-5686",
+  "nama": "Rumah Sipil",
+  "n_kontrak": 7,
+  "total_nilai": 4438303825,
+  "rasio_rata_rata": 0.7949,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 4438303825
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Baku Bangunan Kawat Bronjong",
+      "agency_id": "ag-0036",
+      "nilai": 1553750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Cikeusal Kidul (Ljtn) Kab. Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 1443666762,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Panas ( Curah Pen 60/70 ) Kab. Batang dan Kab. Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 593406660,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Curah Lokasi Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 320036640,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi DPT Dan Saluran Ruas Randudongkal - Jatinegara / Bts. Kab.Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 243204621,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material Jembatan untuk Pekerjaan Bronjong dan Pasangan Batu Lokasi Kabupaten Batang dan Kabupaten Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 146837526,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material Jembatan untuk Pekerjaan Beton K 250 dan Baja Tulangan Lokasi Kabupaten Batang dan Kabupaten Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 137401616,
+      "tahun": 2019
+    }
+  ]
+}

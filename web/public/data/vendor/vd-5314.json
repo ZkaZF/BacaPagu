@@ -1,0 +1,46 @@
+{
+  "id": "vd-5314",
+  "nama": "PT. RAJENDRA KARYA MANDIRI",
+  "n_kontrak": 5,
+  "total_nilai": 22222248025,
+  "rasio_rata_rata": 0.9872,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 5,
+      "nilai": 22222248025
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Dali-Karanganyar",
+      "agency_id": "ag-0005",
+      "nilai": 7887000287,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan alun-alun kec Tamansari",
+      "agency_id": "ag-0005",
+      "nilai": 4349915115,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Akses Hindrokilo (Lanjutan)",
+      "agency_id": "ag-0005",
+      "nilai": 3979350397,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Fisik Tribun Stadion Disporapar",
+      "agency_id": "ag-0005",
+      "nilai": 3411473156,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Randu-Penggung (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 2594509070,
+      "tahun": 2021
+    }
+  ]
+}

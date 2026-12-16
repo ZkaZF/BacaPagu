@@ -1,0 +1,58 @@
+{
+  "id": "vd-2099",
+  "nama": "CV. KURNIA JAYA UTAMA",
+  "n_kontrak": 7,
+  "total_nilai": 2469826970,
+  "rasio_rata_rata": 0.9241,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 7,
+      "nilai": 2469826970
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bantuan Sosial Yang Direncanakan Kepada Keluarga - Bantuan Jambanisasi Desa Rantewringin Kec. Buluspesantren, Desa Brecong Kec. Buluspesantren, Desa Gebangsari Kec. Klirong, Desa Kebadongan Kec. Klirong, Desa Kaliwungu Kec.Klirong, Desa Ranterejo Kec. Klirong, Desa Soka Kec. Poncowarno, Desa Sembirkadipaten Kec. Prembun, Desa Babadsari Kec. Kutowinagun, Desa Pesalakan Kec. Kutowinagun, Desa Tanjungsari Kec. Kutowinagun, Desa Sendangdalem Kec. Padureso, Desa Bojongsari Kec. Alian",
+      "agency_id": "ag-0012",
+      "nilai": 743757632,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Pin Emas",
+      "agency_id": "ag-0012",
+      "nilai": 359716500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang tata usaha SMPN 1 Ambal 1 ruang (DAK), Rehabilitasi ruang kelas SMPN 1 Ambal 1 ruang (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 323296366,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang kelas SDN 1 Tambakmulyo Kecamatan Puring (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 302571821,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan SPAM Desa Wonotirto Kecamatan Karanggayam",
+      "agency_id": "ag-0012",
+      "nilai": 284085361,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Jembangan Kecamatan Poncowarno (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 257396375,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Tanjungsari  Kecamatan Kutowinangun (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 199002915,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-3060",
+  "nama": "CV.RAHMA JATI",
+  "n_kontrak": 4,
+  "total_nilai": 2687232420,
+  "rasio_rata_rata": 0.9969,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 2687232420
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Prampelan - Tambakroto",
+      "agency_id": "ag-0008",
+      "nilai": 1451026369,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan -  Pengadaan Bangunan Gedung Tempat Kerja Lainnya",
+      "agency_id": "ag-0008",
+      "nilai": 499651742,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan gedung serba guna Desa Kuwu Kecamatan Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 468643303,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan jembatan jalan protocol untuk gang 3 dan 4,desa mlaten kecamatan Mijen",
+      "agency_id": "ag-0008",
+      "nilai": 267911006,
+      "tahun": 2021
+    }
+  ]
+}

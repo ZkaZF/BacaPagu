@@ -1,0 +1,76 @@
+{
+  "id": "vd-0265",
+  "nama": "CV.ADIDAYA ZIDAN PUTRA",
+  "n_kontrak": 13,
+  "total_nilai": 10691817718,
+  "rasio_rata_rata": 0.9797,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 13,
+      "nilai": 10691817718
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Lingkungan Kantor Kecamatan Wonosamodro",
+      "agency_id": "ag-0005",
+      "nilai": 2396106323,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Terbuka Penataan Eks Terminal Sunggingan",
+      "agency_id": "ag-0005",
+      "nilai": 1315398467,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Demangan-Ngangkruk",
+      "agency_id": "ag-0005",
+      "nilai": 991807046,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sambi-Wonogiri",
+      "agency_id": "ag-0005",
+      "nilai": 976218873,
+      "tahun": 2021
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Cepogo - Gajihan",
+      "agency_id": "ag-0005",
+      "nilai": 972735742,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jrebeng-Repaking",
+      "agency_id": "ag-0005",
+      "nilai": 931448960,
+      "tahun": 2021
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Usaha Ekonomi Daerah agar Tetap  Berjalan Melalui Pekerjaan Pembangunan Gedung Fasilitas Simpang Pengging Dampak Covid-19",
+      "agency_id": "ag-0005",
+      "nilai": 584933166,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Ampera (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 552848870,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 1 Simo",
+      "agency_id": "ag-0005",
+      "nilai": 488280512,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Nglayut",
+      "agency_id": "ag-0005",
+      "nilai": 487632689,
+      "tahun": 2021
+    }
+  ]
+}

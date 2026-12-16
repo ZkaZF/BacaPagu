@@ -1,0 +1,39 @@
+{
+  "id": "vd-3839",
+  "nama": "CV. USAHA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 5463977403,
+  "rasio_rata_rata": 0.9662,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 4114303138
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1349674265
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pemasangan Pengaman Tebing / Talud Kali Banjaran ( DAS Kali Bedah ) Desa Wedelan Kecamatan Bangsri ( BANPROV )",
+      "agency_id": "ag-0010",
+      "nilai": 2327574019,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Fasilitas Docking",
+      "agency_id": "ag-0010",
+      "nilai": 1786729119,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pasar Sidoharjo Cepu/Pasar Beras Cepu (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 1349674265,
+      "tahun": 2019
+    }
+  ]
+}

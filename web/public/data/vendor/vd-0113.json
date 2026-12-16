@@ -1,0 +1,56 @@
+{
+  "id": "vd-0113",
+  "nama": "BANGKIT KARYA PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 5446033442,
+  "rasio_rata_rata": 0.8157,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2006285493
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1903258893
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 1536489056
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "KONSTRUKSI REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG PAKET 4 (SDN BUMI I, SDN PAJANG I, SDN KEMASAN I, SDN KRATONAN) - DAK",
+      "agency_id": "ag-0034",
+      "nilai": 1903258893,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 7 Kota Surakarta (SMAN 6 Surakarta Kota Surakarta dan SMAN 7 Surakarta Kota Surakarta) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1130905133,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang SMP (DAK) Locus SMP Al Irsyad Al Islamiyyah  REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG PERPUSTAKAAN DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG LABORATORIUM IPA DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG UKS DENGAN KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI TOILET [JAMBAN] DENGAN KERUSAKAN MINIMAL SEDANG BESERTA SANITASINYA  ",
+      "agency_id": "ag-0031",
+      "nilai": 1116172567,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 33 Di Kabupaten Batang (SMAN 2 Batang, SMAN 1 Gringsing dan SMAN 1 Batang) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 875380360,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Stasiun Pompa Jl. Patiunus",
+      "agency_id": "ag-0031",
+      "nilai": 420316489,
+      "tahun": 2021
+    }
+  ]
+}

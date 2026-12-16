@@ -1,39 +1,96 @@
 {
   "id": "vd-1257",
-  "nama": "CV WICAKSONO ABADI WULANTAMA",
-  "n_kontrak": 3,
-  "total_nilai": 5161443237,
-  "rasio_rata_rata": 0.9024,
+  "nama": "CV. Diantama Traffindo",
+  "n_kontrak": 11,
+  "total_nilai": 8681674364,
+  "rasio_rata_rata": 0.9374,
   "instansi": [
     {
-      "agency_id": "ag-0036",
+      "agency_id": "ag-0029",
       "n": 1,
-      "nilai": 2889527940
+      "nilai": 3050854840
     },
     {
-      "agency_id": "ag-0021",
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1938812128
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 1743646300
+    },
+    {
+      "agency_id": "ag-0020",
       "n": 2,
-      "nilai": 2271915297
+      "nilai": 1622521650
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 325839446
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Perkuatan Tebing Sungai Pemali/ Anak Sungai Pemali (Kab. Brebes)",
+      "nama": "Pengadaan Pemasangan Marka dan Perlengkapan Jalan Ruas Jalan Soepardjo Rustam (andongsili - madukoro) Ruas 39.",
+      "agency_id": "ag-0029",
+      "nilai": 3050854840,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Marka Thermoplast",
+      "agency_id": "ag-0002",
+      "nilai": 1388741200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Fasilitas Perlengkapan Jalan",
+      "agency_id": "ag-0020",
+      "nilai": 1076062000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket konsolidasi Belanja Material Marka Jalan Balai Pengelola Sarana Prasarana Wilayah I Kelas A, Belanja Material Marka Jalan Balai Pengelola Sarana Prasarana Wilayah II Kelas B, Pengadaan Material Marka Jalan Balai Pengelola Sarana Prasarana Wilayah III Kelas A, Pengadaan Bahan Material Marka Balai Pengelola Sarana Prasarana Wilayah IV Kelas A, Pengadaan Bahan Material Marka Jalan Balai Pengelola Sarana Prasarana Wilayah V Kelas B, Belanja Bahan Marka Balai Pengelola Sarana Prasarana Wilayah VI Kelas A",
       "agency_id": "ag-0036",
-      "nilai": 2889527940,
+      "nilai": 887510800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Marka Jalan",
+      "agency_id": "ag-0020",
+      "nilai": 546459650,
+      "tahun": 2019
+    },
+    {
+      "nama": "APILL 4 Simpang",
+      "agency_id": "ag-0018",
+      "nilai": 325839446,
       "tahun": 2023
     },
     {
-      "nama": "Revitalisasi SMP Negeri  42 Purworejo",
-      "agency_id": "ag-0021",
-      "nilai": 1673260019,
-      "tahun": 2023
+      "nama": "Pengadaan dan Pemasangan APILL",
+      "agency_id": "ag-0002",
+      "nilai": 304400250,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi sedang/berat gedung sekolah (APBD) SMP Negeri 18 Purworejo",
-      "agency_id": "ag-0021",
-      "nilai": 598655278,
-      "tahun": 2023
+      "nama": "Pengadaan Bahan Material Marka Jalan (Cat Thermoplastic dan Glass Bead)",
+      "agency_id": "ag-0036",
+      "nilai": 285378500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan Material Marka  Termoplastic dan Glass bead",
+      "agency_id": "ag-0036",
+      "nilai": 285378500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja bahan material marka cat marka termoplastic dan Glass Bead",
+      "agency_id": "ag-0036",
+      "nilai": 285378500,
+      "tahun": 2019
     }
   ]
 }

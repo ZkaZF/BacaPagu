@@ -1,0 +1,46 @@
+{
+  "id": "vd-0333",
+  "nama": "CV. AGUNG NUGROHO",
+  "n_kontrak": 5,
+  "total_nilai": 5292098258,
+  "rasio_rata_rata": 0.9584,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 5292098258
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngemplak - Tlogosono Kabupaten Purworejo (Bankeu)",
+      "agency_id": "ag-0021",
+      "nilai": 1978755583,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 13 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 1641042315,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kebo Kuning (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 645391439,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Bantuan Sosial Barang yang direncanakan kepada keluarga",
+      "agency_id": "ag-0021",
+      "nilai": 516309068,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Singojoyo",
+      "agency_id": "ag-0021",
+      "nilai": 510599853,
+      "tahun": 2022
+    }
+  ]
+}

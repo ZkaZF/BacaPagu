@@ -1,34 +1,39 @@
 {
   "id": "vd-1357",
-  "nama": "KARYA MANDIRI JAYA",
+  "nama": "CV. DWI MULIA MAS",
   "n_kontrak": 3,
-  "total_nilai": 2345479572,
-  "rasio_rata_rata": 0.9764,
+  "total_nilai": 2270121001,
+  "rasio_rata_rata": 0.9507,
   "instansi": [
     {
-      "agency_id": "ag-0030",
-      "n": 3,
-      "nilai": 2345479572
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 1989681763
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 280439238
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Tidar Selatan (6 Lokasi)",
-      "agency_id": "ag-0030",
-      "nilai": 1042322903,
-      "tahun": 2023
+      "nama": ",Pengembangan kapasitas pengolahan limbah / air kotor pasar kaliwungu",
+      "agency_id": "ag-0013",
+      "nilai": 1011681763,
+      "tahun": 2022
     },
     {
-      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya - Pengadaan/Pemeliharaan/Rehabilitasi Sarana dan Prasarana dalam Pengelolaan Kawasan Wisata Strategis Pariwisata Kabupaten/Kota",
-      "agency_id": "ag-0030",
-      "nilai": 818727035,
-      "tahun": 2023
+      "nama": "Pengadaan Alat IPAL Puskesmas Rawat Inap",
+      "agency_id": "ag-0013",
+      "nilai": 978000000,
+      "tahun": 2021
     },
     {
-      "nama": "Pengadaan Rehabilitasi Ruang Laboratorium-Sub Kegiatan Rehabilitasi Sedang/Berat Laboratorium SMP Negeri 13",
-      "agency_id": "ag-0030",
-      "nilai": 484429634,
-      "tahun": 2023
+      "nama": "Belanja Modal IPAL Labkesda",
+      "agency_id": "ag-0027",
+      "nilai": 280439238,
+      "tahun": 2021
     }
   ]
 }

@@ -1,21 +1,85 @@
 {
   "id": "vd-0837",
-  "nama": "CV. PAKU ALAM",
-  "n_kontrak": 1,
-  "total_nilai": 5927569282,
-  "rasio_rata_rata": 0.8468,
+  "nama": "CV. BERKAH JAYA ABADI",
+  "n_kontrak": 13,
+  "total_nilai": 6471891643,
+  "rasio_rata_rata": 0.8949,
   "instansi": [
     {
-      "agency_id": "ag-0036",
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 3162006809
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 7,
+      "nilai": 2265008000
+    },
+    {
+      "agency_id": "ag-0003",
       "n": 1,
-      "nilai": 5927569282
+      "nilai": 1044876834
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Renovasi Asrama Atlet",
-      "agency_id": "ag-0036",
-      "nilai": 5927569282,
+      "nama": "Peningkatan Jalan  Jl.  Lintas Cinyawang - Bulupayung (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 1366738890,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan perbaikan jalan rabat beton Gang Kakap Merah dan Gang Mawar Kelurahan Karangasem Utara Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 1044876834,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Tinggarjaya - Rejamulya (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 666887450,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Klapasawit(406)(Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 491719052,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Kelurahan Sidorejo Lor (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 470584000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tambaksari - Sidanegara (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 407000600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Kel. Dukuh",
+      "agency_id": "ag-0032",
+      "nilai": 381007000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Jl. Arjuna RT 02-03 RW 12 Karangalit Kelurahan Dukuh",
+      "agency_id": "ag-0032",
+      "nilai": 330658000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Sungai RT 01 RW 05 Jurang Gunting Kelurahan Ledok",
+      "agency_id": "ag-0032",
+      "nilai": 297581000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RT 04 RW 02 Kelurahan Sidorejo Kidul (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 274303000,
       "tahun": 2023
     }
   ]

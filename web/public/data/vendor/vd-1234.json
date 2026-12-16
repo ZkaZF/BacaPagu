@@ -1,0 +1,39 @@
+{
+  "id": "vd-1234",
+  "nama": "CV. DEWINTA CATUR PRATAMA",
+  "n_kontrak": 3,
+  "total_nilai": 1068565761,
+  "rasio_rata_rata": 0.8743,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 784576000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 283989761
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala DI. Sojomerto (Kab. Kendal)",
+      "agency_id": "ag-0036",
+      "nilai": 404346000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan berkala jaringan irigasi D.I Kedung Pengilon/Sal. Sek. Kuwangen",
+      "agency_id": "ag-0036",
+      "nilai": 380230000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SDN 1 Montongsari  Kecamatan Weleri",
+      "agency_id": "ag-0013",
+      "nilai": 283989761,
+      "tahun": 2021
+    }
+  ]
+}

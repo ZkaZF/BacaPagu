@@ -1,0 +1,46 @@
+{
+  "id": "vd-2554",
+  "nama": "CV.NADYA",
+  "n_kontrak": 5,
+  "total_nilai": 3222410732,
+  "rasio_rata_rata": 0.919,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 5,
+      "nilai": 3222410732
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Ruang Kelas, Pembangunan Ruang TIK, Pembangunan WC SKB Kota Pekalongan (DAK) dan Pembangunan Ruang Guru dan Kepsek SKB Kota Pekalongan (APBD)",
+      "agency_id": "ag-0031",
+      "nilai": 1372613167,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Cepagan untuk Kel. Sapuro Kebulen Kec. Pekalongan Barat Kota Pekalongan (Pendukung SPAM Regional Petanglong)",
+      "agency_id": "ag-0031",
+      "nilai": 718380941,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Rumah Dinas Kejaksaan Jl. Tentara Pelajar",
+      "agency_id": "ag-0031",
+      "nilai": 396679909,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Laboratorium SMPN 11 Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 375412125,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas dan Pembangunan Area Bermain beserta APE luar ruangnya TK Negeri Cempaka Jaya (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 359324590,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "vd-1895",
+  "nama": "CV. Kartika Jaya",
+  "n_kontrak": 5,
+  "total_nilai": 4072235919,
+  "rasio_rata_rata": 0.946,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 3,
+      "nilai": 2565128000
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 985237754
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 521870165
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan dan Pemasangan Rambu Lalu Lintas dan Marka Jalan",
+      "agency_id": "ag-0020",
+      "nilai": 1131480000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Rambu-Rambu bersuar dan tidak bersuar lalu lintas darat",
+      "agency_id": "ag-0020",
+      "nilai": 1002550000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja jasa Pihak Ketiga Pengadaan Zona selamat sekolah Ruas jalan Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 985237754,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Dermaga / Fender dan Plesengan",
+      "agency_id": "ag-0013",
+      "nilai": 521870165,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pemeliharaan-Pemeliharaan Fasilitas lalu lintas Marka Jalan",
+      "agency_id": "ag-0020",
+      "nilai": 431098000,
+      "tahun": 2020
+    }
+  ]
+}

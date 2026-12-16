@@ -1,0 +1,45 @@
+{
+  "id": "vd-5717",
+  "nama": "SATRIA AGUNG MULYA",
+  "n_kontrak": 4,
+  "total_nilai": 3672712000,
+  "rasio_rata_rata": 0.9438,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 2354389000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 1318323000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dusun Kaliputih Desa Polosiri - Dusun Tapen Desa Polosiri - Dusun Salakan Desa Ngajaran (BWN 001)",
+      "agency_id": "ag-0023",
+      "nilai": 2354389000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Pasangan Batu Tipe Tertutup ukuran 40x60",
+      "agency_id": "ag-0032",
+      "nilai": 537475000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Lingkungan RW.IV Kalitaman Lanjutan (Salatiga 1)",
+      "agency_id": "ag-0032",
+      "nilai": 453278000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Sungai Benoyo Ngentak Kutowinangun Lor (lanjutan) ( KUTOWINANGUN LOR 2)",
+      "agency_id": "ag-0032",
+      "nilai": 327570000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-5830",
+  "nama": "TRI JASA TEHNIK",
+  "n_kontrak": 6,
+  "total_nilai": 20037559404,
+  "rasio_rata_rata": 0.8858,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 6,
+      "nilai": 20037559404
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Mayong - Paren (DAK REGULER)",
+      "agency_id": "ag-0010",
+      "nilai": 9377432091,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Cobaan - Tengguli - Guyangan",
+      "agency_id": "ag-0010",
+      "nilai": 6419485153,
+      "tahun": 2022
+    },
+    {
+      "nama": "PELEBARAN JALAN RMP SOSROKARTONO KEC. TAHUNAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1952599000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PELEBARAN JALAN BLINGOH - TULAKAN (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 945400023,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Kedungcino - Bandengan",
+      "agency_id": "ag-0010",
+      "nilai": 872746000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab jembatan Sowan Kidul - Tedunan Kali Kenceng (Penggantian Bangunan Atas)",
+      "agency_id": "ag-0010",
+      "nilai": 469897137,
+      "tahun": 2020
+    }
+  ]
+}

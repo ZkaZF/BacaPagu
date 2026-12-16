@@ -1,0 +1,58 @@
+{
+  "id": "vd-0516",
+  "nama": "cv anugrah mekar jaya",
+  "n_kontrak": 7,
+  "total_nilai": 6294806727,
+  "rasio_rata_rata": 0.997,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 7,
+      "nilai": 6294806727
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Mangunrejo Kec. Kebonagung Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 2619611670,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan jalan Ruwit-Gojoyo (Ruas No.117) Kec. Wedung Kab. Demak, DESA RUWIT, KECAMATAN WEDUNG (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 996908130,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Jalan, Irigasi dan Jaringan -  Pengadaan Jembatan Penyeberangan",
+      "agency_id": "ag-0008",
+      "nilai": 835337801,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan dkh Ngariboyo Desa Werdoyo Ke Desa Mangunan Lor Kec. Kebonagung",
+      "agency_id": "ag-0008",
+      "nilai": 580911487,
+      "tahun": 2022
+    },
+    {
+      "nama": "Betonisasi jalan ruas Penceng - Gedung Pamer Mranggen Kec.Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 446208279,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 3 Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 419308234,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kaki Lima RT. 06/03 Ds. Karangsari Kec. Karangtengah ( Lanjutan )",
+      "agency_id": "ag-0008",
+      "nilai": 396521126,
+      "tahun": 2019
+    }
+  ]
+}

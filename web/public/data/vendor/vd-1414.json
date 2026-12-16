@@ -1,0 +1,75 @@
+{
+  "id": "vd-1414",
+  "nama": "CV. FAHD ARSIETA",
+  "n_kontrak": 9,
+  "total_nilai": 13714176289,
+  "rasio_rata_rata": 0.8891,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 8,
+      "nilai": 13558509789
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 155666500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Lokidang - Banjarnegara (Banprov)",
+      "agency_id": "ag-0012",
+      "nilai": 6845372151,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jembatan pada Ruas Jalan Kuwarasan-Puring (Jembatan Kali Grecek, Sidodadi, Densupar, Klepu Payung, Kalisalak, dan Kebaturan)",
+      "agency_id": "ag-0012",
+      "nilai": 1679365457,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Puring - Pantai (Sisa DAK 2016-2019)",
+      "agency_id": "ag-0012",
+      "nilai": 1563659143,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Kemujan - Karangsari",
+      "agency_id": "ag-0012",
+      "nilai": 1454243550,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jembatan Somagede pada Ruas Jalan Pagebangan-Somagede",
+      "agency_id": "ag-0012",
+      "nilai": 1054150619,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tanggulangin - Tegalretno",
+      "agency_id": "ag-0012",
+      "nilai": 507000767,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Wonokromo Kecamatan Alian (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 242108653,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SMPN 5 Kebumen 2 ruang (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 212609449,
+      "tahun": 2022
+    },
+    {
+      "nama": "Material Jembatan Kab. Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 155666500,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-0617",
+  "nama": "cv. arya perkasa",
+  "n_kontrak": 4,
+  "total_nilai": 1917302694,
+  "rasio_rata_rata": 0.9555,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1917302694
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Lab Komputer SMP Negeri 3 Bringin (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 521583036,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan Desa Pakis - Dusun Senggrong Desa Bringin (BRN 004)",
+      "agency_id": "ag-0023",
+      "nilai": 520621745,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN JELOK - POLOSIRI",
+      "agency_id": "ag-0023",
+      "nilai": 448409000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan TPS3R Desa Popongan Kecamatan Bringin Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 426688913,
+      "tahun": 2022
+    }
+  ]
+}

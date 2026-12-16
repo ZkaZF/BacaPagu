@@ -1,0 +1,44 @@
+{
+  "id": "vd-1727",
+  "nama": "CV. INDO WIJAYA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 852203000,
+  "rasio_rata_rata": 0.8806,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 399938000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 233200000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 219065000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan GENRE KIT (DAK FISIK)",
+      "agency_id": "ag-0008",
+      "nilai": 399938000,
+      "tahun": 2019
+    },
+    {
+      "nama": "5.2.02.16.01.0003\tBelanja Modal Alat Peraga Pelatihan dan Percontohan Lainnya Belanja pengadaan BKB Kit Stunting dan Kit Siap Nikah Anti Stunting",
+      "agency_id": "ag-0003",
+      "nilai": 233200000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela Bersifat Sosial Kemasyarakatan",
+      "agency_id": "ag-0002",
+      "nilai": 219065000,
+      "tahun": 2021
+    }
+  ]
+}

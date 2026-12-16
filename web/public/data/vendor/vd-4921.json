@@ -1,0 +1,96 @@
+{
+  "id": "vd-4921",
+  "nama": "PT.INDO SURYA CONST",
+  "n_kontrak": 14,
+  "total_nilai": 95960311596,
+  "rasio_rata_rata": 0.952,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 23172996691
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 21271300000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 4,
+      "nilai": 20140862045
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 16513322553
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 14861830307
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pembangunan Pasar Rejosari",
+      "agency_id": "ag-0032",
+      "nilai": 21271300000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaaaan Prasarana Fasilitas Layanan Kesehatan berupa Pembangunan Gedung Lima Lantai Tahap 4",
+      "agency_id": "ag-0036",
+      "nilai": 14861830307,
+      "tahun": 2022
+    },
+    {
+      "nama": "pengembangan ruang operasi bedah sentral",
+      "agency_id": "ag-0005",
+      "nilai": 8171106181,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalur Lambat dan Underground Cable Jalan Brigjend. Slamet Riyadi",
+      "agency_id": "ag-0034",
+      "nilai": 7634715832,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN SUMBERHARJO - BALEHARJO KECAMATAN EROMOKO",
+      "agency_id": "ag-0028",
+      "nilai": 6310562000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Selomarto - Tukulrejo - Giriwoyo Kecamatan Giriwoyo",
+      "agency_id": "ag-0028",
+      "nilai": 6200544902,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN GUNUNG SARI- GONDANG SARI KEC. JATISRONO",
+      "agency_id": "ag-0028",
+      "nilai": 5376240000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ngruwuh - Ngropoh, Punduhsari Kecamatan Manyaran",
+      "agency_id": "ag-0028",
+      "nilai": 5285649789,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Jrebeng-Repaking",
+      "agency_id": "ag-0005",
+      "nilai": 4875568417,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyempurnaan Ruang IBS",
+      "agency_id": "ag-0005",
+      "nilai": 4281723572,
+      "tahun": 2020
+    }
+  ]
+}

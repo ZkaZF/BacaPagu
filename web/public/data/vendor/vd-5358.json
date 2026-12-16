@@ -1,0 +1,44 @@
+{
+  "id": "vd-5358",
+  "nama": "PT. SAMODRA MEGA TEHNIKA",
+  "n_kontrak": 3,
+  "total_nilai": 24178590296,
+  "rasio_rata_rata": 0.8591,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 13875017000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 7843558296
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 2460015000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jaringan Distribusi Utama (JDU) dan Reservoir SPAM Regional Petanglong (Perbaikan dan Pembangunan Prasarana dan Sarana)",
+      "agency_id": "ag-0036",
+      "nilai": 13875017000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN SARANA DAN PRASARANA  AIR BERSIH SUMBER BANYU TOWO KEC. PARANGGUPITO KAB WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 7843558296,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarpras Air Bersih Curugkarang",
+      "agency_id": "ag-0020",
+      "nilai": 2460015000,
+      "tahun": 2020
+    }
+  ]
+}

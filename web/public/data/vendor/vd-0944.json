@@ -1,22 +1,40 @@
 {
   "id": "vd-0944",
-  "nama": "CV Putra Kalingga Contractor",
-  "n_kontrak": 1,
-  "total_nilai": 335326852,
-  "rasio_rata_rata": 0.9842,
+  "nama": "CV BINTAN KONSTRUKSI",
+  "n_kontrak": 4,
+  "total_nilai": 6151410583,
+  "rasio_rata_rata": 0.9537,
   "instansi": [
     {
-      "agency_id": "ag-0010",
-      "n": 1,
-      "nilai": 335326852
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 6151410583
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "REHABILITASI RUANG KELAS SMP ISLAM MAFATIHUL HUDA PECANGAAN (DAK 2023)",
-      "agency_id": "ag-0010",
-      "nilai": 335326852,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Limbangan - Randusanga Kulon (No. Ruas 059)",
+      "agency_id": "ag-0006",
+      "nilai": 3788000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Gedung Instalasi Farmasi Kabupaten Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1049020583,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Desa Kluwut Kec. Bulakamba",
+      "agency_id": "ag-0006",
+      "nilai": 844400000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Purwodadi Kec. Tonjong Kab. Breb",
+      "agency_id": "ag-0006",
+      "nilai": 469990000,
+      "tahun": 2021
     }
   ]
 }

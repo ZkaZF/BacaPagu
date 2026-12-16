@@ -1,0 +1,45 @@
+{
+  "id": "vd-3204",
+  "nama": "CV. SABAR SUBUR",
+  "n_kontrak": 4,
+  "total_nilai": 1013747338,
+  "rasio_rata_rata": 0.8368,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 555073376
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 458673962
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "-     Rekonsiliasi/Integrasi Pegaraman Desa Raci",
+      "agency_id": "ag-0017",
+      "nilai": 293181291,
+      "tahun": 2019
+    },
+    {
+      "nama": "-     Rekonsiliasi/Integrasi Pegaraman Desa Guyangan",
+      "agency_id": "ag-0017",
+      "nilai": 261892085,
+      "tahun": 2019
+    },
+    {
+      "nama": "Hadiah Barang bagi pemenang lomba hari habitat (Hadiah lomba peringatan hari habitat juara harapan 3)",
+      "agency_id": "ag-0036",
+      "nilai": 235188053,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN DAM PENAHAN DI KECAMATAN GEMBONG",
+      "agency_id": "ag-0036",
+      "nilai": 223485909,
+      "tahun": 2019
+    }
+  ]
+}

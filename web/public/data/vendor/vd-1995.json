@@ -1,0 +1,39 @@
+{
+  "id": "vd-1995",
+  "nama": "CV. KARYA TIGA PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 2100841973,
+  "rasio_rata_rata": 0.9232,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1169244813
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 931597160
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bangunan Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 1169244813,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI SDN 2 GROBOGAN KEC. GROBOGAN (DAK FISIK TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 562831235,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 4 NAMBUHAN KEC. PURWODADI (DAK FISIK TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 368765925,
+      "tahun": 2023
+    }
+  ]
+}

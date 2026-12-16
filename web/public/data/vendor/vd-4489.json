@@ -1,0 +1,44 @@
+{
+  "id": "vd-4489",
+  "nama": "PT. ALFARINDO GEMILANG JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 6500644000,
+  "rasio_rata_rata": 0.8309,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 3528574000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 2099000000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 873070000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Alat/Bahan untuk Kegiatan Kantor-Perlengkapan Dinas",
+      "agency_id": "ag-0014",
+      "nilai": 3528574000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Jalan, Irigasi dan Jaringan - Pengadaan Instalasi Air Kotor",
+      "agency_id": "ag-0024",
+      "nilai": 2099000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat Laboratorium Paket 1 Labkes",
+      "agency_id": "ag-0001",
+      "nilai": 873070000,
+      "tahun": 2020
+    }
+  ]
+}

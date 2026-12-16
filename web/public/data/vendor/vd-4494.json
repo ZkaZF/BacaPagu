@@ -1,0 +1,51 @@
+{
+  "id": "vd-4494",
+  "nama": "PT. Altama Inti Sukses",
+  "n_kontrak": 5,
+  "total_nilai": 12325106279,
+  "rasio_rata_rata": 0.9421,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 6309050673
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 6016055606
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Unit Sekolah Baru (USB) SDN Jabungan",
+      "agency_id": "ag-0033",
+      "nilai": 3998695634,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan brak Relokasi Pasar Weleri I",
+      "agency_id": "ag-0013",
+      "nilai": 3714225790,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kantor Sekretariat Dewan (DAU)",
+      "agency_id": "ag-0033",
+      "nilai": 2310355039,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Singorojo Kecamatan Singorojo",
+      "agency_id": "ag-0013",
+      "nilai": 1311970888,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Kutoharjo - Sarirejo",
+      "agency_id": "ag-0013",
+      "nilai": 989858928,
+      "tahun": 2022
+    }
+  ]
+}

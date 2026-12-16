@@ -1,34 +1,101 @@
 {
   "id": "vd-0241",
-  "nama": "CV.BATU INTAN",
-  "n_kontrak": 3,
-  "total_nilai": 7361446000,
-  "rasio_rata_rata": 0.6852,
+  "nama": "CV ADHI BAYU MUSTIKA",
+  "n_kontrak": 12,
+  "total_nilai": 4394798442,
+  "rasio_rata_rata": 0.851,
   "instansi": [
     {
-      "agency_id": "ag-0025",
+      "agency_id": "ag-0011",
       "n": 3,
-      "nilai": 7361446000
+      "nilai": 985186145
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 907332329
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 848912425
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 616615461
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 579222082
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 457530000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pemeliharaan Berkala Jalan Gentan - Bekonang",
-      "agency_id": "ag-0025",
-      "nilai": 3508619000,
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Punduhsari Kecamatan Manyaran (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 457530000,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jalan Pondok - Parangjoro",
-      "agency_id": "ag-0025",
-      "nilai": 2348796000,
+      "nama": "Perluasan Jaringan Perpipaan Desa Gersi Kecamatan Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 456212056,
+      "tahun": 2022
+    },
+    {
+      "nama": "PERLUASAN SPAM JARINGAN PERPIPAAN DESA SITIREJO KEC.TUNJUNGAN",
+      "agency_id": "ag-0004",
+      "nilai": 451120273,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Weru - Tegalsari",
-      "agency_id": "ag-0025",
-      "nilai": 1504031000,
+      "nama": "Uprating Instalasi Pengolahan Air Desa Mayahan Kecamatan Tawangharjo (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 434760659,
       "tahun": 2023
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Dimoro Kecamatan Toroh (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 414151766,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam I",
+      "agency_id": "ag-0034",
+      "nilai": 392615461,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Desa Tawangsari  Kecamatan Kerjo.",
+      "agency_id": "ag-0011",
+      "nilai": 357446149,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK ) Desa Kaliboto Kec Mojogedang",
+      "agency_id": "ag-0011",
+      "nilai": 338739193,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Jaringan Air Minum Lainnya (Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Sumberjo, Kecamatan Mondokan)",
+      "agency_id": "ag-0024",
+      "nilai": 289965000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jaringan Air Minum Lainnya (Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Gedongan, Kecamatan Plupuh)",
+      "agency_id": "ag-0024",
+      "nilai": 289257082,
+      "tahun": 2022
     }
   ]
 }

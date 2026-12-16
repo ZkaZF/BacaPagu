@@ -1,28 +1,40 @@
 {
   "id": "vd-1306",
-  "nama": "GADA PERKASA",
-  "n_kontrak": 2,
-  "total_nilai": 3906985035,
-  "rasio_rata_rata": 0.9918,
+  "nama": "cv. dua pusaka",
+  "n_kontrak": 4,
+  "total_nilai": 1878832331,
+  "rasio_rata_rata": 0.9478,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 2,
-      "nilai": 3906985035
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 1878832331
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Dologan - Banat - Bedingin",
-      "agency_id": "ag-0004",
-      "nilai": 2625589100,
+      "nama": "Peningkatan SPAM Jaringan Perpipaan  Desa Wiradesa Kec .Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 900900900,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kantor Kejaksaan Negeri Pekalongan",
+      "agency_id": "ag-0018",
+      "nilai": 538539175,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Bangkleyan - Bendosengon",
-      "agency_id": "ag-0004",
-      "nilai": 1281395935,
-      "tahun": 2023
+      "nama": "Perluasan SPAM Perpipaan melalui Pemanfaatan idle Capacity SPAM Terbangun (Petanglong)-Pengembangan Jaringan Perpipaan Kel.Kepatihan",
+      "agency_id": "ag-0018",
+      "nilai": 226755469,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perluasan SPAM Perpipaan melalui Pemanfaatan idle Capacity SPAM Terbangun (Petanglong)-Pengembangan Jaringan Perpipaan Desa Kel.Gumawang",
+      "agency_id": "ag-0018",
+      "nilai": 212636787,
+      "tahun": 2020
     }
   ]
 }

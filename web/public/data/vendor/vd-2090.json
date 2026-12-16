@@ -1,0 +1,76 @@
+{
+  "id": "vd-2090",
+  "nama": "CV. KUKUH PERKASA",
+  "n_kontrak": 13,
+  "total_nilai": 10350549575,
+  "rasio_rata_rata": 0.9837,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 13,
+      "nilai": 10350549575
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Prigi - Pelemsengir Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 2916312799,
+      "tahun": 2023
+    },
+    {
+      "nama": "rehabilitasi jalan sambeng - prigi kecamatan todanan kab.blora",
+      "agency_id": "ag-0004",
+      "nilai": 1946973890,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Kelurahan Wulung Kec Randublatung Kab Blora",
+      "agency_id": "ag-0004",
+      "nilai": 971876059,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Muraharjo - Jetak",
+      "agency_id": "ag-0004",
+      "nilai": 867497128,
+      "tahun": 2021
+    },
+    {
+      "nama": "peningkatan jalan prigi - pelemsengir kecamatan todanan",
+      "agency_id": "ag-0004",
+      "nilai": 469334381,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Gembleb Kecamatan Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 466343328,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Lawungan Kecamatan Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 462322410,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Padaan - Ngiyono Kec. Japah",
+      "agency_id": "ag-0004",
+      "nilai": 450700584,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan doglik - goaterawang",
+      "agency_id": "ag-0004",
+      "nilai": 428715596,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sendangwungu - Balongrejo",
+      "agency_id": "ag-0004",
+      "nilai": 392155029,
+      "tahun": 2023
+    }
+  ]
+}

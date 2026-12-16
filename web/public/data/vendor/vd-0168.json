@@ -1,22 +1,39 @@
 {
   "id": "vd-0168",
-  "nama": "CV. ARSA MULIA",
-  "n_kontrak": 1,
-  "total_nilai": 1438614136,
-  "rasio_rata_rata": 0.9591,
+  "nama": "Bumi Banjaran Berdikari",
+  "n_kontrak": 3,
+  "total_nilai": 2526149055,
+  "rasio_rata_rata": 0.9386,
   "instansi": [
     {
-      "agency_id": "ag-0023",
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 2193614055
+    },
+    {
+      "agency_id": "ag-0020",
       "n": 1,
-      "nilai": 1438614136
+      "nilai": 332535000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penambahan Ruang Kelas Baru SMP N 3 Bringin (APBD)",
-      "agency_id": "ag-0023",
-      "nilai": 1438614136,
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N Pasiraman Kidul, Kec. Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 1193699803,
       "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 1 Rancamaya, Kec. Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 999914252,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Negeri 1 Mrebet",
+      "agency_id": "ag-0020",
+      "nilai": 332535000,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "id": "vd-0013",
+  "nama": "ADHIKA JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 2788553919,
+  "rasio_rata_rata": 0.9412,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 8,
+      "nilai": 2788553919
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dalangan - Gemawang",
+      "agency_id": "ag-0027",
+      "nilai": 531930634,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ngadisepi - Wonotopo",
+      "agency_id": "ag-0027",
+      "nilai": 505099303,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Lempuyang-Tretep (Talud dan Gorong-Gorong) (M)",
+      "agency_id": "ag-0027",
+      "nilai": 394694062,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Lokal Kelurahan",
+      "agency_id": "ag-0027",
+      "nilai": 364237775,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Banjaran Banjarsari",
+      "agency_id": "ag-0027",
+      "nilai": 285006898,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Groundsill Jembatan Kali Progo Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 260701998,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SDN 1 Tleter",
+      "agency_id": "ag-0027",
+      "nilai": 248246833,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sikuwok",
+      "agency_id": "ag-0027",
+      "nilai": 198636416,
+      "tahun": 2020
+    }
+  ]
+}

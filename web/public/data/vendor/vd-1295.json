@@ -1,0 +1,76 @@
+{
+  "id": "vd-1295",
+  "nama": "cv.d'jaya setiawan",
+  "n_kontrak": 10,
+  "total_nilai": 7984583700,
+  "rasio_rata_rata": 0.9294,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 10,
+      "nilai": 7984583700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Usman dan Jalan Kosasih",
+      "agency_id": "ag-0027",
+      "nilai": 1581002580,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Margoyoso - Krawitan (M)",
+      "agency_id": "ag-0027",
+      "nilai": 1207081021,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Tlogomulyo",
+      "agency_id": "ag-0027",
+      "nilai": 992283748,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Instalasi Air kotor",
+      "agency_id": "ag-0027",
+      "nilai": 726716569,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 1 SANGGRAHAN",
+      "agency_id": "ag-0027",
+      "nilai": 707265891,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jamusan - Kertosari (M)",
+      "agency_id": "ag-0027",
+      "nilai": 703287837,
+      "tahun": 2022
+    },
+    {
+      "nama": "Cor Beton Ruas Jalan Jumo-Ketitang (M)",
+      "agency_id": "ag-0027",
+      "nilai": 698531068,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Pringsurat (Ulang)",
+      "agency_id": "ag-0027",
+      "nilai": 580786037,
+      "tahun": 2021
+    },
+    {
+      "nama": "Trotoar Kledung",
+      "agency_id": "ag-0027",
+      "nilai": 406928966,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konstruksi Jembatan Penyebrangan Diatas Air - Rehabilitasi Jembatan Sungai Bengkat",
+      "agency_id": "ag-0027",
+      "nilai": 380699983,
+      "tahun": 2019
+    }
+  ]
+}

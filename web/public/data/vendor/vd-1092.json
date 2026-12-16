@@ -1,51 +1,64 @@
 {
   "id": "vd-1092",
-  "nama": "CV. SHINTA",
-  "n_kontrak": 5,
-  "total_nilai": 2669083103,
-  "rasio_rata_rata": 0.8474,
+  "nama": "CV. CENDANA",
+  "n_kontrak": 8,
+  "total_nilai": 12457919966,
+  "rasio_rata_rata": 0.8942,
   "instansi": [
     {
-      "agency_id": "ag-0008",
-      "n": 2,
-      "nilai": 1463651103
-    },
-    {
-      "agency_id": "ag-0025",
-      "n": 3,
-      "nilai": 1205432000
+      "agency_id": "ag-0021",
+      "n": 8,
+      "nilai": 12457919966
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Onggorawe - Mranggen",
-      "agency_id": "ag-0008",
-      "nilai": 970000663,
+      "nama": "Pembangunan/Revitalisasi Pasar Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 9685779642,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Malangan",
-      "agency_id": "ag-0025",
-      "nilai": 657260000,
+      "nama": "Revitalisasi SMP Negeri 16 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 945371818,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirto Mulyo)",
+      "agency_id": "ag-0021",
+      "nilai": 565614106,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Talud Jalan Desa Margohayu - Desa Teluk",
-      "agency_id": "ag-0008",
-      "nilai": 493650440,
-      "tahun": 2023
+      "nama": "Pengadaan Material Pengadaan Sarana dan Prasarana Kelurahan Cangkreplor",
+      "agency_id": "ag-0021",
+      "nilai": 369549400,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas Rusak Sedang Beserta Perabotnya SMP Negeri 1 Baki (DAK)",
-      "agency_id": "ag-0025",
-      "nilai": 282220000,
-      "tahun": 2023
+      "nama": "Pengadaan Material Pembangunan Saluran Irigasi Kegiatan Pengadaan Sarana dan Prasarana Kelurahan Boro Kulon",
+      "agency_id": "ag-0021",
+      "nilai": 252311400,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Ruang Laboratorium IPA Rusak Sedang Beserta Perabotnya SMP Negeri 1 Baki (DAK)",
-      "agency_id": "ag-0025",
-      "nilai": 265952000,
-      "tahun": 2023
+      "nama": "Pengadaan Material Bahan bangunan Pembangunan Sender dan Rabat Beton Kel. Katerban 2019",
+      "agency_id": "ag-0021",
+      "nilai": 217107000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material Pembangunan Jalan Kelurahan Borokulon",
+      "agency_id": "ag-0021",
+      "nilai": 211212100,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Material Pembangunan Rabat Beton Kel. Kledungkradenan (DAU Tambahan)",
+      "agency_id": "ag-0021",
+      "nilai": 210974500,
+      "tahun": 2019
     }
   ]
 }

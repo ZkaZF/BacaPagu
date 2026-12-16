@@ -1,0 +1,73 @@
+{
+  "id": "vd-5157",
+  "nama": "PT. MUTIARA ELWAN PERKASA",
+  "n_kontrak": 7,
+  "total_nilai": 35290297080,
+  "rasio_rata_rata": 0.9138,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 24636851270
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 5654613213
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 3113000764
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1885831833
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Mall Pelayanan Publik",
+      "agency_id": "ag-0024",
+      "nilai": 9250422683,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Mall Pelayanan Publik",
+      "agency_id": "ag-0024",
+      "nilai": 8848274920,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Bulusari - Malangsari - Pagersari Kecamatan Wonogiri /Ngadirojo",
+      "agency_id": "ag-0028",
+      "nilai": 5654613213,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 3618153155,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Nglasep Cs. (Embung Nglasep, Embung Doya (Ljtn)) Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 3113000764,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Embung Guworejo, Kec. Karangmalang",
+      "agency_id": "ag-0024",
+      "nilai": 2920000512,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi jaringan Irigasi D.I KALONGAN",
+      "agency_id": "ag-0011",
+      "nilai": 1885831833,
+      "tahun": 2021
+    }
+  ]
+}

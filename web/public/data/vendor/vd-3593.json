@@ -1,0 +1,46 @@
+{
+  "id": "vd-3593",
+  "nama": "CV. SURYA DUTA PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 3405488344,
+  "rasio_rata_rata": 0.7805,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 5,
+      "nilai": 3405488344
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Lahar - Pasucen Kec. Tlogowungu/Trangkil",
+      "agency_id": "ag-0017",
+      "nilai": 970892505,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Karangrejo - Bumirejo Kec. Juwana",
+      "agency_id": "ag-0017",
+      "nilai": 706071000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Beketel - Kayen Kec. Kayen",
+      "agency_id": "ag-0017",
+      "nilai": 656583952,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Silugonggo Kec. Juwana",
+      "agency_id": "ag-0017",
+      "nilai": 593894887,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Beketel - Kayen Kec. Kayen",
+      "agency_id": "ag-0017",
+      "nilai": 478046000,
+      "tahun": 2022
+    }
+  ]
+}

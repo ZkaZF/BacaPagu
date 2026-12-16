@@ -1,22 +1,80 @@
 {
   "id": "vd-0093",
-  "nama": "CV. AGA KONSTRUKSI",
-  "n_kontrak": 1,
-  "total_nilai": 467770753,
-  "rasio_rata_rata": 0.9971,
+  "nama": "ARYA GUNA WIJAYA",
+  "n_kontrak": 9,
+  "total_nilai": 12335504213,
+  "rasio_rata_rata": 0.8728,
   "instansi": [
     {
-      "agency_id": "ag-0008",
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 6816637930
+    },
+    {
+      "agency_id": "ag-0022",
       "n": 1,
-      "nilai": 467770753
+      "nilai": 3674947570
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1843918713
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Fasilitas Umum - Penataan Lingkungan Kawasan WisataTembiring",
-      "agency_id": "ag-0008",
-      "nilai": 467770753,
-      "tahun": 2023
+      "nama": "Penataan Gedung Mall Pelayanan Publik Kabupaten Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 3674947570,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Command Room Tahap I",
+      "agency_id": "ag-0033",
+      "nilai": 2151004833,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Command Room dan Rg. Serba Guna Distaru",
+      "agency_id": "ag-0033",
+      "nilai": 1966769243,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Lanjutan Peningkatan Terminal Tipe B Tanjung",
+      "agency_id": "ag-0036",
+      "nilai": 1195553390,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gudang Alat Berat di Tlogomulyo",
+      "agency_id": "ag-0033",
+      "nilai": 842154012,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lapangan Bola Tangan",
+      "agency_id": "ag-0033",
+      "nilai": 723902529,
+      "tahun": 2019
+    },
+    {
+      "nama": "Hadiah Barang Bagi Pemenang Lomba Hari Habitat (Hadiah lomba peringatan hari habitat Juara 2)",
+      "agency_id": "ag-0036",
+      "nilai": 648365323,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Perekaman Data Kependudukan Lokasi 1 (Kec. Candisari)",
+      "agency_id": "ag-0033",
+      "nilai": 613134710,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Kantor Kel. Pandansari",
+      "agency_id": "ag-0033",
+      "nilai": 519672603,
+      "tahun": 2019
     }
   ]
 }

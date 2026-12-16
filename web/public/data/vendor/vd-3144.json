@@ -1,0 +1,45 @@
+{
+  "id": "vd-3144",
+  "nama": "CV.RIDHO MULIYA",
+  "n_kontrak": 4,
+  "total_nilai": 2898452317,
+  "rasio_rata_rata": 0.9285,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 2659223917
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 239228400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Sarana Air Bersih Kel. Giritontro, Ds. Pucanganom, Ds. Tlogoharjo Kecamatan Giritontro dan Sumur Uji",
+      "agency_id": "ag-0028",
+      "nilai": 1864592956,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Karang Kecamatan Slogohimo (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 462696761,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Ngandong Eromoko",
+      "agency_id": "ag-0028",
+      "nilai": 331934200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fasilitasi bantuan sarana produksi cabai besar",
+      "agency_id": "ag-0036",
+      "nilai": 239228400,
+      "tahun": 2019
+    }
+  ]
+}

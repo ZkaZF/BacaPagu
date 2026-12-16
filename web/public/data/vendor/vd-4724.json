@@ -1,0 +1,39 @@
+{
+  "id": "vd-4724",
+  "nama": "PT. CITRA REKA GRAHA",
+  "n_kontrak": 3,
+  "total_nilai": 861138040,
+  "rasio_rata_rata": 0.9844,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 668615200
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 192522840
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsultansi Pengawas - Konsultan Pengawas Pembangunan Gedung Kantor DP4KB Kota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 345043600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konsultasi Pengawasan - Jasa Konsultan Pengawasan Teknis",
+      "agency_id": "ag-0030",
+      "nilai": 323571600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Pembangunan/Revitalisasi Pasar Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 192522840,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "vd-2209",
+  "nama": "CV. MADINA",
+  "n_kontrak": 6,
+  "total_nilai": 4244003487,
+  "rasio_rata_rata": 0.9055,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 3371327337
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 3,
+      "nilai": 872676150
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Bangunan Gedung Negara (Gedung Tidak Sederhana)",
+      "agency_id": "ag-0006",
+      "nilai": 1690031772,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Cibentang Kec. Bantarkawung Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 905185962,
+      "tahun": 2023
+    },
+    {
+      "nama": "embangunan Tambahan Sumur Dalam Kapasitas 1,0 liter/detik di Desa Kalilangkap Kec. Bumiayu Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 776109603,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pembangunan Pagar BPP Jakenan dan Pembangunan Penampungan Air BPP Jakenan",
+      "agency_id": "ag-0017",
+      "nilai": 314495705,
+      "tahun": 2019
+    },
+    {
+      "nama": "-     Rekonsiliasi/Integrasi Pegaraman Desa Tlutup",
+      "agency_id": "ag-0017",
+      "nilai": 285070777,
+      "tahun": 2019
+    },
+    {
+      "nama": "-     Rekonsiliasi/Integrasi Pegaraman Desa Genengmulyo",
+      "agency_id": "ag-0017",
+      "nilai": 273109668,
+      "tahun": 2019
+    }
+  ]
+}

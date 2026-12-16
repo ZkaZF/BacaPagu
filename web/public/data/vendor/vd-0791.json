@@ -1,0 +1,101 @@
+{
+  "id": "vd-0791",
+  "nama": "CV. BATAS (BANGUN TATA SARANA)",
+  "n_kontrak": 17,
+  "total_nilai": 18739561467,
+  "rasio_rata_rata": 0.7724,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 8,
+      "nilai": 6689993688
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 5229777183
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 2510971899
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 2071392847
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 1708449600
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 528976250
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sedayu-Ketitang",
+      "agency_id": "ag-0018",
+      "nilai": 5229777183,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Mindahan - Damaran",
+      "agency_id": "ag-0010",
+      "nilai": 2510971899,
+      "tahun": 2022
+    },
+    {
+      "nama": "peningkatan jalan gambiran - rendeng kec. pamotan kec. sale",
+      "agency_id": "ag-0022",
+      "nilai": 2071392847,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sukolilo - Wotan Kec. Sukolilo (DID)",
+      "agency_id": "ag-0017",
+      "nilai": 1708479406,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Beketel - Maitan Kec. Kayen/Tambakromo (DID)",
+      "agency_id": "ag-0017",
+      "nilai": 1508921070,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jaken - Jakenan Kec. Jaken/Jakenan",
+      "agency_id": "ag-0017",
+      "nilai": 1009800115,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tambakromo - Kayen, Kec. Tambakromo/Kayen",
+      "agency_id": "ag-0017",
+      "nilai": 699050966,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Tayu - Dukuhseti Kec. Tayu/Dukuhseti",
+      "agency_id": "ag-0017",
+      "nilai": 688785805,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Winong - Pucakwangi, Kec. Winong / Pucakwangi",
+      "agency_id": "ag-0017",
+      "nilai": 628812826,
+      "tahun": 2019
+    },
+    {
+      "nama": "Aspal",
+      "agency_id": "ag-0015",
+      "nilai": 528976250,
+      "tahun": 2020
+    }
+  ]
+}

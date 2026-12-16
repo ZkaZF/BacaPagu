@@ -1,0 +1,34 @@
+{
+  "id": "vd-0037",
+  "nama": "AKATARA AJI",
+  "n_kontrak": 3,
+  "total_nilai": 1329310877,
+  "rasio_rata_rata": 0.9099,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 1329310877
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SD NEGERI MOROBONGO",
+      "agency_id": "ag-0027",
+      "nilai": 824495258,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan Bangunan",
+      "agency_id": "ag-0027",
+      "nilai": 298976280,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN RUANG LABORATORIUM KOMPUTER SD NEGERI 01 BANYUURIP",
+      "agency_id": "ag-0027",
+      "nilai": 205839339,
+      "tahun": 2023
+    }
+  ]
+}

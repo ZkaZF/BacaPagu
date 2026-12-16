@@ -1,0 +1,56 @@
+{
+  "id": "vd-4059",
+  "nama": "DUA PUTRA PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 13759943138,
+  "rasio_rata_rata": 0.8358,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 9730107200
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 2302835937
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1727000001
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Jalan A. Yani",
+      "agency_id": "ag-0035",
+      "nilai": 9730107200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dharma Bhakti (Bankeu)",
+      "agency_id": "ag-0031",
+      "nilai": 1727000001,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket II",
+      "agency_id": "ag-0034",
+      "nilai": 1471460145,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Kontruksi Penataan Koridor Konstruksi Penataan Koridor Jl. Dr. Radjiman",
+      "agency_id": "ag-0034",
+      "nilai": 559120509,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengecoran jalan/rabat beton dan pavingisasi",
+      "agency_id": "ag-0034",
+      "nilai": 272255283,
+      "tahun": 2020
+    }
+  ]
+}

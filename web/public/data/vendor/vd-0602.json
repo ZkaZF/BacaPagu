@@ -1,0 +1,51 @@
+{
+  "id": "vd-0602",
+  "nama": "CV. ARTHA NIAGA ORISINDO",
+  "n_kontrak": 5,
+  "total_nilai": 6061938285,
+  "rasio_rata_rata": 0.9164,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 5600009818
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 461928467
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan UPT PKM Cilacap Utara II",
+      "agency_id": "ag-0007",
+      "nilai": 2231278604,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Terminal Karangpucung (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 1902912265,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Gunungtelu - Cidadap (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 948141341,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi DI Dangdeur 52 Ha (403) Desa Sadabumi kec Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 517677608,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan rawaheng - Randegan",
+      "agency_id": "ag-0002",
+      "nilai": 461928467,
+      "tahun": 2020
+    }
+  ]
+}

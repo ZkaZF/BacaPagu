@@ -1,0 +1,52 @@
+{
+  "id": "vd-4879",
+  "nama": "PT. HARASTRA",
+  "n_kontrak": 6,
+  "total_nilai": 30051923446,
+  "rasio_rata_rata": 0.924,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 30051923446
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Ciputri",
+      "agency_id": "ag-0007",
+      "nilai": 7399788903,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Gatel Kec. Nusawungu",
+      "agency_id": "ag-0007",
+      "nilai": 6190701520,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Cilopadang (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 5430931037,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Ciputri (lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 4508801155,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Ciputri ( Cimrutu - Bulupayung ) ( lanjutan) Kec. Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 3860900830,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Cibeureum II Desa Panikel Kec. Kampunglaut (lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 2660800001,
+      "tahun": 2021
+    }
+  ]
+}

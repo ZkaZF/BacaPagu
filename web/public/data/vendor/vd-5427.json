@@ -1,0 +1,91 @@
+{
+  "id": "vd-5427",
+  "nama": "PT. SINAR UTAMA KARYA",
+  "n_kontrak": 11,
+  "total_nilai": 80774831872,
+  "rasio_rata_rata": 0.9166,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 67301541230
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 5723150036
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 4212246713
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 3537893893
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kalisari - Wulung Kecamatan Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 15766651642,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pakis - Pelem - Kamolan Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 14742118380,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngawen - Karangtalun - Banjarejo Kec. Ngawen/Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 14511907340,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Mulyorejo - Ngloram",
+      "agency_id": "ag-0004",
+      "nilai": 6988493731,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Juwana - Jetak Kec. Juwana/Wedarijaksa (DAK)",
+      "agency_id": "ag-0017",
+      "nilai": 5723150036,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliwangan - Pakis Kec. Blora Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 5531408810,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Seso - Jatirejo",
+      "agency_id": "ag-0004",
+      "nilai": 4477908177,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pati - Tayu ( Kab. Pati )",
+      "agency_id": "ag-0036",
+      "nilai": 4212246713,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pandangan - Gandri",
+      "agency_id": "ag-0022",
+      "nilai": 3537893893,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Trembulrejo - Plumbon",
+      "agency_id": "ag-0004",
+      "nilai": 2861333463,
+      "tahun": 2021
+    }
+  ]
+}

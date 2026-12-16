@@ -1,0 +1,46 @@
+{
+  "id": "vd-4014",
+  "nama": "CV. ZAIDAN JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 3353998772,
+  "rasio_rata_rata": 0.9664,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 5,
+      "nilai": 3353998772
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa Legok Kec. Bantarkawung Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1061699364,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa Tembongraja Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 971188554,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM di Desa Bangbayang Kec. Bantarkawung Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 638361275,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik Desa Ragatunjung Kec. Paguyangan Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 428498978,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan jaringan perpipaan SPAM di Desa Cipetung Kec. Paguyangan Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 254250601,
+      "tahun": 2019
+    }
+  ]
+}

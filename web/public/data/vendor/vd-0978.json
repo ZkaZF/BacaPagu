@@ -1,34 +1,56 @@
 {
   "id": "vd-0978",
-  "nama": "CV. Raja Jaya",
-  "n_kontrak": 3,
-  "total_nilai": 1682007327,
-  "rasio_rata_rata": 0.9914,
+  "nama": "CV. BSM 44",
+  "n_kontrak": 5,
+  "total_nilai": 11779071580,
+  "rasio_rata_rata": 0.8884,
   "instansi": [
     {
-      "agency_id": "ag-0022",
+      "agency_id": "ag-0036",
       "n": 3,
-      "nilai": 1682007327
+      "nilai": 5837685407
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 5617065603
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 324320570
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 2 Gambiran Kec. Pamotan (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 781809292,
-      "tahun": 2023
+      "nama": "Peningkatan Ruas Jalan Manggarmas - Pahesan R.7 (DAK Bidang Jalan Tahun 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 5617065603,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Weton Kec. Rembang (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 520670189,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Kunduran-Ngawen-Blora",
+      "agency_id": "ag-0036",
+      "nilai": 4922303137,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 2 SARANG (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 379527846,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jembatan Demangan/IR  No. 24.198.026.0.01 Ruas Purwodadi - Klambu Km.Smg. 86+294",
+      "agency_id": "ag-0036",
+      "nilai": 661834195,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tanjungkarang - Jati Wetan",
+      "agency_id": "ag-0015",
+      "nilai": 324320570,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Produksi (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 253548075,
+      "tahun": 2019
     }
   ]
 }

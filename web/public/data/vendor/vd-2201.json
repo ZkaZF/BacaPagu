@@ -1,0 +1,39 @@
+{
+  "id": "vd-2201",
+  "nama": "CV. LUNACONS",
+  "n_kontrak": 3,
+  "total_nilai": 1925137534,
+  "rasio_rata_rata": 0.9304,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 1650137452
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 275000082
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revalitalisasi SMP Negeri 1 Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 1415932627,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan saluran Drainase kawasan Genuk",
+      "agency_id": "ag-0023",
+      "nilai": 275000082,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP Remaja Parakan",
+      "agency_id": "ag-0027",
+      "nilai": 234204825,
+      "tahun": 2022
+    }
+  ]
+}

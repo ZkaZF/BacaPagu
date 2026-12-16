@@ -1,22 +1,52 @@
 {
   "id": "vd-1322",
-  "nama": "Hortus Mundi",
-  "n_kontrak": 1,
-  "total_nilai": 3645000000,
-  "rasio_rata_rata": 0.9592,
+  "nama": "CV.DUTA CAHAYA MANDIRI",
+  "n_kontrak": 6,
+  "total_nilai": 8524691608,
+  "rasio_rata_rata": 0.8913,
   "instansi": [
     {
       "agency_id": "ag-0002",
-      "n": 1,
-      "nilai": 3645000000
+      "n": 6,
+      "nilai": 8524691608
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Bangunan Gedung Tempat Ibadah Permanen Pembangunan Masjid Agung Tahap III",
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Purwodadi - Watuagung",
       "agency_id": "ag-0002",
-      "nilai": 3645000000,
+      "nilai": 5661295617,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkar Selatan Sumpiuh - Tambak",
+      "agency_id": "ag-0002",
+      "nilai": 891503486,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Sigupit",
+      "agency_id": "ag-0002",
+      "nilai": 850246360,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Cangkok",
+      "agency_id": "ag-0002",
+      "nilai": 410817248,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SD N 3 Pancasan, Ajibarang",
+      "agency_id": "ag-0002",
+      "nilai": 356210552,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Perpustakaan, Toilet ( Jamban ) dan Ruang Kelas SD Negeri 1 Kedungwringin",
+      "agency_id": "ag-0002",
+      "nilai": 354618345,
+      "tahun": 2021
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0182",
+  "nama": "CAKRA BUANA",
+  "n_kontrak": 3,
+  "total_nilai": 1543499864,
+  "rasio_rata_rata": 0.9959,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1543499864
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Kali Wadas No. 24.299.015 Desa Sawangan Kec. Ajibarang",
+      "agency_id": "ag-0002",
+      "nilai": 645999982,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sumpiuh - Nusadadi",
+      "agency_id": "ag-0002",
+      "nilai": 499499880,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan dan Pelebaran Jembatan Sungai Ente RW 2 Desa Kasegeran",
+      "agency_id": "ag-0002",
+      "nilai": 398000002,
+      "tahun": 2019
+    }
+  ]
+}

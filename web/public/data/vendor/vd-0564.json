@@ -1,0 +1,46 @@
+{
+  "id": "vd-0564",
+  "nama": "CV Arjuna",
+  "n_kontrak": 5,
+  "total_nilai": 4243901971,
+  "rasio_rata_rata": 0.9432,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 4243901971
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Sarana Prasarana Obyek Wisata Pulau Panjang (DAK Penugasan)",
+      "agency_id": "ag-0010",
+      "nilai": 1626854067,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Fasilitas Umum dan Fasilitas Aksesibilitas di Destinasi Wisata Pantai Bandengan - DAK Fisik Bidang Pariwisata (Konsolidasi)",
+      "agency_id": "ag-0010",
+      "nilai": 1247608045,
+      "tahun": 2023
+    },
+    {
+      "nama": "penataan lingkungan masjid  religi mantingan",
+      "agency_id": "ag-0010",
+      "nilai": 682604537,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pembangunan ruang laboratorium komputer beserta perabotnya SMPN 2 Kedung (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 460105573,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang Laboratorium IPA SMP Islam Asy-Syafiiyah Batealit (DAK SMP 2021)",
+      "agency_id": "ag-0010",
+      "nilai": 226729749,
+      "tahun": 2021
+    }
+  ]
+}

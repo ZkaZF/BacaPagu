@@ -1,0 +1,106 @@
+{
+  "id": "vd-4769",
+  "nama": "PT. DWI MUSTIKA",
+  "n_kontrak": 11,
+  "total_nilai": 10291039140,
+  "rasio_rata_rata": 0.9062,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 5,
+      "nilai": 2625032530
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 2511724500
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 2040402000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 1034893090
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 988445920
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 553344000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 537197100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Pengadaan Bahan Alat Kesehatan Pakai Habis RSUD Kajen,Belanja Bahan Alat Kesehatan Pakai Habis Paket 6 RSUD Kraton",
+      "agency_id": "ag-0018",
+      "nilai": 2511724500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Alat Laboratorium Lingkungan Hidup Lainnya",
+      "agency_id": "ag-0006",
+      "nilai": 2040402000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Obat Non E Katalog (Tender)",
+      "agency_id": "ag-0025",
+      "nilai": 1034893090,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Obat-Obatan-Obat (DAK Fisik)",
+      "agency_id": "ag-0007",
+      "nilai": 988445920,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Obat Puskesmas dan Klinik Paru Masyarakat",
+      "agency_id": "ag-0035",
+      "nilai": 821885020,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Obat Puskesmas dan Klinik Paru masyarakat tender",
+      "agency_id": "ag-0035",
+      "nilai": 677375280,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan Obat-Obatan (tablet tambah darah)",
+      "agency_id": "ag-0017",
+      "nilai": 553344000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Obat Penunjang",
+      "agency_id": "ag-0003",
+      "nilai": 537197100,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Obat Puskesmas",
+      "agency_id": "ag-0035",
+      "nilai": 522121050,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan obat puskesmas",
+      "agency_id": "ag-0035",
+      "nilai": 312312000,
+      "tahun": 2019
+    }
+  ]
+}

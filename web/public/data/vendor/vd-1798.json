@@ -1,0 +1,76 @@
+{
+  "id": "vd-1798",
+  "nama": "CV. JATI MULYA",
+  "n_kontrak": 10,
+  "total_nilai": 4877622150,
+  "rasio_rata_rata": 0.9137,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 10,
+      "nilai": 4877622150
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kaliduren (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 1304757952,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Perdesaan (DAK) Paket 1 (Desa Purwosari)",
+      "agency_id": "ag-0021",
+      "nilai": 533127213,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Planditan (Rehabilitasi Saluran Primer)",
+      "agency_id": "ag-0021",
+      "nilai": 506885012,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gedung Workshop UPT BLK",
+      "agency_id": "ag-0021",
+      "nilai": 484063260,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan kawasan kumuh perkotaan",
+      "agency_id": "ag-0021",
+      "nilai": 430708315,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Pamriyan (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 391579465,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Ruang Server dan Layanan 112",
+      "agency_id": "ag-0021",
+      "nilai": 352251645,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Dung Bendo",
+      "agency_id": "ag-0021",
+      "nilai": 315929375,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Pucungroto",
+      "agency_id": "ag-0021",
+      "nilai": 311462383,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Perdesaan (DAK) Paket 3",
+      "agency_id": "ag-0021",
+      "nilai": 246857530,
+      "tahun": 2019
+    }
+  ]
+}

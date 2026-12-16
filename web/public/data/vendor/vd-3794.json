@@ -1,0 +1,64 @@
+{
+  "id": "vd-3794",
+  "nama": "CV. TRI YOGA",
+  "n_kontrak": 8,
+  "total_nilai": 11274317013,
+  "rasio_rata_rata": 0.931,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 8,
+      "nilai": 11274317013
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab kantor kejaksaan Negeri Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 5326200769,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 SALEM",
+      "agency_id": "ag-0006",
+      "nilai": 1150436974,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KUPU 02 KECAMATAN WANASARI",
+      "agency_id": "ag-0006",
+      "nilai": 919758825,
+      "tahun": 2021
+    },
+    {
+      "nama": "LAPANGAN TENIS KODIM (DAU-Pendidikan)",
+      "agency_id": "ag-0006",
+      "nilai": 901181336,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Aula Kantor Kecamatan Kersana",
+      "agency_id": "ag-0006",
+      "nilai": 838200406,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Wilayah UPT Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 733453862,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi dan Pembangunan Bangunan Pendukung Sub Sistem Drainase Alun-alun Kec. Brebes Cs",
+      "agency_id": "ag-0006",
+      "nilai": 724745201,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 680339640,
+      "tahun": 2023
+    }
+  ]
+}

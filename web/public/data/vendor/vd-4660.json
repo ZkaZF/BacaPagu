@@ -1,0 +1,156 @@
+{
+  "id": "vd-4660",
+  "nama": "PT. BUKIT AURUMN SEJAHTERA",
+  "n_kontrak": 47,
+  "total_nilai": 39885652276,
+  "rasio_rata_rata": 0.8759,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 9,
+      "nilai": 9038231102
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 3,
+      "nilai": 4793946795
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 7,
+      "nilai": 4431195010
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 4226695780
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 3794714223
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 2254120300
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 1987953000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 1522368000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 1133601000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1077770627
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 1059925014
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 1033657350
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 978912000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 889556550
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 670262400
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 500438125
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 492305000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Alat Angkutan Darat Bermotor Lainnya - Pengadaan Dump Truck",
+      "agency_id": "ag-0036",
+      "nilai": 3348730000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Backhoe Loader 92 HP, Cabin,AC, 1 m3",
+      "agency_id": "ag-0015",
+      "nilai": 2797056810,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal Pen 60/70",
+      "agency_id": "ag-0017",
+      "nilai": 2090585750,
+      "tahun": 2022
+    },
+    {
+      "nama": ",Belanja Alat Besar Darat Lainnya - Pengadaan Baby Roller",
+      "agency_id": "ag-0036",
+      "nilai": 1979513505,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal Penetrasi 60/70",
+      "agency_id": "ag-0017",
+      "nilai": 1883590225,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Buldozer Swamp Kecil",
+      "agency_id": "ag-0033",
+      "nilai": 1816237500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Aspal",
+      "agency_id": "ag-0013",
+      "nilai": 1711710000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material Pemeliharaan Jalan Lingkungan",
+      "agency_id": "ag-0034",
+      "nilai": 1658555895,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal",
+      "agency_id": "ag-0032",
+      "nilai": 1522368000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Alat Angkutan Darat Bermotor Lainnya - Pengadaan Towing",
+      "agency_id": "ag-0036",
+      "nilai": 1477410000,
+      "tahun": 2022
+    }
+  ]
+}

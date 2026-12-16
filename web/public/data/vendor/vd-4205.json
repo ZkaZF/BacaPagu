@@ -1,0 +1,56 @@
+{
+  "id": "vd-4205",
+  "nama": "JAYA SAKTI",
+  "n_kontrak": 5,
+  "total_nilai": 4525491045,
+  "rasio_rata_rata": 0.9031,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 2811460907
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 1225424051
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 488606087
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Kel. Dadapsari Kec. Semarang Utara",
+      "agency_id": "ag-0033",
+      "nilai": 1875479936,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Kel. Kuningan Kec. Semarang Utara",
+      "agency_id": "ag-0033",
+      "nilai": 935980971,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Pekuncen Kecamatan Pegandon",
+      "agency_id": "ag-0013",
+      "nilai": 804305078,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Pengadaan dan Pemasangan Jaringan Pipa Air Bersih dan Sambungan Rumah Program Hibah Air Minum Perkotaan Cabang Barat Perumda Air Minum Purwa Tirta Dharma Kabupaten Grobogan Tahun Anggaran 2023",
+      "agency_id": "ag-0009",
+      "nilai": 488606087,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Kedungsuren Kecamatan Kaliwungu Selatan",
+      "agency_id": "ag-0013",
+      "nilai": 421118973,
+      "tahun": 2022
+    }
+  ]
+}

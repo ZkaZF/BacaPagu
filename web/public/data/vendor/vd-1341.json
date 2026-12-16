@@ -1,0 +1,81 @@
+{
+  "id": "vd-1341",
+  "nama": "CV. DUTA SUKMA",
+  "n_kontrak": 10,
+  "total_nilai": 19219434189,
+  "rasio_rata_rata": 0.8344,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 8,
+      "nilai": 14500809573
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 4718624616
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kejaksaan (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 4777864885,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Kantor Batalyon D di Kroya Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 3496039280,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Infrastruktur Pengendali Banjir Sungai Blorong DAS Blorong WS Bodri Kuto (DAK) (Kab. Kendal)",
+      "agency_id": "ag-0036",
+      "nilai": 3496000827,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Pembuang Agung (244) dan Penataan Saluran Pembuang Sentul (229), Rehabilitasi Saluran Pembuang Sentul - RSUD (239)",
+      "agency_id": "ag-0007",
+      "nilai": 3281498335,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Parakan Kidang Kab. Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 1222623789,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Ciberem Kawunganten Lor Kec. Kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 779500108,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Saluran Pembuang Randu",
+      "agency_id": "ag-0007",
+      "nilai": 770667453,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DI Cikondang II 65 Ha (211) Desa Datar Kec. Dayeuhluhur (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 556509915,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan jembatan chaaur 2 desa Kutasari Kec. Cipari",
+      "agency_id": "ag-0007",
+      "nilai": 443725127,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Cisumur Kecamatan Gandrungmangu",
+      "agency_id": "ag-0007",
+      "nilai": 395004470,
+      "tahun": 2019
+    }
+  ]
+}

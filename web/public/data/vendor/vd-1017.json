@@ -1,0 +1,34 @@
+{
+  "id": "vd-1017",
+  "nama": "CV. BUNGA TANJUNG",
+  "n_kontrak": 3,
+  "total_nilai": 4197661019,
+  "rasio_rata_rata": 0.9325,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 4197661019
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Kaminem ( lanjutan ) Kec. Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 1966257048,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Cikawung Kec. Wanareja",
+      "agency_id": "ag-0007",
+      "nilai": 1324324000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Bonghas Cikawung I",
+      "agency_id": "ag-0007",
+      "nilai": 907079971,
+      "tahun": 2021
+    }
+  ]
+}

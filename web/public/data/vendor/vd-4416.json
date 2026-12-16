@@ -1,0 +1,75 @@
+{
+  "id": "vd-4416",
+  "nama": "PERLAMBANG RIKHAT",
+  "n_kontrak": 9,
+  "total_nilai": 4882887523,
+  "rasio_rata_rata": 0.841,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 7,
+      "nilai": 3994871583
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 888015940
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kramat - Kertayasa Kec. Kramat (Lanjutan) (No. Ruas 88)",
+      "agency_id": "ag-0026",
+      "nilai": 1498386426,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 1 Bumijawa (DAU terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 520180000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan sarana angkut, sarana pengolahan sampah dan bangunan pengelolaan sampah di kab brebes",
+      "agency_id": "ag-0036",
+      "nilai": 478996827,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kedungbungkus 02",
+      "agency_id": "ag-0026",
+      "nilai": 459498883,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) KB Miftahul Huda Begawat; Pembangunan Ruang Kelas Baru (RKB) Tunas Harapan Traju; Pembangunan Penataan Lingkungan KB Taman Hati Guci Kec. Bumijawa",
+      "agency_id": "ag-0026",
+      "nilai": 442400636,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Lebaksiu (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 434657638,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung, Pagar dan Penataan Lingkungan Kb. Kramat",
+      "agency_id": "ag-0036",
+      "nilai": 409019113,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas  SD Bojongsana, Suradadi; Rehabilitasi Ruang Kelas SDN 01 Purwahamba, Suradadi; Rehabilitasi Ruang Kelas SDN 01 Suradadi; Rehabilitasi Ruang Kelas SD Suradadi 05 , Suradadi",
+      "agency_id": "ag-0026",
+      "nilai": 323248000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SDN Adiwerna 01, Kab. Tegal, Adiwerna,; Pembangunan Ruang Kelas Baru SDN Tembok Lor, Adiwerna Kab. Tegal; Rehabilitasi Ruang Kelas  SDN Tembok Luwung 02, Adiwerna; Rehabilitasi Ruang Kelas SDN Kalimati 02, Adiwerna.",
+      "agency_id": "ag-0026",
+      "nilai": 316500000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,22 +1,81 @@
 {
   "id": "vd-0690",
-  "nama": "CV. LUSIA",
-  "n_kontrak": 1,
-  "total_nilai": 4338050357,
-  "rasio_rata_rata": 0.9264,
+  "nama": "CV. Az Zahra",
+  "n_kontrak": 18,
+  "total_nilai": 20417159959,
+  "rasio_rata_rata": 0.9157,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 1,
-      "nilai": 4338050357
+      "agency_id": "ag-0021",
+      "n": 16,
+      "nilai": 19168707259
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1248452700
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Kantor Kecamatan Tegowanu",
-      "agency_id": "ag-0009",
-      "nilai": 4338050357,
+      "nama": "Pembangunan Gedung Pusat Layanan Usaha Terpadu (PLUT)",
+      "agency_id": "ag-0021",
+      "nilai": 5707158953,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Jrakah (Lanjutan)",
+      "agency_id": "ag-0021",
+      "nilai": 3971376514,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Shelter PKL Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 2690109933,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Tegalmiring",
+      "agency_id": "ag-0021",
+      "nilai": 1394057997,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Krandon (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 750255515,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (KP-SPAMS Tirta Bhakti Pertiwi)",
+      "agency_id": "ag-0021",
+      "nilai": 690546936,
       "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Material UPT Pemeliharaan Jalan dan Irigasi Wilayah Loano",
+      "agency_id": "ag-0021",
+      "nilai": 656319856,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan di desa : Dlisen Wetan, Dlisen Kulon, Karanggetas, Megulung Kidul",
+      "agency_id": "ag-0021",
+      "nilai": 652574386,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bahan/Material Jembatan Wilayah Magelang 2",
+      "agency_id": "ag-0036",
+      "nilai": 629493700,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bahan/Material Jalan Wilayah Magelang 2",
+      "agency_id": "ag-0036",
+      "nilai": 618959000,
+      "tahun": 2022
     }
   ]
 }

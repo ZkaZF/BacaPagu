@@ -1,0 +1,70 @@
+{
+  "id": "vd-1556",
+  "nama": "cv.graha tama mulya",
+  "n_kontrak": 9,
+  "total_nilai": 8057270068,
+  "rasio_rata_rata": 0.9526,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 9,
+      "nilai": 8057270068
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 1873622577,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Rambu",
+      "agency_id": "ag-0034",
+      "nilai": 1480275257,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Videotron",
+      "agency_id": "ag-0034",
+      "nilai": 1282343144,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pengecatan Marka jalan, Parkir, pita kejut, paku marka,alat pembatas kecepatan",
+      "agency_id": "ag-0034",
+      "nilai": 1017210159,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Charger Station Mobil Listrik",
+      "agency_id": "ag-0034",
+      "nilai": 684658740,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Rambu",
+      "agency_id": "ag-0034",
+      "nilai": 520572286,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Barikade",
+      "agency_id": "ag-0034",
+      "nilai": 466736409,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Marka Jalan",
+      "agency_id": "ag-0034",
+      "nilai": 374680708,
+      "tahun": 2022
+    },
+    {
+      "nama": "pembangunan pos pelayanan perijinan",
+      "agency_id": "ag-0034",
+      "nilai": 357170788,
+      "tahun": 2019
+    }
+  ]
+}

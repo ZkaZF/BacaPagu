@@ -1,0 +1,81 @@
+{
+  "id": "vd-5699",
+  "nama": "SANTOSA BUDI JAYA",
+  "n_kontrak": 12,
+  "total_nilai": 5759099803,
+  "rasio_rata_rata": 0.8985,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 9,
+      "nilai": 4138981498
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 1620118305
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga Kurang Mampu di Kabupaten Wonogiri dan Sukoharjo",
+      "agency_id": "ag-0036",
+      "nilai": 1087054000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENGANTIAN TIANG LAMPU Jl. DIPONEGORO, JL. FATMAWATI, JL. VETERAN DAN JL. SUKARNO HATTA",
+      "agency_id": "ag-0032",
+      "nilai": 997509265,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah Untuk Keluarga Kurang Mampu di Kabupaten Klaten",
+      "agency_id": "ag-0036",
+      "nilai": 588599250,
+      "tahun": 2021
+    },
+    {
+      "nama": "SAMBUNGAN RUMAH LISTRIK MURAH DAN HEMAT UNTUK KELUARGA KURANG MAMPU DI KOTA SURAKARTA, KABUPATEN KARANGANYAR DAN KABUPATEN SRAGEN",
+      "agency_id": "ag-0036",
+      "nilai": 515567500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah Untuk Keluarga Kurang Mampu di Kabupaten Boyolali",
+      "agency_id": "ag-0036",
+      "nilai": 462030000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat Untuk Keluarga Kurang Mampu di Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 437113500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penggantian Tiang Lampu PJU di Ruas Jl. Diponegoro, Jl. Jend. Sudirman, Jl. Sukarno Hatta",
+      "agency_id": "ag-0032",
+      "nilai": 418150040,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah Untuk Keluarga Kurang Mampu di Kabupaten Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 321650800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah Untuk Keluarga Kurang Mampu Di Kabupaten Boyolali",
+      "agency_id": "ag-0036",
+      "nilai": 268956000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Sambungan Rumah Listrik Murah Untuk Keluarga Kurang Mampu di Kabupaten Boyolali",
+      "agency_id": "ag-0036",
+      "nilai": 234945568,
+      "tahun": 2020
+    }
+  ]
+}

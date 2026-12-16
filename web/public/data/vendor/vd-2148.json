@@ -1,0 +1,86 @@
+{
+  "id": "vd-2148",
+  "nama": "CV. LARISSA KONSTRUKSI",
+  "n_kontrak": 20,
+  "total_nilai": 31375481700,
+  "rasio_rata_rata": 0.8175,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 19666203077
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 13,
+      "nilai": 10219635063
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1489643560
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan Singget/Bts.Kab. Grobogan-Doplang-Cepu (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 10180788513,
+      "tahun": 2022
+    },
+    {
+      "nama": "Preservasi Jalan Purwodadi-Wirosari-Sulursari-Singget",
+      "agency_id": "ag-0036",
+      "nilai": 6966145563,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Karangmangu, kec. Juwana",
+      "agency_id": "ag-0017",
+      "nilai": 1925983221,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan A. Yani Kec. Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 1489643560,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Purwodadi - Klumpit, Kec. Magoyoso/Gunungwungkal/Tlogowungu Kab. Pati",
+      "agency_id": "ag-0017",
+      "nilai": 1098546753,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Raci - Klayusiwalan Kec. Batangan",
+      "agency_id": "ag-0017",
+      "nilai": 1084196996,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bahan/ Material Campuran Aspal Panas (CAP) Wilayah BPJ Pati 1",
+      "agency_id": "ag-0036",
+      "nilai": 1028846424,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Porang Paring - Kuwawur Kec. Sukolilo",
+      "agency_id": "ag-0017",
+      "nilai": 988313459,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Jontro - Bangsalrejo Kec. Wedarijaksa Kab. Pati",
+      "agency_id": "ag-0017",
+      "nilai": 984530554,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Raci - Ngening, Kec. Batangan ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 958414418,
+      "tahun": 2020
+    }
+  ]
+}

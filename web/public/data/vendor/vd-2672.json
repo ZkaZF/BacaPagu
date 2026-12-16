@@ -1,0 +1,39 @@
+{
+  "id": "vd-2672",
+  "nama": "CV. ORVALA PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 1077215250,
+  "rasio_rata_rata": 0.8468,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 591845000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 485370250
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang & Jasa BLUD - Peralatan kebersihan & Bahan Pembersih",
+      "agency_id": "ag-0036",
+      "nilai": 591845000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Peralatan Kebersihan dan Bahan Pembersih",
+      "agency_id": "ag-0034",
+      "nilai": 254469250,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Peralatan Kebersihan Dan Bahan Pembersih",
+      "agency_id": "ag-0034",
+      "nilai": 230901000,
+      "tahun": 2019
+    }
+  ]
+}

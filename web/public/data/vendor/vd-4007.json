@@ -1,0 +1,46 @@
+{
+  "id": "vd-4007",
+  "nama": "Cv.Yudhistira",
+  "n_kontrak": 5,
+  "total_nilai": 2657118137,
+  "rasio_rata_rata": 0.8262,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 5,
+      "nilai": 2657118137
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tampir Wetan - Bateh",
+      "agency_id": "ag-0016",
+      "nilai": 1119881023,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Banjaretno Kajoran (Paket 27)",
+      "agency_id": "ag-0016",
+      "nilai": 471239136,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Kabupaten Jembatan Weron Desa Sawangargo Kec. Salaman",
+      "agency_id": "ag-0016",
+      "nilai": 371248752,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang/Berat Ruang Kelas Sekolah (SMPN 3 Salaman)",
+      "agency_id": "ag-0016",
+      "nilai": 354211037,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Berkala Jembatan Kabupaten Mangunsoko Ruas Jalan Tlatar-Talun Kec. Dukun",
+      "agency_id": "ag-0016",
+      "nilai": 340538189,
+      "tahun": 2019
+    }
+  ]
+}

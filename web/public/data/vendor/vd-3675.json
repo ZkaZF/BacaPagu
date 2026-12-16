@@ -1,0 +1,34 @@
+{
+  "id": "vd-3675",
+  "nama": "CV.TEGUH SANTOSA",
+  "n_kontrak": 3,
+  "total_nilai": 1665919456,
+  "rasio_rata_rata": 0.8564,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 1665919456
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Lemah Putih II Kec. Brati (DAK Bidang Irigasi Tahun 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 919000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 6 DEPOK KEC. TOROH (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 428924552,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kalipang Kecamatan Gabus (DAK Bidang Irigasi 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 317994904,
+      "tahun": 2020
+    }
+  ]
+}

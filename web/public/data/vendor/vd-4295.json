@@ -1,0 +1,39 @@
+{
+  "id": "vd-4295",
+  "nama": "LARISSA JAYA KONSTRUKSI",
+  "n_kontrak": 3,
+  "total_nilai": 26745610008,
+  "rasio_rata_rata": 0.7884,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 16057483422
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 10688126586
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Preservasi Jalan Lasem-Sale/Bts. Jatim (DAK) (10.03)",
+      "agency_id": "ag-0036",
+      "nilai": 16057483422,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Jaken - Jakenan Kec. Jaken/ Jakenan (DAK)",
+      "agency_id": "ag-0017",
+      "nilai": 5503059542,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Winong - Pucakwangi Kec. Winong/Pucakwangi  (DAK)",
+      "agency_id": "ag-0017",
+      "nilai": 5185067044,
+      "tahun": 2021
+    }
+  ]
+}

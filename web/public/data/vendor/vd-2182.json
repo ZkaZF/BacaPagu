@@ -1,0 +1,62 @@
+{
+  "id": "vd-2182",
+  "nama": "CV. LISA AGUNG",
+  "n_kontrak": 6,
+  "total_nilai": 2468686212,
+  "rasio_rata_rata": 0.8503,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 1700730956
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 387970715
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 379984541
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi (Rehabilitasi Ruang Praktik Sekolah dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU) SPNF Sanggar Kegiatan Belajar (SKB)",
+      "agency_id": "ag-0017",
+      "nilai": 506213968,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perkuatan Tanggul Sungai BAPOH Desa Margorejo Kec. Wedarijaksa (Banprov Sarpras)",
+      "agency_id": "ag-0017",
+      "nilai": 421153082,
+      "tahun": 2019
+    },
+    {
+      "nama": "-     Rekonsiliasi/Integrasi Pegaraman Desa Kertomulyo",
+      "agency_id": "ag-0017",
+      "nilai": 408153734,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Ruang Kelas Baru Paket 5 (Lima)  Pembangunan Gedung Kantor ( 1 Paket (Pembangunan Ruang Kelas Baru))",
+      "agency_id": "ag-0036",
+      "nilai": 387970715,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pasangan Talud Saluran Pembuang Doro",
+      "agency_id": "ag-0015",
+      "nilai": 379984541,
+      "tahun": 2020
+    },
+    {
+      "nama": "rehab pustu sukobubuk",
+      "agency_id": "ag-0017",
+      "nilai": 365210172,
+      "tahun": 2019
+    }
+  ]
+}

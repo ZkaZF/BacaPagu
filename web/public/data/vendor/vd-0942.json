@@ -1,0 +1,80 @@
+{
+  "id": "vd-0942",
+  "nama": "CV. BINTANG TIMUR",
+  "n_kontrak": 9,
+  "total_nilai": 12618282345,
+  "rasio_rata_rata": 0.8855,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 6649243910
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 4670297039
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1298741396
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jln Sulang - Banyuurip",
+      "agency_id": "ag-0022",
+      "nilai": 3803028077,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Jl. A. Yani",
+      "agency_id": "ag-0022",
+      "nilai": 2846215833,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Blora - Nglangitan",
+      "agency_id": "ag-0004",
+      "nilai": 1722382235,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Mulyorejo - Ngloram Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 1281642958,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jl. Reksodiputro Kec. Blora Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 873694648,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Seso - Sumurboto Kec. Jepon Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 792577198,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Konsolidasi Pengadaan Campuran Aspal Panas dan Aspal Emulsi Kab. Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 491737200,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket Konsolidasi Campuran Aspal Panas dan Aspal Emulsi BPJ Wilayah Purwodadi 1",
+      "agency_id": "ag-0036",
+      "nilai": 425489860,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Campuran Aspal Panas Jalan Kab. Blora",
+      "agency_id": "ag-0036",
+      "nilai": 381514336,
+      "tahun": 2019
+    }
+  ]
+}

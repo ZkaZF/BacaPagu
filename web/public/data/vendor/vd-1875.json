@@ -1,0 +1,74 @@
+{
+  "id": "vd-1875",
+  "nama": "CV KARANGJATI",
+  "n_kontrak": 8,
+  "total_nilai": 33569044890,
+  "rasio_rata_rata": 0.8993,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 6,
+      "nilai": 21905879404
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 8546831000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 3116334486
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Drainase Jalan Argoboga Kel. Ledok (Bankeu)",
+      "agency_id": "ag-0032",
+      "nilai": 8546831000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Pungsari - Bukuran",
+      "agency_id": "ag-0024",
+      "nilai": 7543482950,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan Winong - Jambean",
+      "agency_id": "ag-0024",
+      "nilai": 6062548000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Wonotolo - Srimulyo",
+      "agency_id": "ag-0024",
+      "nilai": 3863021000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Gatot Subroto",
+      "agency_id": "ag-0011",
+      "nilai": 3116334486,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan + Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Brambang - Wonorejo",
+      "agency_id": "ag-0024",
+      "nilai": 2583043000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Lempung - Tlogotirto",
+      "agency_id": "ag-0024",
+      "nilai": 1479570000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pengkok - Karanglo",
+      "agency_id": "ag-0024",
+      "nilai": 374214454,
+      "tahun": 2022
+    }
+  ]
+}

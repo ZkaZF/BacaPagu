@@ -1,0 +1,111 @@
+{
+  "id": "vd-2716",
+  "nama": "CV. PAN JAYA",
+  "n_kontrak": 15,
+  "total_nilai": 14085760074,
+  "rasio_rata_rata": 0.8985,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 7371360062
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 2490000000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 1138000012
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 973900000
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 594000000
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 589000000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 494000000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 435500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Truck Pengangkut Sampah",
+      "agency_id": "ag-0019",
+      "nilai": 2490000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Kontainer Sampah",
+      "agency_id": "ag-0033",
+      "nilai": 1635900057,
+      "tahun": 2019
+    },
+    {
+      "nama": "Kontainer sampah kapasitas 6 m3 tertutup",
+      "agency_id": "ag-0033",
+      "nilai": 1584000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Kontainer Sampah tertutup 6 m3",
+      "agency_id": "ag-0033",
+      "nilai": 1575860000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Dump Truck (DAK Fisik Penugasan Bidang Lingkungan Hidup dab Kehutanan)",
+      "agency_id": "ag-0033",
+      "nilai": 1315000005,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Arm Roll (DAK Fisik Penugasan Bidang Lingkungan Hidup dan Kehutanan)",
+      "agency_id": "ag-0033",
+      "nilai": 1040600000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Kontainer Sampah",
+      "agency_id": "ag-0023",
+      "nilai": 720000006,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Sarana dan Prasarana Persampahan Truck Arm Roll dan Kontainer Sampah",
+      "agency_id": "ag-0021",
+      "nilai": 594000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Kontainer Sampah",
+      "agency_id": "ag-0012",
+      "nilai": 589000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Truk Tangki sedot limbah cair",
+      "agency_id": "ag-0031",
+      "nilai": 495000000,
+      "tahun": 2020
+    }
+  ]
+}

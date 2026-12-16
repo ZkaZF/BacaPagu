@@ -1,0 +1,39 @@
+{
+  "id": "vd-4877",
+  "nama": "PT. HANTAR MASA",
+  "n_kontrak": 3,
+  "total_nilai": 10282538726,
+  "rasio_rata_rata": 0.9143,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 7297920849
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 2984617877
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kutasari - Karangreja (511) Kec. Cipari",
+      "agency_id": "ag-0007",
+      "nilai": 4663820142,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Gedung Puskesmas Wonopringgo",
+      "agency_id": "ag-0018",
+      "nilai": 2984617877,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tritih Wetan - Gunung Gembor Kec. Jeruklegi",
+      "agency_id": "ag-0007",
+      "nilai": 2634100707,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-3259",
+  "nama": "CV SANTIKA",
+  "n_kontrak": 3,
+  "total_nilai": 1852765657,
+  "rasio_rata_rata": 0.9274,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 1217545797
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 635219860
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET 18 - Rehabilitasi Ruang Kelas SDN 1 Kenteng Kec. Purwantoro, SDN 2 Made Kec. Slogohimo dan SDN 2 Bulusari Kec. Slogohimo Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 782859806,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja modal peralatan dan mesin - Pengadaan Meubelair",
+      "agency_id": "ag-0006",
+      "nilai": 635219860,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket 5 - Rehabilitasi Ruang Kelas dan Ruang Laboratorium IPA SMP Negeri 1 Puhpelem, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 434685991,
+      "tahun": 2023
+    }
+  ]
+}

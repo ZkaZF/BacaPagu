@@ -1,0 +1,44 @@
+{
+  "id": "vd-3154",
+  "nama": "CV. RINO MUSTIKA",
+  "n_kontrak": 3,
+  "total_nilai": 4046526000,
+  "rasio_rata_rata": 0.9172,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 3102000000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 648626000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 295900000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PDL Linmas Lengkap (6000 stel)",
+      "agency_id": "ag-0033",
+      "nilai": 3102000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pegadaan Pakaian Dinas DPRD dan Sekretariat DPRD Kabupaten Grobogan TA. 2019",
+      "agency_id": "ag-0009",
+      "nilai": 648626000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pakaian Dinas",
+      "agency_id": "ag-0027",
+      "nilai": 295900000,
+      "tahun": 2020
+    }
+  ]
+}

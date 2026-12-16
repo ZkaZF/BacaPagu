@@ -1,28 +1,62 @@
 {
   "id": "vd-0801",
-  "nama": "CV.NADYA",
-  "n_kontrak": 2,
-  "total_nilai": 1731937757,
-  "rasio_rata_rata": 0.98,
+  "nama": "CV. BAYU MURTI UTAMA",
+  "n_kontrak": 6,
+  "total_nilai": 5565073314,
+  "rasio_rata_rata": 0.8445,
   "instansi": [
     {
-      "agency_id": "ag-0031",
-      "n": 2,
-      "nilai": 1731937757
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 3594394363
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1715335882
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 255343069
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehab Ruang Kelas, Pembangunan Ruang TIK, Pembangunan WC SKB Kota Pekalongan (DAK) dan Pembangunan Ruang Guru dan Kepsek SKB Kota Pekalongan (APBD)",
-      "agency_id": "ag-0031",
-      "nilai": 1372613167,
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Renovasi Lantai Selasar Ruang dan Sekitarnya",
+      "agency_id": "ag-0036",
+      "nilai": 1715335882,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Pengembangan pagar belakang RS dan pengembangan jalan belakang",
+      "agency_id": "ag-0002",
+      "nilai": 1512981000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi/Pembangunan Pasar Situmpur",
+      "agency_id": "ag-0002",
+      "nilai": 758891740,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi sedang/berat ruang kelas dan Pembangunan Area Bermain beserta APE luar ruangnya TK Negeri Cempaka Jaya (DAK)",
-      "agency_id": "ag-0031",
-      "nilai": 359324590,
+      "nama": "Peningkatan Jalan Klahang - Karangtengah",
+      "agency_id": "ag-0002",
+      "nilai": 683300465,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Puskesmas Jatilawang tahap 2",
+      "agency_id": "ag-0002",
+      "nilai": 639221158,
       "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Maos (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 255343069,
+      "tahun": 2021
     }
   ]
 }

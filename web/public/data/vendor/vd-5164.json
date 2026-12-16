@@ -1,0 +1,34 @@
+{
+  "id": "vd-5164",
+  "nama": "PT NAJAH TEJO ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 2311058408,
+  "rasio_rata_rata": 0.8755,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 2311058408
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Pesaren Kec. Warungasem",
+      "agency_id": "ag-0003",
+      "nilai": 1100101610,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Getas Kec. Bawang Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 740320374,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Menjangan Kec. Subah",
+      "agency_id": "ag-0003",
+      "nilai": 470636424,
+      "tahun": 2023
+    }
+  ]
+}

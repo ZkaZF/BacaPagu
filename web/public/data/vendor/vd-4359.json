@@ -1,0 +1,55 @@
+{
+  "id": "vd-4359",
+  "nama": "MITRA NUSANTARA",
+  "n_kontrak": 4,
+  "total_nilai": 2305035150,
+  "rasio_rata_rata": 0.8255,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 1179428250
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 531993000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 297999900
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 295614000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Jalan, Irigasi dan Jaringan - Pengadaan Pembangkit Listrik Tenaga Diesel ( Generator Set )",
+      "agency_id": "ag-0024",
+      "nilai": 1179428250,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Barang Mesin/Peralatan IKM Kerajinan Batu Disperinnaker Kabupaten Magelang",
+      "agency_id": "ag-0016",
+      "nilai": 531993000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Genset 110 - 135 KVA",
+      "agency_id": "ag-0036",
+      "nilai": 297999900,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Genset Data Center",
+      "agency_id": "ag-0035",
+      "nilai": 295614000,
+      "tahun": 2019
+    }
+  ]
+}

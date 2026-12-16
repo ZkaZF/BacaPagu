@@ -1,0 +1,46 @@
+{
+  "id": "vd-3382",
+  "nama": "CV Sendiko Lancar Langgeng",
+  "n_kontrak": 5,
+  "total_nilai": 28418203380,
+  "rasio_rata_rata": 0.9778,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 28418203380
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Pemerintahan di Blok Sariaji",
+      "agency_id": "ag-0029",
+      "nilai": 9307023047,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pasar Sapuran",
+      "agency_id": "ag-0029",
+      "nilai": 9299099300,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehablitasi Jalan dan Rekonstruksi/ Peningkatan Kapasitas Struktur Jalan Rake Pikatan (Kejajar - Wates)",
+      "agency_id": "ag-0029",
+      "nilai": 4323151487,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Berkala Jalan Keseneng - Candiyasan (118) (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 3527134773,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kembaran - Banyumudal (No Ruas 152) Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 1961794773,
+      "tahun": 2021
+    }
+  ]
+}

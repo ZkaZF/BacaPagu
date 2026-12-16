@@ -1,40 +1,91 @@
 {
   "id": "vd-0940",
-  "nama": "CV. PUTRA JAYA MANDIRI",
-  "n_kontrak": 4,
-  "total_nilai": 1694366815,
-  "rasio_rata_rata": 0.9992,
+  "nama": "CV. BINTANG SAMUDRA",
+  "n_kontrak": 16,
+  "total_nilai": 29321675426,
+  "rasio_rata_rata": 0.912,
   "instansi": [
     {
-      "agency_id": "ag-0004",
+      "agency_id": "ag-0036",
       "n": 4,
-      "nilai": 1694366815
+      "nilai": 14964714558
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 7109443470
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 4804873951
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 6,
+      "nilai": 2442643447
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Kemiri - Sonokidul",
-      "agency_id": "ag-0004",
-      "nilai": 448955210,
+      "nama": "Pembangunan Jembatan Ganepo Sragen (Galeh-Ngrampal) dan Bangunan Pelengkap (Lanjutan) (10.03)",
+      "agency_id": "ag-0036",
+      "nilai": 11101107984,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Sempu - Cungkup",
-      "agency_id": "ag-0004",
-      "nilai": 448086181,
+      "nama": "Pembangunan Instalasi Pengolahan Air Limbah",
+      "agency_id": "ag-0018",
+      "nilai": 5098099000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Gedung Kantor Bappeda",
+      "agency_id": "ag-0007",
+      "nilai": 4804873951,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Dinding Turap Beton Ruas Gubug - Kapung - Kedungjati (10.13.1)",
+      "agency_id": "ag-0036",
+      "nilai": 2375534568,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Bajo - Bangsan - Sugihwaras",
-      "agency_id": "ag-0004",
-      "nilai": 448020959,
+      "nama": "Konsolidasi Pembangunan SPAM Desa di Desa Sidowarno Kecamatan Wonosari ,dan Desa Kadilajo Kecamatan Karangnongko Kabupaten Klaten",
+      "agency_id": "ag-0036",
+      "nilai": 848244312,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Pojok - Plosorejo - Sembongin",
-      "agency_id": "ag-0004",
-      "nilai": 349304465,
+      "nama": "Perluasan SPAM JP Desa Watusalam",
+      "agency_id": "ag-0018",
+      "nilai": 845392000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DPT Ruas Sruwen-Karanggede",
+      "agency_id": "ag-0036",
+      "nilai": 639827694,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan broncaptering Desa Samirono Kecamatan Getasan",
+      "agency_id": "ag-0023",
+      "nilai": 570598525,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Kalirejo",
+      "agency_id": "ag-0018",
+      "nilai": 540287000,
       "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan TPS3R Desa Jetak Kecamatan Getasan Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 428472795,
+      "tahun": 2022
     }
   ]
 }

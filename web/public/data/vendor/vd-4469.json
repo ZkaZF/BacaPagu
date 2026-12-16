@@ -1,0 +1,51 @@
+{
+  "id": "vd-4469",
+  "nama": "PT. AGUNG DARMA INTRA",
+  "n_kontrak": 5,
+  "total_nilai": 41728371723,
+  "rasio_rata_rata": 0.8766,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 37078371723
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 4650000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Preservasi Jalan Batur - Dieng - Kejajar - Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 14640000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Buntu - Kroya - Slarang",
+      "agency_id": "ag-0036",
+      "nilai": 9948948000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Banjarnegara - Wanayasa ( Kab. Banjarnegara )",
+      "agency_id": "ag-0036",
+      "nilai": 6881967379,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Buntu - Kroya - Slarang ( Kab. cilacap )",
+      "agency_id": "ag-0036",
+      "nilai": 5607456344,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Menuju TPA Wlahar Wetan - Kaliori",
+      "agency_id": "ag-0002",
+      "nilai": 4650000000,
+      "tahun": 2020
+    }
+  ]
+}

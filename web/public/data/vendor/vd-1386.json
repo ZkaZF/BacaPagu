@@ -1,0 +1,40 @@
+{
+  "id": "vd-1386",
+  "nama": "CV. EKA PUTRA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 1389150876,
+  "rasio_rata_rata": 0.9846,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 1389150876
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karangkemojing - Derak",
+      "agency_id": "ag-0002",
+      "nilai": 498034206,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 1 Karanglewas Lor, Purwokerto Barat",
+      "agency_id": "ag-0002",
+      "nilai": 393265264,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Perpustakaan SMP N 4 Kedungbanteng",
+      "agency_id": "ag-0002",
+      "nilai": 272923251,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling, Pemeliharaan Gedung dan Pemeliharaan Sarana Prasarana TK Negeri Purwokerto Selatan",
+      "agency_id": "ag-0002",
+      "nilai": 224928155,
+      "tahun": 2023
+    }
+  ]
+}

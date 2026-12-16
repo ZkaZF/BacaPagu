@@ -1,0 +1,52 @@
+{
+  "id": "vd-1004",
+  "nama": "CV. BUMI BAHAGIA",
+  "n_kontrak": 6,
+  "total_nilai": 4303630060,
+  "rasio_rata_rata": 0.8812,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 6,
+      "nilai": 4303630060
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Aji Barang (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 1052676279,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Progo II (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 784466615,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kataan-Giripurno",
+      "agency_id": "ag-0027",
+      "nilai": 705559690,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Desa Gentingsari Kec. Bansari",
+      "agency_id": "ag-0027",
+      "nilai": 687032526,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA HIBAH BARANG KEPADA BADAN DAN LEMBAGA NIRLABA, SUKARELA DAN SOSIAL YANG TELAH MEMILIKI SURAT KETERANGAN TERDAFTAR DAK AIR MINUM BEJEN",
+      "agency_id": "ag-0027",
+      "nilai": 576795623,
+      "tahun": 2021
+    },
+    {
+      "nama": "BELANJA HIBAH BARANG KEPADA BADAN DAN LEMBAGA NIRLABA, SUKARELA DAN SOSIAL YANG TELAH MEMILIKI SURAT KETERANGAN TERDAFTAR DAK AIR MINUM CAMPUREJO",
+      "agency_id": "ag-0027",
+      "nilai": 497099327,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-4019",
+  "nama": "CV. ZENESTRA",
+  "n_kontrak": 3,
+  "total_nilai": 614651800,
+  "rasio_rata_rata": 0.7655,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 614651800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Perabot Rehabilitasi ruang kelas SD Wilayah Barat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 249044900,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Mebel Sekolah",
+      "agency_id": "ag-0007",
+      "nilai": 183218100,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Perabot Pembangunan Ruang Laboratorium Komputer SD Wilayah Barat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 182388800,
+      "tahun": 2022
+    }
+  ]
+}

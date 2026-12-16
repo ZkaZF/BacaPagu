@@ -1,0 +1,34 @@
+{
+  "id": "vd-5878",
+  "nama": "WISNU KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1111023165,
+  "rasio_rata_rata": 0.9963,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 1111023165
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Waru - Wringinjajar ( Ruas No. 251 )",
+      "agency_id": "ag-0008",
+      "nilai": 483827494,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 1 Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 328902933,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Guru SMP Negeri 2 Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 298292738,
+      "tahun": 2021
+    }
+  ]
+}

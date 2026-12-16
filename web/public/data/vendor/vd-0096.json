@@ -1,0 +1,44 @@
+{
+  "id": "vd-0096",
+  "nama": "Askara Maju Perkasa",
+  "n_kontrak": 3,
+  "total_nilai": 1771113800,
+  "rasio_rata_rata": 0.86,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1073619000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 525784800
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 171710000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Penyelenggaraan Pesta Rakyat 2019",
+      "agency_id": "ag-0036",
+      "nilai": 1073619000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Penyelenggaraan Acara",
+      "agency_id": "ag-0020",
+      "nilai": 525784800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Penyelenggaraan Acara (Sewa Perlengkapan)",
+      "agency_id": "ag-0009",
+      "nilai": 171710000,
+      "tahun": 2020
+    }
+  ]
+}

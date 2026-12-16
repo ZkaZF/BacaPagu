@@ -1,0 +1,39 @@
+{
+  "id": "vd-5283",
+  "nama": "PT. Putera Jaya Andalan",
+  "n_kontrak": 3,
+  "total_nilai": 61782143803,
+  "rasio_rata_rata": 0.89,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 46307320803
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 15474823000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 33236142106,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan",
+      "agency_id": "ag-0014",
+      "nilai": 15474823000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan ICCU",
+      "agency_id": "ag-0021",
+      "nilai": 13071178697,
+      "tahun": 2021
+    }
+  ]
+}

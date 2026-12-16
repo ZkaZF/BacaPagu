@@ -1,0 +1,69 @@
+{
+  "id": "vd-2458",
+  "nama": "CV. MUBAROK JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 3602463606,
+  "rasio_rata_rata": 0.8891,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 2640621816
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 961841790
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Peningkatan Terminal Tipe B Pracimantoro, Jatisrono dan Purwantoro",
+      "agency_id": "ag-0036",
+      "nilai": 961841790,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Alma Ata Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 692700000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Al Manaar Kutawaru Cilacap (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 564845582,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Pasar Gede",
+      "agency_id": "ag-0007",
+      "nilai": 390000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium komputer SMPN 1 Kampunglaut (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 323973524,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Udang (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 242043911,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Salebu 02 Kec. Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 215912311,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Kutawaru 04 Kec. Cilacap Tengah (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 211146488,
+      "tahun": 2021
+    }
+  ]
+}

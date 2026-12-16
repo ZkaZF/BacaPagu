@@ -1,0 +1,52 @@
+{
+  "id": "vd-3222",
+  "nama": "CV. SAKA MANUNGGAL",
+  "n_kontrak": 6,
+  "total_nilai": 4935245559,
+  "rasio_rata_rata": 0.9938,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 6,
+      "nilai": 4935245559
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Selokromo Krasak Kecamatan Leksono Kabupaten Wonosobo (ruas 263)",
+      "agency_id": "ag-0029",
+      "nilai": 1495474516,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemel Berkala Jalan Setjonegoro",
+      "agency_id": "ag-0029",
+      "nilai": 1224641063,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan Selokromo krasak Ruas No. 263",
+      "agency_id": "ag-0029",
+      "nilai": 1181696440,
+      "tahun": 2022
+    },
+    {
+      "nama": "Renovasi Balai Penyuluhan Pertanian dan Sarana Pendukungnya di BPP Kejajar",
+      "agency_id": "ag-0029",
+      "nilai": 371643600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pustu Sigedang",
+      "agency_id": "ag-0029",
+      "nilai": 351165000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Senderan Kampung Bugangan Kelurahan Kalianget Kecamatan Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 310624940,
+      "tahun": 2021
+    }
+  ]
+}

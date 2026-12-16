@@ -1,0 +1,64 @@
+{
+  "id": "vd-1800",
+  "nama": "CV. JATI PRAYOGO",
+  "n_kontrak": 8,
+  "total_nilai": 5147702703,
+  "rasio_rata_rata": 0.945,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 8,
+      "nilai": 5147702703
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gogodalem - Kalikurmo (Nomor Ruas 38) Desa Kalikurmo Kecamatan Bringin Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 1409613651,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN GAMOLAN - SEMOWO",
+      "agency_id": "ag-0023",
+      "nilai": 866821000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Rejosari - Lembu",
+      "agency_id": "ag-0023",
+      "nilai": 734719325,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Krenceng",
+      "agency_id": "ag-0023",
+      "nilai": 579474576,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Belo Desa Rembes - Dusun Krajan Desa Kalijambe (BRN 002)",
+      "agency_id": "ag-0023",
+      "nilai": 454261000,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI GEDUNG PERTEMUAN KELURAHAN NGAMPIN AMBARAWA",
+      "agency_id": "ag-0023",
+      "nilai": 449999594,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Ngrapah Desa Ngrapah - Dusun Pancuran Desa Banyubiru - Dusun Jambon Desa Kebondowo (BBR 003)",
+      "agency_id": "ag-0023",
+      "nilai": 372266097,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Duren 01 Tengaran (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 280547460,
+      "tahun": 2023
+    }
+  ]
+}

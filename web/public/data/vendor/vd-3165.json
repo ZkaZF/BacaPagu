@@ -1,0 +1,58 @@
+{
+  "id": "vd-3165",
+  "nama": "CV.RIZKI HALAL",
+  "n_kontrak": 7,
+  "total_nilai": 4786878079,
+  "rasio_rata_rata": 0.9408,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 7,
+      "nilai": 4786878079
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Ngasinan - Ringinarum (Tahap 4)",
+      "agency_id": "ag-0013",
+      "nilai": 1932000079,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Banyuurip - Karangmulyo (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 964892019,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Curugsewu - Selo - Pagersari",
+      "agency_id": "ag-0013",
+      "nilai": 495666025,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Langenharjo - Sijeruk",
+      "agency_id": "ag-0013",
+      "nilai": 419742321,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Griya Praja Mukti",
+      "agency_id": "ag-0013",
+      "nilai": 346325458,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Jl. Pageruyung - Sidomukti",
+      "agency_id": "ag-0013",
+      "nilai": 339217519,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SDN 1 Penaruban  Kecamatan Weleri",
+      "agency_id": "ag-0013",
+      "nilai": 289034658,
+      "tahun": 2021
+    }
+  ]
+}

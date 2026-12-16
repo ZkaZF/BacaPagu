@@ -1,0 +1,76 @@
+{
+  "id": "vd-2890",
+  "nama": "CV.PURNAMA",
+  "n_kontrak": 10,
+  "total_nilai": 5550024811,
+  "rasio_rata_rata": 0.9822,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 5550024811
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Pertemuan Kecamatan Banyudono",
+      "agency_id": "ag-0005",
+      "nilai": 1052888464,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah agar Tetap Berjalan Melalui Pekerjaan Penyempurnaan Workshop IKM Mliwis, Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 923079834,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Tempat Ibadah",
+      "agency_id": "ag-0005",
+      "nilai": 642480984,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas SMPN 1 Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 626675181,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 4 JEMOWO",
+      "agency_id": "ag-0005",
+      "nilai": 487044171,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dan toilet (jamban) SMP NEGERI 1 CEPOGO",
+      "agency_id": "ag-0005",
+      "nilai": 420311655,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Wolupule Desa Jurug Kecamatan Mojosongo (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 395352695,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan saluran di lingkungan gedung kesatuan bangsa",
+      "agency_id": "ag-0005",
+      "nilai": 391467078,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SMP NEGERI 4 BOYOLALI",
+      "agency_id": "ag-0005",
+      "nilai": 324504156,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jalan Lingkungan Selorejo, Kemiri, Mojosongo",
+      "agency_id": "ag-0005",
+      "nilai": 286220593,
+      "tahun": 2023
+    }
+  ]
+}

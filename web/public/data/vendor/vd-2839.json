@@ -1,0 +1,45 @@
+{
+  "id": "vd-2839",
+  "nama": "CV. PRATAMA KARYA BERKAH",
+  "n_kontrak": 4,
+  "total_nilai": 2495514117,
+  "rasio_rata_rata": 0.8372,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 1793609801
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 701904316
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengaspalan Lahan CMJT",
+      "agency_id": "ag-0035",
+      "nilai": 1509864905,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi MCK/Sanitasi Kedungsukun, Adiwerna; Pembangunan MCK/Sanitasi SDN Pagiyanten 03, Kab. Tegal, Adiwerna; Rehabilitasi MCK/Sanitasi SDN Harjosari Kidul 01, Adiwerna; Pembangunan Ruang Kelas Baru SDN Kaliwadas 01, Adiwerna; Rehabilitasi Ruang Kelas SDN PAGEDANGAN 01, Kab. Tegal, Adiwerna; Penataan Lingkungan Sarana dan Prasarana SDN 02 Lumingser, Adiwerna.",
+      "agency_id": "ag-0026",
+      "nilai": 486578465,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembuatan SPALD-S Kec. Tegal Barat",
+      "agency_id": "ag-0035",
+      "nilai": 283744896,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN JARINGAN IRIGASI TINGKAT USAHA TANI (JITUT) DESA KALISOKA DAN DESA SINDANG KEC DUKUHWARU",
+      "agency_id": "ag-0026",
+      "nilai": 215325851,
+      "tahun": 2022
+    }
+  ]
+}

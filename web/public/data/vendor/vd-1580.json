@@ -1,0 +1,39 @@
+{
+  "id": "vd-1580",
+  "nama": "CV. GUNTUR KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1853857809,
+  "rasio_rata_rata": 0.9586,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1563829281
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 290028528
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jembatan Maribaya (Ruas Kesesi / Bts.Kab.Pekalongan - Bantarbolang)",
+      "agency_id": "ag-0036",
+      "nilai": 842681587,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Bener ( Batang - Wonotunggal - Surjo )",
+      "agency_id": "ag-0036",
+      "nilai": 721147694,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Kali Teleng Kec. Kebonagung",
+      "agency_id": "ag-0008",
+      "nilai": 290028528,
+      "tahun": 2019
+    }
+  ]
+}

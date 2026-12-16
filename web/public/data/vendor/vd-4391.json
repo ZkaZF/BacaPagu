@@ -1,0 +1,58 @@
+{
+  "id": "vd-4391",
+  "nama": "NURAGA REKADAYA ASA",
+  "n_kontrak": 7,
+  "total_nilai": 3341631046,
+  "rasio_rata_rata": 0.9344,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 7,
+      "nilai": 3341631046
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Blado - Kambangan",
+      "agency_id": "ag-0003",
+      "nilai": 988452518,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Ruas Jalan Blado - Pagilaran Kec. Blado",
+      "agency_id": "ag-0003",
+      "nilai": 837080140,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bawang-Purbo Kecamatan Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 474556318,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran dan Pengaspalan Jalan Kabupaten Desa Banjiran s/d Desa Sawahjoho Kecamatan Warungasem",
+      "agency_id": "ag-0003",
+      "nilai": 358706508,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengaspalan Jalan Kabupaten Ruas Ds. Kaliboyo  Ds. Kebumen Kecamatan Tulis",
+      "agency_id": "ag-0003",
+      "nilai": 238138134,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengaspalan Jalan Kabupaten Ruas Ds. Kebumen  Ds Siberuk Kecamatan Tulis",
+      "agency_id": "ag-0003",
+      "nilai": 237331678,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bendungan dan Irigasi Kali Jamban Desa Kepuh",
+      "agency_id": "ag-0003",
+      "nilai": 207365750,
+      "tahun": 2021
+    }
+  ]
+}

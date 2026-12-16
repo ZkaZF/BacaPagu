@@ -1,0 +1,64 @@
+{
+  "id": "vd-1160",
+  "nama": "CV. CITRA MAS",
+  "n_kontrak": 8,
+  "total_nilai": 10046017207,
+  "rasio_rata_rata": 0.8852,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 8,
+      "nilai": 10046017207
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Siwali ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 4333215058,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN PANCUR - BUNGU (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 1993311218,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Mantingan - Bugel",
+      "agency_id": "ag-0010",
+      "nilai": 979439759,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Tulakan Kec. Donorojo Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 634348985,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Karimunjawa Kec. Karimunjawa Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 561536630,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Desa Kawak Kec. Pakisaji Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 553558968,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jalan Mulyoharjo - Belakang Gunung",
+      "agency_id": "ag-0010",
+      "nilai": 516645000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Desa Mindahan Kidul Kec. Batealit Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 473961589,
+      "tahun": 2021
+    }
+  ]
+}

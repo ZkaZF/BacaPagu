@@ -1,0 +1,39 @@
+{
+  "id": "vd-4179",
+  "nama": "INTI SARI",
+  "n_kontrak": 3,
+  "total_nilai": 2252063236,
+  "rasio_rata_rata": 0.8821,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1657454436
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 594608800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Baku Bangunan",
+      "agency_id": "ag-0036",
+      "nilai": 977663500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket Konsolidasi Pengadaan Material Jalan dan Jembatan BPJ Wilayah Pekalongan 2",
+      "agency_id": "ag-0036",
+      "nilai": 679790936,
+      "tahun": 2020
+    },
+    {
+      "nama": "REHABILITASI JARINGAN IRIGASI DI WANGANGEDE KEC. TONJONG (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 594608800,
+      "tahun": 2021
+    }
+  ]
+}

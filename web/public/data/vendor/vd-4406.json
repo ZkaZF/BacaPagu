@@ -1,0 +1,34 @@
+{
+  "id": "vd-4406",
+  "nama": "pangriptagraha",
+  "n_kontrak": 3,
+  "total_nilai": 775731000,
+  "rasio_rata_rata": 0.9882,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 3,
+      "nilai": 775731000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa konsultansi perencanaan pembangunan gedung kantor",
+      "agency_id": "ag-0030",
+      "nilai": 354871000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsultasi Perencanaan - Rehabilitasi/Peningkatan/Pemeliharaan Berkala Jalan Kota",
+      "agency_id": "ag-0030",
+      "nilai": 239635000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Pembangunan Lapangan Tenis Outdoor Peningkatan pembangunan sarana dan prasarana olahraga",
+      "agency_id": "ag-0030",
+      "nilai": 181225000,
+      "tahun": 2019
+    }
+  ]
+}

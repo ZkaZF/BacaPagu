@@ -1,0 +1,64 @@
+{
+  "id": "vd-3230",
+  "nama": "CV. SALIMNA",
+  "n_kontrak": 8,
+  "total_nilai": 4701535939,
+  "rasio_rata_rata": 0.9307,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 8,
+      "nilai": 4701535939
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN TALUD JALAN GIDANGLO - GUWOSOBOKERTO KEC. WELAHAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 996925000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN UJUNGWATU - CLERING",
+      "agency_id": "ag-0010",
+      "nilai": 982800976,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kedung Jambe ",
+      "agency_id": "ag-0010",
+      "nilai": 837854912,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan UNISNU",
+      "agency_id": "ag-0010",
+      "nilai": 560600000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Tanggul dan Tebing Kali Clering ( Musrengbangcam )",
+      "agency_id": "ag-0010",
+      "nilai": 455762751,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Pembantu Kecapi",
+      "agency_id": "ag-0010",
+      "nilai": 350000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pembangunan ruang laboratorium komputer beserta perabotnya SMPN 3 Jepara (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 297000347,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi toilet (jamban)  beserta sanitasinya SMPN 6 Jepara  (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 220591953,
+      "tahun": 2022
+    }
+  ]
+}

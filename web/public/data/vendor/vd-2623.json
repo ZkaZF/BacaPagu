@@ -1,0 +1,34 @@
+{
+  "id": "vd-2623",
+  "nama": "CV. NUANSA TREFIA",
+  "n_kontrak": 3,
+  "total_nilai": 2000029897,
+  "rasio_rata_rata": 0.9985,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 2000029897
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kelurahan Sumpiuh",
+      "agency_id": "ag-0002",
+      "nilai": 1198918619,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Metenggang",
+      "agency_id": "ag-0002",
+      "nilai": 401777714,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kendeng Purwodadi - Watuagung",
+      "agency_id": "ag-0002",
+      "nilai": 399333564,
+      "tahun": 2019
+    }
+  ]
+}

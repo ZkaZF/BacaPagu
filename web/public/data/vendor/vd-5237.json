@@ -1,0 +1,34 @@
+{
+  "id": "vd-5237",
+  "nama": "PT. PERMATA NUSANTARA RAYA",
+  "n_kontrak": 3,
+  "total_nilai": 11154004454,
+  "rasio_rata_rata": 0.9551,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 11154004454
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gegerkunci - Cenang",
+      "agency_id": "ag-0006",
+      "nilai": 4502945117,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jatirokeh - Cenang Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 3773000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Bangsri - Siwuluh",
+      "agency_id": "ag-0006",
+      "nilai": 2878059337,
+      "tahun": 2020
+    }
+  ]
+}

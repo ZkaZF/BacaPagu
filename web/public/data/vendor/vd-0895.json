@@ -1,0 +1,34 @@
+{
+  "id": "vd-0895",
+  "nama": "CV. BIMA KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1443590940,
+  "rasio_rata_rata": 0.9724,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1443590940
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Warungbatok - Panulisan (96)(Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 494000033,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Pesahangan - Cisalak(478)(Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 493641710,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Pesahangan - Cisalak (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 455949197,
+      "tahun": 2021
+    }
+  ]
+}

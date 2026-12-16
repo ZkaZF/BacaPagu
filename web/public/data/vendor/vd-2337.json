@@ -1,0 +1,70 @@
+{
+  "id": "vd-2337",
+  "nama": "CV. MBUDI DOYO",
+  "n_kontrak": 9,
+  "total_nilai": 4583362753,
+  "rasio_rata_rata": 0.9019,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 9,
+      "nilai": 4583362753
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Trocoh (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 1753422203,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Balai KB Bulu",
+      "agency_id": "ag-0027",
+      "nilai": 553491154,
+      "tahun": 2022
+    },
+    {
+      "nama": "pengadaan paving",
+      "agency_id": "ag-0027",
+      "nilai": 425249000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Toilet (Jamban ) Berserta Sanitasi SMP N 2 Ngadirejo",
+      "agency_id": "ag-0027",
+      "nilai": 385477346,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Bendung DI. Siklewer Desa Pandemulyo Kecamatan Bulu",
+      "agency_id": "ag-0027",
+      "nilai": 319846711,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Lokal Kelurahan",
+      "agency_id": "ag-0027",
+      "nilai": 319674300,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Penunjang Lain",
+      "agency_id": "ag-0027",
+      "nilai": 303550302,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Ruang Multifungsi, Lab. Mini, Pembangunan Green House dan Sarana Pendukung BPP Tretep",
+      "agency_id": "ag-0027",
+      "nilai": 297930033,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN RUANG LABORATORIUM KOMPUTER SD NEGERI LANGGENG",
+      "agency_id": "ag-0027",
+      "nilai": 224721704,
+      "tahun": 2023
+    }
+  ]
+}

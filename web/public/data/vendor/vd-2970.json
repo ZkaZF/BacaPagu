@@ -1,0 +1,34 @@
+{
+  "id": "vd-2970",
+  "nama": "CV. PUTRA MUSTIKA",
+  "n_kontrak": 3,
+  "total_nilai": 1106580728,
+  "rasio_rata_rata": 0.9542,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 1106580728
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Jalan Jekulo Kidul - Sadang (194)",
+      "agency_id": "ag-0015",
+      "nilai": 388542831,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan saluran drainase jalan mejobo - kirig (sebelah kiri)",
+      "agency_id": "ag-0015",
+      "nilai": 375981934,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang JU.3/DA",
+      "agency_id": "ag-0015",
+      "nilai": 342055963,
+      "tahun": 2019
+    }
+  ]
+}

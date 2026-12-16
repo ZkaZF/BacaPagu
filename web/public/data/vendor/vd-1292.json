@@ -1,27 +1,45 @@
 {
   "id": "vd-1292",
-  "nama": "DUA PILAR",
-  "n_kontrak": 2,
-  "total_nilai": 1675093379,
-  "rasio_rata_rata": 0.9582,
+  "nama": "CV. DIVA JAYA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 2462881528,
+  "rasio_rata_rata": 0.822,
   "instansi": [
     {
-      "agency_id": "ag-0006",
-      "n": 2,
-      "nilai": 1675093379
+      "agency_id": "ag-0026",
+      "n": 5,
+      "nilai": 2462881528
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa Pabuaran Kec. Salem Kab. Brebes",
-      "agency_id": "ag-0006",
-      "nilai": 1199224224,
-      "tahun": 2023
+      "nama": "Rehabilitasi Ruang Kelas  SD Negeri Rajegwesi 01, 5 ruang, Rehabilitasi Ruang Kelas SD Negeri Surokidul 03, 5 ruang, Rehabilitasi Ruang Kelas SD Negeri Surokidul 02, 4 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 1208592744,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan SPAM Perdesaan Desa Wanatirta Kecamatan Paguyangan",
-      "agency_id": "ag-0006",
-      "nilai": 475869155,
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) TK Muslimat NU Masyithoh Gembong Kulon; Pembangunan Ruang Kelas Baru (RKB) KB Muslimat NU Masyithoh Getaskerep; Pembangunan Ruang Kelas Baru (RKB) KBIT Terpadu Mutiara Qolbu Langgen",
+      "agency_id": "ag-0026",
+      "nilai": 455743184,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) TK Pertiwi 26-57 Desa Karangmulya Kec. Suradadi; Pembangunan Ruang Kelas Baru (RKB) TK IT Nurussolihin Suradadi; Pembangunan Penataan Lingkungan TK Pertiwi Jatimulya Kec. Suradadi; Pembangunan Penataan Lingkungan TK Pertiwi Melati Maribaya Kec. Kramat",
+      "agency_id": "ag-0026",
+      "nilai": 430000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Berat Ruang Kelas TK Muslimat NU Masyithoh Timbangreja Lebaksiu (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 200000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rebalitasi Ruang Kelas SDN 01 Wringinjenggot ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah : SDN 01 Wringinjenggot Kec. Balapulang, Kab. Tegal - Pagar",
+      "agency_id": "ag-0026",
+      "nilai": 168545600,
       "tahun": 2023
     }
   ]

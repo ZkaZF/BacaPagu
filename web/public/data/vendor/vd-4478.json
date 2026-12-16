@@ -1,0 +1,44 @@
+{
+  "id": "vd-4478",
+  "nama": "PT. ALAMASRI PHARMINDO",
+  "n_kontrak": 3,
+  "total_nilai": 4865802700,
+  "rasio_rata_rata": 0.7152,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 2376000000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 1476933700
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 1012869000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan sanitarian kit",
+      "agency_id": "ag-0014",
+      "nilai": 2376000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Obat-obatan",
+      "agency_id": "ag-0003",
+      "nilai": 1476933700,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Obat (DAU)",
+      "agency_id": "ag-0001",
+      "nilai": 1012869000,
+      "tahun": 2019
+    }
+  ]
+}

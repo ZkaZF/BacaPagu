@@ -1,0 +1,40 @@
+{
+  "id": "vd-0450",
+  "nama": "cv. andika BAKTI",
+  "n_kontrak": 4,
+  "total_nilai": 2173233557,
+  "rasio_rata_rata": 0.9765,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 2173233557
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMPN 2 Pringsurat",
+      "agency_id": "ag-0027",
+      "nilai": 1244873757,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan sarana dan prasarana lokal Kelurahan",
+      "agency_id": "ag-0027",
+      "nilai": 353444410,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi",
+      "agency_id": "ag-0027",
+      "nilai": 301239570,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bahan Baku Bangunan Pembangunan Talud Irigasi Blok Segeber",
+      "agency_id": "ag-0027",
+      "nilai": 273675820,
+      "tahun": 2020
+    }
+  ]
+}

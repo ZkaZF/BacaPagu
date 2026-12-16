@@ -1,0 +1,69 @@
+{
+  "id": "vd-1392",
+  "nama": "CV. ELOK MANDIRI",
+  "n_kontrak": 8,
+  "total_nilai": 15401108827,
+  "rasio_rata_rata": 0.8715,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 8354109638
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 7,
+      "nilai": 7046999189
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tanjungrejo-Kandangmas",
+      "agency_id": "ag-0015",
+      "nilai": 8354109638,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE DAN TROTOAR RUAS JL. P . SUDIRMAN KEC. PATI KAB. PATI (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 1980055783,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jolong 1 - Jolong 2, Kec. Gembong",
+      "agency_id": "ag-0017",
+      "nilai": 1487413775,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan Kalikalong - Pundenrejo Kec. Tayu Kab. Pati (Bantuan Sarana Prasarana Prov Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 1244771250,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Winong - Jakenan, Kec. Winong/ Jakenan ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 987655419,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Gabus - Winong Kec. Gabus/Winong",
+      "agency_id": "ag-0017",
+      "nilai": 713261662,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Ruas Jalan Lingkar Syeh Jangkung Kec. Kayen",
+      "agency_id": "ag-0017",
+      "nilai": 366483936,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jalan Produksi Tambak Desa Tunjungrejo Kec. Margoyoso (DAK)",
+      "agency_id": "ag-0017",
+      "nilai": 267357364,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,28 +1,39 @@
 {
   "id": "vd-1276",
-  "nama": "CV. YOGYA RESITA",
-  "n_kontrak": 2,
-  "total_nilai": 8459832000,
-  "rasio_rata_rata": 0.9626,
+  "nama": "CV.DIMAS PAKARTI",
+  "n_kontrak": 3,
+  "total_nilai": 2408646700,
+  "rasio_rata_rata": 0.9465,
   "instansi": [
     {
-      "agency_id": "ag-0014",
+      "agency_id": "ag-0036",
       "n": 2,
-      "nilai": 8459832000
+      "nilai": 2075141700
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 333505000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pelebaran Jalan Trasan - Bulan",
-      "agency_id": "ag-0014",
-      "nilai": 6052844000,
-      "tahun": 2023
+      "nama": "Belanja Barang dan Jasa BLUD - Makan Minuman Pasien Bahan Makanan Kering Paket II RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 1313666425,
+      "tahun": 2019
     },
     {
-      "nama": "Rekonstruksi Jalan Telukan - Sabranglor",
-      "agency_id": "ag-0014",
-      "nilai": 2406988000,
-      "tahun": 2023
+      "nama": "Belanja Barang dan Jasa BLUD - Makan Minuman Pasien Bahan Makanan Kering Paket I RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 761475275,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bantuan Pangan untuk Korban Bencana",
+      "agency_id": "ag-0007",
+      "nilai": 333505000,
+      "tahun": 2021
     }
   ]
 }

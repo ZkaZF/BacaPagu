@@ -1,0 +1,64 @@
+{
+  "id": "vd-4184",
+  "nama": "JAGAD RAYA",
+  "n_kontrak": 8,
+  "total_nilai": 3964443927,
+  "rasio_rata_rata": 0.8595,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 8,
+      "nilai": 3964443927
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pranan - Mojo",
+      "agency_id": "ag-0025",
+      "nilai": 918144000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Trangsan - Ngemplak",
+      "agency_id": "ag-0025",
+      "nilai": 883113000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pranan - Mojo",
+      "agency_id": "ag-0025",
+      "nilai": 663130927,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Gawanan - Klaseman",
+      "agency_id": "ag-0025",
+      "nilai": 490479000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Gayam - Mulur",
+      "agency_id": "ag-0025",
+      "nilai": 371930000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium komputer rusak sedang beserta perabotnya SMP Negeri 3 Nguter (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 244783000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan jalan Kampung Sayemrejo Rt 01  Rw 06, Cebukan Rt 02 Rw 05 dan Pembangunan Talud Jalan Perum GMS Rt. 02 Rw 13",
+      "agency_id": "ag-0025",
+      "nilai": 218892000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kartasura 01 Kecamatan Kartasura (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 173972000,
+      "tahun": 2021
+    }
+  ]
+}

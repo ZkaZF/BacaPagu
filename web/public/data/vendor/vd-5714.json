@@ -1,0 +1,46 @@
+{
+  "id": "vd-5714",
+  "nama": "SARI MULYA MINIMARKET",
+  "n_kontrak": 5,
+  "total_nilai": 5743545030,
+  "rasio_rata_rata": 0.9826,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 5,
+      "nilai": 5743545030
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bahan Makan Pasien ( Bahan Makan Pasien Basah )",
+      "agency_id": "ag-0006",
+      "nilai": 1769965970,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA MAKANAN DAN MINUMAN PADA FASILITAS PELAYANAN URUSAN KESEHATAN (BAHAN MAKAN BASAH)",
+      "agency_id": "ag-0006",
+      "nilai": 1597785550,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENGADAAN BAHAN MAKAN PASIEN ( BAHAN MAKAN BASAH )",
+      "agency_id": "ag-0006",
+      "nilai": 820627500,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA MAKANAN DAN MINUMAN PADA FASILITAS PELAYANAN URUSAN KESEHATAN (BAHAN MAKAN KERING)",
+      "agency_id": "ag-0006",
+      "nilai": 798856000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Bahan Makan Pasien ( Bahan Makan Pasien Kering )",
+      "agency_id": "ag-0006",
+      "nilai": 756310010,
+      "tahun": 2019
+    }
+  ]
+}

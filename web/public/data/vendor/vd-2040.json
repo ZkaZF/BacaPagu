@@ -1,0 +1,45 @@
+{
+  "id": "vd-2040",
+  "nama": "CV KERTAS SEJATI",
+  "n_kontrak": 4,
+  "total_nilai": 14017192637,
+  "rasio_rata_rata": 0.9689,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 10924981075
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3092211562
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Randublatung - Getas Kec. Randublatung/Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 6806484518,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas NGOMBAK - PRIGI",
+      "agency_id": "ag-0009",
+      "nilai": 3092211562,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sidorejo - Kenongogong Kecamatan Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 2349509322,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sambong - Ngroto",
+      "agency_id": "ag-0004",
+      "nilai": 1768987235,
+      "tahun": 2021
+    }
+  ]
+}

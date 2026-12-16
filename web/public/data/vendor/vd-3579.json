@@ -1,0 +1,34 @@
+{
+  "id": "vd-3579",
+  "nama": "Cv. Supri Bibit Sukses Makmur",
+  "n_kontrak": 3,
+  "total_nilai": 1960360520,
+  "rasio_rata_rata": 0.9865,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1960360520
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fasilitas Bantuan sarana Produksi Buah Durian # Durian",
+      "agency_id": "ag-0036",
+      "nilai": 993310520,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bibit Tanaman Pengkayaan Hutan Rakyat dan Pengadaan Bibit Tanaman Untuk Perlindungan Mata Air",
+      "agency_id": "ag-0036",
+      "nilai": 574050000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Jeruk",
+      "agency_id": "ag-0036",
+      "nilai": 393000000,
+      "tahun": 2019
+    }
+  ]
+}

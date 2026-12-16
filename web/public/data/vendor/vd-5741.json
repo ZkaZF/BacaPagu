@@ -1,0 +1,64 @@
+{
+  "id": "vd-5741",
+  "nama": "SETIA PUTRA",
+  "n_kontrak": 8,
+  "total_nilai": 4541859163,
+  "rasio_rata_rata": 0.9198,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 8,
+      "nilai": 4541859163
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET 8 - Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya untuk SDN 4 Genukharjo Kec. Wuryantoro, SDN 2 Pulutan Wetan Kec. Wuryantoro dan Rehabilitasi Ruang Perpustakaan dengan tingkat kerusakan minimal sedang beserta perabotnya untuk SDN 5 Gunungan Kec. Manyaran Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun Anggaran 2022",
+      "agency_id": "ag-0028",
+      "nilai": 801982151,
+      "tahun": 2022
+    },
+    {
+      "nama": "PAKET 12 - Rehabilitasi Ruang Kelas SDN 3 Kepuhsari Kec. Manyaran, SDN 3 Manyaran Kec. Manyaran dan SDN 1 Kepuhsari Kec. Manyaran Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 786393396,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 19 - Rehabilitasi Ruang Kelas SDN 2 Sidorejo Kec. Tirtomoyo, SDN 3 Dlepih Kec. Tirtomoyo, dan SDN 1 Sidorejo Kec. Tirtomoyo Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 695351616,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Penyediaan Sarana Penunjang Pelayanan KB Paket 1 (Rehab Balai Penyuluhan KB Selogiri, Wuryantoro , Manyaran) Dinas PPKB dan P3A Kab. Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 656076000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Penyediaan Sarana Penunjang Pelayanan KB Paket 3 (Rehab Balai Penyuluhan KB Purwantoro, Sidoharjo) Dinas PPKB dan P3A Kab. Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 493881000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 5-Rehabilitasi Ruang Kelas dan Ruang Ibadah SMP Negeri 2 Giritontro",
+      "agency_id": "ag-0028",
+      "nilai": 430000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang Rehabilitasi Ruang Kelas Pembangunan Area Bermain dan Pembangunan  Ruang UKS TK  Siwi Peni I Kecamatan Wonogiri  DAK Fisik Bidang Pendidikan Sub Bidang PAUD Tahun Anggaran 2023.",
+      "agency_id": "ag-0028",
+      "nilai": 402251000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Puskesmas Pembantu Desa Krandegan Kec. Bulukerto",
+      "agency_id": "ag-0028",
+      "nilai": 275924000,
+      "tahun": 2019
+    }
+  ]
+}

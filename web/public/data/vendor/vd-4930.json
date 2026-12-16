@@ -1,0 +1,33 @@
+{
+  "id": "vd-4930",
+  "nama": "PT. INNECO WIRA SAKTI HUTAMA",
+  "n_kontrak": 2,
+  "total_nilai": 18333245079,
+  "rasio_rata_rata": 0.8863,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 10168756652
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 8164488427
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja pembangunan labkes dan Pembangunan gedung IFK",
+      "agency_id": "ag-0016",
+      "nilai": 10168756652,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Fasilitas Layanan Perpustakaan Umum Kabupaten Purworejo (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 8164488427,
+      "tahun": 2021
+    }
+  ]
+}

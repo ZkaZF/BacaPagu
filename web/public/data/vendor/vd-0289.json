@@ -1,34 +1,45 @@
 {
   "id": "vd-0289",
-  "nama": "CV. BINTANG SURYA KENCANA",
-  "n_kontrak": 3,
-  "total_nilai": 1568529449,
-  "rasio_rata_rata": 0.8328,
+  "nama": "CV. ADI PERMANA",
+  "n_kontrak": 4,
+  "total_nilai": 1674646050,
+  "rasio_rata_rata": 0.8041,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 3,
-      "nilai": 1568529449
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 954805500
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 719840550
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan D.I. Jambu (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 567176962,
-      "tahun": 2023
+      "nama": "Pemeliharaan Jl. Cipto Mangunkusumo II Kel. Kaligangsa",
+      "agency_id": "ag-0035",
+      "nilai": 643891600,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Kolam atau bak Pemijahan/induk/ calon induk/ larva/tandon dan Rehabilitasi Saluran Air Pasok dan / Atau Buang (DAK 2023)",
-      "agency_id": "ag-0007",
-      "nilai": 558616000,
-      "tahun": 2023
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SDN 04 Ujungrusi, Adiwerna; Rehabilitasi Ruang Kelas SDN Lemahduwur 02, Adiwerna, Adiwerna; Pembangunan Ruang Kelas Baru SDN Pesarean 01, Adiwerna; Rehabilitasi Ruang Kelas SDN Pesarean 02, Kab. Tegal, Adiwerna.",
+      "agency_id": "ag-0026",
+      "nilai": 373515000,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Sidaurip - Cisumur (Gandrungmangu)",
-      "agency_id": "ag-0007",
-      "nilai": 442736487,
-      "tahun": 2023
+      "nama": "Konsolidasi Penataan Lingkungan Sarana dan Prasarana SDN 03 Prupuk Selatan, Margasari; Rehabilitasi Ruang Kelas SDN 02 Prupuk Selatan, Margasari; Rehabilitasi Ruang Kelas SDN Prupuk Selatan 04 Margasari; Rehabilitasi Ruang Kelas SDN 04 Pakulaut, Margasari",
+      "agency_id": "ag-0026",
+      "nilai": 346325550,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Saluran Jl. Tentara Pelajar Kelurahan Panggung Kecamatan Tegal Timur",
+      "agency_id": "ag-0035",
+      "nilai": 310913900,
+      "tahun": 2019
     }
   ]
 }

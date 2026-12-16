@@ -1,0 +1,56 @@
+{
+  "id": "vd-5861",
+  "nama": "WAHESHNA JAYA UTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 1978366567,
+  "rasio_rata_rata": 0.8119,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 924089440
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 855278089
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 198999038
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sarana dan Utilitas TK Negeri Pedurungan",
+      "agency_id": "ag-0033",
+      "nilai": 637596741,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PAKET 6 KOTA MAGELANG (SLB NEGERI KOTA MAGELANG) DAN KABUPATEN KARANGANYAR (SLB NEGERI CANGAKAN KARANGANYAR) DANA ALOKASI KHUSUS (DAK) FISIK BIDANG PEMBINAAN PENDIDIKAN KHUSUS TAHUN ANGGARAN 2022",
+      "agency_id": "ag-0036",
+      "nilai": 567298098,
+      "tahun": 2022
+    },
+    {
+      "nama": "42_09_01 Pembuatan dan Rehab Lantai Jemur Kebun Benih TP Banyubiru (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 287979991,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Toilet (jamban) Beserta Sanitasinya SMPN 27",
+      "agency_id": "ag-0033",
+      "nilai": 286492699,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Gumuk Desa Rogomulyo - Dusun Lempuyangan Desa Timpik Kec. Susukan (KLW 014)",
+      "agency_id": "ag-0023",
+      "nilai": 198999038,
+      "tahun": 2021
+    }
+  ]
+}

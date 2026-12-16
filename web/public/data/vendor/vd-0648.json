@@ -1,0 +1,58 @@
+{
+  "id": "vd-0648",
+  "nama": "CV. ASSOSIASI TIGA BERSAUDARA (ASTRIDA)",
+  "n_kontrak": 7,
+  "total_nilai": 5114852186,
+  "rasio_rata_rata": 0.9144,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 7,
+      "nilai": 5114852186
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Pasar Bantarkawung pada Pembangunan dan Pengembangan Sarana Distribusi Perdagangan (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 1284934321,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Cipajang Kec. Banjarharjo Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 945145942,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI CENANG 04 KECAMATAN SONGGOM",
+      "agency_id": "ag-0006",
+      "nilai": 741062976,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI LUWUNGGEDE 01 KEC. TANJUNG",
+      "agency_id": "ag-0006",
+      "nilai": 616017771,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik Desa Kebandungan Kec. Bantarkawung Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 545601506,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Desa Blandongan Kec. Banjarharjo Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 500600784,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Tanggeran Kec. Tonjong Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 481488886,
+      "tahun": 2021
+    }
+  ]
+}

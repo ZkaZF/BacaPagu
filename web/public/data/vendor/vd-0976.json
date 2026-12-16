@@ -1,0 +1,70 @@
+{
+  "id": "vd-0976",
+  "nama": "CV BRYAN JAYA PERKASA",
+  "n_kontrak": 9,
+  "total_nilai": 6096868688,
+  "rasio_rata_rata": 0.9965,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 9,
+      "nilai": 6096868688
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Layang Purwosari - sayung (Lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 1437209400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Desa Kuwu ke Desa Getas (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 995398918,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Tlogoboyo - Kalikondang Kab. Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 798521922,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam  Terlindungi Tematik Kematian Ibu dan  Stunting Desa  Kembangan kec. Bonang (DAK  Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 569155036,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa MANGUNREJO Kecamatan Kebonagung (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 516900000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan Sumur Dalam Terlindungi  / Broncaptering Desa Karangrejo Kec.  Bonang (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 496962199,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kebonsari Kecamatan Dempet (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 495840434,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Blerong - Candisari",
+      "agency_id": "ag-0008",
+      "nilai": 488920348,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan IPAS Desa Karangrejo Kec. Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 297960431,
+      "tahun": 2021
+    }
+  ]
+}

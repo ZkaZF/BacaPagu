@@ -1,0 +1,46 @@
+{
+  "id": "vd-1696",
+  "nama": "CV. ILYAS PERMATA USAHA",
+  "n_kontrak": 5,
+  "total_nilai": 1379467565,
+  "rasio_rata_rata": 0.8802,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 1379467565
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dusun Cemanggah Lor Desa Branjang (Jl. Kastono) - Kel. Plalangan Kec. Gunung pati Kota Semarang (UBR 005) Kec. Ungaran Barat - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 398290696,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Cemanggah Kidul Desa Branjang - Desa Pasigitan Kec. Boja Kab. Kendal (UBR 001)",
+      "agency_id": "ag-0023",
+      "nilai": 331952810,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Karang Desa Tegaron - Dusun Doyong Dlimas, Dusun Jrakah Desa Kebondowo (BBR 011)",
+      "agency_id": "ag-0023",
+      "nilai": 237742704,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi saluran/ drainase kawasan alun - alun lama, kec. Ungaran barat",
+      "agency_id": "ag-0023",
+      "nilai": 213024377,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Kawasan Karangkepoh, Gondoriyo, Jambu",
+      "agency_id": "ag-0023",
+      "nilai": 198456978,
+      "tahun": 2022
+    }
+  ]
+}

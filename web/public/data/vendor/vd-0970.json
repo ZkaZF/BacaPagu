@@ -1,0 +1,75 @@
+{
+  "id": "vd-0970",
+  "nama": "CV. BRILLIANT",
+  "n_kontrak": 9,
+  "total_nilai": 16705981685,
+  "rasio_rata_rata": 0.8782,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 12294050750
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 4411930935
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Wadaslintang - Lancar",
+      "agency_id": "ag-0029",
+      "nilai": 8051050769,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jembatan Kali Jali",
+      "agency_id": "ag-0029",
+      "nilai": 3162000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Senjoyo Kab. Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 1833886644,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Logas, Cs No. 24.125.004 Ruas Cangkiran - Boja - Sukorejo KM.SMG 40+350",
+      "agency_id": "ag-0036",
+      "nilai": 1201564927,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Larik Panjang",
+      "agency_id": "ag-0036",
+      "nilai": 800394027,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Jamban CS Ruas Banyuputih - Plantungan",
+      "agency_id": "ag-0036",
+      "nilai": 576085337,
+      "tahun": 2022
+    },
+    {
+      "nama": "Senderan dan Pengaspalan Jalan Bojasari - Selomerto",
+      "agency_id": "ag-0029",
+      "nilai": 482289366,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,50 L/dtk Desa Sitiharjo Kecamatan Garung Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 310952000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jaringan Irigasi Gowong Desa Tempurejo Kec. Kalibawang",
+      "agency_id": "ag-0029",
+      "nilai": 287758615,
+      "tahun": 2019
+    }
+  ]
+}

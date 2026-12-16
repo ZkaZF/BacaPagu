@@ -1,0 +1,58 @@
+{
+  "id": "vd-5767",
+  "nama": "SUBA JAYA",
+  "n_kontrak": 7,
+  "total_nilai": 2903690846,
+  "rasio_rata_rata": 0.8744,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 7,
+      "nilai": 2903690846
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Desa Wagirpandan Kecamatan Rowokele (DAK Penugasan)",
+      "agency_id": "ag-0012",
+      "nilai": 652937978,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Perbaikan Atap Kantor Setda Lantai 3",
+      "agency_id": "ag-0012",
+      "nilai": 583101000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jembatan Masaran, dan Plarikan pada Ruas Jalan Bonosari-Kedungwringin",
+      "agency_id": "ag-0012",
+      "nilai": 554193553,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gedung/Kantor",
+      "agency_id": "ag-0012",
+      "nilai": 374814000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Fasilitas TPA Semali",
+      "agency_id": "ag-0012",
+      "nilai": 357563376,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Sendangdalem Kecamatan Padureso",
+      "agency_id": "ag-0012",
+      "nilai": 196756211,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Gunungsari Kecamatan Karanggayam",
+      "agency_id": "ag-0012",
+      "nilai": 184324728,
+      "tahun": 2022
+    }
+  ]
+}

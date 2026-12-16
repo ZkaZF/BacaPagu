@@ -1,0 +1,34 @@
+{
+  "id": "vd-1265",
+  "nama": "CV. DIENG POWER",
+  "n_kontrak": 3,
+  "total_nilai": 1348265688,
+  "rasio_rata_rata": 0.9931,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 1348265688
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,30 L/dtk  Desa Rejosari Kecamatan Kepil Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 542705650,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,10 L/dtk Desa Tieng Kecamatan Kejajar Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 485453005,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Balai Penyuluhan Pertanian dan Sarana Pendukungnya di BPP Sapuran",
+      "agency_id": "ag-0029",
+      "nilai": 320107033,
+      "tahun": 2023
+    }
+  ]
+}

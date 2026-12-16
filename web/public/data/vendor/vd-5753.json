@@ -1,0 +1,40 @@
+{
+  "id": "vd-5753",
+  "nama": "SINAR BERKAH UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 5021753255,
+  "rasio_rata_rata": 0.8065,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 4,
+      "nilai": 5021753255
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan ruang laboratorium IPA SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang laboratorium komputer SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang tata usaha SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang perpustakaan SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang UKS SMPN 17 (DAK Fisik Reguler 2023),Pembangunan toilet (jamban) SMPN 17 (DAK Fisik Reguler 2023)",
+      "agency_id": "ag-0035",
+      "nilai": 2029592138,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kec. Tegal Selatan Tahap II",
+      "agency_id": "ag-0035",
+      "nilai": 1522648587,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Saluran Alun-alun Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 1074760800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengerukan Saluran Lemah Duwur",
+      "agency_id": "ag-0035",
+      "nilai": 394751730,
+      "tahun": 2022
+    }
+  ]
+}

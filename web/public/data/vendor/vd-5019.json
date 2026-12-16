@@ -1,0 +1,51 @@
+{
+  "id": "vd-5019",
+  "nama": "pt. kemuning wijaya teknik",
+  "n_kontrak": 5,
+  "total_nilai": 2880673454,
+  "rasio_rata_rata": 0.8825,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1866543104
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1014130350
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga Kurang Mampu di Kab. Pati, Kudus dan Jepara",
+      "agency_id": "ag-0036",
+      "nilai": 756627500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Listrik Murah untuk Rumah Tangga Miskin di Kab. Brebes (Paket 1)",
+      "agency_id": "ag-0036",
+      "nilai": 591798104,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tema Penanggulangan Kemiskinan Pelaksana Desa Rajegwesi Kec. Pagerbarang",
+      "agency_id": "ag-0026",
+      "nilai": 549145643,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat Untuk Keluarga Kurang Mampu di Kab. Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 518117500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tema Penanggulangan Kemiskinan Pelaksana Desa Jatiwangi Kec. Pagerbarang",
+      "agency_id": "ag-0026",
+      "nilai": 464984707,
+      "tahun": 2021
+    }
+  ]
+}

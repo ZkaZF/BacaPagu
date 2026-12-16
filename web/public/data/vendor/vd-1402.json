@@ -1,0 +1,40 @@
+{
+  "id": "vd-1402",
+  "nama": "CV. ERA PRATAMA",
+  "n_kontrak": 4,
+  "total_nilai": 1255417200,
+  "rasio_rata_rata": 0.9794,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 1255417200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sarana angkut dan sarana pengolahan sampah di Karimunjawa",
+      "agency_id": "ag-0036",
+      "nilai": 489610000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja modal peralatan dan mesin pengadaan alat laboratorium umum",
+      "agency_id": "ag-0036",
+      "nilai": 274144200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat Laboratorium Lingkungan Hidup",
+      "agency_id": "ag-0036",
+      "nilai": 255673000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Laboratorium Air",
+      "agency_id": "ag-0036",
+      "nilai": 235990000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-4530",
+  "nama": "PT. Archindo Media Karya",
+  "n_kontrak": 3,
+  "total_nilai": 395320013,
+  "rasio_rata_rata": 0.9606,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 395320013
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Pengawasan Rehabilitasi Sedang / Berat Ruang Kelas SD Wilayah Eks Distrik Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 168165000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultan Perencanaan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 116704013,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Peningkatan Jalan Rigid Pancangan - Timbangair (536) Kec. Patimuan, Peningkatan Jalan Gandrungmangu -Ciloning Kec. Gandrungmangu (83), dan Peningkatan Jalan Karanganyar - Karanggedang Kec. Gandrungmangu",
+      "agency_id": "ag-0007",
+      "nilai": 110451000,
+      "tahun": 2019
+    }
+  ]
+}

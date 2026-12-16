@@ -1,0 +1,76 @@
+{
+  "id": "vd-3167",
+  "nama": "CV.RIZKI KURNIA UTAMA",
+  "n_kontrak": 10,
+  "total_nilai": 9546992759,
+  "rasio_rata_rata": 0.9173,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 10,
+      "nilai": 9546992759
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN KEMITIR - DUREN",
+      "agency_id": "ag-0023",
+      "nilai": 1688749000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Yudistira Raya (KAB 454)",
+      "agency_id": "ag-0023",
+      "nilai": 1543251049,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Embung Polobogo Kecamatan Getasan",
+      "agency_id": "ag-0023",
+      "nilai": 1332221529,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Laboratorium Kesehatan",
+      "agency_id": "ag-0023",
+      "nilai": 1313036383,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN GUDANG ARSIP DAN PENATAAN HALAMAN DPU KABUPATEN SEMARANG",
+      "agency_id": "ag-0023",
+      "nilai": 1089000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN KEMASAN - CANDIREJO",
+      "agency_id": "ag-0023",
+      "nilai": 879495000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kalikurmo Bringin",
+      "agency_id": "ag-0023",
+      "nilai": 644138387,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan TPS3R Desa Lanjan Kecamatan Sumowono Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 422853230,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Sruwen 01 Tengaran",
+      "agency_id": "ag-0023",
+      "nilai": 365619193,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI.Kali Duwur Sekunder Duwur",
+      "agency_id": "ag-0023",
+      "nilai": 268628988,
+      "tahun": 2022
+    }
+  ]
+}

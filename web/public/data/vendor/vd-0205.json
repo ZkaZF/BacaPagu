@@ -1,0 +1,101 @@
+{
+  "id": "vd-0205",
+  "nama": "CITRA HARMONI",
+  "n_kontrak": 12,
+  "total_nilai": 4859267930,
+  "rasio_rata_rata": 0.8231,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 1960383700
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 944766000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 928848730
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 528062000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 258570000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 238637500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan kolamisasi pedesaan paket budidaya ikan lele",
+      "agency_id": "ag-0004",
+      "nilai": 944766000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bantuan Material Pembangunan Rumah Baru di Kabupaten Demak",
+      "agency_id": "ag-0036",
+      "nilai": 528759550,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan  Bahan Demplot Budidaya ikan lele",
+      "agency_id": "ag-0009",
+      "nilai": 528062000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bantuan Material Pembangunan Rumah Baru di Kabupaten Grobogan",
+      "agency_id": "ag-0036",
+      "nilai": 445816800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bantuan Material Pembangunan Rumah Baru di Kabupaten Rembang",
+      "agency_id": "ag-0036",
+      "nilai": 390028100,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja barang/ material untuk TMMD Desa Gondoharum Kecamatan Jekulo",
+      "agency_id": "ag-0015",
+      "nilai": 345243800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja barang/material untuk TMMD Desa Undaan Kidul Kecamatan Undaan",
+      "agency_id": "ag-0015",
+      "nilai": 342831500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bantuan Material Pembangunan Rumah Baru di Kabupaten Temanggung",
+      "agency_id": "ag-0036",
+      "nilai": 316626750,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bantuan Material Pembangunan Rumah Baru di kabupaten Klaten",
+      "agency_id": "ag-0036",
+      "nilai": 279152500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Perabot Rehabilitasi Ruang Kelas SMP Negeri Distrik Cilacap (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 258570000,
+      "tahun": 2023
+    }
+  ]
+}

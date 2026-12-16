@@ -1,0 +1,81 @@
+{
+  "id": "vd-3901",
+  "nama": "CV. WAHYU PUTRA",
+  "n_kontrak": 19,
+  "total_nilai": 16175519718,
+  "rasio_rata_rata": 0.9417,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 12,
+      "nilai": 11179292033
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 7,
+      "nilai": 4996227685
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan BLUD - Belanja Modal Rehabilitasi Gedung Thalasemia",
+      "agency_id": "ag-0002",
+      "nilai": 1859574354,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan longsoran  Ruas Jalan Ngliron - kalisari Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 1739175917,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Kidangan",
+      "agency_id": "ag-0004",
+      "nilai": 1611835256,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Longsoran Sungai Grojogan Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1370393149,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Nglawiyan I dan II Ruas Jalan Karangjati - Bangkle Kec. Blora Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1346923670,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Cigrok Kecamatan Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 1275690681,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Panembangan - gununglurah Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1098000719,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Longsoran Sungai Kidangan Kelurahan Jepon Kec. Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 901589192,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Tutup Kecamatan Tunjungan (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 815857196,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan Longsoran Sungai Kunden Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 666643861,
+      "tahun": 2021
+    }
+  ]
+}

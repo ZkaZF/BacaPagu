@@ -1,0 +1,45 @@
+{
+  "id": "vd-3226",
+  "nama": "CV. SAKTI JAYA SAMPOERNA",
+  "n_kontrak": 4,
+  "total_nilai": 5134239740,
+  "rasio_rata_rata": 0.9515,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 4374789740
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 759450000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kembaran - Banyumudal Kec. Kalikajar Kab. Wonosobo (Ruas No. 152)",
+      "agency_id": "ag-0029",
+      "nilai": 2438713200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan ruas bener gadingrejo kepil Ruas No. 172",
+      "agency_id": "ag-0029",
+      "nilai": 974522540,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material Pemeliharaan Jalan",
+      "agency_id": "ag-0029",
+      "nilai": 961554000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Ternak Domba (Pemanfaatan SDG Hewan/Tanaman)",
+      "agency_id": "ag-0027",
+      "nilai": 759450000,
+      "tahun": 2021
+    }
+  ]
+}

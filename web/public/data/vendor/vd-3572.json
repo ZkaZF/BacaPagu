@@ -1,0 +1,64 @@
+{
+  "id": "vd-3572",
+  "nama": "CV. SUMBER WARAS",
+  "n_kontrak": 8,
+  "total_nilai": 5912695088,
+  "rasio_rata_rata": 0.9782,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 8,
+      "nilai": 5912695088
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Wanaraja - Pencatelan",
+      "agency_id": "ag-0001",
+      "nilai": 1859700003,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Mandiraja   Rakit ( III.19 ) ( III   019  ) Mandiraja   Rakit",
+      "agency_id": "ag-0001",
+      "nilai": 1460580058,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Purwasaba - Pagak",
+      "agency_id": "ag-0001",
+      "nilai": 867056183,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Brengkut Desa Gumelem Kulon Kec. Susukan",
+      "agency_id": "ag-0001",
+      "nilai": 685945278,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan jalan ruas jalan Tempuran   Balun Kec. Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 390559440,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan sab desa babadan kecamatan pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 217044594,
+      "tahun": 2022
+    },
+    {
+      "nama": "pembangunan sab desa sokaraja kecamatan pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 217039161,
+      "tahun": 2022
+    },
+    {
+      "nama": "pembangunan sab desa kebondalem kecamatan bawang",
+      "agency_id": "ag-0001",
+      "nilai": 214770371,
+      "tahun": 2022
+    }
+  ]
+}

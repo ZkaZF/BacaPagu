@@ -1,45 +1,34 @@
 {
   "id": "vd-0710",
-  "nama": "CV. MAJU BERSAMA",
-  "n_kontrak": 4,
-  "total_nilai": 4399840974,
-  "rasio_rata_rata": 0.9844,
+  "nama": "CV. BAKTI AGUNG",
+  "n_kontrak": 3,
+  "total_nilai": 1715178686,
+  "rasio_rata_rata": 0.9794,
   "instansi": [
     {
-      "agency_id": "ag-0018",
+      "agency_id": "ag-0005",
       "n": 3,
-      "nilai": 4020001974
-    },
-    {
-      "agency_id": "ag-0014",
-      "n": 1,
-      "nilai": 379839000
+      "nilai": 1715178686
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Bener - TPI Jambean Kecamatan Wonokerto KAB. PEKALONGAN",
-      "agency_id": "ag-0018",
-      "nilai": 2594014000,
-      "tahun": 2023
+      "nama": "Penataan Eks Pasar Sapi",
+      "agency_id": "ag-0005",
+      "nilai": 926266219,
+      "tahun": 2021
     },
     {
-      "nama": "Rehab Berat Gedung Kantor",
-      "agency_id": "ag-0018",
-      "nilai": 1028460593,
-      "tahun": 2023
+      "nama": "Peningkatan SPAM melalui Penambahan Kapasitas dan/atau volume dari sarana dan prasarana SPAM Terbangun (untuk desa Pasca PAMSIMAS Kategori Hijau) Desa Gedangan Kecamatan Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 399511549,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI SIMBANG WETAN",
-      "agency_id": "ag-0018",
-      "nilai": 397527381,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pemeliharaan Rutin Jalan Paket 7",
-      "agency_id": "ag-0014",
-      "nilai": 379839000,
-      "tahun": 2023
+      "nama": "Pemeliharaan Pasar",
+      "agency_id": "ag-0005",
+      "nilai": 389400918,
+      "tahun": 2019
     }
   ]
 }

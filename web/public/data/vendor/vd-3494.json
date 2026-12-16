@@ -1,0 +1,39 @@
+{
+  "id": "vd-3494",
+  "nama": "CV SLAMET SIDOMULYO",
+  "n_kontrak": 3,
+  "total_nilai": 5832609247,
+  "rasio_rata_rata": 0.9382,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 3960366744
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 1872242503
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar Jatinegara",
+      "agency_id": "ag-0026",
+      "nilai": 3960366744,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pasar Tunggoro",
+      "agency_id": "ag-0001",
+      "nilai": 1086276847,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Trotoar Kabupaten Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 785965656,
+      "tahun": 2019
+    }
+  ]
+}

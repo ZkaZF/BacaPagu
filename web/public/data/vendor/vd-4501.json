@@ -1,0 +1,22 @@
+{
+  "id": "vd-4501",
+  "nama": "PT. ANALISA JAYA KONSTRUKSI",
+  "n_kontrak": 1,
+  "total_nilai": 29906270944,
+  "rasio_rata_rata": 0.96,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 29906270944
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung Dan Bangunan  - Belanja Modal Bangunan Gedung Tempat Pertemuan (Konstruksi Hotel Bintang 3)",
+      "agency_id": "ag-0021",
+      "nilai": 29906270944,
+      "tahun": 2022
+    }
+  ]
+}

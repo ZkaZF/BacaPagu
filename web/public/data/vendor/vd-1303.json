@@ -1,0 +1,81 @@
+{
+  "id": "vd-1303",
+  "nama": "CV. DUA CAHAYA",
+  "n_kontrak": 11,
+  "total_nilai": 5719392091,
+  "rasio_rata_rata": 0.9056,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 10,
+      "nilai": 5358793548
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 360598543
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penambahan gedung/ruang baru Puskesmas Kradenan 2 (DAK TA. 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 1389274094,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Drainase  dan Pavingisasi Taman Kuliner Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 1059261010,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 4 GROBOGAN (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 597959828,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kuripan Kec Purwodadi (DAK Bidang Irigasi Tahun 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 494403106,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI LINGKUNGAN SDN 2 SUMURGEDE KEC. GODONG",
+      "agency_id": "ag-0009",
+      "nilai": 438546983,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI JAMBAN SDN 1 SUMURGEDE KEC. GODONG (DAU),REHABILITASI RUANG GURU SD NEGERI 1 SUMURGEDE KEC. GODONG (DAU),REHAB RUANG KELAS SD NEGERI 1 SUMURGEDE KEC. GODONG (DAU),REHABABILITASI PAGAR SDN 1 SUMURGEDE KEC. GODONG (DAU)",
+      "agency_id": "ag-0009",
+      "nilai": 392347653,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi D.I Krandegan desa Krandegan Kec. Puring D.I Kritig Kec. Petanahan",
+      "agency_id": "ag-0012",
+      "nilai": 360598543,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Kunden - Gedangan Kec. Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 334303261,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan/Beton RT I dan RT 2 RW 8, Kelurahan Kunden, Kec. Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 226847623,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Fasilitasi Sarana dan Prasarana Penunjang Sistem Resi Gudang",
+      "agency_id": "ag-0009",
+      "nilai": 225848190,
+      "tahun": 2019
+    }
+  ]
+}

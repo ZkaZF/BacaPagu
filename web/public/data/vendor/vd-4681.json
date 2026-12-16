@@ -1,0 +1,22 @@
+{
+  "id": "vd-4681",
+  "nama": "PT. Cakra Surya Jaya",
+  "n_kontrak": 1,
+  "total_nilai": 5821438434,
+  "rasio_rata_rata": 0.8437,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 5821438434
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pusat Kuliner dan Fashion Sugihwaras Tahap II",
+      "agency_id": "ag-0031",
+      "nilai": 5821438434,
+      "tahun": 2021
+    }
+  ]
+}

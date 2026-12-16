@@ -1,0 +1,81 @@
+{
+  "id": "vd-2983",
+  "nama": "CV. PUTRA PERINTIS",
+  "n_kontrak": 17,
+  "total_nilai": 48171942485,
+  "rasio_rata_rata": 0.9413,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 16,
+      "nilai": 38269037533
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 9902904952
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Gedung Kantor BPPKAD",
+      "agency_id": "ag-0007",
+      "nilai": 14391980179,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Pasar Wage Tahap 1",
+      "agency_id": "ag-0002",
+      "nilai": 9902904952,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi /Peningkatan Kapasitas Struktur Jalan Gandrungmanis - Gintungreja (DAK) (Reguler)",
+      "agency_id": "ag-0007",
+      "nilai": 6403772412,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Gedung DPRD Kabupaten Cilacap (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 4181192535,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan  Surusunda - Bengbulang (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 1946991345,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Kedungwadas - Citembong (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 1871364963,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Gandrungmanis - Gintungreja(546)(Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 1442071141,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Nusawungu - Kedungbenda (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 1397487860,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Patimuan - Purwodadi (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 964423154,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Lingkar SMPN 2 Gandrungmangu (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 936442603,
+      "tahun": 2021
+    }
+  ]
+}

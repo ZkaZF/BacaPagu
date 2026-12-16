@@ -1,44 +1,58 @@
 {
   "id": "vd-1373",
-  "nama": "legacy",
-  "n_kontrak": 3,
-  "total_nilai": 1079280000,
-  "rasio_rata_rata": 0.9733,
+  "nama": "CV DYNA TAMA KONSTRUKSI",
+  "n_kontrak": 7,
+  "total_nilai": 6256730102,
+  "rasio_rata_rata": 0.8997,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 1,
-      "nilai": 410880000
-    },
-    {
-      "agency_id": "ag-0007",
-      "n": 1,
-      "nilai": 364400000
-    },
-    {
-      "agency_id": "ag-0017",
-      "n": 1,
-      "nilai": 304000000
+      "agency_id": "ag-0012",
+      "n": 7,
+      "nilai": 6256730102
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Sewa Kendaraan Bermotor Penumpang",
-      "agency_id": "ag-0002",
-      "nilai": 410880000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kr. Pucung/Bron Desa Demangsari, Kec. Ayah (112,57 Ha) (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 1550555686,
+      "tahun": 2021
     },
     {
-      "nama": "Sewa Kendaraan Darat di Luar Kota Wilayah Jateng dan DIY",
-      "agency_id": "ag-0007",
-      "nilai": 364400000,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Gentan - Miritpetikusan",
+      "agency_id": "ag-0012",
+      "nilai": 1224000452,
+      "tahun": 2022
     },
     {
-      "nama": "Pengadaan Sewa Bus untuk Kegiatan Haji Kabupaten Pati Tahun 2023",
-      "agency_id": "ag-0017",
-      "nilai": 304000000,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Kantor Korwil Kec. Rowokele",
+      "agency_id": "ag-0012",
+      "nilai": 1093731462,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Pondasi, Beton, dan Drainase",
+      "agency_id": "ag-0012",
+      "nilai": 986783353,
+      "tahun": 2022
+    },
+    {
+      "nama": "Hibah Bahan Baku Bangunan Padat Karya Pembangunan Sarana Dapur Bersih Produksi Gula Semut Untuk Perkumpulan Kelompok Tani Nira Budi Rahayu, Desa Giyanti, Kecamatan Rowokele (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 555621000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja pemeliharaan jalan aspal RW 02 dusun Dampit (540 meter); RT.04 RW.02 (279 meter); RW.01 dusun Karangasem (340 meter); jalan Barito RT 05, RT 06 RW 01 (280 meter) & gang Bengawan RW 01 dusun Karangasem (300 meter) Kelurahan Plarangan",
+      "agency_id": "ag-0012",
+      "nilai": 460799000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung BLK (Kej.Listrik), Tahap III",
+      "agency_id": "ag-0012",
+      "nilai": 385239149,
+      "tahun": 2019
     }
   ]
 }

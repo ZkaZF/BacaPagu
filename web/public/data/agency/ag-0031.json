@@ -3,21 +3,21 @@
   "nama": "Pemda Kota Pekalongan",
   "tipe": "kota",
   "wilayah": "Jawa Tengah",
-  "n_paket": 36,
-  "total_nilai": 61645648228,
+  "n_paket": 302,
+  "total_nilai": 339766912740,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.2195,
+      "nilai": 0.0573,
       "skor": 0.0,
-      "n": 36,
+      "n": 302,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.0833,
+      "nilai": 0.0596,
       "skor": 0.0,
-      "n": 36,
+      "n": 302,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1263",
-      "nilai": 13534075259,
-      "porsi": 0.2195,
+      "vendor_id": "vd-5009",
+      "nilai": 19453460537,
+      "porsi": 0.0573,
       "n": 1
     },
     {
-      "vendor_id": "vd-1287",
-      "nilai": 9785793639,
-      "porsi": 0.1587,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0931",
-      "nilai": 8365458759,
-      "porsi": 0.1357,
+      "vendor_id": "vd-4039",
+      "nilai": 14164323963,
+      "porsi": 0.0417,
       "n": 2
     },
     {
-      "vendor_id": "vd-1344",
-      "nilai": 4908288108,
-      "porsi": 0.0796,
+      "vendor_id": "vd-3954",
+      "nilai": 13534075259,
+      "porsi": 0.0398,
       "n": 1
     },
     {
-      "vendor_id": "vd-1202",
-      "nilai": 4379221893,
-      "porsi": 0.071,
+      "vendor_id": "vd-5287",
+      "nilai": 11449744302,
+      "porsi": 0.0337,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-0144",
+      "nilai": 9553846677,
+      "porsi": 0.0281,
       "n": 1
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 80,
+      "nilai": 88672454300
+    },
+    {
+      "tahun": 2020,
+      "n": 29,
+      "nilai": 36915651388
+    },
+    {
+      "tahun": 2021,
+      "n": 87,
+      "nilai": 65334389107
+    },
+    {
+      "tahun": 2022,
+      "n": 70,
+      "nilai": 87198769717
+    },
     {
       "tahun": 2023,
       "n": 36,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pekerjaan Penataan Drainase dan Bangunan Pengendali Banjir Kecamatan Pekalongan Utara (Bankeu)",
+      "vendor_id": "vd-5009",
+      "nilai": 19453460537,
+      "tahun": 2022
+    },
+    {
       "nama": "Pengadaan Sarana Fasilitas Pelayanan Kesehatan- Pembangunan IBS (DAK)",
-      "vendor_id": "vd-1263",
+      "vendor_id": "vd-3954",
       "nilai": 13534075259,
       "tahun": 2023
     },
     {
+      "nama": "Pembangunan Jalan Tembus Dr. Sutomo - Komodor Adi Sucipto (Frontage Road) Tahap II",
+      "vendor_id": "vd-5287",
+      "nilai": 11449744302,
+      "tahun": 2019
+    },
+    {
       "nama": "Pembangunan Gedung Layanan Perpustakaan",
-      "vendor_id": "vd-1287",
+      "vendor_id": "vd-4039",
       "nilai": 9785793639,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Saluran Drainase dan Bangunan Pengendali Banjir Sub Sistem Banger Lama Kota Pekalongan (Bankeu)",
-      "vendor_id": "vd-0931",
-      "nilai": 4939999087,
-      "tahun": 2023
+      "nama": "Belanja Modal Pengadaan Konstruksi/Pembelian*) - Bangunan-Pembangunan Gedung ICU (DAK) dan Finishing Gedung IGD (BLUD) Konsolidasi",
+      "vendor_id": "vd-0144",
+      "nilai": 9553846677,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi Saluran Drainase dan Bangunan Pengendali Banjir Sub Sistem Banger Hilir (Bankeu)",
-      "vendor_id": "vd-1344",
-      "nilai": 4908288108,
-      "tahun": 2023
+      "nama": "Pembangunan Jalan Tembus Dr. Sutomo - Komodor Adisucipto (Frontage Road) Tahap III",
+      "vendor_id": "vd-0171",
+      "nilai": 9355963372,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan Fasilitas Kesehatan Lainnya (gedung laboratorium BSL-2)",
-      "vendor_id": "vd-1202",
-      "nilai": 4379221893,
-      "tahun": 2023
+      "nama": "Pembangunan gedung IGD (Pembangunan sarana prasarana RSUD Bendan -DAK)",
+      "vendor_id": "vd-3291",
+      "nilai": 7508119213,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Samudra Pasai (Bankeu)",
-      "vendor_id": "vd-0931",
-      "nilai": 3425459672,
-      "tahun": 2023
+      "nama": "Pembangunan Pasar (Pembangunan Pusat Kuliner Fashion Sugihwaras)",
+      "vendor_id": "vd-3614",
+      "nilai": 5982785653,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Stasiun Pompa Pasirkratonkramat Sisi Barat Sungai Bremi",
-      "vendor_id": "vd-0228",
-      "nilai": 1950353375,
-      "tahun": 2023
+      "nama": "Pembangunan Pusat Kuliner dan Fashion Sugihwaras Tahap II",
+      "vendor_id": "vd-4681",
+      "nilai": 5821438434,
+      "tahun": 2021
     },
     {
-      "nama": "1.01.02.2.02.12 Pembangunan Ruang Kelas SMPN 6 Pekalongan",
-      "vendor_id": "vd-0814",
-      "nilai": 1475451803,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehab Ruang Kelas, Pembangunan Ruang TIK, Pembangunan WC SKB Kota Pekalongan (DAK) dan Pembangunan Ruang Guru dan Kepsek SKB Kota Pekalongan (APBD)",
-      "vendor_id": "vd-0801",
-      "nilai": 1372613167,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Bangunan Kesehatan  - Rehabilitasi Pustu Degayu",
-      "vendor_id": "vd-0925",
-      "nilai": 1317900170,
-      "tahun": 2023
+      "nama": "Pengadaan Dan Pemasangan Pipa Jaringan Distribusi Bagi (JDB) Pendukung SPAM REG PETANGLONG",
+      "vendor_id": "vd-4423",
+      "nilai": 5389328309,
+      "tahun": 2019
     }
   ]
 }

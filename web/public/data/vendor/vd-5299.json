@@ -1,0 +1,75 @@
+{
+  "id": "vd-5299",
+  "nama": "PT. PUTRA WALI MANDIRI",
+  "n_kontrak": 9,
+  "total_nilai": 60507370460,
+  "rasio_rata_rata": 0.9856,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 7,
+      "nilai": 52165170217
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 8342200243
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan se Kecamatan Batur",
+      "agency_id": "ag-0001",
+      "nilai": 24849352953,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan se Kecamatan. Rakit",
+      "agency_id": "ag-0001",
+      "nilai": 8270305631,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Punggelan",
+      "agency_id": "ag-0001",
+      "nilai": 5802664505,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Binangun - Wonosroyo (267)",
+      "agency_id": "ag-0029",
+      "nilai": 4879239438,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Rest Area Telaga Sewiwi",
+      "agency_id": "ag-0001",
+      "nilai": 3567309252,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Banjarmangu   Rakit ( III.17 )  ( III   017 ) Banjarmangu   Rakit",
+      "agency_id": "ag-0001",
+      "nilai": 3473588376,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan di Ruas No. 234 Sempol  Wonosroyo Kecamatan Sukoharjo",
+      "agency_id": "ag-0029",
+      "nilai": 3462960805,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Puskesmas Susukan 1",
+      "agency_id": "ag-0001",
+      "nilai": 3317517390,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Rakit",
+      "agency_id": "ag-0001",
+      "nilai": 2884432110,
+      "tahun": 2021
+    }
+  ]
+}

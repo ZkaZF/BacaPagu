@@ -1,57 +1,69 @@
 {
   "id": "vd-0937",
-  "nama": "CV. PUTRA GRAHA PERMAI",
-  "n_kontrak": 6,
-  "total_nilai": 10980594513,
-  "rasio_rata_rata": 0.8994,
+  "nama": "CV. BINTANG PERWIRA",
+  "n_kontrak": 8,
+  "total_nilai": 17302396585,
+  "rasio_rata_rata": 0.8471,
   "instansi": [
     {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 8710599000
+      "agency_id": "ag-0020",
+      "n": 7,
+      "nilai": 15605507000
     },
     {
-      "agency_id": "ag-0004",
-      "n": 5,
-      "nilai": 2269995513
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1696889585
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan SPAM Regional Keburejo (DAK) Paket 5",
-      "agency_id": "ag-0036",
-      "nilai": 8710599000,
-      "tahun": 2023
+      "nama": "Pembangunan gedung DPRD",
+      "agency_id": "ag-0020",
+      "nilai": 6171000000,
+      "tahun": 2019
     },
     {
-      "nama": "PERLUASAN SPAM JARINGAN PERPIPAAN DESA KARANGBOYO KEC. CEPU",
-      "agency_id": "ag-0004",
-      "nilai": 702792223,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Soekarno-Hatta ( DAK Reguler )",
+      "agency_id": "ag-0020",
+      "nilai": 3325719000,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Bogorejo - Singonegoro Kec. Bogorejo/Jiken",
-      "agency_id": "ag-0004",
-      "nilai": 431497459,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Letkol Isdiman",
+      "agency_id": "ag-0020",
+      "nilai": 2911217000,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Balong - Bangkerep - Kedungwaru",
-      "agency_id": "ag-0004",
-      "nilai": 430852542,
-      "tahun": 2023
+      "nama": "Rehab Gedung SMPN 2 Pemalang (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 1696889585,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan dengan paving Kelurahan Balun Lorong II Barat Kecamatan Cepu KAB. BLORA",
-      "agency_id": "ag-0004",
-      "nilai": 386989527,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Pagembrungan - Bandingan",
+      "agency_id": "ag-0020",
+      "nilai": 1297000000,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan dengan Paving RW.001 Kelurahan Ngelo Kecamatan Cepu KAB. BLORA",
-      "agency_id": "ag-0004",
-      "nilai": 317863762,
-      "tahun": 2023
+      "nama": "Pembangunan Rumah Dinas",
+      "agency_id": "ag-0020",
+      "nilai": 887871000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Selakambang - Sidareja",
+      "agency_id": "ag-0020",
+      "nilai": 615000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gondang - Sirandu",
+      "agency_id": "ag-0020",
+      "nilai": 397700000,
+      "tahun": 2022
     }
   ]
 }

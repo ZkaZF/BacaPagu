@@ -3,21 +3,21 @@
   "nama": "Pemda Kota Salatiga",
   "tipe": "kota",
   "wilayah": "Jawa Tengah",
-  "n_paket": 49,
-  "total_nilai": 44727809745,
+  "n_paket": 337,
+  "total_nilai": 425453545540,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.1586,
+      "nilai": 0.0923,
       "skor": 0.0,
-      "n": 49,
+      "n": 337,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.0204,
+      "nilai": 0.0445,
       "skor": 0.0,
-      "n": 49,
+      "n": 337,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-0176",
-      "nilai": 7095855000,
-      "porsi": 0.1586,
+      "vendor_id": "vd-4551",
+      "nilai": 39289095365,
+      "porsi": 0.0923,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-5140",
+      "nilai": 24706729000,
+      "porsi": 0.0581,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-4921",
+      "nilai": 21271300000,
+      "porsi": 0.05,
       "n": 1
     },
     {
-      "vendor_id": "vd-0497",
-      "nilai": 5288586000,
-      "porsi": 0.1182,
+      "vendor_id": "vd-4913",
+      "nilai": 19379470000,
+      "porsi": 0.0456,
       "n": 1
     },
     {
-      "vendor_id": "vd-1622",
-      "nilai": 4972688000,
-      "porsi": 0.1112,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1194",
-      "nilai": 3736567000,
-      "porsi": 0.0835,
+      "vendor_id": "vd-1548",
+      "nilai": 13901723486,
+      "porsi": 0.0327,
       "n": 5
-    },
-    {
-      "vendor_id": "vd-0994",
-      "nilai": 2693343000,
-      "porsi": 0.0602,
-      "n": 2
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 87,
+      "nilai": 103451925585
+    },
+    {
+      "tahun": 2020,
+      "n": 78,
+      "nilai": 125560915546
+    },
+    {
+      "tahun": 2021,
+      "n": 59,
+      "nilai": 84977123998
+    },
+    {
+      "tahun": 2022,
+      "n": 64,
+      "nilai": 66735770666
+    },
     {
       "tahun": 2023,
       "n": 49,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Belanja Pembangunan Pasar Rejosari",
+      "vendor_id": "vd-4921",
+      "nilai": 21271300000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Ruang IBS",
+      "vendor_id": "vd-4913",
+      "nilai": 19379470000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi Lapangan Pancasila",
+      "vendor_id": "vd-4551",
+      "nilai": 16955783000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Paket I (DAK)",
+      "vendor_id": "vd-5140",
+      "nilai": 13798600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Suporting Unit DPRD",
+      "vendor_id": "vd-4551",
+      "nilai": 9777773000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Alun-Alun (TWSS)",
+      "vendor_id": "vd-5558",
+      "nilai": 9538619079,
+      "tahun": 2021
+    },
+    {
+      "nama": "Drainase Jalan Argoboga Kel. Ledok (Bankeu)",
+      "vendor_id": "vd-1875",
+      "nilai": 8546831000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Taman Kompak Cerdas Lanjutan",
+      "vendor_id": "vd-4343",
+      "nilai": 7462476363,
+      "tahun": 2021
+    },
+    {
       "nama": "Penambahan Jaringan SPAM Kaligojek Jaringan Kel. Kumpulrejo",
-      "vendor_id": "vd-0176",
+      "vendor_id": "vd-0603",
       "nilai": 7095855000,
       "tahun": 2023
     },
     {
-      "nama": "Pemeliharaan Berkala Jalan Paket III",
-      "vendor_id": "vd-0497",
-      "nilai": 5288586000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi Jalan Jl. Argoboga Kec. Argomulyo Kota Salatiga",
-      "vendor_id": "vd-1622",
-      "nilai": 4972688000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pengadaan Sarana dan Prasarana Perpustakaan Penataan Lingkungan Taman dan Talud Dinas Perpustakaan dan Kearsipan Kota Salatiga Tahun 2023",
-      "vendor_id": "vd-1371",
-      "nilai": 2257442319,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penggantian Jembatan Tritis Baru (Penghubung Kel. Ledok dan Kel. Sidorejo Kidul)",
-      "vendor_id": "vd-1194",
-      "nilai": 2197862000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Pancasila (Lingkar Alun-alun Salatiga)",
-      "vendor_id": "vd-0994",
-      "nilai": 1524173000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Struktur Jalan Argosari Raya (Segmen Traffic Light JLS-Kelurahan Randuacir)",
-      "vendor_id": "vd-0022",
-      "nilai": 1361328000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung BPBD",
-      "vendor_id": "vd-0730",
-      "nilai": 1211992000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pemeliharaan Berkala Jalan Paket II",
-      "vendor_id": "vd-0994",
-      "nilai": 1169170000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penyempurnaan Sarana dan Prasarana Pasar Rejosari",
-      "vendor_id": "vd-0730",
-      "nilai": 1124199000,
-      "tahun": 2023
+      "nama": "Pembangunan Zona Sanitary Landfill Baru TPA Ngronggo",
+      "vendor_id": "vd-4666",
+      "nilai": 6971246000,
+      "tahun": 2020
     }
   ]
 }

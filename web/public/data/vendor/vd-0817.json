@@ -1,22 +1,70 @@
 {
   "id": "vd-0817",
-  "nama": "CV. NIRWANA",
-  "n_kontrak": 1,
-  "total_nilai": 332310457,
-  "rasio_rata_rata": 0.95,
+  "nama": "CV. BERAMAL",
+  "n_kontrak": 9,
+  "total_nilai": 6418651299,
+  "rasio_rata_rata": 0.9966,
   "instansi": [
     {
-      "agency_id": "ag-0005",
-      "n": 1,
-      "nilai": 332310457
+      "agency_id": "ag-0008",
+      "n": 9,
+      "nilai": 6418651299
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penggantian Jembatan Gumukan Desa Jatilawang Kecamatan Wonosamodro",
-      "agency_id": "ag-0005",
-      "nilai": 332310457,
+      "nama": "Pembangunan Jalan Gemulak - Timbulsloko Kec. Sayung Kab. Demak ( Ruas No. 261 ) ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1997792032,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Purwosari - Morosari (Lanjutan) (Ruas no.57)",
+      "agency_id": "ag-0008",
+      "nilai": 968126140,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan desa Wonorejo Kec.Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 737805535,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN DI RT 02, 03, 05, 06, 08 RW 02 (TERENDAM ROB) DUKUH SIDORAWUH DESA SIDOGEMAH KEC. SAYUNG",
+      "agency_id": "ag-0008",
+      "nilai": 498664384,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Desa Dombo - Bulusari",
+      "agency_id": "ag-0008",
+      "nilai": 493904380,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Temuroso - Pidodo",
+      "agency_id": "ag-0008",
+      "nilai": 487464091,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dukuh Dempet - Tugu Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 478363839,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Barang Yang Akan Diserahkan Kepada Masyarakat - Pembuatan Rumah Mesin Pompa Air dan Pengadaan Pompa Air 24 PK",
+      "agency_id": "ag-0008",
+      "nilai": 458662021,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Penceng Menuju Gedung Pamer Mranggen, Kab. Demak, Mranggen, Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 297868877,
+      "tahun": 2022
     }
   ]
 }

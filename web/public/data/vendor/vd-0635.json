@@ -1,0 +1,76 @@
+{
+  "id": "vd-0635",
+  "nama": "ashraf (cv)",
+  "n_kontrak": 12,
+  "total_nilai": 7017298567,
+  "rasio_rata_rata": 0.7865,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 12,
+      "nilai": 7017298567
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bandingan - Kejobong",
+      "agency_id": "ag-0020",
+      "nilai": 1821000306,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Purbalingga - Kutasari",
+      "agency_id": "ag-0020",
+      "nilai": 1131578000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Rabak Kec. Kalimanah",
+      "agency_id": "ag-0020",
+      "nilai": 796777000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cipawon - Karangcengis",
+      "agency_id": "ag-0020",
+      "nilai": 647940261,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Krangean - Langkap",
+      "agency_id": "ag-0020",
+      "nilai": 578404000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Karangjengkol - Limpaktepus",
+      "agency_id": "ag-0020",
+      "nilai": 422907000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kapasitas dan Struktur Jalan Banjaran - Galuh - Wirasana",
+      "agency_id": "ag-0020",
+      "nilai": 336813000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi jaringan irigasi dan rawa DI Sikembang I (DAK) Kec. Karangreja",
+      "agency_id": "ag-0020",
+      "nilai": 279899000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Makam - Tepus",
+      "agency_id": "ag-0020",
+      "nilai": 275264000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Drainase Jalan Bajong - Panican",
+      "agency_id": "ag-0020",
+      "nilai": 274200000,
+      "tahun": 2021
+    }
+  ]
+}

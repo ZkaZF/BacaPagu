@@ -1,0 +1,69 @@
+{
+  "id": "vd-4231",
+  "nama": "Karya Abadi",
+  "n_kontrak": 8,
+  "total_nilai": 10247453233,
+  "rasio_rata_rata": 0.8091,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 7,
+      "nilai": 8847576281
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1399876952
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung SCJ",
+      "agency_id": "ag-0033",
+      "nilai": 4270000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 8 Kabupaten Demak (SMAN 1 Wedung Kab. Demak) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1399876952,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan Drainase Pasar Bulu",
+      "agency_id": "ag-0033",
+      "nilai": 1394462958,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 34",
+      "agency_id": "ag-0033",
+      "nilai": 957017639,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMPN 40 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 722216345,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan dan Perbaikan Sarana dan Prasarana Lingkungan Permukiman Kumuh Kawasan Karanganyar Tugu",
+      "agency_id": "ag-0033",
+      "nilai": 717090599,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Gebangsari 03",
+      "agency_id": "ag-0033",
+      "nilai": 399288739,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Kolam dan Saluran Minapolitan di Kecamatan Gunungpati",
+      "agency_id": "ag-0033",
+      "nilai": 387500001,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "vd-3004",
+  "nama": "CV. PUTRA TUNGGAL TRANS",
+  "n_kontrak": 11,
+  "total_nilai": 8345668984,
+  "rasio_rata_rata": 0.8465,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 2057349650
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 1911533800
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1738780824
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 1598423860
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 601647750
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 437933100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Rutin Jalan Pengadaan Aspal Pen 60/70",
+      "agency_id": "ag-0017",
+      "nilai": 1598423860,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Drum Pertamina",
+      "agency_id": "ag-0027",
+      "nilai": 1001586300,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Penetrasi 60/70",
+      "agency_id": "ag-0002",
+      "nilai": 952331160,
+      "tahun": 2020
+    },
+    {
+      "nama": "Aspal Drum",
+      "agency_id": "ag-0027",
+      "nilai": 909947500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Aspal Penetrasi 60/70",
+      "agency_id": "ag-0002",
+      "nilai": 786449664,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan aspal drum",
+      "agency_id": "ag-0020",
+      "nilai": 601647750,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Aspal",
+      "agency_id": "ag-0018",
+      "nilai": 574942500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Aspal Drum",
+      "agency_id": "ag-0018",
+      "nilai": 566918000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Drum Paket 2",
+      "agency_id": "ag-0018",
+      "nilai": 460605600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal Drum",
+      "agency_id": "ag-0018",
+      "nilai": 454883550,
+      "tahun": 2022
+    }
+  ]
+}

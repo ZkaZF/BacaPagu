@@ -1,0 +1,101 @@
+{
+  "id": "vd-4970",
+  "nama": "PT Kala Prana konsultan",
+  "n_kontrak": 22,
+  "total_nilai": 5074761451,
+  "rasio_rata_rata": 0.9132,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 10,
+      "nilai": 2318543875
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 932371000
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 824195000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 628738000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 195196100
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 175717476
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultan Perencanaan/Belanja Jasa Master Plan dan DED RS Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 662541000,
+      "tahun": 2019
+    },
+    {
+      "nama": "DED Gedung DPRD",
+      "agency_id": "ag-0021",
+      "nilai": 452232000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsultansi Manajemen Konstruksi Pembangunan Gedung Pertemuan (Tahap IV)",
+      "agency_id": "ag-0014",
+      "nilai": 396913800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsultan Pengawas Pembangunan Pasar Rejosari",
+      "agency_id": "ag-0032",
+      "nilai": 336380000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Manajemen Konstruksi Pembangunan Gedung Pertemuan (Tahap V)",
+      "agency_id": "ag-0014",
+      "nilai": 315009675,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsultansi Manajemen Konstruksi Pembangunan Gedung Sekretariat DPRD (Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 244475000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsultansi Manajemen Konstruksi Pembangunan Gedung Kantor Dinas Komunikasi dan Informatika (Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 198027500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Manajemen Konstruksi Pembangunan Gedung Kantor Kecamatan Kemalang",
+      "agency_id": "ag-0014",
+      "nilai": 197532500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsultansi Manajemen Konstruksi Penataan Lingkungan Alun-Alun Kabupaten Klaten",
+      "agency_id": "ag-0014",
+      "nilai": 197069400,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengawasan Pembangunan Gedung Kantor Mall Pelayanan Publik",
+      "agency_id": "ag-0024",
+      "nilai": 195196100,
+      "tahun": 2020
+    }
+  ]
+}

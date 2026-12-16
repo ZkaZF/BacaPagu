@@ -1,0 +1,34 @@
+{
+  "id": "vd-3463",
+  "nama": "CV.SINAR MENTARI",
+  "n_kontrak": 3,
+  "total_nilai": 1632855059,
+  "rasio_rata_rata": 0.9962,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 1632855059
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Gedung PMI Kab. Demak",
+      "agency_id": "ag-0008",
+      "nilai": 946010973,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) SMP Negeri 2 Wonosalam",
+      "agency_id": "ag-0008",
+      "nilai": 438501782,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN DESA SIDOGEMAH KECAMATAN SAYUNG",
+      "agency_id": "ag-0008",
+      "nilai": 248342304,
+      "tahun": 2019
+    }
+  ]
+}

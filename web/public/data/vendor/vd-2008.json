@@ -1,0 +1,76 @@
+{
+  "id": "vd-2008",
+  "nama": "CV. KAWAN KITA",
+  "n_kontrak": 15,
+  "total_nilai": 13726042305,
+  "rasio_rata_rata": 0.9962,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 15,
+      "nilai": 13726042305
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN DESA KUWU - DESA JATISONO KEC. DEMPET KAB. DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1494318467,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan kramat-harjowinangun kec. Dempet Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1494274648,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN SAYUNG-JETAKSARI ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997709362,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Desa Harjowinangun - Desa Sidomulyo ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997353462,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kotaan - Bermi ( Ruas No. 161 ) ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997314102,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sayung - Kalisari ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997277797,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Banjarsari - Wonoketingal (Ruas No.140) ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997245694,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Baleromo - Kebonsari (Ruas No. 121) (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 997163736,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN KRAJANBOGO-JATIMULYO ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997105445,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kunir - Baleromo Kec. Dempet (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 996243761,
+      "tahun": 2019
+    }
+  ]
+}

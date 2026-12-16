@@ -1,0 +1,40 @@
+{
+  "id": "vd-2443",
+  "nama": "CV. MITRA USAHA SEJATI",
+  "n_kontrak": 4,
+  "total_nilai": 2211643635,
+  "rasio_rata_rata": 0.9825,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 2211643635
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN SALURAN DRAINASE JALAN KARIMUNJAWA - KEMOJAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 996161000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Sarana Prasarana Destinasi Wisata Benteng Portugis",
+      "agency_id": "ag-0010",
+      "nilai": 536141237,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Rusunawa",
+      "agency_id": "ag-0010",
+      "nilai": 459955800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang Laboratorium IPA SMPN 1 Keling (DAK SMP 2021)",
+      "agency_id": "ag-0010",
+      "nilai": 219385598,
+      "tahun": 2021
+    }
+  ]
+}

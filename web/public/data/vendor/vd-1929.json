@@ -1,0 +1,57 @@
+{
+  "id": "vd-1929",
+  "nama": "CV. KARYA CEMERLANG",
+  "n_kontrak": 6,
+  "total_nilai": 9168370571,
+  "rasio_rata_rata": 0.9128,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 5784348777
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 3384021794
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung Mako Polres Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 5784348777,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Bangunan Kesehatan Poliklinik RSUD dr. Soedirman Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 1031814870,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Kamar Mandi, Warung Dan Fasilitas Sarpras Obwis PAP Krakal",
+      "agency_id": "ag-0012",
+      "nilai": 840051632,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Guru, dan Ruang Tata Usaha SMPN 2 Karanggayam (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 562674651,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gudang RSUD dr. Soedirman Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 513758126,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi D.I Gudean, Desa Logandu, Kec. Karanggayam",
+      "agency_id": "ag-0012",
+      "nilai": 435722515,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-2765",
+  "nama": "CV PERLINDUNGAN CILACAP",
+  "n_kontrak": 6,
+  "total_nilai": 4852566506,
+  "rasio_rata_rata": 0.9338,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 4852566506
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cigaru - Nyakra (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 1348758394,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan  Cigaru - Nyakra (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 939636508,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Caruy - Kutasari (Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 938877296,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Cilalal (Kedungwadas)(Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 891707877,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungwringin - Tinggarjaya(14)(Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 484372148,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi D.I Cibeet, Rehabilitasi D.I Tajur Sereh",
+      "agency_id": "ag-0007",
+      "nilai": 249214283,
+      "tahun": 2023
+    }
+  ]
+}

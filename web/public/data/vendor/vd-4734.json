@@ -1,0 +1,22 @@
+{
+  "id": "vd-4734",
+  "nama": "PT. DARLIN AUDIYA",
+  "n_kontrak": 1,
+  "total_nilai": 33764830292,
+  "rasio_rata_rata": 0.8894,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 33764830292
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor (Belanja Fisik Pembangunan/Revitalisasi Pasar Nglangon)",
+      "agency_id": "ag-0024",
+      "nilai": 33764830292,
+      "tahun": 2022
+    }
+  ]
+}

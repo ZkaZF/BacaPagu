@@ -1,0 +1,40 @@
+{
+  "id": "vd-1730",
+  "nama": "CV. INDRA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 4437327000,
+  "rasio_rata_rata": 0.9284,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 4437327000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Olahraga (Pengurugan Tanah Lokasi GOR Type B)",
+      "agency_id": "ag-0025",
+      "nilai": 1745200000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Water Park Pakujoyo",
+      "agency_id": "ag-0025",
+      "nilai": 1668220000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Tanah untuk Bangunan Gedung Perdagangan/ Perusahaan (Pengurugan Tanah Factory Sharing)",
+      "agency_id": "ag-0025",
+      "nilai": 659747000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengelolaan Ruang terbuka Hijau (RTH)-Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Taman (Rehab RTH Jalan Jenderal Sudirman Sukoharjo)",
+      "agency_id": "ag-0025",
+      "nilai": 364160000,
+      "tahun": 2022
+    }
+  ]
+}

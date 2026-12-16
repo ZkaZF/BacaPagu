@@ -1,0 +1,34 @@
+{
+  "id": "vd-2880",
+  "nama": "CV. PULUNG MANUNGGAL",
+  "n_kontrak": 3,
+  "total_nilai": 1925318013,
+  "rasio_rata_rata": 0.996,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 1925318013
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Mrisen - Bolo ( Ruas No. 299 ) ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 996510904,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Mutih kulon - Tedunan Wedung (Ruas No. 281)",
+      "agency_id": "ag-0008",
+      "nilai": 482944308,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan penghubung Kangkung - Kalitengah Mranggen Demak",
+      "agency_id": "ag-0008",
+      "nilai": 445862801,
+      "tahun": 2020
+    }
+  ]
+}

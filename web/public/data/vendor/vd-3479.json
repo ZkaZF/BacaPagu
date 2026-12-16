@@ -1,0 +1,75 @@
+{
+  "id": "vd-3479",
+  "nama": "CV. Sinergi Utama",
+  "n_kontrak": 9,
+  "total_nilai": 8770189869,
+  "rasio_rata_rata": 0.829,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 8,
+      "nilai": 5865451974
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 2904737895
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Stasiun Pompa Tirto Bremi Barat (Kampung Baru) (Bankeu)",
+      "agency_id": "ag-0031",
+      "nilai": 2904737895,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Kelurahan Ngadirgo",
+      "agency_id": "ag-0033",
+      "nilai": 1770463139,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Kantor Kelurahan Karangtempel Tahap II",
+      "agency_id": "ag-0033",
+      "nilai": 847182160,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Bankeu Peningkatan dan Penanganan Sarpras Lingkungan Permukiman untuk 5 Kelurahan (Kel Sadeng Kec Gunungpati, Kel Sukorejo Kec Gunungpati, Kel Sekaran Kec Gunungpati, Kel Patemon Kec Gunungpati, Kel Nongkosawit Kec Gunungpati)",
+      "agency_id": "ag-0033",
+      "nilai": 799949962,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Podorejo 01",
+      "agency_id": "ag-0033",
+      "nilai": 643163274,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SDN Bangetayu Wetan 02",
+      "agency_id": "ag-0033",
+      "nilai": 635021341,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SDN Mlatiharjo 01",
+      "agency_id": "ag-0033",
+      "nilai": 634978493,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Pagar SDN Polaman",
+      "agency_id": "ag-0033",
+      "nilai": 309536712,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Srondol Wetan 03 (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 225156893,
+      "tahun": 2021
+    }
+  ]
+}

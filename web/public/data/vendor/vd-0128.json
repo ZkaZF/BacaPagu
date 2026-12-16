@@ -1,40 +1,39 @@
 {
   "id": "vd-0128",
-  "nama": "CV. ANAS PUTRA PERKASA",
-  "n_kontrak": 4,
-  "total_nilai": 1766011767,
-  "rasio_rata_rata": 0.9758,
+  "nama": "BELLA PERSADA PRIMA",
+  "n_kontrak": 3,
+  "total_nilai": 827435799,
+  "rasio_rata_rata": 0.8059,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 4,
-      "nilai": 1766011767
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 617592599
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 209843200
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Temurejo - Gempolrejo",
-      "agency_id": "ag-0004",
-      "nilai": 889065953,
-      "tahun": 2023
+      "nama": "Pembangunan Ruang Praktek Siswa SKB SPNF Negeri Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 316893599,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Adirejo - Sembungin",
-      "agency_id": "ag-0004",
-      "nilai": 440979770,
-      "tahun": 2023
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 3 Margasari; Penataan Lingkungan sekolah SMP N 3 Margasari",
+      "agency_id": "ag-0026",
+      "nilai": 300699000,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan/ Pengembangan Saluran Drainase Lingkungan RT.05 RW.02 Kelurahan Tempelan Kec. Blora KAB. BLORA",
-      "agency_id": "ag-0004",
-      "nilai": 218546759,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Paving RT.002/005 Kelurahan Tempelan Kecamatan Blora KAB. BLORA",
-      "agency_id": "ag-0004",
-      "nilai": 217419285,
-      "tahun": 2023
+      "nama": "Pembangunan Pagar SDN Tegalsari 11",
+      "agency_id": "ag-0035",
+      "nilai": 209843200,
+      "tahun": 2021
     }
   ]
 }

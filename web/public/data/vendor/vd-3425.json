@@ -1,0 +1,86 @@
+{
+  "id": "vd-3425",
+  "nama": "CV. SHINTA",
+  "n_kontrak": 36,
+  "total_nilai": 19621684988,
+  "rasio_rata_rata": 0.9148,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 15,
+      "nilai": 11371646647
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 19,
+      "nilai": 7286414000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 963624341
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Onggorawe - Bulusari (Ruas No. 48) (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 2089275840,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Saluran Sekunder D.I Polder Batu (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 1237346523,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan dinding penahan jalan Ruas Wonosalam - Tlogosih Kab. Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 996334173,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jl. Tlogosih-Doreng Kebonagung",
+      "agency_id": "ag-0008",
+      "nilai": 980000077,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Onggorawe - Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 970000663,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Sekunder D.I Sumberejo (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 890999515,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Saluran Sekunder D.I. Gablok (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 768938486,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMP Negeri 1 Baki",
+      "agency_id": "ag-0025",
+      "nilai": 763000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Buyaran - Guntur",
+      "agency_id": "ag-0008",
+      "nilai": 713676911,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Malangan",
+      "agency_id": "ag-0025",
+      "nilai": 657260000,
+      "tahun": 2023
+    }
+  ]
+}

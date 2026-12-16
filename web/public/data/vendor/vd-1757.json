@@ -1,0 +1,76 @@
+{
+  "id": "vd-1757",
+  "nama": "CV. IRFAN PUTRA",
+  "n_kontrak": 11,
+  "total_nilai": 15799629137,
+  "rasio_rata_rata": 0.9799,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 11,
+      "nilai": 15799629137
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Simo",
+      "agency_id": "ag-0005",
+      "nilai": 2857094700,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Jrebeng - Repaking",
+      "agency_id": "ag-0005",
+      "nilai": 2839794401,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan dan Pembangunan Gedung Kecamatan Kemusu Tahap 2",
+      "agency_id": "ag-0005",
+      "nilai": 2822032748,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan /Relokasi Pasar Kacangan Tahap III",
+      "agency_id": "ag-0005",
+      "nilai": 1873270314,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Relokasi Pasar Purworejo Di Jeron Tahap VIII",
+      "agency_id": "ag-0005",
+      "nilai": 1399781544,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jln Sempulur - Tretes",
+      "agency_id": "ag-0005",
+      "nilai": 993888067,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Usaha Ekonomi Daerah agar Tetap  Berjalan Melalui Pekerjaan Pembangunan Jalan Simpang Simo Dampak Covid-19",
+      "agency_id": "ag-0005",
+      "nilai": 801042790,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kedung Pereng (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 741614497,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi D.I Pancoran (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 516015755,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sikuwung",
+      "agency_id": "ag-0005",
+      "nilai": 487416282,
+      "tahun": 2021
+    }
+  ]
+}

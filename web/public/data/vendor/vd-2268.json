@@ -1,0 +1,81 @@
+{
+  "id": "vd-2268",
+  "nama": "CV.MAMAKE(MMK)",
+  "n_kontrak": 15,
+  "total_nilai": 11180881019,
+  "rasio_rata_rata": 0.8876,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 13,
+      "nilai": 9681712308
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1499168711
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Lab. IPA, Pembangunan Toilet (Jamban), Rehabilitasi Ruang Kelas, Rehabilitasi Ruang UKS, Rehabilitasi Ruang Lab Komputer dan Rehabilitasi Toilet (Jamban) SMPN 3 Ajibarang",
+      "agency_id": "ag-0002",
+      "nilai": 2059212573,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Jaganala",
+      "agency_id": "ag-0002",
+      "nilai": 1579709694,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Cikeusal Kidul  (Ljtn) Kab. Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 1121928683,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Somagede - Klinting Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 899368633,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Laboratorium Komputer SMPN 8 Purwokerto",
+      "agency_id": "ag-0002",
+      "nilai": 745983333,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Kediri",
+      "agency_id": "ag-0002",
+      "nilai": 718070689,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karangkemiri - Winduaji",
+      "agency_id": "ag-0002",
+      "nilai": 598001000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Ibadah dan Ruang UKS SMP N 3 Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 515236111,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Bahu Jalan , Talud dan Drainase Jalan Jambu - Jurangbahas",
+      "agency_id": "ag-0002",
+      "nilai": 499800705,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Lumbir - Kedunggede ( Cimapag)",
+      "agency_id": "ag-0002",
+      "nilai": 499529559,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "vd-3884",
+  "nama": "cv.wahyu agung engineering",
+  "n_kontrak": 8,
+  "total_nilai": 5538209387,
+  "rasio_rata_rata": 0.9497,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 5538209387
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Instalasi Pengolahan Air Bersih (IPAB)",
+      "agency_id": "ag-0004",
+      "nilai": 1413446908,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Longsoran Sungai Ds. Brabowan Kec. Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 927442348,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bleboh - Janjang Kec. Jiken Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 899320349,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Ngraho Kecamatan Kedungtuban (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 473359926,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Sogo Kecamatan Kedungtuban (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 473279997,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Waru Kecamatan Jepon (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 451307970,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Sendangagung Kecamatan Ngawen (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 451133702,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Ngliron Kecamatan Randublatung (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 448918187,
+      "tahun": 2021
+    }
+  ]
+}

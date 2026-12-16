@@ -1,0 +1,50 @@
+{
+  "id": "vd-4608",
+  "nama": "PT. BENING CAHAYA GEMILANG",
+  "n_kontrak": 4,
+  "total_nilai": 2270414375,
+  "rasio_rata_rata": 0.8681,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 1266344475
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 701039900
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 303030000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Tiang LPJU (EX. Lampu Hias)",
+      "agency_id": "ag-0016",
+      "nilai": 1266344475,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bantuan Sosial Barang Yang Akan Diserahkan Kepada Pihak Ketiga/Masyarakat",
+      "agency_id": "ag-0036",
+      "nilai": 399190000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Jaringan Listrik Distribusi-Pengadaan Dan Pemasangan LPJU Kec. Karanganyar, Rembang, Karangmoncol, Kalimanah dan Kutasari",
+      "agency_id": "ag-0020",
+      "nilai": 303030000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin Pengadaan Peralatan Jaringan (Pembangunan Jaringan Listrik)",
+      "agency_id": "ag-0036",
+      "nilai": 301849900,
+      "tahun": 2019
+    }
+  ]
+}

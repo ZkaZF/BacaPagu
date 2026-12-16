@@ -1,0 +1,45 @@
+{
+  "id": "vd-3385",
+  "nama": "CV. SENOPATI PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 2356130088,
+  "rasio_rata_rata": 0.8244,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 2072025000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 284105088
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Infrastruktur Pengendali Banjir Kali Sat (DAS Wangkong)",
+      "agency_id": "ag-0010",
+      "nilai": 1124240000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pembangunan ruang laboratorium IPA SMP TAKHASSUS AL QURAN SADAMIYYAH BANGSRI (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 476985000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi  sedang/berat ruang kelas  SMPN 6 Jepara (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 470800000,
+      "tahun": 2022
+    },
+    {
+      "nama": ",Pekerjaan Pemeliharaan Atap Bangunan Kantor Kalibaros",
+      "agency_id": "ag-0031",
+      "nilai": 284105088,
+      "tahun": 2023
+    }
+  ]
+}

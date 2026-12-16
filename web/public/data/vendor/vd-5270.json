@@ -1,0 +1,33 @@
+{
+  "id": "vd-5270",
+  "nama": "PT Pulung Manunggal Abadi",
+  "n_kontrak": 2,
+  "total_nilai": 46714181466,
+  "rasio_rata_rata": 0.8187,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 28328971466
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 18385210000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Pembangunan Gedung Rawat Inap Bedah RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2022",
+      "agency_id": "ag-0036",
+      "nilai": 28328971466,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung Kantor atau Bangunan Lainnya (Gedung Mall Pelayanan Publik)",
+      "agency_id": "ag-0025",
+      "nilai": 18385210000,
+      "tahun": 2021
+    }
+  ]
+}

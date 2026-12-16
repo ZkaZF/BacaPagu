@@ -1,0 +1,86 @@
+{
+  "id": "vd-3112",
+  "nama": "CV. REKAYASA JATI MANDIRI",
+  "n_kontrak": 21,
+  "total_nilai": 6023648180,
+  "rasio_rata_rata": 0.9498,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 16,
+      "nilai": 5203944085
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 475877095
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 343827000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Pengawasan MK Pembangunan Gedung Ki Narto Sabdo TBRS Tahap II",
+      "agency_id": "ag-0033",
+      "nilai": 585443892,
+      "tahun": 2022
+    },
+    {
+      "nama": "Supervisi Pemb. Alun-alun Johar tahap III",
+      "agency_id": "ag-0033",
+      "nilai": 521216300,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perencanaan Teknis Pasar Induk Rejomulyo",
+      "agency_id": "ag-0033",
+      "nilai": 459817500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Pengawasan Supervisi Pembangunan Sentra IKM",
+      "agency_id": "ag-0033",
+      "nilai": 459217000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Supervisi Pembangunan RS Type D Tahap II",
+      "agency_id": "ag-0033",
+      "nilai": 425115900,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Jasa Konsultasi Pengawasan Supervisi Pembangunan RS Type D Tahap II",
+      "agency_id": "ag-0033",
+      "nilai": 412794800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Jasa Konsultasi Pengawasan Supervisi Pembangunan Alun-alun Johar Tahap IV",
+      "agency_id": "ag-0033",
+      "nilai": 371283000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Jasa Konsultansi Perencanaan DED Pembangunan Masjid Raya Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 360555750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsultan Pengawas Pembangunan Fasilitas Panjat Tebing",
+      "agency_id": "ag-0036",
+      "nilai": 311482095,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Jasa Konsultansi Pengawasan Supervisi Pembangunan Lapangan Sidodadi",
+      "agency_id": "ag-0033",
+      "nilai": 230918850,
+      "tahun": 2022
+    }
+  ]
+}

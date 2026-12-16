@@ -1,46 +1,64 @@
 {
   "id": "vd-0821",
-  "nama": "CV NOGO",
-  "n_kontrak": 5,
-  "total_nilai": 1922169171,
-  "rasio_rata_rata": 0.9868,
+  "nama": "CV. BERINGIN INDAH KARYA AGUNG",
+  "n_kontrak": 8,
+  "total_nilai": 8008405920,
+  "rasio_rata_rata": 0.9815,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 5,
-      "nilai": 1922169171
+      "agency_id": "ag-0018",
+      "n": 8,
+      "nilai": 8008405920
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Kawak - Kedungbacin Kec. Todanan kab.blora",
-      "agency_id": "ag-0004",
-      "nilai": 483019540,
+      "nama": "Rehabilitasi Jalan Wangandowo - Wonosari",
+      "agency_id": "ag-0018",
+      "nilai": 2938000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jembatan Kalijambe",
+      "agency_id": "ag-0018",
+      "nilai": 1263836422,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Sambonganyar - Banjarejo",
-      "agency_id": "ag-0004",
-      "nilai": 447850666,
+      "nama": "KEPATIHAN - WONOKERTO",
+      "agency_id": "ag-0018",
+      "nilai": 995594531,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Japah - Tunjungan Kec. Japah/Tunjungan",
-      "agency_id": "ag-0004",
-      "nilai": 444902735,
+      "nama": "PENINGKATAN JALAN TAMBAKROTO - TAJUR",
+      "agency_id": "ag-0018",
+      "nilai": 940000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "KALIJAMBE - BULAKSARI",
+      "agency_id": "ag-0018",
+      "nilai": 897600000,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Gondang - Sendangrejo - Karangtengah",
-      "agency_id": "ag-0004",
-      "nilai": 350400441,
+      "nama": "Pembangunan Toilet dan Rehabilitasi Ruang Kelas SD NEGERI 02 KARYOMUKTI",
+      "agency_id": "ag-0018",
+      "nilai": 417903606,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Paving RT.001/006 Kelurahan Jepon Kecamatan Jepon KAB. BLORA",
-      "agency_id": "ag-0004",
-      "nilai": 195995789,
-      "tahun": 2023
+      "nama": "Pengaspalan dan Pavingisasi Jalan Lingkungan Kelurahan Kepatihan",
+      "agency_id": "ag-0018",
+      "nilai": 291701742,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Konstruksi Saluran Air",
+      "agency_id": "ag-0018",
+      "nilai": 263769619,
+      "tahun": 2019
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "id": "vd-1253",
+  "nama": "CV.Dian Kencana Cemerlang",
+  "n_kontrak": 4,
+  "total_nilai": 16096230950,
+  "rasio_rata_rata": 0.8557,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 13595588017
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 1677983000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 822659933
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gor Indoor (Lanjutan)",
+      "agency_id": "ag-0003",
+      "nilai": 13595588017,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pematangan Lahan",
+      "agency_id": "ag-0014",
+      "nilai": 879459000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Jalan Alun-alun Tegal Selatan",
+      "agency_id": "ag-0035",
+      "nilai": 822659933,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pematangan Lahan",
+      "agency_id": "ag-0014",
+      "nilai": 798524000,
+      "tahun": 2022
+    }
+  ]
+}

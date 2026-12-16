@@ -1,0 +1,34 @@
+{
+  "id": "vd-1722",
+  "nama": "CV. Indo Tama",
+  "n_kontrak": 3,
+  "total_nilai": 1080803075,
+  "rasio_rata_rata": 0.7919,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1080803075
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "BELANJA BAHAN JALAN KAB BANJARNEGARA",
+      "agency_id": "ag-0036",
+      "nilai": 494494275,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA BAHAN JEMBATAN KAB BANJARNEGARA",
+      "agency_id": "ag-0036",
+      "nilai": 306028800,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA BAHAN JALAN KAB TEMANGGUNG",
+      "agency_id": "ag-0036",
+      "nilai": 280280000,
+      "tahun": 2019
+    }
+  ]
+}

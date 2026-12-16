@@ -1,0 +1,34 @@
+{
+  "id": "vd-2086",
+  "nama": "CV. KRISNA DUTA DINAMIC",
+  "n_kontrak": 3,
+  "total_nilai": 1475340601,
+  "rasio_rata_rata": 0.9475,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 1475340601
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Rusunawa Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 930191577,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi ruang guru SMPN 1 Bangsri (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 303784232,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 2 JOBOKUTO (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 241364792,
+      "tahun": 2021
+    }
+  ]
+}

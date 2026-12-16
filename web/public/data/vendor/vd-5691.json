@@ -1,0 +1,51 @@
+{
+  "id": "vd-5691",
+  "nama": "SAKTI INDAH PROPERTI LAND",
+  "n_kontrak": 5,
+  "total_nilai": 19730286252,
+  "rasio_rata_rata": 0.991,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 4,
+      "nilai": 13412915609
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 6317370643
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Banyakprodo - Temboro Kecamatan Tirtomoyo/Karangtengah",
+      "agency_id": "ag-0028",
+      "nilai": 6317370643,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penambahan Gedung/Ruang Baru Puskesmas Sapuran",
+      "agency_id": "ag-0029",
+      "nilai": 4690047387,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Leksono - Kuripan",
+      "agency_id": "ag-0029",
+      "nilai": 2965818804,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengaspalan Jalan Ruas Mendolo - Windusari (no.ruas 44)",
+      "agency_id": "ag-0029",
+      "nilai": 2958200334,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 2798849084,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "vd-3254",
+  "nama": "CV SANJAYA",
+  "n_kontrak": 12,
+  "total_nilai": 11165547553,
+  "rasio_rata_rata": 0.9033,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 4023856500
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 2477919600
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 2358271804
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 821309500
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 567846149
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 478764000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 437580000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Aspal Pen 60/70 Ex Pertamina",
+      "agency_id": "ag-0021",
+      "nilai": 2477919600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal Penetrasi 60/70 Ex - Pertamina",
+      "agency_id": "ag-0028",
+      "nilai": 1359396500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Aspal Penetrasi 60/70 Ex-Pertamina pada Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 1349982000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENGADAAN ASPAL PENETRASI 60/70 EX - PERTAMINA",
+      "agency_id": "ag-0028",
+      "nilai": 1314478000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal",
+      "agency_id": "ag-0032",
+      "nilai": 1010965800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal Drum",
+      "agency_id": "ag-0003",
+      "nilai": 821309500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan Pengadaan Aspal",
+      "agency_id": "ag-0032",
+      "nilai": 764692500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan Pengadaan Aspal",
+      "agency_id": "ag-0032",
+      "nilai": 582613504,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan/ Material Aspal Drum Jalan Wilayah BPJ Pati 1",
+      "agency_id": "ag-0036",
+      "nilai": 478764000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal Drum",
+      "agency_id": "ag-0031",
+      "nilai": 437580000,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-3668",
+  "nama": "CV. TAUFIK",
+  "n_kontrak": 4,
+  "total_nilai": 16822005882,
+  "rasio_rata_rata": 0.9743,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 4,
+      "nilai": 16822005882
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kapasitas Struktur Jalan Karanggede - Juwangi (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 10862561643,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala jalan Karanggede-Juwangi (Wonosegoro-Guwo)",
+      "agency_id": "ag-0005",
+      "nilai": 2664840596,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan dan Drainase Komplek Kantor Bupati Lama",
+      "agency_id": "ag-0005",
+      "nilai": 1907862749,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi  jaringan irigasi DI Penggung Desa karanggjati Kec.Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 1386740894,
+      "tahun": 2020
+    }
+  ]
+}

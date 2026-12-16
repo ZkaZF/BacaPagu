@@ -1,0 +1,40 @@
+{
+  "id": "vd-2405",
+  "nama": "CV. MITRA AJI",
+  "n_kontrak": 4,
+  "total_nilai": 2764584249,
+  "rasio_rata_rata": 0.8914,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 4,
+      "nilai": 2764584249
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Trotoar dan Drainase Perkotaan Jalan Pemuda (L)",
+      "agency_id": "ag-0001",
+      "nilai": 1871244194,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Cendana   Pringamba",
+      "agency_id": "ag-0001",
+      "nilai": 460657438,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Mertasari Kecamatan Purwanegara (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 223814093,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Klapa Kecamatan Punggelan (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 208868524,
+      "tahun": 2021
+    }
+  ]
+}

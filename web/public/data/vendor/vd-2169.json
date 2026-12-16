@@ -1,0 +1,86 @@
+{
+  "id": "vd-2169",
+  "nama": "CV.LIMA PUTRA",
+  "n_kontrak": 15,
+  "total_nilai": 29878965625,
+  "rasio_rata_rata": 0.8566,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 16209021516
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 11,
+      "nilai": 12611130600
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1058813509
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Rawat Inap Kelas Standar (RSUD Dr. R. Soedjati S)",
+      "agency_id": "ag-0009",
+      "nilai": 12809349765,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Gedung Kantor atau Bangunan Lainnya-Belanja Modal Bangunan Gedung Tempat Kerja Lainnya-Pembangunan Gedung Depo Arsip",
+      "agency_id": "ag-0025",
+      "nilai": 2962383000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas PENGKOL - BENDUNGAN",
+      "agency_id": "ag-0009",
+      "nilai": 2580000560,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pembangunan Pasar Carikan",
+      "agency_id": "ag-0025",
+      "nilai": 2461391000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Gedung Kantor-Penambahan Ruang Puskesmas Gatak (DBHCHT)",
+      "agency_id": "ag-0025",
+      "nilai": 2173281600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Pasar Ir.Soekarno",
+      "agency_id": "ag-0025",
+      "nilai": 2146938000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Talud Drainase Primer",
+      "agency_id": "ag-0034",
+      "nilai": 1058813509,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Lingkungan Kantor Kecamatan Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 819671191,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi D.I. Jantran",
+      "agency_id": "ag-0025",
+      "nilai": 660432000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Palur - Jati Malang, Kec. Mojolaban",
+      "agency_id": "ag-0025",
+      "nilai": 630273000,
+      "tahun": 2020
+    }
+  ]
+}

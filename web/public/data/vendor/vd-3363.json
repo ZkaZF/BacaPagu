@@ -1,0 +1,34 @@
+{
+  "id": "vd-3363",
+  "nama": "CV SELO JATI",
+  "n_kontrak": 3,
+  "total_nilai": 698283820,
+  "rasio_rata_rata": 0.9574,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 698283820
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENGADAAN MATERIAL RABAT BETON JALAN PEMUKIMAN KELURAHAN KEDUNGSARI",
+      "agency_id": "ag-0021",
+      "nilai": 297421170,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SDN Karangrejo Kecamatan Loano",
+      "agency_id": "ag-0021",
+      "nilai": 200572097,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SDN Kalikalong Kecamatan Loano",
+      "agency_id": "ag-0021",
+      "nilai": 200290553,
+      "tahun": 2023
+    }
+  ]
+}

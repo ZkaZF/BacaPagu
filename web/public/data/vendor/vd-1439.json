@@ -1,0 +1,51 @@
+{
+  "id": "vd-1439",
+  "nama": "CV. FEODA",
+  "n_kontrak": 5,
+  "total_nilai": 5174288120,
+  "rasio_rata_rata": 0.7634,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 4826901307
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 347386813
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Perkuatan Tebing Sungai Sragi Lama Kab. Pekalongan/Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 2000713417,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Purwojati (Ljtn) Kab. Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 1131706607,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Parakan Kidang Kab. Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 964179662,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Padasklorot Kab. Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 730301621,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Saluran Pembuang Blok C 02 Jalan Semangka Desa Jetis Kec. Nusawungu",
+      "agency_id": "ag-0007",
+      "nilai": 347386813,
+      "tahun": 2019
+    }
+  ]
+}

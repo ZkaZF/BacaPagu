@@ -1,34 +1,39 @@
 {
   "id": "vd-1279",
-  "nama": "CV.YUDA SEJATI",
+  "nama": "CV. DIMENSI GRHACIPTA",
   "n_kontrak": 3,
-  "total_nilai": 915312000,
-  "rasio_rata_rata": 0.9707,
+  "total_nilai": 6359179697,
+  "rasio_rata_rata": 0.8372,
   "instansi": [
     {
-      "agency_id": "ag-0014",
-      "n": 3,
-      "nilai": 915312000
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 4253905697
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 2105274000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Gedung Kantor",
-      "agency_id": "ag-0014",
-      "nilai": 367752000,
-      "tahun": 2023
+      "nama": "Pekerjaan Konstruksi Paket 3 Di Kabupaten Klaten (SMAN 2 Klaten) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 2824927725,
+      "tahun": 2022
     },
     {
-      "nama": "Pemeliharaan Rutin Bangunan Pelengkap Jalan Paket 3",
-      "agency_id": "ag-0014",
-      "nilai": 312600000,
-      "tahun": 2023
+      "nama": "PENINGKATAN JALAN DELIK - PABELAN",
+      "agency_id": "ag-0023",
+      "nilai": 2105274000,
+      "tahun": 2019
     },
     {
-      "nama": "Pemeliharaan Rutin Jalan Paket 8",
-      "agency_id": "ag-0014",
-      "nilai": 234960000,
-      "tahun": 2023
+      "nama": "Pekerjaan Konstruksi Paket 24 Di Kabupaten Semarang (SMAN 1 Tengaran, SMAN 1 Suruh dan SMAN 1 Bergas) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1428977972,
+      "tahun": 2022
     }
   ]
 }

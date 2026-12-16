@@ -1,22 +1,46 @@
 {
   "id": "vd-1396",
-  "nama": "MSS",
-  "n_kontrak": 1,
-  "total_nilai": 11918736000,
-  "rasio_rata_rata": 0.8419,
+  "nama": "cv.empat saudara",
+  "n_kontrak": 5,
+  "total_nilai": 2613484825,
+  "rasio_rata_rata": 0.7236,
   "instansi": [
     {
       "agency_id": "ag-0025",
-      "n": 1,
-      "nilai": 11918736000
+      "n": 5,
+      "nilai": 2613484825
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Taman Budaya Sukoharjo",
+      "nama": "Normalisasi Saluran Drainase Jalan Samanhudi, Kec. Sukoharjo",
       "agency_id": "ag-0025",
-      "nilai": 11918736000,
-      "tahun": 2023
+      "nilai": 1441519825,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Jalan Sukoharjo - Watukelir, Kec. Tawangsari",
+      "agency_id": "ag-0025",
+      "nilai": 382100000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase/ Gorong  gorong  Jalan Lettu Ismail Purworejo,  Pembangunan Saluran Drainase/ Gorong  gorong Jalan Brigjen Katamso",
+      "agency_id": "ag-0025",
+      "nilai": 355854000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Kelurahan | Belanja Pemeliharaan Jalan Desa Kelurahan Mandan",
+      "agency_id": "ag-0025",
+      "nilai": 237116000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Kelurahan | Belanja Modal Jalan Desa Kelurahan Begajah",
+      "agency_id": "ag-0025",
+      "nilai": 196895000,
+      "tahun": 2021
     }
   ]
 }

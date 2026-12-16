@@ -1,0 +1,34 @@
+{
+  "id": "vd-3186",
+  "nama": "CV. RONA LESTARI",
+  "n_kontrak": 3,
+  "total_nilai": 1835231850,
+  "rasio_rata_rata": 0.8822,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1835231850
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Dokumen Lingkungan Jalan Provinsi",
+      "agency_id": "ag-0036",
+      "nilai": 815333850,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan AMDAL Pengembangan Pelabuhan Perikanan Pantai (PPP) Tasikagung Kabupaten Rembang",
+      "agency_id": "ag-0036",
+      "nilai": 590128000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Kajian Lingkungan Pertambangan Rakyat Jawa Tengah II",
+      "agency_id": "ag-0036",
+      "nilai": 429770000,
+      "tahun": 2019
+    }
+  ]
+}

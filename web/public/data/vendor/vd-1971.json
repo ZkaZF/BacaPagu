@@ -1,0 +1,106 @@
+{
+  "id": "vd-1971",
+  "nama": "CV. KARYA PUTRA",
+  "n_kontrak": 23,
+  "total_nilai": 17239906143,
+  "rasio_rata_rata": 0.8246,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 11,
+      "nilai": 6630595720
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 4379085383
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2384240406
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 1179552000
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 1142645080
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 1003632406
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 520155148
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konstruksi Penambahan Jaringan Air Minum Wosusokas",
+      "agency_id": "ag-0034",
+      "nilai": 2221497895,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Jl. Merapi Gayamprit",
+      "agency_id": "ag-0014",
+      "nilai": 1686890000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Konstruksi Penambahan Jaringan Air Minum Wosusokas",
+      "agency_id": "ag-0034",
+      "nilai": 1632060940,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Kantor - Pemeliharaan Gedung Tidak Bertingkat - Rehabilitasi Sedang/Berat Ruang Kelas Sekolah (DAU Spesifik Grand) Paket 3",
+      "agency_id": "ag-0014",
+      "nilai": 1561000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Bendo (ParakanPatean)",
+      "agency_id": "ag-0036",
+      "nilai": 1360530000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMK Negeri Tanon Kab. Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 1023710406,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kapilaler",
+      "agency_id": "ag-0014",
+      "nilai": 877000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Pagar Halaman Mako Polres Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 747139000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Somosari Kec. Batealit Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 620965080,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konstruksi Bangunan Sederhana",
+      "agency_id": "ag-0014",
+      "nilai": 613700000,
+      "tahun": 2020
+    }
+  ]
+}

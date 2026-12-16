@@ -1,45 +1,51 @@
 {
   "id": "vd-1329",
-  "nama": "INTI DAYA PERSADA",
-  "n_kontrak": 4,
-  "total_nilai": 3752523447,
-  "rasio_rata_rata": 0.8684,
+  "nama": "CV DUTA KARYA SANTOSA",
+  "n_kontrak": 5,
+  "total_nilai": 7994073356,
+  "rasio_rata_rata": 0.9589,
   "instansi": [
     {
-      "agency_id": "ag-0036",
+      "agency_id": "ag-0031",
       "n": 2,
-      "nilai": 2642983238
+      "nilai": 4270532356
     },
     {
-      "agency_id": "ag-0015",
-      "n": 2,
-      "nilai": 1109540209
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 3723541000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan SPAM Regional Keburejo (DAK) Paket 2",
-      "agency_id": "ag-0036",
-      "nilai": 1499945020,
-      "tahun": 2023
+      "nama": "Belanja Modal Bangunan Kesehatan- Pembangunan Jembatan Penghubung",
+      "agency_id": "ag-0031",
+      "nilai": 2896331597,
+      "tahun": 2022
     },
     {
-      "nama": "Konsolidasi Pembangunan SPAM Desa di Desa Sangge Kecamatan Klego, Desa Tanjung Kecamatan Klego, dan Desa Dragan Kecamatan Tamansari Kabupaten Boyolali",
-      "agency_id": "ag-0036",
-      "nilai": 1143038218,
-      "tahun": 2023
+      "nama": "PENINGKATAN JALAN LEBAKBARANG - TIMBANGSARI",
+      "agency_id": "ag-0018",
+      "nilai": 2581711000,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kandangmas Kecamatan Dawe",
-      "agency_id": "ag-0015",
-      "nilai": 569441996,
-      "tahun": 2023
+      "nama": "Pengembangan Puskesmas - Penambahan Gedung Puskesmas Bendan",
+      "agency_id": "ag-0031",
+      "nilai": 1374200759,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Menawan Kecamatan Gebog",
-      "agency_id": "ag-0015",
-      "nilai": 540098213,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi DI bawuk desa kalijoyo kec. Kajen (DAK Fisik Irigasi)",
+      "agency_id": "ag-0018",
+      "nilai": 646830000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Drainase Kertijayan - Bligo",
+      "agency_id": "ag-0018",
+      "nilai": 495000000,
+      "tahun": 2021
     }
   ]
 }

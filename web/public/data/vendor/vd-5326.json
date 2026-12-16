@@ -1,0 +1,96 @@
+{
+  "id": "vd-5326",
+  "nama": "PT.REKA ESTI UTAMA",
+  "n_kontrak": 12,
+  "total_nilai": 204702477306,
+  "rasio_rata_rata": 0.8761,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 71219844687
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 62109545682
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 45060058062
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 17020000000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 9293028875
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Sentra IKM Mebel Gilingan",
+      "agency_id": "ag-0034",
+      "nilai": 43732993664,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Sentra IKM Mebel Gilingan Lanjutan",
+      "agency_id": "ag-0034",
+      "nilai": 27486851023,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Sistem Polder TawangMas - Madukoro",
+      "agency_id": "ag-0033",
+      "nilai": 27278281597,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Pembangunan Sentra IKM",
+      "agency_id": "ag-0033",
+      "nilai": 21550000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Mall Pelayanan Publik",
+      "agency_id": "ag-0026",
+      "nilai": 17020000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Baru Gedung Serbaguna",
+      "agency_id": "ag-0009",
+      "nilai": 15108554914,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Konstruksi Pembangunan gedung MPP",
+      "agency_id": "ag-0009",
+      "nilai": 13836567183,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Baru GOR Type B",
+      "agency_id": "ag-0009",
+      "nilai": 13237000686,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Tribun Stadion Wergu Wetan Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 9293028875,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Dinas Pertanian",
+      "agency_id": "ag-0033",
+      "nilai": 9291186637,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-0781",
+  "nama": "CV. BAROKAH KARYA UTAMA",
+  "n_kontrak": 6,
+  "total_nilai": 3993235713,
+  "rasio_rata_rata": 0.815,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 6,
+      "nilai": 3993235713
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": ",Belanja Modal Bangunan Gedung Kantor LABKESDA PATI RENOVASI RUANG BSL 2",
+      "agency_id": "ag-0017",
+      "nilai": 1070765041,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Gadu - Gajihan Kec. Gunungwungkal",
+      "agency_id": "ag-0017",
+      "nilai": 981921789,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. GLINTIRAN Desa Purwokerto, Tayu Kulon Kec. Tayu (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 660530842,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. BONJORAN Desa Kalikalong Kec. Tayu Desa Bakalan Kec. Dukuhseti (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 656797092,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Puskesmas Winong 2",
+      "agency_id": "ag-0017",
+      "nilai": 408008179,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jalan Produksi Tambak Desa Tunggulsari Kec. Tayu (DAK)",
+      "agency_id": "ag-0017",
+      "nilai": 215212770,
+      "tahun": 2022
+    }
+  ]
+}

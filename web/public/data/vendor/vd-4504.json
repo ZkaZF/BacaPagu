@@ -1,0 +1,44 @@
+{
+  "id": "vd-4504",
+  "nama": "PT. ANDALAN MITRA NUSANTARA",
+  "n_kontrak": 3,
+  "total_nilai": 1132901968,
+  "rasio_rata_rata": 0.947,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 438960808
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 378298800
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 315642360
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penyusunan Dokumen Tataran Transportasi Lokal (Tatralok)",
+      "agency_id": "ag-0012",
+      "nilai": 438960808,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Dokumen Tratalok",
+      "agency_id": "ag-0007",
+      "nilai": 378298800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Andalalin Undeground Simpang Lima",
+      "agency_id": "ag-0033",
+      "nilai": 315642360,
+      "tahun": 2021
+    }
+  ]
+}

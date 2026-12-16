@@ -1,0 +1,45 @@
+{
+  "id": "vd-4259",
+  "nama": "Karya Utama Banyumas",
+  "n_kontrak": 4,
+  "total_nilai": 1812955963,
+  "rasio_rata_rata": 0.8578,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 974655963
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 838300000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Padurekso Kab. Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 838300000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Anyar I",
+      "agency_id": "ag-0002",
+      "nilai": 363401033,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Tambak",
+      "agency_id": "ag-0002",
+      "nilai": 313296987,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan IPAL Puskesmas Kembaran 1",
+      "agency_id": "ag-0002",
+      "nilai": 297957943,
+      "tahun": 2021
+    }
+  ]
+}

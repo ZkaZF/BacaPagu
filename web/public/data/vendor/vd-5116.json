@@ -1,0 +1,146 @@
+{
+  "id": "vd-5116",
+  "nama": "PT. Mekar Jaya Mandiri",
+  "n_kontrak": 39,
+  "total_nilai": 28253082335,
+  "rasio_rata_rata": 0.9287,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 16,
+      "nilai": 12465028085
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 3840967530
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 4,
+      "nilai": 3459133459
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 1293703890
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 1103982150
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 1078780210
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 980650000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 710805700
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 701999980
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 699380130
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 650313690
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 429225335
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 403991610
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 228191591
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 206928975
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Obat-obatan (DAK Fisik Kefarmasian Tahun 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 1764335650,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Obat Penunjang (DBHCHT)",
+      "agency_id": "ag-0030",
+      "nilai": 1499946690,
+      "tahun": 2021
+    },
+    {
+      "nama": "pengadaan bahan habis pakai (DAK) - BMHP",
+      "agency_id": "ag-0034",
+      "nilai": 1440852600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja obat-obatan lainnya - Penanggulangan dan pencegahan KLB Covid 19 - pengadaan reagen dan BMHP",
+      "agency_id": "ag-0034",
+      "nilai": 1300591600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Obat-Obatan-Obat - Belanja kegiatan Pengadaan Obat, Vaksin (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 1293703890,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan Obat - Obatan Non E Cataloq (DAK Fisik Kefarmasian TA. 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 1153401000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Obat dan Perbekalan Kesehatan DAU",
+      "agency_id": "ag-0016",
+      "nilai": 1103982150,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Reagen Dasar dan Labkesda",
+      "agency_id": "ag-0034",
+      "nilai": 1032297558,
+      "tahun": 2023
+    },
+    {
+      "nama": "- Belanja Reagen Dasar dan Labkesda",
+      "agency_id": "ag-0034",
+      "nilai": 1031648319,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Obat penunjang , Reagen dan BHP",
+      "agency_id": "ag-0034",
+      "nilai": 1010367930,
+      "tahun": 2021
+    }
+  ]
+}

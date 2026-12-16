@@ -1,0 +1,34 @@
+{
+  "id": "vd-2214",
+  "nama": "CV. MADU MULYA",
+  "n_kontrak": 3,
+  "total_nilai": 5901565479,
+  "rasio_rata_rata": 0.9623,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 5901565479
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Bangbayang - Jemasih",
+      "agency_id": "ag-0006",
+      "nilai": 3996056367,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Bantarkawung - Tambakserang Kec. Bantarkawung",
+      "agency_id": "ag-0006",
+      "nilai": 973700310,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan JL.Sindangwangi - Pengarasan",
+      "agency_id": "ag-0006",
+      "nilai": 931808802,
+      "tahun": 2019
+    }
+  ]
+}

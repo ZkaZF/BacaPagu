@@ -1,0 +1,85 @@
+{
+  "id": "vd-0628",
+  "nama": "CV. ASA NOOR AROFAH",
+  "n_kontrak": 9,
+  "total_nilai": 4703189862,
+  "rasio_rata_rata": 0.944,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1641763674
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 1522259449
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 999976986
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 539189753
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Irigasi Air Tanah Dalam Paket II",
+      "agency_id": "ag-0023",
+      "nilai": 999976986,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Kaligawe",
+      "agency_id": "ag-0018",
+      "nilai": 613034000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Larikan",
+      "agency_id": "ag-0018",
+      "nilai": 537931000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Amongrogo Kecamatan Limpung",
+      "agency_id": "ag-0003",
+      "nilai": 536202949,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Tragung Kecamatan Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 535611268,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sumur Bor Kel.Pekajangan Kec. Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 490798674,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karanganom Kecamatan Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 450445232,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan menara air, sumur bor dan jaringan untuk pokmas Desa Candiareng Kecamatan Warungasem Kabupaten Batang",
+      "agency_id": "ag-0036",
+      "nilai": 321201847,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Pekerjaan Pembangunan Sumur Bor dan Tower Air untuk Pokmas Windurojo Desa Windurojo Kecamatan Kesesi Kabupaten Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 217987906,
+      "tahun": 2020
+    }
+  ]
+}

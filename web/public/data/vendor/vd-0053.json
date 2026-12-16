@@ -1,0 +1,40 @@
+{
+  "id": "vd-0053",
+  "nama": "AMANAH DJAYA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 1431634938,
+  "rasio_rata_rata": 0.9086,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 1431634938
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Kelurahan",
+      "agency_id": "ag-0027",
+      "nilai": 385472253,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan - Bahan Bangunan dan Konstruksi",
+      "agency_id": "ag-0027",
+      "nilai": 380927025,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi",
+      "agency_id": "ag-0027",
+      "nilai": 348435660,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan Bahan Bangunan dan Konstruksi",
+      "agency_id": "ag-0027",
+      "nilai": 316800000,
+      "tahun": 2021
+    }
+  ]
+}

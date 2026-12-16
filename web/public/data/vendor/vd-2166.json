@@ -1,0 +1,40 @@
+{
+  "id": "vd-2166",
+  "nama": "CV LIDYA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 9645906142,
+  "rasio_rata_rata": 0.9308,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 9645906142
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Perijinan",
+      "agency_id": "ag-0015",
+      "nilai": 6204166090,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Pasar Besito",
+      "agency_id": "ag-0015",
+      "nilai": 1307427205,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Saluran Pembuang Krobyokan",
+      "agency_id": "ag-0015",
+      "nilai": 1265868174,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung PSC 119",
+      "agency_id": "ag-0015",
+      "nilai": 868444673,
+      "tahun": 2020
+    }
+  ]
+}

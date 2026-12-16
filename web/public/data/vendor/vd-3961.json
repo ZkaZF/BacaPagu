@@ -1,0 +1,58 @@
+{
+  "id": "vd-3961",
+  "nama": "CV. WINDU KARYA UTAMA",
+  "n_kontrak": 7,
+  "total_nilai": 3802416466,
+  "rasio_rata_rata": 0.9824,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 7,
+      "nilai": 3802416466
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Rutin Jalan Sepet - Doplang",
+      "agency_id": "ag-0005",
+      "nilai": 949427063,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan berkala jalan Pinggir-Tanjung",
+      "agency_id": "ag-0005",
+      "nilai": 935616488,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas SMP NEGERI 2 GLADAGSARI SATU ATAP",
+      "agency_id": "ag-0005",
+      "nilai": 511195685,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Nyamplung Desa Ndlingo Kec Mojosongo (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 470022440,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Sorotan, Desa Dukuh dan Desa Jembungan, Kecamatan Banyudono (DBHCHT)",
+      "agency_id": "ag-0005",
+      "nilai": 345485457,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGASPALAN JALAN DRIYAN DAN NGESTIHARJO KELURAHAN SISWODIPURAN",
+      "agency_id": "ag-0005",
+      "nilai": 296879065,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gedangan - Wonodoyo",
+      "agency_id": "ag-0005",
+      "nilai": 293790268,
+      "tahun": 2022
+    }
+  ]
+}

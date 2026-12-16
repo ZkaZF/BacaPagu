@@ -1,0 +1,52 @@
+{
+  "id": "vd-4952",
+  "nama": "PT. JAYA KARYA KONSTRUKSI",
+  "n_kontrak": 6,
+  "total_nilai": 23006802567,
+  "rasio_rata_rata": 0.9485,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 6,
+      "nilai": 23006802567
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Cikakak - Banjarharjo",
+      "agency_id": "ag-0006",
+      "nilai": 5720725404,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kedawon - Poncol",
+      "agency_id": "ag-0006",
+      "nilai": 4235246600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Brebes - Sigempol",
+      "agency_id": "ag-0006",
+      "nilai": 4125440880,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ketanggungan - Dukuhtengah",
+      "agency_id": "ag-0006",
+      "nilai": 3355201115,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sitanggal - Larangan Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 2842600340,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Losari - Prapag Lor",
+      "agency_id": "ag-0006",
+      "nilai": 2727588228,
+      "tahun": 2021
+    }
+  ]
+}

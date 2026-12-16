@@ -1,0 +1,81 @@
+{
+  "id": "vd-3152",
+  "nama": "CV. RINI",
+  "n_kontrak": 15,
+  "total_nilai": 11478824273,
+  "rasio_rata_rata": 0.755,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 13,
+      "nilai": 7237269000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 4241555273
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 1 Di Kabupaten Klaten (SMAN 1 Karangdowo dan SMAN 1 Cawas) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 2991170690,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 11 Kabupaten Sukoharjo (SMAN 1 Tawangsari Kab. Sukoharjo dan SMAN 1 Weru Kab. Sukoharjo) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1250384583,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan KH. Samanhudi",
+      "agency_id": "ag-0025",
+      "nilai": 1236437000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Plesan - Jagan",
+      "agency_id": "ag-0025",
+      "nilai": 824659000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Salak",
+      "agency_id": "ag-0025",
+      "nilai": 821401000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Celep - Juron",
+      "agency_id": "ag-0025",
+      "nilai": 734552000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Padasan - Rejosari",
+      "agency_id": "ag-0025",
+      "nilai": 644560000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Grogol",
+      "agency_id": "ag-0025",
+      "nilai": 563968000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Tiyaran - Kedungsono",
+      "agency_id": "ag-0025",
+      "nilai": 536940000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jetis - Karangwuni, Kec. Weru",
+      "agency_id": "ag-0025",
+      "nilai": 401138000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2552",
+  "nama": "CV.NADITA",
+  "n_kontrak": 3,
+  "total_nilai": 2000704320,
+  "rasio_rata_rata": 0.956,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 2000704320
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket IV",
+      "agency_id": "ag-0034",
+      "nilai": 1473186404,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pemeliharaan Pavingisasi Jalan di Masyarakat Kelurahan Banyuanyar",
+      "agency_id": "ag-0034",
+      "nilai": 316848659,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN SDN BESKALAN TAHAP II",
+      "agency_id": "ag-0034",
+      "nilai": 210669257,
+      "tahun": 2020
+    }
+  ]
+}

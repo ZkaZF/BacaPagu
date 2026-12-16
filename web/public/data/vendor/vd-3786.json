@@ -1,0 +1,39 @@
+{
+  "id": "vd-3786",
+  "nama": "CV Trisula Mitra Utama",
+  "n_kontrak": 3,
+  "total_nilai": 2781663616,
+  "rasio_rata_rata": 0.9709,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 2096237000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 685426616
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Hidrant, Genset dan Instalasinya di Pasar Jebres",
+      "agency_id": "ag-0034",
+      "nilai": 1461207000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan mesin ( Genset )",
+      "agency_id": "ag-0008",
+      "nilai": 685426616,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat Pemadam Kebakaran/Hidrant",
+      "agency_id": "ag-0034",
+      "nilai": 635030000,
+      "tahun": 2019
+    }
+  ]
+}

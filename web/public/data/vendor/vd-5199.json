@@ -1,0 +1,86 @@
+{
+  "id": "vd-5199",
+  "nama": "pt nurcahya jaya mandiri",
+  "n_kontrak": 10,
+  "total_nilai": 60184382551,
+  "rasio_rata_rata": 0.8059,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 31885327177
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 22358367319
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 5940688055
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kenteng-Bangsri R.200 (Bantuan Provinsi Tahun Anggaran 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 16170921920,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Monggot-Bangsri R.72 (Bantuan Provinsi Tahun Anggaran 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 9886157488,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pandangan - Gandri (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 5940688055,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Manggarmas - Pahesan R.7 (DAK Bidang Jalan 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 5828247769,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Lasem - Sale Bts. Prov Jawa Timur (Kab. Rembang)",
+      "agency_id": "ag-0036",
+      "nilai": 5428315302,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Juwono - Todanan Bts. Kab. Blora ( Kab. Pati )",
+      "agency_id": "ag-0036",
+      "nilai": 5054146755,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Godong - Purwodadi (Pancang Beton)",
+      "agency_id": "ag-0036",
+      "nilai": 4069923412,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Comal II Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 2903517838,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Kedungwaru Kab. Blora",
+      "agency_id": "ag-0036",
+      "nilai": 2502495324,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi Sungai Sragi Lama Kabupaten Pekalongan/Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 2399968688,
+      "tahun": 2019
+    }
+  ]
+}

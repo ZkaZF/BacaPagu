@@ -1,0 +1,45 @@
+{
+  "id": "vd-1934",
+  "nama": "CV. Karya Duta Laksana",
+  "n_kontrak": 4,
+  "total_nilai": 6846999150,
+  "rasio_rata_rata": 0.8772,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 4957205341
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 1889793809
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Penghubung Tersono - Sangubanyu Kec. Tersono",
+      "agency_id": "ag-0003",
+      "nilai": 1969591835,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Bakalan - Dumpil Kec. Dukuhseti Kab. Pati (Bantuan Sarana Prasarana Prov Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 1889793809,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Bandar - Limpung Kec Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 1650627365,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Lebo - Krengseng Kec. Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 1336986141,
+      "tahun": 2019
+    }
+  ]
+}

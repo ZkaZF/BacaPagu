@@ -1,0 +1,81 @@
+{
+  "id": "vd-3756",
+  "nama": "CV. TRI AGUNG KARYA",
+  "n_kontrak": 10,
+  "total_nilai": 19974835293,
+  "rasio_rata_rata": 0.9842,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 8,
+      "nilai": 17978240996
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1996594297
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan material Campuran Aspal Panas (CAP) Paket 1",
+      "agency_id": "ag-0021",
+      "nilai": 3753885546,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material Campuran Aspal Panas (CAP) Paket 2",
+      "agency_id": "ag-0021",
+      "nilai": 3263321831,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bedug - Manisjangan (107) Lanjutan",
+      "agency_id": "ag-0021",
+      "nilai": 2653587786,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Banyuasin - Tridadi (112) Lanjutan",
+      "agency_id": "ag-0021",
+      "nilai": 2648165861,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Poros Desa Paket 1",
+      "agency_id": "ag-0021",
+      "nilai": 1775468767,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material Campuran Aspal Panas (CAP) Paket 2",
+      "agency_id": "ag-0021",
+      "nilai": 1457828113,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Material Campuran Aspal Panas (CAP) (Perubahan)",
+      "agency_id": "ag-0021",
+      "nilai": 1338800324,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Campuran Aspal Panas Kabupaten Purworejo dan Kabupaten Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 1175679702,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bedug - Manisjangan (107) Lanjutan Paket II",
+      "agency_id": "ag-0021",
+      "nilai": 1087182768,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Campuran Aspal Panas Wilayah Magelang 2",
+      "agency_id": "ag-0036",
+      "nilai": 820914595,
+      "tahun": 2022
+    }
+  ]
+}

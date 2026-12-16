@@ -1,0 +1,34 @@
+{
+  "id": "vd-5815",
+  "nama": "TIGA UTAMA SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 1221050617,
+  "rasio_rata_rata": 0.8971,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 1221050617
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Muneng Warangan",
+      "agency_id": "ag-0016",
+      "nilai": 479985392,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Pajangan",
+      "agency_id": "ag-0016",
+      "nilai": 448949422,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Kangkungan Salam (Paket 20)",
+      "agency_id": "ag-0016",
+      "nilai": 292115803,
+      "tahun": 2021
+    }
+  ]
+}

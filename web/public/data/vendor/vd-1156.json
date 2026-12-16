@@ -1,0 +1,58 @@
+{
+  "id": "vd-1156",
+  "nama": "CV. CITRA MANDIRI KARYA",
+  "n_kontrak": 7,
+  "total_nilai": 2169708000,
+  "rasio_rata_rata": 0.9305,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 7,
+      "nilai": 2169708000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah SPAM di Desa Somokaton, Kec. Karangnongko",
+      "agency_id": "ag-0014",
+      "nilai": 561695000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Pembangunan UKS SD DAK",
+      "agency_id": "ag-0014",
+      "nilai": 368449000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jaringan Air Minum Desa Turus Kec. Polanharjo",
+      "agency_id": "ag-0014",
+      "nilai": 368076000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan (Rehabilitasi Ruang Guru SMP)",
+      "agency_id": "ag-0014",
+      "nilai": 238584000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Wiro, Kec. Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 219823000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jaringan Air Minum Desa Sidoharjo Kec. Polanharjo",
+      "agency_id": "ag-0014",
+      "nilai": 215316000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sabrang Lor",
+      "agency_id": "ag-0014",
+      "nilai": 197765000,
+      "tahun": 2023
+    }
+  ]
+}

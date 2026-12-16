@@ -1,0 +1,46 @@
+{
+  "id": "vd-0369",
+  "nama": "CV ALAM WIGATI",
+  "n_kontrak": 5,
+  "total_nilai": 2651666137,
+  "rasio_rata_rata": 0.9821,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 5,
+      "nilai": 2651666137
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jl. Sukomangli - Kalilumpang",
+      "agency_id": "ag-0013",
+      "nilai": 594414280,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Leban - Bandarejo  (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 584623862,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pramuka",
+      "agency_id": "ag-0013",
+      "nilai": 494038459,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jl. Peron - Pakis",
+      "agency_id": "ag-0013",
+      "nilai": 491588735,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Leban - Bandarejo (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 487000801,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,22 +1,76 @@
 {
   "id": "vd-0719",
-  "nama": "CV. MANDIRI PUTRA PRIMA",
-  "n_kontrak": 1,
-  "total_nilai": 2621467536,
-  "rasio_rata_rata": 0.985,
+  "nama": "CV. BANDUNG BONDOWOSO",
+  "n_kontrak": 20,
+  "total_nilai": 12657457000,
+  "rasio_rata_rata": 0.8781,
   "instansi": [
     {
-      "agency_id": "ag-0015",
-      "n": 1,
-      "nilai": 2621467536
+      "agency_id": "ag-0025",
+      "n": 20,
+      "nilai": 12657457000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Saluran Drainase dan Trotoar Jalan Sunan Kudus (Sisi Sebelah Selatan)",
-      "agency_id": "ag-0015",
-      "nilai": 2621467536,
+      "nama": "Rehabilitasi Jalan Sidan - Triyagan",
+      "agency_id": "ag-0025",
+      "nilai": 1997100000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Mulur - Sidan",
+      "agency_id": "ag-0025",
+      "nilai": 1306950000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Baki - Pajang",
+      "agency_id": "ag-0025",
+      "nilai": 1211000000,
       "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Rajawali",
+      "agency_id": "ag-0025",
+      "nilai": 958626000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Belanja Modal Bangunan Gedung Kantor - Sarana Puskesmas Mampu Poned Puskesmas Mojolaban",
+      "agency_id": "ag-0025",
+      "nilai": 833876000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Sekolah SMP Negeri 1 Tawangsari",
+      "agency_id": "ag-0025",
+      "nilai": 785180000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SDN Jombor 01 Kecamatan Bendosari",
+      "agency_id": "ag-0025",
+      "nilai": 674771000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Rejosari - Plampang",
+      "agency_id": "ag-0025",
+      "nilai": 653533000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMP Negeri 1 Baki",
+      "agency_id": "ag-0025",
+      "nilai": 634895000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan  Patimura",
+      "agency_id": "ag-0025",
+      "nilai": 489775000,
+      "tahun": 2019
     }
   ]
 }

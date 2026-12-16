@@ -1,0 +1,40 @@
+{
+  "id": "vd-2851",
+  "nama": "CV PRIDIA KARYA UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 2234637000,
+  "rasio_rata_rata": 0.9278,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 4,
+      "nilai": 2234637000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Kantor",
+      "agency_id": "ag-0032",
+      "nilai": 968889000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RT 05 RW 06 Tetep Wates Kelurahan Kumpulrejo",
+      "agency_id": "ag-0032",
+      "nilai": 614080000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase RT 01,02,03,04,05 RW 06 Sidorejo Lor",
+      "agency_id": "ag-0032",
+      "nilai": 490498000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud RT 7 RW 7 Kelurahan Mangunsari",
+      "agency_id": "ag-0032",
+      "nilai": 161170000,
+      "tahun": 2021
+    }
+  ]
+}

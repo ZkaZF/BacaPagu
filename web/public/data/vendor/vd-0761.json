@@ -1,0 +1,64 @@
+{
+  "id": "vd-0761",
+  "nama": "CV. BANGUN USAHA",
+  "n_kontrak": 8,
+  "total_nilai": 6914897078,
+  "rasio_rata_rata": 0.996,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 8,
+      "nilai": 6914897078
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN KUWU-KEBONSARI ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997978902,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Medini - Mlatiharjo (Ruas No.144) ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997737392,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN HARJOWINANGUN-SIDOMULYO ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997711336,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN TLOGOSIH - MANGUNAN LOR KEC. KEBONAGUNG KAB. DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 996538140,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN DESA MANGUNREJO (KEC. KEBONAGUNG KAB. DEMAK) - DESA KETITANG (KEC. GODONG KAB. GROBOGAN)  (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 996404846,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Menuju Kawasan Wisata Hutan Mangrou Kedungmutih Kec. Wedung",
+      "agency_id": "ag-0008",
+      "nilai": 964802181,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Karangmlati - Poncoharjo (Ruas No. 318)",
+      "agency_id": "ag-0008",
+      "nilai": 481992754,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Betengan (Ruas no. 82)",
+      "agency_id": "ag-0008",
+      "nilai": 481731527,
+      "tahun": 2019
+    }
+  ]
+}

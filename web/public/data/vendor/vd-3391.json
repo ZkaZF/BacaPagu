@@ -1,0 +1,40 @@
+{
+  "id": "vd-3391",
+  "nama": "CV. SETARA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 1970642247,
+  "rasio_rata_rata": 0.9877,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 1970642247
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pringtulis - Dorang (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 995439574,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI TOILET (JAMBAN) SMPN 1 KEDUNG (DAK 2023)",
+      "agency_id": "ag-0010",
+      "nilai": 423802969,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA)  SMPN 1 Nalumsari (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 320058707,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang perpustakaan SMPN 1 Batealit (DAK SMP 2021)",
+      "agency_id": "ag-0010",
+      "nilai": 231340997,
+      "tahun": 2021
+    }
+  ]
+}

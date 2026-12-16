@@ -1,0 +1,22 @@
+{
+  "id": "vd-4529",
+  "nama": "PT. ARAZ MULIA MANDIRI",
+  "n_kontrak": 1,
+  "total_nilai": 23987695275,
+  "rasio_rata_rata": 0.95,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 23987695275
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Belanja Modal Bangunan Gedung Tempat Pertemuan (Konstruksi Hotel Bintang 3 Tahap II)",
+      "agency_id": "ag-0021",
+      "nilai": 23987695275,
+      "tahun": 2023
+    }
+  ]
+}

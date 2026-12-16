@@ -1,0 +1,91 @@
+{
+  "id": "vd-2891",
+  "nama": "CV. PURNAMA ABADI",
+  "n_kontrak": 18,
+  "total_nilai": 12484394894,
+  "rasio_rata_rata": 0.8988,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 14,
+      "nilai": 8962616111
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 1493518620
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 1056697483
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 971562680
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Aspal Drum Kab. Batang dan Kab. Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 1614547450,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan aspal penetrasi 60/70",
+      "agency_id": "ag-0023",
+      "nilai": 1493518620,
+      "tahun": 2021
+    },
+    {
+      "nama": "Paket Konsolidasi Belanja Aspal Drum di BPJ Wilayah Purwodadi",
+      "agency_id": "ag-0036",
+      "nilai": 1451335763,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Aspal Drum di BPJ Wilayah Purwodadi 1",
+      "agency_id": "ag-0036",
+      "nilai": 1211641200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal",
+      "agency_id": "ag-0013",
+      "nilai": 971562680,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Aspal Drum Jalan Wilayah BPJ Pati 2",
+      "agency_id": "ag-0036",
+      "nilai": 714201923,
+      "tahun": 2021
+    },
+    {
+      "nama": "Aspal Drum Untuk Jalan Wilayah 1",
+      "agency_id": "ag-0036",
+      "nilai": 685285262,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Aspal Drum Kab. Blora",
+      "agency_id": "ag-0036",
+      "nilai": 663900246,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Poros Desa dan Jalan Kelurahan (Pengadaan Aspal Padat)",
+      "agency_id": "ag-0025",
+      "nilai": 597880483,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Aspal Drum Jalan Wilayah Cilacap 1 (Kabupaten Cilacap)",
+      "agency_id": "ag-0036",
+      "nilai": 481716277,
+      "tahun": 2022
+    }
+  ]
+}

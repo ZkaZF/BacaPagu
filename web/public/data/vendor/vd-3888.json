@@ -1,0 +1,40 @@
+{
+  "id": "vd-3888",
+  "nama": "CV. WAHYU BERKAH SEJATI",
+  "n_kontrak": 4,
+  "total_nilai": 1551536936,
+  "rasio_rata_rata": 0.9168,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 1551536936
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Fisik Ruko/Kios Karangboyo Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 650380803,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Pengendali Banjir Kel. Kunduran Kec. Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 459838700,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Laboratorium Komputer SMPN 2 Sambong (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 224280785,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Guru SMPN 4 Cepu (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 217036648,
+      "tahun": 2021
+    }
+  ]
+}

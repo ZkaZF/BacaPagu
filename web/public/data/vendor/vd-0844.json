@@ -1,22 +1,46 @@
 {
   "id": "vd-0844",
-  "nama": "PANCANG JAYA, CV",
-  "n_kontrak": 1,
-  "total_nilai": 4109219647,
-  "rasio_rata_rata": 0.9747,
+  "nama": "CV. BERKAH KARYA MULYA",
+  "n_kontrak": 5,
+  "total_nilai": 3214073828,
+  "rasio_rata_rata": 0.7942,
   "instansi": [
     {
-      "agency_id": "ag-0012",
-      "n": 1,
-      "nilai": 4109219647
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 3214073828
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Bangunan Kesehatan Ruang TB Paru (RSUD dr. Soedirman)",
-      "agency_id": "ag-0012",
-      "nilai": 4109219647,
-      "tahun": 2023
+      "nama": "Pembangunan/Rehabilitasi SMP Negeri 25 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 1175661776,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi Ruang kelas SDN Tandang 01",
+      "agency_id": "ag-0033",
+      "nilai": 742830617,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Toilet (jamban) Beserta Sanitasinya SMPN 24",
+      "agency_id": "ag-0033",
+      "nilai": 581874227,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gapura dan Jalan Masuk Kantor Dinas Pendidikan Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 378178692,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/rehabilitasi SMP Negeri 38",
+      "agency_id": "ag-0033",
+      "nilai": 335528516,
+      "tahun": 2019
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "vd-2016",
+  "nama": "CV. KEDUNG AGUNG",
+  "n_kontrak": 4,
+  "total_nilai": 1795571000,
+  "rasio_rata_rata": 0.7889,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 4,
+      "nilai": 1795571000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Patrawangsa Kec. Bobotsari",
+      "agency_id": "ag-0020",
+      "nilai": 555994000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pemeliharaan Pembangunan dan Rehabilitasi Terminal Bukateja",
+      "agency_id": "ag-0020",
+      "nilai": 467776000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi / Peningkatan Kapasitas Struktur Jalan Danasari - Sirau",
+      "agency_id": "ag-0020",
+      "nilai": 428643000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penggantian Jembatan Kali Wuni Ruas Jalan Danasari - Sirau",
+      "agency_id": "ag-0020",
+      "nilai": 343158000,
+      "tahun": 2019
+    }
+  ]
+}

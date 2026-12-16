@@ -1,0 +1,116 @@
+{
+  "id": "vd-1963",
+  "nama": "CV. KARYA NUGRAHA",
+  "n_kontrak": 34,
+  "total_nilai": 28737485233,
+  "rasio_rata_rata": 0.9171,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 11,
+      "nilai": 7075320315
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 9,
+      "nilai": 6621694123
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 5044156488
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 3899999900
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 2215013597
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 1620152715
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1090503516
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 971485609
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 199158970
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Pagenteran - Silempet dan Pulosari - Pagenteran",
+      "agency_id": "ag-0019",
+      "nilai": 2935000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "peningkatan jalan Kalibawang - mangunrejo Ruas No. 153",
+      "agency_id": "ag-0029",
+      "nilai": 2919999900,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Tempat Pendaratan Ikan (TPI) Perairan Darat (DAK)",
+      "agency_id": "ag-0019",
+      "nilai": 2109156488,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan UPTD Puskesmas Wonogiri 2",
+      "agency_id": "ag-0028",
+      "nilai": 1620152715,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan material agregat",
+      "agency_id": "ag-0023",
+      "nilai": 1490855300,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ciguling - Banjarsari (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 1482124288,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Musuk-Keposong",
+      "agency_id": "ag-0005",
+      "nilai": 1442843499,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ciguling - Banjarsari (87) Kec. Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 1324944200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 1 Tamansari",
+      "agency_id": "ag-0005",
+      "nilai": 1073194425,
+      "tahun": 2022
+    },
+    {
+      "nama": "peningkatan jalan Balekambang - Kecis ruas jalan 84",
+      "agency_id": "ag-0029",
+      "nilai": 980000000,
+      "tahun": 2022
+    }
+  ]
+}

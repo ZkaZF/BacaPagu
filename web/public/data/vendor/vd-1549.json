@@ -1,34 +1,34 @@
 {
   "id": "vd-1549",
-  "nama": "PT NAJAH TEJO ABADI",
+  "nama": "CV. GRAHA CITARASA",
   "n_kontrak": 3,
-  "total_nilai": 2311058408,
-  "rasio_rata_rata": 0.8755,
+  "total_nilai": 2106734958,
+  "rasio_rata_rata": 0.9571,
   "instansi": [
     {
-      "agency_id": "ag-0003",
+      "agency_id": "ag-0031",
       "n": 3,
-      "nilai": 2311058408
+      "nilai": 2106734958
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Pesaren Kec. Warungasem",
-      "agency_id": "ag-0003",
-      "nilai": 1100101610,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Mal Pelayanan Publik (MPP)",
+      "agency_id": "ag-0031",
+      "nilai": 1317186525,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Getas Kec. Bawang Kab. Batang",
-      "agency_id": "ag-0003",
-      "nilai": 740320374,
-      "tahun": 2023
+      "nama": "Rehab Ruang Kelas dan KM/WC SDN Buaran",
+      "agency_id": "ag-0031",
+      "nilai": 495539247,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Menjangan Kec. Subah",
-      "agency_id": "ag-0003",
-      "nilai": 470636424,
-      "tahun": 2023
+      "nama": "penambahan Ruang Kelas SD Muhammadiyah 02 Bendan",
+      "agency_id": "ag-0031",
+      "nilai": 294009186,
+      "tahun": 2019
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "id": "vd-1989",
+  "nama": "CV. KARYA SENTOSA",
+  "n_kontrak": 4,
+  "total_nilai": 2532958165,
+  "rasio_rata_rata": 0.8794,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 1410090301
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 607353473
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 515514391
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cimanggu - Karangtengah (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 924789972,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penanganan Long Segment  Lamuk - Kwadungan (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 607353473,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung Pelayanan PPP Bajomulyo",
+      "agency_id": "ag-0036",
+      "nilai": 515514391,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 2 Karangpucung (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 485300329,
+      "tahun": 2021
+    }
+  ]
+}

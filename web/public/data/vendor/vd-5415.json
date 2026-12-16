@@ -1,0 +1,39 @@
+{
+  "id": "vd-5415",
+  "nama": "PT. SIGMA REKATAMA CONSULINDO",
+  "n_kontrak": 3,
+  "total_nilai": 979250250,
+  "rasio_rata_rata": 0.9638,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 737910250
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 241340000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Managemen Kontruksi Pembangunan Gedung IBS (Instalasi bedah sentral)",
+      "agency_id": "ag-0015",
+      "nilai": 421938000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Instalasi Bedah Sentral Manajement Kontruksi",
+      "agency_id": "ag-0015",
+      "nilai": 315972250,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan DED Pembangunan Gedung Layanan Jantung Terpadu (4 lantai)",
+      "agency_id": "ag-0017",
+      "nilai": 241340000,
+      "tahun": 2019
+    }
+  ]
+}

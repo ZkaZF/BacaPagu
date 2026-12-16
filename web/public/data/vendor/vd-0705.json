@@ -1,0 +1,40 @@
+{
+  "id": "vd-0705",
+  "nama": "CV.BAHANA KARYA UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 10844045125,
+  "rasio_rata_rata": 0.9876,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 4,
+      "nilai": 10844045125
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Keseneng - Candiyasan",
+      "agency_id": "ag-0029",
+      "nilai": 7261692225,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas Sukoharjo 1",
+      "agency_id": "ag-0029",
+      "nilai": 2923634060,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Mungkung",
+      "agency_id": "ag-0029",
+      "nilai": 418781726,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi 2 Ruang Kelas SD Negeri Sukoreno - Kecamatan Kaliwiro",
+      "agency_id": "ag-0029",
+      "nilai": 239937114,
+      "tahun": 2021
+    }
+  ]
+}

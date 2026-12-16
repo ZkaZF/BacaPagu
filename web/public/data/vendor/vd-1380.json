@@ -1,0 +1,69 @@
+{
+  "id": "vd-1380",
+  "nama": "CV. EKA JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 31241408192,
+  "rasio_rata_rata": 0.9539,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 7,
+      "nilai": 30848408192
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 393000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pebatan - Rengaspendawa (No. Ruas 053)",
+      "agency_id": "ag-0006",
+      "nilai": 11482248549,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Limbangan - Randusanga Kulon",
+      "agency_id": "ag-0006",
+      "nilai": 8620334301,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cikakak - Banjarharjo",
+      "agency_id": "ag-0006",
+      "nilai": 6480777857,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Tengguli - Blubuk - Randusari",
+      "agency_id": "ag-0006",
+      "nilai": 2380385081,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa Salem Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 699537427,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik di Desa Sengon Kec. Tanjung Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 648858084,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM di Desa Tegongan Kec. Tanjung Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 536266893,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 2 Buniayu, Tambak",
+      "agency_id": "ag-0002",
+      "nilai": 393000000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-3767",
+  "nama": "CV. TRI KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 1868429549,
+  "rasio_rata_rata": 0.9682,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 1578293796
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 290135753
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Kaliwiro",
+      "agency_id": "ag-0029",
+      "nilai": 950047201,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 1 Lamuk Kecamatan Kaliwiro",
+      "agency_id": "ag-0029",
+      "nilai": 394878063,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jetis - Tambangan(60)(Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 290135753,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan ruang perpustakaan beserta perabotnya SD Negeri 2 Lamuk - Kecamatan Kaliwiro",
+      "agency_id": "ag-0029",
+      "nilai": 233368532,
+      "tahun": 2021
+    }
+  ]
+}

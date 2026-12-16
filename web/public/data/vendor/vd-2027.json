@@ -1,0 +1,81 @@
+{
+  "id": "vd-2027",
+  "nama": "CV. KEMBAR PUTRA",
+  "n_kontrak": 21,
+  "total_nilai": 21823923938,
+  "rasio_rata_rata": 0.9922,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 18,
+      "nilai": 18646969821
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 3176954117
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Menuju TPA Berahan Kulon",
+      "agency_id": "ag-0008",
+      "nilai": 3769156837,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Infrastruktur Lingkungan di Kawasan Kumuh Sayung C, Kecamatan Sayung Kabupaten Demak",
+      "agency_id": "ag-0008",
+      "nilai": 1980393009,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Infrastruktur Lingkungan di Kawasan Kumuh Sidogemah, Kecamatan Sayung, Kabupaten Demak",
+      "agency_id": "ag-0008",
+      "nilai": 1979732059,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Nosari - Logung",
+      "agency_id": "ag-0015",
+      "nilai": 1763648169,
+      "tahun": 2019
+    },
+    {
+      "nama": "peninggian dan pelebaran jalan demak-moro Desa purworejo (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1492062930,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kunir Brakas Karangrejo Kec. Dempet Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997904563,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan jalan lingkungan TPA Berahan Kulon Kec. Wedung Kab. Demak, DESA BERAHAN KULON, KECAMATAN WEDUNG (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 989543480,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi D.I. Krangkeng",
+      "agency_id": "ag-0015",
+      "nilai": 973614833,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Sidorejo - Brambang ( Tumpi ) ( Ruas No. 172 )",
+      "agency_id": "ag-0008",
+      "nilai": 967582076,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Raji - Pasir",
+      "agency_id": "ag-0008",
+      "nilai": 931813384,
+      "tahun": 2020
+    }
+  ]
+}

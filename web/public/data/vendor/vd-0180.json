@@ -1,0 +1,75 @@
+{
+  "id": "vd-0180",
+  "nama": "cahaya putra baru",
+  "n_kontrak": 9,
+  "total_nilai": 6539100433,
+  "rasio_rata_rata": 0.9122,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 7,
+      "nilai": 6096576794
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 442523639
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor DPUTARU Kabupaten Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 2322101637,
+      "tahun": 2023
+    },
+    {
+      "nama": "Lanjutan Pembangunan Gedung Mall Pelayanan Publik",
+      "agency_id": "ag-0022",
+      "nilai": 1869386074,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor  Dinas Perhubungan",
+      "agency_id": "ag-0022",
+      "nilai": 683563831,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Sulang Kec. Sulang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 384560805,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Jukung Kec. Bulu",
+      "agency_id": "ag-0022",
+      "nilai": 376599855,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen ( Belanja Jasa Pihak Ketiga)",
+      "agency_id": "ag-0022",
+      "nilai": 259592161,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Gudang Saprodi dan Alsintan Kebun Benih Bulu ( DAK )",
+      "agency_id": "ag-0036",
+      "nilai": 244260493,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Balai Penyuluhan KB Kecamatan Sulang (Pembangunan/Alih Fungsi/Pengembangan Balai Penyuluhan KB)",
+      "agency_id": "ag-0022",
+      "nilai": 200772431,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembuatan pagar depan kebun di Kebun Benih Bulu ( DAK )",
+      "agency_id": "ag-0036",
+      "nilai": 198263146,
+      "tahun": 2019
+    }
+  ]
+}

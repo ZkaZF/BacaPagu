@@ -1,0 +1,22 @@
+{
+  "id": "vd-4449",
+  "nama": "PT. ADHI PERSADA GEDUNG",
+  "n_kontrak": 1,
+  "total_nilai": 106466328000,
+  "rasio_rata_rata": 0.7982,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 106466328000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung (Belanja Jasa Konstruksi Pekerjaan Pembangunan Gedung Kantor DPRD Provinsi Jawa Tengah Pembangunan Gedung Kantor DPRD Provinsi Jawa Tengah (Kontrak Tahun Jamak)",
+      "agency_id": "ag-0036",
+      "nilai": 106466328000,
+      "tahun": 2020
+    }
+  ]
+}

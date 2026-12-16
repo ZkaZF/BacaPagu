@@ -1,0 +1,58 @@
+{
+  "id": "vd-2202",
+  "nama": "CV. LUSIA",
+  "n_kontrak": 7,
+  "total_nilai": 8757918735,
+  "rasio_rata_rata": 0.9549,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 8757918735
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Tegowanu",
+      "agency_id": "ag-0009",
+      "nilai": 4338050357,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Tunggak Kec. Toroh (DAK Bidang Irigasi Tahun 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 2012307862,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Sarana Prasarana Pengadilan Agama Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 814576982,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan bronjong penahan Kali Glugu  Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 488000523,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Gendingan - Kranggan - Sedadi R.168/31",
+      "agency_id": "ag-0009",
+      "nilai": 478291326,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pasangan Talud Avour Truko - Anggaswangi Kec. Godong",
+      "agency_id": "ag-0009",
+      "nilai": 337717651,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Kradenan - Banjardowo Kec. Kradenan",
+      "agency_id": "ag-0009",
+      "nilai": 288974034,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-4699",
+  "nama": "PT. CIPTA ANEKA SOLUSI",
+  "n_kontrak": 1,
+  "total_nilai": 9212870501,
+  "rasio_rata_rata": 0.9308,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 9212870501
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Puskesmas Bulu",
+      "agency_id": "ag-0027",
+      "nilai": 9212870501,
+      "tahun": 2021
+    }
+  ]
+}

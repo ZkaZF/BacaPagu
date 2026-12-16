@@ -1,0 +1,40 @@
+{
+  "id": "vd-4669",
+  "nama": "PT. BUMI SELATAN PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 20946623587,
+  "rasio_rata_rata": 0.8709,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 20946623587
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konstruksi Jembatan Talang, Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 8081795000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pakis-Wonosari",
+      "agency_id": "ag-0014",
+      "nilai": 5837747000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konstruksi Jembatan Ngandong, Gantiwarno",
+      "agency_id": "ag-0014",
+      "nilai": 3905190587,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Perempatan Jetis-Polanharjo",
+      "agency_id": "ag-0014",
+      "nilai": 3121891000,
+      "tahun": 2020
+    }
+  ]
+}

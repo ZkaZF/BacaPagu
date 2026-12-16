@@ -1,0 +1,76 @@
+{
+  "id": "vd-2264",
+  "nama": "CV.MAKMUR BERSAUDARA",
+  "n_kontrak": 11,
+  "total_nilai": 5616118000,
+  "rasio_rata_rata": 0.8517,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 11,
+      "nilai": 5616118000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kutabawa - Bambangan",
+      "agency_id": "ag-0020",
+      "nilai": 1263000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kembangan - Panican (Bangub)",
+      "agency_id": "ag-0020",
+      "nilai": 803000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Panunggalan - Danakerta",
+      "agency_id": "ag-0020",
+      "nilai": 699251000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Kali Laban II Ruas Jalan Bobotsari - Karanganyar",
+      "agency_id": "ag-0020",
+      "nilai": 485600000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kalitinggar - Mipiran",
+      "agency_id": "ag-0020",
+      "nilai": 433000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Karanganyar - Krangean",
+      "agency_id": "ag-0020",
+      "nilai": 429000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Drainase Jalan Tamansari - Tajug",
+      "agency_id": "ag-0020",
+      "nilai": 363656000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi bangunan dan saluran irigasi Tajug",
+      "agency_id": "ag-0020",
+      "nilai": 316672000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Drainase Jalan Kembangan - Panican / Tidu",
+      "agency_id": "ag-0020",
+      "nilai": 306504000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Gedung Dan Bangunan-Dana BLUD-Pembangunan Pagar Keliling Rsud Panti Nugroho",
+      "agency_id": "ag-0020",
+      "nilai": 266000000,
+      "tahun": 2023
+    }
+  ]
+}

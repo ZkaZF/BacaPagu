@@ -1,33 +1,51 @@
 {
   "id": "vd-1287",
-  "nama": "daya prima jaya",
-  "n_kontrak": 2,
-  "total_nilai": 10240953007,
-  "rasio_rata_rata": 0.9315,
+  "nama": "CV. DIPOCOKRO",
+  "n_kontrak": 5,
+  "total_nilai": 1806400359,
+  "rasio_rata_rata": 0.8537,
   "instansi": [
     {
-      "agency_id": "ag-0031",
-      "n": 1,
-      "nilai": 9785793639
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1292050780
     },
     {
-      "agency_id": "ag-0033",
+      "agency_id": "ag-0022",
       "n": 1,
-      "nilai": 455159368
+      "nilai": 514349579
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Layanan Perpustakaan",
-      "agency_id": "ag-0031",
-      "nilai": 9785793639,
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kalikendang",
+      "agency_id": "ag-0023",
+      "nilai": 573997273,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna SMP N 1 Sluke",
+      "agency_id": "ag-0022",
+      "nilai": 514349579,
+      "tahun": 2022
+    },
+    {
+      "nama": "Renovasi Puskeswan Getasan (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 269152807,
       "tahun": 2023
     },
     {
-      "nama": "Penambahan Ruang Kelas Baru SMPN 10 Semarang",
-      "agency_id": "ag-0033",
-      "nilai": 455159368,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Dusun Banjarsari Desa Reksosari - Dusun Krajan Desa Gunung Tumpeng (SUR 016)",
+      "agency_id": "ag-0023",
+      "nilai": 257482396,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Pregolan Desa Jetis - Dusun Rogomulyo Desa Rogomulyo (KLW 015)",
+      "agency_id": "ag-0023",
+      "nilai": 191418304,
+      "tahun": 2021
     }
   ]
 }

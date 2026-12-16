@@ -1,0 +1,22 @@
+{
+  "id": "vd-5602",
+  "nama": "PT. WIDYA SATRIA",
+  "n_kontrak": 1,
+  "total_nilai": 49020175891,
+  "rasio_rata_rata": 0.838,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 49020175891
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Kolam Renang Jatidiri",
+      "agency_id": "ag-0036",
+      "nilai": 49020175891,
+      "tahun": 2019
+    }
+  ]
+}

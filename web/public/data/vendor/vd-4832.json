@@ -1,0 +1,68 @@
+{
+  "id": "vd-4832",
+  "nama": "PT GATRA UPANYASA RIPTA",
+  "n_kontrak": 7,
+  "total_nilai": 3009284990,
+  "rasio_rata_rata": 0.9805,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 1470694530
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1335310460
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 203280000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Kegiatan Penunjang Pengadaan Gedung Bedah Sentral Terpadu - Jasa Konsultan Pengawas kegiatan kontraktual (Penugasan)",
+      "agency_id": "ag-0002",
+      "nilai": 850332560,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Pengawasan Konstruksi Pembangunan Gedung Bedah (Ruang OK)",
+      "agency_id": "ag-0017",
+      "nilai": 748085610,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsultan Pengawasan Bangunan Sederhana Pembangunan Menara Pandang (Non Struktur Bawah)",
+      "agency_id": "ag-0002",
+      "nilai": 484977900,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konsultan Pengawas Pembangunan Mapolres Pati",
+      "agency_id": "ag-0017",
+      "nilai": 299031920,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultan Pengawasan Pembangunan Stadion Joyokusumo",
+      "agency_id": "ag-0017",
+      "nilai": 249128000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Supervisi Pembangunan Rumah Sakit Type D",
+      "agency_id": "ag-0033",
+      "nilai": 203280000,
+      "tahun": 2019
+    },
+    {
+      "nama": "JASA KONSULTAN PENGAWAS PEMBANGUNAN GEDUNG KANTOR BAPPEDA KAB. PATI",
+      "agency_id": "ag-0017",
+      "nilai": 174449000,
+      "tahun": 2019
+    }
+  ]
+}

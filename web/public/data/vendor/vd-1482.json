@@ -1,0 +1,70 @@
+{
+  "id": "vd-1482",
+  "nama": "cv garuda mulia perkasa",
+  "n_kontrak": 9,
+  "total_nilai": 5513343929,
+  "rasio_rata_rata": 0.9612,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 9,
+      "nilai": 5513343929
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Gandil - Kembangan",
+      "agency_id": "ag-0024",
+      "nilai": 1418518832,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kedung Gatot",
+      "agency_id": "ag-0024",
+      "nilai": 681721788,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kedung Kancil",
+      "agency_id": "ag-0024",
+      "nilai": 611480855,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Jaringan Irigasi DI. Buduran",
+      "agency_id": "ag-0024",
+      "nilai": 595029998,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jetak - Pucung",
+      "agency_id": "ag-0024",
+      "nilai": 566548000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Bulu - Maron",
+      "agency_id": "ag-0024",
+      "nilai": 491498264,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Blimbing",
+      "agency_id": "ag-0024",
+      "nilai": 483492000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Mayor Suharto",
+      "agency_id": "ag-0024",
+      "nilai": 392727775,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perbaikan jalan dan Drainase Lingkungan Tlebengan",
+      "agency_id": "ag-0024",
+      "nilai": 272326417,
+      "tahun": 2019
+    }
+  ]
+}

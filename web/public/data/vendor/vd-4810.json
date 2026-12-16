@@ -1,0 +1,33 @@
+{
+  "id": "vd-4810",
+  "nama": "FILIA PRATAMA.PT",
+  "n_kontrak": 2,
+  "total_nilai": 15538167238,
+  "rasio_rata_rata": 0.9348,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 13619148608
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1919018630
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan GOR Indoor",
+      "agency_id": "ag-0003",
+      "nilai": 13619148608,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rekonstruksi Ruas Jalan Batursari - Gombong",
+      "agency_id": "ag-0019",
+      "nilai": 1919018630,
+      "tahun": 2021
+    }
+  ]
+}

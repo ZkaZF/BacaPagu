@@ -1,0 +1,46 @@
+{
+  "id": "vd-5400",
+  "nama": "PT. SENDANG KENCANA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 28797108953,
+  "rasio_rata_rata": 0.973,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 28797108953
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Peting - Sumber - Balong - Menden Kec. Randublatung /Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 14764015431,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Seso - Jatirejo Kec. Jepon Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 3908060612,
+      "tahun": 2019
+    },
+    {
+      "nama": "peningkatan jalan doplang - kunduran kecamatan jati/kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 3695006892,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN ARYO JIPANG KEC.CEPU KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 3689893010,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karang - Nglengkir Kec. Bogorejo Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 2740133008,
+      "tahun": 2019
+    }
+  ]
+}

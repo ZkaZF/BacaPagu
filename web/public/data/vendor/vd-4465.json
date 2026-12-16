@@ -1,0 +1,45 @@
+{
+  "id": "vd-4465",
+  "nama": "PT.AFINDO SUKSES BERKARYA",
+  "n_kontrak": 4,
+  "total_nilai": 1198952374,
+  "rasio_rata_rata": 0.8668,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 985839833
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 213112541
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Cleaning Service (Tahap II)",
+      "agency_id": "ag-0036",
+      "nilai": 436129025,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Outsourcing Tenaga Kebersihan/Cleaning Service",
+      "agency_id": "ag-0036",
+      "nilai": 356298000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan Gedung TPDK Kecamatan",
+      "agency_id": "ag-0033",
+      "nilai": 213112541,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Kebersihan /Cleaning Sevice Rumah Dinas dan Wisma DPRD Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 193412808,
+      "tahun": 2020
+    }
+  ]
+}

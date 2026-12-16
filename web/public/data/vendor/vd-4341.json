@@ -1,0 +1,44 @@
+{
+  "id": "vd-4341",
+  "nama": "Megatech",
+  "n_kontrak": 3,
+  "total_nilai": 2362976800,
+  "rasio_rata_rata": 0.8084,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 1760844800
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 373332000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 228800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Display Sistem, Server, Controller dan Instalasi di Ruang Rapat Bupati dan Ruang Rapat Aula Setda Lantai 1",
+      "agency_id": "ag-0018",
+      "nilai": 1760844800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Video Wall",
+      "agency_id": "ag-0036",
+      "nilai": 373332000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Peralatan Studio Visual",
+      "agency_id": "ag-0024",
+      "nilai": 228800000,
+      "tahun": 2020
+    }
+  ]
+}

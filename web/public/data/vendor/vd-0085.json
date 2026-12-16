@@ -1,0 +1,44 @@
+{
+  "id": "vd-0085",
+  "nama": "Arion Indonesia",
+  "n_kontrak": 3,
+  "total_nilai": 2504145560,
+  "rasio_rata_rata": 0.8961,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 1790767000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 400483560
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 312895000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Command Centre",
+      "agency_id": "ag-0005",
+      "nilai": 1790767000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Audio Visual Penyediaan Peralatan Aula Pertemuan / Rapat - Wall Display",
+      "agency_id": "ag-0034",
+      "nilai": 400483560,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peralatan Command Center",
+      "agency_id": "ag-0001",
+      "nilai": 312895000,
+      "tahun": 2021
+    }
+  ]
+}

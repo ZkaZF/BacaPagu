@@ -1,0 +1,52 @@
+{
+  "id": "vd-2845",
+  "nama": "CV. Prathama Karya Mandiri",
+  "n_kontrak": 6,
+  "total_nilai": 4086933894,
+  "rasio_rata_rata": 0.9454,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 4086933894
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Klambu,Rehabilitasi ruang laboratorium komputer dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Klambu,Rehabilitasi ruang UKS dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Klambu",
+      "agency_id": "ag-0009",
+      "nilai": 2048078888,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI SDN 2 POJOK KEC. TAWANGHARJO (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 902827103,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penguatan Sarana P4S (DAK Fisik Bidang Pertanian)",
+      "agency_id": "ag-0009",
+      "nilai": 324422424,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 3 TAMBAKSELO KEC.WIROSARI",
+      "agency_id": "ag-0009",
+      "nilai": 312855025,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Tanjungharjo - Sumberagung Kec. Ngaringan",
+      "agency_id": "ag-0009",
+      "nilai": 292729602,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 1 KALANGLUNDO KEC. NGARINGAN",
+      "agency_id": "ag-0009",
+      "nilai": 206020852,
+      "tahun": 2021
+    }
+  ]
+}

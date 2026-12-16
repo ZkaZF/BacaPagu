@@ -1,0 +1,46 @@
+{
+  "id": "vd-4058",
+  "nama": "DUA PILAR",
+  "n_kontrak": 5,
+  "total_nilai": 4943191724,
+  "rasio_rata_rata": 0.9597,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 5,
+      "nilai": 4943191724
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Linggapura Mendala Kec. Tonjong Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1935900623,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa Pabuaran Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1199224224,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pangebatan - Waru Kec. Bantarkawung",
+      "agency_id": "ag-0006",
+      "nilai": 957119027,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Perdesaan Desa Wanatirta Kecamatan Paguyangan",
+      "agency_id": "ag-0006",
+      "nilai": 475869155,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Kaligiri Kec. Sirampog",
+      "agency_id": "ag-0006",
+      "nilai": 375078695,
+      "tahun": 2019
+    }
+  ]
+}

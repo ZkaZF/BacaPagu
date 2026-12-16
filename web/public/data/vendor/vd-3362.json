@@ -1,0 +1,56 @@
+{
+  "id": "vd-3362",
+  "nama": "CV.SELOAJI",
+  "n_kontrak": 5,
+  "total_nilai": 8474356589,
+  "rasio_rata_rata": 0.9549,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 4858108354
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2244449250
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 1371798985
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Landscape, Pagar Keliling, Sarana Pengamanan, Unit Kemasan dan Unit Administrasi Rumah Kemasan (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 4363266356,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket Sembako Murah Eks. Karesidenan Pati 31050 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 2244449250,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan A.Yani Kec. Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 980383782,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Sumberrejo Kecamatan Ngombol",
+      "agency_id": "ag-0021",
+      "nilai": 494841998,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jambangan - Randu Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 391415203,
+      "tahun": 2023
+    }
+  ]
+}

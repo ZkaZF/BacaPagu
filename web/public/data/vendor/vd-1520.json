@@ -1,0 +1,40 @@
+{
+  "id": "vd-1520",
+  "nama": "CV. GILANG JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 3752055978,
+  "rasio_rata_rata": 0.9118,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 3752055978
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Surusunda - Babakan (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 1083500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sirkuit BMX",
+      "agency_id": "ag-0007",
+      "nilai": 892355456,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cikedondong - Kedungwadas (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 888458370,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungwadas - Citembong (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 887742152,
+      "tahun": 2020
+    }
+  ]
+}

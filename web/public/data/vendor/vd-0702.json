@@ -1,0 +1,34 @@
+{
+  "id": "vd-0702",
+  "nama": "CV. BAGUS MITRA PERSADA",
+  "n_kontrak": 3,
+  "total_nilai": 3170826692,
+  "rasio_rata_rata": 0.8605,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 3170826692
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bulaksari - Binangun(562)(Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 2414197157,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Tersier Desa Kubangkangkung Kecamatan Kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 395480489,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Rawa Teratai Desa Kesugihan Kidul Kecamatan Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 361149046,
+      "tahun": 2021
+    }
+  ]
+}

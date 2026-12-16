@@ -1,0 +1,55 @@
+{
+  "id": "vd-4987",
+  "nama": "PT. Karsa Haryamulya",
+  "n_kontrak": 4,
+  "total_nilai": 2021783500,
+  "rasio_rata_rata": 0.9556,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 960272500
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 754061000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 197307000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 110143000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Survei Kondisi Jembatan (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 960272500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Kajian Tataran Transportasi Lokal",
+      "agency_id": "ag-0034",
+      "nilai": 754061000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Amdallalin Pasar Bung Karno",
+      "agency_id": "ag-0019",
+      "nilai": 197307000,
+      "tahun": 2020
+    },
+    {
+      "nama": "STUDY MRLL KAWASAN JALAN JENDERAL SUDIRMAN KOTA SALATIGA",
+      "agency_id": "ag-0032",
+      "nilai": 110143000,
+      "tahun": 2019
+    }
+  ]
+}

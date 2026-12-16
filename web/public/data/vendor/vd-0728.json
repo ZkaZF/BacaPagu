@@ -1,39 +1,56 @@
 {
   "id": "vd-0728",
-  "nama": "CV. MARGO ASRI",
-  "n_kontrak": 3,
-  "total_nilai": 953990886,
-  "rasio_rata_rata": 0.9388,
+  "nama": "CV BANGUN ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 4162153920,
+  "rasio_rata_rata": 0.7996,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 2,
-      "nilai": 550438000
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 2548150000
     },
     {
-      "agency_id": "ag-0036",
+      "agency_id": "ag-0029",
       "n": 1,
-      "nilai": 403552886
+      "nilai": 1105100000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 508903920
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "PEMBANGUNAN SALURAN INSTALASI PENGELOLAAN AIR LIMBAH (IPAL) PPP TASIKAGUNG (DAK)",
-      "agency_id": "ag-0036",
-      "nilai": 403552886,
-      "tahun": 2023
+      "nama": "Pengadaan Tenak Kambing dan Domba",
+      "agency_id": "ag-0001",
+      "nilai": 2277000000,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Celep, Kecamatan Kedawung",
-      "agency_id": "ag-0024",
-      "nilai": 304035000,
-      "tahun": 2023
+      "nama": "Pengadaan Ternak untuk Kelompok Tani yang Telah Memiliki Surat Keterangan Terdaftar",
+      "agency_id": "ag-0029",
+      "nilai": 1105100000,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Kliwonan, Kecamatan Masaran",
-      "agency_id": "ag-0024",
-      "nilai": 246403000,
-      "tahun": 2023
+      "nama": "Kuota Internet Operasional Surveilance Stunting Tingkat Desa (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 508903920,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan sarana kerja PKB/PLKB, BKL Kit, Genre Kit dan KIE Kit",
+      "agency_id": "ag-0001",
+      "nilai": 168300000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Lemari tempat penyimpanan alat dan obat kontrasepsi",
+      "agency_id": "ag-0001",
+      "nilai": 102850000,
+      "tahun": 2020
     }
   ]
 }

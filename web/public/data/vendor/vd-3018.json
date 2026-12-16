@@ -1,0 +1,45 @@
+{
+  "id": "vd-3018",
+  "nama": "CV. PUTRI MANDIRI KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 2598446655,
+  "rasio_rata_rata": 0.818,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1405835066
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 1192611589
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Laboratorium Komputer & Toilet ( Jamban ), Rehabilitasi Ruang Kelas, Ruang Perpustakaan dan Laboratorium IPA SMPN 2 Kembaran",
+      "agency_id": "ag-0002",
+      "nilai": 1192611589,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kwartir Ranting Pramuka Cilacap Selatan",
+      "agency_id": "ag-0007",
+      "nilai": 725637502,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Bonmanis ( Nakula-Setiabudi ) Kelurahan Kebonmanis    ",
+      "agency_id": "ag-0007",
+      "nilai": 364186703,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungreja - Blundeng (Jl. Wot Galih) (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 316010861,
+      "tahun": 2020
+    }
+  ]
+}

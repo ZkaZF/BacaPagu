@@ -1,0 +1,64 @@
+{
+  "id": "vd-2442",
+  "nama": "CV. MITRA TEKNIK",
+  "n_kontrak": 8,
+  "total_nilai": 5813196476,
+  "rasio_rata_rata": 0.9525,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 8,
+      "nilai": 5813196476
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Stasiun Pompa Banjir Desa Tegaldowo",
+      "agency_id": "ag-0018",
+      "nilai": 2614295970,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Kantor Setda",
+      "agency_id": "ag-0018",
+      "nilai": 699949000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru SD Negeri 01 Gebangkerep",
+      "agency_id": "ag-0018",
+      "nilai": 596266181,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer beserta Perabotnya SMPN 2 Karanganyar",
+      "agency_id": "ag-0018",
+      "nilai": 483112000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN PANDANARUM - SILIREJO",
+      "agency_id": "ag-0018",
+      "nilai": 425058035,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Ruang Guru SD Negeri 01 Lebakbarang",
+      "agency_id": "ag-0018",
+      "nilai": 370915290,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Bendung Sangkanjoyo Rt 1 Rw 3 Desa Sangkanjoyo",
+      "agency_id": "ag-0018",
+      "nilai": 338000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Perkuatan Kali Buangan Desa Trajumas Kec. Kandangserang",
+      "agency_id": "ag-0018",
+      "nilai": 285600000,
+      "tahun": 2019
+    }
+  ]
+}

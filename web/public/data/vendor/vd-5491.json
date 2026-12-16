@@ -1,0 +1,86 @@
+{
+  "id": "vd-5491",
+  "nama": "PT. Suryo Condro Kartiko",
+  "n_kontrak": 10,
+  "total_nilai": 5046439670,
+  "rasio_rata_rata": 0.8816,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2439206500
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 5,
+      "nilai": 1410222000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1197011170
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga Kurang Mampu (Kota Surakarta, Kab. Karanganyar, dan Kab. Sragen)",
+      "agency_id": "ag-0036",
+      "nilai": 1074653500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemasangan Baru Daya Listrik PLN untuk Hanggar/PDU/TPST- Kabupaten Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 934759855,
+      "tahun": 2023
+    },
+    {
+      "nama": "Sambungan rumah listrik murah dan hemat untuk keluarga kurang mampu di Kabupaten Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 876240000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Rumah Tangga Miskin di Kab. Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 488313000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja modal Jaringan Listrik Lainnya-Pengadaan dan Pemasangan LPJU Ruas Jalan Kabupaten Paket III",
+      "agency_id": "ag-0020",
+      "nilai": 349026000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja modal Jaringan Listrik Lainnya-Pengadaan dan Pemasangan LPJU Ruas Jalan Kabupaten Paket I",
+      "agency_id": "ag-0020",
+      "nilai": 306565000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jaringan Listrik Distribusi-Pengadaan Dan Pemasangan LPJU Kecamatan Bukateja dan Kemangkon",
+      "agency_id": "ag-0020",
+      "nilai": 285632000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan Daya Listrik PLN untuk Hanggar/PDU/TPST - Kedungrandu",
+      "agency_id": "ag-0002",
+      "nilai": 262251315,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pengadaan dan Pemasangan LPJU-Pengadaan dan Pemasangan LPJU di Wilayah Karangjambu",
+      "agency_id": "ag-0020",
+      "nilai": 255000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pengadaan dan Pemasangan LPJU-Pengadaan dan Pemasangan LPJU di Wilayah Kec. Karangreja",
+      "agency_id": "ag-0020",
+      "nilai": 213999000,
+      "tahun": 2020
+    }
+  ]
+}

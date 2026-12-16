@@ -1,0 +1,34 @@
+{
+  "id": "vd-4385",
+  "nama": "NATAN KONSTRUKSI",
+  "n_kontrak": 3,
+  "total_nilai": 2721404451,
+  "rasio_rata_rata": 0.9896,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 2721404451
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": ",Rekonstruksi Jl. Karangsari - Bandengan",
+      "agency_id": "ag-0013",
+      "nilai": 1188000653,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jl. Candiroto - Sudipayung",
+      "agency_id": "ag-0013",
+      "nilai": 792000354,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Pasar Boja",
+      "agency_id": "ag-0013",
+      "nilai": 741403444,
+      "tahun": 2022
+    }
+  ]
+}

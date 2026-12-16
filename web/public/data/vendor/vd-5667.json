@@ -1,0 +1,76 @@
+{
+  "id": "vd-5667",
+  "nama": "rama raya",
+  "n_kontrak": 10,
+  "total_nilai": 3630773956,
+  "rasio_rata_rata": 0.9402,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 10,
+      "nilai": 3630773956
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Interior Gedung MPP",
+      "agency_id": "ag-0009",
+      "nilai": 596400001,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Mebel Rehabilitasi Sedang/Berat Ruang Kelas Sekolah",
+      "agency_id": "ag-0009",
+      "nilai": 589504080,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Perabot dan Mebel Rehabilitasi Ruang Guru DAK 2021,Pengadaan Perabot dan Mebel Rehabilitais Ruang Perpustakaan DAK 2021,Pengadaan Perabot dan Mebel Pembangunan Ruang UKS DAK 2021,Pengadaan Perabot dan Mebel Pembangunan Ruang Guru DAK 2021,Pengadaan Perabot dan Mebel Pembangunan Ruang Perpustakaan DAK 2021",
+      "agency_id": "ag-0009",
+      "nilai": 393277500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mebel Rehabilitasi Sedang/Berat Ruang guru,Pengadaan Mebel Rehabilitasi Sedang/Berat Laboratorium,Pengadaan Mebel Rehabilitasi Ruang Lab. Komputer,Pengadaan Perabot dan Mebel Rehabilitais Ruang Perpustakaan DAK 2021,Pengadaan Mebel Rehabilitasi Sedang/Berat Ruang Tata Usaha",
+      "agency_id": "ag-0009",
+      "nilai": 339127360,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Perabot dan Mebel Rehabilitasi Ruang Kelas Kec.  Godong, Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 335610000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan sumur bor kapasitas 1,5 lt/detik Desa Karangharjo Kecamatan Pulokulon",
+      "agency_id": "ag-0009",
+      "nilai": 317135277,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Perabot dan Mebel Rehabilitasi Ruang Kelas Kec.  Grobogan, Brati, Klambu, Tawangharjo, Penawangan",
+      "agency_id": "ag-0009",
+      "nilai": 298320000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Perabot dan Mebel Pembangunan Ruang Laboratorium DAK 2021",
+      "agency_id": "ag-0009",
+      "nilai": 279851000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Perabot dan Mebel Rehabilitasi Ruang Kelas Kec.  Gubug, Kedungjati, Tanggungharjo",
+      "agency_id": "ag-0009",
+      "nilai": 273460000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Alat Tulis Kantor",
+      "agency_id": "ag-0009",
+      "nilai": 208088738,
+      "tahun": 2019
+    }
+  ]
+}

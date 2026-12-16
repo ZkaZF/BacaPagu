@@ -1,0 +1,75 @@
+{
+  "id": "vd-2165",
+  "nama": "CV. LIA",
+  "n_kontrak": 9,
+  "total_nilai": 5389036991,
+  "rasio_rata_rata": 0.957,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 4200441583
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 1188595408
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Dalam Kawasan Taman Balekambang dan Penataan Lansekep  Taman di Taman Balekambang",
+      "agency_id": "ag-0034",
+      "nilai": 1440050778,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Taman Setabelan Kecamatan Banjarsari Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 774903530,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM JP Pembangunan Sumur Bor/ Sumur Dalam di Kelurahan Banyuanyar (DAK Penugasan)",
+      "agency_id": "ag-0034",
+      "nilai": 719189873,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konstruksi Penyediaan Sarana Air Bersih",
+      "agency_id": "ag-0034",
+      "nilai": 514387101,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jatikuwung Kecamatan Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 443253710,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam II",
+      "agency_id": "ag-0034",
+      "nilai": 437168575,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Jatiwarno",
+      "agency_id": "ag-0011",
+      "nilai": 405788571,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Dusun Ganoman Desa Koripan Kecamatan Matesih",
+      "agency_id": "ag-0011",
+      "nilai": 339553127,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sumur Dalam",
+      "agency_id": "ag-0034",
+      "nilai": 314741726,
+      "tahun": 2019
+    }
+  ]
+}

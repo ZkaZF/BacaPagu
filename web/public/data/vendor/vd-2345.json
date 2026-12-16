@@ -1,0 +1,86 @@
+{
+  "id": "vd-2345",
+  "nama": "CV. MEGAH JAYA",
+  "n_kontrak": 10,
+  "total_nilai": 7056864841,
+  "rasio_rata_rata": 0.7952,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 4856521177
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 1540343000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 660000664
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bojong - Grugu Kec. Kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 2010000269,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kawasan PFC Tahap 4",
+      "agency_id": "ag-0020",
+      "nilai": 1093106000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gudang KB TP Maos (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 660000664,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Jagang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 650000314,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SDN Kunci 03 Kec. Sidareja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 606500910,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Karangjati - Gentasari (lanjutan) Kec. Sampang",
+      "agency_id": "ag-0007",
+      "nilai": 550000584,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tanalum - Curug Karang",
+      "agency_id": "ag-0020",
+      "nilai": 447237000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Rumah Dinas UPTD Puskesmas Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 415000037,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kutasari - Sidasari (Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 410000413,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan Rusak Berat / Roboh",
+      "agency_id": "ag-0007",
+      "nilai": 215018650,
+      "tahun": 2019
+    }
+  ]
+}

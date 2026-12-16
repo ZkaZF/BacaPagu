@@ -1,0 +1,58 @@
+{
+  "id": "vd-1091",
+  "nama": "CV. CEMPAKA JAYA",
+  "n_kontrak": 7,
+  "total_nilai": 4165494776,
+  "rasio_rata_rata": 0.9966,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 7,
+      "nilai": 4165494776
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penghurugan di TPA Berahan Kulon Kecamatan Wedung di Zona 1",
+      "agency_id": "ag-0008",
+      "nilai": 1497165312,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan Desa Karangsari",
+      "agency_id": "ag-0008",
+      "nilai": 484361355,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bogorame - Demak",
+      "agency_id": "ag-0008",
+      "nilai": 483674521,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Ploso-Trimulyo (Ruas No. 70) (Lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 479485486,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Wonokerto - Tambakbulusan",
+      "agency_id": "ag-0008",
+      "nilai": 478440698,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan jembatan khusus (jembatan timbang)",
+      "agency_id": "ag-0008",
+      "nilai": 455695375,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Donorojo - Mangunjiwan",
+      "agency_id": "ag-0008",
+      "nilai": 286672029,
+      "tahun": 2021
+    }
+  ]
+}

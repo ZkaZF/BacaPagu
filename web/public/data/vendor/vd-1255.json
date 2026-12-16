@@ -1,28 +1,46 @@
 {
   "id": "vd-1255",
-  "nama": "Warna Indah, CV",
-  "n_kontrak": 2,
-  "total_nilai": 12394287621,
-  "rasio_rata_rata": 0.9929,
+  "nama": "CV. DIAN PURNAMA",
+  "n_kontrak": 5,
+  "total_nilai": 10946636791,
+  "rasio_rata_rata": 0.8744,
   "instansi": [
     {
-      "agency_id": "ag-0029",
-      "n": 2,
-      "nilai": 12394287621
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 10946636791
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Mall Pelayanan Publik",
-      "agency_id": "ag-0029",
-      "nilai": 9353163940,
+      "nama": "Pembangunan Gedung IBS (Instalasi Bedah Sentral) RSUD dr Gondo Suwarno",
+      "agency_id": "ag-0023",
+      "nilai": 7099828287,
       "tahun": 2023
     },
     {
-      "nama": "Penanganan Long Segment Kembaran - Banyumudal (Non Aspal)",
-      "agency_id": "ag-0029",
-      "nilai": 3041123681,
+      "nama": "Pembangunan Lapak Los Pasar Bandungan",
+      "agency_id": "ag-0023",
+      "nilai": 1923184033,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN KARIMUNJAWA",
+      "agency_id": "ag-0023",
+      "nilai": 878557922,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Mendut",
+      "agency_id": "ag-0023",
+      "nilai": 784516737,
       "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Bangunan Gedung Kantor Korwilcam Suruh",
+      "agency_id": "ag-0023",
+      "nilai": 260549812,
+      "tahun": 2021
     }
   ]
 }

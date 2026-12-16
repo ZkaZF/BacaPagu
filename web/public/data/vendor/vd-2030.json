@@ -1,0 +1,57 @@
+{
+  "id": "vd-2030",
+  "nama": "CV. KENCANA",
+  "n_kontrak": 6,
+  "total_nilai": 2520443078,
+  "rasio_rata_rata": 0.8206,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 5,
+      "nilai": 2120455299
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 399987779
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang TFC Puskesmas Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 699218233,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pustu Wanacala Puskesmas Jatirokeh",
+      "agency_id": "ag-0006",
+      "nilai": 507718523,
+      "tahun": 2020
+    },
+    {
+      "nama": "Normalisasi Saluran Jl. Sangir",
+      "agency_id": "ag-0035",
+      "nilai": 399987779,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI DAERAH IRIGASI KALIBULUS KEC. BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 318352044,
+      "tahun": 2020
+    },
+    {
+      "nama": "REHABILITASI DAERAH IRIGASI RAMBATAN KEC. KETANGGUNGAN",
+      "agency_id": "ag-0006",
+      "nilai": 318331051,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi  Dansak Kec. Tonjong",
+      "agency_id": "ag-0006",
+      "nilai": 276835448,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "vd-4229",
+  "nama": "KARTIKASARI MANUNGGAL PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 28886474596,
+  "rasio_rata_rata": 0.8948,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 20702173104
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 4093571754
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 4090729738
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Lanjutan Gedung Penunjang RSUD Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 20702173104,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Sentra IKM",
+      "agency_id": "ag-0004",
+      "nilai": 4093571754,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ambokulon - Blendung",
+      "agency_id": "ag-0019",
+      "nilai": 4090729738,
+      "tahun": 2019
+    }
+  ]
+}

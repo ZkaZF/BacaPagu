@@ -1,0 +1,46 @@
+{
+  "id": "vd-5573",
+  "nama": "PT USTRAINDO MULYA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 16757277781,
+  "rasio_rata_rata": 0.9891,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 5,
+      "nilai": 16757277781
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Gemuh II",
+      "agency_id": "ag-0013",
+      "nilai": 5159476350,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan",
+      "agency_id": "ag-0013",
+      "nilai": 4975000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rumah Potong Hewan",
+      "agency_id": "ag-0013",
+      "nilai": 4930000669,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jl. Pageruyung - Selokaton",
+      "agency_id": "ag-0013",
+      "nilai": 992800000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Sidodadi Kecamatan Patean",
+      "agency_id": "ag-0013",
+      "nilai": 700000762,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-4938",
+  "nama": "PT. ISTAKA KARYA (Persero)",
+  "n_kontrak": 1,
+  "total_nilai": 110775611177,
+  "rasio_rata_rata": 0.9388,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 110775611177
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor Pemerintahan Terpadu (KPT) Kabupaten Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 110775611177,
+      "tahun": 2021
+    }
+  ]
+}

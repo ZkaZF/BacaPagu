@@ -1,0 +1,39 @@
+{
+  "id": "vd-0476",
+  "nama": "CV ANILO WIJOYO",
+  "n_kontrak": 3,
+  "total_nilai": 9767401182,
+  "rasio_rata_rata": 0.9879,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 7404409551
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 2362991631
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Poros Dk.Cilik-Dk.Kaliwadas No.Ruas 093P, Desa Dawuhan, Kec.Sirampog KAB. BREBES (BAN-GUB)",
+      "agency_id": "ag-0006",
+      "nilai": 7404409551,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Sumbaga-Sokatengah",
+      "agency_id": "ag-0026",
+      "nilai": 1880444725,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tanjungharja - Plumbungan",
+      "agency_id": "ag-0026",
+      "nilai": 482546906,
+      "tahun": 2021
+    }
+  ]
+}

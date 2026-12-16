@@ -1,0 +1,58 @@
+{
+  "id": "vd-1688",
+  "nama": "CV. IJEN FINISHA",
+  "n_kontrak": 7,
+  "total_nilai": 4679605767,
+  "rasio_rata_rata": 0.9877,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 7,
+      "nilai": 4679605767
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Candinegara - Tumiyang",
+      "agency_id": "ag-0002",
+      "nilai": 1646746244,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Karanggedang - Ciuyah Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 894898071,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pandansari - Kalisari Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 497193518,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pancasan (Guwalangu) - Sawangan",
+      "agency_id": "ag-0002",
+      "nilai": 479706581,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 2 Darmakradenan, Ajibarang",
+      "agency_id": "ag-0002",
+      "nilai": 418185620,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Bayur",
+      "agency_id": "ag-0002",
+      "nilai": 391430426,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung IPSRS Lantai 2",
+      "agency_id": "ag-0002",
+      "nilai": 351445307,
+      "tahun": 2019
+    }
+  ]
+}

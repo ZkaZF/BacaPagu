@@ -1,0 +1,52 @@
+{
+  "id": "vd-1514",
+  "nama": "CV. GERALD PUTRA PERKASA",
+  "n_kontrak": 6,
+  "total_nilai": 4696782715,
+  "rasio_rata_rata": 0.8935,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 4696782715
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Jl. Cermai (Cilacap Tengah)",
+      "agency_id": "ag-0007",
+      "nilai": 1362919131,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Citepus-Randegan (Rigid) (570) Kec. Jeruklegi",
+      "agency_id": "ag-0007",
+      "nilai": 1329713852,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cikedondong - Kedungwadas (561) Kec. Bantarsari",
+      "agency_id": "ag-0007",
+      "nilai": 884605440,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Progo(269)(Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 489850678,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Saluran Pembuang Sidodadi CS (Saluran Pembuang Sipring (714), Saluran Pembuang Tunggal Jaya (721), Saluran Pembuang Nusa Indah (723), Saluran Pembuang Sidodadi (719), Saluran Pembuang Gunung Jeruk (718)) Kec.Nusawungu",
+      "agency_id": "ag-0007",
+      "nilai": 385715730,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Nusa Waringin Kel. Kutawaru Kec. Cilacap Tengah (421)",
+      "agency_id": "ag-0007",
+      "nilai": 243977884,
+      "tahun": 2019
+    }
+  ]
+}

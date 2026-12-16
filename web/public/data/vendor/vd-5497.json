@@ -1,0 +1,90 @@
+{
+  "id": "vd-5497",
+  "nama": "PT. TANGGUL JAYA",
+  "n_kontrak": 9,
+  "total_nilai": 54492617116,
+  "rasio_rata_rata": 0.8631,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 23054517086
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 14222315541
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 11179940930
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 3813313559
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 2222530000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Wuryantoro - Eromoko - Pracimantoro ( Kab. Wonogiri )",
+      "agency_id": "ag-0036",
+      "nilai": 15824347802,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konstruksi Penataan Koridor Jl. Jenderal Sudirman Lanjutan",
+      "agency_id": "ag-0034",
+      "nilai": 11115119887,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Krakal-Pujotirto",
+      "agency_id": "ag-0012",
+      "nilai": 6821723119,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Peniron - Karanggayam Kab. Kebumen (Banprov)",
+      "agency_id": "ag-0012",
+      "nilai": 4358217811,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ngadirojo - Giriwoyo ( Kab. Wonogiri )",
+      "agency_id": "ag-0036",
+      "nilai": 3827752521,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dalam Kota Wonogiri Kecamatan Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3813313559,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Karanganyar - Tawangmangu - Kalisoro ( Kab. Karanganyar )",
+      "agency_id": "ag-0036",
+      "nilai": 3402416763,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Jaya Wijaya (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 3107195654,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Telukan-Ngombakan",
+      "agency_id": "ag-0025",
+      "nilai": 2222530000,
+      "tahun": 2019
+    }
+  ]
+}

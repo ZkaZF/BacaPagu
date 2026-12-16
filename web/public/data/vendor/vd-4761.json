@@ -1,0 +1,111 @@
+{
+  "id": "vd-4761",
+  "nama": "PT. DUTA BHUANA JAYA",
+  "n_kontrak": 17,
+  "total_nilai": 5416415321,
+  "rasio_rata_rata": 0.883,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 2360094260
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 872460000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 677765000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 475670851
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 353646000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 336674100
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 191420610
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 148684500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Surakarta",
+      "agency_id": "ag-0036",
+      "nilai": 656658200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Dokumen DED Kawasan Wisata Waduk Mulur",
+      "agency_id": "ag-0025",
+      "nilai": 593184000,
+      "tahun": 2023
+    },
+    {
+      "nama": "JASA KONSULTAN PENGAWAS PEMBANGUNAN BREAKWATER SISI TIMUR PPP TASIKAGUNG (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 591880860,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengawasan Konstruksi Irigasi DAK Paket 1",
+      "agency_id": "ag-0036",
+      "nilai": 527991200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan jasa konsultansi perencanaan dan jasa konsultansi survey kondisi jalan dan jembatan",
+      "agency_id": "ag-0028",
+      "nilai": 378345000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultan Survey Kondisi Jalan",
+      "agency_id": "ag-0014",
+      "nilai": 353646000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengawasan Peningkatan jalan Kunduran - Goa terawang",
+      "agency_id": "ag-0004",
+      "nilai": 336674100,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Jasa Konsultan Pengawas Pembangunan Breakwater Sisi Timur PPP Tasikagung (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 331705000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENGADAAN JASA KONSULTAN PENGAWASAN KEGIATAN PENINGKATAN JALAN LINGKAR KOTA WONOGIRI ( SEGMEN 1 & SEGMEN 2)",
+      "agency_id": "ag-0028",
+      "nilai": 299420000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pengawasan Pembangunan Taman Budaya Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 279276000,
+      "tahun": 2023
+    }
+  ]
+}

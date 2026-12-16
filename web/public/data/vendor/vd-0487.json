@@ -1,0 +1,46 @@
+{
+  "id": "vd-0487",
+  "nama": "CV. ANNISA MULIA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 4102439749,
+  "rasio_rata_rata": 0.8357,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 4102439749
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN TAMAN CERDAS",
+      "agency_id": "ag-0034",
+      "nilai": 1732430748,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket 2 (Khusus Ulas)",
+      "agency_id": "ag-0034",
+      "nilai": 1061649603,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Kontruksi Rehabilitasi Jalan Masjid Gede",
+      "agency_id": "ag-0034",
+      "nilai": 523693632,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konstruksi Rehabilitasi Bangunan Pagongan Masjid Agung Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 406071991,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konstruksi Rehabilitasi Bangunan Pagongan Masjid Agung Surakarta Lanjutan",
+      "agency_id": "ag-0034",
+      "nilai": 378593775,
+      "tahun": 2022
+    }
+  ]
+}

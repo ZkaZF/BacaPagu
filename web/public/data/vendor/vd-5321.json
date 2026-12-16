@@ -1,0 +1,96 @@
+{
+  "id": "vd-5321",
+  "nama": "PT. RATTAN PRIYA TANAYA",
+  "n_kontrak": 10,
+  "total_nilai": 80588859820,
+  "rasio_rata_rata": 0.8515,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 41895922800
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 21563951433
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 6265374000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 5468906000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 5394705587
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Wonogiri - Manyaran - Blimbing/Bts. Prov. DIY ( Kab. Wonogiri )",
+      "agency_id": "ag-0036",
+      "nilai": 20063879880,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Karanganyar - Tawangmangu - Kalisoro ( Kab. Karanganyar )",
+      "agency_id": "ag-0036",
+      "nilai": 18065067290,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN TUNGUR - JOHO - BANGSRI, KECAMATAN SLOGOHIMO/PURWANTORO",
+      "agency_id": "ag-0028",
+      "nilai": 8860130664,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Dlepih - Hargosari Kecamatan Tirtomoyo (Dana DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 7739566859,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karangasem - Jentir",
+      "agency_id": "ag-0014",
+      "nilai": 6265374000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Wringinputih - Kalongan (Ruas 10) Kec. Ungaran Timur",
+      "agency_id": "ag-0023",
+      "nilai": 5394705587,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMELIHARAAN BERKALA JALAN NGADIROYO  NGELO KECAMATAN NGUNTORONADI/JATIROTO",
+      "agency_id": "ag-0028",
+      "nilai": 4964253910,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Wirosari - Sulursari - Singget (Pancang Beton)",
+      "agency_id": "ag-0036",
+      "nilai": 3766975630,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bahu - Dlopo",
+      "agency_id": "ag-0025",
+      "nilai": 2939365000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Mulur - Bancaan",
+      "agency_id": "ag-0025",
+      "nilai": 2529541000,
+      "tahun": 2019
+    }
+  ]
+}

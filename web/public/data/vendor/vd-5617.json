@@ -1,0 +1,40 @@
+{
+  "id": "vd-5617",
+  "nama": "PT. Yatnosons",
+  "n_kontrak": 4,
+  "total_nilai": 15022430405,
+  "rasio_rata_rata": 0.9696,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 15022430405
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngepek - Blimbing Kecamatan Manyaran",
+      "agency_id": "ag-0028",
+      "nilai": 4657129691,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sidokriyo - Kerjo Kidul Kecamatan Ngadirojo",
+      "agency_id": "ag-0028",
+      "nilai": 3910000464,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN TANJUNGSARI - TAWANGREJO KECAMATAN JATISRONO",
+      "agency_id": "ag-0028",
+      "nilai": 3885866158,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN  JATISARI - WATANGSONO (KAMPUNG KB) KEC. JATISRONO",
+      "agency_id": "ag-0028",
+      "nilai": 2569434092,
+      "tahun": 2019
+    }
+  ]
+}

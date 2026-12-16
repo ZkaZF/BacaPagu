@@ -1,0 +1,34 @@
+{
+  "id": "vd-0701",
+  "nama": "CV BAGJA SENTOSA",
+  "n_kontrak": 3,
+  "total_nilai": 854164245,
+  "rasio_rata_rata": 0.7998,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 854164245
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Penataan Lingkungan Sanitasi SDN 1 Surokidul, Pagerbarang; Penataan Lingkungan Sanitasi SDN 2 Surokidul, Pagerbarang; Penataan Lingkungan SDN 1 Pesarean, Pagerbarang; Rehabilitasi Ruang Kelas SD N 02 Desa Surokidul Kec. Pagerbarang",
+      "agency_id": "ag-0026",
+      "nilai": 384905845,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Dukuhwaru 02",
+      "agency_id": "ag-0026",
+      "nilai": 275551200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SD Negeri Kalimati 01 Kec. Adiwerna",
+      "agency_id": "ag-0026",
+      "nilai": 193707200,
+      "tahun": 2023
+    }
+  ]
+}

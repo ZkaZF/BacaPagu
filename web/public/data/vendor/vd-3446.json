@@ -1,0 +1,80 @@
+{
+  "id": "vd-3446",
+  "nama": "cv sinar alam jaya",
+  "n_kontrak": 9,
+  "total_nilai": 3367575950,
+  "rasio_rata_rata": 0.8486,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 2072872800
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 917507150
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 377196000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pengadaan ternak kambing dan penanda ternak",
+      "agency_id": "ag-0001",
+      "nilai": 917507150,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Ternak Kambing Untuk Karesidenan Surakarta",
+      "agency_id": "ag-0036",
+      "nilai": 465885000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGADAAN HIJAUAN PAKAN TERNAK RUMPUT RAJA",
+      "agency_id": "ag-0036",
+      "nilai": 426601800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar (Ternak Kambing)",
+      "agency_id": "ag-0024",
+      "nilai": 377196000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Hijauan Pakan Ternak (Rumput Unggul Sumberejo)",
+      "agency_id": "ag-0036",
+      "nilai": 317538000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan kawasan budidaya domba (6 kelompok) @ 20 ekor betina/klp dan 4 ekor pejantan/klp",
+      "agency_id": "ag-0036",
+      "nilai": 305400000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Ternak Kambing IFS",
+      "agency_id": "ag-0036",
+      "nilai": 204000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kambing",
+      "agency_id": "ag-0036",
+      "nilai": 185760000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Hijauan Pakan Ternak (Rumput Unggul Maron)",
+      "agency_id": "ag-0036",
+      "nilai": 167688000,
+      "tahun": 2021
+    }
+  ]
+}

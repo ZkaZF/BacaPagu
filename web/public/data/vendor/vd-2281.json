@@ -1,0 +1,55 @@
+{
+  "id": "vd-2281",
+  "nama": "CV MANDIRI UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 1763795650,
+  "rasio_rata_rata": 0.9523,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 890797700
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 305470000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 299171950
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 268356000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "jaring pengaman ekonomi dalam rangka penanganan covid-19 (bibit/benih jahe)",
+      "agency_id": "ag-0036",
+      "nilai": 890797700,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket Budidaya Bandeng di Tambak Pokdakan Mina Maju, Ds. Sidorejo, Kec. Gringsing,Paket Budidaya Bandeng di Tambak Pokdakan Tambak Rejo, Ds. Sidorejo, Kec. Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 305470000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Coolbox",
+      "agency_id": "ag-0035",
+      "nilai": 299171950,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bahan Baku Bangunan Pemeliharaan Jalan",
+      "agency_id": "ag-0022",
+      "nilai": 268356000,
+      "tahun": 2021
+    }
+  ]
+}

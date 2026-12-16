@@ -1,0 +1,70 @@
+{
+  "id": "vd-5051",
+  "nama": "PT. LANTAR ABYUDAYA PERKASA",
+  "n_kontrak": 9,
+  "total_nilai": 27461659826,
+  "rasio_rata_rata": 0.9797,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 9,
+      "nilai": 27461659826
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Outsourching Cleaning Service",
+      "agency_id": "ag-0034",
+      "nilai": 7964852640,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Outsourching Kebersihan dan Pertamanan Kota",
+      "agency_id": "ag-0034",
+      "nilai": 7520599922,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Outsourcing Kebersihan Kota",
+      "agency_id": "ag-0034",
+      "nilai": 5363573040,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja jasa kebersihan kantor dan jasa keahlian khusus Dinas Kepemudaan dan Olahraga Kota Surakarta Tahun Anggaran 2019",
+      "agency_id": "ag-0034",
+      "nilai": 2103049000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Outsourcing Teknisi listrik pasar",
+      "agency_id": "ag-0034",
+      "nilai": 2047421910,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hadiah Berupa Barang/Trophy (Belanja Sepeda Sonjo Wargo, Dialog, dan Kemasyarakatan)",
+      "agency_id": "ag-0034",
+      "nilai": 822360000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja tenaga outsourching persampahan",
+      "agency_id": "ag-0034",
+      "nilai": 707200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Jasa Listrik (Jasa Outsourcing Teknisi Listrik Pasar 4 bln)",
+      "agency_id": "ag-0034",
+      "nilai": 633254498,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Outsourching cleaning service kantor",
+      "agency_id": "ag-0034",
+      "nilai": 299348816,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-3937",
+  "nama": "CV. WICAKSANA INDO TRADING",
+  "n_kontrak": 3,
+  "total_nilai": 1162200000,
+  "rasio_rata_rata": 0.8804,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 917900000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 244300000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Peralatan Studio Visual",
+      "agency_id": "ag-0014",
+      "nilai": 592900000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Alat Kantor Lainnya",
+      "agency_id": "ag-0014",
+      "nilai": 325000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGADAAN EWS DAS BERINGIN",
+      "agency_id": "ag-0033",
+      "nilai": 244300000,
+      "tahun": 2020
+    }
+  ]
+}

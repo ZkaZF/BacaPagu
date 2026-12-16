@@ -1,0 +1,45 @@
+{
+  "id": "vd-3225",
+  "nama": "CV. SAKINAH",
+  "n_kontrak": 4,
+  "total_nilai": 5403575295,
+  "rasio_rata_rata": 0.9057,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 4763291000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 640284295
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Banyakprodo - Khayangan Kecamatan Tirtomoyo (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 4180946000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 13 - REHABILITASI RUANG KEPALA SEKOLAH, RUANG GURU,  RUANG UKS DAN JAMBAN PADA SMPN 1 WURYANTORO DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 582345000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Gedung SDN 04 Cibelok",
+      "agency_id": "ag-0019",
+      "nilai": 405902592,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Toilet (Jamban) beserta sanitasinya SMPN 2 Belik (DAK 2022)",
+      "agency_id": "ag-0019",
+      "nilai": 234381703,
+      "tahun": 2022
+    }
+  ]
+}

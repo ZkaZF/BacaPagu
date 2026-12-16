@@ -1,0 +1,34 @@
+{
+  "id": "vd-5469",
+  "nama": "PT. SUPERINTENDING COMPANY OF INDONESIA - PT SUCOFINDO (PERSERO)",
+  "n_kontrak": 3,
+  "total_nilai": 2125200000,
+  "rasio_rata_rata": 0.9009,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2125200000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Verifikasi dan Registrasi Mesin Pelinting Rokok",
+      "agency_id": "ag-0036",
+      "nilai": 885582500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Jasa Konsultansi Verifikasi dan Registrasi Mesin Pelinting Rokok",
+      "agency_id": "ag-0036",
+      "nilai": 749320000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultansi Verifikasi dan Registrasi Mesin Pelinting Rokok",
+      "agency_id": "ag-0036",
+      "nilai": 490297500,
+      "tahun": 2021
+    }
+  ]
+}

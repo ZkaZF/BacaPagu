@@ -1,0 +1,106 @@
+{
+  "id": "vd-2285",
+  "nama": "CV.MANGGIS MAKMUR",
+  "n_kontrak": 11,
+  "total_nilai": 14078872978,
+  "rasio_rata_rata": 0.9195,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 6844955128
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 3079990100
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 1969000000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 799251750
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 749700000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 364650000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 271326000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Meubelair",
+      "agency_id": "ag-0036",
+      "nilai": 6150974500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sanitarian Kit",
+      "agency_id": "ag-0001",
+      "nilai": 2183445000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sanitarian Kit",
+      "agency_id": "ag-0009",
+      "nilai": 1626900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Pangan",
+      "agency_id": "ag-0002",
+      "nilai": 799251750,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Sarana Prasarana Kesehatan Lingkungan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 749700000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Alat Rumah Tangga Lainnya (Home Use)",
+      "agency_id": "ag-0036",
+      "nilai": 693980628,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Suplemen Gizi Balita dan Ibu Hamil",
+      "agency_id": "ag-0001",
+      "nilai": 606856800,
+      "tahun": 2019
+    },
+    {
+      "nama": "pengadaan cetakan jamban",
+      "agency_id": "ag-0008",
+      "nilai": 364650000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat Kedokteran Umum Kesling Kit (DAK TA.2020)",
+      "agency_id": "ag-0009",
+      "nilai": 342100000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Suplemen Gizi Balita dan Ibu Hamil",
+      "agency_id": "ag-0001",
+      "nilai": 289688300,
+      "tahun": 2020
+    }
+  ]
+}

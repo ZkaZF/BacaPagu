@@ -1,0 +1,28 @@
+{
+  "id": "vd-4284",
+  "nama": "KOPERASI JASA TRANSPORTASI MULIA ORDA SERASI",
+  "n_kontrak": 2,
+  "total_nilai": 35773011615,
+  "rasio_rata_rata": 0.9992,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 35773011615
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Biaya Operasional Kendaraan BRT Trans Jateng Semarang - Bawen",
+      "agency_id": "ag-0036",
+      "nilai": 19324492110,
+      "tahun": 2020
+    },
+    {
+      "nama": "Biaya Operasional Kendaraan Brt Trans Jateng Semarang - Bawen",
+      "agency_id": "ag-0036",
+      "nilai": 16448519505,
+      "tahun": 2020
+    }
+  ]
+}

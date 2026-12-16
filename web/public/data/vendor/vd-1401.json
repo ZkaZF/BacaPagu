@@ -1,0 +1,46 @@
+{
+  "id": "vd-1401",
+  "nama": "CV. ERA FAMEL",
+  "n_kontrak": 5,
+  "total_nilai": 3729100977,
+  "rasio_rata_rata": 0.9819,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 5,
+      "nilai": 3729100977
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Toilet ( Jaringan Air Bersih, Sumur, pompa dan Jaringan Listrik ) / DAK FISIK",
+      "agency_id": "ag-0005",
+      "nilai": 1248753491,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Lingkungan Kantor Kecamatan Selo",
+      "agency_id": "ag-0005",
+      "nilai": 926269396,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung untuk Workshop UPT BLK Boyolali Tahap 2",
+      "agency_id": "ag-0005",
+      "nilai": 788351662,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAMJP Desa Sindon, Ngemplak",
+      "agency_id": "ag-0005",
+      "nilai": 469082336,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jaringan Perpipaan SPAM  di Desa Kacangan Kec Andong (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 296644092,
+      "tahun": 2019
+    }
+  ]
+}

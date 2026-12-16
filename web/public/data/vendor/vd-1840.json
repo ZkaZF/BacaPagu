@@ -1,0 +1,106 @@
+{
+  "id": "vd-1840",
+  "nama": "CV.JAYA UTAMA",
+  "n_kontrak": 13,
+  "total_nilai": 19692383409,
+  "rasio_rata_rata": 0.8522,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 5949576242
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 3580825073
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 5,
+      "nilai": 3289797500
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3146751501
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 2157583825
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1087495382
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 480353886
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jln Pamotan - Jape",
+      "agency_id": "ag-0022",
+      "nilai": 5949576242,
+      "tahun": 2022
+    },
+    {
+      "nama": "Lanjutan Pembangunan Gedung BKD",
+      "agency_id": "ag-0019",
+      "nilai": 3580825073,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas SUMBERAGUNG - NGARINGAN",
+      "agency_id": "ag-0009",
+      "nilai": 3146751501,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Puskesmas Purwanegara 2",
+      "agency_id": "ag-0001",
+      "nilai": 2157583825,
+      "tahun": 2020
+    },
+    {
+      "nama": "Stimulan Jamban Keluarga",
+      "agency_id": "ag-0020",
+      "nilai": 1853512500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Rungkang - Cinerus - Cilaja Kec. Losari",
+      "agency_id": "ag-0006",
+      "nilai": 480353886,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan - Tematik Kematian Ibu dan Stunting DAK  Desa Sangkanayu Kecamatan Mrebet",
+      "agency_id": "ag-0020",
+      "nilai": 467673000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Saluran/Dinding Penahan Tanah (Pembuatan Dam Penahan) di Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 404404085,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Ruang Kelas Baru Paket  7 (Tujuh)  Pembangunan Gedung Kantor ( 1 Paket (Pembangunan Ruang Kelas Baru))",
+      "agency_id": "ag-0036",
+      "nilai": 369141297,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan DAK Desa Losari Kecamatan Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 341779000,
+      "tahun": 2021
+    }
+  ]
+}

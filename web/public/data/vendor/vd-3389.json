@@ -1,0 +1,40 @@
+{
+  "id": "vd-3389",
+  "nama": "CV. SERAYU",
+  "n_kontrak": 4,
+  "total_nilai": 2638293930,
+  "rasio_rata_rata": 0.9767,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2638293930
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pamulihan - Bumiayu (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 915743832,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ciraja - Cirelang(64)(Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 741120283,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Majenang - Pitulasi(575)(Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 493629352,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Majingklak - Seukeut (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 487800463,
+      "tahun": 2021
+    }
+  ]
+}

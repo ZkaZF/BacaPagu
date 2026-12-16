@@ -1,34 +1,63 @@
 {
   "id": "vd-0195",
-  "nama": "CV.ASTHA BHAWANA",
-  "n_kontrak": 3,
-  "total_nilai": 607471920,
-  "rasio_rata_rata": 0.945,
+  "nama": "cinta damai",
+  "n_kontrak": 7,
+  "total_nilai": 6550334742,
+  "rasio_rata_rata": 0.8854,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 3,
-      "nilai": 607471920
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 5201269740
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 1349065002
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja jasa konsultan perencanaan SMP Wilayah Timur (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 241227420,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jalan Dukuh Tanggulangin-Tanjungkarang",
+      "agency_id": "ag-0015",
+      "nilai": 1684281337,
+      "tahun": 2019
     },
     {
-      "nama": "Belanja Jasa Konsultan Perencanaan SD Wilayah Timur (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 190864500,
-      "tahun": 2023
+      "nama": "Peningkatan jalan Ngagel - Grogolan Kec. Dukuhseti Kab. Pati (Bantuan Sarana Prasarana Prov Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 984866030,
+      "tahun": 2019
     },
     {
-      "nama": "Belanja Jasa Konsultansi Perencanaan Rehabilitasi Sedang / Berat Ruang Kelas SD Wilayah Eks Distrik Kroya",
-      "agency_id": "ag-0007",
-      "nilai": 175380000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Undaan Kidul - Gatet (357)",
+      "agency_id": "ag-0015",
+      "nilai": 941069215,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Lingkar Tenggara - Dukuh Bogol (328) STA. 0+000 s.d 1+000",
+      "agency_id": "ag-0015",
+      "nilai": 917579703,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Prambatan Lor - Purwosari 2",
+      "agency_id": "ag-0015",
+      "nilai": 842626097,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Honggosoco - Margorejo (190)",
+      "agency_id": "ag-0015",
+      "nilai": 815713388,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/ Rehabilitasi Sarana Prasarana TPI Juwana Unit II",
+      "agency_id": "ag-0017",
+      "nilai": 364198972,
+      "tahun": 2021
     }
   ]
 }

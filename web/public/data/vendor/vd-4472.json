@@ -1,0 +1,72 @@
+{
+  "id": "vd-4472",
+  "nama": "PT. AGUNG WASKITA",
+  "n_kontrak": 6,
+  "total_nilai": 21403081062,
+  "rasio_rata_rata": 0.9669,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 8921283840
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 3680698645
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 3222303000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 2960305147
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 2618490430
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kerjo Kidul - Mojoreno Kecamatan Ngadirojo/Sidoharjo",
+      "agency_id": "ag-0028",
+      "nilai": 4670286005,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Paranggupito - Songbledek Kecamatan Paranggupito",
+      "agency_id": "ag-0028",
+      "nilai": 4250997835,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fisik Pekerjaan Pembangunan Bazar Bisnis Center",
+      "agency_id": "ag-0003",
+      "nilai": 3680698645,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Nongko, Kecamatan Polokarto",
+      "agency_id": "ag-0025",
+      "nilai": 3222303000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas SMPN 7, SMPN 9, SMPN 12,SMPN 14",
+      "agency_id": "ag-0034",
+      "nilai": 2960305147,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Godong,Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkatkerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Godong",
+      "agency_id": "ag-0009",
+      "nilai": 2618490430,
+      "tahun": 2021
+    }
+  ]
+}

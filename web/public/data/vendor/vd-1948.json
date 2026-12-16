@@ -1,0 +1,91 @@
+{
+  "id": "vd-1948",
+  "nama": "CV KARYA LAKSANA",
+  "n_kontrak": 10,
+  "total_nilai": 9440954206,
+  "rasio_rata_rata": 0.8787,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 6,
+      "nilai": 6796174446
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 1336140851
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 738000000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 570638909
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Prawoto - Penganten Kec. Sukolilo Kab. Pati (Bantuan Sarana Prasarana Prov Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 1855435374,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Winong - Pucakwangi, Kec. Winong/ Pucakwangi",
+      "agency_id": "ag-0017",
+      "nilai": 1760129557,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Jalan antar Desa Wonokerso - Bakalan dan Desa Karanggeneng Kec. Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 1336140851,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tompegunung - Durensawit, Kec. Sukolilo/ Kayen ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 979022715,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. KONTRAK Desa Tambaharjo Kec. Tambakromo (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 735242789,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kedumulyo - Tompegunung, Kec. Sukolilo ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 733472815,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tambakromo  - Bts. Grobogan,Kec. Tambakromo ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 732871196,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Lapangan Cilacap Tengah",
+      "agency_id": "ag-0007",
+      "nilai": 570638909,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0015",
+      "nilai": 488000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Pelengkap Air Kotor",
+      "agency_id": "ag-0015",
+      "nilai": 250000000,
+      "tahun": 2021
+    }
+  ]
+}

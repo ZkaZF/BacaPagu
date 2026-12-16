@@ -1,0 +1,96 @@
+{
+  "id": "vd-5511",
+  "nama": "PT. Telekomunikasi Indonesia, Tbk.",
+  "n_kontrak": 21,
+  "total_nilai": 65124387250,
+  "rasio_rata_rata": 0.9453,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 23178313960
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 22153488500
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 7,
+      "nilai": 13292680940
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 5,
+      "nilai": 4512164250
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 1987739600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kawat/Faksimili/Internet/Pos (Jasa Bandwith Domestik 1000mbps, Jasa Bandwith International 500mbps, Jasa Metrolink 10mbps, Jasa Metrolink 30mbps, Jasa Metrolink 40mbps, Jasa Metrolink 50mbps)",
+      "agency_id": "ag-0033",
+      "nilai": 7576382000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Internet Monitoring CCTV RT Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 7301976000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Kawat/Faksimili/Internet/TV Berlangganan (Jasa Internet Monitoring CCTV 10mbps) (KONTRAK PAYUNG)",
+      "agency_id": "ag-0033",
+      "nilai": 7275130500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Langganan Hotspot, Sewa VPS E-Pajak, E-Retribusi,Pasar,Retribusi Parkir Tepi jalan, Sewa Perangkat E-Pajak 200 Perangkat, Sewa Cash Register Online 50 Perangkat, Sewa Perangkat Retribusi Parkir Tepi Jalan 7 Perangkat",
+      "agency_id": "ag-0034",
+      "nilai": 6686136600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Layanan Akses Internet dan Jaringan Interkoneksi Main Link",
+      "agency_id": "ag-0036",
+      "nilai": 5793233600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sewa Jaringan Komunikasi Data",
+      "agency_id": "ag-0036",
+      "nilai": 4647188160,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Sewa Jaringan Komunikasi Data",
+      "agency_id": "ag-0036",
+      "nilai": 4560820000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sewa Jaringan Komunikasi Data",
+      "agency_id": "ag-0036",
+      "nilai": 4179199200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Jasa Layanan Akses Internet dan Jaringan Interkoneksi Main Link",
+      "agency_id": "ag-0036",
+      "nilai": 3997873000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Langganan Hotspot, Sewa VPS E-Pajak dan Retribusi",
+      "agency_id": "ag-0034",
+      "nilai": 2416656000,
+      "tahun": 2021
+    }
+  ]
+}

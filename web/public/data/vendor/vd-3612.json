@@ -1,0 +1,46 @@
+{
+  "id": "vd-3612",
+  "nama": "CV Surya Sejahtera",
+  "n_kontrak": 5,
+  "total_nilai": 3191601850,
+  "rasio_rata_rata": 0.9578,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 3191601850
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Ruas Jalan Tegal Panas - Jimbaran Kec. Bergas (Lanjutan)",
+      "agency_id": "ag-0023",
+      "nilai": 1164147000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN AMENITAS DI DTW GEDONGSONGO (PANGGUNG KESENIAN)",
+      "agency_id": "ag-0023",
+      "nilai": 805940112,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHAB KANTOR CAMAT KALIWUNGU",
+      "agency_id": "ag-0023",
+      "nilai": 660651978,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Puskesmas Lerep",
+      "agency_id": "ag-0023",
+      "nilai": 281625000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Puskeswan Kaliwungu (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 279237760,
+      "tahun": 2023
+    }
+  ]
+}

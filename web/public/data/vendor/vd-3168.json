@@ -1,0 +1,40 @@
+{
+  "id": "vd-3168",
+  "nama": "CV. RIZKI PUTRA AZAM",
+  "n_kontrak": 4,
+  "total_nilai": 3011116633,
+  "rasio_rata_rata": 0.9409,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 4,
+      "nilai": 3011116633
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fasilitasi Pelayanan Dasar (DAK) - Rehabilitasi Puskesmas Tondano",
+      "agency_id": "ag-0031",
+      "nilai": 1161976757,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang SMPN 5 Pekalongan (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 1033430897,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Ruang Kelas dan Ruang Guru SD Aisyiyah Qurrota Ayun",
+      "agency_id": "ag-0031",
+      "nilai": 544372275,
+      "tahun": 2021
+    },
+    {
+      "nama": "02.2.02.17-Rehabilitasi Ruang Perpustakaan dengan Tingkat Kerusakan minimal sedang beserta perabotnya SMPN 1 Pekalongan (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 271336704,
+      "tahun": 2022
+    }
+  ]
+}

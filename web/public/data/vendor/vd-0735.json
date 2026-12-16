@@ -1,28 +1,95 @@
 {
   "id": "vd-0735",
-  "nama": "CV. MATARAM",
-  "n_kontrak": 2,
-  "total_nilai": 6186414245,
-  "rasio_rata_rata": 0.955,
+  "nama": "CV. BANGUN CIPTA",
+  "n_kontrak": 9,
+  "total_nilai": 30425724448,
+  "rasio_rata_rata": 0.8361,
   "instansi": [
     {
-      "agency_id": "ag-0016",
+      "agency_id": "ag-0009",
       "n": 2,
-      "nilai": 6186414245
+      "nilai": 8327289432
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 8306808894
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 7913256056
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 2947795000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 2357103647
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 573471419
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jembatan Desa Paten, Kec. Dukun",
-      "agency_id": "ag-0016",
-      "nilai": 5714438000,
+      "nama": "Peningkatan Jalan Mulyorejo - Ngloram Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 7913256056,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Beketel - Maitan Kec. Kayen/Tambakromo  (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 6748538629,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas KEYONGAN - BATAS KAB. SRAGEN",
+      "agency_id": "ag-0009",
+      "nilai": 4378878727,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Diponegoro R. 310",
+      "agency_id": "ag-0009",
+      "nilai": 3948410705,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Promasan di Kel. Kumpulrejo Kec. Argomulyo",
+      "agency_id": "ag-0032",
+      "nilai": 2947795000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Dukuh Tanggulangin - Tanjungkarang",
+      "agency_id": "ag-0015",
+      "nilai": 1628663650,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pelebaran Jalan Winong - Jakenan Kec. Winong/Jakenan",
+      "agency_id": "ag-0017",
+      "nilai": 1558270265,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Jembatan Tundan Desa Kalipucang Kec. Grabag",
-      "agency_id": "ag-0016",
-      "nilai": 471976245,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jalan Besito - Karangmalang (92)",
+      "agency_id": "ag-0015",
+      "nilai": 728439997,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Kecamatan Candisari",
+      "agency_id": "ag-0033",
+      "nilai": 573471419,
+      "tahun": 2019
     }
   ]
 }

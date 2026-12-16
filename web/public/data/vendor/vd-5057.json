@@ -1,0 +1,69 @@
+{
+  "id": "vd-5057",
+  "nama": "PT. LENTERA GUNUNG BATU",
+  "n_kontrak": 8,
+  "total_nilai": 2442658225,
+  "rasio_rata_rata": 0.9372,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 1735994772
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 706663453
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK) SMP NEGERI 7 Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 374696600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap Kec. Cilacap Selatan; Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap Kec. Cilacap Tengah; Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap Kec. Cilacap Utara; Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap Kec. Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 360361310,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Gadingpasar Kecamatan Grabag",
+      "agency_id": "ag-0021",
+      "nilai": 353337143,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Soko Kecamatan Bagelen",
+      "agency_id": "ag-0021",
+      "nilai": 353326310,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Karangjengkol 04, SDN Kesugihan 01, SDN Pesanggrahan 01 Kec. Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 323130233,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Binangun - Jepara (37) (Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 270438217,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Progo Kec. Cilacap Tengah",
+      "agency_id": "ag-0007",
+      "nilai": 203897697,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SDN Bantarsari 02 Kec. Bantarsari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 203470715,
+      "tahun": 2022
+    }
+  ]
+}

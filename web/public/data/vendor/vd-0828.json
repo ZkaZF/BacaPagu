@@ -1,22 +1,40 @@
 {
   "id": "vd-0828",
-  "nama": "CV. Nur Arrbris",
-  "n_kontrak": 1,
-  "total_nilai": 4668559774,
-  "rasio_rata_rata": 0.8046,
+  "nama": "CV. BERKAH ANUGRAH",
+  "n_kontrak": 4,
+  "total_nilai": 1527123775,
+  "rasio_rata_rata": 0.9727,
   "instansi": [
     {
-      "agency_id": "ag-0011",
-      "n": 1,
-      "nilai": 4668559774
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 1527123775
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Kantor Dinas Perdagangan, Perindustrian, dan Tenaga Kerja",
-      "agency_id": "ag-0011",
-      "nilai": 4668559774,
-      "tahun": 2023
+      "nama": "Pemeliharaan Tebing/Tanggul Kali Cungkup Desa Peniron Kecamatan Pejagoan,Pemeliharaan Tebing/Tanggul Kali Kudu Desa Kaligending Kecamatan Karangsambung,Pemeliharaan Tebing/Tanggul Kali Krembeng Desa Kedungwaru Kecamatan Karangsambung",
+      "agency_id": "ag-0012",
+      "nilai": 597123764,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan saluran drainase/gorong-gorong Depan polsek pejagoan",
+      "agency_id": "ag-0012",
+      "nilai": 430000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Muara Kali Pucang Desa Wergonayan Kecamatan Mirit",
+      "agency_id": "ag-0012",
+      "nilai": 285000011,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kepala Sekolah/Pimpinan, Rehabilitasi Ruang Guru,  dan Rehabilitasi Ruang UKS Rusak Sedang/Berat Beserta Perabotnya untuk SDN 2 Kloposawit Kec. Buluspesantren (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 215000000,
+      "tahun": 2021
     }
   ]
 }

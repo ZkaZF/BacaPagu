@@ -1,34 +1,51 @@
 {
   "id": "vd-0152",
-  "nama": "CV. ARCAPADA",
-  "n_kontrak": 3,
-  "total_nilai": 1078708880,
-  "rasio_rata_rata": 0.9056,
+  "nama": "BINTANG PERMATA",
+  "n_kontrak": 5,
+  "total_nilai": 1978196946,
+  "rasio_rata_rata": 0.9725,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 3,
-      "nilai": 1078708880
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 1139948819
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 838248127
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pelebaran Jalan Cigaru - Nyakra (Majenang)",
-      "agency_id": "ag-0007",
-      "nilai": 457757135,
-      "tahun": 2023
+      "nama": "Pekerjaan Konstruksi Ruang Kelas Baru Paket 6 (Enam)  Pembangunan Gedung Kantor  ( 1 Paket (Pembangunan Ruang Kelas Baru))",
+      "agency_id": "ag-0036",
+      "nilai": 838248127,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan D.I Cikuya Hilir",
-      "agency_id": "ag-0007",
-      "nilai": 382712790,
-      "tahun": 2023
+      "nama": "Pembangunan Jaringan Air Tanah Desa Kedaleman Kulon dan Desa Sidodadi Kec. Puring (K)",
+      "agency_id": "ag-0012",
+      "nilai": 342366055,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Sepatnunggal - Sadahayu (Majenang)",
-      "agency_id": "ag-0007",
-      "nilai": 238238955,
-      "tahun": 2023
+      "nama": "pengembangan SPAM Desa Karangkemiri",
+      "agency_id": "ag-0012",
+      "nilai": 282000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pakaian Dinas dan Atributnya dan Belanja Pakaian khusus dan hari-hari tertentu",
+      "agency_id": "ag-0012",
+      "nilai": 266750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Penusupan Kecamatan Sruweng (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 248832764,
+      "tahun": 2021
     }
   ]
 }

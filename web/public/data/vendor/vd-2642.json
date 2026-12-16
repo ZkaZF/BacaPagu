@@ -1,0 +1,40 @@
+{
+  "id": "vd-2642",
+  "nama": "CV. NUSA ARTHA",
+  "n_kontrak": 4,
+  "total_nilai": 1955959199,
+  "rasio_rata_rata": 0.9396,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1955959199
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bolang - Rancah (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 689400249,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jeruklegi Kulon - Sawangan(52)(Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 485248139,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dayeuhluhur - Ciwalen (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 484310720,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan TPS di Kelurahan Tegalkamulyan",
+      "agency_id": "ag-0007",
+      "nilai": 297000091,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-3077",
+  "nama": "CV RAKABUMI SEJATI",
+  "n_kontrak": 4,
+  "total_nilai": 5227696000,
+  "rasio_rata_rata": 0.9028,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 5227696000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Samben - Sidowarno",
+      "agency_id": "ag-0014",
+      "nilai": 3625000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Bendung Jetis Krajan",
+      "agency_id": "ag-0014",
+      "nilai": 842000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 17",
+      "agency_id": "ag-0014",
+      "nilai": 488800000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Bangunan Pelengkap Jalan Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 271896000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "vd-5167",
+  "nama": "PT. NASIONAL KARYA SEJAHTERA",
+  "n_kontrak": 6,
+  "total_nilai": 3592734870,
+  "rasio_rata_rata": 0.8812,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 3318556570
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 274178300
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga Kurang Mampu di Kabupaten Grobogan, Kabupaten Rembang dan Kabupaten Blora",
+      "agency_id": "ag-0036",
+      "nilai": 1456000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat Untuk Keluarga Kurang Mampu di Kabupaten Banjarnegara dan Kabupaten Purbalingga",
+      "agency_id": "ag-0036",
+      "nilai": 763163500,
+      "tahun": 2020
+    },
+    {
+      "nama": "SAMBUNGAN RUMAH LISTRIK MURAH DAN HEMAT UNTUK KELUARGA KURANG MAMPU DI KAB. DEMAK, KAB. KENDAL DAN KOTA SEMARANG",
+      "agency_id": "ag-0036",
+      "nilai": 573864000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan rumah listrik murah dan hemat untuk Keluarga Kurang Mampu di Kab. Kendal dan Kab. Demak",
+      "agency_id": "ag-0036",
+      "nilai": 329063570,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemasangan Sambungan Listrik Rumah",
+      "agency_id": "ag-0020",
+      "nilai": 274178300,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan Rumah  Listrik Murah dan Hemat untuk Keluarga Kurang Mampu di Kab. Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 196465500,
+      "tahun": 2019
+    }
+  ]
+}

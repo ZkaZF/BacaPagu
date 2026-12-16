@@ -1,0 +1,40 @@
+{
+  "id": "vd-1692",
+  "nama": "CV ILHAM",
+  "n_kontrak": 4,
+  "total_nilai": 5852368147,
+  "rasio_rata_rata": 0.9884,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 5852368147
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan",
+      "agency_id": "ag-0013",
+      "nilai": 2140000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Gruyung Desa Pucakwangi Kecamatan Pageruyung (DAK Bidang Irigasi)",
+      "agency_id": "ag-0013",
+      "nilai": 1977001518,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI SIlangen Desa Kedungsuren Kecamatan Kaliwungu Selatan",
+      "agency_id": "ag-0013",
+      "nilai": 1492950000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Pengaman Jl. Lanji - Bulugede",
+      "agency_id": "ag-0013",
+      "nilai": 242416629,
+      "tahun": 2019
+    }
+  ]
+}

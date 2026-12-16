@@ -1,0 +1,39 @@
+{
+  "id": "vd-5079",
+  "nama": "PT. MAKMUR JAYA SRAGEN",
+  "n_kontrak": 3,
+  "total_nilai": 2333641451,
+  "rasio_rata_rata": 0.8657,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2007841451
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 325800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Farmasi dan Pembekalan Kesehatan - Kegiatan Penyediaan Logistik Kantor - Belanja Makanan dan Minuman Pasien Semester II",
+      "agency_id": "ag-0036",
+      "nilai": 1329605940,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan/Material - Belanja Bahan dan Pangan-Berupa Belanja Makanan dan Minuman Pasien Barang Habis Pakai",
+      "agency_id": "ag-0036",
+      "nilai": 678235511,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Bahan Makanan dan Minuman",
+      "agency_id": "ag-0025",
+      "nilai": 325800000,
+      "tahun": 2019
+    }
+  ]
+}

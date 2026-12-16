@@ -1,0 +1,52 @@
+{
+  "id": "vd-1338",
+  "nama": "CV.DUTA PERSADA",
+  "n_kontrak": 6,
+  "total_nilai": 1377128775,
+  "rasio_rata_rata": 0.873,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 6,
+      "nilai": 1377128775
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Karanganyar 01 Tuntang",
+      "agency_id": "ag-0023",
+      "nilai": 285740275,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab. Gedung Kantor Kec. Getasan",
+      "agency_id": "ag-0023",
+      "nilai": 260128000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gedung Balai KB Kecamatan Banyubiru",
+      "agency_id": "ag-0023",
+      "nilai": 231673091,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Delik 01 Tuntang",
+      "agency_id": "ag-0023",
+      "nilai": 213855832,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab./Pemel. Bantaran dan Tanggul Sungai Kali Gung",
+      "agency_id": "ag-0023",
+      "nilai": 205314000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi DI Kedung Dolok",
+      "agency_id": "ag-0023",
+      "nilai": 180417577,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "vd-5146",
+  "nama": "PT. MULTI CITRA GRAHA",
+  "n_kontrak": 10,
+  "total_nilai": 2375258520,
+  "rasio_rata_rata": 0.8044,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 1027281100
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 611880500
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 290844840
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 226693080
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 218559000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Teknis Pembangunan Rumah Sakit Kelas C tahap II",
+      "agency_id": "ag-0021",
+      "nilai": 544335000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsultan Pengawas Revitalisasi Lapangan Pancasila",
+      "agency_id": "ag-0032",
+      "nilai": 452650000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Desain Perencanaan Paket 1",
+      "agency_id": "ag-0021",
+      "nilai": 371845000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsultan Pengawas Pembangunan MPP",
+      "agency_id": "ag-0029",
+      "nilai": 226693080,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan Gedung Dinas Kesehatan",
+      "agency_id": "ag-0032",
+      "nilai": 159230500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan jasa konsultansi pengawasan pembangunan gedung kantor",
+      "agency_id": "ag-0030",
+      "nilai": 147312000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsultansi Pengawas - Konsultan Pengawas Pembangunan Kolam Renang (Tahap 7)",
+      "agency_id": "ag-0030",
+      "nilai": 143532840,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Jalan wilayah 5 tahun 2023",
+      "agency_id": "ag-0001",
+      "nilai": 115995000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengawasan Teknis Rekonstruksi/Peningkatan Kapasitas Struktur Krendetan - Somorejo (26)",
+      "agency_id": "ag-0021",
+      "nilai": 111101100,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Jembatan wilayah 4 tahun 2023",
+      "agency_id": "ag-0001",
+      "nilai": 102564000,
+      "tahun": 2022
+    }
+  ]
+}

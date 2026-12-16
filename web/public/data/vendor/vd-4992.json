@@ -1,0 +1,81 @@
+{
+  "id": "vd-4992",
+  "nama": "PT. KARTIKA JATI SENTOSA",
+  "n_kontrak": 12,
+  "total_nilai": 70682242024,
+  "rasio_rata_rata": 0.8595,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 7,
+      "nilai": 47344583000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 5,
+      "nilai": 23337659024
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Cawas - Kalisogo",
+      "agency_id": "ag-0014",
+      "nilai": 15023110000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Trucuk - Sajen (DAK Fisik TA. 2021)",
+      "agency_id": "ag-0014",
+      "nilai": 9682581000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Gemampir - Jiwan Ds. Gemampir, Jiwan Kec. Karangnongko Kab. Klaten (Bankeu Provinsi)",
+      "agency_id": "ag-0014",
+      "nilai": 8278439000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bayanan - Jekawal, Kec. Tangen (DAK APBN)",
+      "agency_id": "ag-0024",
+      "nilai": 7692224925,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Mipitan - Karangnongko",
+      "agency_id": "ag-0014",
+      "nilai": 6515403000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pare - Kacangan (DAK APBN)",
+      "agency_id": "ag-0024",
+      "nilai": 5895666130,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Wonorejo - Mlokolegi (Lanjutan), Kec. Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 4139958965,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gonggangan - Sukodono ( Lanjutan)",
+      "agency_id": "ag-0024",
+      "nilai": 3157769982,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Krakitan - Mundu",
+      "agency_id": "ag-0014",
+      "nilai": 2857258000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Samben-Sidowarno",
+      "agency_id": "ag-0014",
+      "nilai": 2756236000,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-5080",
+  "nama": "PT. MAKMUR MANDIRI JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 3218110881,
+  "rasio_rata_rata": 0.88,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 3218110881
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Aji Bandunggede",
+      "agency_id": "ag-0027",
+      "nilai": 1621697974,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jalan Kandangan - Dakaran",
+      "agency_id": "ag-0027",
+      "nilai": 1074274826,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Cekdam",
+      "agency_id": "ag-0027",
+      "nilai": 326331194,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sewaru",
+      "agency_id": "ag-0027",
+      "nilai": 195806887,
+      "tahun": 2020
+    }
+  ]
+}

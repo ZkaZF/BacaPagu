@@ -1,0 +1,51 @@
+{
+  "id": "vd-2841",
+  "nama": "cv.pratama mulya",
+  "n_kontrak": 5,
+  "total_nilai": 4199450017,
+  "rasio_rata_rata": 0.8351,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 3970466427
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 228983590
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Kawasan Permukiman Kumuh Kelurahan Mojo, Kecamatan Pasar Kliwon, Kota Surakarta (Bantuan Keuangan Provinsi Jawa Tengah)",
+      "agency_id": "ag-0034",
+      "nilai": 1596792234,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket 1 (Khusus Ulas)",
+      "agency_id": "ag-0034",
+      "nilai": 1187036774,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konstruksi Pengembangan Jaringan Air Minum Kelurahan Pajang Kota Surakarta (DAK Integrasi)",
+      "agency_id": "ag-0034",
+      "nilai": 799892099,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ipal Komunal di Kel. Jagalan Kec. Jebres (Bantuan Keuangan Provinsi)",
+      "agency_id": "ag-0034",
+      "nilai": 386745320,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I PULEGEDE",
+      "agency_id": "ag-0011",
+      "nilai": 228983590,
+      "tahun": 2019
+    }
+  ]
+}

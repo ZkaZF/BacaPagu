@@ -1,0 +1,39 @@
+{
+  "id": "vd-3139",
+  "nama": "CV. RIAPRIMA PUTRI AMBAR",
+  "n_kontrak": 3,
+  "total_nilai": 2133196928,
+  "rasio_rata_rata": 0.993,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 1186680000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 946516928
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan IPAL Puskesmas",
+      "agency_id": "ag-0001",
+      "nilai": 1186680000,
+      "tahun": 2019
+    },
+    {
+      "nama": "IPAL Puskesmas Rawat Inap Subah",
+      "agency_id": "ag-0003",
+      "nilai": 473909559,
+      "tahun": 2021
+    },
+    {
+      "nama": "IPAL Puskesmas Rawat Jalan Reban",
+      "agency_id": "ag-0003",
+      "nilai": 472607369,
+      "tahun": 2021
+    }
+  ]
+}

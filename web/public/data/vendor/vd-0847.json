@@ -1,0 +1,81 @@
+{
+  "id": "vd-0847",
+  "nama": "CV. BERKAH MANDIRI",
+  "n_kontrak": 19,
+  "total_nilai": 21111550116,
+  "rasio_rata_rata": 0.9796,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 16,
+      "nilai": 19189507762
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1922042354
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karanggede-Juwangi",
+      "agency_id": "ag-0005",
+      "nilai": 4878957434,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Dukuhan - Jatirejo",
+      "agency_id": "ag-0005",
+      "nilai": 1901306498,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngadirojo-Sampetan",
+      "agency_id": "ag-0005",
+      "nilai": 1692281788,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Nepen Desa Nepen Kecamatan Teras (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 1603003321,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ngangkruk - Brongkos Lanjutan",
+      "agency_id": "ag-0005",
+      "nilai": 1129388590,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Kaligorok (Ruas Pilangsari-Rembun)",
+      "agency_id": "ag-0005",
+      "nilai": 1126769274,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Ruas Jalan Peni-Pengging",
+      "agency_id": "ag-0005",
+      "nilai": 968000939,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Trotoar Lembu Sekilan",
+      "agency_id": "ag-0005",
+      "nilai": 915882442,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jembatan Jaten Wetan",
+      "agency_id": "ag-0005",
+      "nilai": 793336158,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Jatirejo - Jengglong",
+      "agency_id": "ag-0005",
+      "nilai": 791116314,
+      "tahun": 2020
+    }
+  ]
+}

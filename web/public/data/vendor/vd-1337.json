@@ -1,45 +1,45 @@
 {
   "id": "vd-1337",
-  "nama": "Jaya Lestari",
+  "nama": "CV. DUTA PERKASA",
   "n_kontrak": 4,
-  "total_nilai": 2112479002,
-  "rasio_rata_rata": 0.9003,
+  "total_nilai": 4343121644,
+  "rasio_rata_rata": 0.9206,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 3,
-      "nilai": 1792461328
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 3133939148
     },
     {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 320017674
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 1209182496
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 2 Cilongok, Kec. Cilongok",
-      "agency_id": "ag-0002",
-      "nilai": 1156548550,
-      "tahun": 2023
+      "nama": "Konsolidasi Pengadaan dan Penggantian LPJU di Ruas Jalan Protokol Kecamatan  Kramat Kab. Tegal, Pengadaan dan Penggantian LPJU di Ruas Jalan Protokol Kecamatan Kedungbanteng Kab. Tegal, Pengadaan dan Penggantian LPJU di Ruas Jalan Protokol Kecamatan Bojong Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 1667819210,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Ruang Kelas Baru (RKB) SD N 3 Karangnanas, Sokaraja",
-      "agency_id": "ag-0002",
-      "nilai": 340497739,
-      "tahun": 2023
+      "nama": "Konsolidasi Pengadaan dan Penggantian LPJU di Ruas Jalan Protokol Kecamatan  Warureja Kab. Tegal,Pengadaan dan Penggantian LPJU di Ruas Jalan Protokol Kecamatan Dukuhturi Kab. Tegal,Pengadaan dan Penggantian LPJU di Ruas Jalan Protokol Kecamatan  Talang Kab Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 1466119938,
+      "tahun": 2019
     },
     {
-      "nama": "Hadiah Barang Bagi Pemenang Lomba Hari Habitat (Juara 2) (Perbaikan dan Pembangunan Prasarana dan Sarana)",
-      "agency_id": "ag-0036",
-      "nilai": 320017674,
-      "tahun": 2023
+      "nama": "Pengadaan PC (Personal Komputer) Pengadaan Alat TIK Pembelajaran SD Negeri (Bankeu Provinsi)",
+      "agency_id": "ag-0014",
+      "nilai": 750031104,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan Area Bermain, Rehabilitasi Ruang Kelas, Rehabilitasi Ruang Guru dan Kepala Sekolah dan Rehabilitasi Toilet TK Veteran 265 Teluk Kec. Purwokerto Selatan",
-      "agency_id": "ag-0002",
-      "nilai": 295415039,
-      "tahun": 2023
+      "nama": "Pengadaan Peralatan Studio Visual Pengadaan Alat TIK Pembelajaran SD Negeri (Bankeu Provinsi)",
+      "agency_id": "ag-0014",
+      "nilai": 459151392,
+      "tahun": 2020
     }
   ]
 }

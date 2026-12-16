@@ -1,0 +1,79 @@
+{
+  "id": "vd-2550",
+  "nama": "CV. NADIA JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 4314116900,
+  "rasio_rata_rata": 0.8095,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 5,
+      "nilai": 2066367424
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 1465595774
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 398155108
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 383998594
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sharing Komitmen Pemda SPAM Bregas",
+      "agency_id": "ag-0026",
+      "nilai": 1465595774,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan (Broncaptering) KKM/POKMAS BESHTAG Desa Warungpring Kec. Warungpring",
+      "agency_id": "ag-0019",
+      "nilai": 634042473,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan tembahan mata air/boncaptering KKM/POKMAS TIRTA MAJA Desa Majakerta Kec. Watukumpul",
+      "agency_id": "ag-0019",
+      "nilai": 473073813,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Jaringan Irigasi DI Kalilo Desa Larikan Kec. Doro",
+      "agency_id": "ag-0018",
+      "nilai": 398155108,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pagar dan Workshop Bina Marga",
+      "agency_id": "ag-0031",
+      "nilai": 383998594,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 6 PETARUKAN (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 383992800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran AIr Pasok dan / atau Buang UBIAT Banjaranyar (DAK)",
+      "agency_id": "ag-0019",
+      "nilai": 343263938,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 4 PETARUKAN (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 231994400,
+      "tahun": 2023
+    }
+  ]
+}

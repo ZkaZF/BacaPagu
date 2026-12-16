@@ -1,0 +1,40 @@
+{
+  "id": "vd-4355",
+  "nama": "Mitra Karya",
+  "n_kontrak": 4,
+  "total_nilai": 2329224848,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 2329224848
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penambahan Ruang Kelas Baru SDN Pendrikan Lor 02",
+      "agency_id": "ag-0033",
+      "nilai": 952554295,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan RKB TK Negeri Polaman",
+      "agency_id": "ag-0033",
+      "nilai": 499906157,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SDN Tandang 02",
+      "agency_id": "ag-0033",
+      "nilai": 450048385,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SDN Jatingaleh 01",
+      "agency_id": "ag-0033",
+      "nilai": 426716011,
+      "tahun": 2022
+    }
+  ]
+}

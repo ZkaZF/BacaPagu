@@ -1,0 +1,106 @@
+{
+  "id": "vd-1835",
+  "nama": "CV JAYA SEMPURNA ABADI",
+  "n_kontrak": 16,
+  "total_nilai": 62990768226,
+  "rasio_rata_rata": 0.8478,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 23491492687
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 15604719415
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 11604773661
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 4117372340
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 3145604000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 2903226708
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 2123579415
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Preservasi Jalan Galeh-Ngrampal (DAK) (10.03)",
+      "agency_id": "ag-0036",
+      "nilai": 9009870675,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Tuko - Mlowo R.76",
+      "agency_id": "ag-0009",
+      "nilai": 7942703387,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Diponegoro R.310 Kecamatan Purwodadi Kabupaten Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 6192111440,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Grompol - Jambangan",
+      "agency_id": "ag-0011",
+      "nilai": 4700590101,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekontruksi/ Peningkatan Kapasitas Jalan Grompol - Jambangan ( DAK Reguler )",
+      "agency_id": "ag-0011",
+      "nilai": 4388456440,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Sragen - Bts. Kab. Karanganyar/Batujamus",
+      "agency_id": "ag-0036",
+      "nilai": 4224811019,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Miri - Plosorejo Kecamatan Kismantoro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 4117372340,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan R. Suprapto Kec. Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 4069367157,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Karangmalang - Grompol",
+      "agency_id": "ag-0024",
+      "nilai": 3145604000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Ruas KALISARI - REJOSARI",
+      "agency_id": "ag-0009",
+      "nilai": 2741499211,
+      "tahun": 2022
+    }
+  ]
+}

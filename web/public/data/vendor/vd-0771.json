@@ -1,0 +1,34 @@
+{
+  "id": "vd-0771",
+  "nama": "CV Barata Kencana",
+  "n_kontrak": 3,
+  "total_nilai": 2414277108,
+  "rasio_rata_rata": 0.9526,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 2414277108
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Banjarejo - Mojowetan Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 939360075,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pengkolrejo - Ngrambitan Kec. Japah Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 907720033,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkungan Jl.Sentono Kel.Bangkle",
+      "agency_id": "ag-0004",
+      "nilai": 567197000,
+      "tahun": 2019
+    }
+  ]
+}

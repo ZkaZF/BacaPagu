@@ -1,0 +1,58 @@
+{
+  "id": "vd-3750",
+  "nama": "CV. TONGGAK AMPUH",
+  "n_kontrak": 7,
+  "total_nilai": 7393351703,
+  "rasio_rata_rata": 0.9945,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 7,
+      "nilai": 7393351703
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Desa Mrica (343)",
+      "agency_id": "ag-0029",
+      "nilai": 1971556757,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  dan Senderan Binangun Damarkasian Kecamatan  Kertek Kabupaten Wonosobo (Ruas Wringinanom - Damarkasian No Ruas 60)",
+      "agency_id": "ag-0029",
+      "nilai": 1493959633,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan  Pacarmulyo - gondang kecamatan Leksono Kabupaten Wonosobo ( No. Ruas 247)",
+      "agency_id": "ag-0029",
+      "nilai": 1493565561,
+      "tahun": 2019
+    },
+    {
+      "nama": "Senderan Daerah Irigasi Gua Kusumabaru Desa Ngadikusuman Kec. Kertek Kab. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 967674710,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Blembeng",
+      "agency_id": "ag-0029",
+      "nilai": 492663878,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi Preng Leksono Desa Besani Kec. Leksono Kab. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 492294050,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pelebaran dan Aspal jalan ke Lubang Sewu Desa Erorejo",
+      "agency_id": "ag-0029",
+      "nilai": 481637114,
+      "tahun": 2019
+    }
+  ]
+}

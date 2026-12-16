@@ -1,0 +1,34 @@
+{
+  "id": "vd-5267",
+  "nama": "PT. PROFIL MAS",
+  "n_kontrak": 3,
+  "total_nilai": 23233662727,
+  "rasio_rata_rata": 0.9546,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 23233662727
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN GENENGHARJO - WIROKO KECAMATAN TIRTOMOYO",
+      "agency_id": "ag-0028",
+      "nilai": 14081815362,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Batuwarno  Pidekso Kecamatan Batuwarno/Giriwoyo",
+      "agency_id": "ag-0028",
+      "nilai": 4707248000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kismantoro - Ngroto Kecamatan Kismantoro",
+      "agency_id": "ag-0028",
+      "nilai": 4444599365,
+      "tahun": 2020
+    }
+  ]
+}

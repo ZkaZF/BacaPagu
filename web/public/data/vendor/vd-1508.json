@@ -1,0 +1,34 @@
+{
+  "id": "vd-1508",
+  "nama": "CV. Generasi Baru Harsya",
+  "n_kontrak": 3,
+  "total_nilai": 2394101490,
+  "rasio_rata_rata": 0.9838,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 2394101490
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "] Rekonstruksi Jalan Ruas 201 Pucungkerep - Kaliguo",
+      "agency_id": "ag-0029",
+      "nilai": 1473657749,
+      "tahun": 2023
+    },
+    {
+      "nama": "Tempat Pendaratan Ikan (TPI) Perairan Darat",
+      "agency_id": "ag-0029",
+      "nilai": 493018664,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi TK Pertiwi Sumberdalem Kec. Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 427425077,
+      "tahun": 2023
+    }
+  ]
+}

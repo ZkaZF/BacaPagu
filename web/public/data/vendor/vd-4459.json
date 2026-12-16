@@ -1,0 +1,50 @@
+{
+  "id": "vd-4459",
+  "nama": "PT ADITAMA MANUNGGAL",
+  "n_kontrak": 4,
+  "total_nilai": 19339019359,
+  "rasio_rata_rata": 0.8551,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 13270131023
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 3595732842
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 2473155494
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tulis - Batiombo Kecamatan Tulis",
+      "agency_id": "ag-0003",
+      "nilai": 8382773424,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Tambakboyo - Pacet Kecamatan Reban",
+      "agency_id": "ag-0003",
+      "nilai": 4887357599,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bts. Kab. Kudus - Margoyoso ( Kab. Jepara )",
+      "agency_id": "ag-0036",
+      "nilai": 3595732842,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Comal Baru - Cibiyuk, Jalan Ujunggede - Comal Baru, dan Jalan Ujunggede - Purwoharjo",
+      "agency_id": "ag-0019",
+      "nilai": 2473155494,
+      "tahun": 2021
+    }
+  ]
+}

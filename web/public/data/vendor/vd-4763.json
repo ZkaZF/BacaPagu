@@ -1,0 +1,22 @@
+{
+  "id": "vd-4763",
+  "nama": "PT. DUTA GLOBAL PEMBANGUNAN",
+  "n_kontrak": 1,
+  "total_nilai": 7711904461,
+  "rasio_rata_rata": 0.9806,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 7711904461
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Penambahan Ruang Puskemas Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 7711904461,
+      "tahun": 2021
+    }
+  ]
+}

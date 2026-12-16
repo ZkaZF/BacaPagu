@@ -1,0 +1,22 @@
+{
+  "id": "vd-4651",
+  "nama": "PT BRANTAS ABIPRAYA (Persero)",
+  "n_kontrak": 1,
+  "total_nilai": 109037051431,
+  "rasio_rata_rata": 0.9185,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 109037051431
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN FLYOVER GANEFO (MRANGGEN) RUAS SEMARANG-GODONG (Kabupaten Demak) (Kontrak Tahun Jamak)",
+      "agency_id": "ag-0036",
+      "nilai": 109037051431,
+      "tahun": 2020
+    }
+  ]
+}

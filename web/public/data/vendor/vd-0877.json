@@ -1,28 +1,81 @@
 {
   "id": "vd-0877",
-  "nama": "CV.PERWIRA KARYA",
-  "n_kontrak": 2,
-  "total_nilai": 1014095000,
-  "rasio_rata_rata": 0.7433,
+  "nama": "cv bhakti nusa",
+  "n_kontrak": 13,
+  "total_nilai": 13882268970,
+  "rasio_rata_rata": 0.861,
   "instansi": [
     {
-      "agency_id": "ag-0020",
-      "n": 2,
-      "nilai": 1014095000
+      "agency_id": "ag-0022",
+      "n": 12,
+      "nilai": 13573156184
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 309112786
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pemenuhan Prasarana SMP Negeri 4 Kutasari",
-      "agency_id": "ag-0020",
-      "nilai": 787095000,
+      "nama": "Pemeliharaan Berkala Jalan Kalipang - Nglojo (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 4198338237,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sekar Arum - Sumber (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 2818135910,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Dk Rumbut Malang Ds. Dresi Kulon Kecamatan Kaliori dan Dk. Cendono Ds. Sambiyan Kecamatan Kaliori",
+      "agency_id": "ag-0022",
+      "nilai": 1340443825,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Ngotet Kec.Rembang Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 998263559,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMPN 2 Bobotsari (DAU)",
-      "agency_id": "ag-0020",
-      "nilai": 227000000,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Kantor dan Rehap Pendopo Kecamatan Sedan",
+      "agency_id": "ag-0022",
+      "nilai": 950101910,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Kaliombo Kec.Sulang Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 876346765,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan KH. Bisri Mustofa dan Jalan Veteran ( DID )",
+      "agency_id": "ag-0022",
+      "nilai": 756474356,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Bangunan Bendung D.I Bd.Kenong Kec.Kragan ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 573309645,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kumbo, Kecamatan Sedan",
+      "agency_id": "ag-0022",
+      "nilai": 333045625,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Tegalombo Kec. Dukuhseti (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 309112786,
+      "tahun": 2020
     }
   ]
 }

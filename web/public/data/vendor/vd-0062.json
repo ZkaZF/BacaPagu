@@ -1,0 +1,40 @@
+{
+  "id": "vd-0062",
+  "nama": "ANGGUN PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 3091681306,
+  "rasio_rata_rata": 0.9032,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 3091681306
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Taman Depan Pendopo Bupati Kebumen (penyempurnaan)",
+      "agency_id": "ag-0012",
+      "nilai": 1115687262,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Bangunan/Urugan Tempat Parkir Karyawan",
+      "agency_id": "ag-0012",
+      "nilai": 966527503,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Hutan Kota Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 737244229,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan TPU di Wil. Kec. Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 272222312,
+      "tahun": 2019
+    }
+  ]
+}

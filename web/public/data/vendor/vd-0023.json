@@ -1,0 +1,91 @@
+{
+  "id": "vd-0023",
+  "nama": "AESAR MITRA UTAMA",
+  "n_kontrak": 10,
+  "total_nilai": 7748156262,
+  "rasio_rata_rata": 0.7987,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 7,
+      "nilai": 4059937590
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1951532272
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1108687200
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 627999200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Negeri 1 Sambi Dan SMK Negeri 1 Nogosari DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1951532272,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang SMP (DAK) Locus SMPN 11 Pekalongan:  REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG PERPUSTAKAAN DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG LABORATORIUM IPA DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG GURU DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG IBADAH DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG   ",
+      "agency_id": "ag-0031",
+      "nilai": 1108687200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Margasari (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 1039216000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 5 Adiwerna (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 831920000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 1 Kramat (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 830869600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 1 PEMALANG (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 627999200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SDN Dukuhmalang, Talang; Penataan Lingkungan sarana dan prasarana SDN 2 Bengle, Talang; Rehabilitasi Ruang Kelas SDN 02 Bengle, Talang; Rehabilitasi Ruang Kelas SDN 02 Pesayangan, Talang; Penataan Lingkungan Sarana dan Prasarana SDN 2 Pasangan, Talang.",
+      "agency_id": "ag-0026",
+      "nilai": 403500000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SDN 01 Dan SDN 02 Desa Srengseng Kec.Pagerbarang; Rehabilitasi Ruang Kelas SDN 01 Sidomulyo, Kab. Tegal, Pagerbarang,; Penataan Lingkungan Sanitasi SDN 1 Jatiwangi, Pagerbarang; Rehabilitasi Ruang Kelas SDN 03 Jatiwangi, Pagerbarang; Rehabilitasi MCK/Sanitasi Desa Jatiwangi SD 03, 02, 01 Pagerbarang.",
+      "agency_id": "ag-0026",
+      "nilai": 370826390,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SDN Kajen 01 Lebaksiu; Rehabilitasi Ruang Kelas SDN Lebaksiu Kidul 3 Lebaksiu; Rehabilitasi Ruang Kelas SDN Timbangreja 02, Kab. Tegal, Lebaksiu; Rehabilitasi Ruang Kelas SDN 04 Lebaksiu Kidul, Lebaksiu.",
+      "agency_id": "ag-0026",
+      "nilai": 298655200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Sarpras SD N Harjasari 03, Suradadi; Rehabilitasi Ruang Kelas SD Negeri Kedungjati 01 Desa Kedungjati, Kab. Tegal, Warureja; Rehabilitasi Ruang Kelas SD Negeri Kreman 02, Kab. Tegal, Warureja.",
+      "agency_id": "ag-0026",
+      "nilai": 284950400,
+      "tahun": 2022
+    }
+  ]
+}

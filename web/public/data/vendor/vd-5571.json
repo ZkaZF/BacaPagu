@@ -1,0 +1,50 @@
+{
+  "id": "vd-5571",
+  "nama": "PT UNIVERSAL ECO PASIFIC",
+  "n_kontrak": 4,
+  "total_nilai": 2376057280,
+  "rasio_rata_rata": 0.4051,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1265798380
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 698576835
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 411682065
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Tender Sampah Medis RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2022",
+      "agency_id": "ag-0036",
+      "nilai": 1265798380,
+      "tahun": 2022
+    },
+    {
+      "nama": "BELANJA JASA PENGOLAHAN SAMPAH MEDIS",
+      "agency_id": "ag-0002",
+      "nilai": 698576835,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Pengelolaan Limbah",
+      "agency_id": "ag-0012",
+      "nilai": 320426293,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa transpoter limbah B3",
+      "agency_id": "ag-0012",
+      "nilai": 91255772,
+      "tahun": 2022
+    }
+  ]
+}

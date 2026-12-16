@@ -1,0 +1,22 @@
+{
+  "id": "vd-5225",
+  "nama": "PT. Pembangunan Perumahan (Persero) Tbk",
+  "n_kontrak": 1,
+  "total_nilai": 87153334395,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 87153334395
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Stadion Jatidiri Tahap VI",
+      "agency_id": "ag-0036",
+      "nilai": 87153334395,
+      "tahun": 2022
+    }
+  ]
+}

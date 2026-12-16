@@ -1,0 +1,52 @@
+{
+  "id": "vd-1985",
+  "nama": "CV.KARYA SANTOSO",
+  "n_kontrak": 6,
+  "total_nilai": 6481935806,
+  "rasio_rata_rata": 0.9899,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 6481935806
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas BRATI - SEMBUKAN",
+      "agency_id": "ag-0009",
+      "nilai": 3218405671,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SDN 1 KARANGSARI KEC. BRATI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1821120286,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase Ruas Jalan Tegowanu - Tanggungharjo Kec. Tegowanu",
+      "agency_id": "ag-0009",
+      "nilai": 553715288,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 2 LEMAHPUTIH KEC. BRATI",
+      "agency_id": "ag-0009",
+      "nilai": 317773747,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. kalisari   Rejosari R. 321",
+      "agency_id": "ag-0009",
+      "nilai": 286384824,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase Dalam Kota Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 284535990,
+      "tahun": 2019
+    }
+  ]
+}

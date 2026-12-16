@@ -1,0 +1,39 @@
+{
+  "id": "vd-4770",
+  "nama": "PT DWI PENI SAKTI",
+  "n_kontrak": 3,
+  "total_nilai": 2993619435,
+  "rasio_rata_rata": 0.9146,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 2501801267
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 491818168
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pengadaan konstruksi bangunan fasilitas umum (Pembangunan Kluster di lingkungan industri kecil ( LIK ) ( Bantuan Provinsi ))",
+      "agency_id": "ag-0031",
+      "nilai": 2020241827,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Gondang Slamet Cs No.24.192.002 Ruas Sruwen - Karanggede Km.62+920",
+      "agency_id": "ag-0036",
+      "nilai": 491818168,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruang Kelas MINU Buaran",
+      "agency_id": "ag-0031",
+      "nilai": 481559440,
+      "tahun": 2019
+    }
+  ]
+}

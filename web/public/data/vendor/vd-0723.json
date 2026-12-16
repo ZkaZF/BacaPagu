@@ -1,0 +1,52 @@
+{
+  "id": "vd-0723",
+  "nama": "cv.bangkit jaya",
+  "n_kontrak": 6,
+  "total_nilai": 3997456672,
+  "rasio_rata_rata": 0.9939,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 3997456672
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SDN 2  NGRANDU KEC. GEYER (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1693092956,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan A.Yani",
+      "agency_id": "ag-0009",
+      "nilai": 990187050,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan S.Parman (ATB)",
+      "agency_id": "ag-0009",
+      "nilai": 500781796,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Ruas Jalan Pulokulon - Tuko R 55",
+      "agency_id": "ag-0009",
+      "nilai": 285000644,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN RUAS JALAN KANDANGAN - GATAK (ATB) R. 53",
+      "agency_id": "ag-0009",
+      "nilai": 283369335,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Saluran Sekunder Peting Kec. Kradenan",
+      "agency_id": "ag-0009",
+      "nilai": 245024891,
+      "tahun": 2022
+    }
+  ]
+}

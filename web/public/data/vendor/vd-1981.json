@@ -1,0 +1,45 @@
+{
+  "id": "vd-1981",
+  "nama": "CV.KARYA RAGIL PUTRA",
+  "n_kontrak": 4,
+  "total_nilai": 6212875694,
+  "rasio_rata_rata": 0.7972,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 4080134603
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 2132741091
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 2 Di Kabupaten Rembang (SMAN 2 Rembang, SMAN 3 Rembang dan SMAS Kartini Rembang) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 2789928897,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I.Emb.Kasreman Kec.Rembang ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 1579218401,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 28 Di Kabupaten Pati (SMAN 3 Pati) dan Di Kabupaten Kudus (SMAS NU Hasyim Asyari Kudus, SMAN 1 Mejobo) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1290205706,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Puskeswan Sumber (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 553522690,
+      "tahun": 2022
+    }
+  ]
+}

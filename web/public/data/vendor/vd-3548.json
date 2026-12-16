@@ -1,0 +1,96 @@
+{
+  "id": "vd-3548",
+  "nama": "CV. SUMBER AGUNG",
+  "n_kontrak": 16,
+  "total_nilai": 20784709695,
+  "rasio_rata_rata": 0.9379,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 6,
+      "nilai": 13500851467
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 6111295728
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 740250000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 237200000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 195112500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan Kesehatan - Bangunan Rumah Sakit Umum - Bangunan NICU PICU ",
+      "agency_id": "ag-0030",
+      "nilai": 6479804496,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Saluran Drainase - Jl. Ngentak Murni, Jl. Sumbing, Jl. Perum Citra Mandiri, Jl. Perum Depkes dan Kelurahan Kedungsari",
+      "agency_id": "ag-0030",
+      "nilai": 3113550589,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Talang Dudo Kec. Grobogan (DAK Bidang Irigasi Tahun 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 1594833509,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Trotoar dan Saluran Drainase Kota - Kawasan Jl. Suprapto",
+      "agency_id": "ag-0030",
+      "nilai": 1573321934,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pasar Umum Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 1396043732,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Rehabilitasi Sedang/Berat Puskesmas Pembantu Gelangan Kota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 1189124866,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Kantor (Gedung Arsip)",
+      "agency_id": "ag-0009",
+      "nilai": 1157113167,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Kali Renggong Desa Sukorejo Kec Tegowanu",
+      "agency_id": "ag-0009",
+      "nilai": 839096095,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Benih Tanaman Kelapa Genjah Siap Tanam",
+      "agency_id": "ag-0036",
+      "nilai": 740250000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fisik Penyempurnaan Sarana dan Prasarana Lapangan Tenis Outdoor",
+      "agency_id": "ag-0030",
+      "nilai": 640360565,
+      "tahun": 2020
+    }
+  ]
+}

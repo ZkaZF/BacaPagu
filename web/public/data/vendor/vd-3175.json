@@ -1,0 +1,46 @@
+{
+  "id": "vd-3175",
+  "nama": "CV.RIZKY MULIA",
+  "n_kontrak": 5,
+  "total_nilai": 3781102583,
+  "rasio_rata_rata": 0.9467,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 3781102583
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Produksi LIK - IHT (Gedung M)",
+      "agency_id": "ag-0015",
+      "nilai": 1368610584,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Produksi LIK - IHT (Gedung L) dan Ruang Genset",
+      "agency_id": "ag-0015",
+      "nilai": 1134849618,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Guru, Rehabilitasi Sedang/Berat Ruang TU dan Rehabilitasi Sedang/Berat Ruang Kepala SMP NEGERI 1 GEBOG",
+      "agency_id": "ag-0015",
+      "nilai": 485826977,
+      "tahun": 2021
+    },
+    {
+      "nama": "rehabilitasi saluran drainase jl. KH.R.Asnawi",
+      "agency_id": "ag-0015",
+      "nilai": 473962660,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan saluran drainase jalan pedawang - dersalam",
+      "agency_id": "ag-0015",
+      "nilai": 317852744,
+      "tahun": 2019
+    }
+  ]
+}

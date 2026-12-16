@@ -1,0 +1,34 @@
+{
+  "id": "vd-4300",
+  "nama": "LESTANTUN MAHA KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1929010600,
+  "rasio_rata_rata": 0.9716,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 1929010600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemindahan Makam Jongke",
+      "agency_id": "ag-0034",
+      "nilai": 963490000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Patung Presiden RI",
+      "agency_id": "ag-0034",
+      "nilai": 645810000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemindahan Makam Karangasem",
+      "agency_id": "ag-0034",
+      "nilai": 319710600,
+      "tahun": 2021
+    }
+  ]
+}

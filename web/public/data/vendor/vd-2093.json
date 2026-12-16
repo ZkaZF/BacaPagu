@@ -1,0 +1,85 @@
+{
+  "id": "vd-2093",
+  "nama": "CV. KURNIA",
+  "n_kontrak": 9,
+  "total_nilai": 3938451610,
+  "rasio_rata_rata": 0.8838,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1990328637
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 1441595128
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 266577416
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 239950429
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 4 BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 1087297111,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI WINDUAJI 03 KEC. PAGUYANGAN",
+      "agency_id": "ag-0006",
+      "nilai": 590471577,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Tretep",
+      "agency_id": "ag-0027",
+      "nilai": 396271429,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SDN Plosogaden",
+      "agency_id": "ag-0027",
+      "nilai": 384677000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SDN Samiranan",
+      "agency_id": "ag-0027",
+      "nilai": 374036000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Dawuhan Kec. Paguyangan",
+      "agency_id": "ag-0006",
+      "nilai": 312559949,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 4 KEMLOKO",
+      "agency_id": "ag-0027",
+      "nilai": 286610699,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi jaringan irigasi Siguwo Kecamatan Wonotunggal",
+      "agency_id": "ag-0003",
+      "nilai": 266577416,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Saluran RT 09/06 Kelurahan Panggung",
+      "agency_id": "ag-0035",
+      "nilai": 239950429,
+      "tahun": 2021
+    }
+  ]
+}

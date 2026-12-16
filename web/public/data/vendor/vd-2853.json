@@ -1,0 +1,44 @@
+{
+  "id": "vd-2853",
+  "nama": "Cv Prima Abadi Nusantara",
+  "n_kontrak": 3,
+  "total_nilai": 2778875000,
+  "rasio_rata_rata": 0.847,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 1622500000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 637285000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 519090000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Excavator",
+      "agency_id": "ag-0032",
+      "nilai": 1622500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan genset",
+      "agency_id": "ag-0015",
+      "nilai": 637285000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Ambulance",
+      "agency_id": "ag-0014",
+      "nilai": 519090000,
+      "tahun": 2020
+    }
+  ]
+}

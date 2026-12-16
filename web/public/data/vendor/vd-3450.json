@@ -1,0 +1,76 @@
+{
+  "id": "vd-3450",
+  "nama": "cv.sinar cahaya",
+  "n_kontrak": 13,
+  "total_nilai": 10716278736,
+  "rasio_rata_rata": 0.9976,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 13,
+      "nilai": 10716278736
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tlogorejo - Tunjungharjo (Ruas No 344) Kec Guntur Kab Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 998497023,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bakalrejo - Guntur ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997842996,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN BUYARAN-GUNTUR (RUAS NO 21) (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 997644592,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Buyaran - Guntur ( Ruas no 21 ) ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997599550,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bakalrejo - Tunjungharjo (Ruas No 346) Kec Guntur Kab Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 997561355,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN BAKALREJO-TEMUROSO (RUAS NO 333) (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 997509188,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Ruas Tangkis - Pilangsari",
+      "agency_id": "ag-0008",
+      "nilai": 967234124,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Sidokumpul",
+      "agency_id": "ag-0008",
+      "nilai": 966487592,
+      "tahun": 2020
+    },
+    {
+      "nama": "Betonisasi Jalan Poros Desa Sukorejo Kec. Guntur",
+      "agency_id": "ag-0008",
+      "nilai": 738660215,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bango - Raji Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 597931537,
+      "tahun": 2019
+    }
+  ]
+}

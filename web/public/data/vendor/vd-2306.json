@@ -1,0 +1,91 @@
+{
+  "id": "vd-2306",
+  "nama": "CV. MARGO ASRI",
+  "n_kontrak": 21,
+  "total_nilai": 18505071450,
+  "rasio_rata_rata": 0.9031,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 7187682043
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 5638297844
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 3475183871
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 7,
+      "nilai": 2203907692
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Gedung Kantor Kecamatan Mojogedang",
+      "agency_id": "ag-0011",
+      "nilai": 3403901457,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran dan trotoar Bangjo Kebakkramat - Kemiri.",
+      "agency_id": "ag-0011",
+      "nilai": 2128002944,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Sedayu Ds. Sukorejo Kec. Tegowanu",
+      "agency_id": "ag-0009",
+      "nilai": 1784451746,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan gedung serba guna",
+      "agency_id": "ag-0011",
+      "nilai": 1655777642,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Lanjutan Peningkatan Terminal Tipe B Madureso",
+      "agency_id": "ag-0036",
+      "nilai": 1525927807,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Purwodadi,Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkatkerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Purwodadi,Rehabilitasi ruang ibadah dengan tingkat kerusakan minimal sedang (DAK FISIK) SMP NEGERI 1 PURWODADI",
+      "agency_id": "ag-0009",
+      "nilai": 1253070517,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Parean Kab. Boyolali",
+      "agency_id": "ag-0036",
+      "nilai": 1026429818,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 6 PUTATSARI (DAK),REHABILITASI JAMBAN (TOILET) SD NEGERI 6 PUTATSARI KEC. GROBOGAN (DAK),REHABILITASI SEDANG/BERAT RUANG GURU SD NEGERI 6 PUTATSARI KEC. GROBOGAN (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 798897622,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 1 GUNDIH KEC. GEYER",
+      "agency_id": "ag-0009",
+      "nilai": 672763590,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Sobo Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 642899256,
+      "tahun": 2022
+    }
+  ]
+}

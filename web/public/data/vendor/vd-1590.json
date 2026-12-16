@@ -1,39 +1,39 @@
 {
   "id": "vd-1590",
-  "nama": "PT. Trikarsa Buwana Persada Gemilang",
+  "nama": "CV. GUNUNG SLAMET",
   "n_kontrak": 3,
-  "total_nilai": 1526050596,
-  "rasio_rata_rata": 0.9851,
+  "total_nilai": 2619094079,
+  "rasio_rata_rata": 0.9408,
   "instansi": [
     {
-      "agency_id": "ag-0013",
+      "agency_id": "ag-0002",
       "n": 2,
-      "nilai": 1182599946
+      "nilai": 1495147079
     },
     {
-      "agency_id": "ag-0023",
+      "agency_id": "ag-0001",
       "n": 1,
-      "nilai": 343450650
+      "nilai": 1123947000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Weleri",
-      "agency_id": "ag-0013",
-      "nilai": 591299973,
-      "tahun": 2023
+      "nama": "Pengadaan Meubelair SMP (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 1123947000,
+      "tahun": 2021
     },
     {
-      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Sukorejo",
-      "agency_id": "ag-0013",
-      "nilai": 591299973,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Kedungpring - Lebeng",
+      "agency_id": "ag-0002",
+      "nilai": 997297063,
+      "tahun": 2019
     },
     {
-      "nama": "Penyusunan Materi Teknis, Naskah Akademis dan Raperbup RDTR Perkotaan Ungaran",
-      "agency_id": "ag-0023",
-      "nilai": 343450650,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Randegan - Adisana",
+      "agency_id": "ag-0002",
+      "nilai": 497850016,
+      "tahun": 2019
     }
   ]
 }

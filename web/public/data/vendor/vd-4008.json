@@ -1,0 +1,34 @@
+{
+  "id": "vd-4008",
+  "nama": "CV. YUDHISTIRA PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 1419477341,
+  "rasio_rata_rata": 0.9391,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 1419477341
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Karanggayam-Klopogodo",
+      "agency_id": "ag-0012",
+      "nilai": 859435433,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Jatiluhur - Wonoharjo (Ds. Wonoharjo Kec. Rowokele)",
+      "agency_id": "ag-0012",
+      "nilai": 283040157,
+      "tahun": 2021
+    },
+    {
+      "nama": "pengembangan SPAM Desa Jintung",
+      "agency_id": "ag-0012",
+      "nilai": 277001751,
+      "tahun": 2019
+    }
+  ]
+}

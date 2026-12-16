@@ -1,44 +1,57 @@
 {
   "id": "vd-1513",
-  "nama": "PT. JOGLO MULTI AYU",
-  "n_kontrak": 3,
-  "total_nilai": 96506941156,
-  "rasio_rata_rata": 0.8554,
+  "nama": "CV. GERAK CIPTA",
+  "n_kontrak": 6,
+  "total_nilai": 4096028251,
+  "rasio_rata_rata": 0.8644,
   "instansi": [
     {
-      "agency_id": "ag-0025",
-      "n": 1,
-      "nilai": 51160000000
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 2158259351
     },
     {
       "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 27750000000
-    },
-    {
-      "agency_id": "ag-0034",
-      "n": 1,
-      "nilai": 17596941156
+      "n": 4,
+      "nilai": 1937768900
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan GOR Type B Kabupaten Sukoharjo",
-      "agency_id": "ag-0025",
-      "nilai": 51160000000,
-      "tahun": 2023
+      "nama": "Pembangunan TK Negeri Gayamsari",
+      "agency_id": "ag-0033",
+      "nilai": 1417692725,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Gedung (Rumah Sakit Khusus Mata  Provinsi Jawa Tengah)",
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Sawah Besar 01",
+      "agency_id": "ag-0033",
+      "nilai": 740566626,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Ruang Pertemuan UPPD Kota Salatiga",
       "agency_id": "ag-0036",
-      "nilai": 27750000000,
-      "tahun": 2023
+      "nilai": 628200173,
+      "tahun": 2019
     },
     {
-      "nama": "Revitalisasi Pasar Pasar Mebel di Kelurahan Jebres Kecamatan Jebres Kota Surakarta (Bankeu Prov)",
-      "agency_id": "ag-0034",
-      "nilai": 17596941156,
-      "tahun": 2023
+      "nama": "Rehab Bangunan Gedung BPPSP Wilayah II (Pati) pada Dinas Prov Jateng",
+      "agency_id": "ag-0036",
+      "nilai": 568892445,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan outlet hasil kebun di KBH. Karanggeneng ( DAK )",
+      "agency_id": "ag-0036",
+      "nilai": 440676006,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Gudang Saprodi dan Alsintan di KBH. Sumurjurang ( DAK )",
+      "agency_id": "ag-0036",
+      "nilai": 300000276,
+      "tahun": 2019
     }
   ]
 }

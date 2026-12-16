@@ -1,0 +1,40 @@
+{
+  "id": "vd-1779",
+  "nama": "CV. JALU KENCANA",
+  "n_kontrak": 4,
+  "total_nilai": 2293503144,
+  "rasio_rata_rata": 0.9411,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 2293503144
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pembangunan gedung pertemuan di benteng portugis",
+      "agency_id": "ag-0010",
+      "nilai": 755002358,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan Fasilitas Informasi di Pantai Bandengan (DAK Penugasan)",
+      "agency_id": "ag-0010",
+      "nilai": 668309536,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan lingkungan obyek wisata pulau mandalika",
+      "agency_id": "ag-0010",
+      "nilai": 553348611,
+      "tahun": 2019
+    },
+    {
+      "nama": "PELEBARAN JALAN KRASAK - GUYANGAN (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 316842639,
+      "tahun": 2022
+    }
+  ]
+}

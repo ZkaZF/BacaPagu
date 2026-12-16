@@ -1,0 +1,50 @@
+{
+  "id": "vd-0377",
+  "nama": "CV. ALBISJOGJA",
+  "n_kontrak": 4,
+  "total_nilai": 4717313370,
+  "rasio_rata_rata": 0.9538,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 2069892000
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 1494028250
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1153393120
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jaringan WAN Kota",
+      "agency_id": "ag-0030",
+      "nilai": 1638778900,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jaringan Fiber Optik Kecamatan Klirong, Kecamatan Petanahan, dan Kecamatan Puring",
+      "agency_id": "ag-0012",
+      "nilai": 1494028250,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan Jaringan (Penggelaran Fiber Optik Kota Lama)",
+      "agency_id": "ag-0033",
+      "nilai": 1153393120,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan WAN 2021",
+      "agency_id": "ag-0030",
+      "nilai": 431113100,
+      "tahun": 2021
+    }
+  ]
+}

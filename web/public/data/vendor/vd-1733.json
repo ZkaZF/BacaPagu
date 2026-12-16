@@ -1,0 +1,58 @@
+{
+  "id": "vd-1733",
+  "nama": "CV.INDRA PRASTA",
+  "n_kontrak": 7,
+  "total_nilai": 6841525801,
+  "rasio_rata_rata": 0.8434,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 7,
+      "nilai": 6841525801
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Rakyat Rejowinangun Ngadirejo",
+      "agency_id": "ag-0027",
+      "nilai": 3583912686,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya",
+      "agency_id": "ag-0027",
+      "nilai": 1020007544,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Drainase/Talud  Jalan dari Desa Bansari, Malangsari, Mondoretno",
+      "agency_id": "ag-0027",
+      "nilai": 627776259,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Jembatan Sikrincing",
+      "agency_id": "ag-0027",
+      "nilai": 505036832,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan candiroto - sidoharjo",
+      "agency_id": "ag-0027",
+      "nilai": 461788263,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lanjutan Jalan Perintis Kemerdekaan",
+      "agency_id": "ag-0027",
+      "nilai": 368872144,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Ruang Multifungsi, Lab. Mini, Pembangunan Green House dan Sarana Pendukungnya BPP Ngadirejo",
+      "agency_id": "ag-0027",
+      "nilai": 274132073,
+      "tahun": 2023
+    }
+  ]
+}

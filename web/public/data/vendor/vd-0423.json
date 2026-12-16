@@ -1,51 +1,96 @@
 {
   "id": "vd-0423",
-  "nama": "CV. DUTA FORTUNA",
-  "n_kontrak": 5,
-  "total_nilai": 6014251724,
-  "rasio_rata_rata": 0.7848,
+  "nama": "CV. AMARTA JAYA SENTOSA",
+  "n_kontrak": 13,
+  "total_nilai": 21903267491,
+  "rasio_rata_rata": 0.8992,
   "instansi": [
     {
-      "agency_id": "ag-0034",
-      "n": 3,
-      "nilai": 4177179083
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 8410813754
     },
     {
-      "agency_id": "ag-0011",
+      "agency_id": "ag-0013",
+      "n": 6,
+      "nilai": 4741666019
+    },
+    {
+      "agency_id": "ag-0019",
       "n": 2,
-      "nilai": 1837072641
+      "nilai": 4026664799
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 3464326645
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1259796274
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Brantas",
-      "agency_id": "ag-0034",
-      "nilai": 2103637801,
+      "nama": "Pemasangan Jaringan Perpipaan Air Minum (DAK Reguler 2022)",
+      "agency_id": "ag-0035",
+      "nilai": 6661991052,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemasangan Jaringan Pipa Jl. Brigjen Katamso Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 2300082598,
       "tahun": 2023
     },
     {
-      "nama": "pemeliharaan rutin/berkala jalan piere tendean",
-      "agency_id": "ag-0011",
-      "nilai": 1453501901,
+      "nama": "Pembangunan Reservoir Trangkil dan Pengembangan Jaringan Perpipaan",
+      "agency_id": "ag-0033",
+      "nilai": 1856005570,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Struktur Jalan Menuju MAN",
+      "agency_id": "ag-0035",
+      "nilai": 1748822702,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan perpipaan SPAM Desa Gunungsari Kec.Pulosari Kab.Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 1726582201,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket VII",
-      "agency_id": "ag-0034",
-      "nilai": 1038473600,
+      "nama": "PENINGKATAN SALURAN GATOT SUBROTO (LANJUTAN)",
+      "agency_id": "ag-0033",
+      "nilai": 1608321075,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Tempat Kerja Lainnya - Jalur Pejalan Kaki (Pedestrian)/ Jalan Setapak",
+      "agency_id": "ag-0013",
+      "nilai": 1580093568,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pekerjaan Pengadaan dan Pemasangan Jaringan Pipa Air Bersih dan Sambungan Rumah Program Hibah Air Minum Perkotaan Cabang Tengah Perumda Air Minum Purwa Tirta Dharma Kabupaten Grobogan Tahun Anggaran 2023",
+      "agency_id": "ag-0009",
+      "nilai": 1259796274,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket I",
-      "agency_id": "ag-0034",
-      "nilai": 1035067682,
-      "tahun": 2023
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Tempat Kerja Lainnya - Plaza Pusat Jajanan/Kuliner",
+      "agency_id": "ag-0013",
+      "nilai": 1156291315,
+      "tahun": 2020
     },
     {
-      "nama": "Peningkatan Jalan Cik Ditiro",
-      "agency_id": "ag-0011",
-      "nilai": 383570740,
-      "tahun": 2023
+      "nama": "Rehab Berat Rumah Dinas Kajari",
+      "agency_id": "ag-0013",
+      "nilai": 763413414,
+      "tahun": 2022
     }
   ]
 }

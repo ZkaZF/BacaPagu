@@ -1,0 +1,58 @@
+{
+  "id": "vd-1636",
+  "nama": "CV. HARTA",
+  "n_kontrak": 7,
+  "total_nilai": 4139842549,
+  "rasio_rata_rata": 0.9292,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 4139842549
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SDN 2 TUNGGULREJO KEC. GABUS (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 878168103,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kejaksaan Negeri Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 855252327,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Godan Kec. Tawangharjo (DAK Bidang Irigasi Tahun 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 796384007,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Menduran Kecamatan Brati (DAK Bidang Irigasi 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 638200159,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Drainase Ruas Jalan S. Parman - Sudirman - A. Yani",
+      "agency_id": "ag-0009",
+      "nilai": 388612054,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Dapurno   Mojorebo ( lanjutan) R. 233",
+      "agency_id": "ag-0009",
+      "nilai": 377225198,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan talud ruas Jalan Plosorejo-tanggungharjo Kec. Tawangharjo",
+      "agency_id": "ag-0009",
+      "nilai": 206000701,
+      "tahun": 2023
+    }
+  ]
+}

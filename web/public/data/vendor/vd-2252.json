@@ -1,0 +1,91 @@
+{
+  "id": "vd-2252",
+  "nama": "CV. MAJU BERSAMA",
+  "n_kontrak": 15,
+  "total_nilai": 8341805134,
+  "rasio_rata_rata": 0.8904,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 8,
+      "nilai": 5726849669
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 1012532285
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 897799000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 704624180
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bener - TPI Jambean Kecamatan Wonokerto KAB. PEKALONGAN",
+      "agency_id": "ag-0018",
+      "nilai": 2594014000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Berat Gedung Kantor",
+      "agency_id": "ag-0018",
+      "nilai": 1028460593,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Bergolo Kec. Ngawen (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 704624180,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Punung Kecamatan Bringin Kabupaten Semarang (No. DI 247)",
+      "agency_id": "ag-0023",
+      "nilai": 558650201,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi rowobuyut desa kalilembu kec. Karangdadap",
+      "agency_id": "ag-0018",
+      "nilai": 512286600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI SIMBANG WETAN",
+      "agency_id": "ag-0018",
+      "nilai": 397527381,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 7",
+      "agency_id": "ag-0014",
+      "nilai": 379839000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri Pajomblangan",
+      "agency_id": "ag-0018",
+      "nilai": 357039994,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan DI Rowoputih Desa Pagumenganmas Kec. Karangdadap",
+      "agency_id": "ag-0018",
+      "nilai": 295007819,
+      "tahun": 2019
+    },
+    {
+      "nama": "penyempurnaan tanggul kali meduri",
+      "agency_id": "ag-0018",
+      "nilai": 294525490,
+      "tahun": 2021
+    }
+  ]
+}

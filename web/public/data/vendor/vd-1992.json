@@ -1,0 +1,40 @@
+{
+  "id": "vd-1992",
+  "nama": "CV. KARYA SUMALI",
+  "n_kontrak": 4,
+  "total_nilai": 4567775593,
+  "rasio_rata_rata": 0.9167,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 4567775593
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cinyawang - Sidanegara (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 2169318400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Moncolimo - Dayeuhluhur (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 965014111,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sengon Kec. Cilacap Utara",
+      "agency_id": "ag-0007",
+      "nilai": 900442244,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SMP Islam Karangpucung (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 533000838,
+      "tahun": 2023
+    }
+  ]
+}

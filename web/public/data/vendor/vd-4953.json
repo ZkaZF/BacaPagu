@@ -1,0 +1,22 @@
+{
+  "id": "vd-4953",
+  "nama": "PT. JAYA KARYA KONTRUKSI",
+  "n_kontrak": 1,
+  "total_nilai": 19714666883,
+  "rasio_rata_rata": 0.9594,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 19714666883
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kretek - Kaligua (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 19714666883,
+      "tahun": 2023
+    }
+  ]
+}

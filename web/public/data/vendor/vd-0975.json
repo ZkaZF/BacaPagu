@@ -1,0 +1,46 @@
+{
+  "id": "vd-0975",
+  "nama": "CV. BROMO MASZ",
+  "n_kontrak": 5,
+  "total_nilai": 1569953754,
+  "rasio_rata_rata": 0.7962,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 5,
+      "nilai": 1569953754
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi JI. Bongali, JI. Sibancet, dan JI. Kalijata Kecamatan Reban",
+      "agency_id": "ag-0003",
+      "nilai": 452222068,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi JI. Gajahan, JI. Jamban I dan JI. Jamban II Kecamatan Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 354730621,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Sikencen Kec. Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 277000706,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi JI. Sitambi dan JI. Siglutuk Kecamatan Blado",
+      "agency_id": "ag-0003",
+      "nilai": 266000358,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi saluran irigasi perikanan - Kelompok Pembudidaya di Kec. Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 220000001,
+      "tahun": 2022
+    }
+  ]
+}

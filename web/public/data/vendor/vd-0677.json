@@ -1,0 +1,101 @@
+{
+  "id": "vd-0677",
+  "nama": "CV. AURORA",
+  "n_kontrak": 13,
+  "total_nilai": 27586597019,
+  "rasio_rata_rata": 0.8621,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 9355873821
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 8999000005
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 3546520795
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 2205280000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 2094222398
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 1385700000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jaringan Distribusi Utama (JDU) SPAM Regional Keburejo (Perbaikan dan Pembangunan Prasarana dan Sarana)",
+      "agency_id": "ag-0036",
+      "nilai": 9355873821,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung Rumah Sakit Kesesi",
+      "agency_id": "ag-0018",
+      "nilai": 8999000005,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruangan Puskesmas Kaliwiro",
+      "agency_id": "ag-0029",
+      "nilai": 3546520795,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Lingkungan Gedung DPRD",
+      "agency_id": "ag-0020",
+      "nilai": 1770000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Sarana Prasarana Air Minum Desa Kunir - Tunahan Kab. Jepara (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 876500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Ciruyung 03 Kec. Karangpucung (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 769355136,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Dorang Kec. Nalumsari Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 509200000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Dagan - Palumbungan",
+      "agency_id": "ag-0020",
+      "nilai": 435280000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Majenang - Bener (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 389653832,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Ujunggagak 01 dan Ujunggagak 03 Kec. Kampunglaut (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 352288312,
+      "tahun": 2023
+    }
+  ]
+}

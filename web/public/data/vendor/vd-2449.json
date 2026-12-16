@@ -1,0 +1,51 @@
+{
+  "id": "vd-2449",
+  "nama": "CV MONJALI ABADI UTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 14638400000,
+  "rasio_rata_rata": 0.9613,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 14037800000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 600600000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Ayam Kampung Unggul, Pakan Konsentrat, Kurungan/kandang  Ayam dan Mesin Tetas",
+      "agency_id": "ag-0036",
+      "nilai": 5734625000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Benih Kacang Tanah",
+      "agency_id": "ag-0036",
+      "nilai": 4956000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Ayam Kampung Unggul",
+      "agency_id": "ag-0036",
+      "nilai": 3022800000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Paket Pelatihan Budidaya Ayam Arab",
+      "agency_id": "ag-0035",
+      "nilai": 600600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pisang",
+      "agency_id": "ag-0036",
+      "nilai": 324375000,
+      "tahun": 2019
+    }
+  ]
+}

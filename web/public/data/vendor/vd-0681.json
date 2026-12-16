@@ -1,0 +1,40 @@
+{
+  "id": "vd-0681",
+  "nama": "CV.AYU ANDIRA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 1159743330,
+  "rasio_rata_rata": 0.8266,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 4,
+      "nilai": 1159743330
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 1 MOGA (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 515999200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN SATAP PARUNGGALIH (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 233747450,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SDN 01 Wangkelang ( DAU 2023 )",
+      "agency_id": "ag-0019",
+      "nilai": 209997480,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 4 BANTARBOLANG (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 199999200,
+      "tahun": 2023
+    }
+  ]
+}

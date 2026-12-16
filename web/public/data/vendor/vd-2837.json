@@ -1,0 +1,74 @@
+{
+  "id": "vd-2837",
+  "nama": "CV. PRATAMA JAYA MANDIRI",
+  "n_kontrak": 8,
+  "total_nilai": 5361610575,
+  "rasio_rata_rata": 0.8686,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 5,
+      "nilai": 2662615927
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 1906420902
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 792573746
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Wonoboyo",
+      "agency_id": "ag-0027",
+      "nilai": 1499046022,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Muntlan II",
+      "agency_id": "ag-0016",
+      "nilai": 1061834331,
+      "tahun": 2019
+    },
+    {
+      "nama": "42_13_01 Belanja Modal Bangunan Gedung Kantor LPHP Wilayah Kedu (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 792573746,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Dusun Ngetos Ds Sriwedari Kec. Muntilan",
+      "agency_id": "ag-0016",
+      "nilai": 648827026,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer  SMP N 2 Kedu",
+      "agency_id": "ag-0027",
+      "nilai": 407374880,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket 2 Rehabilitasi Sedang/Berat Ruang Kelas SDN Banyuwangi 1 Bandongan",
+      "agency_id": "ag-0016",
+      "nilai": 383584462,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Konstruksi Rehab Workshop Menjahit, Administrasi Perkantoran dan HP BLK Kabupaten Magelang",
+      "agency_id": "ag-0016",
+      "nilai": 355392124,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Sungai Tangsi Desa Sawangargo",
+      "agency_id": "ag-0016",
+      "nilai": 212977984,
+      "tahun": 2022
+    }
+  ]
+}

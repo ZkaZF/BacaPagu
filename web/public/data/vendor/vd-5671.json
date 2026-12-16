@@ -1,0 +1,58 @@
+{
+  "id": "vd-5671",
+  "nama": "RAY MITRA PERKASA",
+  "n_kontrak": 7,
+  "total_nilai": 3011359492,
+  "rasio_rata_rata": 0.9526,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 3011359492
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Outsourcing Keamanan Dinas Pendidikan Dan Kebudayaan Provinsi Jawa Tengah Tahun Anggaran 2020",
+      "agency_id": "ag-0036",
+      "nilai": 917901400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Keamanan (Dinas ESDM Prov. Jateng)",
+      "agency_id": "ag-0036",
+      "nilai": 486415592,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Keamanan",
+      "agency_id": "ag-0036",
+      "nilai": 485817440,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Pengamanan Dinas Kesehatan Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 455312240,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Tenaga Keamanan",
+      "agency_id": "ag-0036",
+      "nilai": 246415668,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Keamanan Dispermadesdukcapil",
+      "agency_id": "ag-0036",
+      "nilai": 233527552,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Tenaga Keamanan 11 bulan",
+      "agency_id": "ag-0036",
+      "nilai": 185969600,
+      "tahun": 2021
+    }
+  ]
+}

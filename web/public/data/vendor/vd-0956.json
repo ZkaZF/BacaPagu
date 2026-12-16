@@ -1,0 +1,57 @@
+{
+  "id": "vd-0956",
+  "nama": "CV. BOJA GIRI",
+  "n_kontrak": 6,
+  "total_nilai": 4174270774,
+  "rasio_rata_rata": 0.969,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 2955145787
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1219124987
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Halaman Tribun Utara Stadion Mochtar",
+      "agency_id": "ag-0019",
+      "nilai": 1219124987,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Parungkamal - Randegan Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 999424614,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Baseh - Sunyalangu Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 548888371,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Sirau - Nusamangir",
+      "agency_id": "ag-0002",
+      "nilai": 497987062,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bogangin - Kronjot",
+      "agency_id": "ag-0002",
+      "nilai": 460000849,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Leler - Randegan Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 448844891,
+      "tahun": 2019
+    }
+  ]
+}

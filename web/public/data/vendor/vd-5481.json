@@ -1,0 +1,22 @@
+{
+  "id": "vd-5481",
+  "nama": "PT. SURYA KARYA SETIABUDI",
+  "n_kontrak": 1,
+  "total_nilai": 12156482440,
+  "rasio_rata_rata": 0.8387,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 12156482440
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Kali Putih di Ruas Jalan Srumbung - Jurangjero",
+      "agency_id": "ag-0016",
+      "nilai": 12156482440,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1283",
+  "nama": "CV. DINAMIKA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 1306225412,
+  "rasio_rata_rata": 0.9604,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1306225412
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran dan Trotoar Jl. Merdeka Ungaran",
+      "agency_id": "ag-0023",
+      "nilai": 450840000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI Dung Babon",
+      "agency_id": "ag-0023",
+      "nilai": 384684281,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Guru SMPN 3 Pringapus (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 238771365,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Kawasan Kalibeji, Tuntang",
+      "agency_id": "ag-0023",
+      "nilai": 231929766,
+      "tahun": 2022
+    }
+  ]
+}

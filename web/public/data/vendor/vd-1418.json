@@ -1,0 +1,56 @@
+{
+  "id": "vd-1418",
+  "nama": "CV. FAJAR MULIA",
+  "n_kontrak": 5,
+  "total_nilai": 2201611570,
+  "rasio_rata_rata": 0.9451,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 969970081
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 654370000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 577271489
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Bugangin - Jetis",
+      "agency_id": "ag-0013",
+      "nilai": 969970081,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Belanja Modal Bangunan Gedung Kantor - Sarana Puskesmas Mampu PONED  Puskesmas Weru ",
+      "agency_id": "ag-0025",
+      "nilai": 365794000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Udang(572)(Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 339762607,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan (Jalan Makam Kampung Karangpung) Kelurahan Begajah, Rehabilitasi Pengaspalan Jalan kampung RW 4 Kelurahan Begajah, Rehabilitasi Jalan Kampung Sengon Kapasan Kelurahan Begajah",
+      "agency_id": "ag-0025",
+      "nilai": 288576000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bulusari - Sidaurip (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 237508882,
+      "tahun": 2020
+    }
+  ]
+}

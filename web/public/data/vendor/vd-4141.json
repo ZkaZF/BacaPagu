@@ -1,0 +1,34 @@
+{
+  "id": "vd-4141",
+  "nama": "HARUM",
+  "n_kontrak": 3,
+  "total_nilai": 5285460422,
+  "rasio_rata_rata": 0.8717,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 5285460422
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan RTH Kecamatan Pringapus",
+      "agency_id": "ag-0023",
+      "nilai": 2360540714,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan RTH/RTP Lapangan Kecamatan Ungaran Barat",
+      "agency_id": "ag-0023",
+      "nilai": 2322167233,
+      "tahun": 2022
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur DalamTerlindungi/Brocaptering Desa Kemitir Kec. Sumowono",
+      "agency_id": "ag-0023",
+      "nilai": 602752475,
+      "tahun": 2023
+    }
+  ]
+}

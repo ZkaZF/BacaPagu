@@ -1,34 +1,74 @@
 {
   "id": "vd-1088",
-  "nama": "CV. SETYA BUDI",
-  "n_kontrak": 3,
-  "total_nilai": 2373164970,
-  "rasio_rata_rata": 0.9955,
+  "nama": "CV CATUR MANUNGGAL",
+  "n_kontrak": 8,
+  "total_nilai": 10824542170,
+  "rasio_rata_rata": 0.8493,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 3,
-      "nilai": 2373164970
+      "agency_id": "ag-0011",
+      "n": 5,
+      "nilai": 9820882061
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 541999999
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 461660110
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "REVITALISASI SDN 1 NGABENREJO KEC. GROBOGAN (DAU MANDATORY TAHUN 2023)",
-      "agency_id": "ag-0009",
-      "nilai": 1036910834,
-      "tahun": 2023
+      "nama": "Belanja Modal Pembangunan Gedung Kantor KecamatanTasikmadu",
+      "agency_id": "ag-0011",
+      "nilai": 3198738405,
+      "tahun": 2019
     },
     {
-      "nama": "REVITALISASI SDN 1 SAMBIREJO KEC. WIROSARI (DAU MANDATORY TAHUN 2023)",
-      "agency_id": "ag-0009",
-      "nilai": 909366405,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Jagan - Tulakan",
+      "agency_id": "ag-0011",
+      "nilai": 1947807989,
+      "tahun": 2019
     },
     {
-      "nama": "REVITALISASI SDN 5 PURWODADI KEC. PURWODADI (DAU MANDATORY TAHUN 2023)",
-      "agency_id": "ag-0009",
-      "nilai": 426887731,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Serurejo - Bolong",
+      "agency_id": "ag-0011",
+      "nilai": 1721741498,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen-Pagar dan Trotoar Gedung Kebudayaan",
+      "agency_id": "ag-0011",
+      "nilai": 1516823646,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Sepanjang - Beruk",
+      "agency_id": "ag-0011",
+      "nilai": 1435770523,
+      "tahun": 2019
+    },
+    {
+      "nama": "PAKET 15 - Rehabilitasi Ruang Kelas SDN 2 Sambiharjo Kec. Paranggupito, SDN 3 Lebak Kec. Pracimantoro dan SDN Glonggongrejo Kec. Baturetno Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 461660110,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang besertaperabotnya SDN CELEP 1 DAK SD 2021",
+      "agency_id": "ag-0024",
+      "nilai": 349999999,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 2 SIDOHARJO DAK SMP 2021",
+      "agency_id": "ag-0024",
+      "nilai": 192000000,
+      "tahun": 2021
     }
   ]
 }

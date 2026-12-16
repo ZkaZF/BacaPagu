@@ -1,0 +1,57 @@
+{
+  "id": "vd-2299",
+  "nama": "CV. MARGA AGUNG",
+  "n_kontrak": 6,
+  "total_nilai": 5895655669,
+  "rasio_rata_rata": 0.9532,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 5248202919
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 647452750
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sarpras Penunjang Daya Tarik Wisata (Pembangunan Kawasan Tematik)",
+      "agency_id": "ag-0009",
+      "nilai": 2913432919,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Mesin dan Peralatan Revitalisasi Sentra IKM (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 1137620000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bibit Ternak Kambing Kacang",
+      "agency_id": "ag-0009",
+      "nilai": 844600000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan sarana produksi perbanyakan benih dan benih bawang merah",
+      "agency_id": "ag-0036",
+      "nilai": 408584750,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Meubelair ",
+      "agency_id": "ag-0009",
+      "nilai": 352550000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan cabai besar",
+      "agency_id": "ag-0036",
+      "nilai": 238868000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-4847",
+  "nama": "PT. GITA BUANA YASA",
+  "n_kontrak": 3,
+  "total_nilai": 8996384181,
+  "rasio_rata_rata": 0.985,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 5604270277
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 3392113904
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan jaringan perpipaan Desa Bungo Kec. Wedung Kab. Demak dengan memanfaatkan idle capacity 65 l/det di Desa Buko Kec. Wedung Kab. Demak (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 3392113904,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Luweng Songo Kapasitas 12 L/d desa Sumber Agung Kec. Pracimantoro kab. Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2868536003,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Sarana Air Bersih Sumber Waru - Banyu Towo Kecamatan Paranggupito",
+      "agency_id": "ag-0028",
+      "nilai": 2735734274,
+      "tahun": 2020
+    }
+  ]
+}

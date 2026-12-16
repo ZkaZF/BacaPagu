@@ -1,0 +1,34 @@
+{
+  "id": "vd-2491",
+  "nama": "CV.MULTI SARANA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 1480861473,
+  "rasio_rata_rata": 0.9867,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 1480861473
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Kalices - Sojomerto",
+      "agency_id": "ag-0013",
+      "nilai": 693000310,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Nolokerto - Protomulyo",
+      "agency_id": "ag-0013",
+      "nilai": 396000083,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Mebel",
+      "agency_id": "ag-0013",
+      "nilai": 391861080,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "vd-2184",
+  "nama": "CV. LISHA JAYA ABADI",
+  "n_kontrak": 7,
+  "total_nilai": 2879407461,
+  "rasio_rata_rata": 0.9108,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 6,
+      "nilai": 2579407000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 300000461
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Drainase RW 1, RW 2, RW 3 dan RW 4 Kelurahan Kutowinangun Lor",
+      "agency_id": "ag-0032",
+      "nilai": 666666000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan PSU Perumahan Prajamulya",
+      "agency_id": "ag-0032",
+      "nilai": 660000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RW 01,02,03,04,05,06 Kelurahan Kutowinangun Lor (Lanjutan) (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 409994000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan MCK Bumi Perkemahan",
+      "agency_id": "ag-0032",
+      "nilai": 333000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI Gendor",
+      "agency_id": "ag-0023",
+      "nilai": 300000461,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Sungai RT 03 RW 11 dan RT 01,02 RW 12 Ngaglik Kelurahan Ledok",
+      "agency_id": "ag-0032",
+      "nilai": 300000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase U-ditch Tipe Tertutup ukuran 40 x 60 x 120",
+      "agency_id": "ag-0032",
+      "nilai": 209747000,
+      "tahun": 2022
+    }
+  ]
+}

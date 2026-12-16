@@ -1,0 +1,52 @@
+{
+  "id": "vd-1327",
+  "nama": "cv.dutakaryagroup",
+  "n_kontrak": 6,
+  "total_nilai": 4159725552,
+  "rasio_rata_rata": 0.9851,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 6,
+      "nilai": 4159725552
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SD Negeri 1 Tempurejo Kec. Kalibawang",
+      "agency_id": "ag-0029",
+      "nilai": 1230917500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penggantian Jembatan Sirihan ruas Jalan Jogoyitnan - Karangtengah ( No. ruas 54) Kab. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 989604933,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 2 Tegeswetan",
+      "agency_id": "ag-0029",
+      "nilai": 502356000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan  Jembatan Kalimati Maduliyo Ruas Sayangan-Plobangan Kab. Wonosobo (No. Ruas 62)",
+      "agency_id": "ag-0029",
+      "nilai": 494101498,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi 4 Ruang Kelas SD Negeri 1 Deroduwur - Kecamatan Mojotengah",
+      "agency_id": "ag-0029",
+      "nilai": 480144780,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Tengah",
+      "agency_id": "ag-0029",
+      "nilai": 462600841,
+      "tahun": 2019
+    }
+  ]
+}

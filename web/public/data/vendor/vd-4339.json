@@ -1,0 +1,45 @@
+{
+  "id": "vd-4339",
+  "nama": "mega sakti perkasa",
+  "n_kontrak": 4,
+  "total_nilai": 2736171536,
+  "rasio_rata_rata": 0.8953,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 1724291536
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1011880000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor (Pembangunan Kantor Balai Pengujian dan Peralatan (BP2) Tahap2)",
+      "agency_id": "ag-0036",
+      "nilai": 1011880000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dersalam - Conge (7)",
+      "agency_id": "ag-0015",
+      "nilai": 958769128,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Wates - Larikrejo",
+      "agency_id": "ag-0015",
+      "nilai": 479370249,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Undaan Tengah - Larikrejo",
+      "agency_id": "ag-0015",
+      "nilai": 286152159,
+      "tahun": 2019
+    }
+  ]
+}

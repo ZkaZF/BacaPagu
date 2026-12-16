@@ -1,0 +1,39 @@
+{
+  "id": "vd-2073",
+  "nama": "cv.kon jaya",
+  "n_kontrak": 3,
+  "total_nilai": 1009776775,
+  "rasio_rata_rata": 0.8295,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 516985154
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 492791621
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "DAK Fisik Rehabilitasi ruang kelas SMP NEGERI 3 LOSARI",
+      "agency_id": "ag-0006",
+      "nilai": 516985154,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SDN 01 Ketanggungan, Dukuhturi; Rehabilitasi Ruang Kelas SDN Pengarasan 02 Dukuhturi,; Rehabilitasi Ruang Kelas SDN Sidakaton 02 Kecamatan Dukuhturi; Rehabilitasi Ruang Kelas SDN Sidakaton 03 Kecamatan Dukuhturi; Rehabilitasi MCK/Sanitasi SDN Sidakaton 01, Dukuhturi.",
+      "agency_id": "ag-0026",
+      "nilai": 256585600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pagar Depan TK Negeri Pembina Tarub; Pembangunan Penataan Lingkungan Pavingisasi TK Pembina Tarub",
+      "agency_id": "ag-0026",
+      "nilai": 236206021,
+      "tahun": 2023
+    }
+  ]
+}

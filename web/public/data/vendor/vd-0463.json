@@ -1,45 +1,63 @@
 {
   "id": "vd-0463",
-  "nama": "CV.FITRI",
-  "n_kontrak": 5,
-  "total_nilai": 2103158296,
-  "rasio_rata_rata": 0.7937,
+  "nama": "CV.ANGGITA TEHNIK",
+  "n_kontrak": 8,
+  "total_nilai": 6041087180,
+  "rasio_rata_rata": 0.8103,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 5,
-      "nilai": 2103158296
+      "agency_id": "ag-0007",
+      "n": 8,
+      "nilai": 6041087180
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Ruang Kelas, Ruang Kepala Sekolah dan MCK - TK Negeri Pembina Tarub - DAU Terikat",
-      "agency_id": "ag-0026",
-      "nilai": 573611200,
+      "nama": "Rehabilitasi DI. Cipicung (IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 1473073185,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi DI. Brujulan",
+      "agency_id": "ag-0007",
+      "nilai": 934650507,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi D.I. Cibeet (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 771315611,
       "tahun": 2023
     },
     {
-      "nama": "Penambahan Ruang Kelas Baru SD Negeri Kedungbanteng 01 Kec. Kedungbanteng, 2 ruang ; Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SDN 01 Kedungbanteng Kab. Tegal",
-      "agency_id": "ag-0026",
-      "nilai": 491759686,
+      "nama": "Peningkatan Saluran Pembuang Jati kemplang (839)",
+      "agency_id": "ag-0007",
+      "nilai": 770753069,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Kubangkangkung 06 Kec Kawunganten (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 694188051,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kesamiran 02",
-      "agency_id": "ag-0026",
-      "nilai": 451897500,
-      "tahun": 2023
+      "nama": "Rehabilitasi Di Ciembe 53 Ha (125) Desa Malabar Kec Wanareja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 611834455,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Pangkah 01",
-      "agency_id": "ag-0026",
-      "nilai": 364271276,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Nusawungu - Nusawangkal (drainase & talud) (57) Kec. Nusawungu",
+      "agency_id": "ag-0007",
+      "nilai": 402050591,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rebalitasi Ruang Kelas SDN Dinuk ; Rehabilitasi Sedang/Berat Sarana, Prasarana dan Utilitas Sekolah - SDN 01 Dinuk Kec. Kramat Kab. Tegal",
-      "agency_id": "ag-0026",
-      "nilai": 221618634,
+      "nama": "Peningkatan Saluran Pembuang Kali Jagang (337) Perbatasan Karangjengkol-Ciwuni",
+      "agency_id": "ag-0007",
+      "nilai": 383221711,
       "tahun": 2023
     }
   ]

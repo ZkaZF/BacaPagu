@@ -1,0 +1,64 @@
+{
+  "id": "vd-1153",
+  "nama": "CV.CITRA KARYA AMANAH",
+  "n_kontrak": 8,
+  "total_nilai": 16743726063,
+  "rasio_rata_rata": 0.9539,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 8,
+      "nilai": 16743726063
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Brebes - Jatibarang (No. Ruas 067)",
+      "agency_id": "ag-0006",
+      "nilai": 5779167477,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab/Renovasi Puskesmas Sitanggal",
+      "agency_id": "ag-0006",
+      "nilai": 3710497318,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Bangunan Modal Terminal Tipe C Banjarharjo Kabupaten Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 2929491075,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Randusanga Wetan - Perbatasan Tegal",
+      "agency_id": "ag-0006",
+      "nilai": 1707534463,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan jaringan perpipaan SPAM di Desa Mendala Kec. Sirampog Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 817785198,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik di Desa Karangjongkeng Kec. Tonjong Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 693016708,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik di Desa Kutamendala Kec. Tonjong Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 644887739,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Tonjong Kec. Tonjong Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 461346085,
+      "tahun": 2021
+    }
+  ]
+}

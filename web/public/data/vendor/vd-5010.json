@@ -1,0 +1,46 @@
+{
+  "id": "vd-5010",
+  "nama": "PT. KARYA KENCANA MUKTI",
+  "n_kontrak": 5,
+  "total_nilai": 4541786547,
+  "rasio_rata_rata": 0.9399,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 4541786547
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "KONSTRUKSI REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG PAKET 2 (SD N SEMANGGI LOR, SD N SEMANGGI KIDUL DAN SD N TEGALREJO) - DAK",
+      "agency_id": "ag-0034",
+      "nilai": 1520000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan Kerusakan Saluran Sekunder",
+      "agency_id": "ag-0034",
+      "nilai": 971550713,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang kelas Tingkat Kerusakan Minimal Sedang Paket 2 (SMP Negeri 11,SMP Negeri 19 dan SMP Negeri 26 Surakarta)- DAK",
+      "agency_id": "ag-0034",
+      "nilai": 934338117,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN SDN BAYAN TAHAP II (DAU PENDIDIKAN)",
+      "agency_id": "ag-0034",
+      "nilai": 577546717,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi SMPN 10 Surakarta (Rehab R.Kelas dan Rehab R.Lab) (APBD)",
+      "agency_id": "ag-0034",
+      "nilai": 538351000,
+      "tahun": 2023
+    }
+  ]
+}

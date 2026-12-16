@@ -1,0 +1,85 @@
+{
+  "id": "vd-0181",
+  "nama": "Cahaya Tiga Dara",
+  "n_kontrak": 9,
+  "total_nilai": 12414729161,
+  "rasio_rata_rata": 0.968,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 4700893530
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 4,
+      "nilai": 4615245877
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1626673032
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 1471916722
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Alun - Alun Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 4700893530,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Sigedong - Sawangan",
+      "agency_id": "ag-0026",
+      "nilai": 2854793514,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan Jembatan Cidadali Ruas Banjarsari - Cibentang",
+      "agency_id": "ag-0006",
+      "nilai": 1471916722,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dukuh Bujil - Dukuh Benda",
+      "agency_id": "ag-0026",
+      "nilai": 1213036023,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Campuran Aspal Panas (Hotmix) Jalan di Balai Pengelolaan Jalan Wilayah Tegal 1",
+      "agency_id": "ag-0036",
+      "nilai": 725968173,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Campuran Aspal Panas (Hotmix) Jalan di Balai Pengelolaan Jalan Wilayah Tegal 2",
+      "agency_id": "ag-0036",
+      "nilai": 599213033,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Latasir Klas A (SS-A) Jalan di Balai Pengelolaan Jalan Wilayah Tegal 2",
+      "agency_id": "ag-0036",
+      "nilai": 301491826,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Lingkungan Kelurahan Slawi Wetan;Penataan Lingkungan Kelurahan Procot Kec.Slawi;Peningkatan Jalan Kelurahan Kagok Kecamatan Slawi",
+      "agency_id": "ag-0026",
+      "nilai": 277313577,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan  Prasarana,sarana dan Utilitas Umum Perumahan;Penataan Lingkungan Perumahan",
+      "agency_id": "ag-0026",
+      "nilai": 270102763,
+      "tahun": 2022
+    }
+  ]
+}

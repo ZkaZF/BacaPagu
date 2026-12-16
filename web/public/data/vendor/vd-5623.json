@@ -1,0 +1,46 @@
+{
+  "id": "vd-5623",
+  "nama": "ZEIN GLOBAL KONTRAKTOR, PT",
+  "n_kontrak": 5,
+  "total_nilai": 28083502510,
+  "rasio_rata_rata": 0.9863,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 5,
+      "nilai": 28083502510
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan se Kecamatan Karangkobar",
+      "agency_id": "ag-0001",
+      "nilai": 10250055100,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan se Kecamatan  Wanadadi",
+      "agency_id": "ag-0001",
+      "nilai": 7312338608,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan dan pelebaran jalan se Kecamatan Purwareja Klampok",
+      "agency_id": "ag-0001",
+      "nilai": 3685065470,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Wanadadi",
+      "agency_id": "ag-0001",
+      "nilai": 3495043134,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Susukan",
+      "agency_id": "ag-0001",
+      "nilai": 3341000198,
+      "tahun": 2021
+    }
+  ]
+}

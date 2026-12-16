@@ -1,0 +1,46 @@
+{
+  "id": "vd-4044",
+  "nama": "Deva Putra Perkasa",
+  "n_kontrak": 5,
+  "total_nilai": 6159514660,
+  "rasio_rata_rata": 0.9234,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 6159514660
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Rutin Jalan Kota",
+      "agency_id": "ag-0034",
+      "nilai": 1824518100,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Talud Kali Anyar Dan Sungai Primer",
+      "agency_id": "ag-0034",
+      "nilai": 1410632928,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Konstruksi Pembangunan Frontage dan Intersection Overpass Manahan",
+      "agency_id": "ag-0034",
+      "nilai": 1365999861,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor (Pembangunan/Rehabilitasi Balai Penyuluh Jebres)",
+      "agency_id": "ag-0034",
+      "nilai": 911731019,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket I",
+      "agency_id": "ag-0034",
+      "nilai": 646632752,
+      "tahun": 2019
+    }
+  ]
+}

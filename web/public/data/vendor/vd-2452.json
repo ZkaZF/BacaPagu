@@ -1,0 +1,45 @@
+{
+  "id": "vd-2452",
+  "nama": "CV. More Media Kreasi",
+  "n_kontrak": 4,
+  "total_nilai": 2367856000,
+  "rasio_rata_rata": 0.8412,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1684880000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 682976000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Penyelenggaraan Borobudur International Arts and Performance Festival (BIAPF)",
+      "agency_id": "ag-0036",
+      "nilai": 1045440000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Purbalingga Fair 2019",
+      "agency_id": "ag-0020",
+      "nilai": 682976000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Promosi pariwisata mancanegara  Penyelenggaraan Event Borobudur Art Festival A.",
+      "agency_id": "ag-0036",
+      "nilai": 389700000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Penyelenggaraan Festival Karimunjawa",
+      "agency_id": "ag-0036",
+      "nilai": 249740000,
+      "tahun": 2019
+    }
+  ]
+}

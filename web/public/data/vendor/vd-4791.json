@@ -1,0 +1,57 @@
+{
+  "id": "vd-4791",
+  "nama": "PT. ENTA",
+  "n_kontrak": 6,
+  "total_nilai": 33977908825,
+  "rasio_rata_rata": 0.9255,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 31690909648
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 2286999177
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Rumah Sakit Kecamatan Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 13759999588,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lanjutan Rumah Sakit Ki Ageng Getas Pendowo Kecamatan Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 6555555599,
+      "tahun": 2021
+    },
+    {
+      "nama": "Paket Pekerjaan : Pembangunan Gedung Neoristi / NICU",
+      "agency_id": "ag-0009",
+      "nilai": 5013369167,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Puskesmas Gubug 1",
+      "agency_id": "ag-0009",
+      "nilai": 3642903535,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi toilet (jamban) dengan tingkat kerusakan minimal sedang beserta sanitasinya (DAK FISIK) SMPN 1 Gabus,Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkatkerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Gabus,Rehabilitasi ruang Kepala Sekolah/Pimpinan dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Gabus,Rehabilitasi ruang guru dengan tingkat kerusakan minimal sedang besertaperabotnya (DAK FISIK) SMPN 1 Gabus,Rehabilitasi ruang tata usaha dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Gabus,Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Gabus",
+      "agency_id": "ag-0009",
+      "nilai": 2719081759,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Puskesmas Boja I",
+      "agency_id": "ag-0013",
+      "nilai": 2286999177,
+      "tahun": 2019
+    }
+  ]
+}

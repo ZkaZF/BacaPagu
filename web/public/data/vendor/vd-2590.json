@@ -1,0 +1,46 @@
+{
+  "id": "vd-2590",
+  "nama": "CV. NATURAL",
+  "n_kontrak": 5,
+  "total_nilai": 6524763996,
+  "rasio_rata_rata": 0.918,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 6524763996
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0012",
+      "nilai": 1934067065,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Arsip Dinas Kearsipan dan Perpustakaan",
+      "agency_id": "ag-0012",
+      "nilai": 1639937274,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkerasan Jalan Masuk dan Pembuatan Fasilitas Sarpras Obwis Goa Jatijajar",
+      "agency_id": "ag-0012",
+      "nilai": 1213788290,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pasar  Hewan Argopeni",
+      "agency_id": "ag-0012",
+      "nilai": 943760367,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja konstruksi Hibah Prasarana Usaha Garam bagi Kugar Laut Jaya Desa Karangrejo Kecamatan Petanahan dan Kugar Guyub Rukun Sejahtera Desa Sidoharjo Kecamatan Puring(DID)",
+      "agency_id": "ag-0012",
+      "nilai": 793211000,
+      "tahun": 2021
+    }
+  ]
+}

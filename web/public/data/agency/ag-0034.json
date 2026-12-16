@@ -3,21 +3,21 @@
   "nama": "Pemda Kota Surakarta",
   "tipe": "kota",
   "wilayah": "Jawa Tengah",
-  "n_paket": 128,
-  "total_nilai": 380923206797,
-  "skor": 19,
+  "n_paket": 851,
+  "total_nilai": 1544324823708,
+  "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.3634,
-      "skor": 0.3241,
-      "n": 128,
+      "nilai": 0.0896,
+      "skor": 0.0,
+      "n": 851,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.1719,
+      "nilai": 0.1962,
       "skor": 0.0,
-      "n": 128,
+      "n": 851,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1518",
+      "vendor_id": "vd-4985",
       "nilai": 138444391000,
-      "porsi": 0.3634,
+      "porsi": 0.0896,
       "n": 1
     },
     {
-      "vendor_id": "vd-1564",
-      "nilai": 27486851023,
-      "porsi": 0.0722,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1513",
-      "nilai": 17596941156,
-      "porsi": 0.0462,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1565",
-      "nilai": 17222480000,
-      "porsi": 0.0452,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1530",
-      "nilai": 16871959631,
-      "porsi": 0.0443,
+      "vendor_id": "vd-5326",
+      "nilai": 71219844687,
+      "porsi": 0.0461,
       "n": 2
+    },
+    {
+      "vendor_id": "vd-4757",
+      "nilai": 62078430802,
+      "porsi": 0.0402,
+      "n": 8
+    },
+    {
+      "vendor_id": "vd-5474",
+      "nilai": 55178030751,
+      "porsi": 0.0357,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-5342",
+      "nilai": 48910116710,
+      "porsi": 0.0317,
+      "n": 4
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 245,
+      "nilai": 386676153998
+    },
+    {
+      "tahun": 2020,
+      "n": 121,
+      "nilai": 226143648414
+    },
+    {
+      "tahun": 2021,
+      "n": 181,
+      "nilai": 255819795444
+    },
+    {
+      "tahun": 2022,
+      "n": 176,
+      "nilai": 294762019055
+    },
     {
       "tahun": 2023,
       "n": 128,
@@ -75,63 +95,63 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Gedung Baru RSUD Ibu Fatmawati Soekarno Kota Surakarta",
-      "vendor_id": "vd-1518",
+      "vendor_id": "vd-4985",
       "nilai": 138444391000,
       "tahun": 2023
     },
     {
+      "nama": "Pembangunan Gedung Sentra IKM Mebel Gilingan",
+      "vendor_id": "vd-5326",
+      "nilai": 43732993664,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG INDOOR LANJUTAN",
+      "vendor_id": "vd-5472",
+      "nilai": 29567973838,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Mojo Ruas Jalan Kyai Mojo (No. Ruas 50) Kota Surakarta",
+      "vendor_id": "vd-5355",
+      "nilai": 28103460099,
+      "tahun": 2022
+    },
+    {
       "nama": "Pembangunan Gedung Sentra IKM Mebel Gilingan Lanjutan",
-      "vendor_id": "vd-1564",
+      "vendor_id": "vd-5326",
       "nilai": 27486851023,
       "tahun": 2023
     },
     {
+      "nama": "LANJUTAN PEMBANGUNAN GOR INDOOR MANAHAN  (Saldo Bankeu TA 2020) dan LANJUTAN PEMBANGUNAN GOR INDOOR MANAHAN (Pendamping Saldo Bankeu TA 2020)",
+      "vendor_id": "vd-5550",
+      "nilai": 18010000000,
+      "tahun": 2020
+    },
+    {
       "nama": "Revitalisasi Pasar Pasar Mebel di Kelurahan Jebres Kecamatan Jebres Kota Surakarta (Bankeu Prov)",
-      "vendor_id": "vd-1513",
+      "vendor_id": "vd-4961",
       "nilai": 17596941156,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Kantor : Pembangunan Gedung SMPN 16 (DAU)",
-      "vendor_id": "vd-1565",
+      "vendor_id": "vd-5342",
       "nilai": 17222480000,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Gedung Kantor : Pembangunan Gedung SMPN 26 (DAU)",
-      "vendor_id": "vd-1579",
-      "nilai": 13993840000,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung SMP N 13",
+      "vendor_id": "vd-5474",
+      "nilai": 16888020003,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan Puskesmas Banyuanyar Kelurahan Sumber, Kecamatan Banjarsari Kota Surakarta - Pembangunan Puskesmas Banyuanyar (Bankeu)",
-      "vendor_id": "vd-1536",
-      "nilai": 9692595255,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Garasi dan Kantor",
-      "vendor_id": "vd-1530",
-      "nilai": 8502064334,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Lanjutan Pembangunan Gedung Kantor Satpol PP",
-      "vendor_id": "vd-1530",
-      "nilai": 8369895297,
-      "tahun": 2023
-    },
-    {
-      "nama": "PEMBANGUNAN SDN  MOJO  (DAU PENDIDIKAN)",
-      "vendor_id": "vd-1479",
-      "nilai": 6470000000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Puskesmas Sangkrah",
-      "vendor_id": "vd-0378",
-      "nilai": 6412299781,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung SMPN 20 (DID)",
+      "vendor_id": "vd-4757",
+      "nilai": 15493584433,
+      "tahun": 2021
     }
   ]
 }

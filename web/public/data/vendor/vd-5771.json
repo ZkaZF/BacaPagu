@@ -1,0 +1,34 @@
+{
+  "id": "vd-5771",
+  "nama": "SUKSES GEMILANG",
+  "n_kontrak": 3,
+  "total_nilai": 1665457809,
+  "rasio_rata_rata": 0.9987,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1665457809
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyapuan dan Pengangkutan Sampah Jalan Protokol Paket 20",
+      "agency_id": "ag-0033",
+      "nilai": 654800649,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyapuan dan Pengangkutan Sampah Jalan Protokol Paket 12",
+      "agency_id": "ag-0033",
+      "nilai": 600874081,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengangkutan Sampah Pasar Paket 7",
+      "agency_id": "ag-0033",
+      "nilai": 409783079,
+      "tahun": 2019
+    }
+  ]
+}

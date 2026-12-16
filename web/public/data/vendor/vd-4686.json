@@ -1,0 +1,39 @@
+{
+  "id": "vd-4686",
+  "nama": "PT. CAKRA WIGUNA BUANA",
+  "n_kontrak": 3,
+  "total_nilai": 24809411545,
+  "rasio_rata_rata": 0.9132,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 14671990000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 10137421545
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Basin - Mipitan",
+      "agency_id": "ag-0014",
+      "nilai": 14671990000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pelem  - Nglancing - Gambirmanis Kecamatan Pracimantoro",
+      "agency_id": "ag-0028",
+      "nilai": 6358228790,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gedong - Karangwuni Kecamatan Pracimantoro/Batas DIY",
+      "agency_id": "ag-0028",
+      "nilai": 3779192755,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,34 +1,64 @@
 {
   "id": "vd-1416",
-  "nama": "PERLAMBANG RIKHAT",
-  "n_kontrak": 3,
-  "total_nilai": 1414336521,
-  "rasio_rata_rata": 0.802,
+  "nama": "CV.FAJAR GHAISAN",
+  "n_kontrak": 8,
+  "total_nilai": 8389140905,
+  "rasio_rata_rata": 0.827,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 3,
-      "nilai": 1414336521
+      "agency_id": "ag-0012",
+      "n": 8,
+      "nilai": 8389140905
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 1 Bumijawa (DAU terikat)",
-      "agency_id": "ag-0026",
-      "nilai": 520180000,
-      "tahun": 2023
+      "nama": "Pembangunan gedung pertemuan dan ruang arsip BPKAD Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 3963328660,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kedungbungkus 02",
-      "agency_id": "ag-0026",
-      "nilai": 459498883,
-      "tahun": 2023
+      "nama": "Revitalisasi Pasar Rakyat Karangsasri (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 1233825791,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Lebaksiu (DAU Terikat)",
-      "agency_id": "ag-0026",
-      "nilai": 434657638,
-      "tahun": 2023
+      "nama": "Pembangunan workshop DPUPR",
+      "agency_id": "ag-0012",
+      "nilai": 1039206993,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jembatan pada Ruas Jalan Pandansari - Watulawang",
+      "agency_id": "ag-0012",
+      "nilai": 816252533,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kabuaran Kecamatan Prembun (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 347682429,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Terminal Karanggayam",
+      "agency_id": "ag-0012",
+      "nilai": 339264435,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Purwosari Ds. Purwosari Kec. Puring (150 Ha)",
+      "agency_id": "ag-0012",
+      "nilai": 335434585,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Pagebangan Kecamatan Karanggayam (DAK Reguler)",
+      "agency_id": "ag-0012",
+      "nilai": 314145479,
+      "tahun": 2019
     }
   ]
 }

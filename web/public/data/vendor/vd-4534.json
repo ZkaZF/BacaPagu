@@ -1,0 +1,46 @@
+{
+  "id": "vd-4534",
+  "nama": "PT. ARDI UTAMA MULYA JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 2201647800,
+  "rasio_rata_rata": 0.9649,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 2201647800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perencanaan Emb. Mimba, Emb. Tapen, Emb. Gembor dan Emb. Sendang (Kab. Wonogiri)",
+      "agency_id": "ag-0036",
+      "nilai": 561000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "DD DI Bakalan (Kab. Jepara)",
+      "agency_id": "ag-0036",
+      "nilai": 497200000,
+      "tahun": 2020
+    },
+    {
+      "nama": "DD DI Sumber Tlatar (Kab. Boyolali & Semarang), DD DI Lantung (Kab. Karanganyar & Wonogiri), DD DI Brajan (Kab. Boyolali & Karanganyar), DD DI Munggur (Kab. Karanganyar & Sragen), DD DI Ngasem, DD DI Mindi (Kab. Karanganyar & Sukoharjo)",
+      "agency_id": "ag-0036",
+      "nilai": 447447000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perencanaan Konservasi DAS Kali Waridin (Kab. Kendal), Kali Welo (Kab. Pekalongan) dan Groundsill Jembatan Kesesi Kali Layangan (Kab. Pemalang dan Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 445500000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perencanaan Embung Kemurang Wetan (Kab. Brebes)",
+      "agency_id": "ag-0036",
+      "nilai": 250500800,
+      "tahun": 2022
+    }
+  ]
+}

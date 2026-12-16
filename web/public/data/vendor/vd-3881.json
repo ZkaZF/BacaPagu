@@ -1,0 +1,56 @@
+{
+  "id": "vd-3881",
+  "nama": "cv.wahidjayaabadi",
+  "n_kontrak": 5,
+  "total_nilai": 1577780746,
+  "rasio_rata_rata": 0.8703,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 684481315
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 497000000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 396299431
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Guru - Rehabilitasi Sedang/Berat Ruang Guru SD Negeri Kedungjati 02 Kec. Warureja, (DAK) ; Pembangunan Perpustakaan Sekolah - Pembangunan Perpustakaan Sekolah SDN Kedungjati 02 (DAK) ; Pembangunan Laboratorium Sekolah Dasar - Pembangunan ruang laboratorium komputer beserta perabotnya (DAK) SDN Kedungjati 02 ; Rehabilitasi Ruang UKS ; Rehabilitasi Sedang/Berat Ruang UKS SD Negeri Kedungjati 02 (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 462501897,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium komputer SMP Al Khairiyyah (DAK Fisik Reguler 2023)",
+      "agency_id": "ag-0035",
+      "nilai": 396299431,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling dan rehabilitasi Sarana Prasarana SKB Ajibarang",
+      "agency_id": "ag-0002",
+      "nilai": 250000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling dan Rehabilitasi Sarana Prasarana SKB Purwokerto",
+      "agency_id": "ag-0002",
+      "nilai": 247000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Pembangunan MCK/Sanitasi SDN Purbasana; Rehabilitasi Ruang Kelas SDN 02 Kabukan Tarub; Rehabilitasi Ruang Kelas SD N 02 Tarub, Tarub.",
+      "agency_id": "ag-0026",
+      "nilai": 221979418,
+      "tahun": 2022
+    }
+  ]
+}

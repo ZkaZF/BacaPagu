@@ -1,0 +1,73 @@
+{
+  "id": "vd-1612",
+  "nama": "CV. HANDAYANI",
+  "n_kontrak": 7,
+  "total_nilai": 5345774186,
+  "rasio_rata_rata": 0.931,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 2373900718
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 1747071000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1011431997
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 213370471
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "IPAL Komunal Kel. Sidorejo Kidul",
+      "agency_id": "ag-0032",
+      "nilai": 1747071000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan Obyek Wisata Pantai Kartini (DAK Penugasan)",
+      "agency_id": "ag-0010",
+      "nilai": 1433253342,
+      "tahun": 2021
+    },
+    {
+      "nama": "penataan interior kura kura ocean park",
+      "agency_id": "ag-0010",
+      "nilai": 940647376,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Cipesing - Garawangi (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 477781915,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan DI. Cilubang Tonjong",
+      "agency_id": "ag-0007",
+      "nilai": 325669033,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jalan Usaha Tani Gapoktan Ngudi Makmur Desa Sobo Kecamatan Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 213370471,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Matenggeng - Panulisan (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 207981049,
+      "tahun": 2020
+    }
+  ]
+}

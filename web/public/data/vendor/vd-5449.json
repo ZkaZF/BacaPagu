@@ -1,0 +1,86 @@
+{
+  "id": "vd-5449",
+  "nama": "PT. SUHARDA TIGA PUTRA",
+  "n_kontrak": 14,
+  "total_nilai": 9800895375,
+  "rasio_rata_rata": 0.92,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 11,
+      "nilai": 8013302505
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 1584072870
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 203520000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Kebersihan / Cleaning Service Bapenda Provinsi Jawa Tengah Paket 2 (Koordinator Wilayah Surakarta)",
+      "agency_id": "ag-0036",
+      "nilai": 1851796422,
+      "tahun": 2020
+    },
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Kebersihan / Cleaning Service Bapenda Provinsi Jawa Tengah Paket 5 (Koordinator Wilayah Kedu)",
+      "agency_id": "ag-0036",
+      "nilai": 1412021462,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Kebersihan (Belanja Jasa Outsourcing Cleaning Service)",
+      "agency_id": "ag-0034",
+      "nilai": 908524897,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa kebersihan gedung kantor,Jasa kebersihan outdoor kantor",
+      "agency_id": "ag-0036",
+      "nilai": 841433000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan jasa kebersihan kantor",
+      "agency_id": "ag-0036",
+      "nilai": 814983474,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Outsourcing Tenaga Kebersihan Komplek Gedung Sumbing Dan Gedung Muria Badan Pengembangan Sumber Daya Manusia Daerah Provinsi Jawa Tengah Periode Maret - Desember Tahun 2020",
+      "agency_id": "ag-0036",
+      "nilai": 703325893,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Biaya Cleaning Service RSJD Dr. RM. Soedjarwadi Provinsi Jawa Tengah Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 700085223,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Tenaga Kebersihan",
+      "agency_id": "ag-0034",
+      "nilai": 675547973,
+      "tahun": 2020
+    },
+    {
+      "nama": "Biaya Jasa Kebersihan / Cleaning Service (Dinas ESDM Prov. Jateng)",
+      "agency_id": "ag-0036",
+      "nilai": 605955158,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan (Cleaning Service)",
+      "agency_id": "ag-0036",
+      "nilai": 278831531,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vd-5040",
+  "nama": "PT. KUALA BATEE INDONESIA",
+  "n_kontrak": 2,
+  "total_nilai": 31703546715,
+  "rasio_rata_rata": 0.9005,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 31703546715
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bangunan Gedung Kantor Permanen-Pembangunan Gedung Kebudayaan",
+      "agency_id": "ag-0011",
+      "nilai": 17072385710,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Bupati Tahap 2",
+      "agency_id": "ag-0011",
+      "nilai": 14631161005,
+      "tahun": 2022
+    }
+  ]
+}

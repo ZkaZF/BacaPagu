@@ -1,0 +1,63 @@
+{
+  "id": "vd-2625",
+  "nama": "CV NUGRAHA ADI PERSADA",
+  "n_kontrak": 7,
+  "total_nilai": 5826623543,
+  "rasio_rata_rata": 0.8332,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 5468752042
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 357871501
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemb. Lap. Olahraga Kelurahan Paket 1",
+      "agency_id": "ag-0033",
+      "nilai": 2320568961,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Konstruksi Pemb. Lap. Olahraga Kecamatan Paket 3",
+      "agency_id": "ag-0033",
+      "nilai": 1479145032,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Perekaman Data Kependudukan Lokasi 2 (Kec. Tugu)",
+      "agency_id": "ag-0033",
+      "nilai": 581875001,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lap Basket 3x3 Pekunden",
+      "agency_id": "ag-0033",
+      "nilai": 424434299,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sport Center Kecamatan 1 (Lapangan Volly Mangkang)",
+      "agency_id": "ag-0033",
+      "nilai": 392804114,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Gedung Kantor, Peninggian paving halaman",
+      "agency_id": "ag-0036",
+      "nilai": 357871501,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemel. kebersihan rumah dinas Walikota",
+      "agency_id": "ag-0033",
+      "nilai": 269924635,
+      "tahun": 2019
+    }
+  ]
+}

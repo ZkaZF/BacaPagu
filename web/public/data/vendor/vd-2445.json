@@ -1,0 +1,76 @@
+{
+  "id": "vd-2445",
+  "nama": "CVMITR@sejahtera",
+  "n_kontrak": 12,
+  "total_nilai": 5314090816,
+  "rasio_rata_rata": 0.9177,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 12,
+      "nilai": 5314090816
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMPN 1 Kandangan",
+      "agency_id": "ag-0027",
+      "nilai": 865311130,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Aji Bulu",
+      "agency_id": "ag-0027",
+      "nilai": 739163602,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Margoyoso - Krawitan",
+      "agency_id": "ag-0027",
+      "nilai": 710433841,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI TEMPURAN",
+      "agency_id": "ag-0027",
+      "nilai": 528160303,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan dan Konstruksi",
+      "agency_id": "ag-0027",
+      "nilai": 478384248,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud/Senderan Desa Giripurno Kecamatan Ngadirejo",
+      "agency_id": "ag-0027",
+      "nilai": 394229265,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi Paket 2 Regional II dan Regional III",
+      "agency_id": "ag-0027",
+      "nilai": 312088700,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan/material",
+      "agency_id": "ag-0027",
+      "nilai": 308472340,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi Paket 3 Regional IV dan Regional V",
+      "agency_id": "ag-0027",
+      "nilai": 280476900,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi Paket 1 Regional I dan Regional VI",
+      "agency_id": "ag-0027",
+      "nilai": 276423400,
+      "tahun": 2021
+    }
+  ]
+}

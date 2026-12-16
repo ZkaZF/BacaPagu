@@ -1,0 +1,55 @@
+{
+  "id": "vd-4377",
+  "nama": "Mustika Nusantara",
+  "n_kontrak": 4,
+  "total_nilai": 1821921562,
+  "rasio_rata_rata": 0.8301,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 829467701
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 400059763
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 397589431
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 194804667
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa Sambiduwur Kecamatan Tanon, Desa Bukuran Kecamatan Kalijambe Kabupaten Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 829467701,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Tayu Kulon Kec. Tayu (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 400059763,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa KUWU Kecamatan Dempet (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 397589431,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Irigasi Air tanah Dalam Dorang",
+      "agency_id": "ag-0010",
+      "nilai": 194804667,
+      "tahun": 2022
+    }
+  ]
+}

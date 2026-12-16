@@ -1,0 +1,55 @@
+{
+  "id": "vd-5547",
+  "nama": "PT. TRI MEGA INDAH",
+  "n_kontrak": 4,
+  "total_nilai": 23813743584,
+  "rasio_rata_rata": 0.9449,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 9494006406
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 8887717178
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 2823570000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 2608450000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Alun-alun Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 9494006406,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi Alun-alun Pati",
+      "agency_id": "ag-0017",
+      "nilai": 8887717178,
+      "tahun": 2019
+    },
+    {
+      "nama": "belanja modal gedung dan bangunan-pengadaan bangunan gedung tempat olahraga",
+      "agency_id": "ag-0014",
+      "nilai": 2823570000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Area Terbuka Pariwisata di Kawasan Wisata Museum Karst Pracimantoro Sub Kegiatan Pengadaan/Pemeliharaan/Rehabilitasi Sarana dan Prasarana dalam Pengelolaan Destinasi Pariwisata Kabupaten/Kota DISPORA Kab. Wonogiri (DAK Fisik Penugasan)",
+      "agency_id": "ag-0028",
+      "nilai": 2608450000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-2289",
+  "nama": "CV. MANUNGGALING QOLBU",
+  "n_kontrak": 4,
+  "total_nilai": 5221972161,
+  "rasio_rata_rata": 0.8233,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 4,
+      "nilai": 5221972161
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Jatiyoso",
+      "agency_id": "ag-0011",
+      "nilai": 3428705021,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Kantor Kelurahan Lalung",
+      "agency_id": "ag-0011",
+      "nilai": 815822231,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Talud Kawasan Wisata Terminal Mbangun Makuthoromo Kabupaten Karanganyar",
+      "agency_id": "ag-0011",
+      "nilai": 721187688,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I SEMBUH",
+      "agency_id": "ag-0011",
+      "nilai": 256257221,
+      "tahun": 2020
+    }
+  ]
+}

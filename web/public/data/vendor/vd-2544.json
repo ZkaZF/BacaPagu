@@ -1,0 +1,34 @@
+{
+  "id": "vd-2544",
+  "nama": "CV. NABRISHA MULTITAMA",
+  "n_kontrak": 3,
+  "total_nilai": 3620712569,
+  "rasio_rata_rata": 0.8684,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 3620712569
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Dawe - Soco",
+      "agency_id": "ag-0015",
+      "nilai": 1747319666,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Purworejo - UMK",
+      "agency_id": "ag-0015",
+      "nilai": 1001930120,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Embung Desa Getassrabi",
+      "agency_id": "ag-0015",
+      "nilai": 871462783,
+      "tahun": 2019
+    }
+  ]
+}

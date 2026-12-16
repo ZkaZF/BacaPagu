@@ -1,0 +1,40 @@
+{
+  "id": "vd-2945",
+  "nama": "CV. PUTRA JAYA KOLOPAKING",
+  "n_kontrak": 4,
+  "total_nilai": 1795881240,
+  "rasio_rata_rata": 0.9249,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 1795881240
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bantuan Sosial Barang yang Direncanakan kepada Individu dan keluarga",
+      "agency_id": "ag-0012",
+      "nilai": 631314000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sarana Dan Prasarana Budidaya Perikanan Bagi Pokdakan Kec. Bonorowo (PUK)",
+      "agency_id": "ag-0012",
+      "nilai": 509611000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Benih Dan Pakan Ikan Bagi Pokdakan Desa Demangsari Kec. Ayah",
+      "agency_id": "ag-0012",
+      "nilai": 448050000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Guru SMPN 2 Karangsambung (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 206906240,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "vd-3379",
+  "nama": "CV.SENDANG JAYA",
+  "n_kontrak": 10,
+  "total_nilai": 5025541484,
+  "rasio_rata_rata": 0.9114,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 10,
+      "nilai": 5025541484
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Pembangunan Sarana Prasarana dan Utilitas Sekolah (DAK Paket 1)",
+      "agency_id": "ag-0014",
+      "nilai": 1747441000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Rowo Jombor",
+      "agency_id": "ag-0014",
+      "nilai": 792280000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah SPAM di Desa Ngerangan, Kec. Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 441331000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) di Desa Bogem Kec Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 362231000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) di Desa Kerten Kec. Gantiwarno",
+      "agency_id": "ag-0014",
+      "nilai": 344259000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan",
+      "agency_id": "ag-0014",
+      "nilai": 318243000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Dumuk Lor",
+      "agency_id": "ag-0014",
+      "nilai": 290458000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Borongan",
+      "agency_id": "ag-0014",
+      "nilai": 287594000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Untuk Desa Tawangrejo Kec. Bayat Kabupaten Klaten",
+      "agency_id": "ag-0014",
+      "nilai": 268646000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kembangsore, Kec. Wedi",
+      "agency_id": "ag-0014",
+      "nilai": 173058484,
+      "tahun": 2020
+    }
+  ]
+}

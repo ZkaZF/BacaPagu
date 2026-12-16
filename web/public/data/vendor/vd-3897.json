@@ -1,0 +1,52 @@
+{
+  "id": "vd-3897",
+  "nama": "CV.WAHYU KEMBAR ABADI",
+  "n_kontrak": 6,
+  "total_nilai": 7001501582,
+  "rasio_rata_rata": 0.9405,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 6,
+      "nilai": 7001501582
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Kantor",
+      "agency_id": "ag-0014",
+      "nilai": 2376703000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Masjid Al Aqsha",
+      "agency_id": "ag-0014",
+      "nilai": 1663830000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Interior Gedung Sekretariat DPRD",
+      "agency_id": "ag-0014",
+      "nilai": 1452189000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Kantor Kejaksaan Negeri Klaten (Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 656733000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pusat Lurik (Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 519136582,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung- Bangunan Gedung Tempat Kerja- Bangunan Gedung Kantor",
+      "agency_id": "ag-0014",
+      "nilai": 332910000,
+      "tahun": 2022
+    }
+  ]
+}

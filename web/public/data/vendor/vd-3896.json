@@ -1,0 +1,34 @@
+{
+  "id": "vd-3896",
+  "nama": "CV.WAHYU KARYA PRATAMA",
+  "n_kontrak": 3,
+  "total_nilai": 2720972514,
+  "rasio_rata_rata": 0.9368,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 2720972514
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN KALIPUCANG - TIGOJURU (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1870646000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Pakis / Persil ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 595118447,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi  sedang/berat ruang kelas SMPN 5 Jepara (APBD)",
+      "agency_id": "ag-0010",
+      "nilai": 255208067,
+      "tahun": 2022
+    }
+  ]
+}

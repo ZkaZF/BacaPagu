@@ -1,0 +1,34 @@
+{
+  "id": "vd-2014",
+  "nama": "CV.KEBONADEM ASRI",
+  "n_kontrak": 3,
+  "total_nilai": 2054299751,
+  "rasio_rata_rata": 0.974,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 2054299751
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "-     Revitalisasi Pasar Rakyat yang dikelola oleh Koperasi  [1 UNIT x 1 KL]",
+      "agency_id": "ag-0013",
+      "nilai": 832322406,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Pucakwangi - Gondoarum",
+      "agency_id": "ag-0013",
+      "nilai": 726977345,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Sumur - Penjalin",
+      "agency_id": "ag-0013",
+      "nilai": 495000000,
+      "tahun": 2022
+    }
+  ]
+}

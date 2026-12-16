@@ -1,0 +1,91 @@
+{
+  "id": "vd-3401",
+  "nama": "CV. SETIA MANDIRI",
+  "n_kontrak": 29,
+  "total_nilai": 43523352621,
+  "rasio_rata_rata": 0.9117,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 17,
+      "nilai": 18357792666
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 6,
+      "nilai": 17749773660
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 5,
+      "nilai": 6245169292
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 1170617003
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konstruksi DAK Fisik Gedung IKM Center",
+      "agency_id": "ag-0030",
+      "nilai": 8107784766,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Pembangunan Ruang NICU RSUD Budi Rahayu Kota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 4741249826,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Bagelen-Soko Lanjutan (11) (Banprov)",
+      "agency_id": "ag-0021",
+      "nilai": 3904754440,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Poh Gading - Jolong Kec. Gembong (Bantuan Keuangan Sarpas Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 3490676085,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Gowong",
+      "agency_id": "ag-0021",
+      "nilai": 2993807869,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan NO RUAS JALAN : 151 KALIWADER - KALITAPAS KEC.BENER, KAB. PURWOREJO (BANPROV)",
+      "agency_id": "ag-0021",
+      "nilai": 2754045983,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kelurahan Kledung Kradenan",
+      "agency_id": "ag-0021",
+      "nilai": 2244128554,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Pembangunan Gardu Pandang (Tahap 2)",
+      "agency_id": "ag-0030",
+      "nilai": 1612102583,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Pembangunan Rehabilitasi Rumah Singgah Sosial Jalan Jendral Sudirman, Kelurahan Magersari, Kecamatan Magelang Selatan, Kota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 1470061081,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Peningkatan Pembangunan Sarana dan Prasarana Olahraga",
+      "agency_id": "ag-0030",
+      "nilai": 1381714352,
+      "tahun": 2021
+    }
+  ]
+}

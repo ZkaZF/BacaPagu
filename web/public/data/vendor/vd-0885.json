@@ -1,0 +1,40 @@
+{
+  "id": "vd-0885",
+  "nama": "CV. BHINA KARTA",
+  "n_kontrak": 4,
+  "total_nilai": 11434263425,
+  "rasio_rata_rata": 0.9589,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 11434263425
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Sumberejo - Watusomo (Dana Banprov)  Kecamatan Jatisrono Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 6948543350,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Dalam Kota Wuryantoro ( DAU) Kecamatan Wuryantoro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2325821000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Dalam Kota Baturetno Kecamatan Baturetno",
+      "agency_id": "ag-0028",
+      "nilai": 1200380050,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMELIHARAAN BERKALA JALAN LEDOKSARI - NGRANDU - PASAR LAWAS  KENTENG KECAMATAN JATISRONO",
+      "agency_id": "ag-0028",
+      "nilai": 959519025,
+      "tahun": 2019
+    }
+  ]
+}

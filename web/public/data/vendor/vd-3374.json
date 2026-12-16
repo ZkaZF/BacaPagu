@@ -1,0 +1,64 @@
+{
+  "id": "vd-3374",
+  "nama": "CV. SEMOGA JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 6439387159,
+  "rasio_rata_rata": 0.9842,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 8,
+      "nilai": 6439387159
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Relokasi Pasar Kebonagung Tahap IV",
+      "agency_id": "ag-0005",
+      "nilai": 1619641376,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Kayen",
+      "agency_id": "ag-0005",
+      "nilai": 1458898427,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas, Rehabilitasi ruang perpustakaan, dan Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) SMP NEGERI 1 JUWANGI",
+      "agency_id": "ag-0005",
+      "nilai": 782391304,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Jrebeng - Cukilan",
+      "agency_id": "ag-0005",
+      "nilai": 782217744,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas, ruang laboratorium Ilmu pengetahuan alam (IPA), ruang perpustakaan SMPN 2 JUWANGI",
+      "agency_id": "ag-0005",
+      "nilai": 759105443,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Juwangi -Cerme",
+      "agency_id": "ag-0005",
+      "nilai": 446534809,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengaman Jembatan Guwo",
+      "agency_id": "ag-0005",
+      "nilai": 296770145,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas  SD NEGERI 4 KAYEN  JUWANGI",
+      "agency_id": "ag-0005",
+      "nilai": 293827911,
+      "tahun": 2022
+    }
+  ]
+}

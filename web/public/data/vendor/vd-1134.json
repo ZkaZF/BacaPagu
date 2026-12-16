@@ -1,57 +1,46 @@
 {
   "id": "vd-1134",
-  "nama": "CV. SUMBER JAYA",
-  "n_kontrak": 6,
-  "total_nilai": 18197251132,
-  "rasio_rata_rata": 0.9557,
+  "nama": "CV. CIPTA NUSA SARANA",
+  "n_kontrak": 5,
+  "total_nilai": 1998460689,
+  "rasio_rata_rata": 0.884,
   "instansi": [
     {
       "agency_id": "ag-0016",
-      "n": 3,
-      "nilai": 16957858132
-    },
-    {
-      "agency_id": "ag-0032",
-      "n": 3,
-      "nilai": 1239393000
+      "n": 5,
+      "nilai": 1998460689
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Kantor Kecamatan Sawangan",
+      "nama": "Pembangunan Drainase Lingkungan Wilayah Kec. Mertoyudan Sub Kegiatan Pembangunan Sistem Drainase Perkotaan",
       "agency_id": "ag-0016",
-      "nilai": 7617000000,
+      "nilai": 838070139,
       "tahun": 2023
     },
     {
-      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Tegalrejo",
+      "nama": "Belanja Modal Paket 4 Rehabilitasi Ruang Kelas Sekolah SMPN 1 Pakis",
       "agency_id": "ag-0016",
-      "nilai": 6931073507,
-      "tahun": 2023
+      "nilai": 326585662,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Jembatan Semawang Ruas Jalan Jangkungan - Petungkarang",
+      "nama": "Rehabilitasi Bendung dan Saluran Irigasi D.I. Ngimbang",
       "agency_id": "ag-0016",
-      "nilai": 2409784625,
-      "tahun": 2023
+      "nilai": 310190577,
+      "tahun": 2020
     },
     {
-      "nama": "Perkuatan Bahu Jalan Pendekat Jembatan Gambirsari",
-      "agency_id": "ag-0032",
-      "nilai": 469075000,
-      "tahun": 2023
+      "nama": "Belanja Modal Rehabilitasi Sedang/Berat Ruang Kelas SDN Dawung Tegalrejo (Paket 13)",
+      "agency_id": "ag-0016",
+      "nilai": 301666186,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan IPAL Salatiga",
-      "agency_id": "ag-0032",
-      "nilai": 458647000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan IPLT",
-      "agency_id": "ag-0032",
-      "nilai": 311671000,
-      "tahun": 2023
+      "nama": "Pembangunan Bendung dan Saluran Irigasi D.I. Jambu II",
+      "agency_id": "ag-0016",
+      "nilai": 221948125,
+      "tahun": 2019
     }
   ]
 }

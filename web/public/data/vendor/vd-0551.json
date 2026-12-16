@@ -1,0 +1,91 @@
+{
+  "id": "vd-0551",
+  "nama": "CV. ARGO SIMPING",
+  "n_kontrak": 10,
+  "total_nilai": 6243669143,
+  "rasio_rata_rata": 0.8191,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 4224845180
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1172814755
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 565023697
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 280985511
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Lanjutan UPTD Puskesmas Kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 1566967740,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi DI. Cigeugeumeuh (IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 1019499200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Perpustakaan, Toilet & Laboratorium Komputer SMPN 2 Lumbir",
+      "agency_id": "ag-0002",
+      "nilai": 941784320,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi pasar Hewan Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 578040538,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium komputer SMPN 1 Adimulyo 1 ruang (DAK), Rehabilitasi Ruang Guru SMPN 1 Adimulyo (DAK), Rehabilitasi Ruang Tata Usaha SMPN 1 Adimulyo (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 565023697,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab / Perluasan Ruang Pelayanan Perpustakaan",
+      "agency_id": "ag-0007",
+      "nilai": 376116998,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium ilmu pengetahuan alam (IPA) SMPN 4 Satu Atap Kawunganten (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 363049104,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ampel Kuning Desa Tambaksari Kec. Kedungreja (586)",
+      "agency_id": "ag-0007",
+      "nilai": 321171600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Irigasi KB TP Maos (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 280985511,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Kaliomas",
+      "agency_id": "ag-0002",
+      "nilai": 231030435,
+      "tahun": 2022
+    }
+  ]
+}

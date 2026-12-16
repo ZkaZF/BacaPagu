@@ -1,0 +1,52 @@
+{
+  "id": "vd-1896",
+  "nama": "CV. KARTIKA KIRANA JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 2395846107,
+  "rasio_rata_rata": 0.9785,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 2395846107
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalur Evakuasi Jemowo Kec Tamansari",
+      "agency_id": "ag-0005",
+      "nilai": 733504332,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Ornamen Panggung Alun Alun Lor",
+      "agency_id": "ag-0005",
+      "nilai": 447651762,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rigid Pavement Pandeyan (Ruas Jalan Ngemplak-Kliwonan)",
+      "agency_id": "ag-0005",
+      "nilai": 395976099,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan Kantor Kelurahan Pulisen",
+      "agency_id": "ag-0005",
+      "nilai": 293987974,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi D.I Kedung Jambe Kec Karanggede",
+      "agency_id": "ag-0005",
+      "nilai": 275535857,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gudang dan Jaringan Air Bersih Kantor",
+      "agency_id": "ag-0005",
+      "nilai": 249190083,
+      "tahun": 2022
+    }
+  ]
+}

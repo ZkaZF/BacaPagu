@@ -1,39 +1,64 @@
 {
   "id": "vd-0292",
-  "nama": "CV BLORA MITRA UTAMA",
-  "n_kontrak": 3,
-  "total_nilai": 1264583931,
-  "rasio_rata_rata": 0.9035,
+  "nama": "CV. ADIPURA JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 4805450000,
+  "rasio_rata_rata": 0.8543,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 2,
-      "nilai": 683162293
-    },
-    {
-      "agency_id": "ag-0022",
-      "n": 1,
-      "nilai": 581421638
+      "agency_id": "ag-0025",
+      "n": 8,
+      "nilai": 4805450000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jalan Produksi dan Drainase Jalan Lingkungan TPI Karanganyar",
-      "agency_id": "ag-0022",
-      "nilai": 581421638,
+      "nama": "Pekerjaan Belanja Modal Bangunan Gedung Kantor - Sarana Puskesmas Mampu Poned Puskesmas Baki",
+      "agency_id": "ag-0025",
+      "nilai": 1287037000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung SMP Negeri 2 Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 818503000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan - Pengadaan Gedung Tempat Pertemuan (Pengadaan Gedung BPL LKMD)",
+      "agency_id": "ag-0025",
+      "nilai": 635076000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMP Negeri 2 Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 631473000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Rusak Berat SMP Negeri 2 Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 473502000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Rusak Sedang Beserta Perabotnya SMP Negeri 3 Weru (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 373086000,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan jalan ngilen - plosorejo - cungkup",
-      "agency_id": "ag-0004",
-      "nilai": 402194760,
+      "nama": "Belanja Modal Bangunan Gedung Kantor -  Bangunan Multifungsi, Bangunan Percontohan (demplot), Ruang Data dan Sistem Informasi, dan Bangunan Klinik Agribisnis Di BPP Kec. Mojolaban",
+      "agency_id": "ag-0025",
+      "nilai": 333841000,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Pagar dan Pemasangan Paving SDN 2 Trembulrejo Kec. Ngawen",
-      "agency_id": "ag-0004",
-      "nilai": 280967533,
-      "tahun": 2023
+      "nama": "Rehabilitasi Ruang Tata Usaha Rusak Berat Beserta Perabotnya SMP Negeri 1 Weru (DAK-SMP)",
+      "agency_id": "ag-0025",
+      "nilai": 252932000,
+      "tahun": 2021
     }
   ]
 }

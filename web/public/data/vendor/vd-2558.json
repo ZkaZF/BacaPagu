@@ -1,0 +1,34 @@
+{
+  "id": "vd-2558",
+  "nama": "CV. NAFTA PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 2724728667,
+  "rasio_rata_rata": 0.8979,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 2724728667
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan RPH",
+      "agency_id": "ag-0013",
+      "nilai": 1439873243,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Taman Jalan Soekarno Hatta Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 843468971,
+      "tahun": 2019
+    },
+    {
+      "nama": "belanja modal sumur Bor",
+      "agency_id": "ag-0013",
+      "nilai": 441386453,
+      "tahun": 2021
+    }
+  ]
+}

@@ -3,21 +3,21 @@
   "nama": "Pemda Kabupaten Brebes",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 88,
-  "total_nilai": 106105051680,
+  "n_paket": 489,
+  "total_nilai": 900974113343,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.1858,
+      "nilai": 0.123,
       "skor": 0.0,
-      "n": 88,
+      "n": 489,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.0,
+      "nilai": 0.045,
       "skor": 0.0,
-      "n": 88,
+      "n": 489,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1510",
-      "nilai": 19714666883,
-      "porsi": 0.1858,
+      "vendor_id": "vd-4938",
+      "nilai": 110775611177,
+      "porsi": 0.123,
       "n": 1
     },
     {
-      "vendor_id": "vd-0376",
-      "nilai": 9599211175,
-      "porsi": 0.0905,
+      "vendor_id": "vd-4695",
+      "nilai": 58557390572,
+      "porsi": 0.065,
       "n": 1
     },
     {
-      "vendor_id": "vd-0138",
-      "nilai": 7404409551,
-      "porsi": 0.0698,
+      "vendor_id": "vd-5529",
+      "nilai": 32674037753,
+      "porsi": 0.0363,
       "n": 1
     },
     {
-      "vendor_id": "vd-0446",
-      "nilai": 7017044750,
-      "porsi": 0.0661,
-      "n": 2
+      "vendor_id": "vd-1380",
+      "nilai": 30848408192,
+      "porsi": 0.0342,
+      "n": 7
     },
     {
-      "vendor_id": "vd-0361",
-      "nilai": 2929491075,
-      "porsi": 0.0276,
+      "vendor_id": "vd-0192",
+      "nilai": 27303929231,
+      "porsi": 0.0303,
       "n": 1
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 154,
+      "nilai": 243873282101
+    },
+    {
+      "tahun": 2020,
+      "n": 65,
+      "nilai": 146465334150
+    },
+    {
+      "tahun": 2021,
+      "n": 133,
+      "nilai": 268942272405
+    },
+    {
+      "tahun": 2022,
+      "n": 49,
+      "nilai": 135588173007
+    },
     {
       "tahun": 2023,
       "n": 88,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pembangunan Kantor Pemerintahan Terpadu (KPT) Kabupaten Brebes",
+      "vendor_id": "vd-4938",
+      "nilai": 110775611177,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Kantor - Bangunan Gedung Kantor Permanen (Pembangunan RSU Ketanggungan)",
+      "vendor_id": "vd-4695",
+      "nilai": 58557390572,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Pelayanan Medik Dan Penunjang Medik ( IGD, Laboratorium, VK Kebidanan, ICU/HCU dan IBS )",
+      "vendor_id": "vd-5529",
+      "nilai": 32674037753,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan RSU Ketanggungan Tahap II",
+      "vendor_id": "vd-0192",
+      "nilai": 27303929231,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Lanjutan Gedung Penunjang RSUD Brebes",
+      "vendor_id": "vd-4229",
+      "nilai": 20702173104,
+      "tahun": 2022
+    },
+    {
       "nama": "Peningkatan Jalan Kretek - Kaligua (DAK)",
-      "vendor_id": "vd-1510",
+      "vendor_id": "vd-4953",
       "nilai": 19714666883,
       "tahun": 2023
     },
     {
-      "nama": "Penataan Koridor Jl. P. Diponegoro",
-      "vendor_id": "vd-0376",
-      "nilai": 9599211175,
-      "tahun": 2023
+      "nama": "Pembangunan Pasar Seng Bumiayu",
+      "vendor_id": "vd-3580",
+      "nilai": 13587370386,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Poros Dk.Cilik-Dk.Kaliwadas No.Ruas 093P, Desa Dawuhan, Kec.Sirampog KAB. BREBES (BAN-GUB)",
-      "vendor_id": "vd-0138",
-      "nilai": 7404409551,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Pebatan - Rengaspendawa (No. Ruas 053)",
+      "vendor_id": "vd-1380",
+      "nilai": 11482248549,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Cikakak - Banjarharjo",
-      "vendor_id": "vd-0446",
-      "nilai": 6480777857,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Kali Keruh Plompong Kec. Sirampog (lanjutan)",
+      "vendor_id": "vd-4698",
+      "nilai": 11097314531,
+      "tahun": 2021
     },
     {
-      "nama": "Belanja Modal Bangunan Modal Terminal Tipe C Banjarharjo Kabupaten Brebes",
-      "vendor_id": "vd-0361",
-      "nilai": 2929491075,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung Laboratorium Biosafety Level 2 (BSL-2)",
-      "vendor_id": "vd-0480",
-      "nilai": 2686851081,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi Jaringan Irigasi Bendung D.I Kembang KAB. BREBES (Bangub)",
-      "vendor_id": "vd-1148",
-      "nilai": 2624891234,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Kantor Polsek Jatibarang",
-      "vendor_id": "vd-0201",
-      "nilai": 1950302428,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pengembangan kapasitas gedung radiologi",
-      "vendor_id": "vd-0419",
-      "nilai": 1634600804,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa Pabuaran Kec. Salem Kab. Brebes",
-      "vendor_id": "vd-1292",
-      "nilai": 1199224224,
-      "tahun": 2023
+      "nama": "Peningkatan Jl. Sigambir - Kalikamal",
+      "vendor_id": "vd-1183",
+      "nilai": 10060114785,
+      "tahun": 2022
     }
   ]
 }

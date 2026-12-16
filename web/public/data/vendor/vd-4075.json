@@ -1,0 +1,76 @@
+{
+  "id": "vd-4075",
+  "nama": "DWI TUNGGAL",
+  "n_kontrak": 12,
+  "total_nilai": 8155684701,
+  "rasio_rata_rata": 0.9422,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 12,
+      "nilai": 8155684701
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Tembus Terminal - PDAM dan Jalan Parakan - Dangkel",
+      "agency_id": "ag-0027",
+      "nilai": 1478948449,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Sabhara Polres Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 1186722606,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Sarpras Polres Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 995805730,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konstruksi Jaringan Air Bersih/Air Minum",
+      "agency_id": "ag-0027",
+      "nilai": 718200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Janggleng - Porot",
+      "agency_id": "ag-0027",
+      "nilai": 692362539,
+      "tahun": 2023
+    },
+    {
+      "nama": "BELANJA HIBAH BARANG KEPADA BADAN DAN LEMBAGA NIRLABA, SUKARELA DAN SOSIAL YANG TELAH MEMILIKI SURAT KETERANGAN TERDAFTAR DAK AIR MINUM JEKETRO",
+      "agency_id": "ag-0027",
+      "nilai": 556556000,
+      "tahun": 2021
+    },
+    {
+      "nama": "BELANJA HIBAH BARANG KEPADA BADAN DAN LEMBAGA NIRLABA, SUKARELA DAN SOSIAL YANG TELAH MEMILIKI SURAT KETERANGAN TERDAFTAR DAK AIR MINUM CAMPURSARI",
+      "agency_id": "ag-0027",
+      "nilai": 497497000,
+      "tahun": 2021
+    },
+    {
+      "nama": "BELANJA HIBAH BARANG KEPADA BADAN DAN LEMBAGA NIRLABA, SUKARELA DAN SOSIAL YANG TELAH MEMILIKI SURAT KETERANGAN TERDAFTAR DAK AIR MINUM GONDOSULI",
+      "agency_id": "ag-0027",
+      "nilai": 496500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "BELANJA HIBAH BARANG KEPADA BADAN DAN LEMBAGA NIRLABA, SUKARELA DAN SOSIAL YANG TELAH MEMILIKI SURAT KETERANGAN TERDAFTAR DAK AIR MINUM MUNCAR",
+      "agency_id": "ag-0027",
+      "nilai": 496496000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Jaringan Irigasi D.I. Sidomakmur",
+      "agency_id": "ag-0027",
+      "nilai": 446944119,
+      "tahun": 2019
+    }
+  ]
+}

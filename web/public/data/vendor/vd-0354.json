@@ -1,0 +1,34 @@
+{
+  "id": "vd-0354",
+  "nama": "CV. AKA TUNGGAL JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 2747720445,
+  "rasio_rata_rata": 0.9572,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 2747720445
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Samudera - Kedungoleng",
+      "agency_id": "ag-0002",
+      "nilai": 1992253716,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Lingkar Pekaja, Kec. Kalibagor",
+      "agency_id": "ag-0002",
+      "nilai": 399205385,
+      "tahun": 2019
+    },
+    {
+      "nama": ",Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru SD Negeri 5 Karangpucung",
+      "agency_id": "ag-0002",
+      "nilai": 356261344,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "vd-4094",
+  "nama": "FADIYA KENCANA",
+  "n_kontrak": 8,
+  "total_nilai": 5407581224,
+  "rasio_rata_rata": 0.8976,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 4564101626
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 843479598
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Halte BST",
+      "agency_id": "ag-0034",
+      "nilai": 1560299537,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Taman Makam Pahlawan",
+      "agency_id": "ag-0034",
+      "nilai": 827971633,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Halte BST",
+      "agency_id": "ag-0034",
+      "nilai": 740084542,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-BangunanGedung Kantor",
+      "agency_id": "ag-0024",
+      "nilai": 552999577,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Halte BST",
+      "agency_id": "ag-0034",
+      "nilai": 544421743,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Gedung Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 541826631,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan/Rehabilitasi Interior Gedung Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 349497540,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang besertaperabotnya SDN DARI 1 DAK SD 2021",
+      "agency_id": "ag-0024",
+      "nilai": 290480021,
+      "tahun": 2021
+    }
+  ]
+}

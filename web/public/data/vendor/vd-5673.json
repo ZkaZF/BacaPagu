@@ -1,0 +1,51 @@
+{
+  "id": "vd-5673",
+  "nama": "Reforma Karya",
+  "n_kontrak": 5,
+  "total_nilai": 3191883214,
+  "rasio_rata_rata": 0.886,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 1693856474
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1498026740
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 1 DEMAK KABUPATEN DEMAK",
+      "agency_id": "ag-0036",
+      "nilai": 1498026740,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kauman - Kampil",
+      "agency_id": "ag-0018",
+      "nilai": 695015806,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Ruang Guru SD Negeri 01 Wuluh",
+      "agency_id": "ag-0018",
+      "nilai": 362760000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Pelayanan SIM",
+      "agency_id": "ag-0018",
+      "nilai": 357793549,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Konstruksi Jalan RT 7, 8, 9, 13, 14, 15 Kelurahan Sapugarut",
+      "agency_id": "ag-0018",
+      "nilai": 278287119,
+      "tahun": 2019
+    }
+  ]
+}

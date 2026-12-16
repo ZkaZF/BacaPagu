@@ -1,0 +1,39 @@
+{
+  "id": "vd-5859",
+  "nama": "WADON BAE",
+  "n_kontrak": 3,
+  "total_nilai": 1014104530,
+  "rasio_rata_rata": 0.9232,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 738739729
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 275364801
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KUBANGPUTAT 01 KECAMATAN TANJUNG",
+      "agency_id": "ag-0006",
+      "nilai": 371739873,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KARANGREJA 02 KECAMATAN TANJUNG",
+      "agency_id": "ag-0006",
+      "nilai": 366999856,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Rembul 03",
+      "agency_id": "ag-0026",
+      "nilai": 275364801,
+      "tahun": 2023
+    }
+  ]
+}

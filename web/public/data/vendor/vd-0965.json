@@ -1,0 +1,76 @@
+{
+  "id": "vd-0965",
+  "nama": "CV. BOYOLALI TERSENYUM",
+  "n_kontrak": 12,
+  "total_nilai": 6954570044,
+  "rasio_rata_rata": 0.9786,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 12,
+      "nilai": 6954570044
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN JARINGAN PERPIPAAN AIR MINUM DI DESA SENDEN KECAMATAN SELO (BANKEU DAN APBD)",
+      "agency_id": "ag-0005",
+      "nilai": 1077137680,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan SPAMJP Desa Jeruk, Kecamatan selo",
+      "agency_id": "ag-0005",
+      "nilai": 1067370664,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Simo - Pentur",
+      "agency_id": "ag-0005",
+      "nilai": 975608247,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Kadireso",
+      "agency_id": "ag-0005",
+      "nilai": 587509518,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngangkruk - Brongkos",
+      "agency_id": "ag-0005",
+      "nilai": 492220020,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Di Desa Sangge",
+      "agency_id": "ag-0005",
+      "nilai": 489184453,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Watugede",
+      "agency_id": "ag-0005",
+      "nilai": 488228905,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jaringan Perpipaan SPAM Karanggede untuk desa Sranten (DAK Reguler)",
+      "agency_id": "ag-0005",
+      "nilai": 441143871,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI LENCOH",
+      "agency_id": "ag-0005",
+      "nilai": 380499462,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Rumdin Camat Gladagsari",
+      "agency_id": "ag-0005",
+      "nilai": 352622911,
+      "tahun": 2022
+    }
+  ]
+}

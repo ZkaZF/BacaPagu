@@ -1,0 +1,46 @@
+{
+  "id": "vd-0496",
+  "nama": "CV ANUGERAH CITRA SEJAHTERA",
+  "n_kontrak": 5,
+  "total_nilai": 2247116269,
+  "rasio_rata_rata": 0.8186,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 2247116269
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Labkesda",
+      "agency_id": "ag-0007",
+      "nilai": 844104604,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Tigasari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 476735769,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kepudang - Karangso (lanjutan) (268) Kec. Kroya",
+      "agency_id": "ag-0007",
+      "nilai": 434057358,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Karanggedang Kecamatan Sidareja (HKP Pamsimas APBD)",
+      "agency_id": "ag-0007",
+      "nilai": 296461919,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Suratman - Mertameja (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 195756619,
+      "tahun": 2020
+    }
+  ]
+}

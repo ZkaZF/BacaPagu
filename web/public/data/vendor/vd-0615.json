@@ -1,0 +1,44 @@
+{
+  "id": "vd-0615",
+  "nama": "CV. ARYA DUTA DINASTY",
+  "n_kontrak": 3,
+  "total_nilai": 2026868592,
+  "rasio_rata_rata": 0.8627,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 899882908
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 779192190
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 347793494
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Gedung Mako Polres Batang",
+      "agency_id": "ag-0003",
+      "nilai": 899882908,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Gedung Kantor BPKAD",
+      "agency_id": "ag-0033",
+      "nilai": 779192190,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Undaan Lor - Larikrejo",
+      "agency_id": "ag-0015",
+      "nilai": 347793494,
+      "tahun": 2020
+    }
+  ]
+}

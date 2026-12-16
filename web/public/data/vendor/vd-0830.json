@@ -1,34 +1,44 @@
 {
   "id": "vd-0830",
-  "nama": "cv.nusa indah makmur",
+  "nama": "CV. BERKAH ARTHA",
   "n_kontrak": 3,
-  "total_nilai": 1162120783,
-  "rasio_rata_rata": 0.9813,
+  "total_nilai": 2138924335,
+  "rasio_rata_rata": 0.8734,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 3,
-      "nilai": 1162120783
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 1242707041
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 462119640
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 434097654
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan SPAM Desa Patalan Kecamatan Blora",
-      "agency_id": "ag-0004",
-      "nilai": 481922681,
-      "tahun": 2023
+      "nama": "Pengembangan Pasar Tanjung pada Pembangunan dan Pengembangan Sarana Distribusi Perdagangan (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 1242707041,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Jagong - Karanggeneng - Srigading",
-      "agency_id": "ag-0004",
-      "nilai": 443673489,
-      "tahun": 2023
+      "nama": "Sarana Penunjang Gedung Rusunawa (Masjid Rusunawa)",
+      "agency_id": "ag-0035",
+      "nilai": 462119640,
+      "tahun": 2019
     },
     {
-      "nama": "Penanganan Longsoran Ruas Jalan Karanggeneng - Srigading",
-      "agency_id": "ag-0004",
-      "nilai": 236524613,
-      "tahun": 2023
+      "nama": "Pembangunan Sarana Parkir dan PKL serta Fasilitas Umum",
+      "agency_id": "ag-0026",
+      "nilai": 434097654,
+      "tahun": 2019
     }
   ]
 }

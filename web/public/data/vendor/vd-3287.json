@@ -1,0 +1,76 @@
+{
+  "id": "vd-3287",
+  "nama": "CV. SARI BEKTI",
+  "n_kontrak": 10,
+  "total_nilai": 8487883686,
+  "rasio_rata_rata": 0.6848,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 10,
+      "nilai": 8487883686
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Drainase dan Trotoar Jalan Tentara Pelajar Kec. Pati (No. Ruas 21)",
+      "agency_id": "ag-0017",
+      "nilai": 1666811383,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi D.I KEDEN Ds. Tambakromo, Ds. Sitirejo, Ds. Karangmulyo, Ds. Tambahagung Kec. Tambakromo - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 1628255251,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE RUAS JALAN GABUS - TLOGOAYU (LANJUTAN) KEC. GABUS (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 1482925629,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi D.I JOGAN Ds. Tambahmulyo, Ds. Sunggingwarno, Ds. Penanggungan, Ds. Sambirejo, Ds. Gebang, Ds. Tanjang, Ds. Sugihrejo Kec. Gabus - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 1038124645,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE RUAS JALAN GUYANGAN - JUWANA KEC. TRANGKIL/JUWANA (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 987342206,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Tawangrejo Desa Mintorahayu Kec. Winong (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 441571622,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I MINTORAHAYU Kec. Winong (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 391199341,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jalan Produksi Tambak Desa Margomulyo Kec. Tayu (DAK)",
+      "agency_id": "ag-0017",
+      "nilai": 319339815,
+      "tahun": 2021
+    },
+    {
+      "nama": "Normalisasi Sungai MANGIN Desa Kayen Kec. Kayen",
+      "agency_id": "ag-0017",
+      "nilai": 302011264,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Bringenwareng -Pasar hewan, Kec. Winong ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 230302530,
+      "tahun": 2020
+    }
+  ]
+}

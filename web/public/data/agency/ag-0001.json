@@ -3,21 +3,21 @@
   "nama": "Pemda Kabupaten Banjarnegara",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 16,
-  "total_nilai": 68951373711,
-  "skor": 58,
-  "tingkat": "sedang",
+  "n_paket": 500,
+  "total_nilai": 922840573517,
+  "skor": 0,
+  "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.8089,
-      "skor": 1.0,
-      "n": 16,
+      "nilai": 0.0699,
+      "skor": 0.0,
+      "n": 500,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.0,
+      "nilai": 0.102,
       "skor": 0.0,
-      "n": 16,
+      "n": 500,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1512",
+      "vendor_id": "vd-5492",
+      "nilai": 64464259694,
+      "porsi": 0.0699,
+      "n": 7
+    },
+    {
+      "vendor_id": "vd-5631",
+      "nilai": 60293763722,
+      "porsi": 0.0653,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-4958",
       "nilai": 55777777777,
-      "porsi": 0.8089,
+      "porsi": 0.0604,
       "n": 1
     },
     {
-      "vendor_id": "vd-0203",
-      "nilai": 4380988064,
-      "porsi": 0.0635,
-      "n": 1
+      "vendor_id": "vd-5299",
+      "nilai": 52165170217,
+      "porsi": 0.0565,
+      "n": 7
     },
     {
-      "vendor_id": "vd-0350",
-      "nilai": 2305352658,
-      "porsi": 0.0334,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0273",
-      "nilai": 1408566039,
-      "porsi": 0.0204,
-      "n": 3
-    },
-    {
-      "vendor_id": "vd-1047",
-      "nilai": 1336500000,
-      "porsi": 0.0194,
-      "n": 1
+      "vendor_id": "vd-4487",
+      "nilai": 50915465029,
+      "porsi": 0.0552,
+      "n": 4
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 133,
+      "nilai": 241710496044
+    },
+    {
+      "tahun": 2020,
+      "n": 96,
+      "nilai": 290507634106
+    },
+    {
+      "tahun": 2021,
+      "n": 141,
+      "nilai": 227896475832
+    },
+    {
+      "tahun": 2022,
+      "n": 114,
+      "nilai": 93774593824
+    },
     {
       "tahun": 2023,
       "n": 16,
@@ -75,63 +95,63 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Gedung B Tahap I RSUD Hj. Anna Lasmanah Banjarnegara",
-      "vendor_id": "vd-1512",
+      "vendor_id": "vd-4958",
       "nilai": 55777777777,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Puskesmas Wanadadi 1",
-      "vendor_id": "vd-0203",
-      "nilai": 4380988064,
-      "tahun": 2023
+      "nama": "Peningkatan jalan dan pelebaran jalan se Kecamatan. Pagedongan",
+      "vendor_id": "vd-5391",
+      "nilai": 29182936257,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi Puskesmas Pandanarum",
-      "vendor_id": "vd-0350",
-      "nilai": 2305352658,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan se Kecamatan Batur",
+      "vendor_id": "vd-5299",
+      "nilai": 24849352953,
+      "tahun": 2020
     },
     {
-      "nama": ",Pengadaan Ternak Kambing Dan Peranakan Domba Batur",
-      "vendor_id": "vd-1047",
-      "nilai": 1336500000,
-      "tahun": 2023
+      "nama": "Peningkatan jalan dan Pelebaran Jalan se Kecamatan  Mandiraja",
+      "vendor_id": "vd-4672",
+      "nilai": 24245151025,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan Central Warehouse",
-      "vendor_id": "vd-1550",
-      "nilai": 1162171480,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Se Kecamatan Pandanarum",
+      "vendor_id": "vd-4487",
+      "nilai": 21250000313,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Pustu Pucungbedug Kecamatan Purwanegara",
-      "vendor_id": "vd-0273",
-      "nilai": 666666667,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan se Kecamatan Pandanarum",
+      "vendor_id": "vd-5631",
+      "nilai": 20583821437,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi Puskesmas Klampok 1",
-      "vendor_id": "vd-1644",
-      "nilai": 480340345,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Ruas Jalan Pekandangan   Margasari Kec, Kalibening",
+      "vendor_id": "vd-4676",
+      "nilai": 14611904265,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Puskesmas Kalibening",
-      "vendor_id": "vd-0273",
-      "nilai": 461924558,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Se Kecamatan Madukara",
+      "vendor_id": "vd-5492",
+      "nilai": 14205005801,
+      "tahun": 2021
     },
     {
-      "nama": "Pengaspalan Jalan Lingkungan Perumahan KORPRI",
-      "vendor_id": "vd-0732",
-      "nilai": 371066790,
-      "tahun": 2023
+      "nama": "Rehabilitasi Bangunan Gedung Rsud Hj. Anna Lasmanah Banjarnegara",
+      "vendor_id": "vd-5035",
+      "nilai": 13905408555,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Puskesmas Mandiraja 2",
-      "vendor_id": "vd-0974",
-      "nilai": 364455476,
-      "tahun": 2023
+      "nama": "Peningkatan jalan dan pelebaran jalan se Kecamatan Banjarmangu",
+      "vendor_id": "vd-5607",
+      "nilai": 13767341319,
+      "tahun": 2020
     }
   ]
 }

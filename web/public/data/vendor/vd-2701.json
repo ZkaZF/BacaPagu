@@ -1,0 +1,64 @@
+{
+  "id": "vd-2701",
+  "nama": "CV. PANDANARAN",
+  "n_kontrak": 8,
+  "total_nilai": 10607837066,
+  "rasio_rata_rata": 0.9477,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 8,
+      "nilai": 10607837066
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kedungbenda - Jetis (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 1910548552,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Sitopong - Slarang (Kesugihan)",
+      "agency_id": "ag-0007",
+      "nilai": 1888715281,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Pandawa (Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 1886670336,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Prapagan - Citepus(109)(Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 1430070374,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Madura - Tambaksari(5)(Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 1430035256,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Moncolimo-Dayeuhluhur (2) Kec. Dayeuhluhur",
+      "agency_id": "ag-0007",
+      "nilai": 1364855772,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangsembung - Banjareja (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 476442066,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Sadabumi Kecamatan Majenang (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 220499429,
+      "tahun": 2019
+    }
+  ]
+}

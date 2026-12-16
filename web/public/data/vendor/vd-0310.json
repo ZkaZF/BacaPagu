@@ -1,0 +1,34 @@
+{
+  "id": "vd-0310",
+  "nama": "CV. ADS",
+  "n_kontrak": 3,
+  "total_nilai": 1522389317,
+  "rasio_rata_rata": 0.8154,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1522389317
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sport Center Kecamatan 2 (Lapangan Volly dan Basket Semarang Tengah)",
+      "agency_id": "ag-0033",
+      "nilai": 891739433,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pos Tambak Lorok",
+      "agency_id": "ag-0033",
+      "nilai": 438372455,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sport Center Kecamatan 2 (GOR Kantor Kecamatan Gajahmungkur)",
+      "agency_id": "ag-0033",
+      "nilai": 192277429,
+      "tahun": 2021
+    }
+  ]
+}

@@ -3,21 +3,21 @@
   "nama": "Pemda Kabupaten Kendal",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 70,
-  "total_nilai": 191275505780,
-  "skor": 29,
+  "n_paket": 594,
+  "total_nilai": 710890554479,
+  "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.264,
-      "skor": 0.0399,
-      "n": 70,
+      "nilai": 0.0972,
+      "skor": 0.0,
+      "n": 594,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.4571,
-      "skor": 0.6429,
-      "n": 70,
+      "nilai": 0.1987,
+      "skor": 0.0,
+      "n": 594,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1465",
-      "nilai": 50490012528,
-      "porsi": 0.264,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1578",
-      "nilai": 24413464196,
-      "porsi": 0.1276,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1571",
-      "nilai": 24007140495,
-      "porsi": 0.1255,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0316",
-      "nilai": 7089906414,
-      "porsi": 0.0371,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0364",
-      "nilai": 6911569557,
-      "porsi": 0.0361,
+      "vendor_id": "vd-4695",
+      "nilai": 69090993492,
+      "porsi": 0.0972,
       "n": 3
+    },
+    {
+      "vendor_id": "vd-5472",
+      "nilai": 24413464196,
+      "porsi": 0.0343,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-5393",
+      "nilai": 24007140495,
+      "porsi": 0.0338,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-3505",
+      "nilai": 22106065817,
+      "porsi": 0.0311,
+      "n": 14
+    },
+    {
+      "vendor_id": "vd-4659",
+      "nilai": 18684064758,
+      "porsi": 0.0263,
+      "n": 10
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 240,
+      "nilai": 221747542634
+    },
+    {
+      "tahun": 2020,
+      "n": 56,
+      "nilai": 47059890476
+    },
+    {
+      "tahun": 2021,
+      "n": 93,
+      "nilai": 89132944378
+    },
+    {
+      "tahun": 2022,
+      "n": 135,
+      "nilai": 161674671211
+    },
     {
       "tahun": 2023,
       "n": 70,
@@ -75,63 +95,63 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Pasar Weleri 1",
-      "vendor_id": "vd-1465",
+      "vendor_id": "vd-4695",
       "nilai": 50490012528,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Diagnostik Center",
-      "vendor_id": "vd-1578",
+      "vendor_id": "vd-5472",
       "nilai": 24413464196,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan Gedung Olahraga dan Youth Center",
-      "vendor_id": "vd-1571",
+      "vendor_id": "vd-5393",
       "nilai": 24007140495,
       "tahun": 2023
     },
     {
+      "nama": "Peningkatan Jl. Kaliwungu - Darupono (Tahap 3)",
+      "vendor_id": "vd-4096",
+      "nilai": 16017143972,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pembangunan Gedung Layanan Perpustakaan Kabupaten Kendal",
+      "vendor_id": "vd-4695",
+      "nilai": 9352386152,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan gedung Hemodialisa",
+      "vendor_id": "vd-4695",
+      "nilai": 9248594812,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan (Khusus Kabupaten) Weleri - Sedayu (DAK Reguler)",
+      "vendor_id": "vd-1477",
+      "nilai": 8819970049,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Magangan - Pongangan Kec. Ngampel / Kec. Kaliwungu Selatan",
+      "vendor_id": "vd-3505",
+      "nilai": 7814061884,
+      "tahun": 2021
+    },
+    {
       "nama": "Belanja Modal Aset Tetap Dalam Renovasi-Pembangunan RTH Boja",
-      "vendor_id": "vd-0316",
+      "vendor_id": "vd-1026",
       "nilai": 7089906414,
       "tahun": 2023
     },
     {
-      "nama": "Rekonstruksi Jalan Getas - Kaliputih Kec. Singorojo Kab. Kendal",
-      "vendor_id": "vd-1038",
-      "nilai": 4984916714,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Bangunan Kesehatan",
-      "vendor_id": "vd-1596",
-      "nilai": 4975000000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan gedung Labkesda",
-      "vendor_id": "vd-1002",
-      "nilai": 4190006175,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rekonstruksi Jl. Kalices - Sojomerto (DAK)",
-      "vendor_id": "vd-0334",
-      "nilai": 4076606687,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rekonstruksi Jl. Ngasinan - Ringinarum (DAK)",
-      "vendor_id": "vd-1652",
-      "nilai": 3747546598,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Bangunan Gedung Kantor Kecamatan Kaliwungu Selatan",
-      "vendor_id": "vd-0364",
-      "nilai": 3642987917,
-      "tahun": 2023
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan (Khusus Kabupaten) Biting - Cening (DAK Reguler)",
+      "vendor_id": "vd-4659",
+      "nilai": 6858341447,
+      "tahun": 2022
     }
   ]
 }

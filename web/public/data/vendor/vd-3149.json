@@ -1,0 +1,75 @@
+{
+  "id": "vd-3149",
+  "nama": "CV.Rima Tirta Agung",
+  "n_kontrak": 9,
+  "total_nilai": 10874203650,
+  "rasio_rata_rata": 0.9616,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 8,
+      "nilai": 10636608619
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 237595031
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan berkala/Rehabilitasi Jalan + Rekonstruksi/Peningkatan Kapasitas Struktur Jalan (KhususKabupaten) Sukorejo - Bringinsari (DAK Reguler",
+      "agency_id": "ag-0013",
+      "nilai": 4079249823,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Pidodo -TPI (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 1847528082,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Darupono - Padaan (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 1455526957,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruangan Puskesmas Singorojo II",
+      "agency_id": "ag-0013",
+      "nilai": 898704800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Bringinsari - Purwosari",
+      "agency_id": "ag-0013",
+      "nilai": 897000469,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jl. Ketapang - Sukodono",
+      "agency_id": "ag-0013",
+      "nilai": 889775203,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Purwogondo Kecamatan Boja",
+      "agency_id": "ag-0013",
+      "nilai": 332259952,
+      "tahun": 2022
+    },
+    {
+      "nama": "Drainase Ruas Jl. Bandar - Pasar Manis (Telkom Bandar - Lojahan) Kec. Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 237595031,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Karangsari Kecamatan Rowosari",
+      "agency_id": "ag-0013",
+      "nilai": 236563333,
+      "tahun": 2022
+    }
+  ]
+}

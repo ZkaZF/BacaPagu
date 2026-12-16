@@ -1,0 +1,34 @@
+{
+  "id": "vd-0733",
+  "nama": "CV. BANGUN BUMI SARANA",
+  "n_kontrak": 3,
+  "total_nilai": 935497860,
+  "rasio_rata_rata": 0.9862,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 935497860
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Ringinarum - Ngerjo (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 389710471,
+      "tahun": 2019
+    },
+    {
+      "nama": "belanja bahan baku bangunan sengkuyung 1 ( Desa Lebosari Kec. Kangkung)",
+      "agency_id": "ag-0013",
+      "nilai": 298308226,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Gorong-gorong Jl. Sojomerto - Kalibareng",
+      "agency_id": "ag-0013",
+      "nilai": 247479163,
+      "tahun": 2019
+    }
+  ]
+}

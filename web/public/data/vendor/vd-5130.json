@@ -1,0 +1,63 @@
+{
+  "id": "vd-5130",
+  "nama": "PT. MITRA KARYA PARACONS",
+  "n_kontrak": 7,
+  "total_nilai": 22904993013,
+  "rasio_rata_rata": 0.8109,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 14444066700
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 8460926313
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perkuatan Tebing Sungai Bodri Kab. Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 6131583698,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Puskesmas Sadang",
+      "agency_id": "ag-0012",
+      "nilai": 3808027464,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan / Rehab Gedung Bapelkes Daerah",
+      "agency_id": "ag-0036",
+      "nilai": 3799746905,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Banjaran Kab. Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 2599999917,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruas Menuju Kawasan Industri",
+      "agency_id": "ag-0012",
+      "nilai": 2359213159,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gudang dan Bengkel RSUD Prembun",
+      "agency_id": "ag-0012",
+      "nilai": 2293685690,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Buntu - Kroya - Slarang  ( Rehabilitasi Dinding Penahan Tanah)",
+      "agency_id": "ag-0036",
+      "nilai": 1912736180,
+      "tahun": 2019
+    }
+  ]
+}

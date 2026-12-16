@@ -3,21 +3,21 @@
   "nama": "Pemda Kabupaten Wonogiri",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 94,
-  "total_nilai": 222881808605,
+  "n_paket": 518,
+  "total_nilai": 1341888578154,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.17,
+      "nilai": 0.0392,
       "skor": 0.0,
-      "n": 94,
+      "n": 518,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.0106,
+      "nilai": 0.056,
       "skor": 0.0,
-      "n": 94,
+      "n": 518,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-0478",
-      "nilai": 37895928169,
-      "porsi": 0.17,
-      "n": 4
+      "vendor_id": "vd-1490",
+      "nilai": 52573460125,
+      "porsi": 0.0392,
+      "n": 10
     },
     {
-      "vendor_id": "vd-1583",
-      "nilai": 28569658419,
-      "porsi": 0.1282,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1470",
-      "nilai": 16779089514,
-      "porsi": 0.0753,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0664",
-      "nilai": 16579286803,
-      "porsi": 0.0744,
+      "vendor_id": "vd-5503",
+      "nilai": 50684205000,
+      "porsi": 0.0378,
       "n": 3
     },
     {
-      "vendor_id": "vd-1652",
-      "nilai": 12685685797,
-      "porsi": 0.0569,
-      "n": 2
+      "vendor_id": "vd-0808",
+      "nilai": 37507113800,
+      "porsi": 0.028,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-4727",
+      "nilai": 35479190757,
+      "porsi": 0.0264,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-4757",
+      "nilai": 31681464110,
+      "porsi": 0.0236,
+      "n": 5
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 124,
+      "nilai": 386197592791
+    },
+    {
+      "tahun": 2020,
+      "n": 79,
+      "nilai": 212152875098
+    },
+    {
+      "tahun": 2021,
+      "n": 133,
+      "nilai": 289825018350
+    },
+    {
+      "tahun": 2022,
+      "n": 88,
+      "nilai": 230831283310
+    },
     {
       "tahun": 2023,
       "n": 94,
@@ -75,62 +95,62 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Jalan Sukoharjo - Hargosari (Dana DAK) Kecamatan Tirtomoyo Kabupaten Wonogiri",
-      "vendor_id": "vd-1583",
+      "vendor_id": "vd-5503",
       "nilai": 28569658419,
       "tahun": 2023
     },
     {
+      "nama": "PENINGKATAN JALAN LINGKAR KOTA WONOGIRI ( SEGMEN 1 )",
+      "vendor_id": "vd-5542",
+      "nilai": 22354163000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Poli II",
+      "vendor_id": "vd-4772",
+      "nilai": 20550053821,
+      "tahun": 2021
+    },
+    {
       "nama": "Pembangunan Jalan Ngandong - Pijiharjo (Dana DAK) Kecamatan Eromoko/Manyaran Kabupaten Wonogiri",
-      "vendor_id": "vd-1470",
+      "vendor_id": "vd-4727",
       "nilai": 16779089514,
       "tahun": 2023
     },
     {
+      "nama": "PENINGKATAN JALAN LINGKAR KOTA WONOGIRI ( SEGMEN 2 )",
+      "vendor_id": "vd-5264",
+      "nilai": 16029075554,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN GIRIWOYO - PIDEKSO (LANJUTAN) KECAMATAN GIRIWOYO",
+      "vendor_id": "vd-5591",
+      "nilai": 15970384509,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN SUCI - GAMBIRMANIS - JOHO KECAMATAN PRACIMANTORO",
+      "vendor_id": "vd-5320",
+      "nilai": 15193154302,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN LINGKAR KOTA WONOGIRI KECAMATAN WONOGIRI/SELOGIRI",
+      "vendor_id": "vd-5503",
+      "nilai": 14562679581,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN GENENGHARJO - WIROKO KECAMATAN TIRTOMOYO",
+      "vendor_id": "vd-5267",
+      "nilai": 14081815362,
+      "tahun": 2019
+    },
+    {
       "nama": "Pembangunan Jalan Giriwoyo - Pidekso (Dana Banprov) Kecamatan Giriwoyo Kabupaten Wonogiri",
-      "vendor_id": "vd-0478",
+      "vendor_id": "vd-1490",
       "nilai": 14051473000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Bangunan Gedung Kantor (Pembangunan Gedung Dinas Kesehatan Kabupaten Wonogiri)",
-      "vendor_id": "vd-0478",
-      "nilai": 12549300000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Jalan Pracimantoro - Gedang Klutuk (Dana Banprov) Kecamatan Pracimantoro Kabupaten Wonogiri",
-      "vendor_id": "vd-1652",
-      "nilai": 9553152797,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Jalan Giribelah - Bayemharjo ( Dana Banprov) Kecamatan Giritontro Kabupaten Wonogiri",
-      "vendor_id": "vd-0478",
-      "nilai": 9515946000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Jalan Hargosari - Purwoharjo (Dana DAK) Kecamatan Tirtomoyo/Karangtengah Kabupaten Wonogiri",
-      "vendor_id": "vd-0752",
-      "nilai": 7697856933,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Jalan Sejati - Bayemharjo (Dana DAK) Kecamatan Giriwoyo/Giritontro Kabupaten Wonogiri",
-      "vendor_id": "vd-0569",
-      "nilai": 7677857558,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Jalan Brenggolo - Sidorejo (DAU Fiskal) Kecamatan Jatiroto/Tirtomoyo Kabupaten Wonogiri",
-      "vendor_id": "vd-0574",
-      "nilai": 6073949814,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pemeliharaan Berkala Jalan Gedawung - Gombong ( DAU Fiskal) Kecamatan Kismantoro Kabupaten Wonogiri",
-      "vendor_id": "vd-0664",
-      "nilai": 5977861000,
       "tahun": 2023
     }
   ]

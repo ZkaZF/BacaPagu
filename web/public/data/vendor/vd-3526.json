@@ -1,0 +1,45 @@
+{
+  "id": "vd-3526",
+  "nama": "CV. SUGEH BEJO",
+  "n_kontrak": 4,
+  "total_nilai": 1257816000,
+  "rasio_rata_rata": 0.9769,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 909216000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 348600000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Persediaan untuk dijual/diserahkan-Persediaan untuk dijual/diserahkan kepada masyarakat (PENGADAAN SAPI PFH BETINA dan PENGADAAN SAPI SIMENTAL BETINA)",
+      "agency_id": "ag-0032",
+      "nilai": 457747500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Sapi Perah (Pengembangan kawasan budidaya sapi perah (5 kelompok) @5 ekor/klp)",
+      "agency_id": "ag-0036",
+      "nilai": 348600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Ternak Sapi Perah PFH Betina",
+      "agency_id": "ag-0032",
+      "nilai": 251248500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Ternak Sapi Perah dan PFH Betina",
+      "agency_id": "ag-0032",
+      "nilai": 200220000,
+      "tahun": 2020
+    }
+  ]
+}

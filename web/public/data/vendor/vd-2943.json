@@ -1,0 +1,91 @@
+{
+  "id": "vd-2943",
+  "nama": "CV PUTRA JAYA",
+  "n_kontrak": 12,
+  "total_nilai": 18051696067,
+  "rasio_rata_rata": 0.9296,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 12606060243
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 3975276761
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 1045071000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 425288063
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Purwodeso - Petanahan",
+      "agency_id": "ag-0012",
+      "nilai": 5440792281,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan Kabekelan - Lembupurwo (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 5162939358,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN MAYONG KIDUL - PAREN KEC. MAYONG KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1989017338,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan drainase jalan Rengging - Ngasem (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 994973030,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan ngeling - rengging (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 991286393,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jembatan pada Ruas Jalan Meles - Banjareja",
+      "agency_id": "ag-0012",
+      "nilai": 968868244,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Korwil Kec.  Petanahan",
+      "agency_id": "ag-0012",
+      "nilai": 736940989,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Benowo",
+      "agency_id": "ag-0025",
+      "nilai": 500500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Gorong - Gorong Ruas Bruno-Kepil Cs",
+      "agency_id": "ag-0036",
+      "nilai": 425288063,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas rusak sedang beserta perabotnya SMP Negeri 1 Grogol (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 306339000,
+      "tahun": 2022
+    }
+  ]
+}

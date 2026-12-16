@@ -1,0 +1,39 @@
+{
+  "id": "vd-3075",
+  "nama": "cv rajendra construction",
+  "n_kontrak": 3,
+  "total_nilai": 2784967395,
+  "rasio_rata_rata": 0.8199,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 2176987000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 607980395
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Insfrasruktur Taman Wisata Sejarah",
+      "agency_id": "ag-0032",
+      "nilai": 1615617000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Medayu - Kedungringin (ruas 081)",
+      "agency_id": "ag-0023",
+      "nilai": 607980395,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Kecamatan Sidorejo (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 561370000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,28 +1,81 @@
 {
   "id": "vd-0952",
-  "nama": "CV.PUTRA PERDANA",
-  "n_kontrak": 2,
-  "total_nilai": 1685506914,
-  "rasio_rata_rata": 0.8994,
+  "nama": "CV BLORA MITRA UTAMA",
+  "n_kontrak": 13,
+  "total_nilai": 8233310379,
+  "rasio_rata_rata": 0.9535,
   "instansi": [
     {
-      "agency_id": "ag-0003",
-      "n": 2,
-      "nilai": 1685506914
+      "agency_id": "ag-0004",
+      "n": 12,
+      "nilai": 7651888741
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 581421638
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Instalasi Bedah Sentral (IBS) dan Penghubung Selasar Rawat Inap - ICU",
-      "agency_id": "ag-0003",
-      "nilai": 1341944323,
+      "nama": "Peningkatan Jalan Sumengko - Sumberagung Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 1386884692,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Longsoran Ruas Jalan Soko - Karang",
+      "agency_id": "ag-0004",
+      "nilai": 1208675638,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Soko - Karang Kec. Jepon/Bogorejo",
+      "agency_id": "ag-0004",
+      "nilai": 1076029608,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan gedung kantor",
+      "agency_id": "ag-0004",
+      "nilai": 901074609,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Produksi dan Drainase Jalan Lingkungan TPI Karanganyar",
+      "agency_id": "ag-0022",
+      "nilai": 581421638,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Sender Pengaman Jalan DPU Tersono - Sumurbanger (Kalimas Dk. Damyak Ds. Boja) Kecamatan Tersono",
-      "agency_id": "ag-0003",
-      "nilai": 343562591,
+      "nama": ". Penanganan Longsoran Ruas Jalan Japah - Tunjungan Kec. Japah/Tunjungan Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 553894594,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Bangkle Kec. Blora (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 501140888,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan ngilen - plosorejo - cungkup",
+      "agency_id": "ag-0004",
+      "nilai": 402194760,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Bangsri Kec. Jepon (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 357726930,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaling/Drainase Jl.Delima Kel.Mlangsen Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 356653541,
+      "tahun": 2019
     }
   ]
 }

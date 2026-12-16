@@ -1,0 +1,34 @@
+{
+  "id": "vd-4464",
+  "nama": "PT.ADYATMA DAYA JAPA",
+  "n_kontrak": 3,
+  "total_nilai": 7533927875,
+  "rasio_rata_rata": 0.9704,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 7533927875
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Mulsa Untuk Tanaman Bawang Putih",
+      "agency_id": "ag-0016",
+      "nilai": 4909943500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Benih Bawang Putih",
+      "agency_id": "ag-0016",
+      "nilai": 2190000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mulsa Cabai",
+      "agency_id": "ag-0016",
+      "nilai": 433984375,
+      "tahun": 2019
+    }
+  ]
+}

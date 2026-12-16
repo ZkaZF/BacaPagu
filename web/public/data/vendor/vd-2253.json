@@ -1,0 +1,86 @@
+{
+  "id": "vd-2253",
+  "nama": "CV. MAJU JAYA",
+  "n_kontrak": 10,
+  "total_nilai": 15238091444,
+  "rasio_rata_rata": 0.9434,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 11729397064
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 3242332380
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 266362000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Ngandong - Pijiharjo (Lanjutan) (Dana Banprov) Kecamatan Eromoko/Manyaran Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 4442607397,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Kerdu - Waleng ( DAU) Kecamatan Ngadirojo/Girimarto Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3316192000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Wonokerto - Wonoharjo Kecamatan Wonogiri (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 2949042667,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan Longsoran Anak Sungai Lusi Desa Tempurejo Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1828710171,
+      "tahun": 2019
+    },
+    {
+      "nama": "PAKET 9 - REHABILITASI RUANG PERPUSTAKAAN, RUANG KEPALA SEKOLAH, RUANG TATA USAHA DAN JAMBAN PADA SMPN 3 NGADIROJO DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 1021555000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Kunduran - Bakah",
+      "agency_id": "ag-0004",
+      "nilai": 434557500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Longsoran Ruas Jalan bacem - Karang",
+      "agency_id": "ag-0004",
+      "nilai": 367952012,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Lawungan",
+      "agency_id": "ag-0004",
+      "nilai": 318188925,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Indoor SMPN 1 Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 292923772,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dan toilet (jamban) SD NEGERI RENGAS (DAK SD)",
+      "agency_id": "ag-0018",
+      "nilai": 266362000,
+      "tahun": 2022
+    }
+  ]
+}

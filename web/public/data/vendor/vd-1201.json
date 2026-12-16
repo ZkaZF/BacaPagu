@@ -1,0 +1,62 @@
+{
+  "id": "vd-1201",
+  "nama": "CV.DAYA DASA PUTRA",
+  "n_kontrak": 6,
+  "total_nilai": 3257582860,
+  "rasio_rata_rata": 0.8898,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1772386384
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 1166000000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 319196476
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Klapagading - ranjingan Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 748726882,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kramatsari I Lanjutan",
+      "agency_id": "ag-0031",
+      "nilai": 626000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan rehabilitasi coldstorage lebih kecil atau sama dengan 100 ton",
+      "agency_id": "ag-0031",
+      "nilai": 540000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Rumah Jabatan Kejari Purwokerto Jalan Adyaksa",
+      "agency_id": "ag-0002",
+      "nilai": 534247905,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kecila - Sibalung",
+      "agency_id": "ag-0002",
+      "nilai": 489411597,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rekonstruksi Pascabencana Desa Bongas",
+      "agency_id": "ag-0019",
+      "nilai": 319196476,
+      "tahun": 2021
+    }
+  ]
+}

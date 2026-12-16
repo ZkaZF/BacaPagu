@@ -1,0 +1,40 @@
+{
+  "id": "vd-2417",
+  "nama": "CV MITRA KARYA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 4208566630,
+  "rasio_rata_rata": 0.9678,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 4,
+      "nilai": 4208566630
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Saluran Drainase Jalan Kota",
+      "agency_id": "ag-0030",
+      "nilai": 2118520336,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Kedungsari (4 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 1012349297,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pembangunan jembatan di kel panjang",
+      "agency_id": "ag-0030",
+      "nilai": 539696611,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Talud Sungai Kelurahan Panjang",
+      "agency_id": "ag-0030",
+      "nilai": 538000386,
+      "tahun": 2019
+    }
+  ]
+}

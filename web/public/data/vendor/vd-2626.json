@@ -1,0 +1,63 @@
+{
+  "id": "vd-2626",
+  "nama": "CV. NUGRAHA MITRA PRATAMA",
+  "n_kontrak": 7,
+  "total_nilai": 7909039344,
+  "rasio_rata_rata": 0.8102,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 7519127329
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 389912015
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan sarpras lingkungan permukiman di Kelurahan Plamongansari Kecamatan Pedurungan",
+      "agency_id": "ag-0033",
+      "nilai": 1681900000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Kolam Retensi Mukdul II (lanjutan)",
+      "agency_id": "ag-0033",
+      "nilai": 1544000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi SDN Tambakrejo 03",
+      "agency_id": "ag-0033",
+      "nilai": 1490998559,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kantor dan Balai Kelurahan Pleburan",
+      "agency_id": "ag-0033",
+      "nilai": 1068900899,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas Sekolah SMP NEGERI 10 SEMARANG (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 936112863,
+      "tahun": 2021
+    },
+    {
+      "nama": "Shelter Feeder",
+      "agency_id": "ag-0033",
+      "nilai": 797215008,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hadiah Lomba/Penghargaan/Suvenir  Perbaikan dan Pembangunan Prasarana dan Sarana (Hadiah Lomba Hari Habitat Juara 3)",
+      "agency_id": "ag-0036",
+      "nilai": 389912015,
+      "tahun": 2021
+    }
+  ]
+}

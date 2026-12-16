@@ -1,0 +1,34 @@
+{
+  "id": "vd-3813",
+  "nama": "CV. TUNGGAL SEKAWAN",
+  "n_kontrak": 3,
+  "total_nilai": 1529205126,
+  "rasio_rata_rata": 0.8154,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 1529205126
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Drainase dan Gorong- Gorong Lingkungan Kota Mungkid",
+      "agency_id": "ag-0016",
+      "nilai": 1074513834,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan jar. jalan-bangunan pelengkap kawasan permukiman kumuh Madusari",
+      "agency_id": "ag-0016",
+      "nilai": 253664049,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Jombor",
+      "agency_id": "ag-0016",
+      "nilai": 201027243,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-1775",
+  "nama": "CV. JAKASUTRA JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 5246199216,
+  "rasio_rata_rata": 0.8227,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 5246199216
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Ikan PPC Tahap II Kab. Cilacap (Bankeu)",
+      "agency_id": "ag-0007",
+      "nilai": 3568379941,
+      "tahun": 2023
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Cikalong",
+      "agency_id": "ag-0007",
+      "nilai": 538372962,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan jalan rigid tambaksari - Tagog Kec. Kedungreja (587)",
+      "agency_id": "ag-0007",
+      "nilai": 518000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Gintungreja Kecamatan Gandrungmangu",
+      "agency_id": "ag-0007",
+      "nilai": 313313313,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mebelair SMP Wilayah Timur",
+      "agency_id": "ag-0007",
+      "nilai": 308133000,
+      "tahun": 2021
+    }
+  ]
+}

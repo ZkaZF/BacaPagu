@@ -1,0 +1,46 @@
+{
+  "id": "vd-4305",
+  "nama": "LOCH DJINAWIE",
+  "n_kontrak": 5,
+  "total_nilai": 5247808799,
+  "rasio_rata_rata": 0.9872,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 5247808799
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Poros Geneng - Rengging (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1990000393,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan Rumah Nelayan Kedungmalang",
+      "agency_id": "ag-0010",
+      "nilai": 911000251,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sinanggul - Slagi (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 831454759,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan kantor DINSOSPERMASDES Kabupaten Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 767849372,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN KUANYAR - PELANG KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 747504024,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "vd-4830",
+  "nama": "PT. GARIS PUTIH SEJAJAR",
+  "n_kontrak": 9,
+  "total_nilai": 12163647355,
+  "rasio_rata_rata": 0.9216,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 9,
+      "nilai": 12163647355
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Pembangunan Flyover Ganefo ( Mranggen ) Ruas Semarang - Godong ( Kabupaten Demak ) ( Kontrak Tahun Jamak )",
+      "agency_id": "ag-0036",
+      "nilai": 2094950000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Peningkatan Jalan Bidang Pelaksana Jalan Wilayah Barat",
+      "agency_id": "ag-0036",
+      "nilai": 2093249655,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengawasan Peningkatan & Preservasi Jalan Bidang Pelaksana Jalan Wilayah Timur 1",
+      "agency_id": "ag-0036",
+      "nilai": 1717260600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan (Pengawasan Jalan dan Jembatan BPJ Wilayah Pati)",
+      "agency_id": "ag-0036",
+      "nilai": 1232935000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 1057757800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 1019617500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan (Pengawasan Jalan dan Jembatan BPJ Wilayah Purwodadi)",
+      "agency_id": "ag-0036",
+      "nilai": 1006005000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Pati",
+      "agency_id": "ag-0036",
+      "nilai": 1001327800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Peningkatan Jalan Bidang Pelaksana Jalan Wilayah Barat 2",
+      "agency_id": "ag-0036",
+      "nilai": 940544000,
+      "tahun": 2022
+    }
+  ]
+}

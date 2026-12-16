@@ -1,34 +1,106 @@
 {
   "id": "vd-0253",
-  "nama": "cv.beringin makmur",
-  "n_kontrak": 3,
-  "total_nilai": 1061038888,
-  "rasio_rata_rata": 0.9714,
+  "nama": "CV.ADHI LAKSANA",
+  "n_kontrak": 17,
+  "total_nilai": 7698517296,
+  "rasio_rata_rata": 0.89,
   "instansi": [
     {
+      "agency_id": "ag-0024",
+      "n": 8,
+      "nilai": 3553202535
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 1205337740
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 1180467112
+    },
+    {
       "agency_id": "ag-0022",
-      "n": 3,
-      "nilai": 1061038888
+      "n": 1,
+      "nilai": 550381538
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 531613165
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 462564018
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 214951188
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Bogorejo Kec. Sumber (DAK)",
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) di HP 00001 Kel. Mojo Kec. Pasarkliwon (DAK Reguler)",
+      "agency_id": "ag-0034",
+      "nilai": 974349145,
+      "tahun": 2022
+    },
+    {
+      "nama": "PAKET 3 - Rehabilitasi Ruang Kelas SDN 1 Doho Kec. Girimarto, SDN 2 Sanan Kec. Girimarto, SDN 2 Semagar Duwur Kec. Girimarto, dan SDN 2 Sidokarto Kec. Girimarto Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 670143740,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan sumur dalam terlindungi/broncaptering Desa Sendangmulyo Kecamatan Bulu  Kab.Rembang (DAK)",
       "agency_id": "ag-0022",
-      "nilai": 386767039,
+      "nilai": 550381538,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Purworejo Kec. Kaliori (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 382926537,
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Pandak, Sidoharjo",
+      "agency_id": "ag-0024",
+      "nilai": 545724000,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkat kerusakan minimal sedang beserta perabotnya SMP AL YAQIN SLUKE (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 291345312,
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Krikilan, Kecamtan Kalijambe",
+      "agency_id": "ag-0024",
+      "nilai": 545586000,
       "tahun": 2023
+    },
+    {
+      "nama": "PAKET 8 - REHABILITASI RUANG KELAS, RUANG PERPUSTAKAAN DAN JAMBAN PADA SMPN 2 BULUKERTO DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 535194000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Sambi, Kecamatan Sambirejo",
+      "agency_id": "ag-0024",
+      "nilai": 522124000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Peleman, Kecamatan Gemolong)",
+      "agency_id": "ag-0024",
+      "nilai": 489865000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan Jaringan Perpipaan Desa Palon Kecamatan Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 462564018,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Pagak, Kecamatan Sumberlawang)",
+      "agency_id": "ag-0024",
+      "nilai": 447043000,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "vd-0502",
+  "nama": "cv. anugerah putra",
+  "n_kontrak": 4,
+  "total_nilai": 3235602914,
+  "rasio_rata_rata": 0.6547,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 3235602914
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi D.I BENDO Ds. Purworejo, Ds. Purwodadi Kec. Margoyoso - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 1558139166,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang - SMPN 2 Margorejo",
+      "agency_id": "ag-0017",
+      "nilai": 650419180,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi D.I. SONOREJO Desa Sonorejo Kec. Jakenan",
+      "agency_id": "ag-0017",
+      "nilai": 600047965,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi jaringan Irigasi D.I. KEDUNGTELO Desa Wangunrejo Kec. Margorejo (Dana Bantuan Keuangan Sarana dan Prasarana Prov. Jateng",
+      "agency_id": "ag-0017",
+      "nilai": 426996603,
+      "tahun": 2020
+    }
+  ]
+}

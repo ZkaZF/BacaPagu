@@ -1,0 +1,46 @@
+{
+  "id": "vd-3398",
+  "nama": "CV.SETIAJI",
+  "n_kontrak": 5,
+  "total_nilai": 1379152135,
+  "rasio_rata_rata": 0.9938,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 5,
+      "nilai": 1379152135
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan tangki septik skala individual Desa PURWOREJO Kecamatan Bonang (APBD)",
+      "agency_id": "ag-0008",
+      "nilai": 306010303,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN TALUD RW. 3 DESA KARANGTOWO KECAMATAN KARANG TENGAH KAB. DEMAK",
+      "agency_id": "ag-0008",
+      "nilai": 298480790,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan tangki septik skala individual Desa RUWIT Kecamatan Wedung (APBD)",
+      "agency_id": "ag-0008",
+      "nilai": 276635922,
+      "tahun": 2022
+    },
+    {
+      "nama": "Betonisasi jalan dukun Klitih desa dukun Kec Karangtengah",
+      "agency_id": "ag-0008",
+      "nilai": 249032500,
+      "tahun": 2019
+    },
+    {
+      "nama": "BETONISASI JALAN DUKUN-KLITIH DESA DUKUN KEC. KARANG TENGAH (Lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 248992620,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "vd-4348",
+  "nama": "METAL GROUP CONSTRUCTION",
+  "n_kontrak": 9,
+  "total_nilai": 18230336657,
+  "rasio_rata_rata": 0.8545,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 9418186379
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 8812150278
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fasilitasi Sembako Murah Eks Karesidenan Surakarta 59450 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 4451318750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bahan Baku Material",
+      "agency_id": "ag-0033",
+      "nilai": 4439272860,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Sembako Murah Eks. Karesidenan Semarang 40600 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 2874886000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN SALURAN KAWASAN KLIPANG",
+      "agency_id": "ag-0033",
+      "nilai": 2286581817,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN SALURAN IMAM BONJOL",
+      "agency_id": "ag-0033",
+      "nilai": 1394206991,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan Konstruksi",
+      "agency_id": "ag-0036",
+      "nilai": 1293181829,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Lapangan Panahan",
+      "agency_id": "ag-0036",
+      "nilai": 798799800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Produksi LPB (lapis pondasi agregat kelas B) terkirim ke lokasi pekerjaan",
+      "agency_id": "ag-0033",
+      "nilai": 375886210,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sport Center Kel. Podorejo",
+      "agency_id": "ag-0033",
+      "nilai": 316202400,
+      "tahun": 2023
+    }
+  ]
+}

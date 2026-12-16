@@ -1,0 +1,52 @@
+{
+  "id": "vd-4427",
+  "nama": "PRADIPTA WIJAYA",
+  "n_kontrak": 6,
+  "total_nilai": 4730059735,
+  "rasio_rata_rata": 0.9786,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 6,
+      "nilai": 4730059735
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sawangan - Tipar",
+      "agency_id": "ag-0002",
+      "nilai": 2485100480,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Krapyak - Ciwera",
+      "agency_id": "ag-0002",
+      "nilai": 648800000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan jalan Wangon - Parungkamal",
+      "agency_id": "ag-0002",
+      "nilai": 498993609,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Halaman Kantor Sarpras Halaman SPN",
+      "agency_id": "ag-0002",
+      "nilai": 485000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas & Ruang Pimpinan/Kepala Sekolah SMP N 1 Karanglewas",
+      "agency_id": "ag-0002",
+      "nilai": 379665646,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling, Pemeliharaan Gedung dan Pemeliharaan Sarana Prasarana TK Negeri Purwokerto Timur",
+      "agency_id": "ag-0002",
+      "nilai": 232500000,
+      "tahun": 2023
+    }
+  ]
+}

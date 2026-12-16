@@ -1,0 +1,74 @@
+{
+  "id": "vd-0466",
+  "nama": "CV. ANGGREK JINGGA",
+  "n_kontrak": 8,
+  "total_nilai": 8903818211,
+  "rasio_rata_rata": 0.9253,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 6,
+      "nilai": 8315318211
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 298100000
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 290400000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Makanan dan Minuman Pasien Paket 2",
+      "agency_id": "ag-0018",
+      "nilai": 1823078468,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman Pasien",
+      "agency_id": "ag-0018",
+      "nilai": 1793366655,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan Makan dan Minum",
+      "agency_id": "ag-0018",
+      "nilai": 1647365000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan Makan dan Minum",
+      "agency_id": "ag-0018",
+      "nilai": 1574144055,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman Non Pasien Paket 2",
+      "agency_id": "ag-0018",
+      "nilai": 1134004033,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja makanan dan minuman peserta pelatihan tenaga kerja berbasis kompetensi",
+      "agency_id": "ag-0018",
+      "nilai": 343360000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Cetak Untuk Pendataan Pemilih Pilkades",
+      "agency_id": "ag-0013",
+      "nilai": 298100000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penerbitan Media Daerah Majalah Kiprah",
+      "agency_id": "ag-0021",
+      "nilai": 290400000,
+      "tahun": 2020
+    }
+  ]
+}

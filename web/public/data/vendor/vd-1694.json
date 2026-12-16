@@ -1,0 +1,34 @@
+{
+  "id": "vd-1694",
+  "nama": "CV.ILHAM ELEKTRIKA",
+  "n_kontrak": 3,
+  "total_nilai": 1121079364,
+  "rasio_rata_rata": 0.99,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 1121079364
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Pemeliharaan PJU",
+      "agency_id": "ag-0008",
+      "nilai": 593121195,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan JUT Blok Ringin / TPA Sampah ke Cek Dam Desa Wonoketingal, Kec. Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 291322134,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan antar Desa Bantengmati - Geneng dengan Beton",
+      "agency_id": "ag-0008",
+      "nilai": 236636035,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "vd-0355",
+  "nama": "CV. AKBAR",
+  "n_kontrak": 9,
+  "total_nilai": 10058200766,
+  "rasio_rata_rata": 0.9012,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 9,
+      "nilai": 10058200766
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Empu Sedah",
+      "agency_id": "ag-0014",
+      "nilai": 4618961766,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi GOR Gelarsena Desa Jonggrangan, Kec. Klaten Utara KAB. KLATEN",
+      "agency_id": "ag-0014",
+      "nilai": 1958062000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Trotoar Jalan Mayor Kusmanto",
+      "agency_id": "ag-0014",
+      "nilai": 1467000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Kantor Kecamatan Trucuk",
+      "agency_id": "ag-0014",
+      "nilai": 487755000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Tukuman",
+      "agency_id": "ag-0014",
+      "nilai": 367000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM di Desa Paseban Kec. Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 360734000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 6",
+      "agency_id": "ag-0014",
+      "nilai": 332000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 6",
+      "agency_id": "ag-0014",
+      "nilai": 270688000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jaringan Air Minum Desa Troketon Kec. Pedan",
+      "agency_id": "ag-0014",
+      "nilai": 196000000,
+      "tahun": 2019
+    }
+  ]
+}

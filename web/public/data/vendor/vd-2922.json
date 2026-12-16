@@ -1,0 +1,70 @@
+{
+  "id": "vd-2922",
+  "nama": "CV. PUTRA ASIH",
+  "n_kontrak": 9,
+  "total_nilai": 5659482310,
+  "rasio_rata_rata": 0.9528,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 9,
+      "nilai": 5659482310
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN SRAGI - KETANON AGENG",
+      "agency_id": "ag-0018",
+      "nilai": 2388179000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Jaringan Irigasi DI Asahan Desa Bubak Kec. Kandangserang",
+      "agency_id": "ag-0018",
+      "nilai": 547690000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Batursari Krompeng",
+      "agency_id": "ag-0018",
+      "nilai": 497286310,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sistem Drainase Ds. karangjompo Kec. Tirto",
+      "agency_id": "ag-0018",
+      "nilai": 496430000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri  Krandegan",
+      "agency_id": "ag-0018",
+      "nilai": 477400000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban) SD Negeri 03 Garungwiyoro",
+      "agency_id": "ag-0018",
+      "nilai": 384450000,
+      "tahun": 2021
+    },
+    {
+      "nama": "RKB MIS Ngaliyan Kec. Tirto",
+      "agency_id": "ag-0018",
+      "nilai": 325160000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI 01 LAMBUR",
+      "agency_id": "ag-0018",
+      "nilai": 297600000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD NEGERI 02 PEDAWANG (DAK SD)",
+      "agency_id": "ag-0018",
+      "nilai": 245287000,
+      "tahun": 2022
+    }
+  ]
+}

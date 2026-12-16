@@ -1,27 +1,45 @@
 {
   "id": "vd-0359",
-  "nama": "CV CITRA ABIPRAYA",
-  "n_kontrak": 2,
-  "total_nilai": 5094239000,
-  "rasio_rata_rata": 0.9792,
+  "nama": "CV. AKSA MANDIRI SEJAHTERA",
+  "n_kontrak": 5,
+  "total_nilai": 5704692911,
+  "rasio_rata_rata": 0.9399,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 2,
-      "nilai": 5094239000
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 5704692911
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Gedongan - Butuh",
-      "agency_id": "ag-0024",
-      "nilai": 3442846000,
-      "tahun": 2023
+      "nama": "PEKERJAAN KONSTRUKSI GEDUNG PLAZA KULINER (JATIMALANG) (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 1862390140,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Jalan Nglebak - Jambanan",
-      "agency_id": "ag-0024",
-      "nilai": 1651393000,
+      "nama": "Pembangunan Gedung Kelurahan Tambakrejo",
+      "agency_id": "ag-0021",
+      "nilai": 1565699039,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Poros Desa Paket 2",
+      "agency_id": "ag-0021",
+      "nilai": 1549644103,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Puskesmas Bragolan",
+      "agency_id": "ag-0021",
+      "nilai": 489610448,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Pekerjaan Konstruksi Loket Retribusi Goa Seplawan)",
+      "agency_id": "ag-0021",
+      "nilai": 237349181,
       "tahun": 2023
     }
   ]

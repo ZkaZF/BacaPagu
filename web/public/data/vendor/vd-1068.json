@@ -1,0 +1,46 @@
+{
+  "id": "vd-1068",
+  "nama": "CV. Cakra Buana Mandiri",
+  "n_kontrak": 5,
+  "total_nilai": 3859552528,
+  "rasio_rata_rata": 0.9606,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 3859552528
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gumawang - Kepatihan - Bebel Desa Kepatihan",
+      "agency_id": "ag-0018",
+      "nilai": 1840739441,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Agregat",
+      "agency_id": "ag-0018",
+      "nilai": 1073204000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru dan Pembangunan Pagar SMP NEGERI 5 SRAGI",
+      "agency_id": "ag-0018",
+      "nilai": 398211000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas  SD NEGERI 02 DOMIYANG",
+      "agency_id": "ag-0018",
+      "nilai": 299038087,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP NEGERI 3 SRAGI",
+      "agency_id": "ag-0018",
+      "nilai": 248360000,
+      "tahun": 2023
+    }
+  ]
+}

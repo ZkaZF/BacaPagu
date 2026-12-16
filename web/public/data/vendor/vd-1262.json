@@ -1,0 +1,57 @@
+{
+  "id": "vd-1262",
+  "nama": "CV. DIENG PERDANA",
+  "n_kontrak": 6,
+  "total_nilai": 22768743100,
+  "rasio_rata_rata": 0.9421,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 16153364802
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 6615378298
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Karanggayam - Kebakalan Kabupaten Kebumen (Banprov)",
+      "agency_id": "ag-0012",
+      "nilai": 9880873000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Buntu - Kroya - Slarang",
+      "agency_id": "ag-0036",
+      "nilai": 6615378298,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Wonoharjo - Giyanti",
+      "agency_id": "ag-0012",
+      "nilai": 2472250000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Selokerto - Buayan (DAU)",
+      "agency_id": "ag-0012",
+      "nilai": 2375870446,
+      "tahun": 2021
+    },
+    {
+      "nama": "Persiapan Peningkatan  Jalan Pagebangan-Somagede",
+      "agency_id": "ag-0012",
+      "nilai": 1209645432,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Arjowinangun - Indrosari (Ds. Arjowinangun)",
+      "agency_id": "ag-0012",
+      "nilai": 214725924,
+      "tahun": 2021
+    }
+  ]
+}

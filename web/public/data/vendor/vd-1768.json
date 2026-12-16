@@ -1,0 +1,45 @@
+{
+  "id": "vd-1768",
+  "nama": "CV. JADI PUTRA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 1440377703,
+  "rasio_rata_rata": 0.8254,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1112902217
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 327475486
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Rehabilitasi SDN Plalangan 03",
+      "agency_id": "ag-0033",
+      "nilai": 543415869,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lapangan Volley Pasir",
+      "agency_id": "ag-0036",
+      "nilai": 327475486,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konstruksi BPP Ngaliyan",
+      "agency_id": "ag-0033",
+      "nilai": 310000744,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Gedung BPP DAK FISIK (BPP NGALIYAN)",
+      "agency_id": "ag-0033",
+      "nilai": 259485604,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "vd-4913",
+  "nama": "PT. INDOFARMA GLOBAL MEDIKA CAB. SEMARANG",
+  "n_kontrak": 9,
+  "total_nilai": 52665995244,
+  "rasio_rata_rata": 0.859,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 22652178450
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 19379470000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 6722100000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 1358477520
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 931288270
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 873726191
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 460500000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 288254813
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Ruang IBS",
+      "agency_id": "ag-0032",
+      "nilai": 19379470000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan PMT Balita Kurus (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 12110784840,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan PMT Balita Kurus (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 10541393610,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan IPAL (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 6722100000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Obat DAK (Tender)",
+      "agency_id": "ag-0001",
+      "nilai": 1358477520,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Paket Obat XI DAK",
+      "agency_id": "ag-0010",
+      "nilai": 931288270,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja  bahan obat - obatan manusia",
+      "agency_id": "ag-0027",
+      "nilai": 873726191,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Obat",
+      "agency_id": "ag-0026",
+      "nilai": 460500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "BELANJA BAHAN HABIS PAKAI RAPID HBSG",
+      "agency_id": "ag-0008",
+      "nilai": 288254813,
+      "tahun": 2019
+    }
+  ]
+}

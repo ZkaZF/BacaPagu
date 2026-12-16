@@ -1,0 +1,56 @@
+{
+  "id": "vd-4891",
+  "nama": "pt. hendra jaya solo",
+  "n_kontrak": 5,
+  "total_nilai": 6879036171,
+  "rasio_rata_rata": 0.9549,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 4831130460
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 1234500930
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 813404781
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemeliharaan  PJU Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 2631130460,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Rutin PJU Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 2200000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Alat/Bahan untuk Kegiatan Kantor-Alat Listrik",
+      "agency_id": "ag-0014",
+      "nilai": 1234500930,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan LPJU Lingkungan Se Kota Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 438414369,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin LPJU Sekota Salatiga (Pemasangan)",
+      "agency_id": "ag-0032",
+      "nilai": 374990412,
+      "tahun": 2022
+    }
+  ]
+}

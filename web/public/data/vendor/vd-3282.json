@@ -1,0 +1,46 @@
+{
+  "id": "vd-3282",
+  "nama": "CV. SAR GEDE",
+  "n_kontrak": 5,
+  "total_nilai": 4389995500,
+  "rasio_rata_rata": 0.9943,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 4389995500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan dan drainase Poros Desa Jambu Timur - Slagi Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1243753500,
+      "tahun": 2019
+    },
+    {
+      "nama": "PELEBARAN JALAN GUYANGAN - KRASAK KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 995060000,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN PRINGTULIS - NALUMSARI",
+      "agency_id": "ag-0010",
+      "nilai": 978842700,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Tlaseh ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 625078300,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Slagi - Jambu Timur (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 547261000,
+      "tahun": 2021
+    }
+  ]
+}

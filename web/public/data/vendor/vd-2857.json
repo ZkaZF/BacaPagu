@@ -1,0 +1,34 @@
+{
+  "id": "vd-2857",
+  "nama": "cv primadaya sentosa",
+  "n_kontrak": 3,
+  "total_nilai": 2762780778,
+  "rasio_rata_rata": 0.9033,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 2762780778
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penguatan tebing sungai dan peninggian bronjong aliran kali Sengkarang ruas tebing Pesantunan - Madukaran",
+      "agency_id": "ag-0018",
+      "nilai": 1877424000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Api-api - Pecakaran",
+      "agency_id": "ag-0018",
+      "nilai": 690109000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Perpustakaan MTS Rifaiyah Kesesi",
+      "agency_id": "ag-0018",
+      "nilai": 195247778,
+      "tahun": 2021
+    }
+  ]
+}

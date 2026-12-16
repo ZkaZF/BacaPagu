@@ -1,0 +1,76 @@
+{
+  "id": "vd-2607",
+  "nama": "CV. NIRWANA",
+  "n_kontrak": 11,
+  "total_nilai": 14466277204,
+  "rasio_rata_rata": 0.9807,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 11,
+      "nilai": 14466277204
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kapasitas Struktur Jalan Tompak - Cepogo (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 7205814171,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Cepresan-Kemusu",
+      "agency_id": "ag-0005",
+      "nilai": 1978115958,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Serba Guna Desa Bolo Kec. Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 989917794,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Poros Desa Bengle-Gunungsari",
+      "agency_id": "ag-0005",
+      "nilai": 794926531,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Nampu - Kedungombo",
+      "agency_id": "ag-0005",
+      "nilai": 704213985,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dan toilet (jamban) SMP NEGERI 1 JUWANGI",
+      "agency_id": "ag-0005",
+      "nilai": 577531303,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA), ruang laboratorium komputer, ruang UKS, toilet (jamban) SMP NEGERI 1 WONOSEGORO",
+      "agency_id": "ag-0005",
+      "nilai": 551956993,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kopyah (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 543787579,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna Desa Bolo  kec Wonosegoro (tahab II/Lanjutan)",
+      "agency_id": "ag-0005",
+      "nilai": 395856614,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas  SD NEGERI 2 BOJONG  WONOSAMODRO",
+      "agency_id": "ag-0005",
+      "nilai": 391845819,
+      "tahun": 2022
+    }
+  ]
+}

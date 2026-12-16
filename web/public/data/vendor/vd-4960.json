@@ -1,0 +1,74 @@
+{
+  "id": "vd-4960",
+  "nama": "PT. JILANUSA BANGUN PERSADA",
+  "n_kontrak": 8,
+  "total_nilai": 65002497060,
+  "rasio_rata_rata": 0.9911,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 6,
+      "nilai": 58528134876
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 3480077860
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 2994284324
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Laborat dan ICU RSUD Karangawen",
+      "agency_id": "ag-0008",
+      "nilai": 34616466260,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Surodadi - Morodemak ( DAK Penugasan )",
+      "agency_id": "ag-0008",
+      "nilai": 6722422474,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Embung Desa Kenduren Kec. Wedung (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 4985900614,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan gedung BPN Kabupaten Demak",
+      "agency_id": "ag-0008",
+      "nilai": 4925230210,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja penambahan gedung/ruang baru Puskesmas Mranggen 3 (DAK Fisik Reguler)",
+      "agency_id": "ag-0008",
+      "nilai": 3712619938,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Buyaran - Guntur (Ruas No. 21) (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 3565495380,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Blimbing Desa Blimbing Kecamatan Boja",
+      "agency_id": "ag-0013",
+      "nilai": 3480077860,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE DAN TROTOAR RUAS JALAN PAHLAWAN KEC. PATI KAB. PATI (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 2994284324,
+      "tahun": 2019
+    }
+  ]
+}

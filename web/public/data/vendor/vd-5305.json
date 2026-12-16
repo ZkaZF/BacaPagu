@@ -1,0 +1,44 @@
+{
+  "id": "vd-5305",
+  "nama": "PT. RAHARJA MULIA",
+  "n_kontrak": 3,
+  "total_nilai": 10478086773,
+  "rasio_rata_rata": 0.9426,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 4081411000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 3757511929
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 2639163844
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tegalgondo-Sidoharjo",
+      "agency_id": "ag-0014",
+      "nilai": 4081411000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor",
+      "agency_id": "ag-0004",
+      "nilai": 3757511929,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rabat Beton Jalan Dk. Sigemplong - Rejosari Ds. Pranten Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 2639163844,
+      "tahun": 2019
+    }
+  ]
+}

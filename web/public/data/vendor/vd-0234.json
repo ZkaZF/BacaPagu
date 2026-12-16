@@ -1,0 +1,63 @@
+{
+  "id": "vd-0234",
+  "nama": "CV. ACI",
+  "n_kontrak": 7,
+  "total_nilai": 2004132709,
+  "rasio_rata_rata": 0.9183,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 1077491796
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 926640913
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kajar Kecamatan Dawe",
+      "agency_id": "ag-0015",
+      "nilai": 490340769,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Pasuruhan Lor Kecamatan Jati",
+      "agency_id": "ag-0015",
+      "nilai": 436300144,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Tegalsumur Kec. Brati (DAK 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 290000196,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Boloh Kec. Toroh (DAK 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 237700269,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam kapasitas 1 lt/dtk Desa Sumberagung Kecamatan Ngaringan",
+      "agency_id": "ag-0009",
+      "nilai": 188997163,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam kapasitas 1 lt/dtk Desa Mangin Kecamatan Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 181996723,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam kapasitas 1 lt/dtk Desa Bringin Kecamatan Godong",
+      "agency_id": "ag-0009",
+      "nilai": 178797445,
+      "tahun": 2019
+    }
+  ]
+}

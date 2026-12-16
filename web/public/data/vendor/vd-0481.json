@@ -1,40 +1,61 @@
 {
   "id": "vd-0481",
-  "nama": "Cv.gema utama jaya",
-  "n_kontrak": 4,
-  "total_nilai": 1861042173,
-  "rasio_rata_rata": 0.9948,
+  "nama": "CV. ANINDYA SAVIRA KARYA",
+  "n_kontrak": 5,
+  "total_nilai": 2005325681,
+  "rasio_rata_rata": 0.9001,
   "instansi": [
     {
-      "agency_id": "ag-0018",
-      "n": 4,
-      "nilai": 1861042173
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 675299303
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 514178920
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 444557630
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 371289828
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Toilet, Rehabilitasi Ruang Kelas dan Ruang Guru/Kepala Sekolah/TU SD NEGERI 04 WINDUROJO",
-      "agency_id": "ag-0018",
-      "nilai": 599418043,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi D.I.Simpar",
+      "agency_id": "ag-0016",
+      "nilai": 514178920,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Jalan Kwasen - Windurojo",
-      "agency_id": "ag-0018",
-      "nilai": 497119569,
-      "tahun": 2023
+      "nama": "Pemeliharaan dan Perawatan Taman Wilayah IV",
+      "agency_id": "ag-0033",
+      "nilai": 444557630,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 2 KESESI",
-      "agency_id": "ag-0018",
-      "nilai": 416741000,
-      "tahun": 2023
+      "nama": "Pengadaan Rehabilitasi ruang laboratorium komputer SMPN 2 Nalumsari (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 428386962,
+      "tahun": 2022
     },
     {
-      "nama": "Penataan Halaman dan Rehabilitasi Ruang Kelas SD NEGERI 02 DEPOK",
-      "agency_id": "ag-0018",
-      "nilai": 347763561,
-      "tahun": 2023
+      "nama": "Pembuatan pagar Kebun Benih TPH Tawangmangu 287 m",
+      "agency_id": "ag-0036",
+      "nilai": 371289828,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi  sedang/berat ruang kelas  SMPN 2 Nalumsari (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 246912341,
+      "tahun": 2022
     }
   ]
 }

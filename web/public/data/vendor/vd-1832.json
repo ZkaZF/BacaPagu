@@ -1,0 +1,76 @@
+{
+  "id": "vd-1832",
+  "nama": "CV. JAYA PRATAMA",
+  "n_kontrak": 11,
+  "total_nilai": 9035589507,
+  "rasio_rata_rata": 0.9361,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 11,
+      "nilai": 9035589507
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Maron - Kandangan",
+      "agency_id": "ag-0027",
+      "nilai": 3590497942,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Gondangan",
+      "agency_id": "ag-0027",
+      "nilai": 993842443,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Menuju Standar Madureso - Tembarak (M) + (P)",
+      "agency_id": "ag-0027",
+      "nilai": 930348451,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Long Segment Jalan Caturanom - Campuranom (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 833890918,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Trotoar Jalan Bandunggede - Traji - Gedongsari",
+      "agency_id": "ag-0027",
+      "nilai": 568222888,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja bahan baku bangunan / material",
+      "agency_id": "ag-0027",
+      "nilai": 490070460,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja bahan/material Pembangunan jalan lingkungan",
+      "agency_id": "ag-0027",
+      "nilai": 398058100,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SDN 1 Bendungan",
+      "agency_id": "ag-0027",
+      "nilai": 380660000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jalan Sidelep -Sucen (M)",
+      "agency_id": "ag-0027",
+      "nilai": 376106967,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja bahan baku Bangunan dan Konstruksi",
+      "agency_id": "ag-0027",
+      "nilai": 290695119,
+      "tahun": 2021
+    }
+  ]
+}

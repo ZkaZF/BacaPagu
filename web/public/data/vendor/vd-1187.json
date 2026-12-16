@@ -1,0 +1,46 @@
+{
+  "id": "vd-1187",
+  "nama": "CV DANDI DANISWARA",
+  "n_kontrak": 5,
+  "total_nilai": 4498084000,
+  "rasio_rata_rata": 0.8879,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 5,
+      "nilai": 4498084000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Puskesmas Jambukulon",
+      "agency_id": "ag-0014",
+      "nilai": 2673042000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rehab Gedung Puskesmas Jogonalan 1",
+      "agency_id": "ag-0014",
+      "nilai": 775700000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Belanja Modal Bangunan Gedung Bertingkat Tempat Pendidikan (Dak) - Pembangunan Laboratorium Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 492992000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan",
+      "agency_id": "ag-0014",
+      "nilai": 288603000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja rehab pasar Sidoharjo",
+      "agency_id": "ag-0014",
+      "nilai": 267747000,
+      "tahun": 2019
+    }
+  ]
+}

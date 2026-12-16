@@ -3,21 +3,21 @@
   "nama": "Pemda Kabupaten Jepara",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 13,
-  "total_nilai": 11550620406,
-  "skor": 0,
+  "n_paket": 606,
+  "total_nilai": 653333864775,
+  "skor": 16,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.2084,
+      "nilai": 0.0367,
       "skor": 0.0,
-      "n": 13,
+      "n": 606,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.0,
-      "skor": 0.0,
-      "n": 13,
+      "nilai": 0.3531,
+      "skor": 0.3828,
+      "n": 606,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-0696",
-      "nilai": 2407230796,
-      "porsi": 0.2084,
+      "vendor_id": "vd-4695",
+      "nilai": 23946211217,
+      "porsi": 0.0367,
       "n": 1
     },
     {
-      "vendor_id": "vd-0191",
-      "nilai": 1844000000,
-      "porsi": 0.1596,
-      "n": 1
+      "vendor_id": "vd-5830",
+      "nilai": 20037559404,
+      "porsi": 0.0307,
+      "n": 6
     },
     {
-      "vendor_id": "vd-0509",
-      "nilai": 1492860035,
-      "porsi": 0.1292,
-      "n": 1
+      "vendor_id": "vd-0595",
+      "nilai": 19150925128,
+      "porsi": 0.0293,
+      "n": 13
     },
     {
-      "vendor_id": "vd-0161",
-      "nilai": 1247608045,
-      "porsi": 0.108,
-      "n": 1
+      "vendor_id": "vd-4461",
+      "nilai": 16731555380,
+      "porsi": 0.0256,
+      "n": 2
     },
     {
-      "vendor_id": "vd-0079",
-      "nilai": 1045034000,
-      "porsi": 0.0905,
-      "n": 1
+      "vendor_id": "vd-5661",
+      "nilai": 14411157043,
+      "porsi": 0.0221,
+      "n": 8
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 170,
+      "nilai": 241330281266
+    },
+    {
+      "tahun": 2020,
+      "n": 114,
+      "nilai": 121976349916
+    },
+    {
+      "tahun": 2021,
+      "n": 168,
+      "nilai": 165613236533
+    },
+    {
+      "tahun": 2022,
+      "n": 141,
+      "nilai": 112863376654
+    },
     {
       "tahun": 2023,
       "n": 13,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengadaan Permakanan Bagi PMKS Lainya",
-      "vendor_id": "vd-0696",
-      "nilai": 2407230796,
-      "tahun": 2023
+      "nama": "Lanjutan Pembangunan Pasar Bangsri",
+      "vendor_id": "vd-4695",
+      "nilai": 23946211217,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Fasilitas Rekreasi Penunjang Kegiatan Wisata di Destinasi Wisata Pantai Bandengan - DAK Fisik Bidang Pariwisata (Konsolidasi)",
-      "vendor_id": "vd-0191",
-      "nilai": 1844000000,
-      "tahun": 2023
+      "nama": "Pelebaran Ruas Jalan Mantingan - Ngabul / Jl. Sultan Hadlirin (DAK)",
+      "vendor_id": "vd-4461",
+      "nilai": 13141655380,
+      "tahun": 2019
     },
     {
-      "nama": "Lanjutan Pembangunan Minigor Disdikpora",
-      "vendor_id": "vd-0509",
-      "nilai": 1492860035,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung IBS Tahap 2",
+      "vendor_id": "vd-5011",
+      "nilai": 12926111187,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Fasilitas Umum dan Fasilitas Aksesibilitas di Destinasi Wisata Pantai Bandengan - DAK Fisik Bidang Pariwisata (Konsolidasi)",
-      "vendor_id": "vd-0161",
-      "nilai": 1247608045,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Mayong - Paren (DAK REGULER)",
+      "vendor_id": "vd-5830",
+      "nilai": 9377432091,
+      "tahun": 2019
     },
     {
-      "nama": "Penataan Kawasan Kumuh Bulu",
-      "vendor_id": "vd-0079",
-      "nilai": 1045034000,
-      "tahun": 2023
+      "nama": "PENINGKATAN JALAN KALIPUCANG - TIGOJURU (BANPROV)",
+      "vendor_id": "vd-4875",
+      "nilai": 9088700000,
+      "tahun": 2020
     },
     {
-      "nama": "Penataan Plaza Pengunjung Destinasi Wisata Pantai Kartini",
-      "vendor_id": "vd-1370",
-      "nilai": 892862429,
-      "tahun": 2023
+      "nama": "Rehabilitasi Breakwater",
+      "vendor_id": "vd-5335",
+      "nilai": 7700006252,
+      "tahun": 2021
     },
     {
-      "nama": "Pengembangan Sarana Prasarana Destinasi Wisata Benteng Portugis",
-      "vendor_id": "vd-0770",
-      "nilai": 536141237,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Cobaan - Tengguli - Guyangan",
+      "vendor_id": "vd-5830",
+      "nilai": 6419485153,
+      "tahun": 2022
     },
     {
-      "nama": "Rehab Rusunawa",
-      "vendor_id": "vd-0770",
-      "nilai": 459955800,
-      "tahun": 2023
+      "nama": "Lanjutan Pembangunan Pasar Bangsri",
+      "vendor_id": "vd-0595",
+      "nilai": 6348719000,
+      "tahun": 2022
     },
     {
-      "nama": "REHABILITASI TOILET (JAMBAN) SMPN 1 KEDUNG (DAK 2023)",
-      "vendor_id": "vd-1081",
-      "nilai": 423802969,
-      "tahun": 2023
+      "nama": "PENINGKATAN JALAN JUGO - SUMBEREJO (BANPROV)",
+      "vendor_id": "vd-4435",
+      "nilai": 5829218498,
+      "tahun": 2020
     },
     {
-      "nama": "REHABILITASI RUANG KELAS SMP ISLAM MAFATIHUL HUDA PECANGAAN (DAK 2023)",
-      "vendor_id": "vd-0944",
-      "nilai": 335326852,
-      "tahun": 2023
+      "nama": "Relokasi Puskesmas Tahunan",
+      "vendor_id": "vd-5398",
+      "nilai": 5102086016,
+      "tahun": 2021
     }
   ]
 }

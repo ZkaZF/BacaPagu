@@ -1,0 +1,56 @@
+{
+  "id": "vd-5775",
+  "nama": "sumber barokah",
+  "n_kontrak": 5,
+  "total_nilai": 4771845050,
+  "rasio_rata_rata": 0.8012,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 2558092679
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1957802371
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 255950000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang SMP (DAK) Locus SMPN 8 Pekalongan:  REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG LABORATORIUM IPA DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI TOILET [JAMBAN] DENGAN KERUSAKAN MINIMAL SEDANG BESERTA SANITASINYA  REHABILITASI RUANG LABORATORIUM KOMPUTER DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  ",
+      "agency_id": "ag-0031",
+      "nilai": 1957802371,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Medoho",
+      "agency_id": "ag-0033",
+      "nilai": 1865360289,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas Sekolah SMP NEGERI 41 SEMARANG (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 378921748,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Muktiharjo Lor (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 313810642,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Ruang Guru Negeri Bligo",
+      "agency_id": "ag-0018",
+      "nilai": 255950000,
+      "tahun": 2021
+    }
+  ]
+}

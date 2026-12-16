@@ -1,0 +1,58 @@
+{
+  "id": "vd-3371",
+  "nama": "CV.SEMBILAN SEMBILAN",
+  "n_kontrak": 7,
+  "total_nilai": 17120514327,
+  "rasio_rata_rata": 0.9867,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 7,
+      "nilai": 17120514327
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN GEDUNG KONI",
+      "agency_id": "ag-0008",
+      "nilai": 12996999366,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Perluasan Gedung Perpustakaan Umum",
+      "agency_id": "ag-0008",
+      "nilai": 1142299613,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Barang yang di serahkan pada pihak ke tiga/masyarakat",
+      "agency_id": "ag-0008",
+      "nilai": 989399400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pagar dan Penataan Lingkungan Pasar Bintoro",
+      "agency_id": "ag-0008",
+      "nilai": 819999775,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Kanopi Penghubung Pendopo dengan Bina Praja",
+      "agency_id": "ag-0008",
+      "nilai": 497592077,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Balai Penyuluh KB Kec Wonosalam",
+      "agency_id": "ag-0008",
+      "nilai": 376969014,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pengadaan Sarana Fasilitas Pelayanan Kesehatan - Penambahan Ruang Poliklinik Paru",
+      "agency_id": "ag-0008",
+      "nilai": 297255082,
+      "tahun": 2022
+    }
+  ]
+}

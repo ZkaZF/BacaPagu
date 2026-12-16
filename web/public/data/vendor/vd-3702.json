@@ -1,0 +1,57 @@
+{
+  "id": "vd-3702",
+  "nama": "tiga jaya kontraktor cv",
+  "n_kontrak": 6,
+  "total_nilai": 4503255530,
+  "rasio_rata_rata": 0.9405,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 5,
+      "nilai": 4150911957
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 352343573
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Muntung - Muneng (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 1583484921,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Plimbungan - Bansari (M)",
+      "agency_id": "ag-0027",
+      "nilai": 965589871,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Jumo-Ketitang",
+      "agency_id": "ag-0027",
+      "nilai": 636034970,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Menuju Standar Ruas Jalan Campuranom-Watukumpul (M)",
+      "agency_id": "ag-0027",
+      "nilai": 544025342,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase/Talud Jalan dari Desa Ngimbrang, Putat",
+      "agency_id": "ag-0027",
+      "nilai": 421776853,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan TPS3R Desa Kebumen Kecamatan Banyubiru",
+      "agency_id": "ag-0023",
+      "nilai": 352343573,
+      "tahun": 2022
+    }
+  ]
+}

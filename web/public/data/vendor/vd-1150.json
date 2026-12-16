@@ -1,0 +1,40 @@
+{
+  "id": "vd-1150",
+  "nama": "CV. Citra Indah Sejati",
+  "n_kontrak": 4,
+  "total_nilai": 14747267807,
+  "rasio_rata_rata": 0.9865,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 14747267807
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Jalan Sibalung - Pandak (No. Ruas 241)",
+      "agency_id": "ag-0002",
+      "nilai": 9370069139,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliori - Srowot",
+      "agency_id": "ag-0002",
+      "nilai": 3897271526,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ciberung - Kracak",
+      "agency_id": "ag-0002",
+      "nilai": 999343467,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas,Ruang Guru dan Toilet ( Jamban )SD Negeri 1 Purwosari",
+      "agency_id": "ag-0002",
+      "nilai": 480583675,
+      "tahun": 2021
+    }
+  ]
+}

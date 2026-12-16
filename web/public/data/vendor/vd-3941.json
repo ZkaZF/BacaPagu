@@ -1,0 +1,34 @@
+{
+  "id": "vd-3941",
+  "nama": "CV. Widias",
+  "n_kontrak": 3,
+  "total_nilai": 1855824763,
+  "rasio_rata_rata": 0.9628,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 3,
+      "nilai": 1855824763
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Sarpras Kebudayaan Graha Budaya dan Kawasan Budaya Mantyasih (BANKEU)",
+      "agency_id": "ag-0030",
+      "nilai": 1125982008,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Pembangunan IPAL Komunal (SPALDT) Kel. Potrobangsan",
+      "agency_id": "ag-0030",
+      "nilai": 493715050,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Rehab/Peningkatan Saluran drainase / gorong-gorong RW V kelurahan jurangombo selatan",
+      "agency_id": "ag-0030",
+      "nilai": 236127705,
+      "tahun": 2021
+    }
+  ]
+}

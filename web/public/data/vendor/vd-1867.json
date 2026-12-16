@@ -1,0 +1,126 @@
+{
+  "id": "vd-1867",
+  "nama": "CV. KANA KOMPUTINDO",
+  "n_kontrak": 14,
+  "total_nilai": 19556598445,
+  "rasio_rata_rata": 0.9573,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 9507267000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3144757000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 1232825000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 1128880000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 1127078000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 833536000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 749496000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 619168000
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 499994000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 395999945
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 317597500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Alat-Alat Berat (Pengadaan Excavator)",
+      "agency_id": "ag-0007",
+      "nilai": 9507267000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Compacting Equipment Bulldozer",
+      "agency_id": "ag-0036",
+      "nilai": 2627768000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Mobil tangga Hydraulic Telescopic",
+      "agency_id": "ag-0014",
+      "nilai": 1128880000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Ambulance",
+      "agency_id": "ag-0015",
+      "nilai": 833536000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Prasarana dan Pendukung Fasilitas Pelayanan Kesehatan-Ambulans DAK",
+      "agency_id": "ag-0031",
+      "nilai": 782980000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Aerial Platform",
+      "agency_id": "ag-0025",
+      "nilai": 749496000,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENGADAAN CHASIS TRUCK",
+      "agency_id": "ag-0009",
+      "nilai": 619168000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Alat Berat",
+      "agency_id": "ag-0027",
+      "nilai": 579289000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat Berat - Tandem Roller 2,5 ton - Pemeliharaan Rutin Jalan dan Prasarana Jalan Regional IV Kranggan",
+      "agency_id": "ag-0027",
+      "nilai": 547789000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Kendaraan Bermotor Khusus Ambulance",
+      "agency_id": "ag-0036",
+      "nilai": 516989000,
+      "tahun": 2019
+    }
+  ]
+}

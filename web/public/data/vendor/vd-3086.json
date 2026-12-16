@@ -1,0 +1,34 @@
+{
+  "id": "vd-3086",
+  "nama": "Cv Ranu Karya",
+  "n_kontrak": 3,
+  "total_nilai": 2672243000,
+  "rasio_rata_rata": 0.9771,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 2672243000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Keongan - Sambirejo",
+      "agency_id": "ag-0024",
+      "nilai": 1256476000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Bendo - Pantirejo",
+      "agency_id": "ag-0024",
+      "nilai": 981313000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jenar - Nyadri",
+      "agency_id": "ag-0024",
+      "nilai": 434454000,
+      "tahun": 2023
+    }
+  ]
+}

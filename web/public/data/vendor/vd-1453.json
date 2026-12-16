@@ -1,22 +1,58 @@
 {
   "id": "vd-1453",
-  "nama": "PT. BERUANG BANYAK SEKALI",
-  "n_kontrak": 1,
-  "total_nilai": 19111995595,
-  "rasio_rata_rata": 0.9797,
+  "nama": "CV. FORTUNE",
+  "n_kontrak": 7,
+  "total_nilai": 9007617234,
+  "rasio_rata_rata": 0.9814,
   "instansi": [
     {
-      "agency_id": "ag-0033",
-      "n": 1,
-      "nilai": 19111995595
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 9007617234
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jalan Jangli - UNDIP",
-      "agency_id": "ag-0033",
-      "nilai": 19111995595,
+      "nama": "Peningkatan Jalan Rejamulya - Menganti (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 2748668824,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jambusari - Prapagan(299)(Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 1441664572,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Patimuan - Purwodadi(294)(Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 1440438891,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Doplang - Kalikudi(33)(Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 949460131,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sidanegara - Cinyawang(503)(Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 947195045,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Bandeng 3 (Jl. Lapang) (Ruas No. 533) Kecamatan Kedungreja",
+      "agency_id": "ag-0007",
+      "nilai": 843991309,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jalan Wilayah Kecamatan (Tahap II)",
+      "agency_id": "ag-0007",
+      "nilai": 636198462,
+      "tahun": 2022
     }
   ]
 }

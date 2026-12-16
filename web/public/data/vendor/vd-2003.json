@@ -1,0 +1,91 @@
+{
+  "id": "vd-2003",
+  "nama": "CV. Karya Utami",
+  "n_kontrak": 11,
+  "total_nilai": 4809560980,
+  "rasio_rata_rata": 0.8528,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 8,
+      "nilai": 3553133223
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 568687067
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 438515355
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 249225335
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 2 RANDUDONGKAL (DAU 2023),Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 2 RANDUDONGKAL (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 671998400,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembuatan Aula dan Rehab Gedung Kantor Puskesmas Paninggaran",
+      "agency_id": "ag-0018",
+      "nilai": 568687067,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi DI. Pagelaran",
+      "agency_id": "ag-0019",
+      "nilai": 562481374,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pusk.Cikadu",
+      "agency_id": "ag-0019",
+      "nilai": 522699647,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Ruang kelas SDN Banyurip Ageng",
+      "agency_id": "ag-0031",
+      "nilai": 438515355,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Gedung SDN 03 Petarukan dan SDN 09 Petarukan",
+      "agency_id": "ag-0019",
+      "nilai": 424801619,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 6 TAMAN (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 395191655,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SMPN 2 Pulosari (DAK 2022)",
+      "agency_id": "ag-0019",
+      "nilai": 364799704,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DI. Plakaran I",
+      "agency_id": "ag-0019",
+      "nilai": 321327934,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN 02 Jatirejo ( DAU 2023 )",
+      "agency_id": "ag-0019",
+      "nilai": 289832890,
+      "tahun": 2023
+    }
+  ]
+}

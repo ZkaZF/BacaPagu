@@ -1,0 +1,76 @@
+{
+  "id": "vd-0979",
+  "nama": "CV. BUANA CONSTRUCSION",
+  "n_kontrak": 12,
+  "total_nilai": 6869001721,
+  "rasio_rata_rata": 0.9547,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 12,
+      "nilai": 6869001721
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Sarana dan Prasarana SMPN 2 Geyer (DAK FISIK) SMP",
+      "agency_id": "ag-0009",
+      "nilai": 1231164821,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SDN 3 REJOSARI KEC. GROBOGAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 940967264,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Katekan - Pasiraman Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 689446259,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Karangsari - Lemah Putih Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 688000872,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud ruas Jalan Katekan - Pasiraman Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 620000680,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Mojolumut Kec. Ngaringan (DAK Bidang Irigasi Tahun 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 583300831,
+      "tahun": 2023
+    },
+    {
+      "nama": "perkuatan Tebing Avour Jepang Kec. Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 485250641,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud ruas jalan karangsari - Lemah Putih Kecamatan Brati",
+      "agency_id": "ag-0009",
+      "nilai": 477200486,
+      "tahun": 2021
+    },
+    {
+      "nama": "Normalisasi Avour Tengaran Timur Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 334750130,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Sumberagung-Ngaringan Kec. Ngaringan",
+      "agency_id": "ag-0009",
+      "nilai": 289403272,
+      "tahun": 2022
+    }
+  ]
+}

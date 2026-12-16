@@ -1,33 +1,80 @@
 {
   "id": "vd-0802",
-  "nama": "CV.NAGA SAKTI",
-  "n_kontrak": 3,
-  "total_nilai": 1602843000,
-  "rasio_rata_rata": 0.9422,
+  "nama": "CV. BAYU SAKTI",
+  "n_kontrak": 15,
+  "total_nilai": 14485069614,
+  "rasio_rata_rata": 0.9327,
   "instansi": [
     {
-      "agency_id": "ag-0014",
-      "n": 3,
-      "nilai": 1602843000
+      "agency_id": "ag-0028",
+      "n": 13,
+      "nilai": 13206622504
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1278447110
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pemeliharaan Rutin Jalan Paket 19",
-      "agency_id": "ag-0014",
-      "nilai": 617027000,
+      "nama": "Pembangunan Jalan Kudi - Sumberagung Kecamatan Batuwarno Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3415553000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Sarana Air Bersih Jaringan Distribusi PDAM Kec. Pracimantoro dan Reservoar Bodeh Kec. Paranggupito",
+      "agency_id": "ag-0028",
+      "nilai": 2423099555,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Taman, Desa Wiroko, Kecamatan Tirtomoyo Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 1441305584,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN SARANA DAN PRASARANA AIR BERSIH DESA TLOGOHARJO KECAMATAN GIRITONTRO",
+      "agency_id": "ag-0028",
+      "nilai": 1159567119,
+      "tahun": 2019
+    },
+    {
+      "nama": "PAKET 1 - Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya untuk SDN 2 Balepanjang Kec. Jatipurno, SDN 2 Tanjungsari Kec. Jatisrono dan SDN 2 Jatinom Kec. Sidoharjo Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun Anggaran 2022",
+      "agency_id": "ag-0028",
+      "nilai": 1051824350,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fasilitasi bantuan sarana produksi bawang putih",
+      "agency_id": "ag-0036",
+      "nilai": 1009851600,
+      "tahun": 2019
+    },
+    {
+      "nama": "PAKET 8 DAK - Rehabilitasi Ruang Kelas SDN 1 Genukharjo Kec. Wuryantoro dan Rehabilitasi Ruang Kelas SDN 1 Mlopoharjo Kec. Wuryantoro Keg. DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 851833932,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jalan Lingkar Rawa Jombor",
-      "agency_id": "ag-0014",
-      "nilai": 505770000,
-      "tahun": 2023
+      "nama": "PAKET 6 - Rehabilitasi Ruang Kelas SDN 3 Jatiroto Kec. Jatiroto dan SDN 2 Sugihan Kec. Jatiroto Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 697140239,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi DI. Sawo",
-      "agency_id": "ag-0014",
-      "nilai": 480046000,
+      "nama": "PENGEMBANGAN JARINGAN PERPIPAAN SPAM GUWOTIRTO UNTUK DESA GUWOTIRTO, KECAMATAN GIRIWOYO, KABUPATEN WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 486622780,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan  SPAM Desa Bero Kecamatan Manyaran (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 454559000,
       "tahun": 2023
     }
   ]

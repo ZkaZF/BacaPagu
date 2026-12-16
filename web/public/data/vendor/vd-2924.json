@@ -1,0 +1,46 @@
+{
+  "id": "vd-2924",
+  "nama": "CV. PUTRA BEJAGAN",
+  "n_kontrak": 5,
+  "total_nilai": 3101877370,
+  "rasio_rata_rata": 0.8809,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 3101877370
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Al Hikmah Kampunglaut (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 953303345,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Medeng - Binangun (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 864271299,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Satu Atap Kampunglaut (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 541151935,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Panikel - Ujunggagak (Kampung Laut)",
+      "agency_id": "ag-0007",
+      "nilai": 419358000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 2 Kampunglaut (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 323792791,
+      "tahun": 2023
+    }
+  ]
+}

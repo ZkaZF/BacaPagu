@@ -1,0 +1,40 @@
+{
+  "id": "vd-0835",
+  "nama": "cv. berkah indah jaya",
+  "n_kontrak": 4,
+  "total_nilai": 849173883,
+  "rasio_rata_rata": 0.9822,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 849173883
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembuatan Bronjong Penahan jalan Ruas Jalan Sedadi - Karangrowo Kec. Penawangan",
+      "agency_id": "ag-0009",
+      "nilai": 241040794,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi sungai Banyuasin Kec. Godong",
+      "agency_id": "ag-0009",
+      "nilai": 203205269,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Lingkungan Nglejok RT 03 RW 15 Kel. Kuripan Kec. Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 202501322,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan lingkungan jalan menuju makam Gading Kelurahan Kuripan Kec. Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 202426498,
+      "tahun": 2022
+    }
+  ]
+}

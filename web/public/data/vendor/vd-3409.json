@@ -1,0 +1,34 @@
+{
+  "id": "vd-3409",
+  "nama": "CV.SETIA WIJAYA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 4374621849,
+  "rasio_rata_rata": 0.9913,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 4374621849
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/revitalisasi Pasar Tambak Tahap II",
+      "agency_id": "ag-0005",
+      "nilai": 2037588373,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor di Jalan Pandanaran Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 1940207220,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase Depan RSUD Simo (Ruas Jalan Bangak-Simo)",
+      "agency_id": "ag-0005",
+      "nilai": 396826256,
+      "tahun": 2019
+    }
+  ]
+}

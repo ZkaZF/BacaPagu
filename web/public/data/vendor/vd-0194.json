@@ -1,34 +1,101 @@
 {
   "id": "vd-0194",
-  "nama": "CV. ASTANA GUMILANG",
-  "n_kontrak": 3,
-  "total_nilai": 717147047,
-  "rasio_rata_rata": 0.973,
+  "nama": "ci.manunggal",
+  "n_kontrak": 13,
+  "total_nilai": 16876077516,
+  "rasio_rata_rata": 0.904,
   "instansi": [
     {
-      "agency_id": "ag-0021",
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 7993192550
+    },
+    {
+      "agency_id": "ag-0036",
       "n": 3,
-      "nilai": 717147047
+      "nilai": 3793792790
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 1963215648
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1361794159
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 896254000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 867828369
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi SDN 1 Bayem Kecamatan Kutoarjo",
-      "agency_id": "ag-0021",
-      "nilai": 254170948,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Temperak Kec. Sarang Kab. Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 7993192550,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Botorejo Kecamatan Bayan",
-      "agency_id": "ag-0021",
-      "nilai": 231612209,
-      "tahun": 2023
+      "nama": "Rehab Lanjutan Peningkatan Terminal Tipe B Pilangsari",
+      "agency_id": "ag-0036",
+      "nilai": 1552551550,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Kuwurejo Kecamatan Kutoarjo",
-      "agency_id": "ag-0021",
-      "nilai": 231363890,
-      "tahun": 2023
+      "nama": "Belanja Modal Gedung dan Bangunan BLUD Pembangunan Ruang Laboratorium",
+      "agency_id": "ag-0036",
+      "nilai": 1442441440,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Nogososro",
+      "agency_id": "ag-0033",
+      "nilai": 1361794159,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja penambahan gedung/ruang baru Puskesmas Bonang II (DAK Fisik Reguler)",
+      "agency_id": "ag-0008",
+      "nilai": 873988364,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Lanjutan Peningkatan Terminal Tipe B Purwodadi",
+      "agency_id": "ag-0036",
+      "nilai": 798799800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan tingkat kerusakan minimal sedang -TK Negeri Pembina Kec. Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 498500890,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Balong Desa Kemitir - Dusun Tlogopucang Desa Tlogopucang Kec. Kandangan Kab. Temanggung (SMW 016)",
+      "agency_id": "ag-0023",
+      "nilai": 448181000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Wates Desa Wates - Dusun Pandanan Desa Getasan (GTS 003)",
+      "agency_id": "ag-0023",
+      "nilai": 448073000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Ledok Kecamatan Sambong (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 434198938,
+      "tahun": 2021
     }
   ]
 }

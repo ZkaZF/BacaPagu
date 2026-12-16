@@ -1,0 +1,44 @@
+{
+  "id": "vd-3291",
+  "nama": "CV.SARI JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 8908121916,
+  "rasio_rata_rata": 0.8896,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 7508119213
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1031753264
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 368249439
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan gedung IGD (Pembangunan sarana prasarana RSUD Bendan -DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 7508119213,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Kantor - Perbaikan Renovasi Gedung Kantor/Rumah Jabatan/Rumah Dinas (Rehab Gedung Kantor, Asrama dan Musholla)",
+      "agency_id": "ag-0036",
+      "nilai": 1031753264,
+      "tahun": 2020
+    },
+    {
+      "nama": "RELOKASI PASAR SEMENTARA EX TERMINAL DEPAN PASAR PROJO AMBARAWA",
+      "agency_id": "ag-0023",
+      "nilai": 368249439,
+      "tahun": 2020
+    }
+  ]
+}

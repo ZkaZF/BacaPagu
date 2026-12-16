@@ -1,0 +1,39 @@
+{
+  "id": "vd-4616",
+  "nama": "PT. BERSAMA KITA MELANGKAH",
+  "n_kontrak": 3,
+  "total_nilai": 1551315025,
+  "rasio_rata_rata": 0.8474,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 1027426625
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 523888400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENGADAAN OBAT DAN PERBEKALAN KESEHATAN (DAK)",
+      "agency_id": "ag-0016",
+      "nilai": 600624625,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Obat dan Perbekalan Kesehatan - Tender Obat",
+      "agency_id": "ag-0031",
+      "nilai": 523888400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Reagensia",
+      "agency_id": "ag-0016",
+      "nilai": 426802000,
+      "tahun": 2019
+    }
+  ]
+}

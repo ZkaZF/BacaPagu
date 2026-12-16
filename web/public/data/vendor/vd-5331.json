@@ -1,0 +1,61 @@
+{
+  "id": "vd-5331",
+  "nama": "PT. REMAJA MANDIRI JAYA SELARAS",
+  "n_kontrak": 5,
+  "total_nilai": 25981792418,
+  "rasio_rata_rata": 0.9733,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 2,
+      "nilai": 14412094795
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 4321865132
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 3663000394
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 3584832097
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jln Bangak - Simo",
+      "agency_id": "ag-0005",
+      "nilai": 7550808072,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Simpang Selo",
+      "agency_id": "ag-0005",
+      "nilai": 6861286723,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Rehab Rumah Dinas Jl. Diponegoro No. 33 Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 4321865132,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pasar Rakyat Banjarejo Kabupaten Blora Provinsi Jawa Tengah ( Tugas Pembantuan )",
+      "agency_id": "ag-0004",
+      "nilai": 3663000394,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi Saluran Jajar Karangasem",
+      "agency_id": "ag-0034",
+      "nilai": 3584832097,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-3187",
+  "nama": "cv. ronny putra",
+  "n_kontrak": 5,
+  "total_nilai": 2469709624,
+  "rasio_rata_rata": 0.9959,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 5,
+      "nilai": 2469709624
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "BETONISASI JALAN POROS DESA KUWU KEC DEMPET KAB DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 497893158,
+      "tahun": 2019
+    },
+    {
+      "nama": "BETONISASI JALAN POROS DESA PAMONGAN KEC GUNTUR KAB DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 497648790,
+      "tahun": 2019
+    },
+    {
+      "nama": "BETONISASI JALAN POROS DESA BUMIHARJO KEC GUNTUR KAB DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 497597388,
+      "tahun": 2019
+    },
+    {
+      "nama": "BETONISASI JALAN POROS DESA TLOGOREJO KEC GUNTUR KAB DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 497569826,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Surodadi - Timbulsloko",
+      "agency_id": "ag-0008",
+      "nilai": 479000462,
+      "tahun": 2021
+    }
+  ]
+}

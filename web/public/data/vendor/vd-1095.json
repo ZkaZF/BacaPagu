@@ -1,34 +1,86 @@
 {
   "id": "vd-1095",
-  "nama": "CV. SIDO MAKMUR",
-  "n_kontrak": 3,
-  "total_nilai": 948008761,
-  "rasio_rata_rata": 0.9974,
+  "nama": "CV. CENGKIR GADING",
+  "n_kontrak": 11,
+  "total_nilai": 43655983975,
+  "rasio_rata_rata": 0.9708,
   "instansi": [
     {
-      "agency_id": "ag-0021",
-      "n": 3,
-      "nilai": 948008761
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 34044856335
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 9140814965
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 470312675
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN 2 Cepedak Kecamatan Bruno",
-      "agency_id": "ag-0021",
-      "nilai": 474431639,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Pilang - Menden Kecamatan Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 8889273880,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Plipiran Kecamatan Bruno",
-      "agency_id": "ag-0021",
-      "nilai": 236860340,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Ketuwan - Panolan Kecamatan Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 8696022421,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN 1 Bruno Kecamatan Bruno",
-      "agency_id": "ag-0021",
-      "nilai": 236716782,
-      "tahun": 2023
+      "nama": "Peningkatan Jl. Kranggan   Sedadi R. 31 (DAK Bidang Jalan 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 6301775091,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kamolan - Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 3593996845,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Wulung - Klatak",
+      "agency_id": "ag-0004",
+      "nilai": 3480107779,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jipang - Judan Kecamatan Cepu Kabupaten Blora",
+      "agency_id": "ag-0004",
+      "nilai": 3345789723,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN RUAS JALAN GADOH - GUNUNGTUMPENG R. 323 (Banprov TA 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 2839039874,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Lego",
+      "agency_id": "ag-0004",
+      "nilai": 2233000218,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN RANDUBLATUNG - GETAS KEC.RANDUBLATUNG/KRADENAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 1928881710,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngraho - Ketuwan Kec. Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 1877783759,
+      "tahun": 2019
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "id": "vd-3521",
+  "nama": "CV.STHAPATI RANCANG PRANATA",
+  "n_kontrak": 6,
+  "total_nilai": 1238117460,
+  "rasio_rata_rata": 0.8786,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 446214560
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 393495000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 230556700
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 167851200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultan Perencanaan SMP Wilayah Barat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 393495000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Pengawasan Pembangunan Gedung Perijinan",
+      "agency_id": "ag-0015",
+      "nilai": 230556700,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Pembangunan RTH dan Sarana Publik Kecamatan Tengaran Tahap II",
+      "agency_id": "ag-0023",
+      "nilai": 169667300,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Jasa Konsultasi Pengawasan Supervisi Pembangunan Gedung Kantor Kecamatan Banyumanik",
+      "agency_id": "ag-0033",
+      "nilai": 167851200,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGAWASAN PEMBANGUNAN RUANG TERBUKA HIJAU PUBLIK REST AREA KOPENG",
+      "agency_id": "ag-0023",
+      "nilai": 138273630,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGAWASAN PEMBANGUNAN RUANG TERBUKA HIJAU PUBLIK UNGARAN TIMUR",
+      "agency_id": "ag-0023",
+      "nilai": 138273630,
+      "tahun": 2021
+    }
+  ]
+}

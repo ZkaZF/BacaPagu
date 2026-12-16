@@ -1,0 +1,39 @@
+{
+  "id": "vd-5864",
+  "nama": "Wahyu Jati Pratama",
+  "n_kontrak": 3,
+  "total_nilai": 7526857861,
+  "rasio_rata_rata": 0.8131,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 6989890474
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 536967387
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Puskesmas Karangpandan",
+      "agency_id": "ag-0011",
+      "nilai": 5063328609,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen-Rehabilitasi Gedung Kejaksaan",
+      "agency_id": "ag-0011",
+      "nilai": 1926561865,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan konstruksi pembangunan gedung sarana pelatihan",
+      "agency_id": "ag-0027",
+      "nilai": 536967387,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1782",
+  "nama": "CV. JANGKAR SEJAHTERA",
+  "n_kontrak": 4,
+  "total_nilai": 2808416087,
+  "rasio_rata_rata": 0.8225,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2808416087
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kawasan Buah Jambusari",
+      "agency_id": "ag-0007",
+      "nilai": 1251932323,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan PSU Relokasi Bencana di Desa Cibeunying Kec. Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 814127984,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Karangjati - Paberasan (468) Kec. Sampang",
+      "agency_id": "ag-0007",
+      "nilai": 425425000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan (Jalan dan Drainase) RW. 12 Kel. Sidanegara Kec. Cilacap Tengah",
+      "agency_id": "ag-0007",
+      "nilai": 316930780,
+      "tahun": 2021
+    }
+  ]
+}

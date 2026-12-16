@@ -1,0 +1,106 @@
+{
+  "id": "vd-4297",
+  "nama": "legacy",
+  "n_kontrak": 13,
+  "total_nilai": 5559674700,
+  "rasio_rata_rata": 0.9537,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1362300000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 1211023250
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1164818450
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 771858000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 386600000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 368000000
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 295075000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan bantuan kebutuhan bahan pokok",
+      "agency_id": "ag-0017",
+      "nilai": 907023250,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Tender Makan Minuman Pasien Bahan Makanan Basah Paket I RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2022",
+      "agency_id": "ag-0036",
+      "nilai": 590236250,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Tender Makan Minuman Pasien Bahan Makanan Basah Paket III RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 574582200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Sewa Kendaraan Bermotor Penumpang",
+      "agency_id": "ag-0002",
+      "nilai": 410880000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Sewa Sarana Mobilitas Darat",
+      "agency_id": "ag-0026",
+      "nilai": 386600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Sewa Sarana Mobilitas Darat (Sewa Bus Pemberangkatan dan Pemulangan Haji)",
+      "agency_id": "ag-0033",
+      "nilai": 368000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sewa Kendaraan Darat di Luar Kota Wilayah Jateng dan DIY",
+      "agency_id": "ag-0007",
+      "nilai": 364400000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja sewa Sarana Mobilitas Darat",
+      "agency_id": "ag-0002",
+      "nilai": 360978000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bantuan Pangan Bencana Alam",
+      "agency_id": "ag-0007",
+      "nilai": 357900000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Sewa Sarana Mobilitas Darat",
+      "agency_id": "ag-0007",
+      "nilai": 330000000,
+      "tahun": 2020
+    }
+  ]
+}

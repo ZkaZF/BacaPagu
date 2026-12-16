@@ -1,0 +1,61 @@
+{
+  "id": "vd-4170",
+  "nama": "INSIGHT DEVELOPMENT",
+  "n_kontrak": 5,
+  "total_nilai": 4266577260,
+  "rasio_rata_rata": 0.8772,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 3272310000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 460567200
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 295418580
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 238281480
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket Sembako Murah Eks. Karesidenan Pekalongan 46350 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 3272310000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Sembako Untuk Disabilitas, Lansia, veteran, dan 3 Oktober",
+      "agency_id": "ag-0031",
+      "nilai": 295418580,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Persediaan untuk Tujuan Strategis/ Berjaga-jaga (Pengadaan Cadangan Pangan Pemerintah Kabupaten/Kota)",
+      "agency_id": "ag-0034",
+      "nilai": 271103750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Alat/Bahan untuk Kegiatan Kantor-Perabot Kantor (ASLUT-ASPD)",
+      "agency_id": "ag-0030",
+      "nilai": 238281480,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Disinfektan untuk Penanganan Sampah Rumah Tangga yang Berpotensi Penyebaran Covid-19, Belanja Alat/Bahan Perlengkapan untuk Penanganan Sampah Rumah Tangga yang Berpotensi Penyebaran Covid-19, Belanja Perlengkapan Kebersihan untuk Penanganan Sampah Rumah Tangga yang Berpotensi Penyebaran Covid-19,dan Belanja Vitamin/Suplemen untuk Petugas Penanganan Sampah Rumah Tangga yang Berpotensi Penyebaran Covid-19, Belanja Bin Sampah Untuk Penanganan Sampah Rumah Tangga Yang Berpotensi Penyebaran Covid-19",
+      "agency_id": "ag-0034",
+      "nilai": 189463450,
+      "tahun": 2021
+    }
+  ]
+}

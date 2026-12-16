@@ -1,0 +1,81 @@
+{
+  "id": "vd-2585",
+  "nama": "CV. NATA KARYA",
+  "n_kontrak": 11,
+  "total_nilai": 15642342917,
+  "rasio_rata_rata": 0.8641,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 9,
+      "nilai": 13486314777
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 2156028140
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Produksi (Workshop) Tipe C",
+      "agency_id": "ag-0026",
+      "nilai": 3116232667,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Pembangunan Puskesmas Penusupan",
+      "agency_id": "ag-0026",
+      "nilai": 2671762395,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembenahan Kawasan Trasa",
+      "agency_id": "ag-0026",
+      "nilai": 2479994768,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Ruang Kelas SDN Mintaragen 2 dan 6",
+      "agency_id": "ag-0035",
+      "nilai": 1700252846,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kemantran - Kepunduhan (No. Ruas 173) (Banprov)",
+      "agency_id": "ag-0026",
+      "nilai": 1247996800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Destinasi  Wisata Guci",
+      "agency_id": "ag-0026",
+      "nilai": 1076545228,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabiltasi Pasar Pesayangan",
+      "agency_id": "ag-0026",
+      "nilai": 1061805597,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dukuhbangsa - Wotgalih",
+      "agency_id": "ag-0026",
+      "nilai": 765590398,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung PSC 119",
+      "agency_id": "ag-0026",
+      "nilai": 727841886,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SMP Negeri 12 (DAK Fisik Reguler 2021)",
+      "agency_id": "ag-0035",
+      "nilai": 455775294,
+      "tahun": 2021
+    }
+  ]
+}

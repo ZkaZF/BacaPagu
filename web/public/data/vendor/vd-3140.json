@@ -1,0 +1,44 @@
+{
+  "id": "vd-3140",
+  "nama": "CV. RIBKA PUTRI SEJATI",
+  "n_kontrak": 3,
+  "total_nilai": 5876968211,
+  "rasio_rata_rata": 0.9833,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 3490000000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 1708204411
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 678763800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Mobil PCR",
+      "agency_id": "ag-0014",
+      "nilai": 3490000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Mobil Tangga (Skylift)",
+      "agency_id": "ag-0002",
+      "nilai": 1708204411,
+      "tahun": 2020
+    },
+    {
+      "nama": "BHP Pemeriksaan PCR",
+      "agency_id": "ag-0004",
+      "nilai": 678763800,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "vd-1310",
+  "nama": "CV. DUA PUTRA PERDANA",
+  "n_kontrak": 6,
+  "total_nilai": 5064706123,
+  "rasio_rata_rata": 0.9067,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 3200505000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1321811536
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 542389587
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan IPAL",
+      "agency_id": "ag-0029",
+      "nilai": 3200505000,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Rehabilitasi Ruang Kelas, Ruang Guru dan Ruang UKS SD Negeri 3 Gandatapa",
+      "agency_id": "ag-0002",
+      "nilai": 542389587,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP Maarif NU Cimanggu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 454367395,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Cimanggu 03 dan Cimanggu 05  Kec. Cimanggu (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 318223941,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Toilet (Jamban) beserta Sanitasinya (DAK) SKB Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 312726931,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Ketanggung, SDN Sampang 01 Kec. Sampang",
+      "agency_id": "ag-0007",
+      "nilai": 236493269,
+      "tahun": 2023
+    }
+  ]
+}

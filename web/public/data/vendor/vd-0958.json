@@ -1,22 +1,75 @@
 {
   "id": "vd-0958",
-  "nama": "CV. PUTRA TUNGGAL BUDI MULYA",
-  "n_kontrak": 1,
-  "total_nilai": 12746878380,
-  "rasio_rata_rata": 0.92,
+  "nama": "CV.Bokama Jaya Mandiri",
+  "n_kontrak": 9,
+  "total_nilai": 8789331458,
+  "rasio_rata_rata": 0.8879,
   "instansi": [
     {
-      "agency_id": "ag-0023",
-      "n": 1,
-      "nilai": 12746878380
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 8094691052
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 694640406
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Lantai 4 beserta Jembatan PenghubungdanRamp",
-      "agency_id": "ag-0023",
-      "nilai": 12746878380,
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Negeri 1 Karimunjawa dan SMKS Bhakti Praja Kab. Jepara",
+      "agency_id": "ag-0036",
+      "nilai": 2046621303,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMKS Nurul Huda Ngawen dan SMK Sultan Agung Ngawen Kab. Blora",
+      "agency_id": "ag-0036",
+      "nilai": 1618059142,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Terminal tipe B Tanjung",
+      "agency_id": "ag-0036",
+      "nilai": 1308682905,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan dan Saluran Jalan Kudus - Colo (208)",
+      "agency_id": "ag-0036",
+      "nilai": 999951208,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sarana, Prasarana dan Utilitas SMK Negeri 1 Karimunjawa",
+      "agency_id": "ag-0036",
+      "nilai": 888887244,
       "tahun": 2023
+    },
+    {
+      "nama": "Penataan Rowo Jombor Revitalisasi DTW Rowo Jombor",
+      "agency_id": "ag-0036",
+      "nilai": 869391475,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pasangan Talud Sungai Drakah Desa Sidorekso",
+      "agency_id": "ag-0015",
+      "nilai": 405005711,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala DI. Guntur Kab. Demak",
+      "agency_id": "ag-0036",
+      "nilai": 363097775,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Wates - Larikrejo",
+      "agency_id": "ag-0015",
+      "nilai": 289634695,
+      "tahun": 2020
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "vd-3081",
+  "nama": "CV.Ramadhany Kukuh Sejahtera",
+  "n_kontrak": 3,
+  "total_nilai": 20759300000,
+  "rasio_rata_rata": 0.85,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 20759300000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Kayumas - Mundu",
+      "agency_id": "ag-0014",
+      "nilai": 8799964000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Surowono - Jatirajeg Kec. Karangnongko-Kemalang KAB. KLATEN",
+      "agency_id": "ag-0014",
+      "nilai": 7599338000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Tangkil - Dompol",
+      "agency_id": "ag-0014",
+      "nilai": 4359998000,
+      "tahun": 2022
+    }
+  ]
+}

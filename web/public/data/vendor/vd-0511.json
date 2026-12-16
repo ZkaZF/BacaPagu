@@ -1,0 +1,39 @@
+{
+  "id": "vd-0511",
+  "nama": "CV. ANUGRAH JAYA NUSANTARA",
+  "n_kontrak": 3,
+  "total_nilai": 1594080388,
+  "rasio_rata_rata": 0.8655,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 1382164950
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 211915438
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Kalikuya Desa Cinanas Bantarkawung",
+      "agency_id": "ag-0006",
+      "nilai": 976918870,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pondasi Jembatan Kalikuya Desa Cinanas Bantarkawung",
+      "agency_id": "ag-0006",
+      "nilai": 405246080,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Jembatan (Tanjungharja - Plumbungan)",
+      "agency_id": "ag-0026",
+      "nilai": 211915438,
+      "tahun": 2020
+    }
+  ]
+}

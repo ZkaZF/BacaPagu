@@ -1,0 +1,33 @@
+{
+  "id": "vd-5423",
+  "nama": "PT. SINAR PUTRA MAHABA",
+  "n_kontrak": 2,
+  "total_nilai": 26239008040,
+  "rasio_rata_rata": 0.9435,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 16367337000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 9871671040
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Pertemuan (Tahap IV)",
+      "agency_id": "ag-0014",
+      "nilai": 16367337000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Puskesmas Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 9871671040,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-1568",
+  "nama": "cv.griya solusi group",
+  "n_kontrak": 3,
+  "total_nilai": 1135212956,
+  "rasio_rata_rata": 0.8959,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 1135212956
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Pustu Sokanandi Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 681104250,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Desa Sirongge Kecamatan Pandanarum (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 237808588,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Darmayasa Kecamatan Pejawaran (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 216300118,
+      "tahun": 2021
+    }
+  ]
+}

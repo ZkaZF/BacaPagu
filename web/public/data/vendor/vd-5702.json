@@ -1,0 +1,85 @@
+{
+  "id": "vd-5702",
+  "nama": "sarana inti sejahtera",
+  "n_kontrak": 9,
+  "total_nilai": 3850876222,
+  "rasio_rata_rata": 0.8164,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 2440000933
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 929091032
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 260267500
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 221516757
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Area Terbuka di DTW Palagan Ambarawa (Jalan Dalam Kawasan, Plaza Kuliner, Plaza Area Pengunjung, Penataan Lansekap, Papan Interpretasi Kawasan, Lampu Taman dan Gazebo) tidak sederhana)",
+      "agency_id": "ag-0023",
+      "nilai": 1143458732,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Candi Kec. Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 720609678,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Sedang/Berat Ruang Kelas SD Paket I",
+      "agency_id": "ag-0023",
+      "nilai": 489316166,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Plalar Desa Kopeng - Dusun Sranti, Dusun Banaran Desa Wates (GTS 007)",
+      "agency_id": "ag-0023",
+      "nilai": 355433100,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabiltasi Saluran Sekunder D.I Secoda/Godo Kec. Gunungpati",
+      "agency_id": "ag-0033",
+      "nilai": 260267500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi kolam atau bak larva di BBI Siwarak, Ungaran dan KPBI Ngampin, Ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 242254529,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Hadiah Lomba/ Penghargaan/Suvenir   Perbaikan dan Pembangunan Prasarana dan Sarana (Hadiah Lomba Hari Habitat Juara Harapan 3)",
+      "agency_id": "ag-0036",
+      "nilai": 221516757,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan pagar keliling kolam GOR Pandanaran Wujil Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 209538406,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Karanganyar Ds. Karanganyar Kec. Reban",
+      "agency_id": "ag-0003",
+      "nilai": 208481354,
+      "tahun": 2019
+    }
+  ]
+}

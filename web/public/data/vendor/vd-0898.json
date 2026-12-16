@@ -1,0 +1,34 @@
+{
+  "id": "vd-0898",
+  "nama": "CV. Bima Perkasa",
+  "n_kontrak": 3,
+  "total_nilai": 2587936058,
+  "rasio_rata_rata": 0.9452,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 2587936058
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Bentolo Kecamatan Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 1288335744,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN FISIK PSC 119",
+      "agency_id": "ag-0004",
+      "nilai": 833605325,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kawak - Kedungbacin Kec. Todanan Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 465994989,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0311",
+  "nama": "CV. ADVIN",
+  "n_kontrak": 3,
+  "total_nilai": 1196069095,
+  "rasio_rata_rata": 0.8392,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 3,
+      "nilai": 1196069095
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Saluran Rt 05 Rw 02 Pesurungan Lor",
+      "agency_id": "ag-0035",
+      "nilai": 438492095,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket 17 - Pembuatan Plat Beton di Jalan Ruslani,HS,Gg Tk Pertiwi, Jalan Sukardi, dan Jalan Bakti",
+      "agency_id": "ag-0035",
+      "nilai": 403592000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket 3 - Pembangunan Saluran Jl. Boyolali RW. 02",
+      "agency_id": "ag-0035",
+      "nilai": 353985000,
+      "tahun": 2019
+    }
+  ]
+}

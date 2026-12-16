@@ -1,0 +1,39 @@
+{
+  "id": "vd-0185",
+  "nama": "CAKRAWALA GEMILANG",
+  "n_kontrak": 3,
+  "total_nilai": 4734727459,
+  "rasio_rata_rata": 0.7675,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3139703029
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1595024430
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perkuatan Tebing Sungai Sengkarang (Kab. Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 2655879531,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi D.I. Karanggayam",
+      "agency_id": "ag-0015",
+      "nilai": 1595024430,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jaringan Smart irigasi Kebun Benih TPH Pendem",
+      "agency_id": "ag-0036",
+      "nilai": 483823498,
+      "tahun": 2021
+    }
+  ]
+}

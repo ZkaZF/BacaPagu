@@ -1,0 +1,40 @@
+{
+  "id": "vd-3907",
+  "nama": "CV. WAKHYU JAYA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 1562025208,
+  "rasio_rata_rata": 0.9091,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 1562025208
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Serbaguna SMPN 1 Baturaden",
+      "agency_id": "ag-0002",
+      "nilai": 431970809,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 1 Sokawera, Kec. Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 397475505,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 2 Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 388487167,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N Karangtengah, Kembaran",
+      "agency_id": "ag-0002",
+      "nilai": 344091727,
+      "tahun": 2023
+    }
+  ]
+}

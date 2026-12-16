@@ -1,0 +1,39 @@
+{
+  "id": "vd-5028",
+  "nama": "PT. KINAYA DARMA SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 1075046705,
+  "rasio_rata_rata": 0.9505,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 839144005
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 235902700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Medis Habis Pakai",
+      "agency_id": "ag-0034",
+      "nilai": 489168109,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Lainnya - Pengadaan Bahan Habis Pakai - Pengadaan BHP Gigi - DKK",
+      "agency_id": "ag-0034",
+      "nilai": 349975896,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Perabot Rehabilitasi Ruang Laboratorium Komputer SMP Negeri (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 235902700,
+      "tahun": 2023
+    }
+  ]
+}

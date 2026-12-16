@@ -1,0 +1,131 @@
+{
+  "id": "vd-5561",
+  "nama": "PT. TUMBUH JAYA DESAIN",
+  "n_kontrak": 27,
+  "total_nilai": 7772040085,
+  "rasio_rata_rata": 0.9542,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 8,
+      "nilai": 2433061285
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 1487242350
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 1251257500
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 397980000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 390858750
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 380517500
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 375903000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 245773000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 225225000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 209510000
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 200475000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 174236700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Perencanaan Penyusunan AMDAL SPAM Regional Dadimuria",
+      "agency_id": "ag-0036",
+      "nilai": 650215500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultasi non konstruksi Penyusunan Study Larap Pengembangan Infrastruktur dan Ekosistem Kawasan Pariwisata (Kawasan Dieng)",
+      "agency_id": "ag-0036",
+      "nilai": 491040000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Studi Perencanan LRT",
+      "agency_id": "ag-0033",
+      "nilai": 482969850,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Masterplan Drainase Kecamatan Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 449487500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan AMDAL pasar Weleri",
+      "agency_id": "ag-0013",
+      "nilai": 397980000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemutahiran data base jalan",
+      "agency_id": "ag-0033",
+      "nilai": 390307500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sensus Pemetaan Bidang Berbasis NOP Kec. Banyumanik (1 paket)",
+      "agency_id": "ag-0033",
+      "nilai": 384780000,
+      "tahun": 2019
+    },
+    {
+      "nama": "DED TPA Ketanggungan",
+      "agency_id": "ag-0006",
+      "nilai": 380517500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Lainnya-Jasa Konsultansi Lingkungan",
+      "agency_id": "ag-0025",
+      "nilai": 341574000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Roadmap PPP dan PPI di Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 260205000,
+      "tahun": 2019
+    }
+  ]
+}

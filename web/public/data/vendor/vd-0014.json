@@ -1,0 +1,52 @@
+{
+  "id": "vd-0014",
+  "nama": "ADHI TAMA SEJAHTERA",
+  "n_kontrak": 6,
+  "total_nilai": 46505118471,
+  "rasio_rata_rata": 0.9592,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 6,
+      "nilai": 46505118471
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan BLUD - Bangunan Rumah Sakit Umum - Bangunan Gedung Anggrek (Lt 5,Lt6,Lt 8) - Fisik (BLUD)",
+      "agency_id": "ag-0030",
+      "nilai": 14081740817,
+      "tahun": 2021
+    },
+    {
+      "nama": "fisik penyiapan lahan jalan menuju TPST",
+      "agency_id": "ag-0030",
+      "nilai": 9572729184,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan BLUD - Bangunan Rumah Sakit Umum - Parkir Basement - Fisik (BLUD)",
+      "agency_id": "ag-0030",
+      "nilai": 6793809882,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Rehabilitasi Jalan Kota - Pemeliharaan Berkala Jalan (DAK)",
+      "agency_id": "ag-0030",
+      "nilai": 6681191000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fisik Pemeliharaan Berkala/Rehabilitasi Jalan (Khusus Kota) -  Pemeliharaan Berkala Jalan - Jl. Kalibening VI (DAK)",
+      "agency_id": "ag-0030",
+      "nilai": 5808525497,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Pematangan Lahan / Tanah Rusun",
+      "agency_id": "ag-0030",
+      "nilai": 3567122091,
+      "tahun": 2019
+    }
+  ]
+}

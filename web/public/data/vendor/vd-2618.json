@@ -1,0 +1,34 @@
+{
+  "id": "vd-2618",
+  "nama": "CV. NOVIKA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 5796470005,
+  "rasio_rata_rata": 0.9759,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 5796470005
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Wonosari - Tegalontar Kecamatan Siwalan KAB. PEKALONGAN",
+      "agency_id": "ag-0018",
+      "nilai": 5192186000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 1 Pembangunan Mushola dan Rehab Guest House Rumdin Bupati",
+      "agency_id": "ag-0018",
+      "nilai": 384740005,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Toilet dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 07 KEDUNGWUNI",
+      "agency_id": "ag-0018",
+      "nilai": 219544000,
+      "tahun": 2023
+    }
+  ]
+}

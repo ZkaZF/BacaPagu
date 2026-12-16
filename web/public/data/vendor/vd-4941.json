@@ -1,0 +1,101 @@
+{
+  "id": "vd-4941",
+  "nama": "PT.JAGAT INDO GEMILANG",
+  "n_kontrak": 12,
+  "total_nilai": 2376666675,
+  "rasio_rata_rata": 0.7417,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 6,
+      "nilai": 804702825
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 711591100
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 279061750
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 223762000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 180009000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 177540000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Survey Kondisi Jalan",
+      "agency_id": "ag-0004",
+      "nilai": 468773800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Review Zonasi Sungai Gung di Wilayah Sungai Pemali Comal",
+      "agency_id": "ag-0036",
+      "nilai": 279061750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Survey Kondisi Jembatan",
+      "agency_id": "ag-0004",
+      "nilai": 242817300,
+      "tahun": 2021
+    },
+    {
+      "nama": "DED JALAN SIMONGAN",
+      "agency_id": "ag-0033",
+      "nilai": 223762000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Survey Kondisi Jalan",
+      "agency_id": "ag-0001",
+      "nilai": 207443460,
+      "tahun": 2022
+    },
+    {
+      "nama": "Survey Kondisi Jalan/Jembatan",
+      "agency_id": "ag-0020",
+      "nilai": 180009000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Desain Perencanaan Untuk Kegiatan Kontraktual (Survei Kondisi Jembatan)",
+      "agency_id": "ag-0024",
+      "nilai": 177540000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Jalan wilayah 5 tahun 2022",
+      "agency_id": "ag-0001",
+      "nilai": 144855000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Jalan wilayah 4 tahun 2023",
+      "agency_id": "ag-0001",
+      "nilai": 130330095,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Jalan wilayah 3 tahun 2023",
+      "agency_id": "ag-0001",
+      "nilai": 113810520,
+      "tahun": 2022
+    }
+  ]
+}

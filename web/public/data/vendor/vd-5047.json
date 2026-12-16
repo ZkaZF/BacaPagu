@@ -1,0 +1,40 @@
+{
+  "id": "vd-5047",
+  "nama": "PT KYKASENA ARTA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 1478607500,
+  "rasio_rata_rata": 0.9627,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 1478607500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Bidang Keuangan Penyusunan Laporan Pajak atas Belanja Daerah",
+      "agency_id": "ag-0034",
+      "nilai": 391490000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Pajak",
+      "agency_id": "ag-0034",
+      "nilai": 388630000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Pelaksana Penyusunan Laporan Pajak Atas Belanja Daerah",
+      "agency_id": "ag-0034",
+      "nilai": 388520000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Bidang-Keuangan - Penyusunan Laporan Pajak Atas Belanja Daerah DTH dan RTH",
+      "agency_id": "ag-0034",
+      "nilai": 309967500,
+      "tahun": 2022
+    }
+  ]
+}

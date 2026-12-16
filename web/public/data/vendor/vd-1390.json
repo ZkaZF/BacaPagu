@@ -1,0 +1,51 @@
+{
+  "id": "vd-1390",
+  "nama": "CV. EL JAYA PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 9866342000,
+  "rasio_rata_rata": 0.9594,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 6042886000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3823456000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Jambon - Jatiharjo",
+      "agency_id": "ag-0009",
+      "nilai": 3823456000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembuatan Shelter PKL Pasar Sore Kaliwungu",
+      "agency_id": "ag-0013",
+      "nilai": 2332400000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung Sekretariat Kecamatan Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 2283000000,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Rekonstruksi Jl. Puguh - Pekuncen",
+      "agency_id": "ag-0013",
+      "nilai": 990000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Jl. Kalices - Sojomerto",
+      "agency_id": "ag-0013",
+      "nilai": 437486000,
+      "tahun": 2020
+    }
+  ]
+}

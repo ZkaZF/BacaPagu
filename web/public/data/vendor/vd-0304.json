@@ -1,0 +1,50 @@
+{
+  "id": "vd-0304",
+  "nama": "CV. ADI WIJAYA",
+  "n_kontrak": 4,
+  "total_nilai": 1286698752,
+  "rasio_rata_rata": 0.7906,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 854949000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 239698294
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 192051458
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Perpipaan perdesaan Desa Sidanegara Kecamatan Kaligondang",
+      "agency_id": "ag-0020",
+      "nilai": 459119000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Perpipaan Perdesaan Desa Limbangan Kecamatan Kutasari",
+      "agency_id": "ag-0020",
+      "nilai": 395830000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan TPS3R Kel. Arcawinangun",
+      "agency_id": "ag-0002",
+      "nilai": 239698294,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Tawangsari",
+      "agency_id": "ag-0011",
+      "nilai": 192051458,
+      "tahun": 2022
+    }
+  ]
+}

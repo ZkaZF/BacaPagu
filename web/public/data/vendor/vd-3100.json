@@ -1,0 +1,61 @@
+{
+  "id": "vd-3100",
+  "nama": "CV.REFA PUTERA MANDIRI",
+  "n_kontrak": 5,
+  "total_nilai": 22192627278,
+  "rasio_rata_rata": 0.8579,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 11992039960
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 8116998713
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 1646499127
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 437089478
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Islamic Center Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 11992039960,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SDN Cangkiran 01",
+      "agency_id": "ag-0033",
+      "nilai": 5163189083,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SMPN 45",
+      "agency_id": "ag-0033",
+      "nilai": 2953809630,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan USB SMP N 3 Bringin Tahap II",
+      "agency_id": "ag-0023",
+      "nilai": 1646499127,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor  ( 1 Paket (Pembangunan Ruang Kelas Baru)) Pekerjaan Konstruksi Ruang Kelas Baru Paket 2",
+      "agency_id": "ag-0036",
+      "nilai": 437089478,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2303",
+  "nama": "CV MARGARINI",
+  "n_kontrak": 3,
+  "total_nilai": 4435055802,
+  "rasio_rata_rata": 0.9722,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 4435055802
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Kediri",
+      "agency_id": "ag-0002",
+      "nilai": 3557754395,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Jipang dan Desa Tamansari Kec. Karanglewas",
+      "agency_id": "ag-0002",
+      "nilai": 442979857,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Jingkang Kec. Ajibarang",
+      "agency_id": "ag-0002",
+      "nilai": 434321550,
+      "tahun": 2023
+    }
+  ]
+}

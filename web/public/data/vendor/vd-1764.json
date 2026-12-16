@@ -1,0 +1,45 @@
+{
+  "id": "vd-1764",
+  "nama": "CV. JACK KINDO",
+  "n_kontrak": 4,
+  "total_nilai": 2810853436,
+  "rasio_rata_rata": 0.8619,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 2258695036
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 552158400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Petung - Wonokeling",
+      "agency_id": "ag-0011",
+      "nilai": 1190500116,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Mayor Kusmanto",
+      "agency_id": "ag-0011",
+      "nilai": 669296634,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hibah Perluasan SPAM Desa Minggarharjo Kecamatan Eromoko",
+      "agency_id": "ag-0028",
+      "nilai": 552158400,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Wukirsawit",
+      "agency_id": "ag-0011",
+      "nilai": 398898286,
+      "tahun": 2022
+    }
+  ]
+}

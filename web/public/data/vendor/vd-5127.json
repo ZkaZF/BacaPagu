@@ -1,0 +1,50 @@
+{
+  "id": "vd-5127",
+  "nama": "PT MITRA GUTAMA LIMA (TRATAMA)",
+  "n_kontrak": 4,
+  "total_nilai": 887361350,
+  "rasio_rata_rata": 0.8553,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 348856350
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 288255000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 250250000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsultan DED Kantor DISHUB",
+      "agency_id": "ag-0035",
+      "nilai": 288255000,
+      "tahun": 2021
+    },
+    {
+      "nama": "DED Masjid Raya",
+      "agency_id": "ag-0002",
+      "nilai": 250250000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Konsultan Perencana Pembangunan Gedung ICCU dan Rawat Inap",
+      "agency_id": "ag-0021",
+      "nilai": 189255000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perencanaan Teknis (DED) Pasar PKL dan Buah",
+      "agency_id": "ag-0021",
+      "nilai": 159601350,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-3071",
+  "nama": "CV Rajawali Mitra Global",
+  "n_kontrak": 3,
+  "total_nilai": 1266224000,
+  "rasio_rata_rata": 0.9593,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1266224000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 13",
+      "agency_id": "ag-0014",
+      "nilai": 475750000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Rumah Kasi Kejaksaan",
+      "agency_id": "ag-0014",
+      "nilai": 432516000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 18",
+      "agency_id": "ag-0014",
+      "nilai": 357958000,
+      "tahun": 2023
+    }
+  ]
+}

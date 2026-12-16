@@ -1,0 +1,39 @@
+{
+  "id": "vd-4211",
+  "nama": "JIHAN TALITA",
+  "n_kontrak": 3,
+  "total_nilai": 2227178796,
+  "rasio_rata_rata": 0.8947,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 1280330758
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 946848038
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Material / Bahan Jalan di Balai Pengelolaan Jalan Wilayah Tegal 1",
+      "agency_id": "ag-0036",
+      "nilai": 946848038,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Poros Desa Dsn Lugu Desa Andong Kec Butuh, Kab. Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 640330437,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Poros Desa Karang Gedang, Kab. Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 640000321,
+      "tahun": 2023
+    }
+  ]
+}

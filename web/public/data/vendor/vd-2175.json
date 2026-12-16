@@ -1,0 +1,39 @@
+{
+  "id": "vd-2175",
+  "nama": "CV. LINGGA PERMATA",
+  "n_kontrak": 3,
+  "total_nilai": 2461479169,
+  "rasio_rata_rata": 0.8397,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2141879169
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 319600000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket Konsolidasi Bahan Material Jalan dan Jembatan Kab Boyolali, Kab Klaten, Kab Karanganyar dan Kota Surakarta",
+      "agency_id": "ag-0036",
+      "nilai": 1292778493,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bahan Material Jalan ( Kab. Klaten, Kab. Boyolali, Kab. Karanganyar, Kota Surakarta )",
+      "agency_id": "ag-0036",
+      "nilai": 849100676,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 319600000,
+      "tahun": 2023
+    }
+  ]
+}

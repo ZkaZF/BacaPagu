@@ -1,0 +1,50 @@
+{
+  "id": "vd-5453",
+  "nama": "PT SUMA BARGEN",
+  "n_kontrak": 4,
+  "total_nilai": 3003400400,
+  "rasio_rata_rata": 0.9369,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 1608226400
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 1039995000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 355179000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan instalasi pengolahan limbah cair (IPAL)",
+      "agency_id": "ag-0008",
+      "nilai": 1210000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat Instalasi Pengolahan Air Limbah ( IPAL ) Puskesmas",
+      "agency_id": "ag-0013",
+      "nilai": 1039995000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja bahan Posbindu Kit : 118 Paket",
+      "agency_id": "ag-0008",
+      "nilai": 398226400,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN INSTALASI PENGOLAHAN LIMBAH CAIR PUSKESMAS BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 355179000,
+      "tahun": 2020
+    }
+  ]
+}

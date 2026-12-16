@@ -1,0 +1,45 @@
+{
+  "id": "vd-0621",
+  "nama": "CV. ARYO NAGORO",
+  "n_kontrak": 4,
+  "total_nilai": 1508379364,
+  "rasio_rata_rata": 0.8801,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 3,
+      "nilai": 1095175639
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 413203725
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENGADAAN BELANJA BARANG YANG AKAN DISERAHKAN KEPADA PIHAK KETIGA KEG.HADIAH PELUNASAN PBB",
+      "agency_id": "ag-0028",
+      "nilai": 413203725,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Rehab/ Peningkatan Jalan dan Jembatan Kelurahan RW IV Kelurahan Jurangombo Selatan",
+      "agency_id": "ag-0030",
+      "nilai": 397961832,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Jalan Kalibening III (Pagar Pengaman Jalan)",
+      "agency_id": "ag-0030",
+      "nilai": 359366526,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Rehabilitasi Infrastrtutur Kelurahan Kramat Selatan",
+      "agency_id": "ag-0030",
+      "nilai": 337847281,
+      "tahun": 2019
+    }
+  ]
+}

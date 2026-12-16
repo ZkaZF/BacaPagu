@@ -1,34 +1,34 @@
 {
   "id": "vd-0172",
-  "nama": "CV. ARTA MAJU PERKASA",
+  "nama": "BUMI SUKOWATI",
   "n_kontrak": 3,
-  "total_nilai": 2017149239,
-  "rasio_rata_rata": 0.8601,
+  "total_nilai": 6899812000,
+  "rasio_rata_rata": 0.9349,
   "instansi": [
     {
-      "agency_id": "ag-0002",
+      "agency_id": "ag-0024",
       "n": 3,
-      "nilai": 2017149239
+      "nilai": 6899812000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan dan Rehabilitasi Gedung SD N Pasirwetan, Kec. Karanglewas",
-      "agency_id": "ag-0002",
-      "nilai": 1126615159,
+      "nama": "Pembangunan Jembatan Kedungwaduk",
+      "agency_id": "ag-0024",
+      "nilai": 3913277000,
       "tahun": 2023
     },
     {
-      "nama": "[#] Pembangunan Drainase Jalan Lingkungan Wilayah Kel Kober Kec. Purwokerto Barat",
-      "agency_id": "ag-0002",
-      "nilai": 677241636,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Dk. Mlokolegi Ds. Celep",
+      "agency_id": "ag-0024",
+      "nilai": 2451000000,
+      "tahun": 2022
     },
     {
-      "nama": "[#] Peningkatan Jalan Lingkungan di Wilayah Kel. Kober Kec. Purwokerto Barat",
-      "agency_id": "ag-0002",
-      "nilai": 213292444,
-      "tahun": 2023
+      "nama": "Pelebaran Jembatan Jati",
+      "agency_id": "ag-0024",
+      "nilai": 535535000,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "vd-5566",
+  "nama": "PT Tuwuh Handayani",
+  "n_kontrak": 3,
+  "total_nilai": 10335799953,
+  "rasio_rata_rata": 0.7954,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 7141204956
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 3025980997
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 168614000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Konstruksi/Pembelian Gedung Kantor Puskesmas Wonoboyo",
+      "agency_id": "ag-0027",
+      "nilai": 7141204956,
+      "tahun": 2019
+    },
+    {
+      "nama": "BANGUNAN INTENSIVE CARE UNIT (ICU)",
+      "agency_id": "ag-0006",
+      "nilai": 3025980997,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Dan Jembatan Paket 24",
+      "agency_id": "ag-0014",
+      "nilai": 168614000,
+      "tahun": 2020
+    }
+  ]
+}

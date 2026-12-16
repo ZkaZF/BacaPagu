@@ -1,28 +1,40 @@
 {
   "id": "vd-0934",
-  "nama": "CV. PUTRA BERLIAN",
-  "n_kontrak": 2,
-  "total_nilai": 4830431000,
-  "rasio_rata_rata": 0.9955,
+  "nama": "CV. BINTANG PANDHU",
+  "n_kontrak": 4,
+  "total_nilai": 1622158958,
+  "rasio_rata_rata": 0.7768,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 2,
-      "nilai": 4830431000
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1622158958
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Gandil - Kedawung",
-      "agency_id": "ag-0024",
-      "nilai": 3696000000,
-      "tahun": 2023
+      "nama": "Penataan Calon Kantor Dinas PU Terpadu",
+      "agency_id": "ag-0007",
+      "nilai": 640531933,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi Jalan Guworejo - Saradan",
-      "agency_id": "ag-0024",
-      "nilai": 1134431000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Ciwuni- Dondong (518) Kec. Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 417375145,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Komplek kampung baru Kelurahan Cilacap Kecamatan Cilacap Selatan",
+      "agency_id": "ag-0007",
+      "nilai": 381251025,
+      "tahun": 2021
+    },
+    {
+      "nama": "Dinding Penahan Tanah (DPT) Ruas Jalan Ciporos - Cidadap (103)",
+      "agency_id": "ag-0007",
+      "nilai": 183000855,
+      "tahun": 2020
     }
   ]
 }

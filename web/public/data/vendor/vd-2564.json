@@ -1,0 +1,39 @@
+{
+  "id": "vd-2564",
+  "nama": "CV. Najma Abdi Cipta",
+  "n_kontrak": 3,
+  "total_nilai": 3190895722,
+  "rasio_rata_rata": 0.7998,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 2152895629
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1038000093
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sport Center Tiga Lokasi",
+      "agency_id": "ag-0033",
+      "nilai": 1967895628,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan sarpras pendukung",
+      "agency_id": "ag-0036",
+      "nilai": 1038000093,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Lingkungan Jalan Padi RW. 02 Kelurahan Gebangsari Kecamatan Genuk",
+      "agency_id": "ag-0033",
+      "nilai": 185000001,
+      "tahun": 2019
+    }
+  ]
+}

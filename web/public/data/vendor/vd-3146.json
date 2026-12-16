@@ -1,0 +1,46 @@
+{
+  "id": "vd-3146",
+  "nama": "CV. RIFANA",
+  "n_kontrak": 5,
+  "total_nilai": 1691685445,
+  "rasio_rata_rata": 0.9603,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 1691685445
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengkayaan Hutan Rakyat di Kec. Banyubiru Kab. Semarang (DAK) 2303_05_13",
+      "agency_id": "ag-0036",
+      "nilai": 463403445,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan / Bibit Tanaman",
+      "agency_id": "ag-0036",
+      "nilai": 374810000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bibit Tanaman untuk pengkayaan tanaman, Tumbuhan dan Satwa Liar",
+      "agency_id": "ag-0036",
+      "nilai": 331460000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan Pembangunan Hutan Rakyat (DAK) (2402_25_25.18)",
+      "agency_id": "ag-0036",
+      "nilai": 283268000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fasilitasi Bantuan Sarana Produksi Cabai Rawit (Biji)",
+      "agency_id": "ag-0036",
+      "nilai": 238744000,
+      "tahun": 2019
+    }
+  ]
+}

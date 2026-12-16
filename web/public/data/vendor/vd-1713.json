@@ -1,0 +1,46 @@
+{
+  "id": "vd-1713",
+  "nama": "CV. INDATAMA KENCANA",
+  "n_kontrak": 5,
+  "total_nilai": 2891024994,
+  "rasio_rata_rata": 0.8491,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 2891024994
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Jl. Nusa Dadi (Cilacap Tengah)",
+      "agency_id": "ag-0007",
+      "nilai": 1352000247,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan tebing guna pengaman Bendung Cirebah",
+      "agency_id": "ag-0007",
+      "nilai": 463000250,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Suryoatmojo No Ruas 530 Kec. Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 409042468,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Nusa Purba dan Nusa Puring Kel. Kutawaru Kec. Cilacap Tengah (420)",
+      "agency_id": "ag-0007",
+      "nilai": 336476901,
+      "tahun": 2019
+    },
+    {
+      "nama": "( 696 ) Rehabilitasi D.I. Sawah Contoh 30 Ha Desa Cibalung Kec. Cimanggu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 330505128,
+      "tahun": 2019
+    }
+  ]
+}

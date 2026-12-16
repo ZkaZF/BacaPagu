@@ -1,0 +1,34 @@
+{
+  "id": "vd-4396",
+  "nama": "PADAMUNEGERI",
+  "n_kontrak": 3,
+  "total_nilai": 1237471237,
+  "rasio_rata_rata": 0.8526,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 1237471237
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Saluran Drainase Kemitir Bumirejo Kebumen, Saluran Drainase RW 1 (Perbatasan RT 2 dan RT 3) Kelurahan Bumirejo (P)",
+      "agency_id": "ag-0012",
+      "nilai": 565986245,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Glontor Ds. Glontor Kec. Karanganyar (20 Ha)",
+      "agency_id": "ag-0012",
+      "nilai": 351542246,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Pagar Kecamatan Prembun",
+      "agency_id": "ag-0012",
+      "nilai": 319942746,
+      "tahun": 2019
+    }
+  ]
+}

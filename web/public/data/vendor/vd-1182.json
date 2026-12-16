@@ -1,0 +1,64 @@
+{
+  "id": "vd-1182",
+  "nama": "CV. DANA BARUTAMA",
+  "n_kontrak": 8,
+  "total_nilai": 4153833838,
+  "rasio_rata_rata": 0.9714,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 8,
+      "nilai": 4153833838
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SDN 2 LEYANGAN KEC. PENAWANGAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1011000089,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Ngraji   Tambirejo R. 227",
+      "agency_id": "ag-0009",
+      "nilai": 915330090,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Toko Watupawon R. 220",
+      "agency_id": "ag-0009",
+      "nilai": 478168390,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Bendungan - Mojo R.21",
+      "agency_id": "ag-0009",
+      "nilai": 476995756,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Tumenggungan II Kec. Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 470410964,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan RT 4, 5, 6 dan 7 RW 20 Ayodya 1 Kuripan",
+      "agency_id": "ag-0009",
+      "nilai": 284242757,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Bendungan   Mangin Kec. Penawangan",
+      "agency_id": "ag-0009",
+      "nilai": 276138688,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud ruas jalan Jambon - Karanganyar Kec. Pulokulon",
+      "agency_id": "ag-0009",
+      "nilai": 241547104,
+      "tahun": 2022
+    }
+  ]
+}

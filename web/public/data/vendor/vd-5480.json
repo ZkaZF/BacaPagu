@@ -1,0 +1,39 @@
+{
+  "id": "vd-5480",
+  "nama": "PT. SURYA JAYA MULYA",
+  "n_kontrak": 3,
+  "total_nilai": 25884947246,
+  "rasio_rata_rata": 0.9161,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 19474626701
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 6410320545
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN RUAS JALAN KEYONGAN - BATAS KAB. SRAGEN R. 205 (Banprov TA 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 16963457719,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN JAMBU - CANDI (NO. RUAS 39)",
+      "agency_id": "ag-0023",
+      "nilai": 6410320545,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Brati - Tegalsumur R.32 (Bantuan Provinsi Tahun Anggaran 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 2511168982,
+      "tahun": 2020
+    }
+  ]
+}

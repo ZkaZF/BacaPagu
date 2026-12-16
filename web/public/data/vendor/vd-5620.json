@@ -1,0 +1,39 @@
+{
+  "id": "vd-5620",
+  "nama": "PT. YUWANA EKA SEJATI SENTOSA",
+  "n_kontrak": 3,
+  "total_nilai": 1532729473,
+  "rasio_rata_rata": 0.965,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 1207181358
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 325548115
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Jasa Outsourching Cleaning Service Gedung Kantor",
+      "agency_id": "ag-0015",
+      "nilai": 784057351,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan outsourcing tenaga kebersihan dan tenaga Admin Pengelola Rusunawa",
+      "agency_id": "ag-0015",
+      "nilai": 423124007,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Tenaga Outsourcing, Petugas Kebersihan, Petugas Administrasi Pelayanan, Sopir Dan Petugas Jaga Malam",
+      "agency_id": "ag-0018",
+      "nilai": 325548115,
+      "tahun": 2020
+    }
+  ]
+}

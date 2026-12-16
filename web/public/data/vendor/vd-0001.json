@@ -1,0 +1,39 @@
+{
+  "id": "vd-0001",
+  "nama": "AAMANAH",
+  "n_kontrak": 3,
+  "total_nilai": 2936631304,
+  "rasio_rata_rata": 0.9477,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 2156930658
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 779700646
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Sarana dan Prasarana SMPN 1 Karangrayung (DAK FISIK) SMP",
+      "agency_id": "ag-0009",
+      "nilai": 2156930658,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Karanggondang Pabelan (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 430038827,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase kawasan Gedong songo",
+      "agency_id": "ag-0023",
+      "nilai": 349661819,
+      "tahun": 2022
+    }
+  ]
+}

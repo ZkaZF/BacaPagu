@@ -1,0 +1,68 @@
+{
+  "id": "vd-4805",
+  "nama": "PT. FANIDITA SARANA",
+  "n_kontrak": 7,
+  "total_nilai": 54047193189,
+  "rasio_rata_rata": 0.8975,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 30071664768
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 3,
+      "nilai": 13245013126
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 10730515295
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Preservasi Jalan Kertek - Kepil - Kemiri (10.04)",
+      "agency_id": "ag-0036",
+      "nilai": 18523255361,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Weleri - Patean/Bts. Kab. Temanggung (Kab. Kendal)",
+      "agency_id": "ag-0036",
+      "nilai": 11548409407,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Jl. Pancasila",
+      "agency_id": "ag-0035",
+      "nilai": 7756189100,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Gejos - Tlagasana",
+      "agency_id": "ag-0019",
+      "nilai": 5886400892,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tegalmlati - Loning",
+      "agency_id": "ag-0019",
+      "nilai": 4978907218,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jembatan Jalan Pancasila",
+      "agency_id": "ag-0035",
+      "nilai": 2974326195,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Purana",
+      "agency_id": "ag-0019",
+      "nilai": 2379705016,
+      "tahun": 2021
+    }
+  ]
+}

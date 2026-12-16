@@ -1,0 +1,91 @@
+{
+  "id": "vd-3754",
+  "nama": "CV TRESNO AJI",
+  "n_kontrak": 11,
+  "total_nilai": 5123755598,
+  "rasio_rata_rata": 0.9408,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 2511791679
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 1156302981
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1000094161
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 455566777
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Melalui Penambahan Kapasitas dan atau Volume dari Sarpras SPAM Terbangun Desa Menjangan",
+      "agency_id": "ag-0018",
+      "nilai": 545981228,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Podosari",
+      "agency_id": "ag-0018",
+      "nilai": 536153357,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Irigasi Air Tanah Dalam Paket IV",
+      "agency_id": "ag-0023",
+      "nilai": 520858869,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tema Penanggulangan Kemiskinan Pelaksana Desa Banjaragung Kec. Warureja",
+      "agency_id": "ag-0026",
+      "nilai": 520335645,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan  Desa Kulu Kec.Karanganyar",
+      "agency_id": "ag-0018",
+      "nilai": 516916180,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tema Penanggulangan Kemiskinan Pelaksana Desa Semedo Kec. Kedungbanteng",
+      "agency_id": "ag-0026",
+      "nilai": 479758516,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Bor Desa Ketanon Ageng  Kec.sragi",
+      "agency_id": "ag-0018",
+      "nilai": 457785446,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Bulurejo Kecamatan Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 455566777,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan  Desa Bugangan Kec.Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 454955468,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan sumur dalam terlindung Desa Sukorejo Kecamatan Suruh",
+      "agency_id": "ag-0023",
+      "nilai": 328846941,
+      "tahun": 2021
+    }
+  ]
+}

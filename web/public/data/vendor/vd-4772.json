@@ -1,0 +1,22 @@
+{
+  "id": "vd-4772",
+  "nama": "PT. DWI PONGGO SETO",
+  "n_kontrak": 1,
+  "total_nilai": 20550053821,
+  "rasio_rata_rata": 0.97,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 20550053821
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Poli II",
+      "agency_id": "ag-0028",
+      "nilai": 20550053821,
+      "tahun": 2021
+    }
+  ]
+}

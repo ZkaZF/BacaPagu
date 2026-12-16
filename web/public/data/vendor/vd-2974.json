@@ -1,0 +1,51 @@
+{
+  "id": "vd-2974",
+  "nama": "CV. Putra Nusantara",
+  "n_kontrak": 5,
+  "total_nilai": 6235013000,
+  "rasio_rata_rata": 0.8899,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 5009572000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 1225441000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bojong-Panican ( DAK Reguler )",
+      "agency_id": "ag-0020",
+      "nilai": 5009572000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan (Rehabilitasi Ruang Tata Usaha)",
+      "agency_id": "ag-0014",
+      "nilai": 442369000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) di Desa Jetis Kec. Karangnongko",
+      "agency_id": "ag-0014",
+      "nilai": 307502000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah SPAM di Desa Puluhan, Kec. Jatinom",
+      "agency_id": "ag-0014",
+      "nilai": 276872000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Gayam",
+      "agency_id": "ag-0014",
+      "nilai": 198698000,
+      "tahun": 2019
+    }
+  ]
+}

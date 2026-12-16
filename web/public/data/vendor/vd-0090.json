@@ -1,0 +1,34 @@
+{
+  "id": "vd-0090",
+  "nama": "ARTHAVEST",
+  "n_kontrak": 3,
+  "total_nilai": 1744671000,
+  "rasio_rata_rata": 0.9008,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 1744671000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Randegan - Kalikuta",
+      "agency_id": "ag-0001",
+      "nilai": 985889052,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembuatan Drainase dan Talud Ruas Karangkobar - Batur",
+      "agency_id": "ag-0001",
+      "nilai": 570062125,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 3 Purwasaba, Mandiraja",
+      "agency_id": "ag-0001",
+      "nilai": 188719823,
+      "tahun": 2021
+    }
+  ]
+}

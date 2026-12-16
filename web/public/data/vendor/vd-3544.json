@@ -1,0 +1,58 @@
+{
+  "id": "vd-3544",
+  "nama": "CV. SULTAN AGUNG",
+  "n_kontrak": 7,
+  "total_nilai": 5946840555,
+  "rasio_rata_rata": 0.9649,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 7,
+      "nilai": 5946840555
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tembongraja - Capar Kecamatan Salem",
+      "agency_id": "ag-0006",
+      "nilai": 1953059569,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa Gunung Jaya Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1083068327,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa Gunung Tajem Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 863436966,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Ganggawang Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 795246479,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,0 liter/detik di Desa Taraban Kec. Paguyangan Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 707864895,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,0 liter/detik di Desa Kadumanis Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 327161737,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan tambahan mata air kapasitas 1,0 liter/detik di Desa Pabuaran Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 217002582,
+      "tahun": 2019
+    }
+  ]
+}

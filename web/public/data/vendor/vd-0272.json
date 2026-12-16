@@ -1,0 +1,44 @@
+{
+  "id": "vd-0272",
+  "nama": "CV Adikarya Abadi",
+  "n_kontrak": 3,
+  "total_nilai": 995781755,
+  "rasio_rata_rata": 0.9432,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 425772000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 356554755
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 213455000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sarana dan Prasarana Pencegahan Bahaya Kebakaran",
+      "agency_id": "ag-0005",
+      "nilai": 425772000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Pengadaan Material LPJU",
+      "agency_id": "ag-0015",
+      "nilai": 356554755,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja modal alat pemadam kebakaran",
+      "agency_id": "ag-0034",
+      "nilai": 213455000,
+      "tahun": 2021
+    }
+  ]
+}

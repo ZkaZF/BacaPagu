@@ -1,0 +1,34 @@
+{
+  "id": "vd-4138",
+  "nama": "harapan jaya konstruksi",
+  "n_kontrak": 3,
+  "total_nilai": 10116830582,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 10116830582
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Unit Sekolah Baru (USB) SDN Ngaliyan 04",
+      "agency_id": "ag-0033",
+      "nilai": 4253966000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Kantor Kecamatan Ngaliyan",
+      "agency_id": "ag-0033",
+      "nilai": 3499999999,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan TK Negeri Jabungan",
+      "agency_id": "ag-0033",
+      "nilai": 2362864583,
+      "tahun": 2023
+    }
+  ]
+}

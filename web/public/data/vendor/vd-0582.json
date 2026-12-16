@@ -1,40 +1,63 @@
 {
   "id": "vd-0582",
-  "nama": "CV. JEMBAR ARTHA",
-  "n_kontrak": 4,
-  "total_nilai": 1654271524,
-  "rasio_rata_rata": 0.9076,
+  "nama": "CV. ARSA MULIA",
+  "n_kontrak": 7,
+  "total_nilai": 5319027978,
+  "rasio_rata_rata": 0.9556,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 4,
-      "nilai": 1654271524
+      "agency_id": "ag-0023",
+      "n": 6,
+      "nilai": 4690075608
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 628952370
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Kawunganten Lor - Sarwadadi (Kawunganten)",
-      "agency_id": "ag-0007",
-      "nilai": 598950763,
+      "nama": "Fasilitasi Pendukung Kawasan di DTW Candi Gedongsongo tahun 2019",
+      "agency_id": "ag-0023",
+      "nilai": 1889590000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP N 3 Bringin (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 1438614136,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan D.I. Cihaur Girang (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 432806443,
-      "tahun": 2023
+      "nama": "Pembangunan Puskeswan Kaliwungu",
+      "agency_id": "ag-0013",
+      "nilai": 628952370,
+      "tahun": 2022
     },
     {
-      "nama": "Revitalisasi SMPN 8 Cilacap (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 333392152,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Banyubiru - Wirogomo (Ruas 058)",
+      "agency_id": "ag-0023",
+      "nilai": 477589904,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Perpustakaan SMP Satap 4 Kawunganten (SG)",
-      "agency_id": "ag-0007",
-      "nilai": 289122166,
-      "tahun": 2023
+      "nama": "Rehabilitasi Saluran Jalan Candi - Gedongsongo ( Penanganan Bencana )",
+      "agency_id": "ag-0023",
+      "nilai": 452260000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI Praguman",
+      "agency_id": "ag-0023",
+      "nilai": 225303686,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI Dung Petet",
+      "agency_id": "ag-0023",
+      "nilai": 206717882,
+      "tahun": 2022
     }
   ]
 }

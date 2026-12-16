@@ -1,0 +1,86 @@
+{
+  "id": "vd-3800",
+  "nama": "CV TULUS KARYA",
+  "n_kontrak": 11,
+  "total_nilai": 9488703711,
+  "rasio_rata_rata": 0.8872,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 5,
+      "nilai": 3896675000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 2862344193
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 4,
+      "nilai": 2729684518
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kenokorejo - Tepisari",
+      "agency_id": "ag-0025",
+      "nilai": 1939969000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Ajibarang Tahap I",
+      "agency_id": "ag-0002",
+      "nilai": 1865558183,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SMPN 3 AMPELGADING (DAK 2023),Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 3 AMPELGADING (DAK 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 1635720000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Ajibarang Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 996786010,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jarum - Majasto",
+      "agency_id": "ag-0025",
+      "nilai": 767083000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gedung Sekolah Rusak Berat SMP Negeri 1 Grogol",
+      "agency_id": "ag-0025",
+      "nilai": 546388000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Cangkol - Canden",
+      "agency_id": "ag-0025",
+      "nilai": 468060000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Guru/Kepala Sekolah, Ruang Area Bermain dan Pembangunan Pagar dan Penataan Lingkungan TKN Pembina Ulujami",
+      "agency_id": "ag-0019",
+      "nilai": 402365609,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SMPN 1 Ulujami (DAK 2022)",
+      "agency_id": "ag-0019",
+      "nilai": 364799468,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SMP Plus Al Kholiliy Comal (DAK 2022)",
+      "agency_id": "ag-0019",
+      "nilai": 326799441,
+      "tahun": 2022
+    }
+  ]
+}

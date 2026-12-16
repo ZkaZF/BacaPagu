@@ -1,0 +1,40 @@
+{
+  "id": "vd-5678",
+  "nama": "REVAN MERGO JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 2745050458,
+  "rasio_rata_rata": 0.8016,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2745050458
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi DI. Cijati (IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 1282954752,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan D.I. Lirip (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 576759833,
+      "tahun": 2023
+    },
+    {
+      "nama": "( 486 ) Rehabilitasi D.I. Pamahan 60 Ha Desa Boja Kec. Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 576335397,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuan Sampang - Karangtengah Desa Sampang Kecamatan Sampang",
+      "agency_id": "ag-0007",
+      "nilai": 309000476,
+      "tahun": 2020
+    }
+  ]
+}

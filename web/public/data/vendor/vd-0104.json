@@ -1,34 +1,40 @@
 {
   "id": "vd-0104",
-  "nama": "CV. AKBAR",
-  "n_kontrak": 3,
-  "total_nilai": 7064778766,
-  "rasio_rata_rata": 0.9713,
+  "nama": "AZZAHRA ENGINEERING",
+  "n_kontrak": 4,
+  "total_nilai": 2638478104,
+  "rasio_rata_rata": 0.828,
   "instansi": [
     {
-      "agency_id": "ag-0014",
-      "n": 3,
-      "nilai": 7064778766
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 2638478104
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pelebaran Jalan Empu Sedah",
-      "agency_id": "ag-0014",
-      "nilai": 4618961766,
-      "tahun": 2023
+      "nama": "Pelebaran Jalan Patukgawemulyo - Patukrejomulyo (DBH)",
+      "agency_id": "ag-0012",
+      "nilai": 1560772562,
+      "tahun": 2021
     },
     {
-      "nama": "Renovasi GOR Gelarsena Desa Jonggrangan, Kec. Klaten Utara KAB. KLATEN",
-      "agency_id": "ag-0014",
-      "nilai": 1958062000,
-      "tahun": 2023
+      "nama": "Rehabilitasi/Perbaikan Tanggul Kali Lesung Desa Pesuningan Kecamatan Prembun",
+      "agency_id": "ag-0012",
+      "nilai": 450133927,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Kantor Kecamatan Trucuk",
-      "agency_id": "ag-0014",
-      "nilai": 487755000,
-      "tahun": 2023
+      "nama": "Pemeliharaan Jembatan Tuil, Jembatan Tinatah pada Ruas Jalan Sawangan-Padureso",
+      "agency_id": "ag-0012",
+      "nilai": 314327060,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Perbaikan Tanggul Kali Bleber Desa Kabuaran Kecamatan Prembun",
+      "agency_id": "ag-0012",
+      "nilai": 313244555,
+      "tahun": 2019
     }
   ]
 }

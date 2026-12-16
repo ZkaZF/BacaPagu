@@ -1,0 +1,51 @@
+{
+  "id": "vd-1812",
+  "nama": "cv.jayabaya",
+  "n_kontrak": 5,
+  "total_nilai": 3169290171,
+  "rasio_rata_rata": 0.8219,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 1799409704
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 1369880467
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi D.I PANDI Ds. Ngawen Kec. Margorejo - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 1369880467,
+      "tahun": 2021
+    },
+    {
+      "nama": "Renovasi Puskesmas Mejobo",
+      "agency_id": "ag-0015",
+      "nilai": 935536191,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab kelas sd 1 terban",
+      "agency_id": "ag-0015",
+      "nilai": 317484833,
+      "tahun": 2022
+    },
+    {
+      "nama": "Renovasi Puskesmas Pembantu Rahtawu",
+      "agency_id": "ag-0015",
+      "nilai": 306105436,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 2 Piji",
+      "agency_id": "ag-0015",
+      "nilai": 240283244,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-5217",
+  "nama": "PT. PANEN ISHI CONS",
+  "n_kontrak": 3,
+  "total_nilai": 19520840232,
+  "rasio_rata_rata": 0.9047,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 15775921351
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 3744918881
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN GENUKHARJO - NGANDONG (LANJUTAN) KEC. WURYANTORO",
+      "agency_id": "ag-0028",
+      "nilai": 10321511351,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN  PANDEYAN - TASIKHARGO- JATIREJO KECAMATAN JATISRONO / JATIROTO",
+      "agency_id": "ag-0028",
+      "nilai": 5454410000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan WR Supratman",
+      "agency_id": "ag-0033",
+      "nilai": 3744918881,
+      "tahun": 2021
+    }
+  ]
+}

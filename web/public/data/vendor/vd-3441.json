@@ -1,0 +1,46 @@
+{
+  "id": "vd-3441",
+  "nama": "CV. SIMPANG LIMA",
+  "n_kontrak": 5,
+  "total_nilai": 4773875799,
+  "rasio_rata_rata": 0.9518,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 5,
+      "nilai": 4773875799
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Mandan - Bedingin",
+      "agency_id": "ag-0025",
+      "nilai": 1681421000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Begajah - Mandan",
+      "agency_id": "ag-0025",
+      "nilai": 1424053000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Berat Bangunan SMP Negeri 2 Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 910704799,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Payaman - Jetis, Kec. Bulu",
+      "agency_id": "ag-0025",
+      "nilai": 424715000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kwaron - Bokuning, Kec. Tawangsari",
+      "agency_id": "ag-0025",
+      "nilai": 332982000,
+      "tahun": 2023
+    }
+  ]
+}

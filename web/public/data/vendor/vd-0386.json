@@ -1,39 +1,75 @@
 {
   "id": "vd-0386",
-  "nama": "CV. DAYA UTAMA",
-  "n_kontrak": 3,
-  "total_nilai": 2805988474,
-  "rasio_rata_rata": 0.7841,
+  "nama": "CV. ALFOMA",
+  "n_kontrak": 9,
+  "total_nilai": 5850387655,
+  "rasio_rata_rata": 0.9835,
   "instansi": [
     {
-      "agency_id": "ag-0025",
-      "n": 2,
-      "nilai": 2276988474
+      "agency_id": "ag-0002",
+      "n": 8,
+      "nilai": 5614755655
     },
     {
-      "agency_id": "ag-0023",
+      "agency_id": "ag-0020",
       "n": 1,
-      "nilai": 529000000
+      "nilai": 235632000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Bakalan - Godog",
-      "agency_id": "ag-0025",
-      "nilai": 1470447000,
+      "nama": "Pembangunan IPA Kapasitas 2 liter/detik Desa Kemawi, Klinthing, dan Tenggeran Kecamatan Somagede Kabupaten Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 1684199096,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Dan Pemasangan Pipa Jaringan Distribusi Utama dan Jaringan Distribusi Layanan Dari Kedungpring s.d. Depan Polsek Sumpiuh (Utara Jalan)",
+      "agency_id": "ag-0002",
+      "nilai": 889856804,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 809180000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Ajibarang",
+      "agency_id": "ag-0002",
+      "nilai": 695000000,
       "tahun": 2023
     },
     {
-      "nama": "Pemeliharaan Berkala Jalan Jayan - Juron",
-      "agency_id": "ag-0025",
-      "nilai": 806541474,
+      "nama": "Pembangunan Tangki Septik Individual Kec. Baturraden (HALS)",
+      "agency_id": "ag-0002",
+      "nilai": 432793000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan PDU Purwonegoro",
+      "agency_id": "ag-0002",
+      "nilai": 399699208,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Karangjati Kec. Kemranjen",
+      "agency_id": "ag-0002",
+      "nilai": 355928340,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Watuagung 01 Tuntang (DAK)",
-      "agency_id": "ag-0023",
-      "nilai": 529000000,
-      "tahun": 2023
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Dawuhan Kulon Kecamatan Kedungbanteng Kabupaten Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 348099207,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan - Tematik Kematian Ibu dan Stunting DAK Desa Kradenan Kecamatan Mrebet",
+      "agency_id": "ag-0020",
+      "nilai": 235632000,
+      "tahun": 2021
     }
   ]
 }

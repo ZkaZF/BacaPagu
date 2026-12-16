@@ -1,0 +1,28 @@
+{
+  "id": "vd-4672",
+  "nama": "PT.BUTON TIRTO BASKORO",
+  "n_kontrak": 2,
+  "total_nilai": 35607773576,
+  "rasio_rata_rata": 0.9593,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 35607773576
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan dan Pelebaran Jalan se Kecamatan  Mandiraja",
+      "agency_id": "ag-0001",
+      "nilai": 24245151025,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Kebanaran   Duren",
+      "agency_id": "ag-0001",
+      "nilai": 11362622551,
+      "tahun": 2019
+    }
+  ]
+}

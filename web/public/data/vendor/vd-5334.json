@@ -1,0 +1,34 @@
+{
+  "id": "vd-5334",
+  "nama": "PT RIKA LESTARI ENGINEERING",
+  "n_kontrak": 3,
+  "total_nilai": 669535700,
+  "rasio_rata_rata": 0.9491,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 669535700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Validasi Data 25.000 Rumah Tangga Miskin belum Berlistrik",
+      "agency_id": "ag-0036",
+      "nilai": 410575000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penelitian - Jasa Konsultansi Audit Instalasi Gedung Pemerintahan dan Fasilitas Publik (Pasar Tradisional)",
+      "agency_id": "ag-0036",
+      "nilai": 130900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Audit  Instalasi Ketenagalistrikan pada Fasilitas Umum",
+      "agency_id": "ag-0036",
+      "nilai": 128060700,
+      "tahun": 2022
+    }
+  ]
+}

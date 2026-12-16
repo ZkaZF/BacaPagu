@@ -1,0 +1,34 @@
+{
+  "id": "vd-2069",
+  "nama": "cv. kober",
+  "n_kontrak": 3,
+  "total_nilai": 3043987991,
+  "rasio_rata_rata": 0.9882,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 3043987991
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Pembangunan Gedung/Bangunan ; Pembangunan Ruang Kelas Baru SDN Sidogemah 2 Kec. Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 2455233632,
+      "tahun": 2022
+    },
+    {
+      "nama": "Betonisasi Jalan Wonorojo-Ngemplik Wetan Kec.  Karanganyar Kab. Demak",
+      "agency_id": "ag-0008",
+      "nilai": 339993966,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Pembangunan Gedung/Bangunan ; Pembangunan Ruang Laboratorium SDN Sidogemah 2 Kec. Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 248760393,
+      "tahun": 2022
+    }
+  ]
+}

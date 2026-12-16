@@ -1,0 +1,64 @@
+{
+  "id": "vd-3485",
+  "nama": "CV. SINTA DEVI",
+  "n_kontrak": 8,
+  "total_nilai": 11085508916,
+  "rasio_rata_rata": 0.9868,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 8,
+      "nilai": 11085508916
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kaliboto - Guntur (3) (Banprov)",
+      "agency_id": "ag-0021",
+      "nilai": 5404492312,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliboto - Guntur Kabupaten Purworejo (Bankeu)",
+      "agency_id": "ag-0021",
+      "nilai": 1976578168,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Pasar Mundusari",
+      "agency_id": "ag-0021",
+      "nilai": 1394147279,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Poros Desa  Paket 2",
+      "agency_id": "ag-0021",
+      "nilai": 659521782,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat gedung sekolah (APBD) SMP Negeri 3 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 517580982,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Sukogelap Kecamatan Kemiri",
+      "agency_id": "ag-0021",
+      "nilai": 470906388,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Sambeng, Kec. Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 337544412,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Pituruh Kecamatan Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 324737593,
+      "tahun": 2022
+    }
+  ]
+}

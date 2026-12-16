@@ -1,0 +1,46 @@
+{
+  "id": "vd-2573",
+  "nama": "CV. NARATAS KARYA MANDIRI",
+  "n_kontrak": 5,
+  "total_nilai": 4926921096,
+  "rasio_rata_rata": 0.989,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 4926921096
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Kedungnongko",
+      "agency_id": "ag-0029",
+      "nilai": 2420217159,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Ruas Jalan Wilayah V",
+      "agency_id": "ag-0029",
+      "nilai": 1042742792,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Bleberkwarasan",
+      "agency_id": "ag-0029",
+      "nilai": 680618327,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Material Pemeliharaan Rutin Saluran Drainase / Gorong-gorong Tahap 2",
+      "agency_id": "ag-0029",
+      "nilai": 430394250,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Gintung",
+      "agency_id": "ag-0029",
+      "nilai": 352948568,
+      "tahun": 2020
+    }
+  ]
+}

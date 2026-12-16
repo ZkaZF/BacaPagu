@@ -1,28 +1,58 @@
 {
   "id": "vd-1587",
-  "nama": "PT. TIARA GRAHA",
-  "n_kontrak": 2,
-  "total_nilai": 11765852445,
-  "rasio_rata_rata": 0.788,
+  "nama": "CV. GUNUNG PAYUNG",
+  "n_kontrak": 7,
+  "total_nilai": 4883022630,
+  "rasio_rata_rata": 0.9428,
   "instansi": [
     {
-      "agency_id": "ag-0033",
-      "n": 2,
-      "nilai": 11765852445
+      "agency_id": "ag-0002",
+      "n": 7,
+      "nilai": 4883022630
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Palir - Mangkang",
-      "agency_id": "ag-0033",
-      "nilai": 10585208470,
-      "tahun": 2023
+      "nama": "Peningkatan jalan Gumelar - Tlaga (Cipicung)",
+      "agency_id": "ag-0002",
+      "nilai": 998254364,
+      "tahun": 2019
     },
     {
-      "nama": "Penanganan Kawasan Permukiman Kumuh berupa Penataan Sarana dan Prasarana Lingkungan Permukiman Kelurahan Kedungmundu Kecamatan Tembalang Kota Semarang",
-      "agency_id": "ag-0033",
-      "nilai": 1180643975,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Cirongge Dermaji - Pasar Pahing Gumelar",
+      "agency_id": "ag-0002",
+      "nilai": 947691728,
+      "tahun": 2020
+    },
+    {
+      "nama": "Renovasi Pendopo Kantor Kecamatan Wangon",
+      "agency_id": "ag-0002",
+      "nilai": 748650966,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cingebul - Kertajaya Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 745067792,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Karangkedawung",
+      "agency_id": "ag-0002",
+      "nilai": 631772465,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Jengok",
+      "agency_id": "ag-0002",
+      "nilai": 412633259,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Wangon - Parungkamal",
+      "agency_id": "ag-0002",
+      "nilai": 398952056,
+      "tahun": 2019
     }
   ]
 }

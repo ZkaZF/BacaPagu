@@ -1,0 +1,76 @@
+{
+  "id": "vd-0028",
+  "nama": "AGUNG ABADI",
+  "n_kontrak": 12,
+  "total_nilai": 14950263791,
+  "rasio_rata_rata": 0.9813,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 12,
+      "nilai": 14950263791
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gagaksipat - Donohudan (BANKEU)",
+      "agency_id": "ag-0005",
+      "nilai": 4869894289,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Cepogo Tahap VI  (Kios Bawah)",
+      "agency_id": "ag-0005",
+      "nilai": 2449245462,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi Pasar Pundung",
+      "agency_id": "ag-0005",
+      "nilai": 2087604834,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Dali - Karanganyar",
+      "agency_id": "ag-0005",
+      "nilai": 1407806204,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gubug - Jeruk",
+      "agency_id": "ag-0005",
+      "nilai": 958321806,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Ngangkruk - Brongkos",
+      "agency_id": "ag-0005",
+      "nilai": 935860267,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Miliran",
+      "agency_id": "ag-0005",
+      "nilai": 494924886,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan/ Pemeliharaan/ Rehabilitasi Umbul Pengging (Umbul Manten, Umbul Dudo, Umbul Ngabean, Umbul Sungsang)",
+      "agency_id": "ag-0005",
+      "nilai": 441326394,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan/Relokasi Pasar Cepogo Tahap XI",
+      "agency_id": "ag-0005",
+      "nilai": 390559886,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyempurnaan penataan lingkungan Sendang Siraman Catur",
+      "agency_id": "ag-0005",
+      "nilai": 343400859,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,51 +1,58 @@
 {
   "id": "vd-0410",
-  "nama": "CV. DIPOMAN",
-  "n_kontrak": 5,
-  "total_nilai": 15658269383,
-  "rasio_rata_rata": 0.9574,
+  "nama": "CV. ALVIN RAYA KONTRAKTOR",
+  "n_kontrak": 7,
+  "total_nilai": 5452901358,
+  "rasio_rata_rata": 0.9406,
   "instansi": [
     {
-      "agency_id": "ag-0016",
-      "n": 3,
-      "nilai": 9998517371
-    },
-    {
-      "agency_id": "ag-0030",
-      "n": 2,
-      "nilai": 5659752012
+      "agency_id": "ag-0010",
+      "n": 7,
+      "nilai": 5452901358
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Daleman - Sumurarum",
-      "agency_id": "ag-0016",
-      "nilai": 6674873603,
-      "tahun": 2023
+      "nama": "PENINGKATAN JALAN KELING - BUMIHARJO",
+      "agency_id": "ag-0010",
+      "nilai": 1442479245,
+      "tahun": 2019
     },
     {
-      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 1- Jl. Beringin II, Jl. Beringin IV, Jl. Apel Timur, Jl. Sunan Kalijaga dan Jl. Ciliwung I",
-      "agency_id": "ag-0030",
-      "nilai": 4124015175,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Surodadi - Kalianyar - Panggung (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 984883166,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Grabag - Bleder",
-      "agency_id": "ag-0016",
-      "nilai": 1900788247,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Poros Desa Ngabul - Ngeling Kecamatan Kedung Kabupaten Jepara (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 844484498,
+      "tahun": 2022
     },
     {
-      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 2- Jl. Serayu Timur, Jl. Sepur, Jl. Lokomotif, Jl. Mahakam, Jl. Kali Manggis, Jl. Sutoyo, Jl. Potrobangsan I s/d IV dan Jl. Aloon-Aloon Selatan",
-      "agency_id": "ag-0030",
-      "nilai": 1535736837,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Poros Desa Raguklampitan - Geneng Kecamatan Batealit Kabupaten Jepara (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 815383227,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Bleder - Tirto",
-      "agency_id": "ag-0016",
-      "nilai": 1422855521,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Poros Desa Troso - Kaliombo Kecamatan Pecangaan Kabupaten Jepara (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 720036041,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Bawu - Mindahan (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 413636971,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SMPN 4 Kembang  (DAK SMP 2021)",
+      "agency_id": "ag-0010",
+      "nilai": 231998210,
+      "tahun": 2021
     }
   ]
 }

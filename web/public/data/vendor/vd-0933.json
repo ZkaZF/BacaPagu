@@ -1,34 +1,67 @@
 {
   "id": "vd-0933",
-  "nama": "CV. PUTRA BEJAGAN",
-  "n_kontrak": 3,
-  "total_nilai": 1284302726,
-  "rasio_rata_rata": 0.877,
+  "nama": "CV. BINTANG NUSANTARA",
+  "n_kontrak": 6,
+  "total_nilai": 7437190886,
+  "rasio_rata_rata": 0.7879,
   "instansi": [
     {
-      "agency_id": "ag-0007",
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 4425670154
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1777797454
+    },
+    {
+      "agency_id": "ag-0014",
       "n": 3,
-      "nilai": 1284302726
+      "nilai": 923363088
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 310360190
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi SMPN 1 Satu Atap Kampunglaut (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 541151935,
-      "tahun": 2023
+      "nama": "Pembangunan Kawasan Taman Syailendra",
+      "agency_id": "ag-0029",
+      "nilai": 4425670154,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Panikel - Ujunggagak (Kampung Laut)",
-      "agency_id": "ag-0007",
-      "nilai": 419358000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Pusk.Rowosari (DAK Yandas)",
+      "agency_id": "ag-0019",
+      "nilai": 1777797454,
+      "tahun": 2019
     },
     {
-      "nama": "Revitalisasi SMPN 2 Kampunglaut (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 323792791,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi DI Plundungan, Kec. Klaten Tengah",
+      "agency_id": "ag-0014",
+      "nilai": 363363000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Meger",
+      "agency_id": "ag-0014",
+      "nilai": 338000088,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan IPAL",
+      "agency_id": "ag-0001",
+      "nilai": 310360190,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Demangan",
+      "agency_id": "ag-0014",
+      "nilai": 222000000,
+      "tahun": 2019
     }
   ]
 }

@@ -1,0 +1,57 @@
+{
+  "id": "vd-3840",
+  "nama": "CV. USAHA JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 2258191896,
+  "rasio_rata_rata": 0.9906,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1660543163
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 597648733
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jl. Perintis(9)(Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 492510963,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Sidamulya - Ciklapa (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 488000945,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan DPT Jl. Kunci - TPA Sidareja(410)(Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 394690337,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kedondong Kec. Demak",
+      "agency_id": "ag-0008",
+      "nilai": 298989137,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Harjowinangun Kec. Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 298659596,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Pesayangan (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 285340918,
+      "tahun": 2023
+    }
+  ]
+}

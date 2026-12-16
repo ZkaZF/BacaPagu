@@ -1,0 +1,68 @@
+{
+  "id": "vd-5425",
+  "nama": "PT. SINAR TERANG GEMILANG",
+  "n_kontrak": 7,
+  "total_nilai": 5036350560,
+  "rasio_rata_rata": 0.849,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 1807218710
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 1772037850
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 3,
+      "nilai": 1457094000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Dan Pemasangan LPJU Ruas Jalan Ki Ragasela, Ki Hajar Dewantoro Kec. Margadana Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 1111847770,
+      "tahun": 2020
+    },
+    {
+      "nama": "pengadaan konstruksi optimalisasi LPJU se eks kawedanan sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 950302540,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan konstruksi optimalisasi LPJU se eks kawedanan kaliwungu",
+      "agency_id": "ag-0013",
+      "nilai": 821735310,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Dan Pemasangan LPJU Ruas Jalan Kapten Ismail, Jalan Hangtuah Kec. Tegal Barat Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 695370940,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan LPJU Kabupaten Purbalingga",
+      "agency_id": "ag-0020",
+      "nilai": 538029000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan dan Pemasangan LPJU-Pengadaan dan Pemasangan LPJU di Wilayah Kec. Karanganyar dan Kertanegara",
+      "agency_id": "ag-0020",
+      "nilai": 528580000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pengadaan dan Pemasangan LPJU-Pengadaan dan Pemasangan LPJU di Wilayah Kalimanah dan Padamara",
+      "agency_id": "ag-0020",
+      "nilai": 390485000,
+      "tahun": 2020
+    }
+  ]
+}

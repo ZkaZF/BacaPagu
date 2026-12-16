@@ -1,0 +1,58 @@
+{
+  "id": "vd-5159",
+  "nama": "PT. MUTIARA KRIDA PERKASA",
+  "n_kontrak": 7,
+  "total_nilai": 7858507442,
+  "rasio_rata_rata": 0.9036,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 7,
+      "nilai": 7858507442
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SDN Dadapsari Tahap I",
+      "agency_id": "ag-0034",
+      "nilai": 1981885965,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung SDN Sabrang Lor",
+      "agency_id": "ag-0034",
+      "nilai": 1904806540,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Lapangan Olah Raga Penumping",
+      "agency_id": "ag-0034",
+      "nilai": 1591438413,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor : Pembangunan Gedung SMPN 21 Lanjutan (APBD)",
+      "agency_id": "ag-0034",
+      "nilai": 1015658454,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas SMP Negeri 2 (DAU)",
+      "agency_id": "ag-0034",
+      "nilai": 661325129,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket III",
+      "agency_id": "ag-0034",
+      "nilai": 415639735,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan / Rehabilitasi Sarana Prasarana Sanitasi SD Paket II (SDN Sayangan, SDN Carangan, SDN Wiropaten, SDN Pringgolayan)",
+      "agency_id": "ag-0034",
+      "nilai": 287753206,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "vd-1169",
+  "nama": "CV. CITROSUMO",
+  "n_kontrak": 7,
+  "total_nilai": 4698154644,
+  "rasio_rata_rata": 0.9711,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 7,
+      "nilai": 4698154644
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "peningkatan jalan bogorejo - jambetelu kecamatan bogorejo",
+      "agency_id": "ag-0004",
+      "nilai": 1221700119,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN TAWANGREJO - KARANGTALUN KEC.TUNJUNGAN /BANJAREJO KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 973396599,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Patalan - Tempurejo Kec. Blora Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 970716273,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN SPAM DESA SAMBONGREJO KEC.NGAWEN",
+      "agency_id": "ag-0004",
+      "nilai": 488350646,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN SPAM DESA TANGGEL KECAMATAN RANDUBLATUNG",
+      "agency_id": "ag-0004",
+      "nilai": 418000494,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Nglawiyan - Kalijalin",
+      "agency_id": "ag-0004",
+      "nilai": 356550389,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Nglawiyan - Kalijalin Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 269440124,
+      "tahun": 2022
+    }
+  ]
+}

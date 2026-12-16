@@ -1,0 +1,34 @@
+{
+  "id": "vd-5262",
+  "nama": "PT. PRIMA CITRA MEDIA",
+  "n_kontrak": 3,
+  "total_nilai": 11371317900,
+  "rasio_rata_rata": 0.8613,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 11371317900
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Normalisasi Saluran Drainase Kawasan Lingkar Luar Stadion Manahan",
+      "agency_id": "ag-0034",
+      "nilai": 4892226162,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Lanjutan Pembangunan Gedung Kantor Kecamatan Laweyan, Pendopo dan Landcape",
+      "agency_id": "ag-0034",
+      "nilai": 4713949242,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 1765142496,
+      "tahun": 2021
+    }
+  ]
+}

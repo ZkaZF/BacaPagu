@@ -1,22 +1,39 @@
 {
   "id": "vd-1572",
-  "nama": "PT. SEMBILAN SEMBILAN CAHAYA",
-  "n_kontrak": 1,
-  "total_nilai": 20799999491,
-  "rasio_rata_rata": 0.98,
+  "nama": "CV. Gumrigah Mulyo",
+  "n_kontrak": 3,
+  "total_nilai": 925153113,
+  "rasio_rata_rata": 0.8733,
   "instansi": [
     {
-      "agency_id": "ag-0015",
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 588016499
+    },
+    {
+      "agency_id": "ag-0012",
       "n": 1,
-      "nilai": 20799999491
+      "nilai": 337136614
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Ruang Intensive Care Unit (ICU) & Kamar Operasi beserta kelengkapannya",
-      "agency_id": "ag-0015",
-      "nilai": 20799999491,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Purwoharjo Ds. Purwoharjo Kec. Puring (90 Ha)",
+      "agency_id": "ag-0012",
+      "nilai": 337136614,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan pembangunan dam penahan sebanyak 7 unit di Kabupaten Kebumen Kecamatan Karanggayam",
+      "agency_id": "ag-0036",
+      "nilai": 305448251,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan pembangunan dam penahan 6 unit di Kecamatan Sadang",
+      "agency_id": "ag-0036",
+      "nilai": 282568248,
+      "tahun": 2019
     }
   ]
 }

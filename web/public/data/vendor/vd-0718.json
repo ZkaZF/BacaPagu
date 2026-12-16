@@ -1,0 +1,70 @@
+{
+  "id": "vd-0718",
+  "nama": "cv bandhu seta",
+  "n_kontrak": 9,
+  "total_nilai": 2943630574,
+  "rasio_rata_rata": 0.8514,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 9,
+      "nilai": 2943630574
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengaspalan Jalan antar Desa Pesaren - Desa Sawahjoho Kec. Warungasem",
+      "agency_id": "ag-0003",
+      "nilai": 921690033,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Pengadilan Negeri Batang",
+      "agency_id": "ag-0003",
+      "nilai": 329382249,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Kembanglangit - Batur Kecamatan Blado",
+      "agency_id": "ag-0003",
+      "nilai": 308637063,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Instalasi - Kolam atau bak pemijahan/induk/calon induk/larva/tandon - untuk kolam BBI Sojomerto Kec. Reban",
+      "agency_id": "ag-0003",
+      "nilai": 271805241,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Jogoloyo Ds. Karanganom Kec. Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 260994277,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabiltasi Jaringan Irigasi Sirandu Ds. Tambakboyo Kec. Reban",
+      "agency_id": "ag-0003",
+      "nilai": 238691357,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Tasurang Desa Gemuh Kec. Pecalungan",
+      "agency_id": "ag-0003",
+      "nilai": 204903492,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Gumiwang Desa Gemuh Kecamatan Pecalungan",
+      "agency_id": "ag-0003",
+      "nilai": 203901540,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Pendokgiono Kec. Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 203625322,
+      "tahun": 2019
+    }
+  ]
+}

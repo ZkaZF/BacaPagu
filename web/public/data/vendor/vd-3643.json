@@ -1,0 +1,58 @@
+{
+  "id": "vd-3643",
+  "nama": "CV. TANDHON",
+  "n_kontrak": 7,
+  "total_nilai": 5341320600,
+  "rasio_rata_rata": 0.9927,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 7,
+      "nilai": 5341320600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Lingkungan Jalan Poros Desa Tengguli - Kepuk Kab. Jepara (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 995060000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Infrastruktur Air Minum Desa Somosari-Mindahan Kidul-Mindahan Lor-Ngasem Kec. Batealit Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 995047900,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Desa Bangsri - Jerukwangi Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 995007200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Srikandang - Banjaran 2 (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 895524300,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN KARANGGONDANG - MPURANCAK",
+      "agency_id": "ag-0010",
+      "nilai": 749872200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Sarana Air Bersih Paket II Desa Somosari Kecamatan Batealit",
+      "agency_id": "ag-0010",
+      "nilai": 365941400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan tambahan bak penangkap mata air kapasitas 1,5 liter/detik Desa Dudakawu Kecamatan Kembang Kabupaten Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 344867600,
+      "tahun": 2019
+    }
+  ]
+}

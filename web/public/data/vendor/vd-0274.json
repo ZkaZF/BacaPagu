@@ -1,0 +1,76 @@
+{
+  "id": "vd-0274",
+  "nama": "CV. ADI KARYA PRAJA",
+  "n_kontrak": 18,
+  "total_nilai": 25003144140,
+  "rasio_rata_rata": 0.9511,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 18,
+      "nilai": 25003144140
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Bruno-Girijoyo (106)",
+      "agency_id": "ag-0021",
+      "nilai": 5924691420,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Semagung  - Durensari (122)",
+      "agency_id": "ag-0021",
+      "nilai": 4362219396,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kedondong",
+      "agency_id": "ag-0021",
+      "nilai": 4097488983,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Terminal Penumpang Tipe C Purwodadi",
+      "agency_id": "ag-0021",
+      "nilai": 2574671674,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Poros Desa Paket 9",
+      "agency_id": "ag-0021",
+      "nilai": 1417464255,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 28 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 1091284901,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material TMMD Desa Sedayu Kecamatan Loano",
+      "agency_id": "ag-0021",
+      "nilai": 917286370,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 36 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 803685189,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat gedung sekolah (APBD) SMP Negeri 26 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 744679593,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Material UPT Pemeliharaan Jalan dan Irigasi Wilayah Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 639305417,
+      "tahun": 2020
+    }
+  ]
+}

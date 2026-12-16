@@ -1,0 +1,40 @@
+{
+  "id": "vd-1165",
+  "nama": "CV. CITRA TRIDAYA",
+  "n_kontrak": 4,
+  "total_nilai": 1613835224,
+  "rasio_rata_rata": 0.9831,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 1613835224
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Gedung (Pembangunan Gedung Art Centre)",
+      "agency_id": "ag-0021",
+      "nilai": 791749500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan kelurahan lugosobo",
+      "agency_id": "ag-0021",
+      "nilai": 331562462,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Kejaksaan Negeri Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 256724003,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Tursino Kecamatan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 233799259,
+      "tahun": 2023
+    }
+  ]
+}

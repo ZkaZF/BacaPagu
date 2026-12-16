@@ -1,0 +1,39 @@
+{
+  "id": "vd-4993",
+  "nama": "PT. KARTIKA KARYA KONTRUKSINDO",
+  "n_kontrak": 3,
+  "total_nilai": 25740900176,
+  "rasio_rata_rata": 0.9614,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 15084900084
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 10656000092
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Revitalisasi IPAL dan Unit Promosi Sentra IKM Batik",
+      "agency_id": "ag-0024",
+      "nilai": 15084900084,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Masjid Agung Baitunnur Blora",
+      "agency_id": "ag-0004",
+      "nilai": 7020000008,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Trotoar/Drainase Jl. Mr. Iskandar Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 3636000084,
+      "tahun": 2019
+    }
+  ]
+}

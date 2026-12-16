@@ -1,51 +1,62 @@
 {
   "id": "vd-1661",
-  "nama": "tigaserangkai",
-  "n_kontrak": 5,
-  "total_nilai": 1930530262,
-  "rasio_rata_rata": 0.8849,
+  "nama": "CV. HIDAYAH",
+  "n_kontrak": 6,
+  "total_nilai": 4745873385,
+  "rasio_rata_rata": 0.958,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 4,
-      "nilai": 1173890262
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 3209296685
     },
     {
-      "agency_id": "ag-0022",
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 820766000
+    },
+    {
+      "agency_id": "ag-0036",
       "n": 1,
-      "nilai": 756640000
+      "nilai": 715810700
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 2 KALIORI (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 756640000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Depok - Mergolangu Kecamatan Kalibawang Kabupaten  Wonosobo (Ruas 225)",
+      "agency_id": "ag-0029",
+      "nilai": 1496340388,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Sarimulyo - Pengkolrejo Kec. Ngawen/Japah",
-      "agency_id": "ag-0004",
-      "nilai": 444850627,
-      "tahun": 2023
+      "nama": "Pembangunan Pasar Watumalang (DAK)",
+      "agency_id": "ag-0029",
+      "nilai": 1394455514,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas dan Pemasangan Paving SMP Negeri 2 Ngawen",
-      "agency_id": "ag-0004",
-      "nilai": 316189635,
-      "tahun": 2023
+      "nama": "Pengadaan CAP Kab. Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 715810700,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas dan Pembangunan Toilet (Jamban) SDN 1 Kajengan Kec. Todanan",
-      "agency_id": "ag-0004",
-      "nilai": 206750000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi DI Cumpikan",
+      "agency_id": "ag-0014",
+      "nilai": 440766000,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban) SDN 2 Kajengan Kec. Todanan",
-      "agency_id": "ag-0004",
-      "nilai": 206100000,
-      "tahun": 2023
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Bantengan",
+      "agency_id": "ag-0014",
+      "nilai": 380000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 3 L/dtk Desa Gemblengan Kecamatan Garung Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 318500783,
+      "tahun": 2019
     }
   ]
 }

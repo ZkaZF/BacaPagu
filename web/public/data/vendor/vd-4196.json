@@ -1,0 +1,81 @@
+{
+  "id": "vd-4196",
+  "nama": "JAYA ABADI KONTRUKSI",
+  "n_kontrak": 16,
+  "total_nilai": 13753263467,
+  "rasio_rata_rata": 0.9618,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 15,
+      "nilai": 12700648205
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1052615262
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Blora - Nglangitan Kec. Tunjungan/Blora",
+      "agency_id": "ag-0004",
+      "nilai": 2706490850,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bahan Baku bangunan pemeliharaan rutin jalan dan jembatan wilayah I kabupaten blora",
+      "agency_id": "ag-0004",
+      "nilai": 1452043725,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Krocok - Srigading Kec. Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 1369741206,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMELIHARAAN RUTIN JALAN DAN JEMBATAN  I",
+      "agency_id": "ag-0004",
+      "nilai": 1223508000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PAKET 1 KABUPATEN BLORA (SLB NEGERI JEPON) DANA ALOKASI KHUSUS (DAK) FISIK BIDANG PEMBINAAN PENDIDIKAN KHUSUS TAHUN ANGGARAN 2022",
+      "agency_id": "ag-0036",
+      "nilai": 1052615262,
+      "tahun": 2022
+    },
+    {
+      "nama": "belanja bahan baku bangunan pemeliharaan rutin jalan dan jembatan wilayah I kabupaten blora",
+      "agency_id": "ag-0004",
+      "nilai": 900315570,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan temurejo - karangjati kec.blora",
+      "agency_id": "ag-0004",
+      "nilai": 899899318,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Drainase Ngareng Kelurahan Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 713731676,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Tegalgunung - Temurejo - karangjati",
+      "agency_id": "ag-0004",
+      "nilai": 640241562,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan bahan Material pemeliharaan rutin jalan dan jembatan UPT Wilayah IV",
+      "agency_id": "ag-0004",
+      "nilai": 553021838,
+      "tahun": 2022
+    }
+  ]
+}

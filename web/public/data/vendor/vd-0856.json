@@ -1,0 +1,86 @@
+{
+  "id": "vd-0856",
+  "nama": "CV. BERKAH SELA AGUNG",
+  "n_kontrak": 19,
+  "total_nilai": 12638198723,
+  "rasio_rata_rata": 0.8611,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 5526161360
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 11,
+      "nilai": 4047971716
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 6,
+      "nilai": 3064065647
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tangglog - Songgom",
+      "agency_id": "ag-0006",
+      "nilai": 4568457399,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Losari - Prapag Lor",
+      "agency_id": "ag-0006",
+      "nilai": 957703961,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jejeg - Cenggini",
+      "agency_id": "ag-0026",
+      "nilai": 864801447,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Balapulang (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 829545000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Normalisasi Saluran Tegalsari, Kelurahan Tegalsari, Tegal Barat (RT 09 / RW 10)",
+      "agency_id": "ag-0035",
+      "nilai": 785342285,
+      "tahun": 2020
+    },
+    {
+      "nama": "Normalisasi Saluran Tersier Sibuntu, Kelurahan Tegalsari, Tegal Barat (P.4 s/d P.8)",
+      "agency_id": "ag-0035",
+      "nilai": 519987580,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Tegalsari 8",
+      "agency_id": "ag-0035",
+      "nilai": 400000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SD Negeri Jembayat 01 Kec. Margasari, 2 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 387216000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pavingisasi dan Pengurugan Halaman SMPN 11",
+      "agency_id": "ag-0035",
+      "nilai": 378456720,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 6 - Perbaikan Saluran Jl. Dewi Sartika Kel. Debong Kulon",
+      "agency_id": "ag-0035",
+      "nilai": 375000000,
+      "tahun": 2019
+    }
+  ]
+}

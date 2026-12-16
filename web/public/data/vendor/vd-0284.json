@@ -1,39 +1,58 @@
 {
   "id": "vd-0284",
-  "nama": "CV.BINTANG HARAPAN",
-  "n_kontrak": 3,
-  "total_nilai": 3472133991,
-  "rasio_rata_rata": 0.8342,
+  "nama": "CV. ADI MULIA",
+  "n_kontrak": 7,
+  "total_nilai": 9929625420,
+  "rasio_rata_rata": 0.8419,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 2,
-      "nilai": 2947872766
-    },
-    {
-      "agency_id": "ag-0016",
-      "n": 1,
-      "nilai": 524261225
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 9929625420
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Puskesmas Bumijawa",
-      "agency_id": "ag-0026",
-      "nilai": 2536184766,
+      "nama": "Belanja Modal Bangunan Kesehatan - Konstruksi Pembangunan UPTD Puskesmas Majenang II Tahap I (Dana Bankeu Provinsi)",
+      "agency_id": "ag-0007",
+      "nilai": 4575822156,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jaringan Irigasi D.I.Butuh II Ds.Butuh Kec.Sawangan",
-      "agency_id": "ag-0016",
-      "nilai": 524261225,
+      "nama": "Renovasi Gedung Kantor Kelurahan Tegalkamulyan",
+      "agency_id": "ag-0007",
+      "nilai": 1687725421,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Lanjutan Puskesmas Jerukelgi II (lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 1580103064,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Parkir",
+      "agency_id": "ag-0007",
+      "nilai": 1110109187,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Cipari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 507949239,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Sigedong 01",
-      "agency_id": "ag-0026",
-      "nilai": 411688000,
-      "tahun": 2023
+      "nama": "Revitalisasi SD NEGERI SIDAURIP 01 GANDRUNGMANGU",
+      "agency_id": "ag-0007",
+      "nilai": 275959551,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SD NEGERI GUNUNGTELU 01 KARANGPUCUNG",
+      "agency_id": "ag-0007",
+      "nilai": 191956802,
+      "tahun": 2021
     }
   ]
 }

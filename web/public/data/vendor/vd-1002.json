@@ -1,22 +1,58 @@
 {
   "id": "vd-1002",
-  "nama": "CV. RENI JAYA MANDIRI",
-  "n_kontrak": 1,
-  "total_nilai": 4190006175,
-  "rasio_rata_rata": 0.9799,
+  "nama": "CV. BUMI AMANTA WIJAYA",
+  "n_kontrak": 7,
+  "total_nilai": 4809111143,
+  "rasio_rata_rata": 0.9644,
   "instansi": [
     {
-      "agency_id": "ag-0013",
-      "n": 1,
-      "nilai": 4190006175
+      "agency_id": "ag-0002",
+      "n": 7,
+      "nilai": 4809111143
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan gedung Labkesda",
-      "agency_id": "ag-0013",
-      "nilai": 4190006175,
+      "nama": "Pengadaan dan Pemasangan Pipa Transmisi Dn. 300 mm Dari Sumber Mata Air Kaliumbul Sampai Dengan Eksisting Pipa Dn. 300 mm Lapangan Pancasan Kecamatan Ajibarang",
+      "agency_id": "ag-0002",
+      "nilai": 1558716965,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Tempat Olah Raga",
+      "agency_id": "ag-0002",
+      "nilai": 1124000134,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 826896360,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Sokaraja",
+      "agency_id": "ag-0002",
+      "nilai": 522952486,
       "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Individual Kec. Purwokerto Barat (HALS)",
+      "agency_id": "ag-0002",
+      "nilai": 288881021,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan IPAL Puskesmas Baturraden I",
+      "agency_id": "ag-0002",
+      "nilai": 278164174,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Jatisaba Kecamatan Cilongok Kabupaten Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 209500003,
+      "tahun": 2019
     }
   ]
 }

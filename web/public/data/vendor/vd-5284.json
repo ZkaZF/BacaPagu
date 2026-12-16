@@ -1,0 +1,46 @@
+{
+  "id": "vd-5284",
+  "nama": "PT. PUTRA BINTORO GEMILANG",
+  "n_kontrak": 5,
+  "total_nilai": 32262527879,
+  "rasio_rata_rata": 0.9919,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 5,
+      "nilai": 32262527879
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Penyakit dalam (Kelas III)",
+      "agency_id": "ag-0008",
+      "nilai": 13896999519,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Pusat dan Kantor Pusat Operasional",
+      "agency_id": "ag-0008",
+      "nilai": 6599815909,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Diklat Guru",
+      "agency_id": "ag-0008",
+      "nilai": 4831569273,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan gedung labkesda (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 4038383376,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Onggorawe Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 2895759802,
+      "tahun": 2019
+    }
+  ]
+}

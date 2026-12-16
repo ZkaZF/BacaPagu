@@ -1,0 +1,40 @@
+{
+  "id": "vd-5641",
+  "nama": "Putra Mahkota",
+  "n_kontrak": 4,
+  "total_nilai": 1330872425,
+  "rasio_rata_rata": 0.8265,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 1330872425
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Kantor Koramil Kedu",
+      "agency_id": "ag-0027",
+      "nilai": 381132210,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konstruksi Jembatan Penyebrangan Diatas Air - Rehabilitasi Jembatan Sungai Dukuh (Pikatan - Tembarak)",
+      "agency_id": "ag-0027",
+      "nilai": 365427790,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sikembang Ngadirejo",
+      "agency_id": "ag-0027",
+      "nilai": 329270923,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Aji Nongko",
+      "agency_id": "ag-0027",
+      "nilai": 255041502,
+      "tahun": 2019
+    }
+  ]
+}

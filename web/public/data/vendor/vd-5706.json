@@ -1,0 +1,74 @@
+{
+  "id": "vd-5706",
+  "nama": "sarana usaha",
+  "n_kontrak": 8,
+  "total_nilai": 4073087902,
+  "rasio_rata_rata": 0.8809,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 4,
+      "nilai": 1997842641
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1393832780
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 681412481
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Ruang Kelas SMPN 14",
+      "agency_id": "ag-0035",
+      "nilai": 801809548,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 1 Lebaksiu, 6 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 681412481,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Saluran Debong Kulon Tembus Sibelis",
+      "agency_id": "ag-0035",
+      "nilai": 520584731,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI BOJONGSARI 02 KEC. LOSARI",
+      "agency_id": "ag-0006",
+      "nilai": 520468447,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 1 TANJUNG",
+      "agency_id": "ag-0006",
+      "nilai": 468505407,
+      "tahun": 2021
+    },
+    {
+      "nama": "Normalisasi Saluran Kajenengan",
+      "agency_id": "ag-0035",
+      "nilai": 440154144,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 8 SATU ATAP BREBES",
+      "agency_id": "ag-0006",
+      "nilai": 404858926,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase Debong Lor RT 3 RW 1, Kota Tegal, Debong Lor",
+      "agency_id": "ag-0035",
+      "nilai": 235294218,
+      "tahun": 2022
+    }
+  ]
+}

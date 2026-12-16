@@ -1,0 +1,52 @@
+{
+  "id": "vd-2645",
+  "nama": "cv.nusa indah makmur",
+  "n_kontrak": 6,
+  "total_nilai": 5166305611,
+  "rasio_rata_rata": 0.9342,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 6,
+      "nilai": 5166305611
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Talud Tanggul Anak Sungai Lusi Grojogan Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1981749414,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D I Watesdolok",
+      "agency_id": "ag-0004",
+      "nilai": 1069067166,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Bleboh",
+      "agency_id": "ag-0004",
+      "nilai": 953368248,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Patalan Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 481922681,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jagong - Karanggeneng - Srigading",
+      "agency_id": "ag-0004",
+      "nilai": 443673489,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Longsoran Ruas Jalan Karanggeneng - Srigading",
+      "agency_id": "ag-0004",
+      "nilai": 236524613,
+      "tahun": 2023
+    }
+  ]
+}

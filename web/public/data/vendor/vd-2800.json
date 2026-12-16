@@ -1,0 +1,141 @@
+{
+  "id": "vd-2800",
+  "nama": "CV. PIRAMIDA KREASI MANDIRI",
+  "n_kontrak": 63,
+  "total_nilai": 20201760959,
+  "rasio_rata_rata": 0.9753,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 21,
+      "nilai": 7543843056
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 16,
+      "nilai": 5395447230
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 8,
+      "nilai": 2461453665
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 4,
+      "nilai": 1253534000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 1013361140
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 3,
+      "nilai": 649601000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 373477500
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 306276750
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 295696500
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 220660000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 198402050
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 192887068
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 149627500
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 147493500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan Dokumen RDTR Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 934790940,
+      "tahun": 2022
+    },
+    {
+      "nama": "DED Kompleks Perkantoran Terpadu (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 739090000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Pendataan RTLH",
+      "agency_id": "ag-0014",
+      "nilai": 697103000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penyusunan Masterplan Air Limbah Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 589408890,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultan Kajian TKPRD",
+      "agency_id": "ag-0033",
+      "nilai": 555918000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Draft Perwal RRTR Kecamatan 3 (RDTR BWK I Kecamatan Semarang Tengah, Kecamatan Semarang Timur, dan Kecamatan Semarang Selatan)",
+      "agency_id": "ag-0033",
+      "nilai": 548384067,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Draft Perwal RRTR Kecamatan 4 (RDTR BWK III Kecamatan Semarang Barat dan Kecamatan Semarang Utara)",
+      "agency_id": "ag-0033",
+      "nilai": 548384067,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Penyusunan Dokumen Rencana Tata Ruang Bawah Tanah Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 499730000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja jasa kerjasama konsultan / Pihak Ketiga lainnya Masterplan Technopark",
+      "agency_id": "ag-0033",
+      "nilai": 495247500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan RTBL Jl Radjiman - Tugu Lilin - Pasar Jongke",
+      "agency_id": "ag-0034",
+      "nilai": 435768240,
+      "tahun": 2023
+    }
+  ]
+}

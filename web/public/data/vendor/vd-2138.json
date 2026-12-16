@@ -1,0 +1,76 @@
+{
+  "id": "vd-2138",
+  "nama": "CV. LANGGENG KARYA",
+  "n_kontrak": 13,
+  "total_nilai": 19820815765,
+  "rasio_rata_rata": 0.7943,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 13,
+      "nilai": 19820815765
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Mulur - Cabeyan",
+      "agency_id": "ag-0025",
+      "nilai": 4868740000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sidan-Kayuapak",
+      "agency_id": "ag-0025",
+      "nilai": 3778762000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bekonang - Mojo",
+      "agency_id": "ag-0025",
+      "nilai": 2771259000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Tengklik - Jarum",
+      "agency_id": "ag-0025",
+      "nilai": 1889973000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bekonang - Sidan",
+      "agency_id": "ag-0025",
+      "nilai": 1558042921,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jombor - Ngemul",
+      "agency_id": "ag-0025",
+      "nilai": 1110005000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ngemplak - Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 1109299000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kemasan - Bulu",
+      "agency_id": "ag-0025",
+      "nilai": 793935000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Rusak Berat Beserta Perabotnya SMP Negeri 1 Nguter (DAK-SMP)",
+      "agency_id": "ag-0025",
+      "nilai": 667264000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pondok-Ngrombo",
+      "agency_id": "ag-0025",
+      "nilai": 436849844,
+      "tahun": 2023
+    }
+  ]
+}

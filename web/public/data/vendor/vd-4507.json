@@ -1,0 +1,62 @@
+{
+  "id": "vd-4507",
+  "nama": "PT. ANEKA BANGUN SARANA",
+  "n_kontrak": 6,
+  "total_nilai": 31236666735,
+  "rasio_rata_rata": 0.9478,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 14202792623
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 9993502080
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 7040372032
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan beton untuk pekerjaan Peningkatan jalan Karangsambung-Sadangwetan dan jalan  Pagebangan-Somagede",
+      "agency_id": "ag-0012",
+      "nilai": 9993502080,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Pagedongan",
+      "agency_id": "ag-0001",
+      "nilai": 5780862148,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Purwanegara",
+      "agency_id": "ag-0001",
+      "nilai": 5055386316,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kutasari - Karangreja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 3596611590,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungwadas - Citembong (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 3443760442,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan  se Kecamatan Purwanegara",
+      "agency_id": "ag-0001",
+      "nilai": 3366544159,
+      "tahun": 2020
+    }
+  ]
+}

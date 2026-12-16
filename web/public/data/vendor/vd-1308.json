@@ -1,0 +1,62 @@
+{
+  "id": "vd-1308",
+  "nama": "CV DUAPUTRA KARYA UTAMA",
+  "n_kontrak": 6,
+  "total_nilai": 4087514549,
+  "rasio_rata_rata": 0.806,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 2176514549
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1023000000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 888000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan di Jalan Rasamala Raya Tengah Krapyak",
+      "agency_id": "ag-0031",
+      "nilai": 1190000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tersono - Sangubanyu dan Pelebaran Tikungan",
+      "agency_id": "ag-0003",
+      "nilai": 888000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jalan Utama Komplek Industri",
+      "agency_id": "ag-0026",
+      "nilai": 736000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Saluran Drainase Pompa Panjang Baru Barat",
+      "agency_id": "ag-0031",
+      "nilai": 598500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja - Pembangunan gedung labkesda",
+      "agency_id": "ag-0031",
+      "nilai": 388014549,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Wangandalem Desa Sumbarang Kec. Jatinegara",
+      "agency_id": "ag-0026",
+      "nilai": 287000000,
+      "tahun": 2021
+    }
+  ]
+}

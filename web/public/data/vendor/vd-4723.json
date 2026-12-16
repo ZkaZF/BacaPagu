@@ -1,0 +1,22 @@
+{
+  "id": "vd-4723",
+  "nama": "PT. CITRA PRASASTI KONSORINDO",
+  "n_kontrak": 1,
+  "total_nilai": 61308070024,
+  "rasio_rata_rata": 0.782,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 61308070024
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Stadion Jatidiri Tahap V",
+      "agency_id": "ag-0036",
+      "nilai": 61308070024,
+      "tahun": 2021
+    }
+  ]
+}

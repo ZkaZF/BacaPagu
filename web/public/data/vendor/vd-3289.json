@@ -1,0 +1,45 @@
+{
+  "id": "vd-3289",
+  "nama": "CV. SARI BUMI RAYA",
+  "n_kontrak": 4,
+  "total_nilai": 5240703724,
+  "rasio_rata_rata": 0.9434,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2935456732
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 2305246992
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Keling/Bts. Kab. Jepara - Tayu (206)",
+      "agency_id": "ag-0036",
+      "nilai": 2935456732,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bulungkulon - Bulungcangkring (180)",
+      "agency_id": "ag-0015",
+      "nilai": 1363982771,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan drainase ruas jalan Bulungkulon - Karangrowo (lanjutan)",
+      "agency_id": "ag-0015",
+      "nilai": 475155378,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Cendono - Arum",
+      "agency_id": "ag-0015",
+      "nilai": 466108843,
+      "tahun": 2019
+    }
+  ]
+}

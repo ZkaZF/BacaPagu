@@ -1,0 +1,34 @@
+{
+  "id": "vd-1080",
+  "nama": "CV. CANDRA DEWI",
+  "n_kontrak": 3,
+  "total_nilai": 5831676000,
+  "rasio_rata_rata": 0.943,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 5831676000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Lingkar Proliman - Pasar Krumpyung Kepatihan Kecamatan Selogiri (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 4290824000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Talun Ds. Mangunharjo Kec. Jatipurno, Subkeg Rehabilitasi Jaringan Irigasi Permukaan, Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 868002000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Talud Dusun Duren, Desa Karangtengah, Kecamatan Karangtengah Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 672850000,
+      "tahun": 2020
+    }
+  ]
+}

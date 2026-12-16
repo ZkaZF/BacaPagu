@@ -1,0 +1,39 @@
+{
+  "id": "vd-5584",
+  "nama": "PT. Wahana Pamunah Limbah Industri",
+  "n_kontrak": 3,
+  "total_nilai": 1895322000,
+  "rasio_rata_rata": 0.6079,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1476222000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 419100000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Jasa Pengelolaan dan Pemusnahan Bahan Berbahaya dan Beracun (B3) Sampah Medis dan Non Medis",
+      "agency_id": "ag-0036",
+      "nilai": 877309620,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Pengelolaan dan Pemusnahan Bahan Berbahaya dan Beracun ( B3 ) Sampah Medis dan Non Medis",
+      "agency_id": "ag-0036",
+      "nilai": 598912380,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengiriman dan pengelolaan limbah B3",
+      "agency_id": "ag-0019",
+      "nilai": 419100000,
+      "tahun": 2019
+    }
+  ]
+}

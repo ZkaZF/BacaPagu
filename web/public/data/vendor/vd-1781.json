@@ -1,0 +1,40 @@
+{
+  "id": "vd-1781",
+  "nama": "CV.JANGKAR ADIYASA",
+  "n_kontrak": 4,
+  "total_nilai": 4541045962,
+  "rasio_rata_rata": 0.9617,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 4541045962
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dawung - Ngumpuk Kecamatan Slogohimo",
+      "agency_id": "ag-0028",
+      "nilai": 1995080081,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN SEMIN - POKOH KIDUL KECAMATAN WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 1425346257,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Cuwo Ds/ Kel. Soco Kec. Slogohimo (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 628479400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Talud Soko, Ruas Jalan Sampang - Jeblogan, Kecamatan Karangtengah Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 492140224,
+      "tahun": 2020
+    }
+  ]
+}

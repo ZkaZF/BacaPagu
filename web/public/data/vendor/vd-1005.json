@@ -1,40 +1,64 @@
 {
   "id": "vd-1005",
-  "nama": "CV. REZQY MAULANA SAKTI",
-  "n_kontrak": 4,
-  "total_nilai": 1495548674,
-  "rasio_rata_rata": 0.9143,
+  "nama": "CV. BUMI HIJAU",
+  "n_kontrak": 8,
+  "total_nilai": 6291734759,
+  "rasio_rata_rata": 0.9956,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 4,
-      "nilai": 1495548674
+      "agency_id": "ag-0029",
+      "n": 8,
+      "nilai": 6291734759
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi SMP Nurul Mubtadiin Kawunganten (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 525519871,
+      "nama": "Revitalisasi SMP Negeri 1 Wadaslintang",
+      "agency_id": "ag-0029",
+      "nilai": 1290876789,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 2 Kaliwiro",
+      "agency_id": "ag-0029",
+      "nilai": 1275871776,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan berkala Jalan Kuripan - Binangun Watumalang",
+      "agency_id": "ag-0029",
+      "nilai": 981010564,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Workshop, TUK, dan Gedung Kantor",
+      "agency_id": "ag-0029",
+      "nilai": 942863076,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,60 L/dtk Desa Purwojiwo Kecamatan Kalikajar Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 562405185,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ruas 132 Sapuran - Ngadikerso",
+      "agency_id": "ag-0029",
+      "nilai": 499165846,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Sarpras SMPN 8 Cilacap",
-      "agency_id": "ag-0007",
-      "nilai": 475127516,
-      "tahun": 2023
+      "nama": "Rehabilitasi Pustu Maduretno  Kalikajar",
+      "agency_id": "ag-0029",
+      "nilai": 394513747,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Jenang 01, SDN Padangjaya 04 Kec. Majenang",
-      "agency_id": "ag-0007",
-      "nilai": 256676495,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Sarpras SDN Nusajati 02 dan SDN Nusajati 03 Kec.Sampang  (SG)",
-      "agency_id": "ag-0007",
-      "nilai": 238224792,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi Pingit",
+      "agency_id": "ag-0029",
+      "nilai": 345027776,
+      "tahun": 2020
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1703",
+  "nama": "cv.indah agung abadi",
+  "n_kontrak": 4,
+  "total_nilai": 2345717458,
+  "rasio_rata_rata": 0.854,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 2345717458
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Negara Klasifikasi Gedung Tidak Sederhana",
+      "agency_id": "ag-0017",
+      "nilai": 1138769246,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan pembangunan sarana OW Gua Pancur Kegiatan Pengembangan Objek Pariwisata Unggulan",
+      "agency_id": "ag-0017",
+      "nilai": 677040558,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. NGEMPLAK Desa Sekarjalak Kec. Margoyoso (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 287407293,
+      "tahun": 2019
+    },
+    {
+      "nama": "rehab pustu Cabak ( DBHCHT )",
+      "agency_id": "ag-0017",
+      "nilai": 242500361,
+      "tahun": 2019
+    }
+  ]
+}

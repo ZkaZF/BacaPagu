@@ -1,0 +1,46 @@
+{
+  "id": "vd-2567",
+  "nama": "CV.Nalendra Silpa Sastra",
+  "n_kontrak": 5,
+  "total_nilai": 1862365910,
+  "rasio_rata_rata": 0.8508,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 5,
+      "nilai": 1862365910
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": ",BELANJA PEMELIHARAAN BANGUNAN GEDUNG- BANGUNAN GEDUNG TEMPAT KERJA- BANGUNAN GEDUNG KANTOR (REHABILITASI SEDANG/BERAT RUANG KELAS DAU SG) SDN 1 GUMUL KARANGNONGKO, SDN 1 KADILAJO KARANGNONGKO, SDN 1 GEMAMPIR KARANGNONGKO, SDN KARANGDUKUH JOGONALAN, SDN 1 KEPUTRAN KEMALANG, SDN 2 TLOGOWATU KEMALANG",
+      "agency_id": "ag-0014",
+      "nilai": 650000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang dibentuk berdasarkan peraturan Perundang-undangan",
+      "agency_id": "ag-0014",
+      "nilai": 498365000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Sanggrahan",
+      "agency_id": "ag-0014",
+      "nilai": 292000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Alat Rumah Tangga-Home Use (DAK)",
+      "agency_id": "ag-0014",
+      "nilai": 245000910,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 1",
+      "agency_id": "ag-0014",
+      "nilai": 177000000,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "vd-2122",
+  "nama": "CV. LAKSANA ADIPRIMA",
+  "n_kontrak": 8,
+  "total_nilai": 20135249085,
+  "rasio_rata_rata": 0.9797,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 8,
+      "nilai": 20135249085
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Relokasi Pasar Hewan Sunggingan di Jelok Tahap XIV",
+      "agency_id": "ag-0005",
+      "nilai": 9412031961,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Gagak - Rimang",
+      "agency_id": "ag-0005",
+      "nilai": 2890430916,
+      "tahun": 2022
+    },
+    {
+      "nama": "pembangunan Jalan Ringroad Utara",
+      "agency_id": "ag-0005",
+      "nilai": 2265045015,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Fisik Atletik",
+      "agency_id": "ag-0005",
+      "nilai": 1895000098,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Pelemrejo-Watugede",
+      "agency_id": "ag-0005",
+      "nilai": 1234998317,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas, Rehabilitasi ruang Kepala Sekolah/Pimpinan, dan Rehabilitasi ruang guru SMP NEGERI 1 KLEGO",
+      "agency_id": "ag-0005",
+      "nilai": 1053293899,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengaman tanggul sungai desa kragilan",
+      "agency_id": "ag-0005",
+      "nilai": 970448538,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAMJP Desa Gondanglegi, Kecamatan Klego",
+      "agency_id": "ag-0005",
+      "nilai": 414000341,
+      "tahun": 2021
+    }
+  ]
+}

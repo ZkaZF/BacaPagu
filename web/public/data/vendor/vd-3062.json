@@ -1,0 +1,39 @@
+{
+  "id": "vd-3062",
+  "nama": "cv.rahmat jaya",
+  "n_kontrak": 3,
+  "total_nilai": 2449075633,
+  "rasio_rata_rata": 0.9412,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 1561414620
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 887661013
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan taman Bogorame",
+      "agency_id": "ag-0008",
+      "nilai": 1561414620,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jurang - Samirejo (59)",
+      "agency_id": "ag-0015",
+      "nilai": 548103571,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pacikaran - Margorejo (72)",
+      "agency_id": "ag-0015",
+      "nilai": 339557442,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,22 +1,46 @@
 {
   "id": "vd-0340",
-  "nama": "CV.CENTRAL KARYA",
-  "n_kontrak": 1,
-  "total_nilai": 3765666860,
-  "rasio_rata_rata": 0.7509,
+  "nama": "cv. AHZA DANISH KONTRAKTOR",
+  "n_kontrak": 5,
+  "total_nilai": 2286502039,
+  "rasio_rata_rata": 0.9756,
   "instansi": [
     {
-      "agency_id": "ag-0011",
-      "n": 1,
-      "nilai": 3765666860
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 2286502039
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Bendungan - Banjarharjo",
-      "agency_id": "ag-0011",
-      "nilai": 3765666860,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Poros Desa Bulungan - Wonorejo - Kuwasen Kec. Pakis Aji Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 989022319,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Permakanan dan Tas Paket Bantuan",
+      "agency_id": "ag-0010",
+      "nilai": 473160600,
+      "tahun": 2022
+    },
+    {
+      "nama": "pengadaan permakanan dan kardus kemasan bagi lansia, panti jompo dan lansia terlantar, PMKS, para penyandang cacat serta HDI bagi lembaga kesejahteraan soisal (LKS)",
+      "agency_id": "ag-0010",
+      "nilai": 336611440,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Beras Cadangan Pangan Pemerintah",
+      "agency_id": "ag-0010",
+      "nilai": 283220000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Anak Terlantar yang mendapat Penyediaan Permakanan",
+      "agency_id": "ag-0010",
+      "nilai": 204487680,
+      "tahun": 2022
     }
   ]
 }

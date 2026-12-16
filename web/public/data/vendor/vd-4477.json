@@ -1,0 +1,22 @@
+{
+  "id": "vd-4477",
+  "nama": "PT. AKBAR SINAR ABADI",
+  "n_kontrak": 1,
+  "total_nilai": 15827153296,
+  "rasio_rata_rata": 0.9807,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 15827153296
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan gardu Pandang Gunung Slamet",
+      "agency_id": "ag-0019",
+      "nilai": 15827153296,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "vd-2903",
+  "nama": "CV. PUSPITA",
+  "n_kontrak": 9,
+  "total_nilai": 7594489961,
+  "rasio_rata_rata": 0.9162,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 6,
+      "nilai": 4563750235
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 2484451572
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 546288154
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bantuan Ternak Kambing",
+      "agency_id": "ag-0007",
+      "nilai": 1702516400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan  - Rehabilitasi Pustu Degayu",
+      "agency_id": "ag-0031",
+      "nilai": 1317900170,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fasilitasi Pelayanan Dasar (DAK) - Rehabilitasi Labkesda",
+      "agency_id": "ag-0031",
+      "nilai": 850853010,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang SMP (DAK) Locus SMPN 14 Pekalongan:  REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG GURU DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG UKS DENGAN KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  ",
+      "agency_id": "ag-0031",
+      "nilai": 786838236,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Tritih Lor 03 Kec. Jeruklegi (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 781935172,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Saluran Jl. Truntum",
+      "agency_id": "ag-0031",
+      "nilai": 689361820,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengecoran Jalan Gajah Mada Gg.2 (Depan CPM) Kelurahan Tirto, Kecamatan Pekalongan Barat",
+      "agency_id": "ag-0031",
+      "nilai": 624991698,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Lolong - Pawuhan",
+      "agency_id": "ag-0018",
+      "nilai": 546288154,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penambahan Ruang Pelayanan Puskesmas Klego",
+      "agency_id": "ag-0031",
+      "nilai": 293805301,
+      "tahun": 2022
+    }
+  ]
+}

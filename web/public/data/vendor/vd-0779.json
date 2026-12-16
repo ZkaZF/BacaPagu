@@ -1,0 +1,74 @@
+{
+  "id": "vd-0779",
+  "nama": "CV BAROKAH JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 3719655326,
+  "rasio_rata_rata": 0.9399,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 2061520812
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 1218276271
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 439858243
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi Tematik Kematian Ibu dan Stunting Desa Bumirejo Kec. Karangawen (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 570800140,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi Desa Turirejo Kec. Demak (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 498500138,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan Sumur Dalam Terlindungi  / Broncaptering Desa Ngaluran Kec.  Karanganyar (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 498222230,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Dukuh Krasak RW 1 Desa Sidomulyo Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 493998304,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Kedawung",
+      "agency_id": "ag-0011",
+      "nilai": 493166647,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi kepada LKM SINGO TIRTO Desa Singocandi Kecamatan Kota Kabupaten Kudus. Sumur  1.5 liter/detik, Pompa 1 unit, reservoir 16 meter kubik, Jaringan Perpipaan 1119 meter, Sambungan Rumah 89 unit SR",
+      "agency_id": "ag-0015",
+      "nilai": 439858243,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK ) Desa Kwangsan Kec Jumapolo.",
+      "agency_id": "ag-0011",
+      "nilai": 362810469,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK ) Desa Jetis Kec Jaten.",
+      "agency_id": "ag-0011",
+      "nilai": 362299155,
+      "tahun": 2021
+    }
+  ]
+}

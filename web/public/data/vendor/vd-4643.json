@@ -1,0 +1,116 @@
+{
+  "id": "vd-4643",
+  "nama": "PT. Bintang Rama Perdana",
+  "n_kontrak": 11,
+  "total_nilai": 59178341872,
+  "rasio_rata_rata": 0.8732,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 11677557435
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 8629990523
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 7938433881
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 7711708354
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 7268269000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 5666258264
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 4949900000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 2796601000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 2539623415
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Ki Nartosabdo TBRS",
+      "agency_id": "ag-0033",
+      "nilai": 11677557435,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik pembangunan gedung kantor Dinas Lingkungan Hidup Kota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 8629990523,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Mall Pelayanan Publik",
+      "agency_id": "ag-0014",
+      "nilai": 7268269000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Sarana dan Prasarana Air Bersih Perkotaan IKK Tonjong",
+      "agency_id": "ag-0006",
+      "nilai": 5666258264,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsolidasi Pengembangan Atraksi Daya Tarik Wisata Rowo Jombor Lanjutan (DAK) dan Sarpras Pendukung (APBD)",
+      "agency_id": "ag-0036",
+      "nilai": 5291495263,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Dinas Kesehatan",
+      "agency_id": "ag-0032",
+      "nilai": 4949900000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Puskesmas Tayu 2",
+      "agency_id": "ag-0017",
+      "nilai": 4641025540,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Pasar Rakyat Wedarijaksa",
+      "agency_id": "ag-0017",
+      "nilai": 3297408341,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Rest Area tahun 2019",
+      "agency_id": "ag-0023",
+      "nilai": 2796601000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Kendal I",
+      "agency_id": "ag-0013",
+      "nilai": 2539623415,
+      "tahun": 2020
+    }
+  ]
+}

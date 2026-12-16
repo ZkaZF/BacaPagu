@@ -1,0 +1,91 @@
+{
+  "id": "vd-3442",
+  "nama": "cv.simpatik karya mandiri",
+  "n_kontrak": 12,
+  "total_nilai": 23556087005,
+  "rasio_rata_rata": 0.8747,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 7319503670
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 6579999407
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 6263845200
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3392738728
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Teater Kabupaten Karanganyar.",
+      "agency_id": "ag-0011",
+      "nilai": 6579999407,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0015",
+      "nilai": 4828030371,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pembagunan Jalan Akses Masuk Gedung Serbaguna dan Parkir",
+      "agency_id": "ag-0009",
+      "nilai": 3392738728,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Jeruk Gulung Kab. Demak",
+      "agency_id": "ag-0036",
+      "nilai": 1985044257,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Prambatan Lor - Purwosari 2",
+      "agency_id": "ag-0015",
+      "nilai": 1364671377,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Jeruk Gulung (Ljtn) Kab. Demak",
+      "agency_id": "ag-0036",
+      "nilai": 1142200048,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jbt. Pandak Ruas Kudus - Colo (208)",
+      "agency_id": "ag-0036",
+      "nilai": 999973473,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Medani Kab. Pati",
+      "agency_id": "ag-0036",
+      "nilai": 969797075,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung Samsat Karimunjawa",
+      "agency_id": "ag-0036",
+      "nilai": 861468609,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Papringan - Sidorekso",
+      "agency_id": "ag-0015",
+      "nilai": 641992301,
+      "tahun": 2019
+    }
+  ]
+}

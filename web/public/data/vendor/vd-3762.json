@@ -1,0 +1,40 @@
+{
+  "id": "vd-3762",
+  "nama": "CV. TRIDAYA WINANGUN",
+  "n_kontrak": 4,
+  "total_nilai": 1392966881,
+  "rasio_rata_rata": 0.877,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 1392966881
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja sarpras budidaya ikan bagi Pokdakan di Kec. Pejagoan",
+      "agency_id": "ag-0012",
+      "nilai": 510659785,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kalipoh Kecamatan Ayah (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 320006306,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja sarpras budidaya ikan bagi Pokdakan di Kec. Kuwarasan",
+      "agency_id": "ag-0012",
+      "nilai": 318927747,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Tegalrejo Kecamatan Poncowarno (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 243373043,
+      "tahun": 2021
+    }
+  ]
+}

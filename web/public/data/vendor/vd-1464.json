@@ -1,0 +1,40 @@
+{
+  "id": "vd-1464",
+  "nama": "CV. GALANG UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 3938462944,
+  "rasio_rata_rata": 0.9942,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 3938462944
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penambahan ruang Puskesmas Sayung 1 (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 2960665590,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Bronjong Jembatan Dukuh Pojok Desa Jragung Kec. Karangawen (Ruas No. 06)",
+      "agency_id": "ag-0008",
+      "nilai": 495900003,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN TALUD RW. 1 DESA KARANGTOWO KECAMATAN KARANG TENGAH KAB. DEMAK",
+      "agency_id": "ag-0008",
+      "nilai": 249006383,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja pembangunan gedung Puskesmas Gajah I",
+      "agency_id": "ag-0008",
+      "nilai": 232890968,
+      "tahun": 2020
+    }
+  ]
+}

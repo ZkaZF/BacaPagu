@@ -1,0 +1,34 @@
+{
+  "id": "vd-2749",
+  "nama": "CV. PENDAWA PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 1667382807,
+  "rasio_rata_rata": 0.933,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1667382807
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan BPP Kecamatan Kampung Laut",
+      "agency_id": "ag-0007",
+      "nilai": 605019932,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jambu - Sadahayu(577)(Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 593000610,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Rejamulya - Menganti (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 469362265,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "vd-2025",
+  "nama": "CV.KEMBAR DUA",
+  "n_kontrak": 7,
+  "total_nilai": 3103142671,
+  "rasio_rata_rata": 0.9767,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 7,
+      "nilai": 3103142671
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar Induk Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 1508058470,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Pasar Plaza Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 349708306,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan dengan Pembangunan Paving RT.001 dan RT.002 RW.002 Kelurahan Karangboyo Kecamatan Cepu KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 290679754,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bogorejo - Singonegoro Kec. Bogorejo/Jiken",
+      "agency_id": "ag-0004",
+      "nilai": 267051210,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Sarana dan Prasarana Permukiman Wilayah Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 250689903,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Paving RT.004/007 Kelurahan Karangboyo Kecamatan Cepu KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 219351393,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Talud RT.04 RW.01 Kelurahan Kedungjenar Kec. Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 217603635,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,34 +1,64 @@
 {
   "id": "vd-0855",
-  "nama": "PANJI KARYA MANDIRI, CV",
-  "n_kontrak": 3,
-  "total_nilai": 6975999217,
-  "rasio_rata_rata": 0.8672,
+  "nama": "CV.BERKAHSARI",
+  "n_kontrak": 8,
+  "total_nilai": 7471236450,
+  "rasio_rata_rata": 0.9547,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 3,
-      "nilai": 6975999217
+      "agency_id": "ag-0029",
+      "n": 8,
+      "nilai": 7471236450
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Puskesmas Purwokerto Timur I",
-      "agency_id": "ag-0002",
-      "nilai": 5379999217,
+      "nama": "Pembangunan Gedung Pelayanan Puskesmas Wadaslintang 2",
+      "agency_id": "ag-0029",
+      "nilai": 3953836808,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Long Segment Depok - Mergolangu (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 938415430,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 1 Karanganyar, Kec. Jatilawang",
-      "agency_id": "ag-0002",
-      "nilai": 950000000,
+      "nama": "Revitalisasi SD Negeri 2 Tempurejo Kec. Kalibawang",
+      "agency_id": "ag-0029",
+      "nilai": 750455914,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan TPS3R Kel. Sumampir Kec. Purwokerto Utara",
-      "agency_id": "ag-0002",
-      "nilai": 646000000,
-      "tahun": 2023
+      "nama": "Peningkatan Jaringan Irigasi Asem Desa Siwuran Garung",
+      "agency_id": "ag-0029",
+      "nilai": 497776977,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi Sinangka Desa Tegalsari Kecamatan Garung",
+      "agency_id": "ag-0029",
+      "nilai": 497597031,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan sarana dan prasarana IPLT Wonorejo",
+      "agency_id": "ag-0029",
+      "nilai": 444888726,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 1 Tlogojati Kecamatan Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 200100043,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 5 Wadaslintang",
+      "agency_id": "ag-0029",
+      "nilai": 188165521,
+      "tahun": 2021
     }
   ]
 }

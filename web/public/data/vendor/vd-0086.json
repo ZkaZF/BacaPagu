@@ -1,39 +1,76 @@
 {
   "id": "vd-0086",
-  "nama": "CV.ADITYA",
-  "n_kontrak": 3,
-  "total_nilai": 2799290174,
-  "rasio_rata_rata": 0.897,
+  "nama": "ARISTA KONSTRUKSI",
+  "n_kontrak": 10,
+  "total_nilai": 6148074625,
+  "rasio_rata_rata": 0.8682,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 1,
-      "nilai": 1906500059
-    },
-    {
-      "agency_id": "ag-0021",
-      "n": 2,
-      "nilai": 892790115
+      "agency_id": "ag-0036",
+      "n": 10,
+      "nilai": 6148074625
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Kubangkangkung - Ujungmanik (Kawunganten)",
-      "agency_id": "ag-0007",
-      "nilai": 1906500059,
-      "tahun": 2023
+      "nama": "Pengadaan CAP Jalan Wilayah Surakarta 2 ( Kabupaten Sukoharjo, Kabupaten Wonogiri )",
+      "agency_id": "ag-0036",
+      "nilai": 1335000304,
+      "tahun": 2022
     },
     {
-      "nama": "Revitalisasi SDN Jogoboyo Kecamatan Purwodadi",
-      "agency_id": "ag-0021",
-      "nilai": 655825519,
-      "tahun": 2023
+      "nama": "Bahan Material Jalan Wilayah 2 ( Kab Sukoharjo, Kab Wonogiri )",
+      "agency_id": "ag-0036",
+      "nilai": 940563008,
+      "tahun": 2021
     },
     {
-      "nama": "Revitalisasi  SDN Jatimalang Kecamatan Purwodadi",
-      "agency_id": "ag-0021",
-      "nilai": 236964596,
-      "tahun": 2023
+      "nama": "Pengadaan Bahan Material Jembatan Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 757199300,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan Material Jembatan Wilayah Surakarta 2 ( Kabupaten Sukoharjo, Kabupaten Wonogiri )",
+      "agency_id": "ag-0036",
+      "nilai": 699998750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Campuran Aspal Panas Jalan di Kab. Blora",
+      "agency_id": "ag-0036",
+      "nilai": 492000025,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Campuran Aspal Panas Jalan di Kab. Grobogan",
+      "agency_id": "ag-0036",
+      "nilai": 490000775,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Campuran Aspal Panas Jalan di Kab. Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 488000784,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Campuran Aspal Panas Jalan di Kab. Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 470000799,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bahan Material Jembatan ( Kab. Klaten, Kab. Boyolali, Kab. Karanganyar, Kota Surakarta )",
+      "agency_id": "ag-0036",
+      "nilai": 238942660,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bahan Material Jembatan Kab Wonogiri dan Kabupaten Sukoharjo",
+      "agency_id": "ag-0036",
+      "nilai": 236368220,
+      "tahun": 2021
     }
   ]
 }

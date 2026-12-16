@@ -1,0 +1,78 @@
+{
+  "id": "vd-0881",
+  "nama": "CV BHARA KARYA UTAMA",
+  "n_kontrak": 7,
+  "total_nilai": 6449723292,
+  "rasio_rata_rata": 0.9497,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 2461370622
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 1575282670
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 1540000000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 524370000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 348700000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Poros Desa Paket 6",
+      "agency_id": "ag-0021",
+      "nilai": 1575282670,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin-Pengadaan Sanitarian Kit",
+      "agency_id": "ag-0016",
+      "nilai": 1540000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sanitarian Kit",
+      "agency_id": "ag-0029",
+      "nilai": 1493766622,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja bahan baku bangunan paket jamban sehat",
+      "agency_id": "ag-0029",
+      "nilai": 646519500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Alat Pendingin (Cold Storage)",
+      "agency_id": "ag-0027",
+      "nilai": 524370000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Alat Purifier Air Hepafilter",
+      "agency_id": "ag-0006",
+      "nilai": 348700000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Tanaman Arboretum",
+      "agency_id": "ag-0029",
+      "nilai": 321084500,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-2875",
+  "nama": "CV PUJASANI",
+  "n_kontrak": 5,
+  "total_nilai": 3053079155,
+  "rasio_rata_rata": 0.9796,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 5,
+      "nilai": 3053079155
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sempulur - Tretes",
+      "agency_id": "ag-0005",
+      "nilai": 989086213,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sempulur-Tretes",
+      "agency_id": "ag-0005",
+      "nilai": 924914272,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Gayam",
+      "agency_id": "ag-0005",
+      "nilai": 446185670,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Depan KUA Kemusu",
+      "agency_id": "ag-0005",
+      "nilai": 363874719,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Tembus Kedungori (Desa Gondanglegi)",
+      "agency_id": "ag-0005",
+      "nilai": 329018281,
+      "tahun": 2019
+    }
+  ]
+}

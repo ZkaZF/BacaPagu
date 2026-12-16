@@ -1,0 +1,40 @@
+{
+  "id": "vd-1886",
+  "nama": "CV . KARSA CIPTA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 5612893090,
+  "rasio_rata_rata": 0.9336,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 5612893090
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bibit  Ternak Sapi",
+      "agency_id": "ag-0021",
+      "nilai": 2460940270,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bibit  Kambing Kaligesing",
+      "agency_id": "ag-0021",
+      "nilai": 1525865940,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan bibit kambing jawa randu",
+      "agency_id": "ag-0021",
+      "nilai": 1400030880,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Kambing Kaligesing dan Obat Ternak",
+      "agency_id": "ag-0021",
+      "nilai": 226056000,
+      "tahun": 2020
+    }
+  ]
+}

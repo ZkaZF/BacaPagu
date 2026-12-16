@@ -1,0 +1,67 @@
+{
+  "id": "vd-3805",
+  "nama": "CV. TUNAS HARAPAN",
+  "n_kontrak": 6,
+  "total_nilai": 3367190578,
+  "rasio_rata_rata": 0.9465,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 1192071694
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 1154258131
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 846860753
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 174000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Kramat Selatan (6 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 1154258131,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Pasar Wage",
+      "agency_id": "ag-0001",
+      "nilai": 702348327,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Bandung Kec. Mayong Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 622368527,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Suruhan Desa Pasuruhan Kec. Karangkobar",
+      "agency_id": "ag-0001",
+      "nilai": 489723367,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang Laboratorium IPA SMPN 5 Jepara (DAK SMP 2021)",
+      "agency_id": "ag-0010",
+      "nilai": 224492226,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Negeri 4 Purbalingga (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 174000000,
+      "tahun": 2023
+    }
+  ]
+}

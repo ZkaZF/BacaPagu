@@ -1,39 +1,70 @@
 {
   "id": "vd-0865",
-  "nama": "CV PENDEKAR MULYA SEJAHTERA",
-  "n_kontrak": 3,
-  "total_nilai": 2001146308,
-  "rasio_rata_rata": 0.8396,
+  "nama": "CV. BERLIAN MANDALIKA",
+  "n_kontrak": 9,
+  "total_nilai": 6790179726,
+  "rasio_rata_rata": 0.9914,
   "instansi": [
     {
-      "agency_id": "ag-0019",
-      "n": 2,
-      "nilai": 1377115002
-    },
-    {
-      "agency_id": "ag-0031",
-      "n": 1,
-      "nilai": 624031306
+      "agency_id": "ag-0010",
+      "n": 9,
+      "nilai": 6790179726
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Majalangu - Danasari dan Jalan Kejene - Gongseng",
-      "agency_id": "ag-0019",
-      "nilai": 962789790,
-      "tahun": 2023
+      "nama": "PEMBANGUNAN DRAINASE JALAN TULAKAN - BANDUNGHARJO KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 892817000,
+      "tahun": 2020
     },
     {
-      "nama": "1.01.02.2.02.24 Rehabilitasi Ruang TU, Ruang Kepala Sekolah dan Ruang BK SMPN 17 Pekalongan",
-      "agency_id": "ag-0031",
-      "nilai": 624031306,
-      "tahun": 2023
+      "nama": "PEMBANGUNAN DRAINASE JALAN BLINGOH - TULAKAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 886500003,
+      "tahun": 2020
     },
     {
-      "nama": "Rehab Ruang Kelas SDN 03 Ketapang ( DAU 2023 )",
-      "agency_id": "ag-0019",
-      "nilai": 414325212,
-      "tahun": 2023
+      "nama": "Pembangunan Talud dan Drainase Jalan Poros Bumiharjo - Keling Kec. Keling Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 795898479,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Poros Tulakan - Bandungharjo Kec. Donorojo Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 795198076,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN TALUD DAN DRAINASE JALAN SEGAWE - PENDEM KEC. KEMBANG KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 793796000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN BANYUMANIS - BANDUNGHARJO KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 743997000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jalan Tunahan - Kaligarang (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 742550377,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Poros Gelang - Klepu (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 693078791,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE & TALUD JALAN TUNAHAN - KALIGARANG KEC. KELING KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 446344000,
+      "tahun": 2020
     }
   ]
 }

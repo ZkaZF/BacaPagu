@@ -1,0 +1,70 @@
+{
+  "id": "vd-3273",
+  "nama": "CV. SAPUTRA INDO",
+  "n_kontrak": 9,
+  "total_nilai": 6612735440,
+  "rasio_rata_rata": 0.9082,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 9,
+      "nilai": 6612735440
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan se Kecamatan Madukara",
+      "agency_id": "ag-0001",
+      "nilai": 2344098053,
+      "tahun": 2020
+    },
+    {
+      "nama": "Renovasi/Penambahan Ruang Puskesmas Poned Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 1386015601,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Jenggot",
+      "agency_id": "ag-0001",
+      "nilai": 655380105,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Karekan",
+      "agency_id": "ag-0001",
+      "nilai": 551840321,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perluasan SPAM Lawen Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 440946979,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Lumajang II",
+      "agency_id": "ag-0001",
+      "nilai": 422359007,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Bandingan Desa Bandingan Kec. Sigaluh",
+      "agency_id": "ag-0001",
+      "nilai": 384805746,
+      "tahun": 2020
+    },
+    {
+      "nama": "pembangunan sab desa sambong kecamatan punggelan",
+      "agency_id": "ag-0001",
+      "nilai": 213826244,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SAB Desa Jembangan Kecamatan Punggelan",
+      "agency_id": "ag-0001",
+      "nilai": 213463384,
+      "tahun": 2022
+    }
+  ]
+}

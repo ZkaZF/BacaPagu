@@ -1,0 +1,40 @@
+{
+  "id": "vd-4949",
+  "nama": "PT. JAVAS MANDIRI PRAWARA",
+  "n_kontrak": 4,
+  "total_nilai": 2058371280,
+  "rasio_rata_rata": 0.9954,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 2058371280
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultan Penyusunan Updating Data PBB Kecamatan Jebres dan Kecamatan Banjarsari",
+      "agency_id": "ag-0034",
+      "nilai": 976789880,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Pendataan Septitank Program L2T Kecamatan Banjarsari dan Kecamatan Jebres",
+      "agency_id": "ag-0034",
+      "nilai": 597740000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Kegiatan Inventarisasi Database Bangunan Kecamatan Laweyan",
+      "agency_id": "ag-0034",
+      "nilai": 248699000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Sebagian Database Drainase Sisi Utara Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 235142400,
+      "tahun": 2022
+    }
+  ]
+}

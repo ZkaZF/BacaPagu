@@ -1,0 +1,58 @@
+{
+  "id": "vd-5733",
+  "nama": "sembilan bintang",
+  "n_kontrak": 7,
+  "total_nilai": 3161020394,
+  "rasio_rata_rata": 0.9304,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 7,
+      "nilai": 3161020394
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Tugu Pancasila (Jalan Gunandar) Kec. Blora Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 474481698,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Sumberejo Kecamatan Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 456526799,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jomblang Kecamatan Jepon (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 455743310,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Sambonganyar Kecamatan Ngawen (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 454658791,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Jetakwanger Kecamatan Ngawen (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 452256383,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Jepangrejo Kecamatan Blora (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 436923401,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN SPAM DESA HARJOWINANGUN KEC.JAPAH",
+      "agency_id": "ag-0004",
+      "nilai": 430430012,
+      "tahun": 2023
+    }
+  ]
+}

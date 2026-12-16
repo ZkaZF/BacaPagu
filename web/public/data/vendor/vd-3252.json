@@ -1,0 +1,34 @@
+{
+  "id": "vd-3252",
+  "nama": "SANGGAR KARYA INDONESIA, CV",
+  "n_kontrak": 3,
+  "total_nilai": 2933270481,
+  "rasio_rata_rata": 0.9709,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 2933270481
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Panggung Pertunjukan/Kesenian dan Pembuatan Gazebo Belanja Modal Pengadaan Konstruksi Bangunan Wisata Kegiatan DAK Bidang Pariwisata DISPORA Kab. Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2188795409,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN SARANA DAN PRASARANA  AIR BERSIH (APBD) DESA GIRIYOSO  KEC. JATIPURNO KAB WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 502040411,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyedia Belanja Modal Pengadaan Konstruksi/Pembelian Bangunan Pelayanan Umum (RT 03 RW 12) Kegiatan Penataan Lingkungan Permukiman Dispera dan KPP Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 242434661,
+      "tahun": 2019
+    }
+  ]
+}

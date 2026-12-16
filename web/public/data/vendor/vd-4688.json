@@ -1,0 +1,131 @@
+{
+  "id": "vd-4688",
+  "nama": "PT CEMACO MAKMUR CORPORATAMA",
+  "n_kontrak": 25,
+  "total_nilai": 35960900653,
+  "rasio_rata_rata": 0.9762,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 18860600000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 3293620000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 2576700000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 2542388553
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 2304099600
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1797730000
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 1437150000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 812293900
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 769450000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 713818600
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 458700000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 394350000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Road Sweeper (2 unit)",
+      "agency_id": "ag-0033",
+      "nilai": 11963600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Road Sweeper kapasitas 4m3 (2 unit)",
+      "agency_id": "ag-0033",
+      "nilai": 6897000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Truck Sampah Compactor",
+      "agency_id": "ag-0015",
+      "nilai": 2188683553,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Belanja Modal Kendaraan bermotor khusus (Pengadan Arm Roll dan Kontainer)",
+      "agency_id": "ag-0027",
+      "nilai": 1902890000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan mobil crane",
+      "agency_id": "ag-0010",
+      "nilai": 1437150000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan truk sampah",
+      "agency_id": "ag-0023",
+      "nilai": 1306750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Truk Tinja",
+      "agency_id": "ag-0004",
+      "nilai": 926200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Kendaraan Bermotor Angkutan Barang - Pengadaan Truck Tangki Air Bersih",
+      "agency_id": "ag-0008",
+      "nilai": 881100000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Alat-Alat Angkutan Darat Bermotor Micro Bus",
+      "agency_id": "ag-0023",
+      "nilai": 785950000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Urinoir",
+      "agency_id": "ag-0018",
+      "nilai": 769450000,
+      "tahun": 2019
+    }
+  ]
+}

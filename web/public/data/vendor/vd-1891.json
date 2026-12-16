@@ -1,0 +1,86 @@
+{
+  "id": "vd-1891",
+  "nama": "CV. KARTIKA",
+  "n_kontrak": 20,
+  "total_nilai": 22909462278,
+  "rasio_rata_rata": 0.8966,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 12,
+      "nilai": 12983705080
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 9611227198
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 314530000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Babakan - Karangsari(310)(Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 3943169049,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kuwasen - Bulungan",
+      "agency_id": "ag-0010",
+      "nilai": 2820645596,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan IPK dan Labkesda",
+      "agency_id": "ag-0007",
+      "nilai": 1942586655,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Puskesmas Jeruklegi I (lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 1565103395,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Banyumanis - Beteng (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1490954230,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Beteng Portugis - Ujungwatu (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1489550030,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN UJUNGWATU - CLERING (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1488049000,
+      "tahun": 2020
+    },
+    {
+      "nama": "PELEBARAN JALAN PAPASAN - SRIKANDANG KEC. BANGSRI KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 991037000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN SAMBUNGOYOT - TULAKAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 892831000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Poros Gelang - Klepu Kec. Keling Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 794144906,
+      "tahun": 2019
+    }
+  ]
+}

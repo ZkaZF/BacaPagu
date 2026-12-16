@@ -1,0 +1,44 @@
+{
+  "id": "vd-0479",
+  "nama": "CV. ANINDYA KARYA KONSULTAN",
+  "n_kontrak": 3,
+  "total_nilai": 858155235,
+  "rasio_rata_rata": 0.9568,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 457329435
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 201825000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 199000800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Bantuan Teknik Penyusunan Dokumen Perencanaan:- Penyusunan Dokumen Survey Kondisi Jalan",
+      "agency_id": "ag-0012",
+      "nilai": 457329435,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Masterplan Sistem Jaringan Jalan Kota Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 201825000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Survei Kondisi Jembatan",
+      "agency_id": "ag-0024",
+      "nilai": 199000800,
+      "tahun": 2023
+    }
+  ]
+}

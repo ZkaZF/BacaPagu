@@ -1,0 +1,72 @@
+{
+  "id": "vd-5738",
+  "nama": "SENTRA SOLUSINDO",
+  "n_kontrak": 6,
+  "total_nilai": 2693941360,
+  "rasio_rata_rata": 0.9436,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 817850550
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 612975000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 533538500
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 444310460
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 285266850
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Personal Komputer",
+      "agency_id": "ag-0016",
+      "nilai": 612975000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Peralatan Pendidikan dan Ketrampilan Bagi Pencari Kerja Dinas Tenaga Kerja",
+      "agency_id": "ag-0017",
+      "nilai": 533538500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Peralatan Suku Cadang Pemeliharaan Jaringan Komputer",
+      "agency_id": "ag-0012",
+      "nilai": 444310460,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan tablet/gadget",
+      "agency_id": "ag-0008",
+      "nilai": 415800000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin-Pengadaan Peralatan Studio Visual",
+      "agency_id": "ag-0008",
+      "nilai": 402050550,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan alat produksi dan pengemasan makanan Kegiatan Fasilitasi manajemen usaha bagi keluarga miskin",
+      "agency_id": "ag-0001",
+      "nilai": 285266850,
+      "tahun": 2019
+    }
+  ]
+}

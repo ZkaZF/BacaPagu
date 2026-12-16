@@ -1,0 +1,46 @@
+{
+  "id": "vd-3233",
+  "nama": "CV. SALSABIL",
+  "n_kontrak": 5,
+  "total_nilai": 4576224772,
+  "rasio_rata_rata": 0.9972,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 5,
+      "nilai": 4576224772
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Talud Jalan Sriwulan - Bedono",
+      "agency_id": "ag-0008",
+      "nilai": 1945759779,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Brambang - Bumirejo ( Ruas 171 ) Kec Karangawen Kabupaten Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 998169796,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Joglo OMAH RAKYAT",
+      "agency_id": "ag-0008",
+      "nilai": 807055523,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dempet Desa Tugu Menuju Timbulsloko Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 478497714,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan lingkungan kawasan kumuh Sriwulan",
+      "agency_id": "ag-0008",
+      "nilai": 346741960,
+      "tahun": 2021
+    }
+  ]
+}

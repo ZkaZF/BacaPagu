@@ -1,0 +1,46 @@
+{
+  "id": "vd-1428",
+  "nama": "CV. FARADILLA PERDANA",
+  "n_kontrak": 5,
+  "total_nilai": 1719193583,
+  "rasio_rata_rata": 0.9588,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 5,
+      "nilai": 1719193583
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan berkala ruas jalan Paweden - Karangkobar",
+      "agency_id": "ag-0001",
+      "nilai": 819819820,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung SMPN 1 Wanayasa (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 235765448,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Bantar Kecamatan Wanayasa (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 228337920,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Sawal, Sigaluh",
+      "agency_id": "ag-0001",
+      "nilai": 220799215,
+      "tahun": 2021
+    },
+    {
+      "nama": "pembangunan sab desa pejawaran kecamatan pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 214471180,
+      "tahun": 2022
+    }
+  ]
+}

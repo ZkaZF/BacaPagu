@@ -1,0 +1,46 @@
+{
+  "id": "vd-1807",
+  "nama": "CV. JAWARA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 3268228823,
+  "rasio_rata_rata": 0.9338,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 3268228823
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pertabatan - Mangundijaya (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 1647322906,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Kunci - Segaralangu(409)(Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 492420131,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Udang (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 468718204,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Banjareja - Mekarsari (Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 417249668,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SDN Kedungwadas 01 Kec. Bantarsari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 242517914,
+      "tahun": 2022
+    }
+  ]
+}

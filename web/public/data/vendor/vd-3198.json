@@ -1,0 +1,62 @@
+{
+  "id": "vd-3198",
+  "nama": "CV. RUMUS BROTHER",
+  "n_kontrak": 6,
+  "total_nilai": 2641979470,
+  "rasio_rata_rata": 0.8913,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1622360205
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 770119265
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 249500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kajen - Kwasen",
+      "agency_id": "ag-0018",
+      "nilai": 951207704,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Capgawen - Pakisputih",
+      "agency_id": "ag-0018",
+      "nilai": 446152501,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gedung BPP Paket II",
+      "agency_id": "ag-0023",
+      "nilai": 406988859,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Yudistira Ungaran (No. ruas 454)",
+      "agency_id": "ag-0023",
+      "nilai": 363130406,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Grenjeng Desa Cluwuk Kecamatan Tulis",
+      "agency_id": "ag-0003",
+      "nilai": 249500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Landasan Kontainer",
+      "agency_id": "ag-0018",
+      "nilai": 225000000,
+      "tahun": 2019
+    }
+  ]
+}

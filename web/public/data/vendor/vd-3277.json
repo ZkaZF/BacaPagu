@@ -1,0 +1,76 @@
+{
+  "id": "vd-3277",
+  "nama": "CV. SARANA MAKMUR TERANG",
+  "n_kontrak": 11,
+  "total_nilai": 14204486206,
+  "rasio_rata_rata": 0.9824,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 11,
+      "nilai": 14204486206
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Batangan-Palangmati",
+      "agency_id": "ag-0005",
+      "nilai": 2927855274,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Karanggede - Boyoromo",
+      "agency_id": "ag-0005",
+      "nilai": 2136400054,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tompak-Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 1989355154,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Gilirejo, Desa Gilirejo Kec. Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 1986353286,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Padokan - Kadipiro",
+      "agency_id": "ag-0005",
+      "nilai": 1418368669,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kauman - Banyusri",
+      "agency_id": "ag-0005",
+      "nilai": 1415513780,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Metuk Kec. Mojosongo",
+      "agency_id": "ag-0005",
+      "nilai": 587402225,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Keyongan",
+      "agency_id": "ag-0005",
+      "nilai": 493511066,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAMJP Desa Cepogo, Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 427888139,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAMJP Desa Kopen, Teras",
+      "agency_id": "ag-0005",
+      "nilai": 424438217,
+      "tahun": 2021
+    }
+  ]
+}

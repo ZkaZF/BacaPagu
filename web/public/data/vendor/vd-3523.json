@@ -1,0 +1,70 @@
+{
+  "id": "vd-3523",
+  "nama": "CV. SUBUR JAYA",
+  "n_kontrak": 9,
+  "total_nilai": 4867245677,
+  "rasio_rata_rata": 0.9962,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 9,
+      "nilai": 4867245677
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karangawen - Teluk ( Ruas 174 ) Kec. Karangawen Kabupaten Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 996584269,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gorong - gorong Plat Brambang - Tumpi (Ruas No. 45)",
+      "agency_id": "ag-0008",
+      "nilai": 957739654,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Lingkungan Kumuh Desa Sayung Kec. Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 547960855,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Desa Jragung Kec. Karangawen ( Ruas No. 06 )",
+      "agency_id": "ag-0008",
+      "nilai": 482744088,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Kedungwaru Lor Bandungrejo Kec. Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 482352338,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Gang Sunan Kali Jaga Dk.Sidorawuh Ds. Sidogemah Kec. Sayung (Lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 476518768,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan Dk.Waruk - Dk.Ngiri Desa Karangawen Kec.Karangawen",
+      "agency_id": "ag-0008",
+      "nilai": 345619915,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Guru SMP Negeri 3 Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 298788480,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan tangki septik skala individual Desa BERAHAN WETAN Kecamatan Wedung (APBD)",
+      "agency_id": "ag-0008",
+      "nilai": 278937310,
+      "tahun": 2022
+    }
+  ]
+}

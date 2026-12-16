@@ -1,28 +1,57 @@
 {
   "id": "vd-1671",
-  "nama": "USAHA MADANI",
-  "n_kontrak": 2,
-  "total_nilai": 1784441244,
-  "rasio_rata_rata": 0.9507,
+  "nama": "CV. HIKMAH KARYA",
+  "n_kontrak": 6,
+  "total_nilai": 2709428424,
+  "rasio_rata_rata": 0.8895,
   "instansi": [
     {
-      "agency_id": "ag-0022",
-      "n": 2,
-      "nilai": 1784441244
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 2043496278
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 665932146
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Pulo Kec.Rembang Kab.Rembang (DAK",
-      "agency_id": "ag-0022",
-      "nilai": 1181719687,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Kretek - Kaligua (Lanjutan)",
+      "agency_id": "ag-0006",
+      "nilai": 960352062,
+      "tahun": 2022
     },
     {
-      "nama": "Penambahan sumur dalam terlindungi/broncaptering Desa Bangunrejo Kecamatan Pamotan Kab.Rembang (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 602721557,
-      "tahun": 2023
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KALILANGKAP 03 KECAMATAN BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 630530707,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KALIERANG 05 KECAMATAN BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 452613509,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan drainase Jl. Mergawati (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 250000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Ujung Manik I Desa Ujung manik Kecamatan Kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 214532146,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan drainase Jl. Ketapang (275) (Cilacap Utara)",
+      "agency_id": "ag-0007",
+      "nilai": 201400000,
+      "tahun": 2020
     }
   ]
 }

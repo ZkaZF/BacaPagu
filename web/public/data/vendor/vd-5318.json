@@ -1,0 +1,39 @@
+{
+  "id": "vd-5318",
+  "nama": "PT. RAMELAN KURNIA SEJATI",
+  "n_kontrak": 3,
+  "total_nilai": 7522005147,
+  "rasio_rata_rata": 0.9354,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 5281765332
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 2240239815
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Primer Kawasan Manahan Hulu",
+      "agency_id": "ag-0034",
+      "nilai": 2659639164,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konstruksi Pembangunan Gedung Kantor Polsek Serengan",
+      "agency_id": "ag-0034",
+      "nilai": 2622126168,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Konstruksi Talud Jalan Ruas Jalan Bogorejo-Jambetelu Desa Tempurejo Kec. Bogorejo",
+      "agency_id": "ag-0004",
+      "nilai": 2240239815,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "vd-1951",
+  "nama": "CV. Karya Makmur",
+  "n_kontrak": 5,
+  "total_nilai": 4463325247,
+  "rasio_rata_rata": 0.9544,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 2361350000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 1632267247
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 469708000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dompilan - Cendono",
+      "agency_id": "ag-0025",
+      "nilai": 2361350000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gondangmanis - Margorejo (13)",
+      "agency_id": "ag-0015",
+      "nilai": 777150059,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Plalar Desa Kopeng - Dusun Sranti, Dusun Banaran Desa Wates (GTS 007)",
+      "agency_id": "ag-0023",
+      "nilai": 469708000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi saluran air / drainase jalan tenggeles - hadiwarno",
+      "agency_id": "ag-0015",
+      "nilai": 441188847,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Jalan Puyoh - Sidorejo - Benter",
+      "agency_id": "ag-0015",
+      "nilai": 413928341,
+      "tahun": 2019
+    }
+  ]
+}

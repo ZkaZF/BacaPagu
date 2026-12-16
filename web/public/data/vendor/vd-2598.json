@@ -1,0 +1,57 @@
+{
+  "id": "vd-2598",
+  "nama": "CV. Nazura Putri Cemerlang",
+  "n_kontrak": 6,
+  "total_nilai": 18355356221,
+  "rasio_rata_rata": 0.8077,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 16606356221
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1749000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bahan Baku Material",
+      "agency_id": "ag-0033",
+      "nilai": 8798376150,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Material Batu Belah - Semen - Pasir (Terkirim Lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 3475605430,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material batu belah - semen - pasir (quarry-terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 2573711773,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pompa Air (Termasuk Instalansi jaringan)(pompa air mobile 1 unit)",
+      "agency_id": "ag-0036",
+      "nilai": 1749000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Klinik Hewan Gayamsari",
+      "agency_id": "ag-0033",
+      "nilai": 1399066988,
+      "tahun": 2023
+    },
+    {
+      "nama": "Produksi LPA (lapis pondasi agregat kelas A) terkirim ke lokasi pekerjaan",
+      "agency_id": "ag-0033",
+      "nilai": 359595880,
+      "tahun": 2021
+    }
+  ]
+}

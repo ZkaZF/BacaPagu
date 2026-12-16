@@ -1,0 +1,40 @@
+{
+  "id": "vd-0796",
+  "nama": "CV. BAY FIN",
+  "n_kontrak": 4,
+  "total_nilai": 1428334993,
+  "rasio_rata_rata": 0.951,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 1428334993
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Kaliwedi, Kecamatan Gondang",
+      "agency_id": "ag-0024",
+      "nilai": 388997488,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Tanggan, Kecamatan Gesi",
+      "agency_id": "ag-0024",
+      "nilai": 386189221,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Ngrombo, Kecamatan Tangen",
+      "agency_id": "ag-0024",
+      "nilai": 326647336,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Kedungupit, Kecamatan Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 326500948,
+      "tahun": 2019
+    }
+  ]
+}

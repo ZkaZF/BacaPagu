@@ -1,0 +1,44 @@
+{
+  "id": "vd-0080",
+  "nama": "Arfahmaulana Cipta Raya",
+  "n_kontrak": 3,
+  "total_nilai": 3779765224,
+  "rasio_rata_rata": 0.8203,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1925000000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 1489989248
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 364775976
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan (Lanjutan)",
+      "agency_id": "ag-0031",
+      "nilai": 1925000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengelolaan Pendidikan Sekolah Menengah Pertama (DAK Fisik  SMP N 2 Gringsing)",
+      "agency_id": "ag-0003",
+      "nilai": 1489989248,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas Sekolah SMP NEGERI 28 SEMARANG (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 364775976,
+      "tahun": 2021
+    }
+  ]
+}

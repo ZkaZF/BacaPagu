@@ -1,0 +1,86 @@
+{
+  "id": "vd-2308",
+  "nama": "CV. MARGO JOYO REJO",
+  "n_kontrak": 12,
+  "total_nilai": 7832427122,
+  "rasio_rata_rata": 0.9302,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 10,
+      "nilai": 6120652000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 1236280212
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 475494910
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Dr.O.Notohamijoyo (268)",
+      "agency_id": "ag-0032",
+      "nilai": 1307221000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan paket IV",
+      "agency_id": "ag-0032",
+      "nilai": 1272755000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kyai Hasan Munadi (Ruas 477) Kec. Ungaran Barat",
+      "agency_id": "ag-0023",
+      "nilai": 1236280212,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Struktur Jalan Perumahan Sehati RW. 14 Kel. Blotongan",
+      "agency_id": "ag-0032",
+      "nilai": 619040000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan paket V",
+      "agency_id": "ag-0032",
+      "nilai": 558748000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Betonisasi Jalan Agrowisata Kauman Kidul (Sidorejo XLIV)",
+      "agency_id": "ag-0032",
+      "nilai": 521317000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Bendung Banyu Putih",
+      "agency_id": "ag-0032",
+      "nilai": 504009000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Demplot Pertanian Regeneratif (DAK Fisik Bidang Pertanian)",
+      "agency_id": "ag-0009",
+      "nilai": 475494910,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Makam Kumpulrejo",
+      "agency_id": "ag-0032",
+      "nilai": 466037000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud RW 02 Perum Klaseman hijau Kelurahan Mangunsari",
+      "agency_id": "ag-0032",
+      "nilai": 451635000,
+      "tahun": 2022
+    }
+  ]
+}

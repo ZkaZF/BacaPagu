@@ -1,0 +1,40 @@
+{
+  "id": "vd-1552",
+  "nama": "CV.GRAHA MERBABU",
+  "n_kontrak": 4,
+  "total_nilai": 3346437073,
+  "rasio_rata_rata": 0.8247,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 4,
+      "nilai": 3346437073
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan jar. jalan-bangunan pelengkap kawasan permukiman kumuh Cikalan",
+      "agency_id": "ag-0016",
+      "nilai": 1120991249,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Rest Area",
+      "agency_id": "ag-0016",
+      "nilai": 976362941,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase dan Trotoar Wilayah Bambu Runcing (Pendukung Adipura)",
+      "agency_id": "ag-0016",
+      "nilai": 849039505,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Bendung dan Saluran Irigasi D.I. Tengah",
+      "agency_id": "ag-0016",
+      "nilai": 400043378,
+      "tahun": 2019
+    }
+  ]
+}

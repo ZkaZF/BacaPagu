@@ -1,0 +1,55 @@
+{
+  "id": "vd-0299",
+  "nama": "CV. ADITIA UTAMA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 1980567986,
+  "rasio_rata_rata": 0.8253,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 720913600
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 597770636
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 491067500
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 170816250
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Belanja Modal Buku Perpustakaan untuk Perpustakaan Provinsi Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 720913600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Alat Tulis Kantor",
+      "agency_id": "ag-0012",
+      "nilai": 597770636,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan pembuatan media KIE",
+      "agency_id": "ag-0017",
+      "nilai": 491067500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Barang Cetakan",
+      "agency_id": "ag-0018",
+      "nilai": 170816250,
+      "tahun": 2020
+    }
+  ]
+}

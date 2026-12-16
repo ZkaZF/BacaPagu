@@ -1,0 +1,56 @@
+{
+  "id": "vd-2119",
+  "nama": "CV.LAHANJAYA",
+  "n_kontrak": 5,
+  "total_nilai": 2692996849,
+  "rasio_rata_rata": 0.8539,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 961169053
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 954212000
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 777615796
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Teluk - Karangnanas",
+      "agency_id": "ag-0002",
+      "nilai": 961169053,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase  Jalan Panican - Kemojing",
+      "agency_id": "ag-0020",
+      "nilai": 662292000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud TPI Argopeni",
+      "agency_id": "ag-0012",
+      "nilai": 419372776,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pemeliharaan Ruang Jatijajar",
+      "agency_id": "ag-0012",
+      "nilai": 358243020,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kantor Kecamatan Kaligondang",
+      "agency_id": "ag-0020",
+      "nilai": 291920000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "vd-0840",
+  "nama": "CV. BERKAH KALIMANTAN INDONESIA",
+  "n_kontrak": 3,
+  "total_nilai": 2090629561,
+  "rasio_rata_rata": 0.9453,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 1563126761
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 314652800
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 212850000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Peralatan Gedung Kantor",
+      "agency_id": "ag-0032",
+      "nilai": 1563126761,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Set Antropometri",
+      "agency_id": "ag-0021",
+      "nilai": 314652800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Vaccin Refrigerator pada  Dinkes Kab Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 212850000,
+      "tahun": 2021
+    }
+  ]
+}

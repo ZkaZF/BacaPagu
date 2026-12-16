@@ -1,0 +1,86 @@
+{
+  "id": "vd-3566",
+  "nama": "CV. SUMBER REJEKI",
+  "n_kontrak": 15,
+  "total_nilai": 7640903232,
+  "rasio_rata_rata": 0.8496,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 11,
+      "nilai": 5349017170
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 3,
+      "nilai": 1693602426
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 598283636
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Alat Kesenian Tradisional",
+      "agency_id": "ag-0002",
+      "nilai": 1387914000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Lab. Komputer, Ruang Pimpinan /  Kepala Sekolah, Ruang Tata Usaha, dan Ruang UKS SMP N 2 Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 806145000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Negeri 5 Purbalingga",
+      "agency_id": "ag-0020",
+      "nilai": 640761000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dempet - Mintreng Kab. Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 598283636,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Negeri 2 Padamara",
+      "agency_id": "ag-0020",
+      "nilai": 547336426,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Rajawana - Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 505505000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang kelas SMPN 1 Wangon",
+      "agency_id": "ag-0002",
+      "nilai": 482504470,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Pandak Raden",
+      "agency_id": "ag-0002",
+      "nilai": 410964177,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium IPA SMP N 2 Sokaraja Tahap I",
+      "agency_id": "ag-0002",
+      "nilai": 410759956,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet ( Jamban ) SMP N 2 Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 380595548,
+      "tahun": 2022
+    }
+  ]
+}

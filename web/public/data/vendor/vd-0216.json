@@ -1,0 +1,96 @@
+{
+  "id": "vd-0216",
+  "nama": "CV. ABADI MAKMUR",
+  "n_kontrak": 11,
+  "total_nilai": 18604372570,
+  "rasio_rata_rata": 0.793,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 7,
+      "nilai": 10490132982
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 4875566820
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1567815558
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 1317681810
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 353175400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Sukopuluhan - Winong Kec. Pucakwangi/ Winong (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 5211658428,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Menawan - Rahtawu",
+      "agency_id": "ag-0015",
+      "nilai": 4875566820,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE RUAS JALAN SITILUHUR - TLOGOWUNGU, KEC. GEMBONG/TLOGOWUNGU KAB. PATI (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 1589800643,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 2 REMBANG KABUPATEN REMBANG",
+      "agency_id": "ag-0036",
+      "nilai": 1567815558,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kedung Bende ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 1317681810,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Gendol Desa Mojomulyo Kec. Tambakromo (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 822849712,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi D.I SEPADU Ds. Kedalingan, Ds. Kuryokalangan Kec. Tambakromo - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 813061391,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kec. Margoyoso",
+      "agency_id": "ag-0017",
+      "nilai": 801871358,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi D.I LENGGI Ds. Dukuhseti Kec. Dukuhseti - ( Kegiatan IPDMIP )",
+      "agency_id": "ag-0017",
+      "nilai": 773491000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. JOKOTUWO Desa Bulungan Kec. Tayu (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 477400450,
+      "tahun": 2020
+    }
+  ]
+}

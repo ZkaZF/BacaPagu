@@ -1,0 +1,34 @@
+{
+  "id": "vd-0041",
+  "nama": "AL AZIZ",
+  "n_kontrak": 3,
+  "total_nilai": 1405852600,
+  "rasio_rata_rata": 0.8488,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 1405852600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Gempol",
+      "agency_id": "ag-0024",
+      "nilai": 680680000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Jaringan Irigasi DI. Dudo",
+      "agency_id": "ag-0024",
+      "nilai": 411859600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Bangunan Peternakan/Perikanan - DAK Rehabilitasi Kolam atau Bak Pemijahan/Induk/Calon Induk/Larva/Tandon UPT AUI",
+      "agency_id": "ag-0024",
+      "nilai": 313313000,
+      "tahun": 2022
+    }
+  ]
+}

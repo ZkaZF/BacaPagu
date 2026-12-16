@@ -1,0 +1,63 @@
+{
+  "id": "vd-5800",
+  "nama": "Teko Jaya",
+  "n_kontrak": 7,
+  "total_nilai": 8363233434,
+  "rasio_rata_rata": 0.7647,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 4447027899
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 3916205535
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Pipa Sambungan Rumah Air Bersih Program Hibah Air Minum Perkotaan",
+      "agency_id": "ag-0009",
+      "nilai": 3002525526,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Aksesoris Sambungan Rumah Air Bersih",
+      "agency_id": "ag-0018",
+      "nilai": 2539605750,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Pipa Sambungan Rumah Air Bersih",
+      "agency_id": "ag-0018",
+      "nilai": 789859785,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Water Meter   1/2 2730 Unit",
+      "agency_id": "ag-0009",
+      "nilai": 750750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Barang Water Meter DN 1/2 Tipe B Sambungan Rumah Air Bersih Program Hibah Air Minum Perkotaan",
+      "agency_id": "ag-0018",
+      "nilai": 586740000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Accsesories Sambungan Rumah Air Bersih Program Hibah Air Minum Perkotaan",
+      "agency_id": "ag-0009",
+      "nilai": 425874873,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Water Meter  1/2 Sambungan Rumah Air Bersih Program Hibah Air Minum Perkotaan",
+      "agency_id": "ag-0009",
+      "nilai": 267877500,
+      "tahun": 2019
+    }
+  ]
+}

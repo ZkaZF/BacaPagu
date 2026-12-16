@@ -1,0 +1,39 @@
+{
+  "id": "vd-0676",
+  "nama": "CV. AUREL PUTRI",
+  "n_kontrak": 3,
+  "total_nilai": 1807540971,
+  "rasio_rata_rata": 0.9185,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 1480349682
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 327191289
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Pandan Slogohimo",
+      "agency_id": "ag-0028",
+      "nilai": 811290016,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Sarana Air Bersih Desa Tubokarto Kec. Pracimantoro, Desa Sumberharjo Kec. Eromoko",
+      "agency_id": "ag-0028",
+      "nilai": 669059666,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK) dengan Broncaptering Desa Wonokeling Kec Jatiyoso",
+      "agency_id": "ag-0011",
+      "nilai": 327191289,
+      "tahun": 2021
+    }
+  ]
+}

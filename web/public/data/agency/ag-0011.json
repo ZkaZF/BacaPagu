@@ -3,21 +3,21 @@
   "nama": "Pemda Kabupaten Karanganyar",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 42,
-  "total_nilai": 84909195732,
-  "skor": 13,
+  "n_paket": 336,
+  "total_nilai": 577832952067,
+  "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.3271,
-      "skor": 0.2202,
-      "n": 42,
+      "nilai": 0.1549,
+      "skor": 0.0,
+      "n": 336,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.0,
+      "nilai": 0.0506,
       "skor": 0.0,
-      "n": 42,
+      "n": 336,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1436",
-      "nilai": 27771571617,
-      "porsi": 0.3271,
+      "vendor_id": "vd-5084",
+      "nilai": 89496986148,
+      "porsi": 0.1549,
       "n": 1
     },
     {
-      "vendor_id": "vd-0870",
-      "nilai": 6841713986,
-      "porsi": 0.0806,
-      "n": 3
-    },
-    {
-      "vendor_id": "vd-0673",
-      "nilai": 5048365080,
-      "porsi": 0.0595,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0828",
-      "nilai": 4668559774,
-      "porsi": 0.055,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0993",
-      "nilai": 4199977459,
-      "porsi": 0.0495,
+      "vendor_id": "vd-5040",
+      "nilai": 31703546715,
+      "porsi": 0.0549,
       "n": 2
+    },
+    {
+      "vendor_id": "vd-2151",
+      "nilai": 28876162704,
+      "porsi": 0.05,
+      "n": 12
+    },
+    {
+      "vendor_id": "vd-4511",
+      "nilai": 27771571617,
+      "porsi": 0.0481,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-4959",
+      "nilai": 17887729827,
+      "porsi": 0.031,
+      "n": 3
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 110,
+      "nilai": 186611219493
+    },
+    {
+      "tahun": 2020,
+      "n": 70,
+      "nilai": 130338152412
+    },
+    {
+      "tahun": 2021,
+      "n": 53,
+      "nilai": 60886792802
+    },
+    {
+      "tahun": 2022,
+      "n": 61,
+      "nilai": 115087591628
+    },
     {
       "tahun": 2023,
       "n": 42,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pembangunan Masjid Agung",
+      "vendor_id": "vd-5084",
+      "nilai": 89496986148,
+      "tahun": 2020
+    },
+    {
       "nama": "Pembangunan Gedung Rawat Jalan, Gedung Pelayanan Penunjang dan Bisnis Center (Gedung A) RSUD Kabupaten Karanganyar",
-      "vendor_id": "vd-1436",
+      "vendor_id": "vd-4511",
       "nilai": 27771571617,
       "tahun": 2023
     },
     {
-      "nama": "Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Pendem - Ngargoyoso",
-      "vendor_id": "vd-0673",
-      "nilai": 5048365080,
-      "tahun": 2023
+      "nama": "Bangunan Gedung Kantor Permanen-Pembangunan Gedung Kebudayaan",
+      "vendor_id": "vd-5040",
+      "nilai": 17072385710,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Gedung Kantor Dinas Perdagangan, Perindustrian, dan Tenaga Kerja",
-      "vendor_id": "vd-0828",
-      "nilai": 4668559774,
-      "tahun": 2023
+      "nama": "Pembangunan Rumah Dinas Bupati Tahap 2",
+      "vendor_id": "vd-5040",
+      "nilai": 14631161005,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Gedung Kantor Dinas Pariwisata Pemuda dan Olahraga",
-      "vendor_id": "vd-0870",
-      "nilai": 4601698252,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Mojosongo - Wonosari",
+      "vendor_id": "vd-4959",
+      "nilai": 9705834688,
+      "tahun": 2019
     },
     {
-      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja",
-      "vendor_id": "vd-0993",
-      "nilai": 3796977459,
-      "tahun": 2023
+      "nama": "Pembangunan Kantor Reskrim  Kab. Karanganyar.",
+      "vendor_id": "vd-0242",
+      "nilai": 7774433473,
+      "tahun": 2019
     },
     {
-      "nama": "Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Bendungan - Banjarharjo",
-      "vendor_id": "vd-0340",
-      "nilai": 3765666860,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala/ Rehabilitasi Jalan Tasikmadu -Kebakkramat ( DAK Penugasan )",
+      "vendor_id": "vd-0808",
+      "nilai": 7383696522,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Gedung Kantor Disdukcapil Tahap 1",
-      "vendor_id": "vd-1103",
-      "nilai": 3028939755,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Theater.",
+      "vendor_id": "vd-4619",
+      "nilai": 6817477146,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Puntukrejo - Ngranten ( No. Ruas 221 ) Kab. Karanganyar",
-      "vendor_id": "vd-0565",
-      "nilai": 2848811002,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Kantor Baperlitbang",
+      "vendor_id": "vd-1843",
+      "nilai": 6760160970,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kedung Gede",
-      "vendor_id": "vd-1141",
-      "nilai": 2833000000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Kerjo - Gempolan ( No. Ruas 103) Kab. Karanganyar",
-      "vendor_id": "vd-1309",
-      "nilai": 2411354339,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Teater Kabupaten Karanganyar.",
+      "vendor_id": "vd-3442",
+      "nilai": 6579999407,
+      "tahun": 2019
     }
   ]
 }

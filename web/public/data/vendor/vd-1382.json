@@ -1,0 +1,81 @@
+{
+  "id": "vd-1382",
+  "nama": "CV. EKA KARYA",
+  "n_kontrak": 14,
+  "total_nilai": 19270993227,
+  "rasio_rata_rata": 0.941,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 13,
+      "nilai": 18973945638
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 297047589
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan rehabilitasi RS Instalasi gawat darurat RS Umum Daerah Ki Ageng Getas Pendowo Gubug (DAK Fisik Penguatan Sistem Kesehatan Tahun 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 3336264245,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor (Pembangunan Terminal Gubug)",
+      "agency_id": "ag-0009",
+      "nilai": 2039000203,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karangsari - Lemahputih R.225 (Bantuan Provinsi Tahun Anggaran 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 1968537921,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penambahan gedung/ruang baru Puskesmas Kedungjati (DAK TA. 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 1799245579,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi Sarana dan Prasarana SMPN 2 Purwodadi (DAK FISIK) SMP",
+      "agency_id": "ag-0009",
+      "nilai": 1764062760,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kenteng-Bangsri",
+      "agency_id": "ag-0009",
+      "nilai": 1573167858,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perkuatan Tebing Kali Glugu Dsn.Bantengmati Ds. Karanganyar Kec. Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 1450000914,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi/Rehabilitasi Puskesmas Pulokulon 2",
+      "agency_id": "ag-0009",
+      "nilai": 1397544537,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Diponegoro R.310",
+      "agency_id": "ag-0009",
+      "nilai": 1180756424,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Penampungan PGOT dan Penataan Lingkungan",
+      "agency_id": "ag-0009",
+      "nilai": 1064000903,
+      "tahun": 2020
+    }
+  ]
+}

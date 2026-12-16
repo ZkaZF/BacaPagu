@@ -1,0 +1,34 @@
+{
+  "id": "vd-3177",
+  "nama": "cv. rizky wijaya",
+  "n_kontrak": 3,
+  "total_nilai": 1395091684,
+  "rasio_rata_rata": 0.9589,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 1395091684
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Ketro, Desa Pangkalan, Desa Dempel Kec. Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 668947311,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Ds. Kalirejo",
+      "agency_id": "ag-0009",
+      "nilai": 435764017,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Manggarwetan Kec. Godong (DAK 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 290380356,
+      "tahun": 2021
+    }
+  ]
+}

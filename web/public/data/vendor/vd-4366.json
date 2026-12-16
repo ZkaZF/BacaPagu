@@ -1,0 +1,39 @@
+{
+  "id": "vd-4366",
+  "nama": "MSS",
+  "n_kontrak": 3,
+  "total_nilai": 14905381079,
+  "rasio_rata_rata": 0.8513,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 13026730000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1878651079
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Budaya Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 11918736000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi  DI. Kalibutek Kab. Purworejo-Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 1878651079,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Atap Indoor Lapangan Tenis Kopassus",
+      "agency_id": "ag-0025",
+      "nilai": 1107994000,
+      "tahun": 2021
+    }
+  ]
+}

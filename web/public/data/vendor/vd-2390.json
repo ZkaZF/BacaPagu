@@ -1,0 +1,86 @@
+{
+  "id": "vd-2390",
+  "nama": "cvmeteorjaya",
+  "n_kontrak": 11,
+  "total_nilai": 41704529409,
+  "rasio_rata_rata": 0.951,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 16090770321
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 6,
+      "nilai": 15233657745
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 10380101343
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Doplang - Kunduran Kec. Jati/Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 7320246777,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dimoro- Sedadi R.69",
+      "agency_id": "ag-0009",
+      "nilai": 5574560721,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Goa Terawang - Ngumbul - Pelemsengir Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 5365710064,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Jambon   Karanganyar R. 62 (DAK Bidang Jalan 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 4805540622,
+      "tahun": 2019
+    },
+    {
+      "nama": "BETONISASI JALAN PENGHUBUNG MANGUNJIWAN KATONSARI KEC DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 3441922557,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ngliron - Kalisari Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 3404813480,
+      "tahun": 2022
+    },
+    {
+      "nama": "Betonisasi Jalan Kuwu - Surodadi Kec. Dempet (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 2995031961,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan jalan karangmlati-weding (Ruas No.109) ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 2968635284,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN KUWU MOJODEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 2187909503,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN TEMPEL - KENDUREN KAB. DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1956698452,
+      "tahun": 2019
+    }
+  ]
+}

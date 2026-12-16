@@ -1,0 +1,40 @@
+{
+  "id": "vd-2879",
+  "nama": "cv Pulo Majeti",
+  "n_kontrak": 4,
+  "total_nilai": 1656414668,
+  "rasio_rata_rata": 0.9832,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 1656414668
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kembang Rawi ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 684272674,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan MCK Komunal Desa Parang Kec. Karimunjawa",
+      "agency_id": "ag-0010",
+      "nilai": 399051232,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Gili / Gede",
+      "agency_id": "ag-0010",
+      "nilai": 312000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang Guru SMPN 1 Batealit  (DAK SMP 2021)",
+      "agency_id": "ag-0010",
+      "nilai": 261090762,
+      "tahun": 2021
+    }
+  ]
+}

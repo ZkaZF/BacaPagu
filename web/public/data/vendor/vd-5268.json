@@ -1,0 +1,61 @@
+{
+  "id": "vd-5268",
+  "nama": "PT. PROPORSI",
+  "n_kontrak": 5,
+  "total_nilai": 1249854750,
+  "rasio_rata_rata": 0.9169,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 741697650
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 197533600
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 180092000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 130531500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan RTBL Stasiun Solo Balapan",
+      "agency_id": "ag-0034",
+      "nilai": 387739650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Penyusunan RTBL Kawasan Jl. Juanda",
+      "agency_id": "ag-0034",
+      "nilai": 353958000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Management Konstruksi Pembangunan Pasar Kaliangkrik",
+      "agency_id": "ag-0016",
+      "nilai": 197533600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Master Plan Kawasan Bentang Alam Karst di Kecamatan Grobogan dan Kecamatan Ngaringan",
+      "agency_id": "ag-0009",
+      "nilai": 180092000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Kegiatan Review Masterplan Kawasan Soekarno-Hatta",
+      "agency_id": "ag-0030",
+      "nilai": 130531500,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-4208",
+  "nama": "JAYA TERANG RESTU",
+  "n_kontrak": 4,
+  "total_nilai": 2022339900,
+  "rasio_rata_rata": 0.9424,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1502339900
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 520000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan LPJU Paket VI",
+      "agency_id": "ag-0018",
+      "nilai": 520000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan rumah listrik murah dan hemat untuk keluarga kurang mampu di Kab. Pekalongan dan Batang",
+      "agency_id": "ag-0036",
+      "nilai": 519216500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga Kurang Mampu di Kota pekalongan, Kabupaten pekalongan dan Kabupaten batang",
+      "agency_id": "ag-0036",
+      "nilai": 508830000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pekerjaan Pengadaan Sambungan Listrik Murah dan Hemat di Kabupaten Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 474293400,
+      "tahun": 2022
+    }
+  ]
+}

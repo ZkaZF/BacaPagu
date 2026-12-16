@@ -1,0 +1,34 @@
+{
+  "id": "vd-2817",
+  "nama": "CV. PRADHITA",
+  "n_kontrak": 3,
+  "total_nilai": 5088029000,
+  "rasio_rata_rata": 0.792,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 3,
+      "nilai": 5088029000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kapasitas Jalan Pengadegan - Bedagas (Kecombron)",
+      "agency_id": "ag-0020",
+      "nilai": 1994501000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan RKB Lantai 2 SMP N 1 Karangjambu",
+      "agency_id": "ag-0020",
+      "nilai": 1855237000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Aula",
+      "agency_id": "ag-0020",
+      "nilai": 1238291000,
+      "tahun": 2019
+    }
+  ]
+}

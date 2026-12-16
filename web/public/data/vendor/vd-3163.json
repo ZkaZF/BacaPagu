@@ -1,0 +1,76 @@
+{
+  "id": "vd-3163",
+  "nama": "CV. RIZKI ARYA MAKMUR",
+  "n_kontrak": 11,
+  "total_nilai": 4963825389,
+  "rasio_rata_rata": 0.9743,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 11,
+      "nilai": 4963825389
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Sambirejo, Kecamatan Plupuh",
+      "agency_id": "ag-0024",
+      "nilai": 559873000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Guworejo, Kecamatan Karangmalang",
+      "agency_id": "ag-0024",
+      "nilai": 548298000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Bedoro, Kecamatan Sambungmacan",
+      "agency_id": "ag-0024",
+      "nilai": 543917000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Bandung, Kecamatan Ngrampal",
+      "agency_id": "ag-0024",
+      "nilai": 541884000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Jono, Kecamatan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 540824000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Gabus, Kecamatan Ngrampal",
+      "agency_id": "ag-0024",
+      "nilai": 391326514,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Klandungan, Kecamatan Ngrampal",
+      "agency_id": "ag-0024",
+      "nilai": 389347321,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Pandak, Kecamatan Sidoharjo",
+      "agency_id": "ag-0024",
+      "nilai": 388734626,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Tangkil, Kecamatan Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 387935537,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Tegalrejo, Kecamatan Gondang",
+      "agency_id": "ag-0024",
+      "nilai": 337262293,
+      "tahun": 2019
+    }
+  ]
+}

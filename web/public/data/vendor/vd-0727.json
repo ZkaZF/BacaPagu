@@ -1,0 +1,45 @@
+{
+  "id": "vd-0727",
+  "nama": "CV. BANGKIT SENTOSA",
+  "n_kontrak": 4,
+  "total_nilai": 2905719245,
+  "rasio_rata_rata": 0.9406,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 2210288590
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 695430655
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pembangunan saluran drainase jalan tenggeles - kesambi",
+      "agency_id": "ag-0015",
+      "nilai": 984726915,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Hadiwarno-Jojo",
+      "agency_id": "ag-0015",
+      "nilai": 950503175,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Jalur Pedestrian Jalan Kyai Jebat",
+      "agency_id": "ag-0008",
+      "nilai": 695430655,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngembalrejo - Kemangkrompol (24)",
+      "agency_id": "ag-0015",
+      "nilai": 275058500,
+      "tahun": 2019
+    }
+  ]
+}

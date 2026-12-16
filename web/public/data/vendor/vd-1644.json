@@ -1,22 +1,81 @@
 {
   "id": "vd-1644",
-  "nama": "sinar mustika kontruksi",
-  "n_kontrak": 1,
-  "total_nilai": 480340345,
-  "rasio_rata_rata": 0.8006,
+  "nama": "CV. HASTA MANDIRI",
+  "n_kontrak": 17,
+  "total_nilai": 16581132164,
+  "rasio_rata_rata": 0.8407,
   "instansi": [
     {
-      "agency_id": "ag-0001",
-      "n": 1,
-      "nilai": 480340345
+      "agency_id": "ag-0007",
+      "n": 11,
+      "nilai": 14528753379
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 2052378785
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Puskesmas Klampok 1",
-      "agency_id": "ag-0001",
-      "nilai": 480340345,
-      "tahun": 2023
+      "nama": "Pemeliharaan Jalan Wilayah Kecamatan (Tahap I)",
+      "agency_id": "ag-0007",
+      "nilai": 4828208823,
+      "tahun": 2022
+    },
+    {
+      "nama": "Urugan Calon Gedung Pelayanan SIM/SATPAS Satlantas POLRES Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 1887753384,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengurugan RTH Jl. Sutomo (depan indoor) Kec. Cilacap Selatan",
+      "agency_id": "ag-0007",
+      "nilai": 1819437120,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal (Pemeliharaan Rutin Jalan Kabupaten Cilacap)",
+      "agency_id": "ag-0007",
+      "nilai": 1678333800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengurugan calon lokasi kantor Dinas PU terpadu Jl. Kalimantan",
+      "agency_id": "ag-0007",
+      "nilai": 1449860192,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material Paket 1 (Pemeliharaan Rutin Jalan Kabupaten Cilacap)",
+      "agency_id": "ag-0007",
+      "nilai": 833794060,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan Material Jalan Wilayah Cilacap 1 (Kabupaten Cilacap)",
+      "agency_id": "ag-0036",
+      "nilai": 607098800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jalan Wilayah Kecamatan Cimanggu (Tahap I)",
+      "agency_id": "ag-0007",
+      "nilai": 468569971,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jalan Wilayah Kecamatan Cipari (Tahap I)",
+      "agency_id": "ag-0007",
+      "nilai": 459366386,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material UPTD Pemeliharaan Jalan Wilayah Jeruklegi (Pemeliharaan Rutin Jalan Kabupaten Cilacap)",
+      "agency_id": "ag-0007",
+      "nilai": 415000498,
+      "tahun": 2020
     }
   ]
 }

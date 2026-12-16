@@ -1,0 +1,34 @@
+{
+  "id": "vd-3607",
+  "nama": "CV. SURYA PERMATA",
+  "n_kontrak": 3,
+  "total_nilai": 810627117,
+  "rasio_rata_rata": 0.8855,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 810627117
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab ruang kelas  SD NEGERI GEDANGANAK 01 (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 284481794,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Kertosari Desa Pringsari - Dusun Seneng Desa Jatirunggo - Lingkungan Kauman Kel. Pringapus (PRP 007)",
+      "agency_id": "ag-0023",
+      "nilai": 280593901,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi gedung asrama BBI Siwarak",
+      "agency_id": "ag-0023",
+      "nilai": 245551422,
+      "tahun": 2022
+    }
+  ]
+}

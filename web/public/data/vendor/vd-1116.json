@@ -1,0 +1,40 @@
+{
+  "id": "vd-1116",
+  "nama": "CV. CIPTA GRAHA",
+  "n_kontrak": 4,
+  "total_nilai": 1370580126,
+  "rasio_rata_rata": 0.881,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 4,
+      "nilai": 1370580126
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Puskeswan Muntilan",
+      "agency_id": "ag-0016",
+      "nilai": 459353112,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Bangunan Penangkap Mata Air Kapasitas 1 liter/detik Desa Klopo Kec.Tegalrejo Kab. Magelang",
+      "agency_id": "ag-0016",
+      "nilai": 360000719,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket 1 Pembangunan Perpustakaan Sekolah SDN Gulon 4 Salam",
+      "agency_id": "ag-0016",
+      "nilai": 332894598,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bangunan Penampung dan Saluran Irigasi M.A. Slilin/ Gondangan",
+      "agency_id": "ag-0016",
+      "nilai": 218331697,
+      "tahun": 2019
+    }
+  ]
+}

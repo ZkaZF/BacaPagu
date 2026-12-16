@@ -1,0 +1,39 @@
+{
+  "id": "vd-1736",
+  "nama": "CV. INDRA WIJAYA",
+  "n_kontrak": 3,
+  "total_nilai": 708518603,
+  "rasio_rata_rata": 0.7892,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 443119339
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 265399264
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Laboratorium Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 2 KEDAWUNG DAK SMP 2021",
+      "agency_id": "ag-0024",
+      "nilai": 265399264,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I SEKLAWER",
+      "agency_id": "ag-0011",
+      "nilai": 247308633,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I NGLORI",
+      "agency_id": "ag-0011",
+      "nilai": 195810706,
+      "tahun": 2019
+    }
+  ]
+}

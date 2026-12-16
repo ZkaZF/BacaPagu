@@ -1,0 +1,77 @@
+{
+  "id": "vd-4876",
+  "nama": "PT. HANNA INTEGRASI SOLUSI",
+  "n_kontrak": 6,
+  "total_nilai": 3052192400,
+  "rasio_rata_rata": 0.9768,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 959700000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 581100000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 578500000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 413765000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 295827400
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 223300000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Videowall, Aksesoris dan Instalasi",
+      "agency_id": "ag-0010",
+      "nilai": 959700000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin Pengadaan Personel Komputer",
+      "agency_id": "ag-0025",
+      "nilai": 581100000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Perangkat Keras dan Lunak Persandian",
+      "agency_id": "ag-0024",
+      "nilai": 578500000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan peralatan video conference ruang rapat",
+      "agency_id": "ag-0036",
+      "nilai": 413765000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Server",
+      "agency_id": "ag-0030",
+      "nilai": 295827400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Komputer dan Kelengkapannya",
+      "agency_id": "ag-0017",
+      "nilai": 223300000,
+      "tahun": 2020
+    }
+  ]
+}

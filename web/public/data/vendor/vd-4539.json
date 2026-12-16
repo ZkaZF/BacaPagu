@@ -1,0 +1,34 @@
+{
+  "id": "vd-4539",
+  "nama": "PT. ARISTA KARYA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 14665874993,
+  "rasio_rata_rata": 0.7964,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 14665874993
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Salatiga - Kedungjati / Bts. Kab. Grobogan dan Jalan Semarang - Godong",
+      "agency_id": "ag-0036",
+      "nilai": 8987577060,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Comal Kab. Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 3189863849,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi DPT dan Saluran Ruas Banyuputih - Plantungan /Bts. Kab. Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 2488434084,
+      "tahun": 2019
+    }
+  ]
+}

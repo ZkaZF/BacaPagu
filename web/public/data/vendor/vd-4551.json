@@ -1,0 +1,106 @@
+{
+  "id": "vd-4551",
+  "nama": "PT. Artadinata Azzahra Sejahtera",
+  "n_kontrak": 11,
+  "total_nilai": 106098526667,
+  "rasio_rata_rata": 0.9083,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 4,
+      "nilai": 39289095365
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 19777777777
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 18105428621
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 11648646556
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 8127777000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 5732024348
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 3417777000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung MPP",
+      "agency_id": "ag-0035",
+      "nilai": 19777777777,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan RS Type D Tahap II",
+      "agency_id": "ag-0033",
+      "nilai": 18105428621,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Lapangan Pancasila",
+      "agency_id": "ag-0032",
+      "nilai": 16955783000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Suporting Unit DPRD",
+      "agency_id": "ag-0032",
+      "nilai": 9777773000,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN KLERO - SEMAGU (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 8568650956,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung ICU (DAK)",
+      "agency_id": "ag-0003",
+      "nilai": 8127777000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Trotoar Jl. Sukowati (472)",
+      "agency_id": "ag-0032",
+      "nilai": 6777762000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan dan Penataan Gedung DLH",
+      "agency_id": "ag-0032",
+      "nilai": 5777777365,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Konstruksi Penataan Koridor Jl. Juanda Tahap 2",
+      "agency_id": "ag-0034",
+      "nilai": 5732024348,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Gedung Puskesmas Siwalan",
+      "agency_id": "ag-0018",
+      "nilai": 3417777000,
+      "tahun": 2020
+    }
+  ]
+}

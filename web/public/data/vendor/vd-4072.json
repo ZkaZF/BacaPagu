@@ -1,0 +1,44 @@
+{
+  "id": "vd-4072",
+  "nama": "DWI MITRA MANDIRI MANUNGGAL",
+  "n_kontrak": 3,
+  "total_nilai": 19454557854,
+  "rasio_rata_rata": 0.7708,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 10641777777
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 5534697865
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 3278082212
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor BAPPEDA Kab. Pati",
+      "agency_id": "ag-0017",
+      "nilai": 10641777777,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung (Belanja Jasa Konstruksi Pekerjaan Pembangunan Sarpras dan Rehab Gedung Kantor Kejati Jateng)",
+      "agency_id": "ag-0036",
+      "nilai": 5534697865,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan UPTD Tinjomoyo (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 3278082212,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-3873",
+  "nama": "CV. Wahana Kita",
+  "n_kontrak": 3,
+  "total_nilai": 1007146712,
+  "rasio_rata_rata": 0.8996,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 1007146712
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Berat Ruang Kelas SDN Manding",
+      "agency_id": "ag-0027",
+      "nilai": 441240800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sigendul",
+      "agency_id": "ag-0027",
+      "nilai": 313920882,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Tegalsari",
+      "agency_id": "ag-0027",
+      "nilai": 251985030,
+      "tahun": 2020
+    }
+  ]
+}

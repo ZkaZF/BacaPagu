@@ -1,0 +1,34 @@
+{
+  "id": "vd-5871",
+  "nama": "WIBAWA MUKTI",
+  "n_kontrak": 3,
+  "total_nilai": 1236905000,
+  "rasio_rata_rata": 0.8399,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1236905000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Pupuk ZA untuk Tanaman Tebu",
+      "agency_id": "ag-0036",
+      "nilai": 653400000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fasilitasi sarana produksi jeruk Ektensifikasi",
+      "agency_id": "ag-0036",
+      "nilai": 341055000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Benih Tanaman Kakao Siap Tanam untuk Kabupaten Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 242450000,
+      "tahun": 2020
+    }
+  ]
+}

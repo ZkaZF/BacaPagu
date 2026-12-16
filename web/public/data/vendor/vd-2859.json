@@ -1,0 +1,69 @@
+{
+  "id": "vd-2859",
+  "nama": "CV. PRIMAKARYA",
+  "n_kontrak": 8,
+  "total_nilai": 8788231419,
+  "rasio_rata_rata": 0.9967,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 7,
+      "nilai": 6793006040
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 1995225379
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN DRAINASE DAN TROTOAR RUAS JL. TONDONEGORO KEC. PATI KAB. PATI (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 1995225379,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Jogoloyo Kec. Wonosalam (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1993895537,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Klambu - Pelayaran",
+      "agency_id": "ag-0008",
+      "nilai": 1452035903,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kunir - Brakas Kec. Dempet Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997665701,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Afvour Gandum",
+      "agency_id": "ag-0008",
+      "nilai": 966824583,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan desa Cangkring - Wonorejo Kecamatan Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 700230038,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Barang untuk Dijual/Diserahkan kepada Masyarakat - Pekerjaan lanjutan Pembangunan Gedung Mes Dalmas dan Sat Reskrim Polres Demak",
+      "agency_id": "ag-0008",
+      "nilai": 468245154,
+      "tahun": 2023
+    },
+    {
+      "nama": "BETONISASI JALAN DESA CANGKRING B KECAMATAN KARANGANYAR KABUPATEN DEMAK",
+      "agency_id": "ag-0008",
+      "nilai": 214109124,
+      "tahun": 2022
+    }
+  ]
+}

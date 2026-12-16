@@ -1,0 +1,85 @@
+{
+  "id": "vd-2597",
+  "nama": "CV. NAYAKA",
+  "n_kontrak": 9,
+  "total_nilai": 5545817667,
+  "rasio_rata_rata": 0.902,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 6,
+      "nilai": 3809686284
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1190330357
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 290501026
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 255300000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Gedung NICU (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 1190330357,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Stimulan Material Jamban Dalam Rangka Percepatan Kabupaten ODF",
+      "agency_id": "ag-0010",
+      "nilai": 1129642800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Pembangunan Sirkuit Balap Motor Kecamatan Pakisaji Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 741271197,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Kematian Ibu dan Stunting Desa Damarwulan Kec. Keling Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 641240397,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Desa Blingoh Kec. Donorojo Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 591984194,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Kantor Dewan Pendidikan Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 397790631,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 4 RAGUKLAMPITAN (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 307757065,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Ngablak Kec. Cluwak (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 290501026,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabiliatasi/Pemeliharaan Ruang Arsip, Rehabilitasi/Pemeliharaan Kantor Dinas PUPR, Rehabiltasi/pemeliharaan Atap Gedung Bidang SDA",
+      "agency_id": "ag-0015",
+      "nilai": 255300000,
+      "tahun": 2023
+    }
+  ]
+}

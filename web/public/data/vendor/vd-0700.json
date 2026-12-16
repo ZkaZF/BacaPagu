@@ -1,56 +1,51 @@
 {
   "id": "vd-0700",
-  "nama": "CV MAHA INTI SAMUDERA",
+  "nama": "CV. BAGIYAT MITRA PERKASA",
   "n_kontrak": 5,
-  "total_nilai": 4765267283,
-  "rasio_rata_rata": 0.9388,
+  "total_nilai": 6497805824,
+  "rasio_rata_rata": 0.933,
   "instansi": [
     {
-      "agency_id": "ag-0023",
-      "n": 2,
-      "nilai": 2900502703
-    },
-    {
-      "agency_id": "ag-0015",
-      "n": 2,
-      "nilai": 1075248627
-    },
-    {
       "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 789515953
+      "n": 3,
+      "nilai": 3724300000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 2773505824
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I.Karanglo",
-      "agency_id": "ag-0023",
-      "nilai": 2457979810,
-      "tahun": 2023
+      "nama": "Pengadaan Instalasi Pengolahan Air Limbah dan Jaringannya (Rek 19.10)",
+      "agency_id": "ag-0033",
+      "nilai": 1799932999,
+      "tahun": 2020
     },
     {
-      "nama": "Konsolidasi Pembangunan SPAM Desa Sitiluhur Kecamatan Gembong , Desa Sukolilo Kecamatan Sukolilo Kabupaten Pati",
+      "nama": "Bantuan Rumah Ikan di wilayah Timur Tahun Anggaran 2021",
       "agency_id": "ag-0036",
-      "nilai": 789515953,
-      "tahun": 2023
+      "nilai": 1653200000,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kedungsari Kecamatan Gebog",
-      "agency_id": "ag-0015",
-      "nilai": 558199681,
-      "tahun": 2023
+      "nama": "Bantuan rumah ikan di Wilayah Pantura Tengah Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1239900000,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Gondoharum Kecamatan Jekulo",
-      "agency_id": "ag-0015",
-      "nilai": 517048946,
-      "tahun": 2023
+      "nama": "Instalasi pengolahan air limbah (IPAL) dan Instalasi Air bersih Laboratorium Kesehatan (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 973572825,
+      "tahun": 2021
     },
     {
-      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Penawangan Kec. Pringapus (DAK Integrasi)",
-      "agency_id": "ag-0023",
-      "nilai": 442522893,
-      "tahun": 2023
+      "nama": "Bantuan Rumah Ikan di wilayah Pantura Barat Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 831200000,
+      "tahun": 2021
     }
   ]
 }

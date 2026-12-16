@@ -1,0 +1,40 @@
+{
+  "id": "vd-2111",
+  "nama": "CV. Kusuma Baru",
+  "n_kontrak": 4,
+  "total_nilai": 1715441542,
+  "rasio_rata_rata": 0.9948,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 1715441542
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Jaringan perpipaan SPAM Desa Kalikondang Kec. Demak Kab. Demak",
+      "agency_id": "ag-0008",
+      "nilai": 481750154,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor (PUSKESWAN)",
+      "agency_id": "ag-0008",
+      "nilai": 472454373,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas Pembantu desa Sumberejo, Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 465265313,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Desa Karangrejo Kecamatan Bonang",
+      "agency_id": "ag-0008",
+      "nilai": 295971702,
+      "tahun": 2019
+    }
+  ]
+}

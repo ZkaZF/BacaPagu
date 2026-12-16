@@ -1,0 +1,44 @@
+{
+  "id": "vd-4277",
+  "nama": "KJPP DEDY, ARIFIN, NAZIR DAN REKAN",
+  "n_kontrak": 3,
+  "total_nilai": 614515000,
+  "rasio_rata_rata": 0.6724,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 344655000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 149850000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 120010000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penilaian Zona Nilai Tanah (ZNT)",
+      "agency_id": "ag-0026",
+      "nilai": 344655000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemutakhiran Zona Nilai Tanah (ZNT)",
+      "agency_id": "ag-0016",
+      "nilai": 149850000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Apraisal",
+      "agency_id": "ag-0004",
+      "nilai": 120010000,
+      "tahun": 2019
+    }
+  ]
+}

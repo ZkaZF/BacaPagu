@@ -1,0 +1,45 @@
+{
+  "id": "vd-4859",
+  "nama": "PT. GRAHA MUSTIKA MULYA",
+  "n_kontrak": 4,
+  "total_nilai": 14751905657,
+  "rasio_rata_rata": 0.9708,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 10630736372
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 4121169285
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "peningkatan jalan kedungtuban - galuk kecamatan kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 4666766956,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pungsari - Sidokerto (Lanjutan)",
+      "agency_id": "ag-0024",
+      "nilai": 4121169285,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN CABAK - NGLOBO KEC.JIKEN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 3280657765,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gempol - Tlogotuwung Kec. Jati",
+      "agency_id": "ag-0004",
+      "nilai": 2683311651,
+      "tahun": 2020
+    }
+  ]
+}

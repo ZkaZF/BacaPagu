@@ -1,0 +1,70 @@
+{
+  "id": "vd-0472",
+  "nama": "CV. ANGKASA JAYA ABADI",
+  "n_kontrak": 9,
+  "total_nilai": 12505520698,
+  "rasio_rata_rata": 0.9636,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 12505520698
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan berkala/Rehabilitasi Jalan Adipala - Kalikudi (DAK) (Reguler)",
+      "agency_id": "ag-0007",
+      "nilai": 6117800572,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Nusawungu - Nusawangkal (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 1456827924,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan DI. Semak",
+      "agency_id": "ag-0007",
+      "nilai": 920705024,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Mujur - Bangsa (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 904321205,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Pembuang Gubed",
+      "agency_id": "ag-0007",
+      "nilai": 889483447,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Shinta(286)(Cilacap Utara)",
+      "agency_id": "ag-0007",
+      "nilai": 723500441,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Saluran pembuang Dondong Dusun Sawoan Desa Dondong CS Kec. Kesugihan (518) (sawoan), Saluran dusun muktisari (509)",
+      "agency_id": "ag-0007",
+      "nilai": 535030863,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kejen - Sikampuh (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 482150921,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Gayam (Cilacap Selatan)",
+      "agency_id": "ag-0007",
+      "nilai": 475700301,
+      "tahun": 2021
+    }
+  ]
+}

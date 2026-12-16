@@ -1,0 +1,64 @@
+{
+  "id": "vd-1394",
+  "nama": "CV. EMPAT LIMA",
+  "n_kontrak": 8,
+  "total_nilai": 4334129191,
+  "rasio_rata_rata": 0.8192,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 8,
+      "nilai": 4334129191
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Mandiri",
+      "agency_id": "ag-0020",
+      "nilai": 1290000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas 2 Kemangkon (lanjutan) Tahun Anggaran 2019",
+      "agency_id": "ag-0020",
+      "nilai": 1193488793,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Langgar Kecamatan Kejobong",
+      "agency_id": "ag-0020",
+      "nilai": 448000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Kawasan PKL CKC",
+      "agency_id": "ag-0020",
+      "nilai": 386624000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gedung Puskeswan Bobotsari",
+      "agency_id": "ag-0020",
+      "nilai": 310542000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Kelengkapan Pembangunan Mall Pelayanan Public",
+      "agency_id": "ag-0020",
+      "nilai": 271818398,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Gedung Puskeswan Bukateja",
+      "agency_id": "ag-0020",
+      "nilai": 238796000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Bumisari Kecamatan Bojongsari",
+      "agency_id": "ag-0020",
+      "nilai": 194860000,
+      "tahun": 2022
+    }
+  ]
+}

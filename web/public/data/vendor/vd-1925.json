@@ -1,0 +1,64 @@
+{
+  "id": "vd-1925",
+  "nama": "CV KARYA BHAKTI USAHA",
+  "n_kontrak": 8,
+  "total_nilai": 4157469489,
+  "rasio_rata_rata": 0.9208,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 8,
+      "nilai": 4157469489
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Desa Karangtejo Kecamatan Jumo Kab. Temanggung (Bankeu Prov)",
+      "agency_id": "ag-0027",
+      "nilai": 884742552,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung Sarwo Guno dan Sarpras Jalan Rumah Dinas Kodim",
+      "agency_id": "ag-0027",
+      "nilai": 794500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tegowanuh - Tepusen",
+      "agency_id": "ag-0027",
+      "nilai": 581916261,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ngaliyan - Kali Lutut",
+      "agency_id": "ag-0027",
+      "nilai": 544821975,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Sundoro",
+      "agency_id": "ag-0027",
+      "nilai": 521521500,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 1 GENTAN",
+      "agency_id": "ag-0027",
+      "nilai": 323083701,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Temanggung-Gilingsari",
+      "agency_id": "ag-0027",
+      "nilai": 297870500,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SMP Negeri 2 kaloran",
+      "agency_id": "ag-0027",
+      "nilai": 209013000,
+      "tahun": 2022
+    }
+  ]
+}

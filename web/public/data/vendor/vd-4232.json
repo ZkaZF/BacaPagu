@@ -1,0 +1,46 @@
+{
+  "id": "vd-4232",
+  "nama": "KARYA ADHI PERSADA",
+  "n_kontrak": 5,
+  "total_nilai": 3335984369,
+  "rasio_rata_rata": 0.7942,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 5,
+      "nilai": 3335984369
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jatibogor - Lodadi Kec. Suradadi (No. Ruas 71) (Lanjutan)",
+      "agency_id": "ag-0026",
+      "nilai": 1532872249,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Maribaya Guci Kec. Bojong (No. Ruas 183)",
+      "agency_id": "ag-0026",
+      "nilai": 742886134,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kabunan 01",
+      "agency_id": "ag-0026",
+      "nilai": 459243200,
+      "tahun": 2023
+    },
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP NU 1 Hasyim Asyari Tarub, 4 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 409321430,
+      "tahun": 2022
+    },
+    {
+      "nama": " Rehabilitasi Perpustakaan Sekolah SMP N 1 Suradadi (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 191661356,
+      "tahun": 2022
+    }
+  ]
+}

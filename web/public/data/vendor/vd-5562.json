@@ -1,0 +1,78 @@
+{
+  "id": "vd-5562",
+  "nama": "PT. TUNAS BAHANA SPARTA",
+  "n_kontrak": 7,
+  "total_nilai": 5004025801,
+  "rasio_rata_rata": 0.963,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 2095832200
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 1771116600
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 471565001
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 410300000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 255212000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan alat-alat angkutan darat bermotor Puskesmas Keliling",
+      "agency_id": "ag-0023",
+      "nilai": 1771116600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Ambulance Double Gardan",
+      "agency_id": "ag-0001",
+      "nilai": 884866400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Ambulan PSC",
+      "agency_id": "ag-0001",
+      "nilai": 630533200,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Mobil Promosi Kesehatan",
+      "agency_id": "ag-0001",
+      "nilai": 580432600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Peralatan dan Kendaraan Roda 4 Pelayanan Tera/Tera Ulang",
+      "agency_id": "ag-0007",
+      "nilai": 471565001,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kendaraan roda 6 (Truk Sampah)",
+      "agency_id": "ag-0006",
+      "nilai": 410300000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Karoseri Mobil Jenazah",
+      "agency_id": "ag-0009",
+      "nilai": 255212000,
+      "tahun": 2021
+    }
+  ]
+}

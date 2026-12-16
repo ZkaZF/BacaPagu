@@ -1,0 +1,46 @@
+{
+  "id": "vd-3206",
+  "nama": "CV. SADEWA SAKTI",
+  "n_kontrak": 5,
+  "total_nilai": 3359732043,
+  "rasio_rata_rata": 0.9794,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 5,
+      "nilai": 3359732043
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Tidar Utara (8 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 1222000336,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Talud Sungai Kelurahan Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 978121673,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Saluran Drainase Jl. Waringin",
+      "agency_id": "ag-0030",
+      "nilai": 494810000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Peningkatan Jalan Lingkungan Kelurahan Cacaban (4 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 397800000,
+      "tahun": 2023
+    },
+    {
+      "nama": "DID Fisik Peningkatan Jalan Lingkungan Kelurahan Jurangombo Selatan (2 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 267000034,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2713",
+  "nama": "CV. PANGESTU UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 935049192,
+  "rasio_rata_rata": 0.9581,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 935049192
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Perpustakaan  dan Toilet (Jamban) SD Negeri Kaligawe",
+      "agency_id": "ag-0018",
+      "nilai": 379994192,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Guru SMP NEGERI 2 BOJONG",
+      "agency_id": "ag-0018",
+      "nilai": 294025000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Irigasi Blok Tiparan Desa Karanggondang Kec. Kandangserang",
+      "agency_id": "ag-0018",
+      "nilai": 261030000,
+      "tahun": 2019
+    }
+  ]
+}

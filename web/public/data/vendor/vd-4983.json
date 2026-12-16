@@ -1,0 +1,50 @@
+{
+  "id": "vd-4983",
+  "nama": "PT. KARISMA CIPTA TUNGGAL",
+  "n_kontrak": 4,
+  "total_nilai": 68777833786,
+  "rasio_rata_rata": 0.8926,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 44637850000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 18728421000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 5411562786
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Lanjutan Rehab Pasar Randudongkal (multiyears) Tahun 2019 dan 2020",
+      "agency_id": "ag-0019",
+      "nilai": 44637850000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN SENTRA IKM",
+      "agency_id": "ag-0020",
+      "nilai": 12583611000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Rakyat Panican",
+      "agency_id": "ag-0020",
+      "nilai": 6144810000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Gedung dan Bangunan",
+      "agency_id": "ag-0018",
+      "nilai": 5411562786,
+      "tahun": 2020
+    }
+  ]
+}

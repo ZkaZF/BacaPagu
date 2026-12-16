@@ -1,0 +1,57 @@
+{
+  "id": "vd-4151",
+  "nama": "IDEA CAHAYA MUDA",
+  "n_kontrak": 6,
+  "total_nilai": 4438946165,
+  "rasio_rata_rata": 0.9206,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 2268835313
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 5,
+      "nilai": 2170110852
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Lingkungan Inspektorat Kabupaten Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 2268835313,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Lambangan Kulon Kec. Bulu (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 786682421,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Maguan Kec. Kaliori (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 386987349,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Kedungasem Kec. Sumber (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 379640431,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 2 Kedungasem Kec. Sumber (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 378798035,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Lingkungan Pasar Pandangan",
+      "agency_id": "ag-0022",
+      "nilai": 238002616,
+      "tahun": 2022
+    }
+  ]
+}

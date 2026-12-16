@@ -1,0 +1,116 @@
+{
+  "id": "vd-4796",
+  "nama": "PT ESA SAGARA AUTOTARA",
+  "n_kontrak": 11,
+  "total_nilai": 4905625500,
+  "rasio_rata_rata": 0.9905,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 962250000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 867850000
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 766650000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 450000000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 422500000
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 397250000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 394500000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 369775500
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 274850000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Dumptruck (Penyediaan prasarana dan sarana pengelolaan persampahan)",
+      "agency_id": "ag-0031",
+      "nilai": 867850000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Kendaraan Khusus,Belanja Modal Pengadaan Kendaraan Station Wagon",
+      "agency_id": "ag-0027",
+      "nilai": 527500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Kendaraan Bermotor Khusus",
+      "agency_id": "ag-0020",
+      "nilai": 450000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Alat Angkutan Darat Bermotor ( Mobil Promkes )",
+      "agency_id": "ag-0027",
+      "nilai": 434750000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil 4WD",
+      "agency_id": "ag-0029",
+      "nilai": 427150000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Dumptruck",
+      "agency_id": "ag-0001",
+      "nilai": 422500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Tangki",
+      "agency_id": "ag-0012",
+      "nilai": 397250000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil/ Truck Tangki Air",
+      "agency_id": "ag-0018",
+      "nilai": 394500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kendaraan bermotor Khusus",
+      "agency_id": "ag-0005",
+      "nilai": 369775500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Chasis Mobil Pelayanan",
+      "agency_id": "ag-0029",
+      "nilai": 339500000,
+      "tahun": 2019
+    }
+  ]
+}

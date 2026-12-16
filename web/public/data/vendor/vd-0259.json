@@ -1,22 +1,81 @@
 {
   "id": "vd-0259",
-  "nama": "CV. BERKAH MANDIRI",
-  "n_kontrak": 1,
-  "total_nilai": 733303544,
-  "rasio_rata_rata": 0.978,
+  "nama": "CV ADHI SURYA",
+  "n_kontrak": 16,
+  "total_nilai": 30512152477,
+  "rasio_rata_rata": 0.9255,
   "instansi": [
     {
-      "agency_id": "ag-0005",
-      "n": 1,
-      "nilai": 733303544
+      "agency_id": "ag-0021",
+      "n": 7,
+      "nilai": 19882597790
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 9,
+      "nilai": 10629554687
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penggantian Jembatan Ledok Desa Cepokosawit Kecamatan Sawit",
-      "agency_id": "ag-0005",
-      "nilai": 733303544,
+      "nama": "Pembangunan Jalan Menuju Goa Seplawan",
+      "agency_id": "ag-0021",
+      "nilai": 4675000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Diponegoro (233) Lanjutan",
+      "agency_id": "ag-0021",
+      "nilai": 3540000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan RUAS JALAN BEDONO KLUWUNG - KEDUNGPOMAHAN WETAN (DESA BEDONO KLUWUNG) KAB. PURWOREJO  (BANPROV)",
+      "agency_id": "ag-0021",
+      "nilai": 2985223802,
       "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Perkuatan Tebing Sungai Bodri Kab. Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 2855161956,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ganggeng - Brenggong (58)",
+      "agency_id": "ag-0021",
+      "nilai": 2852847923,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tridadi - Sumowono (175) Lanjutan",
+      "agency_id": "ag-0021",
+      "nilai": 2647644484,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi/ Penyediaan Peralatan dan Bangunan Latihan Kerja UPT BLK DINPERINTRANSNAKER KABUPATEN PURWOREJO Jln. Cangkrep Kidul No.1 Purworejo KAB. PURWOREJO (BANPROV)",
+      "agency_id": "ag-0021",
+      "nilai": 1980890055,
+      "tahun": 2023
+    },
+    {
+      "nama": "42_13_01 Belanja Modal Bangunan Gedung Kantor LPHP Wilayah Pekalongan (Pemalang) (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 1605100049,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Wanayasa - Batur (Overlay)",
+      "agency_id": "ag-0036",
+      "nilai": 1463093976,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kutoarjo Ketawang",
+      "agency_id": "ag-0036",
+      "nilai": 1450000002,
+      "tahun": 2022
     }
   ]
 }

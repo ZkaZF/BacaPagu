@@ -1,0 +1,52 @@
+{
+  "id": "vd-1423",
+  "nama": "CV. FALNES ARTHA NUR",
+  "n_kontrak": 6,
+  "total_nilai": 5212499844,
+  "rasio_rata_rata": 0.9497,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 6,
+      "nilai": 5212499844
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Tambaksari - Tratemulyo (Tahap 4)",
+      "agency_id": "ag-0013",
+      "nilai": 1420000035,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Bahari",
+      "agency_id": "ag-0013",
+      "nilai": 1039000032,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jl. Sinom - Rowosari",
+      "agency_id": "ag-0013",
+      "nilai": 990500016,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Karanganyar - Jurangagung",
+      "agency_id": "ag-0013",
+      "nilai": 970500069,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Darupono - Kedungsuren",
+      "agency_id": "ag-0013",
+      "nilai": 497500060,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAL Rt 2 RW 1 Kelurahan Sukodono",
+      "agency_id": "ag-0013",
+      "nilai": 294999632,
+      "tahun": 2019
+    }
+  ]
+}

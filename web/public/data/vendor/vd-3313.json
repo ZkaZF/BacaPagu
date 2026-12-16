@@ -1,0 +1,34 @@
+{
+  "id": "vd-3313",
+  "nama": "CV. SATRIA SAFIRA",
+  "n_kontrak": 3,
+  "total_nilai": 3060980120,
+  "rasio_rata_rata": 0.8715,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 3060980120
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Material LPA (produksi-terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 1539846000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material Batu Belah - Semen - Pasir (terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 1074424120,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Material LPB (produksi-terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 446710000,
+      "tahun": 2019
+    }
+  ]
+}

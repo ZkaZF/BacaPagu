@@ -1,0 +1,40 @@
+{
+  "id": "vd-2221",
+  "nama": "CV. MAHADEWA",
+  "n_kontrak": 4,
+  "total_nilai": 2789900390,
+  "rasio_rata_rata": 0.9693,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 2789900390
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Bandungsari Kec. Banjarharjo Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 878460702,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,0 liter/detik di Desa Jatisawit Kec. Bumiayu Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 742281055,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik di Desa Kalisumur Kec. Bumiayu Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 615701895,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM di Desa Luwungbata Kec. Tanjung Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 553456738,
+      "tahun": 2023
+    }
+  ]
+}

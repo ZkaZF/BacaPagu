@@ -1,0 +1,67 @@
+{
+  "id": "vd-4741",
+  "nama": "PT. DAYA SAMUDERA CIPTA MANDIRI",
+  "n_kontrak": 6,
+  "total_nilai": 49227868325,
+  "rasio_rata_rata": 0.9557,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 22104594609
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 18598075219
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 5840669495
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 2684529002
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar Margasari",
+      "agency_id": "ag-0026",
+      "nilai": 22104594609,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan se Kecamatan  Pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 10166299433,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fisik Lapangan Tenis Outdoor Peningkatan pembangunan sarana dan prasarana olahraga",
+      "agency_id": "ag-0030",
+      "nilai": 5840669495,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pasar Mandiraja Kec. Mandiraja",
+      "agency_id": "ag-0001",
+      "nilai": 4626217919,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Puskesmas Madukara 1",
+      "agency_id": "ag-0001",
+      "nilai": 3805557867,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Selokerto - Buayan (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 2684529002,
+      "tahun": 2019
+    }
+  ]
+}

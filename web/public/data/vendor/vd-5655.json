@@ -1,0 +1,52 @@
+{
+  "id": "vd-5655",
+  "nama": "RAFFI PERSADA",
+  "n_kontrak": 6,
+  "total_nilai": 2615729681,
+  "rasio_rata_rata": 0.8219,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 6,
+      "nilai": 2615729681
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Lab Kesehatan (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1043845543,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Penghubung Desa Prupuk Selatan dengan Kabupaten Brebes Kec. Margasari",
+      "agency_id": "ag-0026",
+      "nilai": 400068067,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan Permukiman Kumuh Rt.1,2,3,5 Rw.06 Kalisapu;Penataan Lingkungan Perumahan Griya Tiara 4 Jl. Cut Nyak Dien Kalisapu;Penataan Lingkungan Kelurahan Kudaile RW.03 RT.03 Kab.Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 337005253,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Rehabilitasi Jamban (MCK) TK Negeri Pembina Slawi",
+      "agency_id": "ag-0026",
+      "nilai": 323013600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Peningkatan jalan Batumirah - dukuhbenda; Peningkatan Jalan Dukuhbenda - Cintamanik; Peningkatan Jalan Ruas Guci - Sudikampir; dan Peningkatan Jalan Ruas Jalan -Sigedong - Desa Dukuhbenda (Lokasi Dukuhjaga Desa Sigedong), Kab. Tegal, Bumijawa, Sigedong",
+      "agency_id": "ag-0026",
+      "nilai": 276795200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SD Negeri Bongkok 1, Kab. Tegal, Kramat; Penataan Lingkungan SDN Jatilawang 2 Kramat; Rehabilitasi Ruang Kelas SDN 01 Padaharja Kramat.",
+      "agency_id": "ag-0026",
+      "nilai": 235002018,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "vd-2500",
+  "nama": "CV. MULYA PUTRA",
+  "n_kontrak": 11,
+  "total_nilai": 10915394893,
+  "rasio_rata_rata": 0.9828,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 11,
+      "nilai": 10915394893
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan, Rehabilitasi dan Pemeliharaan Rumah Potong Hewan (RPH)",
+      "agency_id": "ag-0005",
+      "nilai": 2538942265,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pembangunan /Relokasi Pasar Cepogo Tahap II",
+      "agency_id": "ag-0005",
+      "nilai": 2368256782,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Simo-Kalioso",
+      "agency_id": "ag-0005",
+      "nilai": 1984373834,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna Desa Bendan Kec. Banyudono",
+      "agency_id": "ag-0005",
+      "nilai": 1189675513,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Kios Pertigaan Paras",
+      "agency_id": "ag-0005",
+      "nilai": 940314727,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kebatan Desa jenengan Kecamatan Sawit (DBHCHT)",
+      "agency_id": "ag-0005",
+      "nilai": 395668070,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pendopo Kelurahan Pulisen",
+      "agency_id": "ag-0005",
+      "nilai": 342969757,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Berat Balai Penyuluh KB Kec. Kemusu",
+      "agency_id": "ag-0005",
+      "nilai": 336534859,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gudang Alokon",
+      "agency_id": "ag-0005",
+      "nilai": 293429625,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Ampel - Selo",
+      "agency_id": "ag-0005",
+      "nilai": 292405537,
+      "tahun": 2022
+    }
+  ]
+}

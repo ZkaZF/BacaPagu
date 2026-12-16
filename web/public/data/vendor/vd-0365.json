@@ -1,28 +1,46 @@
 {
   "id": "vd-0365",
-  "nama": "CV. CITRAMAS KENCANA",
-  "n_kontrak": 2,
-  "total_nilai": 8571517819,
-  "rasio_rata_rata": 0.8105,
+  "nama": "CV.ALAM JAYA MAKMUR",
+  "n_kontrak": 5,
+  "total_nilai": 2639520308,
+  "rasio_rata_rata": 0.9775,
   "instansi": [
     {
-      "agency_id": "ag-0033",
-      "n": 2,
-      "nilai": 8571517819
+      "agency_id": "ag-0005",
+      "n": 5,
+      "nilai": 2639520308
     }
   ],
   "paket_terbesar": [
     {
-      "nama": ",pembangunan UPTD puskesmas kagok (DAK)",
-      "agency_id": "ag-0033",
-      "nilai": 6567867444,
-      "tahun": 2023
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Potronayan",
+      "agency_id": "ag-0005",
+      "nilai": 588225203,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan TK Negeri Jatibarang Mijen",
-      "agency_id": "ag-0033",
-      "nilai": 2003650375,
-      "tahun": 2023
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Doplang",
+      "agency_id": "ag-0005",
+      "nilai": 587972792,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Karanganyar",
+      "agency_id": "ag-0005",
+      "nilai": 488135041,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Di Desa Jaten",
+      "agency_id": "ag-0005",
+      "nilai": 487832283,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Di Desa Kalangan",
+      "agency_id": "ag-0005",
+      "nilai": 487354989,
+      "tahun": 2022
     }
   ]
 }

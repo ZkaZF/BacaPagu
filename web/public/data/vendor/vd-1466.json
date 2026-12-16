@@ -1,0 +1,64 @@
+{
+  "id": "vd-1466",
+  "nama": "CV. Galuh Cipta Gemilang",
+  "n_kontrak": 8,
+  "total_nilai": 4749653477,
+  "rasio_rata_rata": 0.9745,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 4749653477
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Embung Sumurboto Kecamatan Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 1393987581,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Gedongan Kec. Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 745970773,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Nglandeyan Kec. Kedungtuban (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 679683189,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bajo - Bangsan - Sugihwaras Kec. Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 630807076,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Embung Purwosari Kec.Blora KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 597000217,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Mushola, Toilet (Jamban) dan Pemasangan Paving SDN Sendanggayam Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 265400245,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase/Talud Ruas Jalan Rowobungkul - Sambonganyar Kec. ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 218503992,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Longsoran Anak Sungai Desa Nglanjuk Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 218300404,
+      "tahun": 2023
+    }
+  ]
+}

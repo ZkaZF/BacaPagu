@@ -1,0 +1,50 @@
+{
+  "id": "vd-2650",
+  "nama": "CV. NUSANTARA",
+  "n_kontrak": 4,
+  "total_nilai": 1813100834,
+  "rasio_rata_rata": 0.9795,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 953876167
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 570000000
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 289224667
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMPN 1 Pringsurat",
+      "agency_id": "ag-0027",
+      "nilai": 579378167,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi D.I Jintung Desa Jintung Kec. Ayah, D.I Wonoharjo, Sanawi Desa Wonoharjo, Pringtutul Kec. Rowokele",
+      "agency_id": "ag-0012",
+      "nilai": 570000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SDN 1 Banaran",
+      "agency_id": "ag-0027",
+      "nilai": 374498000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Green House Pertanian Presisi",
+      "agency_id": "ag-0029",
+      "nilai": 289224667,
+      "tahun": 2023
+    }
+  ]
+}

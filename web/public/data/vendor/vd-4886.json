@@ -1,0 +1,67 @@
+{
+  "id": "vd-4886",
+  "nama": "PT.HAYUNING KARYA BHAGAWADGITA",
+  "n_kontrak": 6,
+  "total_nilai": 24462318842,
+  "rasio_rata_rata": 0.8775,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 8140437640
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 7275909922
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 5872170698
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 3173800582
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Alun Alun Timur - Kalidoro - Kembangjoyo",
+      "agency_id": "ag-0017",
+      "nilai": 8140437640,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Lingkungan Balaikota",
+      "agency_id": "ag-0033",
+      "nilai": 4837909922,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD -  Paket I Pembangunan Lanscape",
+      "agency_id": "ag-0036",
+      "nilai": 3189615274,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembuatan Jalur pejalan kaki (pedestrian)/ jalan setapak dan pemasangan lampu Taman THR Kramat Batang",
+      "agency_id": "ag-0003",
+      "nilai": 3173800582,
+      "tahun": 2020
+    },
+    {
+      "nama": "pembangunan smk negeri di kecamatan tanon sragen",
+      "agency_id": "ag-0036",
+      "nilai": 2682555424,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Kawasan Ekonomi Berbasis Komoditas Tanaman Pangan",
+      "agency_id": "ag-0033",
+      "nilai": 2438000000,
+      "tahun": 2023
+    }
+  ]
+}

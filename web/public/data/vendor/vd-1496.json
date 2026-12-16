@@ -1,0 +1,40 @@
+{
+  "id": "vd-1496",
+  "nama": "CV. GEMAHRIPAH",
+  "n_kontrak": 4,
+  "total_nilai": 6559840718,
+  "rasio_rata_rata": 0.9198,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 6559840718
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Laboratorium Biosafety Level 2 (BSL-2)",
+      "agency_id": "ag-0006",
+      "nilai": 2686851081,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cikakak - Kobokan",
+      "agency_id": "ag-0006",
+      "nilai": 2399661413,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Aula dan Rehab Berat Atap Bangunan Puskesmas Jatibarang",
+      "agency_id": "ag-0006",
+      "nilai": 900874491,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan jembatan buntrak Wlahar",
+      "agency_id": "ag-0006",
+      "nilai": 572453733,
+      "tahun": 2021
+    }
+  ]
+}

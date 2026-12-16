@@ -1,0 +1,56 @@
+{
+  "id": "vd-0448",
+  "nama": "CV.ANDHIKA KENCANA",
+  "n_kontrak": 5,
+  "total_nilai": 13241100460,
+  "rasio_rata_rata": 0.9141,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 7056220460
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 5263880000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 921000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar Kragan",
+      "agency_id": "ag-0022",
+      "nilai": 5263880000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Balai Latihan Kerja (BLK)",
+      "agency_id": "ag-0009",
+      "nilai": 2769986340,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Sarana dan Prasarana SMPN 1 Gubug (DAK FISIK) SMP",
+      "agency_id": "ag-0009",
+      "nilai": 2406234875,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tempat Penampungan Penyandang Masalah Sosial",
+      "agency_id": "ag-0009",
+      "nilai": 1879999245,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Krenceng",
+      "agency_id": "ag-0032",
+      "nilai": 921000000,
+      "tahun": 2019
+    }
+  ]
+}

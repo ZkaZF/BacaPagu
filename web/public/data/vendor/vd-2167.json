@@ -1,0 +1,63 @@
+{
+  "id": "vd-2167",
+  "nama": "CV. LIDYA PUTRA",
+  "n_kontrak": 7,
+  "total_nilai": 4711285013,
+  "rasio_rata_rata": 0.9716,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 3310491048
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 1400793965
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Baru Puskesmas Wirosari 1",
+      "agency_id": "ag-0009",
+      "nilai": 1888000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN SPAM DESA KESER KECAMATAN TUNJUNGAN",
+      "agency_id": "ag-0004",
+      "nilai": 952514651,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Tuko Kec. Pulokulon",
+      "agency_id": "ag-0009",
+      "nilai": 627500001,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Purwosari Kecamatan Blora (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 448279314,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Saban Kec. Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 295291047,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Leyangan Kec. Penawangan (DAK 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 288000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI SDN 3 SEMBUNGHARJO  KEC. PULOKULON (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 211700000,
+      "tahun": 2023
+    }
+  ]
+}

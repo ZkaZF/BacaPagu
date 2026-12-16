@@ -1,45 +1,77 @@
 {
   "id": "vd-1376",
-  "nama": "Lumintuning Dhamar",
-  "n_kontrak": 4,
-  "total_nilai": 1639952579,
-  "rasio_rata_rata": 0.8349,
+  "nama": "CV. EDIYASA",
+  "n_kontrak": 6,
+  "total_nilai": 2039667722,
+  "rasio_rata_rata": 0.9151,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 2,
-      "nilai": 874250150
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 581407622
     },
     {
-      "agency_id": "ag-0027",
-      "n": 2,
-      "nilai": 765702429
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 447695600
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 394927500
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 324467000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 145750000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 145420000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "REVITALISASI SD NEGERI 2 GONDANGWAYANG",
-      "agency_id": "ag-0027",
-      "nilai": 552065873,
+      "nama": "Manajemen Kontruksi",
+      "agency_id": "ag-0015",
+      "nilai": 581407622,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas Sekolah SMP N 2 Sambirejo",
-      "agency_id": "ag-0024",
-      "nilai": 438206000,
-      "tahun": 2023
+      "nama": "MK Pengawasan Pembangunan Gor Indoor (Lanjutan)",
+      "agency_id": "ag-0003",
+      "nilai": 447695600,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas Sekolah SMP N 2 Mondokan",
-      "agency_id": "ag-0024",
-      "nilai": 436044150,
-      "tahun": 2023
+      "nama": "manajemen konstruksi Pembangunan Pasar Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 394927500,
+      "tahun": 2019
     },
     {
-      "nama": "PEMBANGUNAN RUANG LABORATORIUM KOMPUTER SD NEGERI CARUBAN",
-      "agency_id": "ag-0027",
-      "nilai": 213636556,
-      "tahun": 2023
+      "nama": "Management Konstruksi Pembangunan RSUD",
+      "agency_id": "ag-0016",
+      "nilai": 324467000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Kajian Blue Print Pemasaran Pariwisata Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 145750000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Kajian Rantai Pasok Industri Tekstil",
+      "agency_id": "ag-0036",
+      "nilai": 145420000,
+      "tahun": 2021
     }
   ]
 }

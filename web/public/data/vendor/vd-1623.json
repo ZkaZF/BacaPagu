@@ -1,0 +1,58 @@
+{
+  "id": "vd-1623",
+  "nama": "CV. Hanun Jaya",
+  "n_kontrak": 7,
+  "total_nilai": 5887306290,
+  "rasio_rata_rata": 0.9549,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 5887306290
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Polsek  ( Pembangunan Gedung Mapolsek Geyer )",
+      "agency_id": "ag-0009",
+      "nilai": 1768560505,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Pendukung Kantor Kecamatan Purwodadi ( Tahap I )",
+      "agency_id": "ag-0009",
+      "nilai": 1352487254,
+      "tahun": 2023
+    },
+    {
+      "nama": "-     Revitalisasi Pasar Rakyat yang dikelola oleh Koperasi  [1 UNIT x 1 KL]",
+      "agency_id": "ag-0009",
+      "nilai": 850046438,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkuatan Tebing Kali Sendangsuro Ds. Truwolu (Ponpes)",
+      "agency_id": "ag-0009",
+      "nilai": 672810470,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Dimoro - Sedadi R.69",
+      "agency_id": "ag-0009",
+      "nilai": 479999702,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Ngaliman Kecamatan Ngaringan (DAK Bidang Irigasi 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 399399799,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan Jalan Usaha Tani kelompok tani Sari Asih Desa Pelem Kecamatan Gabus",
+      "agency_id": "ag-0009",
+      "nilai": 364002122,
+      "tahun": 2022
+    }
+  ]
+}

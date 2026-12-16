@@ -1,0 +1,46 @@
+{
+  "id": "vd-4127",
+  "nama": "GRAHA KIRANA",
+  "n_kontrak": 5,
+  "total_nilai": 4137363403,
+  "rasio_rata_rata": 0.9241,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 4137363403
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jembatan pada Ruas Jalan Pagebangan - Somagede",
+      "agency_id": "ag-0012",
+      "nilai": 1490500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Prasarana dan Sarana Wisata Pantai Petanahan",
+      "agency_id": "ag-0012",
+      "nilai": 1304563403,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Bangunan Kesehatan Poliklinik LT 2 RSUD Dr Soedirman Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 800000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Roworejo Kecamatan Kebumen (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 297000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Wonosari Kecamatan Sadang (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 245300000,
+      "tahun": 2021
+    }
+  ]
+}

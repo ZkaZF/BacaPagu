@@ -1,0 +1,81 @@
+{
+  "id": "vd-2741",
+  "nama": "CV. PELANGI",
+  "n_kontrak": 14,
+  "total_nilai": 11745218775,
+  "rasio_rata_rata": 0.9102,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 13,
+      "nilai": 10359401775
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 1385817000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kolam Retensi Kelurahan Susukan Kecamatan Ungaran Timur Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 2657637977,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENGGANTIAN JEMBATAN KAUMAN LOR (KALIWARU 1)",
+      "agency_id": "ag-0023",
+      "nilai": 2177900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lapangan Sepakbola Mini",
+      "agency_id": "ag-0032",
+      "nilai": 1385817000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Cepoko",
+      "agency_id": "ag-0023",
+      "nilai": 1215442353,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kemitir - Duren",
+      "agency_id": "ag-0023",
+      "nilai": 1054807007,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penggantian Jembatan Kembangkerep Ds. Sendang (KAB 55)",
+      "agency_id": "ag-0023",
+      "nilai": 783691338,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN TALUD JALAN KARANGDUREN - KEBOAN",
+      "agency_id": "ag-0023",
+      "nilai": 457151000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jembatan Balongsari, Jalan Pringapus-Ngajaran (No. Ruas 23)",
+      "agency_id": "ag-0023",
+      "nilai": 424050867,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Kelurahan Kupang Kec. Ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 365164384,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Dukuh Desa Kopeng - Dusun Cuntel Desa Kopeng - Batas Kab. Magelang (GTS 005)",
+      "agency_id": "ag-0023",
+      "nilai": 300615891,
+      "tahun": 2021
+    }
+  ]
+}

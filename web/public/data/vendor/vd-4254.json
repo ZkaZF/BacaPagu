@@ -1,0 +1,50 @@
+{
+  "id": "vd-4254",
+  "nama": "KARYA SANG PUTRA",
+  "n_kontrak": 4,
+  "total_nilai": 1386049500,
+  "rasio_rata_rata": 0.955,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 956101500
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 215448000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 214500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan bantuan sarana bawang putih (benih bawang putih dan mulsa plastik hitam perak) kab. Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 661414000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Benih Kacang Hijau",
+      "agency_id": "ag-0036",
+      "nilai": 294687500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan bahan-bahan/bibit tanaman  untuk pengadaan bibit hortikultura dan fasilitasi pertanian perkotaan",
+      "agency_id": "ag-0033",
+      "nilai": 215448000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan Sembako Gabah (GKG)",
+      "agency_id": "ag-0023",
+      "nilai": 214500000,
+      "tahun": 2020
+    }
+  ]
+}

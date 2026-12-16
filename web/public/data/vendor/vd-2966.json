@@ -1,0 +1,91 @@
+{
+  "id": "vd-2966",
+  "nama": "CV. PUTRA MANUNGGAL",
+  "n_kontrak": 12,
+  "total_nilai": 13113351200,
+  "rasio_rata_rata": 0.951,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 8,
+      "nilai": 10893257890
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1160671822
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 537308988
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 522112500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Gandu, Desa Karanggatak",
+      "agency_id": "ag-0005",
+      "nilai": 3045729676,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan  Embung Jerukan, Desa Jerukan, Kecamatan Juwangi",
+      "agency_id": "ag-0005",
+      "nilai": 1980367227,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Tretes - Banyusri",
+      "agency_id": "ag-0005",
+      "nilai": 1909237573,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tretes - Banyusri",
+      "agency_id": "ag-0005",
+      "nilai": 1462198136,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Penghubung Desa Sambi Dk. Pendekan",
+      "agency_id": "ag-0005",
+      "nilai": 1170698806,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Tamansari 02, 6 ruang, Rehabilitasi Ruang Kelas SD Negeri Gantungan 02, 2 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 766142949,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan jalan Longsor Ruas Jalan Nampu-Kedungombo Desa Wonoharjo, Kecamatan Kemusu",
+      "agency_id": "ag-0005",
+      "nilai": 586028739,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang besertaperabotnya SDN SEPAT 1 DAK SD 2021",
+      "agency_id": "ag-0024",
+      "nilai": 537308988,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fasilitasi Gabah Sebagai Sarana Pengembang Distribusi Pangan",
+      "agency_id": "ag-0036",
+      "nilai": 522112500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Menuju Kec. Mojosongo",
+      "agency_id": "ag-0005",
+      "nilai": 495454177,
+      "tahun": 2020
+    }
+  ]
+}

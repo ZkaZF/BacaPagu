@@ -1,0 +1,40 @@
+{
+  "id": "vd-0438",
+  "nama": "CV. ANANTA BERSAUDARA",
+  "n_kontrak": 4,
+  "total_nilai": 1469323000,
+  "rasio_rata_rata": 0.9693,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 1469323000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Kontruksi Jalan Penataan Permukiman Kumuh (Kelurahan Ngilir)",
+      "agency_id": "ag-0013",
+      "nilai": 421200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Kendal - Bandengan (Jl. Laut)",
+      "agency_id": "ag-0013",
+      "nilai": 383180000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Puskesmas Pembantu Pakis Limbangan",
+      "agency_id": "ag-0013",
+      "nilai": 370943000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi gorong-gorong Jl. Sumberagung - Penyangkringan",
+      "agency_id": "ag-0013",
+      "nilai": 294000000,
+      "tahun": 2020
+    }
+  ]
+}

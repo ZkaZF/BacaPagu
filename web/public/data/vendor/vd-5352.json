@@ -1,0 +1,91 @@
+{
+  "id": "vd-5352",
+  "nama": "PT.SAKA PILAR UTAMA",
+  "n_kontrak": 11,
+  "total_nilai": 73571855566,
+  "rasio_rata_rata": 0.8434,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 6,
+      "nilai": 39721875696
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 21201081703
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 10123448788
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 2525449379
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN WIRADESA - KALIBENING Bts.Kab.BANJARNEGARA (Kab. Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 14331193921,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan dan Drainase Kel. Widuri (DAK Terintegrasi)",
+      "agency_id": "ag-0019",
+      "nilai": 13981000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Belik - Watukumpul",
+      "agency_id": "ag-0019",
+      "nilai": 7199972962,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kebonagung-Bts. Kab. Batang (Kab. Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 6869887782,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cikadu - Bongas dan Jalan Bongas - Tundagan",
+      "agency_id": "ag-0019",
+      "nilai": 6423580692,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Perintis Kemerdekaan Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 6123456000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kabunan - Asemdoyong",
+      "agency_id": "ag-0019",
+      "nilai": 5561234000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Evakuasi",
+      "agency_id": "ag-0019",
+      "nilai": 4090524042,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Ruas Jalan Pantai Jodo - Krengseng Kecamatan Gringsing (Lanjutan)",
+      "agency_id": "ag-0003",
+      "nilai": 3999992788,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tondano",
+      "agency_id": "ag-0031",
+      "nilai": 2525449379,
+      "tahun": 2021
+    }
+  ]
+}

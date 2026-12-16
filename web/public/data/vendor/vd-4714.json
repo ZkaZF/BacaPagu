@@ -1,0 +1,62 @@
+{
+  "id": "vd-4714",
+  "nama": "PT. CITRA BUANA MEDIKA",
+  "n_kontrak": 6,
+  "total_nilai": 2211451900,
+  "rasio_rata_rata": 0.9604,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 2,
+      "nilai": 1147300000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 725903000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 338248900
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Alat-Alat Laboratorium LABKES dan Posbindu Kit",
+      "agency_id": "ag-0005",
+      "nilai": 726650000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Set Alat Laboratorium",
+      "agency_id": "ag-0005",
+      "nilai": 420650000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Unit Alat Laboratorium Lainnya",
+      "agency_id": "ag-0013",
+      "nilai": 338248900,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan sarana cold chain",
+      "agency_id": "ag-0034",
+      "nilai": 252000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan vacum filtrasi 6 manifold funnel stainless stell with colony counter",
+      "agency_id": "ag-0034",
+      "nilai": 245700000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Reagen dan BMHP Non e Katalog",
+      "agency_id": "ag-0034",
+      "nilai": 228203000,
+      "tahun": 2021
+    }
+  ]
+}

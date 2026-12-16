@@ -1,0 +1,34 @@
+{
+  "id": "vd-2867",
+  "nama": "CV. Prima Sejahtera",
+  "n_kontrak": 3,
+  "total_nilai": 3165673795,
+  "rasio_rata_rata": 0.9621,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 3165673795
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,5 liter/detik di Desa Bantarwaru Kec. Bantarkawung Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1509660807,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Gunung Larang Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 891349945,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penggantian Jembatan Jalan Poros Penanjung Cigobang",
+      "agency_id": "ag-0006",
+      "nilai": 764663043,
+      "tahun": 2023
+    }
+  ]
+}

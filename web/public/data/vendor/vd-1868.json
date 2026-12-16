@@ -1,0 +1,166 @@
+{
+  "id": "vd-1868",
+  "nama": "CV. KANA SURYA LESTARI",
+  "n_kontrak": 33,
+  "total_nilai": 30921097750,
+  "rasio_rata_rata": 0.9531,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 6829515550
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 4248263000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3143367000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 2953478000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 1717989000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 1682768000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1444069000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 1247716800
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 1198469000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 899712000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 805390000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 704980000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 692989000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 627660000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 624974400
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 603306000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 588489000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 479600000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 428362000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kendaraan Truck Arm Roll + Kontainer",
+      "agency_id": "ag-0016",
+      "nilai": 4526258550,
+      "tahun": 2021
+    },
+    {
+      "nama": "Spider",
+      "agency_id": "ag-0033",
+      "nilai": 2469489000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan Dan Mesin - Pengadaan Kendaraan Bermotor Angkutan Barang, Truck Crane",
+      "agency_id": "ag-0036",
+      "nilai": 1713378000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Buldozer",
+      "agency_id": "ag-0006",
+      "nilai": 1671989000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Kendaraan Bermotor Khusus (Pengadaan Bus Operasional Pelayanan Kesehatan Mata di BKIM)",
+      "agency_id": "ag-0036",
+      "nilai": 1429989000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Kendaraan Operasional LPJU (Truck LPJU)",
+      "agency_id": "ag-0016",
+      "nilai": 1374989000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Beckho Loader",
+      "agency_id": "ag-0006",
+      "nilai": 1334289000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Backhoeloader",
+      "agency_id": "ag-0024",
+      "nilai": 1319999000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Excavator Mini",
+      "agency_id": "ag-0006",
+      "nilai": 1241985000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Videotron keliling dan kelengkapannya",
+      "agency_id": "ag-0035",
+      "nilai": 1198469000,
+      "tahun": 2020
+    }
+  ]
+}

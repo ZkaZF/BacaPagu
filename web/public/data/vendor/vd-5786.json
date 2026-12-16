@@ -1,0 +1,101 @@
+{
+  "id": "vd-5786",
+  "nama": "SURYA MANDALA KRIDA",
+  "n_kontrak": 15,
+  "total_nilai": 55124552022,
+  "rasio_rata_rata": 0.9515,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 21444703939
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 5,
+      "nilai": 17477558747
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 7363666000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 4773819000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2924361443
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1140442893
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Pracimantoro - Gedang Klutuk (Dana Banprov) Kecamatan Pracimantoro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 9553152797,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Dlepih - Hargosari (Dana DAK) Kecamatan Tirtomoyo Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 6414959142,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan (Khusus Kabupaten) Rejosari - Sidorejo (DAK Penugasan)",
+      "agency_id": "ag-0013",
+      "nilai": 5849992970,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan (Khusus Kabupaten) Cepiring - Gemuh (DAK Reguler)",
+      "agency_id": "ag-0013",
+      "nilai": 3899997485,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jl. Ngasinan - Ringinarum (DAK)",
+      "agency_id": "ag-0013",
+      "nilai": 3747546598,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Mayor Sunaryo",
+      "agency_id": "ag-0014",
+      "nilai": 3738714000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Janti - Bentangan",
+      "agency_id": "ag-0014",
+      "nilai": 3624952000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Saradan - Temon ( DAU) Kecamatan Baturetno Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3132533000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Kebonharjo-Wonosari Kec. Patebon",
+      "agency_id": "ag-0013",
+      "nilai": 2990022294,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Lingkar Timur Sukoharjo",
+      "agency_id": "ag-0036",
+      "nilai": 2924361443,
+      "tahun": 2022
+    }
+  ]
+}

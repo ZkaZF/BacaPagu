@@ -1,0 +1,34 @@
+{
+  "id": "vd-3740",
+  "nama": "CV. TITANIA",
+  "n_kontrak": 3,
+  "total_nilai": 1240828050,
+  "rasio_rata_rata": 0.9816,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1240828050
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bibit Tanaman Perkebunan (Bibit Kelapa Kopyor) Bagi 6 Kelompok Tani",
+      "agency_id": "ag-0007",
+      "nilai": 703959750,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Pangan Berbasis Sumber Daya Lokal (Pengadaan Bibit Lada Bagi 5 Kelompok Tani Untuk Pekerjaan Pengembangan Tanaman Perkebunan dan Peremajaan Tanaman Perkebunan)",
+      "agency_id": "ag-0007",
+      "nilai": 290672000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bibit Tanaman Perkebunan Komoditas Kopi",
+      "agency_id": "ag-0007",
+      "nilai": 246196300,
+      "tahun": 2022
+    }
+  ]
+}

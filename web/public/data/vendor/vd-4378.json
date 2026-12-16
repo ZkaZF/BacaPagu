@@ -1,0 +1,52 @@
+{
+  "id": "vd-4378",
+  "nama": "mutiara bangun",
+  "n_kontrak": 6,
+  "total_nilai": 3231711051,
+  "rasio_rata_rata": 0.997,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 6,
+      "nilai": 3231711051
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Uprating IPA Desa Jerukgulung Kec. Dempet (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 598000517,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam  Terlindungi Tematik Kematian Ibu dan  Stunting Desa Kedungori Kec. Dempet  (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 570441589,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam  Terlindungi Tematik Kematian Ibu dan  Stunting Desa Boyolali Kec. Gajah (DAk  penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 570437336,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi Desa Sedo Kec. Demak (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 498571027,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi Desa Tlogorejo Kec. Guntur (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 498300058,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Persediaan untuk Dijual/Diserahkan-Persediaan untuk Dijual/Diserahkan kepada Masyarakat - Peningkatan SPAM Desa GEBANG Kecamatan Bonang (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 495960524,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-1600",
+  "nama": "CV HAKASA",
+  "n_kontrak": 5,
+  "total_nilai": 10828403419,
+  "rasio_rata_rata": 0.9893,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 10828403419
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Kuliner dan Creative Center",
+      "agency_id": "ag-0029",
+      "nilai": 2989594623,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi jalan Ruas 152 Kembaran - Banyumudal kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 2940000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sawangan - Pingit, Desa Sawangan, Kec. Leksono, Kab. Wonosobo. (Ruas no. 257)",
+      "agency_id": "ag-0029",
+      "nilai": 2457999900,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Wonoyoso - Kebondalem Kab. Wonosobo (Ruas No. 127)",
+      "agency_id": "ag-0029",
+      "nilai": 1959999987,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 3 Sukoharjo",
+      "agency_id": "ag-0029",
+      "nilai": 480808909,
+      "tahun": 2021
+    }
+  ]
+}

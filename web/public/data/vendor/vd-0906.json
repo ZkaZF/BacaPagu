@@ -1,0 +1,34 @@
+{
+  "id": "vd-0906",
+  "nama": "CV.BINA KARSA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 8253202545,
+  "rasio_rata_rata": 0.9976,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 8253202545
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Candiyasan - Keseneng Kec. Kertek/Mojotengah Kab. Wonosobo ( No Ruas 118)",
+      "agency_id": "ag-0029",
+      "nilai": 2992389711,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Selomanik",
+      "agency_id": "ag-0029",
+      "nilai": 2991231834,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Long Segment Pringapus - Bowongso (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 2269581000,
+      "tahun": 2023
+    }
+  ]
+}

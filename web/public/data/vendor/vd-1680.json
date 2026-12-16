@@ -1,22 +1,62 @@
 {
   "id": "vd-1680",
-  "nama": "widyatama",
-  "n_kontrak": 1,
-  "total_nilai": 1241278122,
-  "rasio_rata_rata": 0.9195,
+  "nama": "CV. HUMAIRA",
+  "n_kontrak": 6,
+  "total_nilai": 4550703554,
+  "rasio_rata_rata": 0.9025,
   "instansi": [
     {
-      "agency_id": "ag-0023",
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 2093746547
+    },
+    {
+      "agency_id": "ag-0024",
       "n": 1,
-      "nilai": 1241278122
+      "nilai": 1628925868
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 828031139
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan dan Rehabilitasi SMP Islam Sudirman Banyubiru (DAK)",
-      "agency_id": "ag-0023",
-      "nilai": 1241278122,
-      "tahun": 2023
+      "nama": "Belanja Modal Pengadaan Peralatan Pemadam Kebakaran/Hydran",
+      "agency_id": "ag-0024",
+      "nilai": 1628925868,
+      "tahun": 2019
+    },
+    {
+      "nama": "Finishing Puskesmas Brangsong 02",
+      "agency_id": "ag-0013",
+      "nilai": 847524810,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Brak Pasar Kaliwungu (yang tidak terkena kebakaran)",
+      "agency_id": "ag-0013",
+      "nilai": 671887226,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Puskesmas dan Rumdin Puskesmas Patebon I",
+      "agency_id": "ag-0013",
+      "nilai": 574334511,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi D.I SONOREJO Ds. Sonorejo Kec. Jakenan - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 456935901,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHAB PUSTU TLOGOMOJO BATANGAN",
+      "agency_id": "ag-0017",
+      "nilai": 371095238,
+      "tahun": 2021
     }
   ]
 }

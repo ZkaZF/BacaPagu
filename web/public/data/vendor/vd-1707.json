@@ -1,0 +1,40 @@
+{
+  "id": "vd-1707",
+  "nama": "CV. INDAH KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 2541029468,
+  "rasio_rata_rata": 0.9781,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 2541029468
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Kebongembong - Mojoagung (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 883508205,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Cepiring - Juwiring (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 873420444,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Pasigitan - Leban",
+      "agency_id": "ag-0013",
+      "nilai": 392100450,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Lingkar Limbangan",
+      "agency_id": "ag-0013",
+      "nilai": 392000369,
+      "tahun": 2019
+    }
+  ]
+}

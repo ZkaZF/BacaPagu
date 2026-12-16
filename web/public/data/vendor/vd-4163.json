@@ -1,0 +1,40 @@
+{
+  "id": "vd-4163",
+  "nama": "INDO MATARAM",
+  "n_kontrak": 4,
+  "total_nilai": 1065433560,
+  "rasio_rata_rata": 0.9541,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 1065433560
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Souvenir Tumbler Untuk Sosialisasi Anti Korupsi di Kabupaten",
+      "agency_id": "ag-0014",
+      "nilai": 303548850,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Pembangunan Ruang Perpustakaan (DAK Bidang Pendidikan) SDN 1 Sukorejo Kecamatan Wedi",
+      "agency_id": "ag-0014",
+      "nilai": 280205000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Makan dan Minum Pelatihan",
+      "agency_id": "ag-0014",
+      "nilai": 250000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja modal peralatan dan mesin-Pengadaan peralatan studio visual",
+      "agency_id": "ag-0014",
+      "nilai": 231679710,
+      "tahun": 2020
+    }
+  ]
+}

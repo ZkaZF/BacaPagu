@@ -1,0 +1,79 @@
+{
+  "id": "vd-4460",
+  "nama": "PT. ADITYA AP",
+  "n_kontrak": 8,
+  "total_nilai": 112733974399,
+  "rasio_rata_rata": 0.8861,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 94352295695
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 7737137257
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 6246040751
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 4398500696
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN MARON-KEMIRI (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 30713140070,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bts. Kab. Magelang - Kaliangkrik Bts. Kab. Wonosobo (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 26770916025,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN BENER - MARON ( DAK )",
+      "agency_id": "ag-0036",
+      "nilai": 16089349361,
+      "tahun": 2019
+    },
+    {
+      "nama": "Preservasi Jalan Magelang-Kaliangkrik-Sapuran (10.04)",
+      "agency_id": "ag-0036",
+      "nilai": 15664526663,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN JAMBU - CANDI (NO. RUAS 39) - LANJUTAN",
+      "agency_id": "ag-0023",
+      "nilai": 7737137257,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan/Pemeliharaan Berkala Jalan Kota",
+      "agency_id": "ag-0030",
+      "nilai": 6246040751,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cangkiran - Boja - Sukorejo ( Kab. Kendal )",
+      "agency_id": "ag-0036",
+      "nilai": 5114363576,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pakis - Jambewangi (126)",
+      "agency_id": "ag-0016",
+      "nilai": 4398500696,
+      "tahun": 2020
+    }
+  ]
+}

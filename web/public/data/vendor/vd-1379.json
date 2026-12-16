@@ -1,0 +1,45 @@
+{
+  "id": "vd-1379",
+  "nama": "CV. EKA CIPTA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 1507576054,
+  "rasio_rata_rata": 0.9716,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 950964101
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 556611953
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Ruang Guru SD Negeri 02 Banjarsari",
+      "agency_id": "ag-0018",
+      "nilai": 603944000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Perpustakaan SMP NEGERI 1 WIRADESA",
+      "agency_id": "ag-0018",
+      "nilai": 347020101,
+      "tahun": 2023
+    },
+    {
+      "nama": "1.01.02.2.02.14 Rehabilitasi Ruang Kelas SMPN 3 Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 315481527,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHAB RUANG KELAS DAN RUANG GURU TK ABA KANDANG PANJANG",
+      "agency_id": "ag-0031",
+      "nilai": 241130426,
+      "tahun": 2022
+    }
+  ]
+}

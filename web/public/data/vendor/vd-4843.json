@@ -1,0 +1,45 @@
+{
+  "id": "vd-4843",
+  "nama": "PT. GEONIKA UTAMAPERDANA",
+  "n_kontrak": 4,
+  "total_nilai": 43737683000,
+  "rasio_rata_rata": 0.9255,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 27781621770
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 15956061230
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kuwu-Galeh (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 15956061230,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Maguan - Tunjungan Kecamatan Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 10186175484,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bogorejo - Jambetelu Kecamatan Bogorejo",
+      "agency_id": "ag-0004",
+      "nilai": 9310018802,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Trembulrejo - Plumbon Kecamatan Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 8285427484,
+      "tahun": 2020
+    }
+  ]
+}

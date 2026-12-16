@@ -1,0 +1,76 @@
+{
+  "id": "vd-0406",
+  "nama": "Cv altaf",
+  "n_kontrak": 10,
+  "total_nilai": 4455890840,
+  "rasio_rata_rata": 0.9787,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 10,
+      "nilai": 4455890840
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Sidakangen - Bedana",
+      "agency_id": "ag-0001",
+      "nilai": 2092765673,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan pakaian dinas beserta perlengkapannya",
+      "agency_id": "ag-0001",
+      "nilai": 419375000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Sarana Prasarana Budidaya Gurameh",
+      "agency_id": "ag-0001",
+      "nilai": 318653500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Percontohan Budidaya Lele",
+      "agency_id": "ag-0001",
+      "nilai": 296330000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sarana Percontohan Nila dan Budidaya Minapadi",
+      "agency_id": "ag-0001",
+      "nilai": 276943611,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Karangtengah, Batur",
+      "agency_id": "ag-0001",
+      "nilai": 224767009,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Somawangi Kecamatan Mandiraja (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 222509147,
+      "tahun": 2021
+    },
+    {
+      "nama": "pengadaan ternak kambing dan material kandang (hibah kelompok)",
+      "agency_id": "ag-0001",
+      "nilai": 209096900,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Pakaian Dinas dan Atribut DPRD",
+      "agency_id": "ag-0001",
+      "nilai": 208450000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja pakaian dinas dan atributnya",
+      "agency_id": "ag-0001",
+      "nilai": 187000000,
+      "tahun": 2020
+    }
+  ]
+}

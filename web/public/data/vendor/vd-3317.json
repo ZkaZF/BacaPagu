@@ -1,0 +1,76 @@
+{
+  "id": "vd-3317",
+  "nama": "CV. SATRIYA PINANDHITA",
+  "n_kontrak": 14,
+  "total_nilai": 21780849836,
+  "rasio_rata_rata": 0.9575,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 14,
+      "nilai": 21780849836
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor",
+      "agency_id": "ag-0018",
+      "nilai": 4484000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyempurnaan Blok C Pasar Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 3978371000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Renovasi Pasar Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 3696000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "JEMBATAN MIRAH 1",
+      "agency_id": "ag-0018",
+      "nilai": 1919919609,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN DADIREJO - KARANGJATI",
+      "agency_id": "ag-0018",
+      "nilai": 1384471000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sikucing - Gumelem",
+      "agency_id": "ag-0018",
+      "nilai": 1101101000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Paninggaran - Domyang Kabupaten Pekalongan",
+      "agency_id": "ag-0018",
+      "nilai": 989605000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Laboratorium IPA dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SMP Negeri 2 Sragi",
+      "agency_id": "ag-0018",
+      "nilai": 886000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan sistem drainase Desa Mulyorejo Kecamatan Tirto",
+      "agency_id": "ag-0018",
+      "nilai": 859455000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja modal pembangunan gedung lantai 2 Puskesmas Kajen I",
+      "agency_id": "ag-0018",
+      "nilai": 715517000,
+      "tahun": 2021
+    }
+  ]
+}

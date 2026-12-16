@@ -1,0 +1,51 @@
+{
+  "id": "vd-4603",
+  "nama": "PT, BAYU TEHNIK WICAKSONO",
+  "n_kontrak": 5,
+  "total_nilai": 5649499751,
+  "rasio_rata_rata": 0.9857,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 4974083751
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 675416000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan dan Pemasangan LPJU Listrik (1 Lengan) di Ruas Jalan Wonogiri - Manyaran - Blimbing/Bts. DIY (Lanjutan)",
+      "agency_id": "ag-0036",
+      "nilai": 1805901636,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket Konsolidasi Pengadaan & Pemasangan LPJU Listrik (1 lengan) Ruas Jl. Magelang - Kaliangkrik dan Pengadaan & Pemasangan LPJU Listrik (1 lengan) Ruas Jl. Wonosobo - Kejajar - Dieng dan Pengadaan & Pemasangan LPJU Listrik (1 Lengan) Ruas Jl.Kutoarjo - Bruno/ Bts Kab. Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 1708763967,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan LPJU Listrik (1 Lengan) di Ruas Jalan Lasem - Sale (Lanjutan)",
+      "agency_id": "ag-0036",
+      "nilai": 912242667,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penggantian Tiang Lampu PJU Ruas Jalan Sukarno Hatta, Jalan Jendral Sudirman",
+      "agency_id": "ag-0032",
+      "nilai": 675416000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan LPJU Listrik (1 Lengan) Ruas Jl. Bandungsari - Pananggapan bts Kuningan",
+      "agency_id": "ag-0036",
+      "nilai": 547175481,
+      "tahun": 2019
+    }
+  ]
+}

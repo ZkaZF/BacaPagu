@@ -1,0 +1,52 @@
+{
+  "id": "vd-0853",
+  "nama": "CV BERKAH PUTRA",
+  "n_kontrak": 6,
+  "total_nilai": 4207307919,
+  "rasio_rata_rata": 0.8542,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 6,
+      "nilai": 4207307919
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Reca Kec. Batur",
+      "agency_id": "ag-0001",
+      "nilai": 2185193212,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Urang",
+      "agency_id": "ag-0001",
+      "nilai": 527814032,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Langit",
+      "agency_id": "ag-0001",
+      "nilai": 518244742,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Curug Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 407835670,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Gintung",
+      "agency_id": "ag-0001",
+      "nilai": 346848652,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Pegundungan, Pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 221371611,
+      "tahun": 2021
+    }
+  ]
+}

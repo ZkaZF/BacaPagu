@@ -1,0 +1,39 @@
+{
+  "id": "vd-4278",
+  "nama": "KJPP Sih Wiryadi & Rekan",
+  "n_kontrak": 3,
+  "total_nilai": 1383967750,
+  "rasio_rata_rata": 0.9154,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 1297165750
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 86802000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Layanan-Jasa Khusus Jasa Konsultan Penilaian Jalan lingkungan",
+      "agency_id": "ag-0034",
+      "nilai": 997751250,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Bidang Keuangan Belanja Konsultansi apraisal penilaian jalan di Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 299414500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja jasa konsultansi berorientasi bidang keuangan (Jasa Apraisal penilaian tanah eks pasar induk Blora)",
+      "agency_id": "ag-0004",
+      "nilai": 86802000,
+      "tahun": 2023
+    }
+  ]
+}

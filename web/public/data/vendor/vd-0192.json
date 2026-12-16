@@ -1,0 +1,55 @@
+{
+  "id": "vd-0192",
+  "nama": "CHIKO KARYA PRATAMA",
+  "n_kontrak": 4,
+  "total_nilai": 61832098869,
+  "rasio_rata_rata": 0.9184,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 27303929231
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 23219444652
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 6671184000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 4637540986
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan RSU Ketanggungan Tahap II",
+      "agency_id": "ag-0006",
+      "nilai": 27303929231,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan gedung Radiologi dan Laboratorium RSUD Dr. R. Soetijono Blora",
+      "agency_id": "ag-0004",
+      "nilai": 23219444652,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan (Tahap III)",
+      "agency_id": "ag-0014",
+      "nilai": 6671184000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Negara Klasifikasi Gedung Tidak Sederhana  labkesda",
+      "agency_id": "ag-0017",
+      "nilai": 4637540986,
+      "tahun": 2021
+    }
+  ]
+}

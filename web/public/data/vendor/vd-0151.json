@@ -1,0 +1,81 @@
+{
+  "id": "vd-0151",
+  "nama": "BINTANG MULYA",
+  "n_kontrak": 13,
+  "total_nilai": 8735409437,
+  "rasio_rata_rata": 0.9365,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 12,
+      "nilai": 8100439244
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 634970193
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi DI. Kebogoran (IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 2141682829,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Sampang - Nusajati (Sampang)",
+      "agency_id": "ag-0007",
+      "nilai": 917711912,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Aspal Paket 1 (Pemeliharaan Rutin Jalan Kabupaten Cilacap)",
+      "agency_id": "ag-0007",
+      "nilai": 743550500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan  Mujur - Bangsa (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 692427743,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Aspal Drum Jalan Wilayah BPJ Pati 1",
+      "agency_id": "ag-0036",
+      "nilai": 634970193,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Aspal Paket 2 (Pemeliharaan Rutin Jalan Kabupaten Cilacap)",
+      "agency_id": "ag-0007",
+      "nilai": 492753525,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gentasari - Mujur (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 480988698,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Karangkemiri - Karangrena(192)(Maos)",
+      "agency_id": "ag-0007",
+      "nilai": 479895245,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Maos Kidul - Karangrena(464)(Maos)",
+      "agency_id": "ag-0007",
+      "nilai": 479511901,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal Paket 4 (Pemeliharaan Rutin Jalan Kabupaten Cilacap)",
+      "agency_id": "ag-0007",
+      "nilai": 449510463,
+      "tahun": 2019
+    }
+  ]
+}

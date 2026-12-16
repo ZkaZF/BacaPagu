@@ -1,0 +1,75 @@
+{
+  "id": "vd-2906",
+  "nama": "CV.PUTAT ALAM",
+  "n_kontrak": 9,
+  "total_nilai": 8435654794,
+  "rasio_rata_rata": 0.9606,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 8,
+      "nilai": 7636846987
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 798807807
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pisang Siswodipuran",
+      "agency_id": "ag-0005",
+      "nilai": 1470818267,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung IPSRS",
+      "agency_id": "ag-0005",
+      "nilai": 1383800119,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna Desa Selondoko  kec Ampel",
+      "agency_id": "ag-0005",
+      "nilai": 1187946412,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jaringan Irigasi D.I Tempel (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 1075445573,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Nampu - Wonoharjo",
+      "agency_id": "ag-0005",
+      "nilai": 938254919,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Bawu - Kadipaten",
+      "agency_id": "ag-0005",
+      "nilai": 936152710,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi jalan Susukan - Kalikayen (Ruas 01) Kec. Ungaran Timur - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 798807807,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sumber Langse Desa Kopen Kecamatan Teras (DBHCHT)",
+      "agency_id": "ag-0005",
+      "nilai": 395960617,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Kolam / Bak Induk / Calon Induk (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 248468370,
+      "tahun": 2021
+    }
+  ]
+}

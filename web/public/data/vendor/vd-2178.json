@@ -1,0 +1,91 @@
+{
+  "id": "vd-2178",
+  "nama": "CV. LINTANG",
+  "n_kontrak": 11,
+  "total_nilai": 11326973270,
+  "rasio_rata_rata": 0.8223,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 7311676635
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 3,
+      "nilai": 2284199793
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 1375133800
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 355963042
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 10 Di Kabupaten Purbalingga (SMAN 1 Bobotsari, SMAN 1 Kemangkon, SMAN 2 Purbalingga dan SMAN 1 Purbalingga) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 2060224321,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 17 Di Kabupaten Brebes (SMAN 1 Brebes dan SMAN 1 Bulakamba) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1807467626,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Islam Diponegoro Losari dan SMK Al Huda Bumiayu Kab. Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 1592859911,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Margadana 6",
+      "agency_id": "ag-0035",
+      "nilai": 1361580800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS HKTI 2 Purwareja Klampok Kab. Banjarnegara DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1101045000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PAKET 2 KABUPATEN KEBUMEN ( SLB NEGERI TAMANWINANGUN KEBUMEN), KABUPATEN PURWOREJO ( SLB NEGERI PURWOREJO0 DAN KABUPATEN BANJARNEGARA ( SLB NEGERI BANJARNEGARA) DANA ALOKASI KHUSUS (DAK) FISIK BIDANG PEMBINAAN PENDIDIKAN KHUSUS TAHUN ANGGARAN 2021",
+      "agency_id": "ag-0036",
+      "nilai": 750079777,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI CENANG 03  KECAMATAN SONGGOM",
+      "agency_id": "ag-0006",
+      "nilai": 735130000,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI DUKUHTENGAH 03 KEC. KETANGGUNGAN",
+      "agency_id": "ag-0006",
+      "nilai": 640003800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Tegalsari 6",
+      "agency_id": "ag-0035",
+      "nilai": 583533600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Taman Jalan Kota Dr. Sutomo",
+      "agency_id": "ag-0003",
+      "nilai": 355963042,
+      "tahun": 2022
+    }
+  ]
+}

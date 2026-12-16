@@ -1,0 +1,86 @@
+{
+  "id": "vd-2553",
+  "nama": "CV NADUWIJAYA",
+  "n_kontrak": 19,
+  "total_nilai": 12995372751,
+  "rasio_rata_rata": 0.9285,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 15,
+      "nilai": 11624972414
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 934400337
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 436000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Sarana  Air Bersih Desa Gendayaan Kecamatan Paranggupito",
+      "agency_id": "ag-0028",
+      "nilai": 2400331189,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Gambiranom Kismantoro",
+      "agency_id": "ag-0028",
+      "nilai": 1137422586,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Sarana Air Bersih Luweng Songo Kecamatan Pracimantoro",
+      "agency_id": "ag-0028",
+      "nilai": 1061918595,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN TAMBAHAN MATA AIR KAPASITAS 1 LITER/DETIK KELURAHAN GIRIKIKIS KECAMATAN GIRIWOYO, KABUPATEN WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 925514021,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Pondok Kecamatan Ngadirojo (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 692566000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 2 - Pembangunan Ruang Laboratorium Komputer SMP Negeri 1 Giriwoyo dan Rehabilitasi Ruang Guru SMP Negeri 1 Baturetno, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 679101000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Gesing Kismantoro",
+      "agency_id": "ag-0028",
+      "nilai": 645161909,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Perluasan SPAM Desa Tubokarto Kecamatan Pracimantoro",
+      "agency_id": "ag-0028",
+      "nilai": 624867678,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN SARANA DAN PRASARANA AIR BERSIH DESA PLOSO KECAMATAN PURWANTORO",
+      "agency_id": "ag-0028",
+      "nilai": 578297855,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hibah Perluasan SPAM Desa Kenteng Kecamatan Purwantoro",
+      "agency_id": "ag-0028",
+      "nilai": 574193000,
+      "tahun": 2022
+    }
+  ]
+}

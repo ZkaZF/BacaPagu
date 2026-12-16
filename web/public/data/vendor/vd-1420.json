@@ -1,0 +1,81 @@
+{
+  "id": "vd-1420",
+  "nama": "CV. FAJAR WIJAYA",
+  "n_kontrak": 10,
+  "total_nilai": 16999247549,
+  "rasio_rata_rata": 0.8931,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 9,
+      "nilai": 14148981119
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 2850266430
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemb. Jalan dan Drainase Desa Penawangan Kec. Pringapus",
+      "agency_id": "ag-0023",
+      "nilai": 5660756312,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Feeder (Lift)",
+      "agency_id": "ag-0033",
+      "nilai": 2850266430,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kecamatan Bringin",
+      "agency_id": "ag-0023",
+      "nilai": 2127794000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMANFAATAN BANGUNAN GEDUNG PIKK UNTUK MALL PELAYANAN PUBLIK",
+      "agency_id": "ag-0023",
+      "nilai": 1945981316,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan rehab gedung kantor perpustakaan ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 1394128000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN KEMASAN - MENDIRO",
+      "agency_id": "ag-0023",
+      "nilai": 862048000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung baru UPTD Metrologi",
+      "agency_id": "ag-0023",
+      "nilai": 765408000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN LEREP-BRANJANG (No. Ruas 08)",
+      "agency_id": "ag-0023",
+      "nilai": 707863058,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Durenan Desa Wonorejo - Dusun Kertosari Desa Pringsari - Lingkungan Sendang Polang Kel. Pringapus (PRP 002)",
+      "agency_id": "ag-0023",
+      "nilai": 418608433,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Pagar Depan Kantor DPRD Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 266394000,
+      "tahun": 2019
+    }
+  ]
+}

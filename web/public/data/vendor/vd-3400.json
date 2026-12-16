@@ -1,0 +1,64 @@
+{
+  "id": "vd-3400",
+  "nama": "CV. SETIA LAKSANA",
+  "n_kontrak": 8,
+  "total_nilai": 6121758041,
+  "rasio_rata_rata": 0.9237,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 8,
+      "nilai": 6121758041
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Jagir Desa Kedungringin Kec. Suruh Kab. Semarang (No Ruas SUR 011)",
+      "agency_id": "ag-0023",
+      "nilai": 2289689078,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung Kantor DPMPTSP",
+      "agency_id": "ag-0023",
+      "nilai": 703606000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG PERTEMUAN KELURAHAN BANDARJO",
+      "agency_id": "ag-0023",
+      "nilai": 685689265,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DI. Bejalen Kec. Ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 637700000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Muningsari, Kec. Bancak",
+      "agency_id": "ag-0023",
+      "nilai": 595838177,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Sorogeneng Desa Samban - Lingkungan Kerban Kel. Harjosari (BWN 013)",
+      "agency_id": "ag-0023",
+      "nilai": 539474348,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Bulusari Desa Rejosari - Dusun Kebondalem, Dusun Jenganti, Dusun Ngasinan Desa Kebondalem (JMB 004)",
+      "agency_id": "ag-0023",
+      "nilai": 443203000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jembatan Kali Lanjan Kec. Sumowono ( No. Ruas 42 )",
+      "agency_id": "ag-0023",
+      "nilai": 226558173,
+      "tahun": 2021
+    }
+  ]
+}

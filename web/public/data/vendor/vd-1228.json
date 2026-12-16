@@ -1,0 +1,51 @@
+{
+  "id": "vd-1228",
+  "nama": "CV. DENYFA ARTHA JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 4201360027,
+  "rasio_rata_rata": 0.9857,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 2651360000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 1550000027
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pagar Kantor Polres Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 1550000027,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Peralatan Rumah PotongHewan",
+      "agency_id": "ag-0013",
+      "nilai": 1303000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Banyutowo - Gangayom",
+      "agency_id": "ag-0013",
+      "nilai": 591000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rekonstruksi Jl. Wonosari - Kartikajaya",
+      "agency_id": "ag-0013",
+      "nilai": 496600000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Gedung dan Bangunan Sarana Prasarana Olahraga",
+      "agency_id": "ag-0013",
+      "nilai": 260760000,
+      "tahun": 2022
+    }
+  ]
+}

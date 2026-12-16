@@ -1,0 +1,85 @@
+{
+  "id": "vd-4033",
+  "nama": "DAFFA PUTRA",
+  "n_kontrak": 9,
+  "total_nilai": 7416123421,
+  "rasio_rata_rata": 0.8942,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 3898523929
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 1637589668
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 1578615144
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 301394680
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Sodong Kec. Wonotunggal",
+      "agency_id": "ag-0003",
+      "nilai": 1637589668,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Sulang Kec.Sulang Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 1466877472,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Landoh Kec.Sulang Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 1265273989,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Turusgede Kec.Rembang Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 1166372468,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Menduran, Desa Jangkungharjo Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 570652799,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Sambirejo, Desa Tambakselo Kec. Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 447908811,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Kelurahan Danyang, Desa Ngembak, Desa Pulorejo Kec, Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 322461173,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan (Dak Integrasi) Desa Penyangkringan Kecamatan weleri",
+      "agency_id": "ag-0013",
+      "nilai": 301394680,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM dan Jaringan Perpipaan Desa Mojorebo Kecamatan Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 237592361,
+      "tahun": 2022
+    }
+  ]
+}

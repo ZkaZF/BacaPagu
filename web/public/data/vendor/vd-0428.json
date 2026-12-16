@@ -1,0 +1,40 @@
+{
+  "id": "vd-0428",
+  "nama": "CV. Amelia Rahman",
+  "n_kontrak": 4,
+  "total_nilai": 4037157876,
+  "rasio_rata_rata": 0.9668,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 4,
+      "nilai": 4037157876
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SDN Wonosegoro 02 Kec. Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 1635632464,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Jambangan 02 Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 1341950371,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SDN Pejambon",
+      "agency_id": "ag-0003",
+      "nilai": 531450378,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SDN Plelen 01",
+      "agency_id": "ag-0003",
+      "nilai": 528124663,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2349",
+  "nama": "CV. MEGA KHARISMA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 2792864434,
+  "rasio_rata_rata": 0.9736,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 2792864434
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Alat Studio Lainnya (Videotrone)",
+      "agency_id": "ag-0034",
+      "nilai": 1626389513,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Videotron Indoor dan Interior",
+      "agency_id": "ag-0034",
+      "nilai": 592440024,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Olahraga ; Pemeliharaan Bangunan Gedung-Pembangunan Pagar Lapangan Kenteng",
+      "agency_id": "ag-0034",
+      "nilai": 574034897,
+      "tahun": 2023
+    }
+  ]
+}

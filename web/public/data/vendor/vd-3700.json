@@ -1,0 +1,46 @@
+{
+  "id": "vd-3700",
+  "nama": "CV. TIGA CAHAYA",
+  "n_kontrak": 5,
+  "total_nilai": 3305868775,
+  "rasio_rata_rata": 0.8483,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 3305868775
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Pendukung Sarana dan Prasarana Museum)",
+      "agency_id": "ag-0033",
+      "nilai": 1128628535,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu Pengetahuan Alam (IPA) Sekolah SMP NEGERI 40 SEMARANG (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 994513888,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Elektronik/Electric (Pendukung Sarana dan Prasarana Museum)",
+      "agency_id": "ag-0033",
+      "nilai": 585620076,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Shelter Hebat Trans Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 349418137,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Toilet (Jamban) beserta Sanitasinya SMPN 34 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 247688139,
+      "tahun": 2023
+    }
+  ]
+}

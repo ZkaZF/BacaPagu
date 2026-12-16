@@ -1,0 +1,40 @@
+{
+  "id": "vd-1540",
+  "nama": "CV. GOLANG JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 1857527154,
+  "rasio_rata_rata": 0.8176,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1857527154
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bangunan Gedung Kantor -Rehabilitasi",
+      "agency_id": "ag-0007",
+      "nilai": 588077964,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Ciwera Desa Cipari Kecamatan Cipari",
+      "agency_id": "ag-0007",
+      "nilai": 529438404,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Taklang Kecamatan Kedungreja",
+      "agency_id": "ag-0007",
+      "nilai": 472597273,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung PWRI Kecamatan Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 267413513,
+      "tahun": 2021
+    }
+  ]
+}

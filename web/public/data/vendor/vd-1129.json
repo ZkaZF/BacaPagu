@@ -1,0 +1,45 @@
+{
+  "id": "vd-1129",
+  "nama": "CV. CIPTA MARGA",
+  "n_kontrak": 4,
+  "total_nilai": 4046478031,
+  "rasio_rata_rata": 0.946,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 2305352658
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1741125373
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Puskesmas Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 2305352658,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Karanggandul - Gununglurah Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 746088521,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cilongok - Cipete",
+      "agency_id": "ag-0002",
+      "nilai": 497565264,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karanggintung - Banjarsari Kulon",
+      "agency_id": "ag-0002",
+      "nilai": 497471588,
+      "tahun": 2019
+    }
+  ]
+}

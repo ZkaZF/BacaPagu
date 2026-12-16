@@ -1,40 +1,39 @@
 {
   "id": "vd-1140",
-  "nama": "CV SUMBER WIJAYA SAKTI I",
-  "n_kontrak": 4,
-  "total_nilai": 10437968277,
-  "rasio_rata_rata": 0.968,
+  "nama": "CV. CIPTA WIJAYA",
+  "n_kontrak": 3,
+  "total_nilai": 5539197596,
+  "rasio_rata_rata": 0.9545,
   "instansi": [
     {
-      "agency_id": "ag-0016",
-      "n": 4,
-      "nilai": 10437968277
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 5231271587
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 307926009
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Muntilan - Talun",
-      "agency_id": "ag-0016",
-      "nilai": 3900099941,
-      "tahun": 2023
+      "nama": "Belanja Konstruksi Penataan Kawasan Simpang Jalan Juanda Jurug Termasuk Pembelian Patung",
+      "agency_id": "ag-0034",
+      "nilai": 4433138817,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Mejing - Punduhan",
-      "agency_id": "ag-0016",
-      "nilai": 2658082253,
-      "tahun": 2023
+      "nama": "Pematangan Lahan Rusun Semanggi",
+      "agency_id": "ag-0034",
+      "nilai": 798132770,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Kemutuk - Pringombo",
-      "agency_id": "ag-0016",
-      "nilai": 1947659005,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Sidowangi - Sutopati",
-      "agency_id": "ag-0016",
-      "nilai": 1932127078,
-      "tahun": 2023
+      "nama": "Revitalisasi Lapangan Olah Raga Purwantoro",
+      "agency_id": "ag-0028",
+      "nilai": 307926009,
+      "tahun": 2019
     }
   ]
 }

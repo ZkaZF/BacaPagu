@@ -1,0 +1,46 @@
+{
+  "id": "vd-5540",
+  "nama": "PT.TRI DAYA BERSAMA",
+  "n_kontrak": 5,
+  "total_nilai": 20331816872,
+  "rasio_rata_rata": 0.9813,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 5,
+      "nilai": 20331816872
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Mlaya   Sikokol  ruas Jalan Sipedang   Sikokol",
+      "agency_id": "ag-0001",
+      "nilai": 5410244365,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Merden   Kedungpane",
+      "agency_id": "ag-0001",
+      "nilai": 4822718201,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Banjarmangu",
+      "agency_id": "ag-0001",
+      "nilai": 3372292661,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas jalan Kutayasa   Larangan",
+      "agency_id": "ag-0001",
+      "nilai": 3371143938,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Purwanegara    Pucungbedug",
+      "agency_id": "ag-0001",
+      "nilai": 3355417707,
+      "tahun": 2019
+    }
+  ]
+}

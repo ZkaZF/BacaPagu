@@ -1,0 +1,74 @@
+{
+  "id": "vd-5172",
+  "nama": "PT. NASMOCO BENGAWAN MOTOR",
+  "n_kontrak": 8,
+  "total_nilai": 14474044213,
+  "rasio_rata_rata": 0.9849,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 8078690000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 4339154213
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 2056200000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Kendaraan Dinas Operasional atau Lapangan",
+      "agency_id": "ag-0005",
+      "nilai": 6428000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Kendaraan Bermotor Penumpang",
+      "agency_id": "ag-0033",
+      "nilai": 4339154213,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil",
+      "agency_id": "ag-0005",
+      "nilai": 1098190000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Kendaraan Bermotor Khusus - Pengadaan Ambulance",
+      "agency_id": "ag-0025",
+      "nilai": 1055000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan  kendaraan untuk Ambulance",
+      "agency_id": "ag-0005",
+      "nilai": 552500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Double Cabin Diesel",
+      "agency_id": "ag-0025",
+      "nilai": 469500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Mobil jenazah Covid - 19",
+      "agency_id": "ag-0025",
+      "nilai": 272000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Kendaraan Operasional Pemakaman",
+      "agency_id": "ag-0025",
+      "nilai": 259700000,
+      "tahun": 2021
+    }
+  ]
+}

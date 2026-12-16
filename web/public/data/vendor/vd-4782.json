@@ -1,0 +1,34 @@
+{
+  "id": "vd-4782",
+  "nama": "PT ELANG MAS MULYO",
+  "n_kontrak": 3,
+  "total_nilai": 1389926903,
+  "rasio_rata_rata": 0.9868,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1389926903
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan dan Pemasangan LPJU Listrik (1 Lengan) Ruas Jl. Lasem - Sale bts Jatim",
+      "agency_id": "ag-0036",
+      "nilai": 545462863,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Perlengkapan Jalan Pengadaan dan Pemasangan RPPJ",
+      "agency_id": "ag-0036",
+      "nilai": 479276031,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan RPPJ",
+      "agency_id": "ag-0036",
+      "nilai": 365188009,
+      "tahun": 2021
+    }
+  ]
+}

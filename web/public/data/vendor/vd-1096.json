@@ -1,40 +1,46 @@
 {
   "id": "vd-1096",
-  "nama": "cv. sido mulyo",
-  "n_kontrak": 4,
-  "total_nilai": 3867404242,
-  "rasio_rata_rata": 0.896,
+  "nama": "CV. CENTRAL GROUP",
+  "n_kontrak": 5,
+  "total_nilai": 5257727863,
+  "rasio_rata_rata": 0.9807,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 4,
-      "nilai": 3867404242
+      "agency_id": "ag-0005",
+      "n": 5,
+      "nilai": 5257727863
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Karangwaru - Dari (Lanjutan)",
-      "agency_id": "ag-0024",
-      "nilai": 1322222000,
-      "tahun": 2023
+      "nama": "Pembangunan / Relokasi PSH Sunggingan di Jelok Tahap III",
+      "agency_id": "ag-0005",
+      "nilai": 1859000481,
+      "tahun": 2019
     },
     {
-      "nama": "Rekonstruksi Jalan Tangkil - Baok",
-      "agency_id": "ag-0024",
-      "nilai": 1289249000,
-      "tahun": 2023
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Hewan Sunggingan di Jelok Tahap VI",
+      "agency_id": "ag-0005",
+      "nilai": 1563279091,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan ruang laboratorium komputer beserta perabotnya dan Pembangunan ruang UKS beserta perabotnya SMP N 3 Satu Atap Sambirejo DAK SMP 2023",
-      "agency_id": "ag-0024",
-      "nilai": 651788242,
-      "tahun": 2023
+      "nama": "Pelebaran Jembatan Paras",
+      "agency_id": "ag-0005",
+      "nilai": 1070147498,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas Sekolah SMP N 1 Tanon",
-      "agency_id": "ag-0024",
-      "nilai": 604145000,
-      "tahun": 2023
+      "nama": "Pembangunan taman koleksi kehormatan",
+      "agency_id": "ag-0005",
+      "nilai": 394300370,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Kiringan-Tambakrejo",
+      "agency_id": "ag-0005",
+      "nilai": 371000423,
+      "tahun": 2019
     }
   ]
 }

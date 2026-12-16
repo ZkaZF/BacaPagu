@@ -1,22 +1,46 @@
 {
   "id": "vd-0659",
-  "nama": "CV. LAKSANA ADIPRIMA",
-  "n_kontrak": 1,
-  "total_nilai": 9412031961,
-  "rasio_rata_rata": 0.9713,
+  "nama": "cv. aszam putra",
+  "n_kontrak": 5,
+  "total_nilai": 1707066574,
+  "rasio_rata_rata": 0.8118,
   "instansi": [
     {
-      "agency_id": "ag-0005",
-      "n": 1,
-      "nilai": 9412031961
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 1707066574
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan/Relokasi Pasar Hewan Sunggingan di Jelok Tahap XIV",
-      "agency_id": "ag-0005",
-      "nilai": 9412031961,
-      "tahun": 2023
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas dan Rehabilitasi Sedang/Berat Perpustakaan SD 3 BESITO",
+      "agency_id": "ag-0015",
+      "nilai": 425211724,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Hadipolo - Tanjungrejo",
+      "agency_id": "ag-0015",
+      "nilai": 352212330,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 1 Karangampel",
+      "agency_id": "ag-0015",
+      "nilai": 341480239,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Hadiwarno - Jojo",
+      "agency_id": "ag-0015",
+      "nilai": 314352043,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 2 Purwosari",
+      "agency_id": "ag-0015",
+      "nilai": 273810238,
+      "tahun": 2021
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "vd-5455",
+  "nama": "PT. SUMBER ALAM SEJAHTERA",
+  "n_kontrak": 1,
+  "total_nilai": 49668287320,
+  "rasio_rata_rata": 0.855,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 49668287320
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Gor Jatidiri",
+      "agency_id": "ag-0036",
+      "nilai": 49668287320,
+      "tahun": 2019
+    }
+  ]
+}

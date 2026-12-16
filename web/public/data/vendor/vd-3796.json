@@ -1,0 +1,45 @@
+{
+  "id": "vd-3796",
+  "nama": "CV TRUST KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 1905536692,
+  "rasio_rata_rata": 0.9536,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 1149114053
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 756422639
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 1 SALEM",
+      "agency_id": "ag-0006",
+      "nilai": 957061804,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pustu Wlahar, Kalibagor",
+      "agency_id": "ag-0002",
+      "nilai": 478977639,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N Tunjung Kulon, Jatilawang",
+      "agency_id": "ag-0002",
+      "nilai": 277445000,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 TONJONG",
+      "agency_id": "ag-0006",
+      "nilai": 192052249,
+      "tahun": 2023
+    }
+  ]
+}

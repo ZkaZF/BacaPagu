@@ -1,0 +1,34 @@
+{
+  "id": "vd-1471",
+  "nama": "CV. GANDA ARTA PERDANA",
+  "n_kontrak": 3,
+  "total_nilai": 3749214314,
+  "rasio_rata_rata": 0.9569,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 3749214314
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kawasan Jipang",
+      "agency_id": "ag-0004",
+      "nilai": 2715000687,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan/ Drainase/ Talud Makam Watu Gede Kec.Bogorejo",
+      "agency_id": "ag-0004",
+      "nilai": 597903109,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik pembuatan pagar keliling dan Gazebo Goa sentono",
+      "agency_id": "ag-0004",
+      "nilai": 436310518,
+      "tahun": 2019
+    }
+  ]
+}

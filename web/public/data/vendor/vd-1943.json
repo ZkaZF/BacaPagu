@@ -1,0 +1,52 @@
+{
+  "id": "vd-1943",
+  "nama": "CV. KARYA INDAH KONSTRUKSI",
+  "n_kontrak": 6,
+  "total_nilai": 3409070488,
+  "rasio_rata_rata": 0.8472,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 6,
+      "nilai": 3409070488
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Karanganyar - Karangmoncol",
+      "agency_id": "ag-0020",
+      "nilai": 895000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bandingan - Kejobong (DAK)",
+      "agency_id": "ag-0020",
+      "nilai": 722000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sidareja - Tetel",
+      "agency_id": "ag-0020",
+      "nilai": 585000488,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kalitinggar - Karangsari (depan balaidesa karangpule) Kec. Padamara",
+      "agency_id": "ag-0020",
+      "nilai": 568570000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bantarbarang - Klapa",
+      "agency_id": "ag-0020",
+      "nilai": 319500000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bojong - Karangmunyung",
+      "agency_id": "ag-0020",
+      "nilai": 319000000,
+      "tahun": 2020
+    }
+  ]
+}

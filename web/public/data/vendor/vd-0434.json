@@ -1,0 +1,50 @@
+{
+  "id": "vd-0434",
+  "nama": "CV. ANAK MAS MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 2286617444,
+  "rasio_rata_rata": 0.8401,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 1361577629
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 732489897
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 192549918
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Ruang Kelas SDN Kalinyamat Kulon 2",
+      "agency_id": "ag-0035",
+      "nilai": 1361577629,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Jemasih Kec. Ketanggungan",
+      "agency_id": "ag-0006",
+      "nilai": 487124831,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Aula dan Gedung BPP Salem",
+      "agency_id": "ag-0006",
+      "nilai": 245365066,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK SiLPA) SDN Kedungmalang Kec. Wonotunggal",
+      "agency_id": "ag-0003",
+      "nilai": 192549918,
+      "tahun": 2021
+    }
+  ]
+}

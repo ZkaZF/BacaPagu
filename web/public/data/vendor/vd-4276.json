@@ -1,0 +1,39 @@
+{
+  "id": "vd-4276",
+  "nama": "KJPP Anas Karim Rivai & Rekan",
+  "n_kontrak": 3,
+  "total_nilai": 874422450,
+  "rasio_rata_rata": 0.8366,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 697493500
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 176928950
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan jasa konsultansi penilaian ganti kerugian pengadaan tanah (appraisal) pada Pengadaan Tanah untuk Pembangunan DI Cikawung",
+      "agency_id": "ag-0007",
+      "nilai": 360343500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan jasa konsultansi penilaian ganti kerugian pengadaan tanah (appraisal) pada Pengadaan Untuk Pembangunan Daerah Irigasi Cikawung",
+      "agency_id": "ag-0007",
+      "nilai": 337150000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultasi Appraisal Jalan Lingkar Timur Kabupaten Sukoharjo (Plesan - Bendosari)",
+      "agency_id": "ag-0025",
+      "nilai": 176928950,
+      "tahun": 2020
+    }
+  ]
+}

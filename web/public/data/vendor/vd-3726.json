@@ -1,0 +1,70 @@
+{
+  "id": "vd-3726",
+  "nama": "CV. TIRTA BAYU SAKTI",
+  "n_kontrak": 9,
+  "total_nilai": 10354016896,
+  "rasio_rata_rata": 0.9183,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 10354016896
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan berkala/Rehabilitasi Jalan + Rekonstruksi /Peningkatan Kapasitas Struktur Jalan Kalisabuk - Pringtutul (Jl. Protokol) (DAK) (Reguler)",
+      "agency_id": "ag-0007",
+      "nilai": 3864900602,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tambaksari - Seukeut (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 1917000263,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kamulyan - Cikedondong (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 1760000086,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan DI Curugmujan Kec. Bantarsari",
+      "agency_id": "ag-0007",
+      "nilai": 624426538,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Medeng - Binangun(564)(Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 490700414,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Kamulyan 04 Kec. Bantarsari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 483075187,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cibungur - Majingklak (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 480000787,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pesawahan - Pagubugan (Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 471471750,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Sidasari Kecamatan Cipari (HKP Pamsimas APBD)",
+      "agency_id": "ag-0007",
+      "nilai": 262441269,
+      "tahun": 2023
+    }
+  ]
+}

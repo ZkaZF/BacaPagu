@@ -1,0 +1,75 @@
+{
+  "id": "vd-2354",
+  "nama": "CV. MEGA TIRTA KENCANA",
+  "n_kontrak": 9,
+  "total_nilai": 14141649210,
+  "rasio_rata_rata": 0.8697,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 9950648676
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 4191000534
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Pendopo dan Kantor Bupati Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 2290058703,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Plumbon Kota Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 2196000075,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Kebasen Kab. Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 1995000459,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Ciglagah ( Sinta ) Kelurahan Mertasinga Kecamatan Cilacap Utara",
+      "agency_id": "ag-0007",
+      "nilai": 1835720353,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Lanjutan Puskesmas Kesugihan I (lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 1596000023,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Cipari - Segaralangu (Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 1595190411,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Akses Kantor Kejaksaan Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 942230295,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Waterboom Anak di Obyek Wisata Air Panas Cipari",
+      "agency_id": "ag-0007",
+      "nilai": 895000603,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SDN Bumireja 03 Kec. Kedungreja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 796448288,
+      "tahun": 2023
+    }
+  ]
+}

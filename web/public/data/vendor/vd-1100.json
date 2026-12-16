@@ -1,0 +1,45 @@
+{
+  "id": "vd-1100",
+  "nama": "CV. CERIA JASA",
+  "n_kontrak": 4,
+  "total_nilai": 5475073579,
+  "rasio_rata_rata": 0.878,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 3297663000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 2177410579
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar Buntu",
+      "agency_id": "ag-0002",
+      "nilai": 3297663000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Adipala - Kalikudi (Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 979161389,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Sarana dan Prasaran Pemasaran Bagi Usaha Mikro (Pasar Pancangan Desa Purwodadi Kec. Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 757051067,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Bisma (Cilacap Utara)",
+      "agency_id": "ag-0007",
+      "nilai": 441198123,
+      "tahun": 2020
+    }
+  ]
+}

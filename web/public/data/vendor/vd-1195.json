@@ -1,0 +1,52 @@
+{
+  "id": "vd-1195",
+  "nama": "Cv Darma Kusuma",
+  "n_kontrak": 6,
+  "total_nilai": 3903773463,
+  "rasio_rata_rata": 0.9541,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 6,
+      "nilai": 3903773463
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor Polsek Wiradesa Tahap 2",
+      "agency_id": "ag-0018",
+      "nilai": 927000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Penataan Gedung MPP",
+      "agency_id": "ag-0018",
+      "nilai": 915359000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM JP Desa Proto",
+      "agency_id": "ag-0018",
+      "nilai": 701122000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gudang Logistik Polres Pekalongan",
+      "agency_id": "ag-0018",
+      "nilai": 567497000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru SD Negeri 01 Bojongkoneng",
+      "agency_id": "ag-0018",
+      "nilai": 432121000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Toilet (Jamban) beserta Sanitasinya, Rehabilitasi Ruang Kelas, Ruang Guru dan Kepala Sekolah, dan Toilet (Jamban) dengan Tingkat Kerusakan Minimal Sedang beserta Perabotnya dan Sanitasinya TK Negeri Pembina Kecamatan Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 360674463,
+      "tahun": 2021
+    }
+  ]
+}

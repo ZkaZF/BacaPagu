@@ -1,0 +1,76 @@
+{
+  "id": "vd-2934",
+  "nama": "CV. PUTRA DARMAWAN",
+  "n_kontrak": 11,
+  "total_nilai": 4976370555,
+  "rasio_rata_rata": 0.8774,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 11,
+      "nilai": 4976370555
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekontruksi Jalan Ngemplak Kelurahan Susukan - Dusun Kajangan Desa Kalongan (UTM 006) Kecamatan Ungaran Timur Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 1895947506,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Setro Desa Mendongan - Desa Kalitumpang, Dusun Gelaran Desa Trayu (SMW 002) Kec. Sumowono - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 505404861,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Candirejo 03 Pringapus (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 479881375,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Canggal Desa Kaliwungu - Dusun Bestrikan Desa Papringan (KLW 004)",
+      "agency_id": "ag-0023",
+      "nilai": 440154000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Pringapus 01 Pringapus",
+      "agency_id": "ag-0023",
+      "nilai": 370188547,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab. Gedung Kantor Kec. Suruh",
+      "agency_id": "ag-0023",
+      "nilai": 260058000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Asinan 02 Bawen",
+      "agency_id": "ag-0023",
+      "nilai": 220840516,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Pager Desa Pager - Dusun Poten Desa Siwal - Dusun Togaten Desa Mukiran (KLW 002)",
+      "agency_id": "ag-0023",
+      "nilai": 204862448,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Gaton Desa Duren - Dusun Milir Desa Milir (BDN 006)",
+      "agency_id": "ag-0023",
+      "nilai": 204069374,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Pregolan Desa Jetis - Dusun Mukiran Desa Mukiran (KLW 001)",
+      "agency_id": "ag-0023",
+      "nilai": 198925890,
+      "tahun": 2021
+    }
+  ]
+}

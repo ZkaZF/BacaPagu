@@ -1,0 +1,68 @@
+{
+  "id": "vd-4480",
+  "nama": "PT. ALAM LESTARI KONSULTAN",
+  "n_kontrak": 7,
+  "total_nilai": 3171448188,
+  "rasio_rata_rata": 0.9461,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 2303608340
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 531542348
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 336297500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultan Pelaksana AMDAL Kawasan Pasar Legi",
+      "agency_id": "ag-0034",
+      "nilai": 536965000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan AMDAL RSUD Kraton Kabupaten Pekalongan",
+      "agency_id": "ag-0018",
+      "nilai": 531542348,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsultan AMDAL Pasar Harjodaksino",
+      "agency_id": "ag-0034",
+      "nilai": 475080000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Perencana Penyusunan Dokumen AMDAL Kawasan Manahan",
+      "agency_id": "ag-0034",
+      "nilai": 474166000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Konsultan Amdal Pasar jongke",
+      "agency_id": "ag-0034",
+      "nilai": 471250500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penyusunan AMDAL Balekambang",
+      "agency_id": "ag-0034",
+      "nilai": 346146840,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Dokumen Adendum Andal dan RKL-RPL Gedung Sekretariat Daerah Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 336297500,
+      "tahun": 2019
+    }
+  ]
+}

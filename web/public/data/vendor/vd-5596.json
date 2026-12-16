@@ -1,0 +1,51 @@
+{
+  "id": "vd-5596",
+  "nama": "PT. Wastec International",
+  "n_kontrak": 5,
+  "total_nilai": 6795303422,
+  "rasio_rata_rata": 0.6401,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 6256786811
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 538516611
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Sampah Medis RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2020",
+      "agency_id": "ag-0036",
+      "nilai": 2863412772,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Sampah Medis RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 2523068185,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD Pengadaan jasa Pengelolaan dan Pemusnahan Bahan Berbahaya dan Beracun (B3) Sampah Medis dan Non Medis",
+      "agency_id": "ag-0036",
+      "nilai": 870305854,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Jasa Penanganan Pembuangan Sampah Medis",
+      "agency_id": "ag-0034",
+      "nilai": 397409859,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Jasa Pembuangan Sampah Medis",
+      "agency_id": "ag-0034",
+      "nilai": 141106752,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "vd-5637",
+  "nama": "Putra Bangsa",
+  "n_kontrak": 8,
+  "total_nilai": 4426821877,
+  "rasio_rata_rata": 0.914,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 8,
+      "nilai": 4426821877
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sanggrahan - Wonokerso",
+      "agency_id": "ag-0027",
+      "nilai": 889191999,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sicangkring/Sejati",
+      "agency_id": "ag-0027",
+      "nilai": 862652552,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SDN Duren",
+      "agency_id": "ag-0027",
+      "nilai": 651161000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konstruksi Jembatan Penyebrangan Diatas Air - Peningkatan Jembatan Bongkol dan Candi",
+      "agency_id": "ag-0027",
+      "nilai": 627997632,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Laranganluwok - Tretep",
+      "agency_id": "ag-0027",
+      "nilai": 403687255,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Siglodog II",
+      "agency_id": "ag-0027",
+      "nilai": 387262007,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pelebaran Jembatan Kalidongo (M)",
+      "agency_id": "ag-0027",
+      "nilai": 330299954,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Siduren",
+      "agency_id": "ag-0027",
+      "nilai": 274569478,
+      "tahun": 2019
+    }
+  ]
+}

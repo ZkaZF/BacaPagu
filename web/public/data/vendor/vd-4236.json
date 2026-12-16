@@ -1,0 +1,69 @@
+{
+  "id": "vd-4236",
+  "nama": "KARYA AMIN",
+  "n_kontrak": 8,
+  "total_nilai": 7306468188,
+  "rasio_rata_rata": 0.8322,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 4094154370
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 3212313818
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Sigedong-Sawangan",
+      "agency_id": "ag-0026",
+      "nilai": 1614768000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 2 Lebaksiu 9 Ruang (DAK), Rehabilitasi Ruang Guru SMP Negeri 2 Lebaksiu 1 Ruang (DAK), Rehabilitasi Ruang Tata Usaha SMP Negeri 2 Lebaksiu 1 Ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1597545818,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Subah (Ruas Kesesi / Bts.Kab.Pekalongan - Bantarbolang)",
+      "agency_id": "ag-0036",
+      "nilai": 1569246089,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gorong-Gorong Gunung Larang Cs Ruas Jalan Bumiayu - Salem (139)",
+      "agency_id": "ag-0036",
+      "nilai": 731887265,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material / Bahan Jalan di Balai Pengelolaan Jalan Wilayah Tegal 2",
+      "agency_id": "ag-0036",
+      "nilai": 606922470,
+      "tahun": 2022
+    },
+    {
+      "nama": "pengadaan bahan / material jalan lokasi kabupaten pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 431666950,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bahan Material Jalan Wilayah 1 (Kabupaten Cilacap)",
+      "agency_id": "ag-0036",
+      "nilai": 410397086,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material / Bahan Jembatan di Balai Pengelolaan Jalan Wilayah Tegal 2",
+      "agency_id": "ag-0036",
+      "nilai": 344034510,
+      "tahun": 2022
+    }
+  ]
+}

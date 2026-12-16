@@ -1,0 +1,34 @@
+{
+  "id": "vd-0408",
+  "nama": "CV.ALTILA",
+  "n_kontrak": 3,
+  "total_nilai": 3556436704,
+  "rasio_rata_rata": 0.9789,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 3556436704
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Bendung Penggung Desa Karang jati Kecamatan Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 1913952513,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Kolam Olak Bendung Penggung, Kecamatan Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 888862472,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan  Pengaman  Tanggul  Sungai  Dawung  Kelurahan  Pulisen  Kecamatan Boyolali (fisik)",
+      "agency_id": "ag-0005",
+      "nilai": 753621719,
+      "tahun": 2022
+    }
+  ]
+}

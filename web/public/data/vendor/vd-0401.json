@@ -1,28 +1,72 @@
 {
   "id": "vd-0401",
-  "nama": "CV. DIAN PURNAMA",
-  "n_kontrak": 2,
-  "total_nilai": 7884345024,
-  "rasio_rata_rata": 0.8877,
+  "nama": "CV. ALMAIDA",
+  "n_kontrak": 6,
+  "total_nilai": 4649685645,
+  "rasio_rata_rata": 0.9693,
   "instansi": [
     {
-      "agency_id": "ag-0023",
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1626570000
+    },
+    {
+      "agency_id": "ag-0018",
       "n": 2,
-      "nilai": 7884345024
+      "nilai": 1113896520
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 789628125
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 775863000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 343728000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung IBS (Instalasi Bedah Sentral) RSUD dr Gondo Suwarno",
-      "agency_id": "ag-0023",
-      "nilai": 7099828287,
-      "tahun": 2023
+      "nama": "Aspal",
+      "agency_id": "ag-0015",
+      "nilai": 1626570000,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Mendut",
-      "agency_id": "ag-0023",
-      "nilai": 784516737,
-      "tahun": 2023
+      "nama": "Belanja Pengadaan Aspal",
+      "agency_id": "ag-0018",
+      "nilai": 891000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Aspal",
+      "agency_id": "ag-0035",
+      "nilai": 789628125,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN ASPAL DRUM",
+      "agency_id": "ag-0020",
+      "nilai": 775863000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Drum Jalan Wilayah 2 (Kabupaten Banyumas dan Kabupaten Purbalingga)",
+      "agency_id": "ag-0036",
+      "nilai": 343728000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Untuk Pelaksanaan TMMD Reguler",
+      "agency_id": "ag-0018",
+      "nilai": 222896520,
+      "tahun": 2020
     }
   ]
 }

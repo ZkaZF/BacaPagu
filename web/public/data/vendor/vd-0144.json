@@ -1,0 +1,50 @@
+{
+  "id": "vd-0144",
+  "nama": "Bina Artha Perkasa",
+  "n_kontrak": 4,
+  "total_nilai": 26079720783,
+  "rasio_rata_rata": 0.8267,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 11219745032
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 9553846677
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 5306129074
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Konstruksi/Pembelian*) - Bangunan-Pembangunan Gedung ICU (DAK) dan Finishing Gedung IGD (BLUD) Konsolidasi",
+      "agency_id": "ag-0031",
+      "nilai": 9553846677,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan SD Cangkiran",
+      "agency_id": "ag-0033",
+      "nilai": 8076896444,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan ICU dan Ranap",
+      "agency_id": "ag-0007",
+      "nilai": 5306129074,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN PUSKESMAS PLAMONGANSARI (dbhcht)",
+      "agency_id": "ag-0033",
+      "nilai": 3142848588,
+      "tahun": 2020
+    }
+  ]
+}

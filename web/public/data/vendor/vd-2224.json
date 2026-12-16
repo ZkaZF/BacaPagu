@@ -1,0 +1,91 @@
+{
+  "id": "vd-2224",
+  "nama": "CV. MAHARANI",
+  "n_kontrak": 11,
+  "total_nilai": 8689724651,
+  "rasio_rata_rata": 0.8894,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 6,
+      "nilai": 4793349917
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1897153334
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 1632514400
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 366707000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Dermaga Wisata, Pendopo Gathering,dan Fasilitas Sarpras Obwis Pantai Logending",
+      "agency_id": "ag-0012",
+      "nilai": 1995619977,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Dan Pemasangan LPJU Ruas Jalan Kapten Ismail, jalan Hangtuah Kec. Tegal Barat Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 1632514400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Trotoar di Kota Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 997619986,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Rajawetan Kec. Tonjong Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 737704495,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM di Desa Pasir Panjang Kec. Salem Kab.Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 732154898,
+      "tahun": 2021
+    },
+    {
+      "nama": "Hibah JITUT Paket-01 (Kec. Prembun = Gapoktan Tani Manunggal Ds. Tunggalroso, Poktan Makaryo Ds. Sembirkadipaten, Gapoktan Gunungsari Ds. Mulyosri, Poktan Laksana Pelita Ds. Kabuaran)",
+      "agency_id": "ag-0012",
+      "nilai": 604492279,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 3 Karanganyar (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 471692215,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,0 liter/detik di Desa Gandoang Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 427293941,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Muara Kali Jatinegara Desa Pesuruhan Kecamatan Puring",
+      "agency_id": "ag-0012",
+      "nilai": 397778186,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bantuan Sarana Produksi Bawang Putih / Pengadaan Mulsa Bawang Putih",
+      "agency_id": "ag-0011",
+      "nilai": 366707000,
+      "tahun": 2020
+    }
+  ]
+}

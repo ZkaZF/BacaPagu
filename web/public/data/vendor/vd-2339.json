@@ -1,0 +1,40 @@
+{
+  "id": "vd-2339",
+  "nama": "CV. MEDIA KOMUNIKASI",
+  "n_kontrak": 4,
+  "total_nilai": 2484828115,
+  "rasio_rata_rata": 0.9828,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 2484828115
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyapuan dan Pengangkutan Sampah Jalan Protokol Paket 2",
+      "agency_id": "ag-0033",
+      "nilai": 722489730,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyapuan dan Pengangkutan Sampah Jalan Protokol Paket 5",
+      "agency_id": "ag-0033",
+      "nilai": 661654917,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyapuan dan Pengangkutan Sampah Jalan Protokol Paket 4 (Perubahan)",
+      "agency_id": "ag-0033",
+      "nilai": 628420322,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan dan Perawatan Taman Wilayah II",
+      "agency_id": "ag-0033",
+      "nilai": 472263146,
+      "tahun": 2019
+    }
+  ]
+}

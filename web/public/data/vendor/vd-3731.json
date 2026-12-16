@@ -1,0 +1,45 @@
+{
+  "id": "vd-3731",
+  "nama": "CV. Tirta Mandiri Jaya",
+  "n_kontrak": 4,
+  "total_nilai": 1456572862,
+  "rasio_rata_rata": 0.9093,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 872248343
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 584324519
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penambahan Sumur Dalam Terlindungi/Broncaptering kepada BKM SUMBER MAKMUR Desa Piji Kecamatan Dawe Kabupaten Kudus Sambungan Rumah 75 unit SR, Jaringan Perpipaan 1199 Meter, Penambahan Sumur Dalam 1.5 Liter/Detik, Reservoir 25 Meter Kubik, Pompa 1 Unit",
+      "agency_id": "ag-0015",
+      "nilai": 479265415,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi kepada LKM TIRTA ABADI Desa Garung Lor Kecamatan Kaliwungu Kabupaten Kudus. Sumur  1.5 liter/detik, Pompa 1 Unit, reservoir 16 meter kubik, Jaringan Perpipaan 920 meter, Sambungan Rumah 69 unit SR",
+      "agency_id": "ag-0015",
+      "nilai": 392982928,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Kapasitas SPAM Desa Sumberrejo Kec. Gunungwungkal (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 337219673,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Pohgading Kec. Gembong (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 247104846,
+      "tahun": 2021
+    }
+  ]
+}

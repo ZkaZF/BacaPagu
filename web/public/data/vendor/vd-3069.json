@@ -1,0 +1,81 @@
+{
+  "id": "vd-3069",
+  "nama": "CV. RAJAWALI CITRA BANGSA",
+  "n_kontrak": 10,
+  "total_nilai": 9924489048,
+  "rasio_rata_rata": 0.9363,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 8,
+      "nilai": 8459211308
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 1465277740
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jl. Curugsewu - Kalices (DAK)",
+      "agency_id": "ag-0013",
+      "nilai": 2141537586,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Bringinsari - Gentinggunung Kec. Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 1694600697,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rekonstruksi Jl. Kendal - Bandengan (Jl. Laut) Paket 2",
+      "agency_id": "ag-0013",
+      "nilai": 1492540537,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Boja - Campurejo",
+      "agency_id": "ag-0013",
+      "nilai": 996565137,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Jatinem-Kediten",
+      "agency_id": "ag-0013",
+      "nilai": 970030446,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jalan Sidoharjo - Mojotengah",
+      "agency_id": "ag-0003",
+      "nilai": 935031061,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Air Kotor Lainnya",
+      "agency_id": "ag-0003",
+      "nilai": 530246679,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Sunan Katong",
+      "agency_id": "ag-0013",
+      "nilai": 499700932,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ngasinan - Ringinarum",
+      "agency_id": "ag-0013",
+      "nilai": 427746235,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Gorong-gorong Jl. Penyangkringan - PLN",
+      "agency_id": "ag-0013",
+      "nilai": 236489738,
+      "tahun": 2019
+    }
+  ]
+}

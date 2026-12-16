@@ -1,0 +1,81 @@
+{
+  "id": "vd-0945",
+  "nama": "CV. BINTORO",
+  "n_kontrak": 15,
+  "total_nilai": 21679416112,
+  "rasio_rata_rata": 0.9902,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 12,
+      "nilai": 20046747497
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 1632668615
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Onggorawe - Surodadi ( DAK Penugasan )",
+      "agency_id": "ag-0008",
+      "nilai": 4652743703,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Surodadi - Bedono ( DAK Reguler )",
+      "agency_id": "ag-0008",
+      "nilai": 4052323576,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Polder Batu (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 3295405959,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Dukun (lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 1444586446,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Menco - Tedunan (Ruas No. 54)",
+      "agency_id": "ag-0008",
+      "nilai": 966922351,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Purwosari - Morosari (Lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 965572358,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gajah - Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 952800818,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan pasar jebor dalam rangka social distancing untuk penanganan covid-19 (DID)",
+      "agency_id": "ag-0008",
+      "nilai": 929423215,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Gojoyo",
+      "agency_id": "ag-0008",
+      "nilai": 920970775,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Menuju TPA Berahan Kulon",
+      "agency_id": "ag-0008",
+      "nilai": 815165240,
+      "tahun": 2021
+    }
+  ]
+}

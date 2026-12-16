@@ -1,0 +1,34 @@
+{
+  "id": "vd-4592",
+  "nama": "PT. BANGUN COKRO NUG",
+  "n_kontrak": 3,
+  "total_nilai": 8783604179,
+  "rasio_rata_rata": 0.9944,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 8783604179
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas jalan Teras-Krasak",
+      "agency_id": "ag-0005",
+      "nilai": 3287000487,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ampel-Selo",
+      "agency_id": "ag-0005",
+      "nilai": 2960000870,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Pengujian Kendaraan Bermotor",
+      "agency_id": "ag-0005",
+      "nilai": 2536602822,
+      "tahun": 2020
+    }
+  ]
+}

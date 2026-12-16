@@ -1,0 +1,46 @@
+{
+  "id": "vd-2971",
+  "nama": "CV.PUTRANOBO",
+  "n_kontrak": 5,
+  "total_nilai": 3950625535,
+  "rasio_rata_rata": 0.8928,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 3950625535
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Geblug - Candirenggo",
+      "agency_id": "ag-0012",
+      "nilai": 1952171042,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jembatan pada Ruas Jalan Karanggayam - Kebakalan",
+      "agency_id": "ag-0012",
+      "nilai": 730000718,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Drainase Desa Wero (P)",
+      "agency_id": "ag-0012",
+      "nilai": 699000540,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jembatan Dagan dan Sitiadi pada Ruas Jalan Kuwarasan-Puring",
+      "agency_id": "ag-0012",
+      "nilai": 379000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Cuntang Desa Kebagoran Kecamatan Pejagoan (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 190453235,
+      "tahun": 2022
+    }
+  ]
+}

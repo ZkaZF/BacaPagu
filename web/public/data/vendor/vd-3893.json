@@ -1,0 +1,101 @@
+{
+  "id": "vd-3893",
+  "nama": "CV.WAHYU JAYA",
+  "n_kontrak": 20,
+  "total_nilai": 15557389146,
+  "rasio_rata_rata": 0.9713,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 10357534592
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 1799822889
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1435180725
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 794540000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 680325308
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 489985632
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Masjid Gede Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 2831661757,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pusat Wisata Religi ex Pasar Singkil",
+      "agency_id": "ag-0005",
+      "nilai": 2822100526,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sarana Prsasarana Obyek Wisata (DAK FISIK)",
+      "agency_id": "ag-0005",
+      "nilai": 1219714486,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin -Pengadaan Alat Bantu Keamanan (Pengadaan dan Pemasangan Tiang LPJU beserta Lampu LED Ruas DR. Soetomo, Ruas R.A. Kartini, Ruas K.H. Agus Salim",
+      "agency_id": "ag-0024",
+      "nilai": 1172212947,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pilangsari-Rembun",
+      "agency_id": "ag-0005",
+      "nilai": 733279319,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin -Pengadaan Alat Bantu Keamanan (Pengadaan dan Pemasangan Tiang LPJU beseta Lampu LED Ruas Gemolong-Miri-Sumberlawang, Ruas Gemolong-Plupuh-Masaran)",
+      "agency_id": "ag-0024",
+      "nilai": 627609942,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Gudang Pengujian Kendaraan Bermotor",
+      "agency_id": "ag-0005",
+      "nilai": 585426744,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Tempat Kerja Lainnya (Pembangunan Gedung Pusat Pelatihan Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 574722000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Palang Kereta Api di Jl. Gupit - Serut",
+      "agency_id": "ag-0025",
+      "nilai": 489985632,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan dan pemasangan EWS perlintasan sebidang kereta api 1 paket",
+      "agency_id": "ag-0036",
+      "nilai": 485220111,
+      "tahun": 2019
+    }
+  ]
+}

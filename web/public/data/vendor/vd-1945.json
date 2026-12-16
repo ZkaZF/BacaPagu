@@ -1,0 +1,111 @@
+{
+  "id": "vd-1945",
+  "nama": "CV. Karya Jaya",
+  "n_kontrak": 19,
+  "total_nilai": 42988964887,
+  "rasio_rata_rata": 0.8923,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 4,
+      "nilai": 16679032393
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 11109620401
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 8672143892
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 2903623191
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1351245000
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 1102200652
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 603101000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 567998358
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi dan Rekonstruksi Jl. Bandar - Limpung Kec. Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 6872006257,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembuatan Akses Jalan dan Pembangunan Sel TPA Bokong Semar",
+      "agency_id": "ag-0035",
+      "nilai": 5450869287,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Plelen - Kedawung Kec. Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 4195475437,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Koridor Pelabuhan Batang (Jl. Sultan Agung, Jl. Seturi, Jl. Yos Sudarso)",
+      "agency_id": "ag-0003",
+      "nilai": 4049983402,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Jl. Mataram",
+      "agency_id": "ag-0035",
+      "nilai": 3221274605,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Trimulyo ( Lanjutan )",
+      "agency_id": "ag-0008",
+      "nilai": 2903623191,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan BLACANAN - BOYOTELUK KAB.PEKALONGAN",
+      "agency_id": "ag-0018",
+      "nilai": 2824325000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Simego - Kubang",
+      "agency_id": "ag-0018",
+      "nilai": 2460171358,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ambokembang - Kebonsari (Bankeu)",
+      "agency_id": "ag-0018",
+      "nilai": 2322090000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Batursari - Krompeng",
+      "agency_id": "ag-0018",
+      "nilai": 2207967182,
+      "tahun": 2020
+    }
+  ]
+}

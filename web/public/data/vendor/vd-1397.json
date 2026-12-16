@@ -1,0 +1,76 @@
+{
+  "id": "vd-1397",
+  "nama": "CV. ENDOSEMOYO",
+  "n_kontrak": 11,
+  "total_nilai": 6855196802,
+  "rasio_rata_rata": 0.9326,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 11,
+      "nilai": 6855196802
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan/Rehabilitasi Gedung Kantor dan Bangunan Lainnya ( Rehabilitasi Sedang/Berat Rumah Jabatan -Rehab Bangunan Gedung Negara Sederhana - Rumah Dinas Bupati)",
+      "agency_id": "ag-0009",
+      "nilai": 1612897334,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Sarana dan Prasarana SMPN 4 Geyer (DAK FISIK) SMP",
+      "agency_id": "ag-0009",
+      "nilai": 1079996279,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SDN 3 BANJARSARI KEC. KRADENAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 974999718,
+      "tahun": 2023
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Ngraji dan Desa Warukaranganyar Kecamatan Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 540000468,
+      "tahun": 2023
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Crewek Kecamatan Kradenan (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 469999580,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Ds.Katekan",
+      "agency_id": "ag-0009",
+      "nilai": 459000380,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG JAMBAN/TOILET SDN 2 DANYANG KEC. PURWODADI,REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 2 DANYANG KEC. PURWODADI",
+      "agency_id": "ag-0009",
+      "nilai": 455071256,
+      "tahun": 2021
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Ngeluk Kec. Penawangan",
+      "agency_id": "ag-0009",
+      "nilai": 348000011,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 2  TANJUNGREJO (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 334017148,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN N 5 PURWODADI KEC. PURWODADI",
+      "agency_id": "ag-0009",
+      "nilai": 316940722,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-0999",
+  "nama": "CV. BULAN SEKAWAN",
+  "n_kontrak": 4,
+  "total_nilai": 6114777000,
+  "rasio_rata_rata": 0.7824,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 3119000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2995777000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Rehabilitasi SMP Negeri 34 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 1919000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 15 Di Kabupaten Boyolali (SMAN 1 Nogosari, SMAN 1 Teras, SMAN 1 Ampel dan SMAN 1 Cepogo) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1788000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PAKET 3 KABUPATEN SEMARANG ( SLB WAHID HASYIM KAB. SEMARANG), KOTA SALATIGA ( SLB NEGERI SALATIGA), KABUPATEN BOYOLALI ( SLB NEGERI BOYOLALI DAN SLB YKAB PULISEN BOYOLALI KAB. BOYOLALI) DANA ALOKASI KHUSUS (DAK) FISIK BIDANG PEMBINAAN PENDIDIKAN KHUSUS TAHUN ANGGARAN 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1207777000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Kantor dan Balai Kelurahan Genuk Sari",
+      "agency_id": "ag-0033",
+      "nilai": 1200000000,
+      "tahun": 2022
+    }
+  ]
+}

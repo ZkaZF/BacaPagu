@@ -1,0 +1,40 @@
+{
+  "id": "vd-3111",
+  "nama": "CV.REKA YASA",
+  "n_kontrak": 4,
+  "total_nilai": 3365436624,
+  "rasio_rata_rata": 0.9655,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 4,
+      "nilai": 3365436624
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP N 1 Watumalang",
+      "agency_id": "ag-0029",
+      "nilai": 2292117095,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung untuk Bengkel/Hanggar ( Pembangunan Gedung Pengolahan Sampah/Hanggar)",
+      "agency_id": "ag-0029",
+      "nilai": 468819411,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 3 Gondowulan",
+      "agency_id": "ag-0029",
+      "nilai": 350685001,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang guru dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Buntu - Kecamatan Kejajar",
+      "agency_id": "ag-0029",
+      "nilai": 253815117,
+      "tahun": 2021
+    }
+  ]
+}

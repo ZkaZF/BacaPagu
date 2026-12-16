@@ -1,0 +1,40 @@
+{
+  "id": "vd-3970",
+  "nama": "CV. WIRATMO MITRA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 2354528323,
+  "rasio_rata_rata": 0.9352,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 4,
+      "nilai": 2354528323
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Operasional Sisi Barat Zona Aktif TPA",
+      "agency_id": "ag-0032",
+      "nilai": 932332323,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Kawasan Permukiman Kumuh RW.5 Ngentak Kutowinangun Lor (Kutowinangun lor 2)",
+      "agency_id": "ag-0032",
+      "nilai": 904844000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase U-ditch Tipe Terbuka ukuran 40 x 60 x 120",
+      "agency_id": "ag-0032",
+      "nilai": 270979000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan saluran drainase RT 06 RW 06 Kelurahan Dukuh",
+      "agency_id": "ag-0032",
+      "nilai": 246373000,
+      "tahun": 2021
+    }
+  ]
+}

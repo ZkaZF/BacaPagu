@@ -1,0 +1,68 @@
+{
+  "id": "vd-5732",
+  "nama": "SEMBADA",
+  "n_kontrak": 7,
+  "total_nilai": 18448039143,
+  "rasio_rata_rata": 0.7513,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 17583892863
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 556364897
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 307781383
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pengaman Pantai Kota Pekalongan ( Kota Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 9203269550,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Banjaran Kab. Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 4705763820,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK NU Kesesi Dan SMK Muhammadiyah Pencongan Kab. Pekalongan DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1909686335,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Darussalam Subah Kab. Batang DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1084895360,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Screenhouse Kebun Benih TPH Kledung",
+      "agency_id": "ag-0036",
+      "nilai": 680277798,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Blaburan",
+      "agency_id": "ag-0029",
+      "nilai": 556364897,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Siklopo",
+      "agency_id": "ag-0027",
+      "nilai": 307781383,
+      "tahun": 2020
+    }
+  ]
+}

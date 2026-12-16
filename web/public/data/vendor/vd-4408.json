@@ -1,0 +1,57 @@
+{
+  "id": "vd-4408",
+  "nama": "PB KARYA JASA",
+  "n_kontrak": 6,
+  "total_nilai": 12057811178,
+  "rasio_rata_rata": 0.978,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 5,
+      "nilai": 10812505178
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 1245306000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Pemeliharaan Berkala/Rehabilitasi jalan (Khusus kota) - Pemeliharaan Berkala Jalan (DAK)",
+      "agency_id": "ag-0030",
+      "nilai": 4562988319,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Saluran Drainase",
+      "agency_id": "ag-0030",
+      "nilai": 3265637500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan UPTD Puskesmas Giriwoyo 1",
+      "agency_id": "ag-0028",
+      "nilai": 1245306000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Objek Pariwisata Unggulan ( Pembangunan Rest Area )",
+      "agency_id": "ag-0030",
+      "nilai": 1049315761,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Peningkatan Jalan Kampung Malanggaten Kelurahan Rejowinangun Utara KOTA MAGELANG (BANPROV)",
+      "agency_id": "ag-0030",
+      "nilai": 979889541,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya sub kegiatan Penyediaan Sarana Penunjang Pelayanan KB",
+      "agency_id": "ag-0030",
+      "nilai": 954674057,
+      "tahun": 2023
+    }
+  ]
+}

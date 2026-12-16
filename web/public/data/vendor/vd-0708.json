@@ -1,46 +1,52 @@
 {
   "id": "vd-0708",
-  "nama": "CV Maheswara",
-  "n_kontrak": 5,
-  "total_nilai": 1982303062,
-  "rasio_rata_rata": 0.969,
+  "nama": "CV. Baja Hitam",
+  "n_kontrak": 6,
+  "total_nilai": 5726867875,
+  "rasio_rata_rata": 0.9778,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 5,
-      "nilai": 1982303062
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 5726867875
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Tangki Septik Skala Individual Desa Cindaga, Desa Tumiyang dan Desa Kaliwedi Kec. Kebasen",
-      "agency_id": "ag-0002",
-      "nilai": 628919080,
+      "nama": "Belanja Pemeliharaan Rumah Dinas Bupati",
+      "agency_id": "ag-0009",
+      "nilai": 2626416084,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SDN 1 NAMBUHAN KEC. PURWODADI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1486817679,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SMPN 1 Purwojati",
-      "agency_id": "ag-0002",
-      "nilai": 415250000,
+      "nama": "Pembangunan Talud Ruas Jalan Karangsari - Menduran Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 589366846,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SD N 1 Kranji, Purwokerto Timur",
-      "agency_id": "ag-0002",
-      "nilai": 396445575,
+      "nama": "Peningkatan Jaringan Irigasi DI Jangkungharjo Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 543350437,
       "tahun": 2023
     },
     {
-      "nama": "[#] Pembangunan Drainase Lingkungan Wilayah Kel. Purwokerto Wetan Kec. Purwokerto Timur",
-      "agency_id": "ag-0002",
-      "nilai": 297489878,
-      "tahun": 2023
+      "nama": "Pembangunan  Talud Jalan Ruas Karangsari  Menduran Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 241500240,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Tangki Septik Skala Individual Desa Kramat Kec. Kembaran",
-      "agency_id": "ag-0002",
-      "nilai": 244198529,
-      "tahun": 2023
+      "nama": "Pembangunan Talud Ruas Jalan Menduran-Lemahputih Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 239416589,
+      "tahun": 2022
     }
   ]
 }

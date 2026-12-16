@@ -1,0 +1,58 @@
+{
+  "id": "vd-3695",
+  "nama": "cv. tiara nusa",
+  "n_kontrak": 7,
+  "total_nilai": 4517918017,
+  "rasio_rata_rata": 0.8406,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 7,
+      "nilai": 4517918017
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SDN Kasepuhan 06 Kec. Batang (DAK 2023)",
+      "agency_id": "ag-0003",
+      "nilai": 1138999792,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Siandul Desa Wonotunggal Kecamatan Wonotunggal",
+      "agency_id": "ag-0003",
+      "nilai": 798481593,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Semampir 02 Kec. Reban",
+      "agency_id": "ag-0003",
+      "nilai": 643105619,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Aji Andap Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 637945510,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Klilingan Desa Pecalungan Kec. Pecalungan",
+      "agency_id": "ag-0003",
+      "nilai": 526029557,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Wadas Atas Desa Tambahrejo Kecamatan Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 426400516,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Kasepuhan 05 Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 346955430,
+      "tahun": 2021
+    }
+  ]
+}

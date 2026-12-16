@@ -1,0 +1,70 @@
+{
+  "id": "vd-5563",
+  "nama": "PT. TUNAS HARAPAN JAYA BARU",
+  "n_kontrak": 9,
+  "total_nilai": 56485481011,
+  "rasio_rata_rata": 0.994,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 9,
+      "nilai": 56485481011
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Mranggen - Bulusari (Ruas No. 02) (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 9909547641,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan IPAL TPA Berahan Kulon",
+      "agency_id": "ag-0008",
+      "nilai": 9647967156,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan TPA Berahan Kulon (Ruas No. 17)(lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 9576724002,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Jalan",
+      "agency_id": "ag-0008",
+      "nilai": 5988814717,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Utama Jl. Demak-Moro Desa Purworejo (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 4987427070,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan pasar mranggen tahap 6",
+      "agency_id": "ag-0008",
+      "nilai": 4977580143,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Saluran Sekunder D.I. Pelayaran Buyaran (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 4143353279,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembuatan sel sampah (Zona 6) TPA Berahan Kulon dan Kelengkapannya",
+      "agency_id": "ag-0008",
+      "nilai": 3873220669,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Keluar Depan Masjid Purwosari Sayung (lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 3380846334,
+      "tahun": 2019
+    }
+  ]
+}

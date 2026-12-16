@@ -1,0 +1,44 @@
+{
+  "id": "vd-2870",
+  "nama": "CV PRIMERA GLOBAL MEDIA",
+  "n_kontrak": 3,
+  "total_nilai": 1767804500,
+  "rasio_rata_rata": 0.91,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 688050000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 618590500
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 461164000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sarana dan Prasarana Pelaksanaan Seleksi CPNS/CASN Tahun 2020",
+      "agency_id": "ag-0017",
+      "nilai": 688050000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pelaksanaan Ujian CPNS Tahun 2019 (SKD)",
+      "agency_id": "ag-0023",
+      "nilai": 618590500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Sewa Peralatan dan Mesin",
+      "agency_id": "ag-0013",
+      "nilai": 461164000,
+      "tahun": 2021
+    }
+  ]
+}

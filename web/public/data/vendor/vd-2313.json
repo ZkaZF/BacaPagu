@@ -1,0 +1,39 @@
+{
+  "id": "vd-2313",
+  "nama": "CV Martinn Bintang Pradikas",
+  "n_kontrak": 3,
+  "total_nilai": 2556224237,
+  "rasio_rata_rata": 0.9882,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1706443342
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 849780895
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Curug",
+      "agency_id": "ag-0002",
+      "nilai": 959164224,
+      "tahun": 2020
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI CIGEDOG 04 KECAMATAN KERSANA",
+      "agency_id": "ag-0006",
+      "nilai": 849780895,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karangkemiri - Winduaji",
+      "agency_id": "ag-0002",
+      "nilai": 747279118,
+      "tahun": 2020
+    }
+  ]
+}

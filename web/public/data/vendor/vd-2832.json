@@ -1,0 +1,46 @@
+{
+  "id": "vd-2832",
+  "nama": "CV. PRASTIMIARSO",
+  "n_kontrak": 5,
+  "total_nilai": 13229394481,
+  "rasio_rata_rata": 0.9636,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 13229394481
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bangunan Gedung Kantor Permanen - Pembangunan Gedung DPRD dan Gedung OPD (lok Gerilya Sudirman)",
+      "agency_id": "ag-0002",
+      "nilai": 9015996000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Peralatan Studio Visual - Pengadaan Videtron Di Kecamatan Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 1578900000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 1 Purwokerto",
+      "agency_id": "ag-0002",
+      "nilai": 1400820000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Data Center",
+      "agency_id": "ag-0002",
+      "nilai": 941254154,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 2 Sikapat, Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 292424327,
+      "tahun": 2023
+    }
+  ]
+}

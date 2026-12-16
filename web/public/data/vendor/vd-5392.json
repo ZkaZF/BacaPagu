@@ -1,0 +1,63 @@
+{
+  "id": "vd-5392",
+  "nama": "PT. SEMARANG JAYA PERKASA",
+  "n_kontrak": 7,
+  "total_nilai": 4171310559,
+  "rasio_rata_rata": 0.9221,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 3858612272
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 312698287
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Kebersihan / Cleaning Service Bapenda Provinsi Jawa Tengah Paket 1.1 (Kantor Pusat dan Rumah Dinas Bapenda Provinsi Jawa Tengah, UPPD Kota Semarang 1, UPPD Kota Semarang 2, UPPD Kota Semarang 3)",
+      "agency_id": "ag-0036",
+      "nilai": 1711009529,
+      "tahun": 2020
+    },
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Kebersihan / Cleaning Service Bapenda Provinsi Jawa Tengah Paket 1.2 (UPPD Kabupaten Semarang, UPPD Kota Salatiga, UPPD Kabupaten Kendal, UPPD Kabupaten Demak)",
+      "agency_id": "ag-0036",
+      "nilai": 1002060549,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan pada Dinas Perindustrian dan Perdagangan Provinsi Jawa Tengah bulan Maret s/d Desember 2021",
+      "agency_id": "ag-0036",
+      "nilai": 485066771,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan/Cleaning Service (outsourcing)",
+      "agency_id": "ag-0004",
+      "nilai": 312698287,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan (Cleaning Service) 11 bulan",
+      "agency_id": "ag-0036",
+      "nilai": 255453315,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja upah tenaga kerja cleaning service",
+      "agency_id": "ag-0036",
+      "nilai": 240356862,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Tenaga Outsourcing Kebersihan UPPD Kabupaten Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 164665246,
+      "tahun": 2019
+    }
+  ]
+}

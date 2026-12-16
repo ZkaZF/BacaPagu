@@ -1,0 +1,62 @@
+{
+  "id": "vd-1956",
+  "nama": "CV. KARYA MESEM MANDIRI",
+  "n_kontrak": 6,
+  "total_nilai": 5445919731,
+  "rasio_rata_rata": 0.7944,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 4447835209
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 583342536
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 414741986
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Infrastruktur Pengendali Banjir Sungai Dandang Gondang WS Pemali Comal Kab. Brebes (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 2600716006,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ketanggungan - Kersana - Bantarsari (112)",
+      "agency_id": "ag-0036",
+      "nilai": 1063993221,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Cikeusal (Lanjutan) Kab. Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 783125982,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Gunung Tiga Kec. Paguyangan",
+      "agency_id": "ag-0006",
+      "nilai": 414741986,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SD Negeri Sidamulya 01 Kec. Warureja, 2 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 358571736,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Perpustakaan Sekolah SD Negeri Prupuk Utara 01 - DAK; Rehabilitasi Ruang Guru SD Negeri Prupuk Utara 01 - DAK;  Rehabilitasi Ruang Kepala Sekolah/Pimpinan SD Negeri Prupuk Utara 01 - DAK",
+      "agency_id": "ag-0026",
+      "nilai": 224770800,
+      "tahun": 2022
+    }
+  ]
+}

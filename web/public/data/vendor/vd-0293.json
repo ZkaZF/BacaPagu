@@ -1,0 +1,76 @@
+{
+  "id": "vd-0293",
+  "nama": "CV. ADISARANA UTAMA",
+  "n_kontrak": 13,
+  "total_nilai": 16801910341,
+  "rasio_rata_rata": 0.9688,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 13,
+      "nilai": 16801910341
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Pagar, Halaman dan Tempat Parkir",
+      "agency_id": "ag-0009",
+      "nilai": 4623087471,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas TOKO - WATUPAWON",
+      "agency_id": "ag-0009",
+      "nilai": 2710471031,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Ngrandah Winong Kec Toroh (DAK Bidang Irigasi Tahun 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 2150875051,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Laboratorium Kesehatan Daerah (DAK TA. 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 1877400088,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkatkerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 6 Purwodadi,Rehabilitasi ruang perpustakaan dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 6 Purwodadi,Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 6 Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 1402703778,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 2 CINGKRONG KEC. PURWODADI,PEMBANGUNAN RUANG PERPUSTAKAAN SDN 2 CINGKRONG KEC. PURWODADI,PEMBANGUNAN RUANG UKS SDN 2 CINGKRONG KEC. PURWODADI,REHABILITASI RUANG JAMBAN/TOILET SDN 2 CINGKRONG KEC. PURWODADI",
+      "agency_id": "ag-0009",
+      "nilai": 861984591,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Sarana Prasarana BBI Karangasem",
+      "agency_id": "ag-0009",
+      "nilai": 685200130,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Pusat Kuliner Eks. Pasar Pagi",
+      "agency_id": "ag-0009",
+      "nilai": 607500510,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Gedung Kantor BPPKAD",
+      "agency_id": "ag-0009",
+      "nilai": 566551599,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Karangsari - Lemahputih R.225",
+      "agency_id": "ag-0009",
+      "nilai": 380960413,
+      "tahun": 2020
+    }
+  ]
+}

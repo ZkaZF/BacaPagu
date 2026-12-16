@@ -1,0 +1,40 @@
+{
+  "id": "vd-3158",
+  "nama": "CV. RISNA SALAM",
+  "n_kontrak": 4,
+  "total_nilai": 2822843816,
+  "rasio_rata_rata": 0.8493,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 4,
+      "nilai": 2822843816
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd. Janggan Kec.Lasem ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 1415726603,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Magersari Kec. Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 640263877,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Logung Kec. Sumber (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 387660437,
+      "tahun": 2023
+    },
+    {
+      "nama": "-     Rekonsiliasi/Integrasi Pegaraman Desa Tunggul Sari",
+      "agency_id": "ag-0022",
+      "nilai": 379192899,
+      "tahun": 2019
+    }
+  ]
+}

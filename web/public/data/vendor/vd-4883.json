@@ -1,0 +1,44 @@
+{
+  "id": "vd-4883",
+  "nama": "PT. HAS ENVIRONMENTAL",
+  "n_kontrak": 3,
+  "total_nilai": 3601422000,
+  "rasio_rata_rata": 0.9619,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 1288012000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 1286780000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1026630000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Alat Pemantau Air Onlimo",
+      "agency_id": "ag-0007",
+      "nilai": 1288012000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Alat/Sistem Pemantauan Kualitas Air Secara Kontinyu, Otomatis, dan Online (ONLIMO)",
+      "agency_id": "ag-0014",
+      "nilai": 1286780000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Alat/Sistem Pemantauan Kualitas Air Secara Kontinyu, Otomatis, dan Online (Onlimo)",
+      "agency_id": "ag-0004",
+      "nilai": 1026630000,
+      "tahun": 2021
+    }
+  ]
+}

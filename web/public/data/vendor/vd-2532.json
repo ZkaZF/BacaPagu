@@ -1,0 +1,101 @@
+{
+  "id": "vd-2532",
+  "nama": "CV. MUTIARA",
+  "n_kontrak": 14,
+  "total_nilai": 25277100120,
+  "rasio_rata_rata": 0.9644,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 18482013227
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 2860413850
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 2488250968
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 963329849
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 290781310
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 192310916
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tanjungsari-Sawahan",
+      "agency_id": "ag-0005",
+      "nilai": 4902290405,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bade-Batangan",
+      "agency_id": "ag-0005",
+      "nilai": 4884061416,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tompak - Cepogo (BANKEU)",
+      "agency_id": "ag-0005",
+      "nilai": 4864135749,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN SARANA DAN PRASARANA PENDUKUNG WISATA DI KAMPUNG WISATA BERGAS LOR",
+      "agency_id": "ag-0023",
+      "nilai": 2860413850,
+      "tahun": 2023
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Revitalisasi Pasar Juwangi Kabupaten Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 2348472532,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Serba Guna Desa Sumur Kec. Musuk",
+      "agency_id": "ag-0005",
+      "nilai": 992992449,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Damarjati  Peron (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 972117104,
+      "tahun": 2019
+    },
+    {
+      "nama": "Aspal Jalan Pulosari Campursari-Ngandam Sikunang Dusun Pulosari Kecamatan Kejajar",
+      "agency_id": "ag-0029",
+      "nilai": 963329849,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pustu Bandengan Puskesmas Kendal II",
+      "agency_id": "ag-0013",
+      "nilai": 711659845,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi Saluran Pasar Limbangan",
+      "agency_id": "ag-0013",
+      "nilai": 494256314,
+      "tahun": 2022
+    }
+  ]
+}

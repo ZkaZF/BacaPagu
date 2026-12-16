@@ -1,0 +1,76 @@
+{
+  "id": "vd-3602",
+  "nama": "CV. Surya Mandiri",
+  "n_kontrak": 11,
+  "total_nilai": 4624012123,
+  "rasio_rata_rata": 0.9395,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 11,
+      "nilai": 4624012123
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas dan Rehabilitasi Sedang/Berat Laboratorium IPA SMP NEGERI 3 KESESI",
+      "agency_id": "ag-0018",
+      "nilai": 572807000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban)  SD Negeri 01 Sidomulyo",
+      "agency_id": "ag-0018",
+      "nilai": 508433740,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Toilet (Jamban) beserta Sanitasinya, Rehabilitasi Toilet (Jamban), Ruang Guru dan Kepala Sekolah, dan Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang beserta Sanitasinya dan Perabotnya TK Negeri Pembina Kecamatan Karanganyar",
+      "agency_id": "ag-0018",
+      "nilai": 493345946,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Ruang Guru SD Negeri 01 Sengare",
+      "agency_id": "ag-0018",
+      "nilai": 485005597,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jembatan Sorosido",
+      "agency_id": "ag-0018",
+      "nilai": 465609743,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Kawasan Lapangan Capgawen",
+      "agency_id": "ag-0018",
+      "nilai": 415976138,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SMP Satu Atap Timbangsari",
+      "agency_id": "ag-0018",
+      "nilai": 371022443,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dan toilet (jamban) SD NEGERI 02 SAWANGAN (DAK SD)",
+      "agency_id": "ag-0018",
+      "nilai": 370974000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pusat Jajanan/ Kuliner di OW Linggoasri dan Buper",
+      "agency_id": "ag-0018",
+      "nilai": 364269335,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perkuatan tebing Sungai Sengkarang dukuh Paesan Kelurahan Kedungwuni Barat Kecamatan Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 348103941,
+      "tahun": 2019
+    }
+  ]
+}

@@ -3,21 +3,21 @@
   "nama": "Pemda Kota Semarang",
   "tipe": "kota",
   "wilayah": "Jawa Tengah",
-  "n_paket": 107,
-  "total_nilai": 258666239675,
+  "n_paket": 796,
+  "total_nilai": 1647409717197,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.1763,
+      "nilai": 0.0602,
       "skor": 0.0,
-      "n": 107,
+      "n": 796,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.1495,
+      "nilai": 0.1784,
       "skor": 0.0,
-      "n": 107,
+      "n": 796,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1541",
-      "nilai": 45596378073,
-      "porsi": 0.1763,
+      "vendor_id": "vd-5417",
+      "nilai": 99132148219,
+      "porsi": 0.0602,
       "n": 1
     },
     {
-      "vendor_id": "vd-1453",
-      "nilai": 19111995595,
-      "porsi": 0.0739,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0473",
-      "nilai": 16111517830,
-      "porsi": 0.0623,
+      "vendor_id": "vd-5393",
+      "nilai": 74083510861,
+      "porsi": 0.045,
       "n": 2
     },
     {
-      "vendor_id": "vd-1167",
-      "nilai": 13214851770,
-      "porsi": 0.0511,
-      "n": 3
+      "vendor_id": "vd-5124",
+      "nilai": 68285637726,
+      "porsi": 0.0415,
+      "n": 2
     },
     {
-      "vendor_id": "vd-1258",
-      "nilai": 12384886690,
-      "porsi": 0.0479,
-      "n": 1
+      "vendor_id": "vd-5326",
+      "nilai": 62109545682,
+      "porsi": 0.0377,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-4617",
+      "nilai": 37997426891,
+      "porsi": 0.0231,
+      "n": 2
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 258,
+      "nilai": 411963393494
+    },
+    {
+      "tahun": 2020,
+      "n": 89,
+      "nilai": 245862420690
+    },
+    {
+      "tahun": 2021,
+      "n": 193,
+      "nilai": 342944536792
+    },
+    {
+      "tahun": 2022,
+      "n": 149,
+      "nilai": 387973126546
+    },
     {
       "tahun": 2023,
       "n": 107,
@@ -74,63 +94,63 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Belanja Modal Gedung",
+      "vendor_id": "vd-5417",
+      "nilai": 99132148219,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material ATBL (loco) Katalog Lokal",
+      "vendor_id": "vd-5393",
+      "nilai": 72020015177,
+      "tahun": 2020
+    },
+    {
       "nama": "Pekerjaan Pembangunan Gedung 12 Lantai Tahap 1",
-      "vendor_id": "vd-1541",
+      "vendor_id": "vd-5124",
       "nilai": 45596378073,
       "tahun": 2023
     },
     {
+      "nama": "Pembangunan Kawasan Pasar Johar Tahap III/Segmen Alun-Alun Pasar Johar",
+      "vendor_id": "vd-5524",
+      "nilai": 30363247162,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Akses Perguruan Tinggi Jangli UNDIP",
+      "vendor_id": "vd-4667",
+      "nilai": 27782148798,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Sistem Polder TawangMas - Madukoro",
+      "vendor_id": "vd-5326",
+      "nilai": 27278281597,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Rawat Inap Kelas III (Gedung Sadewa)",
+      "vendor_id": "vd-5124",
+      "nilai": 22689259653,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket Pembangunan Sentra IKM",
+      "vendor_id": "vd-5326",
+      "nilai": 21550000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sirkuit Mijen Tahap II (1 kegiatan)",
+      "vendor_id": "vd-4764",
+      "nilai": 19525007004,
+      "tahun": 2019
+    },
+    {
       "nama": "Pembangunan Jalan Jangli - UNDIP",
-      "vendor_id": "vd-1453",
+      "vendor_id": "vd-4617",
       "nilai": 19111995595,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung IGD Terpadu Tahap 2",
-      "vendor_id": "vd-1258",
-      "nilai": 12384886690,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rekonstruksi Jembatan Bendosari",
-      "vendor_id": "vd-0473",
-      "nilai": 11571162923,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Palir - Mangkang",
-      "vendor_id": "vd-1587",
-      "nilai": 10585208470,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pengadaan Bahan Baku Material",
-      "vendor_id": "vd-0813",
-      "nilai": 8798376150,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Mulawarman",
-      "vendor_id": "vd-1383",
-      "nilai": 8623982715,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Unit Sekolah Baru ( USB ) SMPN 16 Semarang",
-      "vendor_id": "vd-1167",
-      "nilai": 8250000000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Rumah Sakit Tipe D Tahap IV (DAU)",
-      "vendor_id": "vd-0251",
-      "nilai": 6835680548,
-      "tahun": 2023
-    },
-    {
-      "nama": ",pembangunan UPTD puskesmas kagok (DAK)",
-      "vendor_id": "vd-0365",
-      "nilai": 6567867444,
       "tahun": 2023
     }
   ]

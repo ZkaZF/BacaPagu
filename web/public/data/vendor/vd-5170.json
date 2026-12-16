@@ -1,0 +1,39 @@
+{
+  "id": "vd-5170",
+  "nama": "PT. Nasmoco Bahana Motor",
+  "n_kontrak": 3,
+  "total_nilai": 4531245000,
+  "rasio_rata_rata": 0.9697,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 3941245000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 590000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan kendaraan khusus(Crane/Mobil Tangga)",
+      "agency_id": "ag-0001",
+      "nilai": 2468345000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Kendaraan Bermotor Khusus ( Ambulan Transport)",
+      "agency_id": "ag-0001",
+      "nilai": 1472900000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Ambulance",
+      "agency_id": "ag-0007",
+      "nilai": 590000000,
+      "tahun": 2019
+    }
+  ]
+}

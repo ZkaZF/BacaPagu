@@ -1,22 +1,39 @@
 {
   "id": "vd-0696",
-  "nama": "CV. MADYA DIMANTA",
-  "n_kontrak": 1,
-  "total_nilai": 2407230796,
-  "rasio_rata_rata": 0.9581,
+  "nama": "CV. BAGAS",
+  "n_kontrak": 3,
+  "total_nilai": 810813916,
+  "rasio_rata_rata": 0.8376,
   "instansi": [
     {
-      "agency_id": "ag-0010",
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 612813916
+    },
+    {
+      "agency_id": "ag-0036",
       "n": 1,
-      "nilai": 2407230796
+      "nilai": 198000000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengadaan Permakanan Bagi PMKS Lainya",
-      "agency_id": "ag-0010",
-      "nilai": 2407230796,
-      "tahun": 2023
+      "nama": "Penataan Lapangan Gor Wijaya Kusuma Cilacap (Jl. Kendeng)",
+      "agency_id": "ag-0007",
+      "nilai": 396800000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Taman dan Pohon di Obyek Wisata Air Panas Cipari",
+      "agency_id": "ag-0007",
+      "nilai": 216013916,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fasilitasi sarana produksi jeruk",
+      "agency_id": "ag-0036",
+      "nilai": 198000000,
+      "tahun": 2019
     }
   ]
 }

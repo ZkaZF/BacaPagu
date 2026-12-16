@@ -1,0 +1,51 @@
+{
+  "id": "vd-3664",
+  "nama": "CV. TATA KONSTRUKSI",
+  "n_kontrak": 5,
+  "total_nilai": 2735610246,
+  "rasio_rata_rata": 0.8732,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1420381187
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 4,
+      "nilai": 1315229059
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 18 Kabupaten Jepara (SMAN 1 Mlonggo Kab. Jepara dan SMAN 1 Kembang Kab. Jepara) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1420381187,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd. Tumbun Kec.Pancur ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 437322693,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Gegunung Kulon Kec. Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 377610871,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Tasikharjo Kec. Kaliori (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 253965390,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Doropayung Kec. Pancur (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 246330105,
+      "tahun": 2023
+    }
+  ]
+}

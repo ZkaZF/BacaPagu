@@ -1,0 +1,91 @@
+{
+  "id": "vd-2802",
+  "nama": "CV. PITOYO",
+  "n_kontrak": 11,
+  "total_nilai": 8594661174,
+  "rasio_rata_rata": 0.9143,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 2900204240
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 2163792903
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 1971182993
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1559481038
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Tahap III Puskesmas Kesugihan I (DAU Spesifik)",
+      "agency_id": "ag-0007",
+      "nilai": 2434435408,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Polsek Purwokerto Selatan Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1971182993,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Panti Eks Psikotik dan Perbatasan Cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 1171650937,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirto Mulyo Desa Jatiwangsan, Kecamatan Kemiri)",
+      "agency_id": "ag-0021",
+      "nilai": 597348650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Purwosari",
+      "agency_id": "ag-0021",
+      "nilai": 524149423,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan di desa :  Waled, Gesikan, Bedono Pageron",
+      "agency_id": "ag-0021",
+      "nilai": 483433017,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Gedung Kantor Eks Dekranasda Purwokerto (Tender Ulang)",
+      "agency_id": "ag-0036",
+      "nilai": 387830101,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Perdesaan (DAK) Paket 4",
+      "agency_id": "ag-0021",
+      "nilai": 314118523,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SMPN 5 Cilacap (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 254767343,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Prigelan Kecamatan Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 244743290,
+      "tahun": 2022
+    }
+  ]
+}

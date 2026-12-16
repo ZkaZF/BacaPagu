@@ -1,0 +1,52 @@
+{
+  "id": "vd-3647",
+  "nama": "CV. TANJUNG TIRTA ARTA",
+  "n_kontrak": 6,
+  "total_nilai": 22856700831,
+  "rasio_rata_rata": 0.9445,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 22856700831
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Pulokulon - Tuko R.55 Kecamatan Pulokulon Kabupaten Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 8606528112,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Tegowanu-Tunjungharjo R.37",
+      "agency_id": "ag-0009",
+      "nilai": 6624822008,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas JONO - SELO",
+      "agency_id": "ag-0009",
+      "nilai": 3144500505,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas TEGOWANU - TANGGUNGHARJO",
+      "agency_id": "ag-0009",
+      "nilai": 3131662909,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Dalam Kota Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 886226573,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruas Jalan Jeketro - Karangrayung Kec. Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 462960724,
+      "tahun": 2023
+    }
+  ]
+}

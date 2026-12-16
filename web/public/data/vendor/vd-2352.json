@@ -1,0 +1,34 @@
+{
+  "id": "vd-2352",
+  "nama": "CV. MEGA MUSTIKA",
+  "n_kontrak": 3,
+  "total_nilai": 3201165440,
+  "rasio_rata_rata": 0.9825,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 3201165440
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Embung Kalangrejo Kec. Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 1333332987,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI EMBUNG BEJIREJO KEC.KUNDURAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 982289569,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tawangrejo - Bergolo Kec. Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 885542884,
+      "tahun": 2019
+    }
+  ]
+}

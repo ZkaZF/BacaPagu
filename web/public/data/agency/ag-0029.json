@@ -3,21 +3,21 @@
   "nama": "Pemda Kabupaten Wonosobo",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 67,
-  "total_nilai": 92303764799,
-  "skor": 16,
+  "n_paket": 495,
+  "total_nilai": 690695848283,
+  "skor": 22,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.1343,
+      "nilai": 0.0411,
       "skor": 0.0,
-      "n": 67,
+      "n": 495,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.3582,
-      "skor": 0.3955,
-      "n": 67,
+      "nilai": 0.4081,
+      "skor": 0.5202,
+      "n": 495,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1255",
-      "nilai": 12394287621,
-      "porsi": 0.1343,
+      "vendor_id": "vd-3382",
+      "nilai": 28418203380,
+      "porsi": 0.0411,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-3926",
+      "nilai": 26401384204,
+      "porsi": 0.0382,
+      "n": 8
+    },
+    {
+      "vendor_id": "vd-5576",
+      "nilai": 26192435681,
+      "porsi": 0.0379,
       "n": 2
     },
     {
-      "vendor_id": "vd-0415",
-      "nilai": 9025088392,
-      "porsi": 0.0978,
+      "vendor_id": "vd-5384",
+      "nilai": 13726615779,
+      "porsi": 0.0199,
       "n": 2
     },
     {
-      "vendor_id": "vd-0042",
-      "nilai": 5340100778,
-      "porsi": 0.0579,
-      "n": 2
-    },
-    {
-      "vendor_id": "vd-0111",
-      "nilai": 4449625227,
-      "porsi": 0.0482,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0364",
-      "nilai": 3967566753,
-      "porsi": 0.043,
-      "n": 1
+      "vendor_id": "vd-3438",
+      "nilai": 13713721331,
+      "porsi": 0.0199,
+      "n": 4
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 160,
+      "nilai": 196714384706
+    },
+    {
+      "tahun": 2020,
+      "n": 56,
+      "nilai": 71003301173
+    },
+    {
+      "tahun": 2021,
+      "n": 113,
+      "nilai": 148346239045
+    },
+    {
+      "tahun": 2022,
+      "n": 99,
+      "nilai": 182328158560
+    },
     {
       "tahun": 2023,
       "n": 67,
@@ -74,63 +94,63 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Rehab /Pemeliharaan Berkala Jalan Sapuran - Kaliwiro (129)",
+      "vendor_id": "vd-5576",
+      "nilai": 15994375068,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Ngalian - Kalidadap",
+      "vendor_id": "vd-5086",
+      "nilai": 10338471961,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan di Ruas No. 89 Jl. Rake Garung (Garung - Kejajar) Kecamatan Kejajar, Peningkatan Jalan di Ruas No. 90 JL. Rake Panangkaran (PLN - Dieng Wetan) Kecamatan Kejajar, Peningkatan jalan di ruas No. 103 JL. Rake Sanjaya Kec. Kejajar",
+      "vendor_id": "vd-5576",
+      "nilai": 10198060613,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Keseneng di Ruas 118 Keseneng-Candiyasan Kabupaten Wonosobo",
+      "vendor_id": "vd-5807",
+      "nilai": 9710000000,
+      "tahun": 2022
+    },
+    {
       "nama": "Pembangunan Mall Pelayanan Publik",
-      "vendor_id": "vd-1255",
+      "vendor_id": "vd-3926",
       "nilai": 9353163940,
       "tahun": 2023
     },
     {
+      "nama": "Pembangunan Gedung Pemerintahan di Blok Sariaji",
+      "vendor_id": "vd-3382",
+      "nilai": 9307023047,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pasar Sapuran",
+      "vendor_id": "vd-3382",
+      "nilai": 9299099300,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan di Ruas No. 39 Jl. Soepardjo Rustam  (Andongsili - Madukoro) Kecamatan Wonosobo",
+      "vendor_id": "vd-5190",
+      "nilai": 8834560850,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Wadaslintang - Lancar",
+      "vendor_id": "vd-0970",
+      "nilai": 8051050769,
+      "tahun": 2019
+    },
+    {
       "nama": "Pembangunan Amenitas dan Atraksi Taman Rekreasi Kalianget",
-      "vendor_id": "vd-0415",
+      "vendor_id": "vd-1304",
       "nilai": 8045798792,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi/Pemeliharaan Berkala Jalan Kaliwiro - Wadaslintang (191) (Non Aspal)",
-      "vendor_id": "vd-0042",
-      "nilai": 4665235939,
-      "tahun": 2023
-    },
-    {
-      "nama": "PENGADAAN PEMBANGUNAN VENUE GOR WONOLELO TAHAP II",
-      "vendor_id": "vd-0111",
-      "nilai": 4449625227,
-      "tahun": 2023
-    },
-    {
-      "nama": "PEMBANGUNAN RUMAH KEMASAN DAN PUSAT PENGEMBANGAN SENTRA IKM KABUPATEN WONOSOBO",
-      "vendor_id": "vd-0364",
-      "nilai": 3967566753,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi/Pemeliharaan Berkala Jalan Keseneng - Candiyasan (118) (Non Aspal)",
-      "vendor_id": "vd-1077",
-      "nilai": 3527134773,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penanganan Long Segment Kembaran - Banyumudal (Non Aspal)",
-      "vendor_id": "vd-1255",
-      "nilai": 3041123681,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Taman Kuliner dan Creative Center",
-      "vendor_id": "vd-0513",
-      "nilai": 2989594623,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Jalan Lingkar Selatan Kertek (Non Aspal)",
-      "vendor_id": "vd-1534",
-      "nilai": 2959115605,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penanganan Long Segment Ruas Ropoh - Banyumudal (Non Aspal)",
-      "vendor_id": "vd-0207",
-      "nilai": 2584507755,
       "tahun": 2023
     }
   ]

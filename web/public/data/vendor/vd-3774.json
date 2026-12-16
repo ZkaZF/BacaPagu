@@ -1,0 +1,39 @@
+{
+  "id": "vd-3774",
+  "nama": "CV. TRI MANUNGGAL SEMPURNA",
+  "n_kontrak": 3,
+  "total_nilai": 1808738558,
+  "rasio_rata_rata": 0.8422,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 1360282436
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 448456122
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Jl. Ir. Sutami (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 964794425,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Gorong-gorong Cilongkrang, Cs (Gorong-gorong Cilongkrang I Ruas Sidareja-Cukangleuleus ; Gorong-gorong Cilongkrang II Ruas Sidareja-Cukangleuleus ; Gorong-gorong Cilongkrang IV Ruas Sidareja-Cukangleuleus)",
+      "agency_id": "ag-0036",
+      "nilai": 448456122,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Doplang Kecamatan Adipala",
+      "agency_id": "ag-0007",
+      "nilai": 395488011,
+      "tahun": 2019
+    }
+  ]
+}

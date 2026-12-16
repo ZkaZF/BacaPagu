@@ -1,44 +1,46 @@
 {
   "id": "vd-1263",
-  "nama": "CV. WIJAYA KUSUMA",
-  "n_kontrak": 3,
-  "total_nilai": 16580700075,
-  "rasio_rata_rata": 0.9909,
+  "nama": "CV. DIENG PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 4817191713,
+  "rasio_rata_rata": 0.9947,
   "instansi": [
     {
-      "agency_id": "ag-0031",
-      "n": 1,
-      "nilai": 13534075259
-    },
-    {
-      "agency_id": "ag-0008",
-      "n": 1,
-      "nilai": 2275454782
-    },
-    {
-      "agency_id": "ag-0021",
-      "n": 1,
-      "nilai": 771170034
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 4817191713
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengadaan Sarana Fasilitas Pelayanan Kesehatan- Pembangunan IBS (DAK)",
-      "agency_id": "ag-0031",
-      "nilai": 13534075259,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan  Mojosari - Gondang Kecamatan Mojotengah Kabupaten Wonosobo ( No. Ruas 144)",
+      "agency_id": "ag-0029",
+      "nilai": 1493895820,
+      "tahun": 2019
     },
     {
-      "nama": "PEMBANGUNAN GEDUNG KONI LANJUTAN",
-      "agency_id": "ag-0008",
-      "nilai": 2275454782,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Deles - Petir Kecamatan Mojotengah (No Ruas 123) Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 1493765355,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Sedayu Tirta)",
-      "agency_id": "ag-0021",
-      "nilai": 771170034,
-      "tahun": 2023
+      "nama": "Peningkatan Jaringan Irigasi Wangan Aji Kel. Kalianget Kec. Wonosobo Kab. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 987049782,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Watulawang",
+      "agency_id": "ag-0029",
+      "nilai": 493597533,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 3 L/dtk Desa Mlandi Kecamatan Garung Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 348883223,
+      "tahun": 2019
     }
   ]
 }

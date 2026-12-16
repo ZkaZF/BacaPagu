@@ -1,0 +1,70 @@
+{
+  "id": "vd-1455",
+  "nama": "CV. FULVIAN ABADI",
+  "n_kontrak": 9,
+  "total_nilai": 5401327228,
+  "rasio_rata_rata": 0.8173,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 5401327228
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Sarpras TPA Kepudang",
+      "agency_id": "ag-0007",
+      "nilai": 1267728297,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi DI. Mungkal Meong (IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 1191177275,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Sidareja - Kunci (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 714398996,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl Rawajaya - Cireong Kec. Bantarsari (330)",
+      "agency_id": "ag-0007",
+      "nilai": 657303325,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kalisabuk - Pringtutul (Jl. Protokol) (Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 564711965,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Gedung Kantor",
+      "agency_id": "ag-0007",
+      "nilai": 307437721,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kantil dan Penataan Lingkungan RW.07 Kel. Karangtalun Kec. Cilacap Utara",
+      "agency_id": "ag-0007",
+      "nilai": 253581158,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Bingkeng Kecamatan Dayeuhluhur (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 236354090,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Madusari Kecamatan Wanareja (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 208634401,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-1050",
+  "nama": "CV CAHAYA PELAGIA",
+  "n_kontrak": 6,
+  "total_nilai": 4581880449,
+  "rasio_rata_rata": 0.9013,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 6,
+      "nilai": 4581880449
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Bapi - Sukoharjo (No.Ruas 65) Desa Jembrak Kecamatan Pabelan Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 1409728411,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Janglengan Desa Dadap Ayam - Dusun Salak Desa Cukilan (SUR 015)",
+      "agency_id": "ag-0023",
+      "nilai": 1057528000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Gendor",
+      "agency_id": "ag-0023",
+      "nilai": 1055980048,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Watulemper Desa Jlumpang - Desa Penggung Desa Boto - Dusun Jetis Desa Wonokerto (BNC 012) Kec. Bancak - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 474237994,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Kenteng, Dusun Ngroto Desa Sumogawe - Dusun Breyon, Dusun Blogoran Desa Polobogo (GTS 014)",
+      "agency_id": "ag-0023",
+      "nilai": 298026628,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP NEGERI 1 KALIWUNGU (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 286379368,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-4661",
+  "nama": "PT. BULAN DEMPEL KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 12924347999,
+  "rasio_rata_rata": 0.8134,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 7301848999
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 5622499000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Kantor Berupa Pembangunan Kantor/Gedung Pendidikan dan Pelatihan (DIKLIT) - Pembangunan Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 4222221999,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Terminal Kandri Tahap II",
+      "agency_id": "ag-0033",
+      "nilai": 3127777000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Instalasi berupa Pembangunan dan Rehabilitasi Rumah Sakit Rawat Inap-DAK ( Perbaikan dan Pembangunan Prasarana dan Sarana",
+      "agency_id": "ag-0036",
+      "nilai": 3079627000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Inspektorat",
+      "agency_id": "ag-0033",
+      "nilai": 2494722000,
+      "tahun": 2021
+    }
+  ]
+}

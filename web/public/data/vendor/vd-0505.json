@@ -1,0 +1,52 @@
+{
+  "id": "vd-0505",
+  "nama": "CV Anugerah Terang Dunia",
+  "n_kontrak": 6,
+  "total_nilai": 2084434000,
+  "rasio_rata_rata": 0.9228,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 6,
+      "nilai": 2084434000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja pengadaan peralatan studio video dan film",
+      "agency_id": "ag-0004",
+      "nilai": 393800000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Video Wall Ruang Pertemuan Setda Blora",
+      "agency_id": "ag-0004",
+      "nilai": 368940000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan videotron",
+      "agency_id": "ag-0004",
+      "nilai": 360767000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Peralatan Gedung Kantor",
+      "agency_id": "ag-0004",
+      "nilai": 360767000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan Studio Video dan Film.",
+      "agency_id": "ag-0004",
+      "nilai": 335500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Video Wall Ruang Rapat Bupati",
+      "agency_id": "ag-0004",
+      "nilai": 264660000,
+      "tahun": 2020
+    }
+  ]
+}

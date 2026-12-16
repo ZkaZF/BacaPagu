@@ -1,0 +1,52 @@
+{
+  "id": "vd-3768",
+  "nama": "CV. TRIKASARI",
+  "n_kontrak": 6,
+  "total_nilai": 5418396195,
+  "rasio_rata_rata": 0.9697,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 5418396195
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Fisik Embung Ds Krobokan Kec Juwangi (DBHCHT)",
+      "agency_id": "ag-0005",
+      "nilai": 1750680283,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Penggantian Jembatan Kalinanas",
+      "agency_id": "ag-0005",
+      "nilai": 940990191,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Gunungsari - Bengkle",
+      "agency_id": "ag-0005",
+      "nilai": 939623879,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Watugede Kec. Kemusu",
+      "agency_id": "ag-0005",
+      "nilai": 816127308,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas  SD NEGERI 2 PILANGREJO",
+      "agency_id": "ag-0005",
+      "nilai": 487873552,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas  SD NEGERI 1 BENGLE",
+      "agency_id": "ag-0005",
+      "nilai": 483100982,
+      "tahun": 2021
+    }
+  ]
+}

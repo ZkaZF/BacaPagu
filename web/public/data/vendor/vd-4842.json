@@ -1,0 +1,84 @@
+{
+  "id": "vd-4842",
+  "nama": "PT. GeoMosaic Indonesia",
+  "n_kontrak": 8,
+  "total_nilai": 10281848898,
+  "rasio_rata_rata": 0.9704,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 3184678800
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 2712472450
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 2277688698
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1113513500
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 993495450
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemutakhiran Basis Data Objek Pajak PBB",
+      "agency_id": "ag-0026",
+      "nilai": 3184678800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Kajian Pemutakhiran Zona Nilai Tanah",
+      "agency_id": "ag-0016",
+      "nilai": 2277688698,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pemutakhiran Data Pajak Daerah/PBB-P2",
+      "agency_id": "ag-0019",
+      "nilai": 1113513500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penilaian dan Pemetaan Zona Nilai Tanah",
+      "agency_id": "ag-0013",
+      "nilai": 1081640000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultasi Penelitian",
+      "agency_id": "ag-0013",
+      "nilai": 900680000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Spesialis-Jasa Pembuatan Peta - Belanja Jasa Konsultansi Pemetaan Blok PBB",
+      "agency_id": "ag-0013",
+      "nilai": 730152450,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Bidang - Keuangan Sensus Barang Milik Daerah",
+      "agency_id": "ag-0034",
+      "nilai": 692191500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Survey dan Penetapan NJOP",
+      "agency_id": "ag-0034",
+      "nilai": 301303950,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-0320",
+  "nama": "CV. AGHNIYA REJEKI UTAMA",
+  "n_kontrak": 6,
+  "total_nilai": 3183497387,
+  "rasio_rata_rata": 0.854,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 6,
+      "nilai": 3183497387
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ruas Jalan Susukan - Kemranggon",
+      "agency_id": "ag-0001",
+      "nilai": 921455671,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Aribaya - Kayuares",
+      "agency_id": "ag-0001",
+      "nilai": 840875305,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung SMP PGRI Purworejo Klampok (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 586234507,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan drainase dan talud ruas jalan rejasa - madukara",
+      "agency_id": "ag-0001",
+      "nilai": 367356030,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Pustu Pagergunung Kec. Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 279936335,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Wanadadi, Wanadadi",
+      "agency_id": "ag-0001",
+      "nilai": 187639539,
+      "tahun": 2021
+    }
+  ]
+}

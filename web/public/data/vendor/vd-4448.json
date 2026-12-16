@@ -1,0 +1,22 @@
+{
+  "id": "vd-4448",
+  "nama": "PT. ADHI KARYA (Persero) Tbk",
+  "n_kontrak": 1,
+  "total_nilai": 118988288000,
+  "rasio_rata_rata": 0.9213,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 118988288000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung (Belanja Jasa Konstruksi Pekerjaan Pembangunan Masjid Agung Jawa Tengah di Kab. Magelang)",
+      "agency_id": "ag-0036",
+      "nilai": 118988288000,
+      "tahun": 2022
+    }
+  ]
+}

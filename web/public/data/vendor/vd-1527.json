@@ -1,22 +1,50 @@
 {
   "id": "vd-1527",
-  "nama": "PT. KRAKATAU INDAH",
-  "n_kontrak": 1,
-  "total_nilai": 50290500000,
-  "rasio_rata_rata": 0.8094,
+  "nama": "CV.GITA KENCANA",
+  "n_kontrak": 4,
+  "total_nilai": 4723074480,
+  "rasio_rata_rata": 0.9915,
   "instansi": [
     {
-      "agency_id": "ag-0036",
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 2989452936
+    },
+    {
+      "agency_id": "ag-0032",
       "n": 1,
-      "nilai": 50290500000
+      "nilai": 1205621544
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 528000000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Belanja Pembangunan Gedung Dialisa dan HCU",
-      "agency_id": "ag-0036",
-      "nilai": 50290500000,
-      "tahun": 2023
+      "nama": "Pengadaan dan Pemasangan APILL",
+      "agency_id": "ag-0033",
+      "nilai": 1587378371,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan/Peningkatan APILL ATCS (3 set)",
+      "agency_id": "ag-0033",
+      "nilai": 1402074565,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN DAN PEMBANGUNAN APILL ATCS",
+      "agency_id": "ag-0032",
+      "nilai": 1205621544,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan APILL",
+      "agency_id": "ag-0034",
+      "nilai": 528000000,
+      "tahun": 2019
     }
   ]
 }

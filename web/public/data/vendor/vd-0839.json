@@ -1,0 +1,91 @@
+{
+  "id": "vd-0839",
+  "nama": "cv.berkah jaya putera",
+  "n_kontrak": 16,
+  "total_nilai": 6717892475,
+  "rasio_rata_rata": 0.8654,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 9,
+      "nilai": 2849984470
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 1885051966
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1490863436
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 491992603
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 2 Kabupaten Batang, Kota Pekalongan dan Kota Tegal (SMAN 1 Bandar Kab. Batang, SMAS Hasyim Asyari Kota Pekalongan dan SMAN 2 Tegal Kota Tegal) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 863283744,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Wiyonggo",
+      "agency_id": "ag-0023",
+      "nilai": 726555037,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMPN 24 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 630602000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Gedung Dinkes Prov. Jateng - Sekretariat Dinas Kesehatan Provinsi Jawa Tengah (Pembangunan Pengembangan Gudang Tambakaji)",
+      "agency_id": "ag-0036",
+      "nilai": 627579692,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SDN Gisikdrono 02",
+      "agency_id": "ag-0033",
+      "nilai": 541667968,
+      "tahun": 2023
+    },
+    {
+      "nama": "Lanjutan Pembangunan Gedung SMPN 7 (APBD)",
+      "agency_id": "ag-0034",
+      "nilai": 491992603,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Tanjung",
+      "agency_id": "ag-0023",
+      "nilai": 451217649,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi SMP Negeri 44",
+      "agency_id": "ag-0033",
+      "nilai": 368437654,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Tambakaji 01",
+      "agency_id": "ag-0033",
+      "nilai": 344344344,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Jetis 03 Kaliwungu",
+      "agency_id": "ag-0023",
+      "nilai": 333333333,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-4808",
+  "nama": "PT. FATHCO YASA SEJAHTERA",
+  "n_kontrak": 4,
+  "total_nilai": 11095309898,
+  "rasio_rata_rata": 0.9838,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 11095309898
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Nusa Mandala Kel. Kutawaru Kec. Cilacap Tengah",
+      "agency_id": "ag-0007",
+      "nilai": 4852293039,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Nusa Dadi (Cilacap Tengah)",
+      "agency_id": "ag-0007",
+      "nilai": 4346016237,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Nusa Mandala(423)(Cilacap Tengah)",
+      "agency_id": "ag-0007",
+      "nilai": 949000481,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Panikel - Ujung Gagak(207)(Kampung Laut)",
+      "agency_id": "ag-0007",
+      "nilai": 948000141,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "vd-5790",
+  "nama": "suryo adhi utomo",
+  "n_kontrak": 6,
+  "total_nilai": 4252403606,
+  "rasio_rata_rata": 0.7909,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 4,
+      "nilai": 2886315489
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 1366088117
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Talud Jalan Mojogedang - Karangpandan",
+      "agency_id": "ag-0011",
+      "nilai": 1248633178,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Depok - Punukan",
+      "agency_id": "ag-0011",
+      "nilai": 793070644,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket 23 Pembangunan Perpustakaan SDN 3 Pondok Kec. Ngadirojo, SDN 3 Suci Kec. Pracimantoro, SDN 1 Bayemharjo Kec. Giritontro, dan SDN 1 Basuhan Kec. Eromoko Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2021",
+      "agency_id": "ag-0028",
+      "nilai": 715995889,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 20 - Rehabilitasi Ruang Kelas SDN 4 Pulutan Kulon Kec. Wuryantoro, SDN 1 Mojopuro Kec. Wuryantoro, dan SDN 3 Gumiwang Lor Kec. Wuryantoro Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 650092228,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kedung Bilung",
+      "agency_id": "ag-0011",
+      "nilai": 617976786,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I TEGES",
+      "agency_id": "ag-0011",
+      "nilai": 226634881,
+      "tahun": 2020
+    }
+  ]
+}

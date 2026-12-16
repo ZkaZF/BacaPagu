@@ -1,0 +1,52 @@
+{
+  "id": "vd-0950",
+  "nama": "Bisza Karya CV",
+  "n_kontrak": 6,
+  "total_nilai": 2176790168,
+  "rasio_rata_rata": 0.8828,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 6,
+      "nilai": 2176790168
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 1 WATUKUMPUL (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 432432432,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan IPAL Puskesmas Pulosari",
+      "agency_id": "ag-0019",
+      "nilai": 424402253,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN 01 Payung ( DAU 2023 ),Rehab Ruang Guru SDN 01 Payung ( DAU 2023 )",
+      "agency_id": "ag-0019",
+      "nilai": 373373373,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung SDN 02 Sirangkang",
+      "agency_id": "ag-0019",
+      "nilai": 370370371,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Gedung SDN 03 Banjarmulya",
+      "agency_id": "ag-0019",
+      "nilai": 356356357,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Toilet / Jamban beserta sanitasinya SMPN 1 Belik (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 219855382,
+      "tahun": 2021
+    }
+  ]
+}

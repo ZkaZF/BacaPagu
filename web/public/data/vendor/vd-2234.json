@@ -1,0 +1,46 @@
+{
+  "id": "vd-2234",
+  "nama": "CV. MAHENDRA",
+  "n_kontrak": 5,
+  "total_nilai": 6764915585,
+  "rasio_rata_rata": 0.9515,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 5,
+      "nilai": 6764915585
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Kalikamal - Randusanga Kulon",
+      "agency_id": "ag-0006",
+      "nilai": 4411154899,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tengguli - Luwunggede",
+      "agency_id": "ag-0006",
+      "nilai": 780126910,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Kutayu Kec. Tonjong Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 687318221,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cilibur - Plompong",
+      "agency_id": "ag-0006",
+      "nilai": 469462637,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik Desa Sindangwangi Kec. Bantarkawung Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 416852918,
+      "tahun": 2021
+    }
+  ]
+}

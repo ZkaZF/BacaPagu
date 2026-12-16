@@ -1,22 +1,81 @@
 {
   "id": "vd-0794",
-  "nama": "CV. MUTIARA",
-  "n_kontrak": 1,
-  "total_nilai": 2860413850,
-  "rasio_rata_rata": 0.9751,
+  "nama": "CV.BATU INTAN",
+  "n_kontrak": 20,
+  "total_nilai": 31399618435,
+  "rasio_rata_rata": 0.7408,
   "instansi": [
     {
-      "agency_id": "ag-0023",
-      "n": 1,
-      "nilai": 2860413850
+      "agency_id": "ag-0025",
+      "n": 17,
+      "nilai": 27399693000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 3999925435
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "PEMBANGUNAN SARANA DAN PRASARANA PENDUKUNG WISATA DI KAMPUNG WISATA BERGAS LOR",
-      "agency_id": "ag-0023",
-      "nilai": 2860413850,
+      "nama": "Peningkatan Jalan Telukan - Cuplik",
+      "agency_id": "ag-0025",
+      "nilai": 6048529000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gentan - Bekonang",
+      "agency_id": "ag-0025",
+      "nilai": 3508619000,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pondok - Parangjoro",
+      "agency_id": "ag-0025",
+      "nilai": 2348796000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Tegalmade - Plumbon",
+      "agency_id": "ag-0025",
+      "nilai": 2259457000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Mulur - Bancaan",
+      "agency_id": "ag-0025",
+      "nilai": 2093110000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Gentan - Pecinan",
+      "agency_id": "ag-0025",
+      "nilai": 1958729000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Bulakrejo-Parangjoro",
+      "agency_id": "ag-0025",
+      "nilai": 1947820000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Weru - Tegalsari",
+      "agency_id": "ag-0025",
+      "nilai": 1504031000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Bahan Material jalan Wilayah Surakarta 2 ( Kabupaten Sukoharjo dan Kabupaten Wonogiri )",
+      "agency_id": "ag-0036",
+      "nilai": 1386730235,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Telukan - Cuplik",
+      "agency_id": "ag-0025",
+      "nilai": 1369984000,
+      "tahun": 2021
     }
   ]
 }

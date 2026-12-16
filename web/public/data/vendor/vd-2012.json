@@ -1,0 +1,34 @@
+{
+  "id": "vd-2012",
+  "nama": "CV. KAYLA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 835267667,
+  "rasio_rata_rata": 0.752,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 835267667
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi DI. Dehem (IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 363691846,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Instalasi Air Bersih di Dusun Cipabeasan Cilopadang Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 277649578,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Malabar Kecamatan Wanareja (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 193926243,
+      "tahun": 2019
+    }
+  ]
+}

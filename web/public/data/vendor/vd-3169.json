@@ -1,0 +1,34 @@
+{
+  "id": "vd-3169",
+  "nama": "CV. RIZKI SALMA",
+  "n_kontrak": 3,
+  "total_nilai": 1759326293,
+  "rasio_rata_rata": 0.8316,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 1759326293
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Sipoleng Kec. Tulis dan Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 719344547,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Sipelen Desa Kambangan Kecamatan Blado",
+      "agency_id": "ag-0003",
+      "nilai": 679547776,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kodim Batang",
+      "agency_id": "ag-0003",
+      "nilai": 360433970,
+      "tahun": 2022
+    }
+  ]
+}

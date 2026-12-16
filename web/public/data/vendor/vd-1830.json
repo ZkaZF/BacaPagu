@@ -1,0 +1,34 @@
+{
+  "id": "vd-1830",
+  "nama": "Jaya Padma.Cv",
+  "n_kontrak": 3,
+  "total_nilai": 7513293285,
+  "rasio_rata_rata": 0.9281,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 3,
+      "nilai": 7513293285
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sewa Alat Konstruksi Penataan Lahan Kolam Tambat Kapal",
+      "agency_id": "ag-0017",
+      "nilai": 7074229188,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Banyuurip Kec. Margorejo (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 236096785,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Terteg Kec. Pucakwangi (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 202967312,
+      "tahun": 2019
+    }
+  ]
+}

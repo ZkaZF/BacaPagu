@@ -1,0 +1,40 @@
+{
+  "id": "vd-0916",
+  "nama": "CV. BINA SEJAHTERA",
+  "n_kontrak": 4,
+  "total_nilai": 7011880128,
+  "rasio_rata_rata": 0.9912,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 4,
+      "nilai": 7011880128
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bahan/Material SPALD-S",
+      "agency_id": "ag-0029",
+      "nilai": 3722950000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan Sumbersari Binangun Watumalang, ruas 273",
+      "agency_id": "ag-0029",
+      "nilai": 1992996439,
+      "tahun": 2019
+    },
+    {
+      "nama": "Aspal Jalan Binangun Wonosroyo",
+      "agency_id": "ag-0029",
+      "nilai": 965234827,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi sarana dan prasarana terminal sawangan",
+      "agency_id": "ag-0029",
+      "nilai": 330698862,
+      "tahun": 2019
+    }
+  ]
+}

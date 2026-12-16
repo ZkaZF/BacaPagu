@@ -1,0 +1,86 @@
+{
+  "id": "vd-3372",
+  "nama": "CV. SEMESTA",
+  "n_kontrak": 11,
+  "total_nilai": 9040966774,
+  "rasio_rata_rata": 0.9217,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 7,
+      "nilai": 7421096075
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 852902689
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 766968010
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 2 Ngadirejo",
+      "agency_id": "ag-0027",
+      "nilai": 1867151274,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi (Rehab Ruang guru dan Toilet/Jamban) dan Pembangunan Ruang TIK, Ruang TU SMP Negeri 2 Tlogomulyo",
+      "agency_id": "ag-0027",
+      "nilai": 1235651673,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 2 Bejen",
+      "agency_id": "ag-0027",
+      "nilai": 1198151702,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Nglondong Kecamatan Parakan",
+      "agency_id": "ag-0027",
+      "nilai": 976371956,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI DRONO",
+      "agency_id": "ag-0027",
+      "nilai": 935926354,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Kertosari Kecamatan Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 914028015,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Temanggung Kaloran (DPT)",
+      "agency_id": "ag-0036",
+      "nilai": 852902689,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Gentingsari Kecamatan Bansari",
+      "agency_id": "ag-0027",
+      "nilai": 293815101,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Jatipurus Kecamatan Poncowarno (DAK Penugasan)",
+      "agency_id": "ag-0012",
+      "nilai": 286142477,
+      "tahun": 2019
+    },
+    {
+      "nama": "pengembangan SPAM Desa Selogiri",
+      "agency_id": "ag-0012",
+      "nilai": 272492697,
+      "tahun": 2019
+    }
+  ]
+}

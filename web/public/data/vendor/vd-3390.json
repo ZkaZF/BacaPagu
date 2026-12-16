@@ -1,0 +1,86 @@
+{
+  "id": "vd-3390",
+  "nama": "CV.SERAYU SAKTI",
+  "n_kontrak": 20,
+  "total_nilai": 13952844857,
+  "rasio_rata_rata": 0.9044,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 16,
+      "nilai": 9823480190
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 2555979000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 1573385667
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan aspal penetrasi 60/70",
+      "agency_id": "ag-0023",
+      "nilai": 1364341000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Aspal Drum Untuk Jalan Wilayah Surakarta 2",
+      "agency_id": "ag-0036",
+      "nilai": 1258142688,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal Drum di BPJ Wilayah Purwodadi 2",
+      "agency_id": "ag-0036",
+      "nilai": 1217539818,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Konsolidasi Pengadaan Aspal Drum BPJ Wilayah Purwodadi",
+      "agency_id": "ag-0036",
+      "nilai": 1201729507,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan  Aspal  Penetrasi 60/70",
+      "agency_id": "ag-0023",
+      "nilai": 1191638000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Aspal Drum Kab. Grobogan",
+      "agency_id": "ag-0036",
+      "nilai": 968972124,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Poros Desa dan Jalan Kelurahan (Pengadaan Aspal Padat)",
+      "agency_id": "ag-0025",
+      "nilai": 832581726,
+      "tahun": 2021
+    },
+    {
+      "nama": "pengadaan aspal drum kab. batang dan kab. Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 755603306,
+      "tahun": 2021
+    },
+    {
+      "nama": "Aspal Padat",
+      "agency_id": "ag-0025",
+      "nilai": 740803941,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Aspal Drum (Pen 60/70) Lokasi Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 674373876,
+      "tahun": 2022
+    }
+  ]
+}

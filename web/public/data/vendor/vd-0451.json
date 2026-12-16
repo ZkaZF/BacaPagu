@@ -1,46 +1,52 @@
 {
   "id": "vd-0451",
-  "nama": "CV. ENDOSEMOYO",
-  "n_kontrak": 5,
-  "total_nilai": 2597273683,
-  "rasio_rata_rata": 0.9275,
+  "nama": "CV. ANDISA KONSTRUKSI",
+  "n_kontrak": 6,
+  "total_nilai": 2502900758,
+  "rasio_rata_rata": 0.9439,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 5,
-      "nilai": 2597273683
+      "agency_id": "ag-0021",
+      "n": 6,
+      "nilai": 2502900758
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "REVITALISASI SDN 3 BANJARSARI KEC. KRADENAN (DAU MANDATORY TAHUN 2023)",
-      "agency_id": "ag-0009",
-      "nilai": 974999718,
+      "nama": "Rehabilitasi Sedang/Berat Gedung SMP Negeri 38 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 598190065,
       "tahun": 2023
     },
     {
-      "nama": "Hibah Air Limbah Setempat Desa Ngraji dan Desa Warukaranganyar Kecamatan Purwodadi",
-      "agency_id": "ag-0009",
-      "nilai": 540000468,
+      "nama": "Revitalisasi SDN Prapaglor Kecamatan Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 593886361,
       "tahun": 2023
     },
     {
-      "nama": "Uprating Instalasi Pengolahan Air Desa Crewek Kecamatan Kradenan (DAK)",
-      "agency_id": "ag-0009",
-      "nilai": 469999580,
-      "tahun": 2023
+      "nama": "Revitalisasi  SD Negeri Seboropasar Kecamatan Ngombol",
+      "agency_id": "ag-0021",
+      "nilai": 488009037,
+      "tahun": 2021
     },
     {
-      "nama": "Hibah Air Limbah Setempat Desa Ngeluk Kec. Penawangan",
-      "agency_id": "ag-0009",
-      "nilai": 348000011,
-      "tahun": 2023
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri Semawung Kembaran",
+      "agency_id": "ag-0021",
+      "nilai": 380311695,
+      "tahun": 2021
     },
     {
-      "nama": "Uprating Instalasi Pengolahan Air Desa Pulokulon Kecamatan Pulokulon (DAK)",
-      "agency_id": "ag-0009",
-      "nilai": 264273906,
-      "tahun": 2023
+      "nama": "Pengadaan Mesin Perahu",
+      "agency_id": "ag-0021",
+      "nilai": 276100000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Barang material Rabat Beton Kelurahan Cangkrepkidul DAU Murni",
+      "agency_id": "ag-0021",
+      "nilai": 166403600,
+      "tahun": 2020
     }
   ]
 }

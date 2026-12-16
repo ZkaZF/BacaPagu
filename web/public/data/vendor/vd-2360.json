@@ -1,0 +1,86 @@
+{
+  "id": "vd-2360",
+  "nama": "CV. MEKAR JAYA",
+  "n_kontrak": 16,
+  "total_nilai": 9221270899,
+  "rasio_rata_rata": 0.9636,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 6,
+      "nilai": 3572129753
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 3276437855
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 2372703291
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Wangandowo - Sokosari Kabupaten Pekalongan",
+      "agency_id": "ag-0018",
+      "nilai": 1947902000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Batursari - Krompeng",
+      "agency_id": "ag-0018",
+      "nilai": 854854855,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pengadegan - Pekuncen Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 747058440,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi UKS & Ruang Kelas SMP N 2 Tambak",
+      "agency_id": "ag-0002",
+      "nilai": 698477473,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Banyumas - Kedunggede",
+      "agency_id": "ag-0002",
+      "nilai": 688649160,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangklesem - Pasiraman Kidul",
+      "agency_id": "ag-0002",
+      "nilai": 498255652,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pekaja - Wlahar Wetan",
+      "agency_id": "ag-0002",
+      "nilai": 498061028,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Banyuono I (Kretek Abang)",
+      "agency_id": "ag-0009",
+      "nilai": 486400430,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan  RW 5 dan Pavingisasi RW 3  Kelurahan Kunden Kecamatan Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 480252368,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Perpustakaan SD Negeri Ujungnegoro",
+      "agency_id": "ag-0018",
+      "nilai": 473681000,
+      "tahun": 2021
+    }
+  ]
+}

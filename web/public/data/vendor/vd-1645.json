@@ -1,0 +1,63 @@
+{
+  "id": "vd-1645",
+  "nama": "CV.HASTAMAPARAMESTI",
+  "n_kontrak": 7,
+  "total_nilai": 2936777793,
+  "rasio_rata_rata": 0.8853,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 5,
+      "nilai": 1784991793
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 1151786000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Pustu Sidengok Kecamatan Pejawaran Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 672818570,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Condong Kecamatan Kertanegara",
+      "agency_id": "ag-0020",
+      "nilai": 663486000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Perpipaan Perdesaan Desa Karangasem Kecamatan Kertanegara",
+      "agency_id": "ag-0020",
+      "nilai": 488300000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung SMPN 1 Bawang (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 378707197,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Kertayasa, Mandiraja",
+      "agency_id": "ag-0001",
+      "nilai": 304078487,
+      "tahun": 2021
+    },
+    {
+      "nama": "pembangunan sab desa pagentan kecamatan pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 215160081,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 4 Glempang, Mandiraja",
+      "agency_id": "ag-0001",
+      "nilai": 214227458,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,34 +1,46 @@
 {
   "id": "vd-1044",
-  "nama": "CV. SAPTA JAYA TEKNOLOGI",
-  "n_kontrak": 3,
-  "total_nilai": 1851365654,
-  "rasio_rata_rata": 0.9945,
+  "nama": "cv. cahaya muda",
+  "n_kontrak": 5,
+  "total_nilai": 2066335563,
+  "rasio_rata_rata": 0.9951,
   "instansi": [
     {
-      "agency_id": "ag-0018",
-      "n": 3,
-      "nilai": 1851365654
+      "agency_id": "ag-0008",
+      "n": 5,
+      "nilai": 2066335563
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Ruang Pusat Sumber Pendidikan Inklusif dan Pembangunan Ruang Laboratorium beserta perabotnya serta Pembangunan Toilet (jamban) beserta Sanitasinya SMP NEGERI 2 KESESI (DAK)",
-      "agency_id": "ag-0018",
-      "nilai": 862750794,
-      "tahun": 2023
+      "nama": "Pembangunan Talud Ruas Jalan Kuripan-Wonosekar",
+      "agency_id": "ag-0008",
+      "nilai": 486929812,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 1 KESESI",
-      "agency_id": "ag-0018",
-      "nilai": 696779848,
-      "tahun": 2023
+      "nama": "Pembangunan Talud Jalan Brambang - Bumirejo (Ruas no. 45)",
+      "agency_id": "ag-0008",
+      "nilai": 482827902,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Area Bermain beserta APE Luar Ruang dan Toilet (Jamban) beserta Sanitasinya TK Pratiwi Desa Kemplong Kecamatan Wiradesa (DAK)",
-      "agency_id": "ag-0018",
-      "nilai": 291835012,
-      "tahun": 2023
+      "nama": "Pembangunan gedung Koramil Kebonagung",
+      "agency_id": "ag-0008",
+      "nilai": 469027259,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan tingkat kerusakan minimal sedang -TK Negeri Pembina Kecamatan Bonang",
+      "agency_id": "ag-0008",
+      "nilai": 374000162,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan - Rehabilitasi ruang laboratorium komputer dengan tingkat kerusakan minimal sedang SMP Negeri 3 Bonang",
+      "agency_id": "ag-0008",
+      "nilai": 253550428,
+      "tahun": 2022
     }
   ]
 }

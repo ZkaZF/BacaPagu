@@ -1,0 +1,34 @@
+{
+  "id": "vd-3910",
+  "nama": "CV. WALI PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 1415998947,
+  "rasio_rata_rata": 0.9714,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 1415998947
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SDN 4  PAKIS KEC. KRADENAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 621450634,
+      "tahun": 2023
+    },
+    {
+      "nama": "Normalisasi Kali Ploso Desa Nampu Kecamatan Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 541021660,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI RUANG JAMBAN/TOILET SDN 1 KLAMPOK KEC. GODONG,PEMBANGUNAN RUANG UKS SDN 1 KLAMPOK KEC. GODONG,PEMBANGUNAN RUANG LABORATORIUM TIK SDN 1 KLAMPOK KEC. GODONG",
+      "agency_id": "ag-0009",
+      "nilai": 253526653,
+      "tahun": 2021
+    }
+  ]
+}

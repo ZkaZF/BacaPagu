@@ -1,0 +1,39 @@
+{
+  "id": "vd-2097",
+  "nama": "CV. KURNIA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 10634101929,
+  "rasio_rata_rata": 0.9535,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 9771001000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 863100929
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Majenang - Gani - Belukan KAB. SRAGEN",
+      "agency_id": "ag-0024",
+      "nilai": 7326001000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Towo - Pule KAB. SRAGEN",
+      "agency_id": "ag-0024",
+      "nilai": 2445000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "pembangunan/renovasi puskesmas PONED : Puskesmas Blora",
+      "agency_id": "ag-0004",
+      "nilai": 863100929,
+      "tahun": 2020
+    }
+  ]
+}

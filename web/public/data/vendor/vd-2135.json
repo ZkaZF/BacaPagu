@@ -1,0 +1,86 @@
+{
+  "id": "vd-2135",
+  "nama": "CV. LANGGENG JAYA",
+  "n_kontrak": 12,
+  "total_nilai": 9111211422,
+  "rasio_rata_rata": 0.9345,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 9,
+      "nilai": 7157039165
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 1328614309
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 625557948
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Baros - Cikeusal Kidul",
+      "agency_id": "ag-0006",
+      "nilai": 1439832487,
+      "tahun": 2020
+    },
+    {
+      "nama": "Renovasi Mushola Pendopo Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 1328614309,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 3,0 liter/detik Desa Jipang Kec.Bantarkawung Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1140602196,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Sridadi Kec. Sirampog Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 809053017,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Langkap Kec. Bumiayu Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 800027735,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik Desa Mlayang Kec. Sirampog Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 728305449,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan Jembatan di ruas Jalan Dukuhjeruk - Sukareja Kec. Banjarharjo",
+      "agency_id": "ag-0006",
+      "nilai": 709642491,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Karangsari menghubungkan Buntrak, Balai Desa Wlahar (Lanjutan)",
+      "agency_id": "ag-0006",
+      "nilai": 548274118,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik Desa Pruwatan Kec. Bumiayu Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 531940921,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Pengaradan (Lanjutan)",
+      "agency_id": "ag-0006",
+      "nilai": 449360751,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "vd-3842",
+  "nama": "CV. USAHA TANI",
+  "n_kontrak": 9,
+  "total_nilai": 9757673796,
+  "rasio_rata_rata": 0.8639,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 9757673796
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Adipala - Kalikudi (Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 2389165321,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan sarpras Bumi perkemahan Jambusari (lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 1902612389,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan D.I. Pendaidatar (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 1754145695,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Jembatan Penghubung Bringkeng - Grugu, Ruas Jalan SP3 Bojong - SP3 Pasar Grugu",
+      "agency_id": "ag-0007",
+      "nilai": 1207007869,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Kuda Laut (Evakuasi Tsunami) Kel. Tegalkamulyan",
+      "agency_id": "ag-0007",
+      "nilai": 793929629,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Surusunda - Bengbulang(305)(Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 730969248,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Maos Lor Kecamatan Maos",
+      "agency_id": "ag-0007",
+      "nilai": 395395396,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Karangsari 01, Karangsari 02, Karangsari 03 Kec.Cimanggu (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 361747773,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pasar Kroya Darurat ( Pagar dan MCK )",
+      "agency_id": "ag-0007",
+      "nilai": 222700476,
+      "tahun": 2022
+    }
+  ]
+}

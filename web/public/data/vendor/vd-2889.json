@@ -1,0 +1,96 @@
+{
+  "id": "vd-2889",
+  "nama": "CV. PURI SAPTA CONSULTANT",
+  "n_kontrak": 10,
+  "total_nilai": 2434628800,
+  "rasio_rata_rata": 0.9558,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 5,
+      "nilai": 1355839000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 404104800
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 383350000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 150535000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 140800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Kajian Perencanaan Pembangunan TPST Magelang Raya",
+      "agency_id": "ag-0036",
+      "nilai": 383350000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja jasa konsultansi penyusunan RDTR Kawasan Strategis Pariwisata Nasional (KSPN) Sangiran dan sekitarnya",
+      "agency_id": "ag-0024",
+      "nilai": 323454000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Bidang-Kesehatan",
+      "agency_id": "ag-0024",
+      "nilai": 309135000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan RDTR Agropolitan Sambirejo",
+      "agency_id": "ag-0024",
+      "nilai": 298155000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan RDTR Kawasan Perkotaan Gemolong",
+      "agency_id": "ag-0024",
+      "nilai": 236720000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Materi Teknis Rencana Detail Tata Ruang (RDTR)",
+      "agency_id": "ag-0032",
+      "nilai": 225940000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemutakhiran Dokumen Strategi Sanitasi Kabupaten",
+      "agency_id": "ag-0024",
+      "nilai": 188375000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Dokumen Daya Dukung Daya Tampung",
+      "agency_id": "ag-0032",
+      "nilai": 178164800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultasi Penyusunan Strategi Sanitasi ",
+      "agency_id": "ag-0026",
+      "nilai": 150535000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Aset Tetap Lainnya - Pengadaan Buku Laporan KLHS",
+      "agency_id": "ag-0014",
+      "nilai": 140800000,
+      "tahun": 2020
+    }
+  ]
+}

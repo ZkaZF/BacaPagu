@@ -1,0 +1,40 @@
+{
+  "id": "vd-2928",
+  "nama": "CV. PUTRA BLAMBANGAN",
+  "n_kontrak": 4,
+  "total_nilai": 3991111963,
+  "rasio_rata_rata": 0.9769,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 4,
+      "nilai": 3991111963
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi/Penambahan Ruang Puskesmas Poned Punggelan 1",
+      "agency_id": "ag-0001",
+      "nilai": 1399908849,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas jalan Karekan   Penusupan Kec. Pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 967792210,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas jalan Majasari   Babadan Kec. Pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 967006370,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Drainase dan Talud Ruas Kesenet - Kendaga",
+      "agency_id": "ag-0001",
+      "nilai": 656404534,
+      "tahun": 2022
+    }
+  ]
+}

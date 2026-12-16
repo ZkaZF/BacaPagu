@@ -1,0 +1,45 @@
+{
+  "id": "vd-2110",
+  "nama": "CV. KUSUMA",
+  "n_kontrak": 4,
+  "total_nilai": 2348809647,
+  "rasio_rata_rata": 0.9683,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1898629061
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 450180586
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jl. Mangga 1 (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 921023961,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan (Rigid)  Ciporos - Cidadap (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 744000190,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pembangunan Selasar",
+      "agency_id": "ag-0024",
+      "nilai": 450180586,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Lintas Cinyawang - Bulupayung (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 233604910,
+      "tahun": 2023
+    }
+  ]
+}

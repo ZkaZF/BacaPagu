@@ -1,0 +1,88 @@
+{
+  "id": "vd-4220",
+  "nama": "Kana Surya Gemilang",
+  "n_kontrak": 7,
+  "total_nilai": 9697589000,
+  "rasio_rata_rata": 0.9501,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 3219930000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1889316000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 1493316000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 1023660000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 888888000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 648990000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 533489000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Dump Truck",
+      "agency_id": "ag-0034",
+      "nilai": 3219930000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Dump Truck",
+      "agency_id": "ag-0033",
+      "nilai": 1889316000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Kendaraan Bermotor Khusus (Ambulance)",
+      "agency_id": "ag-0016",
+      "nilai": 1493316000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Arm Roll (kapasitas 6 m3) (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 1023660000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Alat Angkutan Darat Bermotor Lainny",
+      "agency_id": "ag-0036",
+      "nilai": 888888000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Alat Angkutan Darat Bermotor Lainnya",
+      "agency_id": "ag-0024",
+      "nilai": 648990000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Ambulance PSC 119 (SPGDT)",
+      "agency_id": "ag-0019",
+      "nilai": 533489000,
+      "tahun": 2021
+    }
+  ]
+}

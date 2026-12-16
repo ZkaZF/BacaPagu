@@ -1,0 +1,75 @@
+{
+  "id": "vd-2894",
+  "nama": "CV. PURNAMA SUKSES MAKMUR",
+  "n_kontrak": 9,
+  "total_nilai": 7552824620,
+  "rasio_rata_rata": 0.8138,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 8,
+      "nilai": 5880946000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1671878620
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Komplek Kantor Brigif",
+      "agency_id": "ag-0025",
+      "nilai": 2400000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 25 Kabupaten Sukoharjo (SMAN 1 Polokarto Kab. Sukoharjo, SMAN 1 Mojolaban Kab. Sukoharjo dan SMAS Muhammadiyah 5 Gatak Kab. Sukoharjo) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1671878620,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pabelan - Gonilan",
+      "agency_id": "ag-0025",
+      "nilai": 932278000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi DI Sambeng II",
+      "agency_id": "ag-0025",
+      "nilai": 600654000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung di Gapoktan Maju Makmur, Desa Ponowaren, Kecamatan Tawangsari",
+      "agency_id": "ag-0025",
+      "nilai": 513907000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi DI Sangkalan",
+      "agency_id": "ag-0025",
+      "nilai": 449277000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Puhgogor - Cabeyan",
+      "agency_id": "ag-0025",
+      "nilai": 348158000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pendekat Jembatan Pengkol, Kec. Nguter",
+      "agency_id": "ag-0025",
+      "nilai": 339238000,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Rehabilitasi Jalan Ngemul - Peren Gentan, Kec. Bendosari",
+      "agency_id": "ag-0025",
+      "nilai": 297434000,
+      "tahun": 2022
+    }
+  ]
+}

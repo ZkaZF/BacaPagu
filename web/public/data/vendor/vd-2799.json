@@ -1,0 +1,58 @@
+{
+  "id": "vd-2799",
+  "nama": "CV. PIRAMIDA",
+  "n_kontrak": 7,
+  "total_nilai": 5495229275,
+  "rasio_rata_rata": 0.9622,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 7,
+      "nilai": 5495229275
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN JAMBU - BANYUBIRU",
+      "agency_id": "ag-0023",
+      "nilai": 1751087000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Erlangga, Kecamatan Ungaran Barat Kabupaten Semarang (No Ruas 468)",
+      "agency_id": "ag-0023",
+      "nilai": 949658824,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Rabat Beton Jalan Jati Sekarang Dusun Galeh Desa Wonokerto Kecamatan Bancak Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 948212782,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pos Kesehatan Desa Pojoksari Ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 528479000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Plumutan Bancak (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 482435877,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Sorogeneng Desa Samban - Kerban Kel. Harjosari ( BWN 013 )",
+      "agency_id": "ag-0023",
+      "nilai": 453586792,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan Desa Bringin - Dusun Bantar Desa Popongan (BRN 001)",
+      "agency_id": "ag-0023",
+      "nilai": 381769000,
+      "tahun": 2019
+    }
+  ]
+}

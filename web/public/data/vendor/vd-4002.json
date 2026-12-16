@@ -1,0 +1,45 @@
+{
+  "id": "vd-4002",
+  "nama": "CV. YOSDA BANGUN JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 3213674101,
+  "rasio_rata_rata": 0.8158,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2302762883
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 910911218
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Infrastruktur Pengendali Banjir Sungai Gung WS Pemali Comal Kab. Tegal (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 2302762883,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kutawaru 02 dan SDN Kutawaru 03 Kec .Cilacap Tengah (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 348318000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase Lingkungan Perumahan RT 05/07 Gunungsimping",
+      "agency_id": "ag-0007",
+      "nilai": 347447518,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tambaksari - Rejamulya (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 215145700,
+      "tahun": 2020
+    }
+  ]
+}

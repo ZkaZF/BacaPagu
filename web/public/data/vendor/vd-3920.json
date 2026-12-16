@@ -1,0 +1,70 @@
+{
+  "id": "vd-3920",
+  "nama": "WARAS CV",
+  "n_kontrak": 9,
+  "total_nilai": 8493714879,
+  "rasio_rata_rata": 0.9878,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 9,
+      "nilai": 8493714879
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Nalumsari - Tunggulpandean (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 2480994089,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Pembangunan Gedung Hockey Kab. Jepara (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1987193402,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Desa Papasan - Srikandang - Tengguli Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 989372815,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Bendung Wates Desa Bucu Kec. Kembang Kab. Jepara ( BANPROV )",
+      "agency_id": "ag-0010",
+      "nilai": 790555880,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan Pantai Bandengan (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 693199109,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Fasilitas Ibadah di Obyek Wisata Pantai Bandengan (DAK Penugasan)",
+      "agency_id": "ag-0010",
+      "nilai": 536516745,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Dermolo - Balong (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 494076386,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan IPAL Komunal Kelurahan Potroyudan Kec. Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 297026603,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan MCK Komunal/IPAL komunal Paket II Desa Mindahan Kidul Kecamatan Batealit",
+      "agency_id": "ag-0010",
+      "nilai": 224779850,
+      "tahun": 2020
+    }
+  ]
+}

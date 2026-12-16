@@ -1,0 +1,75 @@
+{
+  "id": "vd-1127",
+  "nama": "CV. CIPTA MANDIRI PERKASA",
+  "n_kontrak": 9,
+  "total_nilai": 4098270065,
+  "rasio_rata_rata": 0.8114,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 8,
+      "nilai": 3628270065
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 470000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 4 Adiwerna (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 831919609,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Getaskerep 02",
+      "agency_id": "ag-0026",
+      "nilai": 555917956,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Semboja 01",
+      "agency_id": "ag-0026",
+      "nilai": 551122771,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Jalan disekitar komplek workshop Tipe C",
+      "agency_id": "ag-0026",
+      "nilai": 521330692,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI JARINGAN IRIGASI DI UPIH KEC. KETANGGUNGAN (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 470000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN JALAN USAHA TANI (JUT) DUKUHDAMU-TEGALANDONG-KAMBANGAN KECAMATAN LEBAKSIU",
+      "agency_id": "ag-0026",
+      "nilai": 379501051,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna Satradar",
+      "agency_id": "ag-0026",
+      "nilai": 300000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Tembok Banjaran 01",
+      "agency_id": "ag-0026",
+      "nilai": 292990047,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SD Negeri Jembayat 02 Kec. Margasari, 1 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 195487939,
+      "tahun": 2023
+    }
+  ]
+}

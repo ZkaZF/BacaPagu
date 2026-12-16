@@ -1,0 +1,34 @@
+{
+  "id": "vd-2721",
+  "nama": "CV. PANJI PUTRA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 2357449169,
+  "rasio_rata_rata": 0.9968,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 2357449169
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyapuan dan Pengangkutan Sampah Jalan Protokol Paket 5 (Perubahan)",
+      "agency_id": "ag-0033",
+      "nilai": 994536230,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyapuan dan Pengangkutan Sampah Jalan Protokol Paket 8",
+      "agency_id": "ag-0033",
+      "nilai": 704810184,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyapuan dan Pengangkutan Sampah Jalan Protokol Paket 18",
+      "agency_id": "ag-0033",
+      "nilai": 658102755,
+      "tahun": 2019
+    }
+  ]
+}

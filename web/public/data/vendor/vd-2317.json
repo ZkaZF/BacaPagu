@@ -1,0 +1,70 @@
+{
+  "id": "vd-2317",
+  "nama": "CV. MASA USAHA",
+  "n_kontrak": 9,
+  "total_nilai": 3692143432,
+  "rasio_rata_rata": 0.9665,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 9,
+      "nilai": 3692143432
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SDN 2 KARANGREJO KEC. GABUS (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 847213497,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Kel. Wirosari, Ds. Dapurno",
+      "agency_id": "ag-0009",
+      "nilai": 572267990,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Kerusakan Jembatan Ruas Jalan Kuwu - Karangrejo",
+      "agency_id": "ag-0009",
+      "nilai": 438995347,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jembatan Ruas Ngurangan-Genuksuran",
+      "agency_id": "ag-0009",
+      "nilai": 436202239,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 3 KETRO KEC. KARANGRAYUNG",
+      "agency_id": "ag-0009",
+      "nilai": 318414860,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 1 MLILIR KEC. GUBUG",
+      "agency_id": "ag-0009",
+      "nilai": 317267816,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 3 MENDURAN(DAK),PEMBANGUNAN RUANG LAB TIK SD NEGERI 3 MENDURAN KEC. BRATI (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 313777723,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 2 TARUMAN (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 231973775,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam kapasitas 1 lt/dtk Desa Sendangrejo Kecamatan Ngaringan",
+      "agency_id": "ag-0009",
+      "nilai": 216030185,
+      "tahun": 2019
+    }
+  ]
+}

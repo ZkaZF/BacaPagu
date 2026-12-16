@@ -1,0 +1,39 @@
+{
+  "id": "vd-0442",
+  "nama": "CV. ANDALAN UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 4495273061,
+  "rasio_rata_rata": 0.9882,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 3229639961
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 1265633100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "42_08_01 Belanja Renovasi/Pembangunan/Alih Fungsi Gedung Kantor Laboratorium dan Sarana Pengairan BPSB Induk (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 3229639961,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Water Meter  1/2 (DN 15 mm) Perumda Air Minum Purwa Tirta Dharma Kabupaten Grobogan TA 2022",
+      "agency_id": "ag-0009",
+      "nilai": 723176100,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Pengadaan Water Meter 1/2 (DN 15 MM) Perumda Air Minum Purwa Tirta Dharma Kabupaten Grobogan Tahun Anggaran 2023",
+      "agency_id": "ag-0009",
+      "nilai": 542457000,
+      "tahun": 2023
+    }
+  ]
+}

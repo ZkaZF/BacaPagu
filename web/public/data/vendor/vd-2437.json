@@ -1,0 +1,106 @@
+{
+  "id": "vd-2437",
+  "nama": "CV. Mitra Sejati Utama",
+  "n_kontrak": 11,
+  "total_nilai": 4052108939,
+  "rasio_rata_rata": 0.9544,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 1554857535
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 766624754
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 565190000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 398940000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 319845967
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 224117000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 222533683
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karangsari Kecamatan Rowosari",
+      "agency_id": "ag-0013",
+      "nilai": 766624754,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Melalui Penambahan Kapasitas dan atau Volume dari Sarpras SPAM Terbangun Desa jajar Wayang",
+      "agency_id": "ag-0018",
+      "nilai": 566078128,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Kelurahan Kedungwuni Barat (Dk .Paesan )Kec.Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 399854825,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi kepada LKM SUMBER ABADI Desa Sidorekso Kecamatan Kaliwungu Kabupaten Kudus. Sumur  1.5 liter/detik, Pompa 1 Unit, reservoir 16 meter kubik, Jaringan Perpipaan 640 meter, Sambungan Rumah 66 unit SR",
+      "agency_id": "ag-0015",
+      "nilai": 398940000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sarana Prasarana Air Minum Kelurahan Muktiharjo Kidul Kec Pedurungan Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 319845967,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarpras Air Bersih Desa Blancanan  Kec.Siwalan",
+      "agency_id": "ag-0018",
+      "nilai": 305064720,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih Ds. Jatijajar Kec. Bergas (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 292197000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarpras Air Bersih Dk. Rembun Kidul Desa Rembun",
+      "agency_id": "ag-0018",
+      "nilai": 283859862,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Sarana Air bersih Dsn. Kunci Putih Ds. Jatirunggo Kec. Pringapus",
+      "agency_id": "ag-0023",
+      "nilai": 272993000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Bor Dalam dan Pembuatan Tower Air untuk Pokmas Desa Karangpelem, Kec.Kedawung, Kab. Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 224117000,
+      "tahun": 2019
+    }
+  ]
+}

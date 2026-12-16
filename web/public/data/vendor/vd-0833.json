@@ -1,0 +1,76 @@
+{
+  "id": "vd-0833",
+  "nama": "CV.BERKAH IBU",
+  "n_kontrak": 11,
+  "total_nilai": 3855314780,
+  "rasio_rata_rata": 0.9126,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 11,
+      "nilai": 3855314780
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Pandanarum Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 496462049,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM  Simbang Mandiraja",
+      "agency_id": "ag-0001",
+      "nilai": 491974847,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Asinan - Margasari",
+      "agency_id": "ag-0001",
+      "nilai": 476897045,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kepakisan - Batas Batang",
+      "agency_id": "ag-0001",
+      "nilai": 467524430,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Pekikiran Susukan",
+      "agency_id": "ag-0001",
+      "nilai": 436380189,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Desa Gumelem Kulon Kecamatan Susukan (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 355648402,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Desa Jalatunda Kecamatan Mandiraja",
+      "agency_id": "ag-0001",
+      "nilai": 250941373,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Serang Kecamatan Bawang (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 234638431,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Desa Pegundungan Kecamatan Pejawaran (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 217049186,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Susukan Kecamatan Wanayasa (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 216808356,
+      "tahun": 2021
+    }
+  ]
+}

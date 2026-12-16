@@ -1,0 +1,46 @@
+{
+  "id": "vd-0987",
+  "nama": "CV.BUDI DAYA",
+  "n_kontrak": 5,
+  "total_nilai": 1572480122,
+  "rasio_rata_rata": 0.986,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 1572480122
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Golok Kecamatan Banyuurip",
+      "agency_id": "ag-0021",
+      "nilai": 470943234,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Bengkal (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 360769846,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Brengkelan",
+      "agency_id": "ag-0021",
+      "nilai": 255124076,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri Rejosari",
+      "agency_id": "ag-0021",
+      "nilai": 252142310,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Tegalrejo Kecamatan Banyuurip",
+      "agency_id": "ag-0021",
+      "nilai": 233500656,
+      "tahun": 2023
+    }
+  ]
+}

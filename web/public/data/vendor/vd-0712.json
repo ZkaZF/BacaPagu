@@ -1,0 +1,40 @@
+{
+  "id": "vd-0712",
+  "nama": "CV. BAKTI PRANATA",
+  "n_kontrak": 4,
+  "total_nilai": 2099028838,
+  "rasio_rata_rata": 0.9242,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 2099028838
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Gomblang",
+      "agency_id": "ag-0002",
+      "nilai": 704331443,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Bahu Jalan , Talud dan Drainase Jalan Tonjong - Legok",
+      "agency_id": "ag-0002",
+      "nilai": 649444504,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Serang",
+      "agency_id": "ag-0002",
+      "nilai": 477679666,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Buniayu Kecamatan Tambak Kabupaten Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 267573225,
+      "tahun": 2019
+    }
+  ]
+}

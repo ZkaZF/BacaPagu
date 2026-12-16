@@ -1,0 +1,63 @@
+{
+  "id": "vd-3662",
+  "nama": "CV. TATA KARYA MANDIRI",
+  "n_kontrak": 7,
+  "total_nilai": 26656850991,
+  "rasio_rata_rata": 0.7897,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 20879073214
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 5777777777
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Unit Sekolah Baru ( USB ) SMPN 16 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 8250000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sentra IKM Batik Warna Alam Malon Gunung Pati",
+      "agency_id": "ag-0033",
+      "nilai": 6019777000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penigkatan Jl. Sedah   Kemadohbatur R. 48 (DAK Bidang Jalan 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 5777777777,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tambak Dalam Raya",
+      "agency_id": "ag-0033",
+      "nilai": 3464851770,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN SALURAN TLOGOSARI WETAN",
+      "agency_id": "ag-0033",
+      "nilai": 1500000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SDN Kandri 02",
+      "agency_id": "ag-0033",
+      "nilai": 1200000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SDN Bugangan 02",
+      "agency_id": "ag-0033",
+      "nilai": 444444444,
+      "tahun": 2022
+    }
+  ]
+}

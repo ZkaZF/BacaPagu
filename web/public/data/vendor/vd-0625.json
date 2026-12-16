@@ -1,0 +1,58 @@
+{
+  "id": "vd-0625",
+  "nama": "CV.ARZIKI",
+  "n_kontrak": 7,
+  "total_nilai": 2891686741,
+  "rasio_rata_rata": 0.9808,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 7,
+      "nilai": 2891686741
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jembatan Ringin Larik (Ruas Musuk-Keposong)",
+      "agency_id": "ag-0005",
+      "nilai": 637089349,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan/Relokasi Pasar Hewan Sunggingan Di Jelok Tahap XIII",
+      "agency_id": "ag-0005",
+      "nilai": 488050803,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas dan Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) SMP NEGERI 1 NOGOSARI",
+      "agency_id": "ag-0005",
+      "nilai": 436206849,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Pedesaan di Dukuh Kampung Lele Desa Tegalrejo Kec. Sawit",
+      "agency_id": "ag-0005",
+      "nilai": 415046962,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Kabupaten Gubug - Jeruk, Ds. Seboto",
+      "agency_id": "ag-0005",
+      "nilai": 377388636,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase Randusari - Kopen",
+      "agency_id": "ag-0005",
+      "nilai": 291379913,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Siklakah, Desa Ngampon, Kecamatan Ampel (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 246524229,
+      "tahun": 2019
+    }
+  ]
+}

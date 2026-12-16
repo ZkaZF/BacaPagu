@@ -1,39 +1,33 @@
 {
   "id": "vd-0250",
-  "nama": "CV. BERINGIN INDAH KARYA AGUNG",
-  "n_kontrak": 4,
-  "total_nilai": 3574934559,
-  "rasio_rata_rata": 0.9968,
+  "nama": "CV. ADHI KARYA NUGRAHA",
+  "n_kontrak": 3,
+  "total_nilai": 4226577379,
+  "rasio_rata_rata": 0.9853,
   "instansi": [
     {
-      "agency_id": "ag-0018",
-      "n": 4,
-      "nilai": 3574934559
+      "agency_id": "ag-0030",
+      "n": 3,
+      "nilai": 4226577379
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Jembatan Kalijambe",
-      "agency_id": "ag-0018",
-      "nilai": 1263836422,
+      "nama": "Fisik Pembangunan/Pengembangan Saluran Drainase RW.14 Kampung Malanggaten",
+      "agency_id": "ag-0030",
+      "nilai": 2465539970,
       "tahun": 2023
     },
     {
-      "nama": "KEPATIHAN - WONOKERTO",
-      "agency_id": "ag-0018",
-      "nilai": 995594531,
-      "tahun": 2023
+      "nama": "Rehab/Pemeliharaan/Peningkatan Saluran Drainase Kawasan Jalan Perintis Kemerdekaan",
+      "agency_id": "ag-0030",
+      "nilai": 1312663432,
+      "tahun": 2019
     },
     {
-      "nama": "KALIJAMBE - BULAKSARI",
-      "agency_id": "ag-0018",
-      "nilai": 897600000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Toilet dan Rehabilitasi Ruang Kelas SD NEGERI 02 KARYOMUKTI",
-      "agency_id": "ag-0018",
-      "nilai": 417903606,
+      "nama": "DID Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Magersari  (3 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 448373977,
       "tahun": 2023
     }
   ]

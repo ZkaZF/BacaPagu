@@ -1,0 +1,34 @@
+{
+  "id": "vd-0132",
+  "nama": "Berdikari Sentosa Sedaya",
+  "n_kontrak": 3,
+  "total_nilai": 4129321762,
+  "rasio_rata_rata": 0.9329,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 4129321762
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kepudang - Kaleng",
+      "agency_id": "ag-0012",
+      "nilai": 1928154000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang Kepada Badan Dan Lembaga Yang Bersifat Nirlaba, Sukarela Dan Sosial Yang Dibentuk Berdasarkan Peraturan Perundang-Undangan",
+      "agency_id": "ag-0012",
+      "nilai": 1498937000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Instalasi Gizi RSUD dr. Soedirman Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 702230762,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1179",
+  "nama": "CV. Damar Kumala",
+  "n_kontrak": 4,
+  "total_nilai": 2276473100,
+  "rasio_rata_rata": 0.9472,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 2276473100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ wilayah Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 846340000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perencanaan LS. Keser, LS. Sendangrejo & LS. Sido Mulyo, LS. Sumberagung dan LS. Sendangwungu (Kab. Blora)",
+      "agency_id": "ag-0036",
+      "nilai": 615567150,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perencanaan Konservasi DAS Kali Waridin  (Kab. Kendal), Kali Welo (Kab. Pekalongan), dan Groundsiil Jembatan Kesesi Kali Layangan (Kab. Pemalang dan Kab.Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 433011700,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perencanaan Revitalisasi Telaga Merdada (Kab. Banjarnegara)",
+      "agency_id": "ag-0036",
+      "nilai": 381554250,
+      "tahun": 2019
+    }
+  ]
+}

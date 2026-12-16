@@ -1,0 +1,66 @@
+{
+  "id": "vd-0279",
+  "nama": "CV. ADIL JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 3019659050,
+  "rasio_rata_rata": 0.8431,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 1799600000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 378400000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 334992450
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 266866600
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 239800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan peralatan dan mesin sentra IKM Logam",
+      "agency_id": "ag-0035",
+      "nilai": 1799600000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mesin Pencacah Sampah",
+      "agency_id": "ag-0002",
+      "nilai": 378400000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sarana Prasarana Pengolahan Sampah Bank Sampah Induk",
+      "agency_id": "ag-0016",
+      "nilai": 334992450,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Konsolidasi Bahan/Material Epoxy Grouting Kabupaten Kendal dan Kabupaten Demak",
+      "agency_id": "ag-0036",
+      "nilai": 266866600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Genre Kit",
+      "agency_id": "ag-0011",
+      "nilai": 239800000,
+      "tahun": 2020
+    }
+  ]
+}

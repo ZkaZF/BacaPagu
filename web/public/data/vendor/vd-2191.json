@@ -1,0 +1,52 @@
+{
+  "id": "vd-2191",
+  "nama": "CV LUGAS SEMBADA",
+  "n_kontrak": 6,
+  "total_nilai": 2978133941,
+  "rasio_rata_rata": 0.9684,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 6,
+      "nilai": 2978133941
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D I Watulumbung",
+      "agency_id": "ag-0004",
+      "nilai": 936936704,
+      "tahun": 2021
+    },
+    {
+      "nama": "Talud dan Drainase RW 05 Kel. Jepon Kec. Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 544043078,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kembang - Plosorejo Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 446708689,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Longsoran Anak Sungai Lusi Kec. Bogorejo",
+      "agency_id": "ag-0004",
+      "nilai": 443679301,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jiken - Kalitengah",
+      "agency_id": "ag-0004",
+      "nilai": 341086743,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Jembatan Krocok - Srigading",
+      "agency_id": "ag-0004",
+      "nilai": 265679426,
+      "tahun": 2020
+    }
+  ]
+}

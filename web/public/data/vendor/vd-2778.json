@@ -1,0 +1,70 @@
+{
+  "id": "vd-2778",
+  "nama": "CV.PERSADA TAMA",
+  "n_kontrak": 9,
+  "total_nilai": 5702725426,
+  "rasio_rata_rata": 0.8859,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 9,
+      "nilai": 5702725426
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Normalisasi dan rehab bantaran/tanggul sungai Kaligung, Kel Susukan dan Kel. Sidomulyo, Kecamatan Ungaran Timur, Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 1196460097,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi DI. Tinalun Kec. Pringapus",
+      "agency_id": "ag-0023",
+      "nilai": 1106993000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kedung Jeruk",
+      "agency_id": "ag-0023",
+      "nilai": 860231010,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Ketekan",
+      "agency_id": "ag-0023",
+      "nilai": 762771971,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengerasan Lahan dan Pembuatan/Perbaikan Saluran/Drainase lingkungan Pasar Hewan Ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 499324794,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Nyamat Karang Kecamatan Pabelan Kabupaten Semarang (No. DI 215)",
+      "agency_id": "ag-0023",
+      "nilai": 359188670,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Jagoan Dusun Kebonagung - Dusun Candi Dusun Candigaron (SMW 005)",
+      "agency_id": "ag-0023",
+      "nilai": 349814000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGGIAN DAN PELEBARAN JEMBATAN DIWAK - JATIJAJAR",
+      "agency_id": "ag-0023",
+      "nilai": 338280000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI Sirau Kec. Susukan",
+      "agency_id": "ag-0023",
+      "nilai": 229661884,
+      "tahun": 2022
+    }
+  ]
+}

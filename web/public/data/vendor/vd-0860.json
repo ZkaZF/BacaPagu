@@ -1,0 +1,70 @@
+{
+  "id": "vd-0860",
+  "nama": "CV BERKAH WIJAYA",
+  "n_kontrak": 9,
+  "total_nilai": 23694766442,
+  "rasio_rata_rata": 0.8942,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 9,
+      "nilai": 23694766442
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Srumbung",
+      "agency_id": "ag-0016",
+      "nilai": 6681780827,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jambu - Krambetan, Dsn Demesan, Girirejo, Tempuran",
+      "agency_id": "ag-0016",
+      "nilai": 5460675800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Banyubiru - Gondosuli - Tamanagung",
+      "agency_id": "ag-0016",
+      "nilai": 2842563131,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Prebutan - Salamsari",
+      "agency_id": "ag-0016",
+      "nilai": 2825275940,
+      "tahun": 2023
+    },
+    {
+      "nama": "pembangunan puskesmas Pariwisata Borobudur",
+      "agency_id": "ag-0016",
+      "nilai": 1993774454,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tanggulrejo - Banjarejo - Kebonrejo",
+      "agency_id": "ag-0016",
+      "nilai": 1829523240,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kejaksaan Negeri Mungkid",
+      "agency_id": "ag-0016",
+      "nilai": 939889228,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jalan Muntilan - Keningar, Kec Muntilan",
+      "agency_id": "ag-0016",
+      "nilai": 915000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengaspalan Jalan Desa Dusun Sumber Agung dan Kawanan",
+      "agency_id": "ag-0016",
+      "nilai": 206283822,
+      "tahun": 2019
+    }
+  ]
+}

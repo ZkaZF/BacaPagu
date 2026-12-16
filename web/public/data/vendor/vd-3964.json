@@ -1,0 +1,34 @@
+{
+  "id": "vd-3964",
+  "nama": "CV. WIRA KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1759659967,
+  "rasio_rata_rata": 0.8806,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1759659967
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Mangga 2 (538) Kec. Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 814644374,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pasar Gandrungmangu Desa Gandrungmangu Kecamatan Gandrungmangu",
+      "agency_id": "ag-0007",
+      "nilai": 475735648,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Kedungreja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 469279945,
+      "tahun": 2023
+    }
+  ]
+}

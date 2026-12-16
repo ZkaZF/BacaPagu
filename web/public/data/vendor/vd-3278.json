@@ -1,0 +1,50 @@
+{
+  "id": "vd-3278",
+  "nama": "CV. SARANA MULIA",
+  "n_kontrak": 4,
+  "total_nilai": 2641653786,
+  "rasio_rata_rata": 0.9433,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 1244306076
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 986768564
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 410579146
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "RENOVASI PASAR RAKYAT JATIPURNO",
+      "agency_id": "ag-0028",
+      "nilai": 986768564,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Letjen Suprapto Ungaran (No. Ruas 402",
+      "agency_id": "ag-0023",
+      "nilai": 911476299,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Sumber Daya Air",
+      "agency_id": "ag-0036",
+      "nilai": 410579146,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krasak Desa Jimbaran - Dusun Tegalsari Desa Sidomukti (BDN 003)",
+      "agency_id": "ag-0023",
+      "nilai": 332829777,
+      "tahun": 2022
+    }
+  ]
+}

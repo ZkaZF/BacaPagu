@@ -1,22 +1,86 @@
 {
   "id": "vd-1545",
-  "nama": "PT.Mutiara Harmoni Karya",
-  "n_kontrak": 1,
-  "total_nilai": 7719300609,
-  "rasio_rata_rata": 0.8,
+  "nama": "CV. Graha Amanah",
+  "n_kontrak": 14,
+  "total_nilai": 23046409625,
+  "rasio_rata_rata": 0.8919,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 1,
-      "nilai": 7719300609
+      "agency_id": "ag-0026",
+      "n": 6,
+      "nilai": 17289467489
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 3009485652
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 3,
+      "nilai": 2747456484
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Unit Sekolah Baru  SMP Negeri 10 Purwokerto Tahap I",
-      "agency_id": "ag-0002",
-      "nilai": 7719300609,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Jejeg - Cenggini Kec. Bumijawa (Lanjutan) (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 4326604736,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkar Kota Slawi Curug - Kendalserut",
+      "agency_id": "ag-0026",
+      "nilai": 3703424034,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jalan Berkala Banjaran - Balamoa",
+      "agency_id": "ag-0026",
+      "nilai": 3363745381,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Pala Raya",
+      "agency_id": "ag-0026",
+      "nilai": 2898192813,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsolidasi Pemeliharaan Berkala Jalan (peningkatan jalan kertaharja-karanganyar); Pemeliharaan Berkala Jalan (Peningkatan Ruas Jalan Rajegwesi - Jatiwangi); PengaspalanJalanRuas JalanPagerbarang -Jatiwangi; Pengaspalan Jalan Ruas Jalan Semboja (Dukuhsumbregan) - Randusari; Peningkatan Jalan Pesarean - Kedungsugih, Kab. Tegal, Pagerbarang, Pesarean; Peningkatan Jalan Ruas Jalan Pesarean - Surokidul; Peningkatan Jalan Ruas Jalan Randusari - Jatipelag; Peningkatan Jalan Ruas Jalan Randusari - Karanglo; Peningkatan Jalan Ruas Kertaharja - Jatirokeh; Peningkatan Jalan sipuyuh; Peningkatan Jalan Surokidul - Pagerbarang; dan peningkatan ruas jalan pagerbarang - kedungsugih",
+      "agency_id": "ag-0026",
+      "nilai": 2086740796,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi jalan jatibarang - ketanggungan (114)",
+      "agency_id": "ag-0036",
+      "nilai": 1779680408,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan dan Pelebaran Jalan Tentara Pelajar dan Jalan Eks. Pasar Burung",
+      "agency_id": "ag-0035",
+      "nilai": 1073805380,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Jl. Panggung Timur",
+      "agency_id": "ag-0035",
+      "nilai": 1014852092,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Balamoa - Bader",
+      "agency_id": "ag-0026",
+      "nilai": 910759729,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Bekasi (Lanjutan)",
+      "agency_id": "ag-0035",
+      "nilai": 658799012,
+      "tahun": 2019
     }
   ]
 }

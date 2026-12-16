@@ -1,0 +1,40 @@
+{
+  "id": "vd-3979",
+  "nama": "CV. Wisnu Kusuma Karya",
+  "n_kontrak": 4,
+  "total_nilai": 1280617034,
+  "rasio_rata_rata": 0.9426,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1280617034
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan TPS3R Desa Doplang Kecamatan Bawen Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 415397115,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan TPS3R Desa Munding Kecamatan Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 353872562,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin/Berkala Rumah Jabatan/Dinas (Rumah Dinas Bupati dan Wakil Bupati)",
+      "agency_id": "ag-0023",
+      "nilai": 304584107,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI.Ngampin",
+      "agency_id": "ag-0023",
+      "nilai": 206763250,
+      "tahun": 2022
+    }
+  ]
+}

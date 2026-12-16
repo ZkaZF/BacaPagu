@@ -1,0 +1,46 @@
+{
+  "id": "vd-2010",
+  "nama": "CV. KAWAN SEJATI",
+  "n_kontrak": 5,
+  "total_nilai": 6263905524,
+  "rasio_rata_rata": 0.9111,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 6263905524
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan dan Pembangunan Dinding Penahan Tanah Ruas Jalan Kuripan - Binangun (ruas no 266)",
+      "agency_id": "ag-0029",
+      "nilai": 3083380000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Klitih",
+      "agency_id": "ag-0029",
+      "nilai": 1456196466,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Lalulintas Kaliwiro - sapuran",
+      "agency_id": "ag-0029",
+      "nilai": 966066114,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Karangsari",
+      "agency_id": "ag-0029",
+      "nilai": 538263512,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi GOR Wonolelo",
+      "agency_id": "ag-0029",
+      "nilai": 219999432,
+      "tahun": 2021
+    }
+  ]
+}

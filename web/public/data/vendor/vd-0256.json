@@ -1,39 +1,39 @@
 {
   "id": "vd-0256",
-  "nama": "CV. BERKAH JAYA ABADI",
+  "nama": "CV Adhi Pratama",
   "n_kontrak": 3,
-  "total_nilai": 1649837834,
-  "rasio_rata_rata": 0.8831,
+  "total_nilai": 924519302,
+  "rasio_rata_rata": 0.9512,
   "instansi": [
     {
-      "agency_id": "ag-0003",
-      "n": 1,
-      "nilai": 1044876834
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 564280679
     },
     {
-      "agency_id": "ag-0032",
-      "n": 2,
-      "nilai": 604961000
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 360238623
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pekerjaan perbaikan jalan rabat beton Gang Kakap Merah dan Gang Mawar Kelurahan Karangasem Utara Kec. Batang",
-      "agency_id": "ag-0003",
-      "nilai": 1044876834,
-      "tahun": 2023
+      "nama": "Rehabilitasi Kantor Dinas PUPR",
+      "agency_id": "ag-0013",
+      "nilai": 360238623,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Saluran Drainase Jl. Arjuna RT 02-03 RW 12 Karangalit Kelurahan Dukuh",
-      "agency_id": "ag-0032",
-      "nilai": 330658000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Gedung BPP Kecamatan Bergas (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 292506679,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Saluran Drainase RT 04 RW 02 Kelurahan Sidorejo Kidul (DID)",
-      "agency_id": "ag-0032",
-      "nilai": 274303000,
-      "tahun": 2023
+      "nama": "Rehab./Pemel. Bantaran dan Tanggul Sungai Kali Garang",
+      "agency_id": "ag-0023",
+      "nilai": 271774000,
+      "tahun": 2019
     }
   ]
 }

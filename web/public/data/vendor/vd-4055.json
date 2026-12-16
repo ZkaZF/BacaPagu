@@ -1,0 +1,40 @@
+{
+  "id": "vd-4055",
+  "nama": "diva jaya",
+  "n_kontrak": 4,
+  "total_nilai": 3277920075,
+  "rasio_rata_rata": 0.9962,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 3277920075
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN POROS DESA TEGALARUM - BULUSARI ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 996959243,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN GUNTUR - PAMONGAN RUAS NO 22 KEC. GUNTUR KAB. DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 996703609,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN POROS DESA DOMBO - BULUSARI ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 796727412,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Bakalrejo - Temuroso",
+      "agency_id": "ag-0008",
+      "nilai": 487529811,
+      "tahun": 2022
+    }
+  ]
+}

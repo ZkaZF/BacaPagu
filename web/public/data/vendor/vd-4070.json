@@ -1,0 +1,81 @@
+{
+  "id": "vd-4070",
+  "nama": "DWIKARSA MANDIRI",
+  "n_kontrak": 11,
+  "total_nilai": 36107821697,
+  "rasio_rata_rata": 0.8597,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 10,
+      "nilai": 26822465493
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 9285356204
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Ruas Jalan Moga - Pulosari",
+      "agency_id": "ag-0019",
+      "nilai": 9285356204,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Singkil - Tegalwangi Kec. Talang (No. Ruas 58)",
+      "agency_id": "ag-0026",
+      "nilai": 3863335577,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Babadan - Warureja",
+      "agency_id": "ag-0026",
+      "nilai": 3756959626,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkar Kota Slawi Dukuhsalam - Curug Kec. Slawi Kec. Slawi (Lanjutan)",
+      "agency_id": "ag-0026",
+      "nilai": 3179182057,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungjati - Cipero Kec. Warureja (No. Ruas 161)",
+      "agency_id": "ag-0026",
+      "nilai": 2672354981,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Jedug  - Pagerbarang Kec. Pagerbarang (No. Ruas 2)",
+      "agency_id": "ag-0026",
+      "nilai": 2637740564,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sigentong - Semedo",
+      "agency_id": "ag-0026",
+      "nilai": 2434547200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Cut Nyak Dien Kec. Slawi (No. 414)",
+      "agency_id": "ag-0026",
+      "nilai": 2387759231,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Ruas Jalan Kalibakung - Senggang (Clirit)",
+      "agency_id": "ag-0026",
+      "nilai": 2130260585,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Semboja - Randusari (No. Ruas 5) (Banprov)",
+      "agency_id": "ag-0026",
+      "nilai": 1959893672,
+      "tahun": 2022
+    }
+  ]
+}

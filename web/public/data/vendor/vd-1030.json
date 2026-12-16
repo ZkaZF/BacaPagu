@@ -1,0 +1,40 @@
+{
+  "id": "vd-1030",
+  "nama": "CV. CAHAYA DEWI KONSTRUKSI",
+  "n_kontrak": 4,
+  "total_nilai": 3986011953,
+  "rasio_rata_rata": 0.9965,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 3986011953
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sambung - Mlekang Kecamatan Gajah ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997330476,
+      "tahun": 2022
+    },
+    {
+      "nama": "BETONISASI JALAN ANTAR DS. MEGONTEN - SOKOKIDUL DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 996386510,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN MANGUNREJO - WERDOYO KEC. KEBONAGUNG KAB. DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 996288349,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Luwuk - Merak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 996006618,
+      "tahun": 2019
+    }
+  ]
+}

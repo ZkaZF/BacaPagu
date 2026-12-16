@@ -1,0 +1,39 @@
+{
+  "id": "vd-4039",
+  "nama": "daya prima jaya",
+  "n_kontrak": 3,
+  "total_nilai": 14619483331,
+  "rasio_rata_rata": 0.9274,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 14164323963
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 455159368
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Layanan Perpustakaan",
+      "agency_id": "ag-0031",
+      "nilai": 9785793639,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pasar / DAK (Pembangunan Pasar Senggol Baru),Pembangunan Pasar (DAK) (Pembangunan Pasar Senggol Baru),Pembangunan Pasar (Pembangunan Pasar Senggol Baru)",
+      "agency_id": "ag-0031",
+      "nilai": 4378530324,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMPN 10 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 455159368,
+      "tahun": 2023
+    }
+  ]
+}

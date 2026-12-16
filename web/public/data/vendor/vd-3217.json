@@ -1,0 +1,58 @@
+{
+  "id": "vd-3217",
+  "nama": "CV. SAHABAT SEJATI",
+  "n_kontrak": 7,
+  "total_nilai": 6254904342,
+  "rasio_rata_rata": 0.9644,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 7,
+      "nilai": 6254904342
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Gumukrejo",
+      "agency_id": "ag-0005",
+      "nilai": 1625047121,
+      "tahun": 2021
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Usaha Ekonomi Daerah agar Tetap  Berjalan Melalui Pekerjaan Pembangunan Taman Simpang Pengging Dampak Covid-19",
+      "agency_id": "ag-0005",
+      "nilai": 1136435045,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Landscape (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 1061617608,
+      "tahun": 2020
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Usaha Ekonomi Daerah agar Tetap  Berjalan Melalui Pekerjaan Pembangunan Bundaran dan Pendestrian Simpang Simo Dampak Covid-19",
+      "agency_id": "ag-0005",
+      "nilai": 1049093987,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyempurnaan Simpang Selo",
+      "agency_id": "ag-0005",
+      "nilai": 647907827,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Umbul Leses",
+      "agency_id": "ag-0005",
+      "nilai": 479902573,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pembangunan Fisik Sumur Dalam",
+      "agency_id": "ag-0005",
+      "nilai": 254900181,
+      "tahun": 2019
+    }
+  ]
+}

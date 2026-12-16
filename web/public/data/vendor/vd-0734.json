@@ -1,0 +1,95 @@
+{
+  "id": "vd-0734",
+  "nama": "CV. BANGUN CAKA",
+  "n_kontrak": 9,
+  "total_nilai": 9345203756,
+  "rasio_rata_rata": 0.8404,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 2886646354
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 2681469350
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1656916062
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 818818000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 793429984
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 507924006
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung Setda dan Rehab Lapangan Tenis Indoor Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 2886646354,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tempat Parkir Karyawan",
+      "agency_id": "ag-0022",
+      "nilai": 1656916062,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pengadaan konstruksi/pembelian gedung kantor (TKN Pedurungan)",
+      "agency_id": "ag-0033",
+      "nilai": 1339006761,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehap Balai Kelurahan Lempongsari",
+      "agency_id": "ag-0033",
+      "nilai": 922202384,
+      "tahun": 2021
+    },
+    {
+      "nama": "PERLUASAN SARANA DAN PRASARANA IPLT WONOREJO",
+      "agency_id": "ag-0029",
+      "nilai": 818818000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Renovasi / Rehabilitasi Gedung Gudang Farmasi",
+      "agency_id": "ag-0017",
+      "nilai": 507924006,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pengembangan Jaringan Distribusi dan sambungan rumah Kecamatan Pekalongan Timur Kelurahan Poncol",
+      "agency_id": "ag-0031",
+      "nilai": 472139938,
+      "tahun": 2021
+    },
+    {
+      "nama": "Betonisasi Jl. Rowo Tengah RW 4 Kel. Rowosari Kec. Tembalang",
+      "agency_id": "ag-0033",
+      "nilai": 420260205,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyelesaian Pekerjaan Lt 1 dan 2 Gedung Kecamatan ",
+      "agency_id": "ag-0031",
+      "nilai": 321290046,
+      "tahun": 2023
+    }
+  ]
+}

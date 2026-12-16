@@ -1,0 +1,75 @@
+{
+  "id": "vd-2535",
+  "nama": "CV. MUTIARA INDAH",
+  "n_kontrak": 9,
+  "total_nilai": 12978597614,
+  "rasio_rata_rata": 0.792,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 7123854370
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 5854743244
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jenawi - Anggrasmanis",
+      "agency_id": "ag-0011",
+      "nilai": 3487400994,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngadiluwih - Jumantono",
+      "agency_id": "ag-0011",
+      "nilai": 2321461446,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan berkala jalan tasikmadu-Dagen (Ruas 73)",
+      "agency_id": "ag-0011",
+      "nilai": 1314991930,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XIV",
+      "agency_id": "ag-0034",
+      "nilai": 1081148029,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket II",
+      "agency_id": "ag-0034",
+      "nilai": 1038514225,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket III",
+      "agency_id": "ag-0034",
+      "nilai": 1022336972,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket VI",
+      "agency_id": "ag-0034",
+      "nilai": 1010812156,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Rehabilitasi Jembatan Sidomukti Timur",
+      "agency_id": "ag-0034",
+      "nilai": 908501177,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Penuntasan Kawasan Klewer dan Jl. Dr. Radjiman",
+      "agency_id": "ag-0034",
+      "nilai": 793430685,
+      "tahun": 2023
+    }
+  ]
+}

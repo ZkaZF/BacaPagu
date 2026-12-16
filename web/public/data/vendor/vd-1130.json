@@ -1,28 +1,58 @@
 {
   "id": "vd-1130",
-  "nama": "cv sumber agung",
-  "n_kontrak": 2,
-  "total_nilai": 4686872523,
-  "rasio_rata_rata": 0.9847,
+  "nama": "CV. CIPTA MULIA",
+  "n_kontrak": 7,
+  "total_nilai": 3535749394,
+  "rasio_rata_rata": 0.9414,
   "instansi": [
     {
-      "agency_id": "ag-0030",
-      "n": 2,
-      "nilai": 4686872523
+      "agency_id": "ag-0023",
+      "n": 7,
+      "nilai": 3535749394
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Fisik Rehabilitasi/Peningkatan Saluran Drainase - Jl. Ngentak Murni, Jl. Sumbing, Jl. Perum Citra Mandiri, Jl. Perum Depkes dan Kelurahan Kedungsari",
-      "agency_id": "ag-0030",
-      "nilai": 3113550589,
+      "nama": "Pembangunan Saluran Drainase Jl Gatot Subroto Sistem Sungai Panjang Kec. Ambarawa Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 1361852491,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Kolam atau Bak Pemijahan/Induk/Calon Induk/Larva/Tandon",
+      "agency_id": "ag-0023",
+      "nilai": 454825319,
       "tahun": 2023
     },
     {
-      "nama": "Fisik Rehabilitasi/Peningkatan Trotoar dan Saluran Drainase Kota - Kawasan Jl. Suprapto",
-      "agency_id": "ag-0030",
-      "nilai": 1573321934,
+      "nama": "Rehabilitasi Gedung Kantor Kelurahan Gondoriyo",
+      "agency_id": "ag-0023",
+      "nilai": 437345000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Jlumpang Bancak (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 415002003,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Jubelan 02 Sumowono (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 414639558,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Kawasan Desa Rembes, Bringin",
+      "agency_id": "ag-0023",
+      "nilai": 243254392,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Jurang Gunting",
+      "agency_id": "ag-0023",
+      "nilai": 208830631,
+      "tahun": 2022
     }
   ]
 }

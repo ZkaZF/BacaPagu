@@ -1,0 +1,22 @@
+{
+  "id": "vd-5264",
+  "nama": "pt prima jaya baru",
+  "n_kontrak": 1,
+  "total_nilai": 16029075554,
+  "rasio_rata_rata": 0.9419,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 16029075554
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN LINGKAR KOTA WONOGIRI ( SEGMEN 2 )",
+      "agency_id": "ag-0028",
+      "nilai": 16029075554,
+      "tahun": 2019
+    }
+  ]
+}

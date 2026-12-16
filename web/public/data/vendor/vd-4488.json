@@ -1,0 +1,44 @@
+{
+  "id": "vd-4488",
+  "nama": "PT. ALFA CINTA MEDIKA",
+  "n_kontrak": 3,
+  "total_nilai": 3828870000,
+  "rasio_rata_rata": 0.9466,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 2383200000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 982350000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 463320000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sanitarian KIT",
+      "agency_id": "ag-0002",
+      "nilai": 2383200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sarana Prasarana Pengolahan Pusat Daur Ulang Sampah",
+      "agency_id": "ag-0016",
+      "nilai": 982350000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Lansia Kit",
+      "agency_id": "ag-0019",
+      "nilai": 463320000,
+      "tahun": 2021
+    }
+  ]
+}

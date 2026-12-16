@@ -1,0 +1,57 @@
+{
+  "id": "vd-3585",
+  "nama": "CV. SURYA ALAM",
+  "n_kontrak": 6,
+  "total_nilai": 1975528166,
+  "rasio_rata_rata": 0.8809,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 1835538166
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 139990000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Dempel - Mergolangu Kab. Wonosobo (No. Ruas 227)",
+      "agency_id": "ag-0029",
+      "nilai": 495934811,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Plodongan",
+      "agency_id": "ag-0029",
+      "nilai": 433172647,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 1 Gondang",
+      "agency_id": "ag-0029",
+      "nilai": 362655636,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material Jembatan",
+      "agency_id": "ag-0029",
+      "nilai": 318621600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi 2 Ruang Kelas SD Negeri 2 Bogoran - Kecamatan Sapuran",
+      "agency_id": "ag-0029",
+      "nilai": 225153472,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Hijauan Pakan Ternak Berkualitas",
+      "agency_id": "ag-0036",
+      "nilai": 139990000,
+      "tahun": 2019
+    }
+  ]
+}

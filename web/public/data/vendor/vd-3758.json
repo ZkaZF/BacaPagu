@@ -1,0 +1,50 @@
+{
+  "id": "vd-3758",
+  "nama": "CV. TRIAS HUTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 701307000,
+  "rasio_rata_rata": 0.9712,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 383061000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 197136000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 121110000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultan Pengawasan SMP Wilayah Timur (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 197136000,
+      "tahun": 2023
+    },
+    {
+      "nama": "JASA PERENCANAAN PENATAAN KAWASAN RUSUNAWA",
+      "agency_id": "ag-0015",
+      "nilai": 194105700,
+      "tahun": 2023
+    },
+    {
+      "nama": "BELANJA MODAL BANGUNAN GEDUNG KANTOR-Penyusunan DED Gedung Kantor Dinas PKPLH",
+      "agency_id": "ag-0015",
+      "nilai": 188955300,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengawasan Pembangunan UPTD Puskesmas Baturetno 2",
+      "agency_id": "ag-0028",
+      "nilai": 121110000,
+      "tahun": 2019
+    }
+  ]
+}

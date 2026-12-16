@@ -1,0 +1,34 @@
+{
+  "id": "vd-0843",
+  "nama": "cv.Berkah karya mandiri",
+  "n_kontrak": 3,
+  "total_nilai": 1288268779,
+  "rasio_rata_rata": 0.8721,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 1288268779
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gunungwijil - Ringroad",
+      "agency_id": "ag-0011",
+      "nilai": 650000698,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Rak Buku dan Perlengkapan Perpustakaan",
+      "agency_id": "ag-0011",
+      "nilai": 469072053,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I SERAU",
+      "agency_id": "ag-0011",
+      "nilai": 169196028,
+      "tahun": 2020
+    }
+  ]
+}

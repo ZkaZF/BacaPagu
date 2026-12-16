@@ -1,0 +1,50 @@
+{
+  "id": "vd-1157",
+  "nama": "CV. CITRA MANDIRI SEJAHTERA",
+  "n_kontrak": 4,
+  "total_nilai": 1797642000,
+  "rasio_rata_rata": 0.9351,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 924000000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 591822000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 281820000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Aspal",
+      "agency_id": "ag-0002",
+      "nilai": 924000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Material Pembangunan Tangki Septik Skala Individual Perkotaan (DAK Sanitasi Penugasan 2021)",
+      "agency_id": "ag-0035",
+      "nilai": 336622000,
+      "tahun": 2021
+    },
+    {
+      "nama": "BELANJA MODAL PERALATAN DAN MESIN BERUPA PENGADAAN MEJA,KURSI MEJA, MEJA PERTEMUAN, KURSI PERTEMUAN",
+      "agency_id": "ag-0026",
+      "nilai": 281820000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Paket Alat Pengolahan untuk Pemula",
+      "agency_id": "ag-0035",
+      "nilai": 255200000,
+      "tahun": 2019
+    }
+  ]
+}

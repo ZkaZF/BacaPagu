@@ -1,0 +1,52 @@
+{
+  "id": "vd-2811",
+  "nama": "CV. PONCO LARAS",
+  "n_kontrak": 6,
+  "total_nilai": 4904605652,
+  "rasio_rata_rata": 0.9741,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 6,
+      "nilai": 4904605652
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Pucangrejo - Kaliyoso (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 1454500234,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Laban - Karangmalang",
+      "agency_id": "ag-0013",
+      "nilai": 993000009,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Jl. Sukodono - Bulugede",
+      "agency_id": "ag-0013",
+      "nilai": 990450157,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Lebosari - Tanjungmojo (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 954000032,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Manggungmangu Kecamatan Plantungan",
+      "agency_id": "ag-0013",
+      "nilai": 272655133,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Afvour Poting Desa Sarirejo Kecamatan Kaliwungu",
+      "agency_id": "ag-0013",
+      "nilai": 240000087,
+      "tahun": 2021
+    }
+  ]
+}

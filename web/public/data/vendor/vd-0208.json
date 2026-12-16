@@ -1,0 +1,58 @@
+{
+  "id": "vd-0208",
+  "nama": "CITRA SAKTI NUSANTARA",
+  "n_kontrak": 7,
+  "total_nilai": 13648836975,
+  "rasio_rata_rata": 0.9921,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 7,
+      "nilai": 13648836975
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan berkala/Rehabilitasi Jalan + Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Gintungan - Gebang (14) (DAK reguler)",
+      "agency_id": "ag-0021",
+      "nilai": 4084822770,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Tunggulrejo (Ruas Jalan Grabag - Wunut)",
+      "agency_id": "ag-0021",
+      "nilai": 2418024732,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tunjungtejo - Blekatuk Lanjutan (136)",
+      "agency_id": "ag-0021",
+      "nilai": 2282815186,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sruwoh - Suren (67)",
+      "agency_id": "ag-0021",
+      "nilai": 2052441011,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Banyuasin - Cacaban Lor (111)",
+      "agency_id": "ag-0021",
+      "nilai": 1892376272,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi TK Permata Hati Awu-awu Ngombol,Rehap Toilet beserta sanitasinya , Rehabilitasi sedang/berat gedung ruang kelas ruang Guru PAUD,Pembangunan Area Bermain  ,Pembangunan Toilet (jamban) beserta Sanitasinya .",
+      "agency_id": "ag-0021",
+      "nilai": 672847082,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Kemiri Lor Kecamatan Kemiri",
+      "agency_id": "ag-0021",
+      "nilai": 245509922,
+      "tahun": 2022
+    }
+  ]
+}

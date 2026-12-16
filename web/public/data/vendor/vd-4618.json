@@ -1,0 +1,69 @@
+{
+  "id": "vd-4618",
+  "nama": "PT. BETON BUDI MULYA",
+  "n_kontrak": 8,
+  "total_nilai": 91728870191,
+  "rasio_rata_rata": 0.9751,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 6,
+      "nilai": 81100854271
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 10628015920
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Kunduran - Goa terawang",
+      "agency_id": "ag-0004",
+      "nilai": 27453121711,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Menden - Ketuwan Kecamatan Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 17601389230,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Wulung - Klatak Kec. Randublatung/Jati",
+      "agency_id": "ag-0004",
+      "nilai": 15063884570,
+      "tahun": 2022
+    },
+    {
+      "nama": "peningkatan jalan menden - ketuwan kecamatan kradenan/kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 12464824142,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bulu - Purwosuman (DAK APBN)",
+      "agency_id": "ag-0024",
+      "nilai": 5780791892,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN KEDUNGTUBAN - GALUK KEC.KEDUNGTUBAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 4847258170,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Margorejo - Pilangrejo, Kec. Karangmalang, Kab. Sragen (APBD Provinsi/Bankeu)",
+      "agency_id": "ag-0024",
+      "nilai": 4847224028,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Maguan - Tunjungan Kec. Tunjungan Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 3670376448,
+      "tahun": 2019
+    }
+  ]
+}

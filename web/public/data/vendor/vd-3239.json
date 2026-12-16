@@ -1,0 +1,28 @@
+{
+  "id": "vd-3239",
+  "nama": "CV. SAMOEDRA INDONESIA PERKASA",
+  "n_kontrak": 2,
+  "total_nilai": 13386718000,
+  "rasio_rata_rata": 0.9605,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 13386718000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan WONOKERTO - TPI",
+      "agency_id": "ag-0018",
+      "nilai": 11454718000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi kali mrican",
+      "agency_id": "ag-0018",
+      "nilai": 1932000000,
+      "tahun": 2022
+    }
+  ]
+}

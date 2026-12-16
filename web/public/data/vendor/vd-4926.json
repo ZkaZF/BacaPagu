@@ -1,0 +1,39 @@
+{
+  "id": "vd-4926",
+  "nama": "PT. INDRA GEMILANG PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 16980177192,
+  "rasio_rata_rata": 0.9603,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 12969571477
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 4010605715
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Jumprit - Sibajag (Bankeu)",
+      "agency_id": "ag-0027",
+      "nilai": 9033959593,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan (Khusus Kota) Jalan Marditomo Kec. Tingkir (493)",
+      "agency_id": "ag-0032",
+      "nilai": 4010605715,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan + Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Kranggan - Kaloran (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 3935611884,
+      "tahun": 2021
+    }
+  ]
+}

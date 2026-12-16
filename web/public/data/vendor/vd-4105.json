@@ -1,0 +1,52 @@
+{
+  "id": "vd-4105",
+  "nama": "FRATERNITY",
+  "n_kontrak": 6,
+  "total_nilai": 3090688246,
+  "rasio_rata_rata": 0.957,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 6,
+      "nilai": 3090688246
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dermaji - Sirongge",
+      "agency_id": "ag-0002",
+      "nilai": 718830016,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sawangan - Karangendep",
+      "agency_id": "ag-0002",
+      "nilai": 498800200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangtalun Lor - Wlahar",
+      "agency_id": "ag-0002",
+      "nilai": 495783030,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Sunan Ampel Kabupaten Banyumas (Bangub)",
+      "agency_id": "ag-0002",
+      "nilai": 470000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Pekaja - Wlahar Wetan desa Pekaja",
+      "agency_id": "ag-0002",
+      "nilai": 457275000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tinggarjaya - Bantar",
+      "agency_id": "ag-0002",
+      "nilai": 450000000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "vd-1377",
+  "nama": "CV. EDY KARYA MANDIRI",
+  "n_kontrak": 13,
+  "total_nilai": 14335238694,
+  "rasio_rata_rata": 0.9795,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 13,
+      "nilai": 14335238694
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Cepresan - Kemusu",
+      "agency_id": "ag-0005",
+      "nilai": 2661650768,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab dan Perluasan Gedung Kantor Setwan",
+      "agency_id": "ag-0005",
+      "nilai": 2336306773,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Embung Karanganyar, Desa Karanganyar Kecamatan Musuk",
+      "agency_id": "ag-0005",
+      "nilai": 1442630078,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Glonggong-Ketitang",
+      "agency_id": "ag-0005",
+      "nilai": 1383750427,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian jembatan Republik",
+      "agency_id": "ag-0005",
+      "nilai": 1121737944,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Randusari-Kopen",
+      "agency_id": "ag-0005",
+      "nilai": 934432683,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dan toilet (jamban) SMP NEGERI 2 ANDONG",
+      "agency_id": "ag-0005",
+      "nilai": 882020167,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Kenteng (Ruas Jln Gubug- Jeruk)",
+      "agency_id": "ag-0005",
+      "nilai": 780664305,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Akses Masuk Pengujian KIR DISHUB Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 635930431,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas, ruang guru, ruang Kepala Sekolah/Pimpinan, dan ruang perpustakaan SMP NEGERI 2 MUSUK",
+      "agency_id": "ag-0005",
+      "nilai": 593118505,
+      "tahun": 2022
+    }
+  ]
+}

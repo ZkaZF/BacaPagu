@@ -1,0 +1,96 @@
+{
+  "id": "vd-4617",
+  "nama": "PT. BERUANG BANYAK SEKALI",
+  "n_kontrak": 10,
+  "total_nilai": 76776192755,
+  "rasio_rata_rata": 0.8747,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 37997426891
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 15716401577
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 11363455351
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 6167796000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 5531112936
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Jangli - UNDIP",
+      "agency_id": "ag-0033",
+      "nilai": 19111995595,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Gajah",
+      "agency_id": "ag-0033",
+      "nilai": 18885431296,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan (Khusus Kabupaten) Jambiarum - Wonosari",
+      "agency_id": "ag-0013",
+      "nilai": 6365410488,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kadilaju - Manisrenggo (Tahap III)",
+      "agency_id": "ag-0014",
+      "nilai": 6167796000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN GENTAN - TIMPIK (NO. RUAS 94)",
+      "agency_id": "ag-0023",
+      "nilai": 6092930300,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jl. Darupono - Padaan Kec. Kaliwungu Selatan/Batas Kab./Kota Semarang",
+      "agency_id": "ag-0013",
+      "nilai": 5551236227,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Karangjati - Ngobo (Ruas 495) Kec. Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 5270525051,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Kalisuren - Sojomerto Kec.Patean/Gemuh",
+      "agency_id": "ag-0013",
+      "nilai": 3799754862,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Cangkiran - Ungaran Bts. Kodya Semarang Pelebaran Beton Overlay 1 Lapis",
+      "agency_id": "ag-0036",
+      "nilai": 3033896803,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Lemahbang - Kaloran Bts. Kab. Temanggung Pelebaran Beton Overlay 1 Lapis",
+      "agency_id": "ag-0036",
+      "nilai": 2497216133,
+      "tahun": 2019
+    }
+  ]
+}

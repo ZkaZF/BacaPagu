@@ -1,0 +1,34 @@
+{
+  "id": "vd-1381",
+  "nama": "CV. EKA JAYA BAROKAH",
+  "n_kontrak": 3,
+  "total_nilai": 968847000,
+  "rasio_rata_rata": 0.9119,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 968847000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Prayan",
+      "agency_id": "ag-0014",
+      "nilai": 386135000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kingkang I",
+      "agency_id": "ag-0014",
+      "nilai": 349689000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Krantal, Kec. Wonosari",
+      "agency_id": "ag-0014",
+      "nilai": 233023000,
+      "tahun": 2020
+    }
+  ]
+}

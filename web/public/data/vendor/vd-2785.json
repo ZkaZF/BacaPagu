@@ -1,0 +1,64 @@
+{
+  "id": "vd-2785",
+  "nama": "CV. PETRACO",
+  "n_kontrak": 8,
+  "total_nilai": 13324755000,
+  "rasio_rata_rata": 0.9045,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 8,
+      "nilai": 13324755000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Gatak Grojogan - Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 4545000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Sidoharjo - Janti",
+      "agency_id": "ag-0014",
+      "nilai": 4250000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Gatak I",
+      "agency_id": "ag-0014",
+      "nilai": 1565000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Gedung Pemda II",
+      "agency_id": "ag-0014",
+      "nilai": 1270006000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 3",
+      "agency_id": "ag-0014",
+      "nilai": 528011000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 21",
+      "agency_id": "ag-0014",
+      "nilai": 496900000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Bendung Kowang I dan Gombang",
+      "agency_id": "ag-0014",
+      "nilai": 348838000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 16",
+      "agency_id": "ag-0014",
+      "nilai": 321000000,
+      "tahun": 2021
+    }
+  ]
+}

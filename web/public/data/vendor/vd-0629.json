@@ -1,0 +1,44 @@
+{
+  "id": "vd-0629",
+  "nama": "CV. ASCA AMOGHASIDA",
+  "n_kontrak": 3,
+  "total_nilai": 499407700,
+  "rasio_rata_rata": 0.9293,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 196999000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 169884000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 132524700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Perencanaan Penyusunan dokumen masterplan/pemetaan ruang terbuka hijau (RTH) kawasan perkotaan SWP IV dan V",
+      "agency_id": "ag-0017",
+      "nilai": 196999000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyelesaian Ranperda Revisi RTRW Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 169884000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa dan Pengolahan Peta Citra Satelit Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 132524700,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-4894",
+  "nama": "PT. HEXINDO MULTI UTAMA",
+  "n_kontrak": 1,
+  "total_nilai": 23190815694,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 23190815694
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Gedung ICU, PICU, NICU",
+      "agency_id": "ag-0026",
+      "nilai": 23190815694,
+      "tahun": 2021
+    }
+  ]
+}

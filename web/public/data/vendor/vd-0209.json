@@ -1,0 +1,46 @@
+{
+  "id": "vd-0209",
+  "nama": "CITRA UTAMA SEMESTA",
+  "n_kontrak": 5,
+  "total_nilai": 16553108622,
+  "rasio_rata_rata": 0.9485,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 5,
+      "nilai": 16553108622
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Selorejo - Sanan Kecamatan Girimarto Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 4822434845,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Panekan - Watuireng (Dana DAK) Kecamatan Eromoko/Giriwoyo Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 4073545366,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Sambiharjo  Gudangharjo Kecamatan Paranggupito Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3716021388,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Sendangijo - Pucangwolu Kecamatan Selogiri/Wonogiri (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 3611107000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN BRONJONG RUAS JALAN BANYAKPRODO - TEMBORO KECAMATAN TIRTOMOYO/BATUWARNO",
+      "agency_id": "ag-0028",
+      "nilai": 330000023,
+      "tahun": 2019
+    }
+  ]
+}

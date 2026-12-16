@@ -1,39 +1,76 @@
 {
   "id": "vd-1138",
-  "nama": "CV. SUMBER MAS",
-  "n_kontrak": 3,
-  "total_nilai": 5384312079,
-  "rasio_rata_rata": 0.8536,
+  "nama": "CV. CIPTA SEJAHTERA",
+  "n_kontrak": 11,
+  "total_nilai": 6132479091,
+  "rasio_rata_rata": 0.8725,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 2,
-      "nilai": 4609767617
-    },
-    {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 774544462
+      "agency_id": "ag-0014",
+      "n": 11,
+      "nilai": 6132479091
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Rutan Sat Tahti (Lanjutan)",
-      "agency_id": "ag-0007",
-      "nilai": 4296002138,
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Kantor - Pemeliharaan Gedung Tidak Bertingkat - Rehabilitasi Sedang/Berat Ruang Kelas Sekolah (DAU Spesifik Grand) Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 1523000000,
       "tahun": 2023
     },
     {
-      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Plumbon Kab. Kendal",
-      "agency_id": "ag-0036",
-      "nilai": 774544462,
+      "nama": "Peningkatan dan Penataan TPU Tegal Binangun",
+      "agency_id": "ag-0014",
+      "nilai": 1101222000,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Saluran Pembuang Ciglagah (216), Peningkatan Saluran Pembuang Pelem Gading (212)",
-      "agency_id": "ag-0007",
-      "nilai": 313765479,
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Pembangunan Ruang Unit Kesehatan Sekolah",
+      "agency_id": "ag-0014",
+      "nilai": 815096000,
       "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 23",
+      "agency_id": "ag-0014",
+      "nilai": 503222000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Dan Jembatan Paket 16",
+      "agency_id": "ag-0014",
+      "nilai": 363000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 354126000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Bangunan Pelengkap Jalan Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 352607000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pemeliharaan Gedung Tempat Kerja (Gedung Induk)",
+      "agency_id": "ag-0014",
+      "nilai": 337493559,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 7",
+      "agency_id": "ag-0014",
+      "nilai": 312000532,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 11",
+      "agency_id": "ag-0014",
+      "nilai": 290712000,
+      "tahun": 2020
     }
   ]
 }

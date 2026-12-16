@@ -1,0 +1,51 @@
+{
+  "id": "vd-4296",
+  "nama": "LAWANG EMAS",
+  "n_kontrak": 5,
+  "total_nilai": 2444477396,
+  "rasio_rata_rata": 0.8031,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 4,
+      "nilai": 2204688000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 239789396
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Ruang Kelas SDN Kraton 6",
+      "agency_id": "ag-0035",
+      "nilai": 1190000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Normalisasi Saluran Tersier Sibuntu, Kelurahan Tegalsari, Tegal Barat (P.8 s/d P.12)",
+      "agency_id": "ag-0035",
+      "nilai": 519987600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Normalisasi Kali Gung",
+      "agency_id": "ag-0035",
+      "nilai": 319988900,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Hadiah Lomba/ Penghargaan/Suvenir   Perbaikan dan Pembangunan Prasarana dan Sarana (Hadiah Lomba Hari Habitat Juara Harapan 2)",
+      "agency_id": "ag-0036",
+      "nilai": 239789396,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling SMPN 1",
+      "agency_id": "ag-0035",
+      "nilai": 174711500,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0760",
+  "nama": "CV. BANGUN TUJUH ENAM",
+  "n_kontrak": 3,
+  "total_nilai": 2438777426,
+  "rasio_rata_rata": 0.8093,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 2438777426
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Cerdas Kelurahan Karangasem Tahun Anggaran 2023",
+      "agency_id": "ag-0034",
+      "nilai": 1619000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "BELANJA MODAL BANGUNAN GEDUNG KANTOR - PEMBANGUNAN LABORATORIUM PPAH DAN PSAT LANJUTAN (DINAS KETAHANAN PANGAN DAN PERTANIAN)",
+      "agency_id": "ag-0034",
+      "nilai": 520000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konstruksi Pemeliharaan Bangunan dan Lingkungan",
+      "agency_id": "ag-0034",
+      "nilai": 299777426,
+      "tahun": 2023
+    }
+  ]
+}

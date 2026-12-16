@@ -3,22 +3,22 @@
   "nama": "Pemda Kabupaten Kebumen",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 3,
-  "total_nilai": 10671549565,
-  "skor": null,
-  "tingkat": null,
+  "n_paket": 547,
+  "total_nilai": 543104727748,
+  "skor": 0,
+  "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": null,
-      "skor": null,
-      "n": 3,
-      "status": "sampel_kurang"
+      "nilai": 0.0551,
+      "skor": 0.0,
+      "n": 547,
+      "status": "ok"
     },
     "rasio_hps": {
-      "nilai": null,
-      "skor": null,
-      "n": 3,
-      "status": "sampel_kurang"
+      "nilai": 0.0713,
+      "skor": 0.0,
+      "n": 547,
+      "status": "ok"
     },
     "peserta_tunggal": {
       "nilai": null,
@@ -35,25 +35,52 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-0362",
-      "nilai": 6105000483,
-      "porsi": 0.5721,
-      "n": 1
+      "vendor_id": "vd-4998",
+      "nilai": 29916000837,
+      "porsi": 0.0551,
+      "n": 3
     },
     {
-      "vendor_id": "vd-0844",
-      "nilai": 4109219647,
-      "porsi": 0.3851,
-      "n": 1
+      "vendor_id": "vd-1262",
+      "nilai": 16153364802,
+      "porsi": 0.0297,
+      "n": 5
     },
     {
-      "vendor_id": "vd-0139",
-      "nilai": 457329435,
-      "porsi": 0.0429,
-      "n": 1
+      "vendor_id": "vd-5782",
+      "nilai": 15071904894,
+      "porsi": 0.0278,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-0089",
+      "nilai": 14530060279,
+      "porsi": 0.0268,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-1414",
+      "nilai": 13558509789,
+      "porsi": 0.025,
+      "n": 8
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 202,
+      "nilai": 233102298708
+    },
+    {
+      "tahun": 2021,
+      "n": 191,
+      "nilai": 146762560833
+    },
+    {
+      "tahun": 2022,
+      "n": 151,
+      "nilai": 152568318642
+    },
     {
       "tahun": 2023,
       "n": 3,
@@ -62,22 +89,64 @@
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan puskesmas alian",
-      "vendor_id": "vd-0362",
-      "nilai": 6105000483,
-      "tahun": 2023
+      "nama": "Peningkatan Struktur Ruas Jalan Purwodeso - Petanahan (DAK)",
+      "vendor_id": "vd-4998",
+      "nilai": 15473000303,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Bangunan Kesehatan Ruang TB Paru (RSUD dr. Soedirman)",
-      "vendor_id": "vd-0844",
-      "nilai": 4109219647,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Pahlawan Kebumen",
+      "vendor_id": "vd-2901",
+      "nilai": 10926057444,
+      "tahun": 2022
     },
     {
-      "nama": "Belanja Jasa Bantuan Teknik Penyusunan Dokumen Perencanaan:- Penyusunan Dokumen Survey Kondisi Jalan",
-      "vendor_id": "vd-0139",
-      "nilai": 457329435,
-      "tahun": 2023
+      "nama": "Pengadaan beton untuk pekerjaan Peningkatan jalan Karangsambung-Sadangwetan dan jalan  Pagebangan-Somagede",
+      "vendor_id": "vd-4507",
+      "nilai": 9993502080,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Karanggayam - Kebakalan Kabupaten Kebumen (Banprov)",
+      "vendor_id": "vd-1262",
+      "nilai": 9880873000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kaligending - Karangrejo Tahap II",
+      "vendor_id": "vd-4998",
+      "nilai": 9645000529,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bantuan sosial barang yang diserahkan kepada masyarakat berupa bibit kambing",
+      "vendor_id": "vd-4684",
+      "nilai": 7377120000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Genset 30 KVA,Pengadaan Genset 15 KVA",
+      "vendor_id": "vd-3070",
+      "nilai": 7328981000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tembono-Peniron  (DID)",
+      "vendor_id": "vd-5782",
+      "nilai": 6890308097,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Lokidang - Banjarnegara (Banprov)",
+      "vendor_id": "vd-1414",
+      "nilai": 6845372151,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Krakal-Pujotirto",
+      "vendor_id": "vd-5497",
+      "nilai": 6821723119,
+      "tahun": 2019
     }
   ]
 }

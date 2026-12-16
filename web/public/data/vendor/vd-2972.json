@@ -1,0 +1,70 @@
+{
+  "id": "vd-2972",
+  "nama": "CV. PUTRA NUGRAHA",
+  "n_kontrak": 9,
+  "total_nilai": 4622369561,
+  "rasio_rata_rata": 0.947,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 9,
+      "nilai": 4622369561
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Katekan - Tegalsumur",
+      "agency_id": "ag-0009",
+      "nilai": 969185789,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Ngrumpeng Kec. Grobogan (DAK Bidang Irigasi 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 810344811,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan talud ruas jalan Gubug-Trisari Kec. Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 489678621,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan ruas jalan Ngraji - Tambirejo R.227",
+      "agency_id": "ag-0009",
+      "nilai": 481233643,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Ruas Kenteng-Bangsri kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 473790038,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 2 PAKIS KEC. KRADENAN,REHABILITASI RUANG GURU SDN 2 PAKIS KEC. KRADENAN",
+      "agency_id": "ag-0009",
+      "nilai": 414780724,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Trotoar Dalam Kota Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 383318775,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rahabilitasi Sedang / Berat Gedung Kantor ( Rehabilitasi Gedung Sekretariat Kantor Kecamatan Geyer )",
+      "agency_id": "ag-0009",
+      "nilai": 360761238,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkuatan Tebing Avour Kapung Ds Depok Kec. Toroh",
+      "agency_id": "ag-0009",
+      "nilai": 239275922,
+      "tahun": 2019
+    }
+  ]
+}

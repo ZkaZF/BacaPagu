@@ -1,0 +1,64 @@
+{
+  "id": "vd-2822",
+  "nama": "CV PRAMESTHI JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 2286771000,
+  "rasio_rata_rata": 0.8576,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 8,
+      "nilai": 2286771000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Normalisasi Saluran Pembuang Dompilan",
+      "agency_id": "ag-0025",
+      "nilai": 479900000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Dalam Kota Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 354890000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Jalan, Irigasi dan Jaringan - Pengadaan Jalan Desa  Pembangunan Jalan Kp.Tempuran RT 1 Rw 6  Pembangunan Jalan Kp. Ngares  RT 1 Rw 4  Pembangunan Jalan Kp.Tempuran RT 1 RW 5  Pembangunan Jalan Kp.Tegalsari  RT 1 Rw 1  Pembangunan Jalan Kp.Gesingan  RT 3 Rw 1  Kelurahan Bulakan",
+      "agency_id": "ag-0025",
+      "nilai": 281450000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Kampung Klenisan Rt. 01 Rw. 06 dan Kampung Gajihan Rt. 01-02 Rw.07 Kelurahan Banmati, Pembangunan Jalan Kampung Bedingin Rt. 01 Rw. 04 dan Rt.04 Rw.04 Kelurahan Banmati",
+      "agency_id": "ag-0025",
+      "nilai": 261525000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Rusak Berat SMP Negeri 1 Weru",
+      "agency_id": "ag-0025",
+      "nilai": 257788000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Guru Rusak Sedang Beserta Perabotnya SMP Negeri 3 Grogol (DAK-SMP)",
+      "agency_id": "ag-0025",
+      "nilai": 220448000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi DI Bd. Dayu",
+      "agency_id": "ag-0025",
+      "nilai": 216000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Laboratorium Komputer Rusak Sedang Beserta Perabotnya SMP Negeri 7 Sukoharjo (DAK-SMP)",
+      "agency_id": "ag-0025",
+      "nilai": 214770000,
+      "tahun": 2021
+    }
+  ]
+}

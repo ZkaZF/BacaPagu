@@ -1,0 +1,22 @@
+{
+  "id": "vd-5009",
+  "nama": "PT. KARYA KAMEFADA WIJAYA INDONESIA",
+  "n_kontrak": 1,
+  "total_nilai": 19453460537,
+  "rasio_rata_rata": 0.9727,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 19453460537
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Penataan Drainase dan Bangunan Pengendali Banjir Kecamatan Pekalongan Utara (Bankeu)",
+      "agency_id": "ag-0031",
+      "nilai": 19453460537,
+      "tahun": 2022
+    }
+  ]
+}

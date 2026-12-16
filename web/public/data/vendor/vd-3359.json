@@ -1,0 +1,34 @@
+{
+  "id": "vd-3359",
+  "nama": "CV SELATAN JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 2905608487,
+  "rasio_rata_rata": 0.8333,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 2905608487
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Wadasmalang-Sadangkulon",
+      "agency_id": "ag-0012",
+      "nilai": 1749484774,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jembatan Karanggayam pada Ruas Jalan Peniron-Karanggayam",
+      "agency_id": "ag-0012",
+      "nilai": 711161554,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pusat Kesehatan Hewan Buayan",
+      "agency_id": "ag-0012",
+      "nilai": 444962159,
+      "tahun": 2019
+    }
+  ]
+}

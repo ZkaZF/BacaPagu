@@ -1,0 +1,34 @@
+{
+  "id": "vd-3323",
+  "nama": "CV. SAUDARA MANUNGGAL ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 1756758889,
+  "rasio_rata_rata": 0.876,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 1756758889
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Tempuran 02 Bringin (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 667270995,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Nyamat Karang",
+      "agency_id": "ag-0023",
+      "nilai": 653582226,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krasak Desa Bancak - Dusun Jlumpang Desa Jlumpang (BNC 015) Kec. Bancak - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 435905668,
+      "tahun": 2021
+    }
+  ]
+}

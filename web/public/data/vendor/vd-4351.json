@@ -1,0 +1,56 @@
+{
+  "id": "vd-4351",
+  "nama": "Mita Cipta Timber",
+  "n_kontrak": 5,
+  "total_nilai": 6474933325,
+  "rasio_rata_rata": 0.9112,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 4743874000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 1402428660
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 328630665
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan dan Pangan dan Belanja Barang Habis Pakai Pangan",
+      "agency_id": "ag-0036",
+      "nilai": 4513764000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Persediaan Makanan Pokok",
+      "agency_id": "ag-0017",
+      "nilai": 891322575,
+      "tahun": 2019
+    },
+    {
+      "nama": "belanja sembako",
+      "agency_id": "ag-0017",
+      "nilai": 511106085,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan makanan dan minuman harian pegawai",
+      "agency_id": "ag-0030",
+      "nilai": 328630665,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Persediaan Makanan Pokok Tahap II",
+      "agency_id": "ag-0036",
+      "nilai": 230110000,
+      "tahun": 2020
+    }
+  ]
+}

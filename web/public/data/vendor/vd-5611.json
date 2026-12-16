@@ -1,0 +1,56 @@
+{
+  "id": "vd-5611",
+  "nama": "PT. WIRA BHAKTI MULIA",
+  "n_kontrak": 5,
+  "total_nilai": 30371644130,
+  "rasio_rata_rata": 0.9575,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 14446342130
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 13114995696
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 2810306304
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Preservasi dan Pelebaran Jalan Boyolali-Jrakah/Selo-Blabak (PHJD)",
+      "agency_id": "ag-0036",
+      "nilai": 13114995696,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Alun alun Kecamatan Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 4863129873,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Pule-Tlatar",
+      "agency_id": "ag-0005",
+      "nilai": 4814994330,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Nogosari-Gondangrawe",
+      "agency_id": "ag-0005",
+      "nilai": 4768217927,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gondang-Puhpelem Kecamatan Purwantoro/ Puhpelem",
+      "agency_id": "ag-0028",
+      "nilai": 2810306304,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,40 +1,86 @@
 {
   "id": "vd-0213",
-  "nama": "CV. BANDUNG BONDOWOSO",
-  "n_kontrak": 4,
-  "total_nilai": 2070524000,
-  "rasio_rata_rata": 0.7636,
+  "nama": "CV.ABADI",
+  "n_kontrak": 12,
+  "total_nilai": 14878677377,
+  "rasio_rata_rata": 0.8911,
   "instansi": [
     {
-      "agency_id": "ag-0025",
-      "n": 4,
-      "nilai": 2070524000
+      "agency_id": "ag-0009",
+      "n": 8,
+      "nilai": 11604618124
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2536057373
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 738001880
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Jalan Baki - Pajang",
-      "agency_id": "ag-0025",
-      "nilai": 1211000000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Tanggungharjo - Ringinpitu R. 327",
+      "agency_id": "ag-0009",
+      "nilai": 3901848376,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Jalan Kedungrejo - Lemahbang, Kec. Polokarto",
-      "agency_id": "ag-0025",
-      "nilai": 368659000,
-      "tahun": 2023
+      "nama": "PENINGKATAN JALAN SOBO - KALANGBANCAR R. 73 ( BANPROV 2019 )",
+      "agency_id": "ag-0009",
+      "nilai": 2505551782,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Talud Jalan Nguter - Celep,Rehabilitasi Talud Jalan Songgorunggi - Malangsari",
-      "agency_id": "ag-0025",
-      "nilai": 254742000,
-      "tahun": 2023
+      "nama": "Pengadaan dan Pemasangan Pompa di Perumda Purwa Tirta Dharma Kabupaten Grobogan Tahun 2021",
+      "agency_id": "ag-0009",
+      "nilai": 1424775000,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Jalan Babrik - Jatiteken, Kec. Mojolaban",
-      "agency_id": "ag-0025",
-      "nilai": 236123000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jembatan Ciliang Ruas Bumiayu-Salem (139)",
+      "agency_id": "ag-0036",
+      "nilai": 1152955980,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Perkerasan Beton Ruas Purwodadi - Wirosari",
+      "agency_id": "ag-0036",
+      "nilai": 1118755660,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Pompa Submersible (Screw Impeler / Nonclog) + Panel dan Pompa Distribusi + Panel Panel IPA Sambak dan Lusi PDAM Purwa Tirta Dharma Kabupaten Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 1078000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Pompa beserta Accsesories pendukungnya Perumda Air Minum Purwa Tirta Dharma  Kabupaten Grobogan TA 2022",
+      "agency_id": "ag-0009",
+      "nilai": 949597785,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Diponegoro R. 310",
+      "agency_id": "ag-0009",
+      "nilai": 912547217,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyempurnaan Underpass Kalinyamat Kulon - Pengadaan dan Pemasangan Mekanikal",
+      "agency_id": "ag-0035",
+      "nilai": 738001880,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Accsesories Penunjang Revitalisasi Pompa Perumda Air Minum Purwa Tirta Dharma Kabupaten Grobogan Tahun 2021",
+      "agency_id": "ag-0009",
+      "nilai": 446468000,
+      "tahun": 2021
     }
   ]
 }

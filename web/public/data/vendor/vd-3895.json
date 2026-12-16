@@ -1,0 +1,34 @@
+{
+  "id": "vd-3895",
+  "nama": "CV. WAHYU KARYA AGUNG",
+  "n_kontrak": 3,
+  "total_nilai": 1764225368,
+  "rasio_rata_rata": 0.9637,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 1764225368
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Infrastruktur DI Kaligede Kelurahan Kadipaten Kecamatan Selomerto Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 673559547,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 3 Wadaslintang",
+      "agency_id": "ag-0029",
+      "nilai": 610650048,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan ruas jalan Pacarmulyo Limbangan blok Durensawit No Ruas 256",
+      "agency_id": "ag-0029",
+      "nilai": 480015773,
+      "tahun": 2019
+    }
+  ]
+}

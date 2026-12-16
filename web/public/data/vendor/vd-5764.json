@@ -1,0 +1,50 @@
+{
+  "id": "vd-5764",
+  "nama": "SONGO JAYA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 15387161129,
+  "rasio_rata_rata": 0.9612,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 9610343860
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 3041438736
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 2735378533
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sarana Prasarana Penunjang di Daya Tarik Wisata/DTW Gunung Sewu UNESCO Global Geopark, Kawasan Pantai Sembukan (BANPROV)",
+      "agency_id": "ag-0028",
+      "nilai": 4881734000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Kawasan Wisata Pantai Klothok Paranggupito (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 4728609860,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Parkir, Taman, Pembangunan Pos Satpol PP dan Rehab Pagar",
+      "agency_id": "ag-0015",
+      "nilai": 3041438736,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Terbuka Hijau Publik Desa Leyangan Kecamatan Ungaran Timur Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 2735378533,
+      "tahun": 2022
+    }
+  ]
+}

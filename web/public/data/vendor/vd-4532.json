@@ -1,0 +1,46 @@
+{
+  "id": "vd-4532",
+  "nama": "PT ARDHYA RIZKY LAJU ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 1853870773,
+  "rasio_rata_rata": 0.8732,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 1853870773
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bantuan Sosial Barang yang Direncanakan kepada Individu (Pekerjaan Sambungan Rumah Listrik Murah dan Hemat Untuk Keluarga Kurang Mampu di Kota Pekalongan, Kabupaten Pekalongan dan  Kabupaten Batang)",
+      "agency_id": "ag-0036",
+      "nilai": 554260000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Pengadaan Sambungan Listrik Murah dan Hemat di Kabupaten Batang dan Kota Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 470000372,
+      "tahun": 2022
+    },
+    {
+      "nama": "Sambungan listrik murah dan hemat untuk Rumah Tangga Miskin di Kabupaten Banjarnegara Tahap II",
+      "agency_id": "ag-0036",
+      "nilai": 309096000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan listrik murah dan hemat untuk Rumah Tangga Miskin di Kabupaten Purbalingga Tahap II",
+      "agency_id": "ag-0036",
+      "nilai": 275515200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Rumah Tangga Miskin di Kab. Brebes (Kec. Bulakamba, Kec. Ketanggungan dan Kec. Tonjong)",
+      "agency_id": "ag-0036",
+      "nilai": 244999201,
+      "tahun": 2021
+    }
+  ]
+}

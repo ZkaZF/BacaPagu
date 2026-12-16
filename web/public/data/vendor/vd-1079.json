@@ -1,0 +1,50 @@
+{
+  "id": "vd-1079",
+  "nama": "CV. CANDI SARI",
+  "n_kontrak": 4,
+  "total_nilai": 3822807637,
+  "rasio_rata_rata": 0.8787,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 2429466837
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 799860800
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 593480000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung SMPN 3 Pemalang (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 2429466837,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa di Desa Karangkemiri Kecamatan Pekuncen dan Desa Pengadegan Kecamatan Wangon Kabupaten Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 799860800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Terbangunnya Belanja Modal Jaringan Air Minum Lainnya (Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Slogo, Kecamatan Tanon)",
+      "agency_id": "ag-0024",
+      "nilai": 329197000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jaringan Air Minum Lainnya (Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Bumiaji, Kecamatan Gondang)",
+      "agency_id": "ag-0024",
+      "nilai": 264283000,
+      "tahun": 2022
+    }
+  ]
+}

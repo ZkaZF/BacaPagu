@@ -1,0 +1,75 @@
+{
+  "id": "vd-2270",
+  "nama": "CV. MANDALA KARYA",
+  "n_kontrak": 9,
+  "total_nilai": 5809099579,
+  "rasio_rata_rata": 0.8917,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 6,
+      "nilai": 4135573445
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1673526134
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Klampok   Purwareja",
+      "agency_id": "ag-0001",
+      "nilai": 2398348442,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi SDN Gebangsari 02",
+      "agency_id": "ag-0033",
+      "nilai": 729000807,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi  Cengang III",
+      "agency_id": "ag-0001",
+      "nilai": 570257707,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Karanganyar Gunung 01",
+      "agency_id": "ag-0033",
+      "nilai": 543625035,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Ori I Desa Prigi Kec. Sigaluh Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 468767281,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi SDN Genuksari 02",
+      "agency_id": "ag-0033",
+      "nilai": 400900292,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Sarana Budidaya Patin Dan Lele",
+      "agency_id": "ag-0001",
+      "nilai": 257032500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung SMPN 1 Karangkobar (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 230141147,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung SMPN 1 Banjarnegara (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 211026368,
+      "tahun": 2021
+    }
+  ]
+}

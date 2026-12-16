@@ -1,0 +1,46 @@
+{
+  "id": "vd-5727",
+  "nama": "SEKAWAN",
+  "n_kontrak": 5,
+  "total_nilai": 3136577161,
+  "rasio_rata_rata": 0.9731,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 3136577161
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SD Negeri 2 Jaraksari Kec. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 1264715704,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Lapangan Selomerto",
+      "agency_id": "ag-0029",
+      "nilai": 811547837,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 2 Sedayu",
+      "agency_id": "ag-0029",
+      "nilai": 513259014,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Guru Beserta Perabotnya SD Negeri 2 Garung - Kecamatan Garung",
+      "agency_id": "ag-0029",
+      "nilai": 285944069,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 1 Suroyudan Kecamatan Sukoharjo",
+      "agency_id": "ag-0029",
+      "nilai": 261110537,
+      "tahun": 2021
+    }
+  ]
+}

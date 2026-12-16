@@ -1,0 +1,72 @@
+{
+  "id": "vd-4764",
+  "nama": "PT DUTA MAS INDAH",
+  "n_kontrak": 6,
+  "total_nilai": 309780307335,
+  "rasio_rata_rata": 0.8931,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 199176886402
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 56629099799
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 19525007004
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 17722619114
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 16726695016
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Stadion Jatidiri",
+      "agency_id": "ag-0036",
+      "nilai": 139176886180,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan gedung kedokteran nuklir dan Radioterapi Tahap III ( Paket II)",
+      "agency_id": "ag-0036",
+      "nilai": 60000000222,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Instalasi Bedah Sentral (IBS)",
+      "agency_id": "ag-0015",
+      "nilai": 56629099799,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sirkuit Mijen Tahap II (1 kegiatan)",
+      "agency_id": "ag-0033",
+      "nilai": 19525007004,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Dermaga Tambat Kapal Nelayan",
+      "agency_id": "ag-0017",
+      "nilai": 17722619114,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bangunan Gedung Sederhana - Fisik Pengadaan Bangunan Gedung Kantor DPUPR",
+      "agency_id": "ag-0030",
+      "nilai": 16726695016,
+      "tahun": 2020
+    }
+  ]
+}

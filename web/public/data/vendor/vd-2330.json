@@ -1,0 +1,63 @@
+{
+  "id": "vd-2330",
+  "nama": "CV MAWAR BIRU",
+  "n_kontrak": 7,
+  "total_nilai": 4586847188,
+  "rasio_rata_rata": 0.9273,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 3558426095
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1028421093
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP N 1 Kepil",
+      "agency_id": "ag-0029",
+      "nilai": 1282416465,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan berkala Jalan Lingkar Utara ( Jalan Soepardjo Roestam)",
+      "agency_id": "ag-0029",
+      "nilai": 976979189,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung SMP N 5 Satu Atap Kalikajar",
+      "agency_id": "ag-0029",
+      "nilai": 644190435,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan Jalan Kab. Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 621256900,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI JEMBATAN SIDAKANGEN (WANAYASA-KALIBENING)",
+      "agency_id": "ag-0036",
+      "nilai": 407164193,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Jogoyitnan",
+      "agency_id": "ag-0029",
+      "nilai": 405118729,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 2 Slukatan",
+      "agency_id": "ag-0029",
+      "nilai": 249721277,
+      "tahun": 2022
+    }
+  ]
+}

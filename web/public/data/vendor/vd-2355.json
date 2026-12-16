@@ -1,0 +1,56 @@
+{
+  "id": "vd-2355",
+  "nama": "CV. MEGAWANAINTI",
+  "n_kontrak": 5,
+  "total_nilai": 1868033400,
+  "rasio_rata_rata": 0.7216,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 820399200
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 671747200
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 375887000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Benih/Bibit Tanaman Teh Siap Tanam",
+      "agency_id": "ag-0036",
+      "nilai": 621000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan peralatan seni budaya SD (Pengadaan Sarana Belajar SD (DAK))",
+      "agency_id": "ag-0007",
+      "nilai": 491594200,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sarana Pendidikan Jasmani Olahraga dan Kesehatan Kegiatan DAK Pendidikan Bidang SD TA. 2019",
+      "agency_id": "ag-0028",
+      "nilai": 375887000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Sarana Pendidikan Jasmani Olahraga dan Kesehatan (PJOK) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 199399200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Sarana Pendidikan Jasmani Olahraga dan Kesehatan ( PJOK ) SD (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 180153000,
+      "tahun": 2019
+    }
+  ]
+}

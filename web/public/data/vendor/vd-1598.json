@@ -1,0 +1,34 @@
+{
+  "id": "vd-1598",
+  "nama": "CV. HAIDAR",
+  "n_kontrak": 3,
+  "total_nilai": 2660338109,
+  "rasio_rata_rata": 0.9132,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 2660338109
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perluasan SPAM JP Desa Kebonsari",
+      "agency_id": "ag-0018",
+      "nilai": 1489580000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Perpustakaan, Toilet (Jamban) dan Ruang Guru SD Negeri Salit",
+      "agency_id": "ag-0018",
+      "nilai": 665459368,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan  Desa Limbangan Kec.Karanganyar",
+      "agency_id": "ag-0018",
+      "nilai": 505298741,
+      "tahun": 2021
+    }
+  ]
+}

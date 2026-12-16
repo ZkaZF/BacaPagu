@@ -1,0 +1,52 @@
+{
+  "id": "vd-2727",
+  "nama": "CV. PARIKESIT",
+  "n_kontrak": 6,
+  "total_nilai": 5516687811,
+  "rasio_rata_rata": 0.8692,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 6,
+      "nilai": 5516687811
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kowangan - Mudal",
+      "agency_id": "ag-0027",
+      "nilai": 2249757115,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kantor Kejaksaan",
+      "agency_id": "ag-0027",
+      "nilai": 1130424000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Candiroto - Plosogaden",
+      "agency_id": "ag-0027",
+      "nilai": 800008000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sijeruk",
+      "agency_id": "ag-0027",
+      "nilai": 648500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penggantian Jembatan Kali Betik/Kayen (Ruas Jalan Sanggrahan - Kemloko) (M)",
+      "agency_id": "ag-0027",
+      "nilai": 511998696,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Aji Plumbon",
+      "agency_id": "ag-0027",
+      "nilai": 176000000,
+      "tahun": 2019
+    }
+  ]
+}

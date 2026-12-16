@@ -1,0 +1,45 @@
+{
+  "id": "vd-1947",
+  "nama": "CV. KARYA KUSUMA JATI JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 2900083891,
+  "rasio_rata_rata": 0.9352,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 2379597364
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 520486527
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Rowobungkul - Kemiri Kec. Ngawen/kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 1040147151,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gabusan - Perbatasan Kab. Grobogan Kec. Jati",
+      "agency_id": "ag-0004",
+      "nilai": 883855878,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Karanganyar   Bts. Sragen R. 78",
+      "agency_id": "ag-0009",
+      "nilai": 520486527,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jati - Singget Kec. Jati",
+      "agency_id": "ag-0004",
+      "nilai": 455594335,
+      "tahun": 2019
+    }
+  ]
+}

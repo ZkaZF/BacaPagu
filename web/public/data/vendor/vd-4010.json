@@ -1,0 +1,52 @@
+{
+  "id": "vd-4010",
+  "nama": "CV. YULIA PERDANA",
+  "n_kontrak": 6,
+  "total_nilai": 2361626009,
+  "rasio_rata_rata": 0.9359,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 6,
+      "nilai": 2361626009
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Ruang Kelas, Ruang Perpustakaan dan Pembangunan KM/WC SDN Kertoharjo 02 (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 595274929,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Ruang Kelas SD Islam Kergon 02",
+      "agency_id": "ag-0031",
+      "nilai": 420312330,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan Sarana dan Prasarana Puskesmas/Puskesmas Pembantu dan Sarana Kesehatan lainnya - Rehab Pustu Kebulen",
+      "agency_id": "ag-0031",
+      "nilai": 416701035,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas dan Pembangunan Area Bermain beserta APE luar ruangnya TK ABA Krapyak (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 362532110,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembuatan Sarpras SMP IT Assalam Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 303414549,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBUATAN RUANG GANTI DAN/ATAU TOILET OBYEK WISATA PANTAI SLAMARAN",
+      "agency_id": "ag-0031",
+      "nilai": 263391056,
+      "tahun": 2019
+    }
+  ]
+}

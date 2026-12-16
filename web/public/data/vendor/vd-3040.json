@@ -1,0 +1,34 @@
+{
+  "id": "vd-3040",
+  "nama": "CV.RADHAPRADIPA",
+  "n_kontrak": 3,
+  "total_nilai": 1448611571,
+  "rasio_rata_rata": 0.9657,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1448611571
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Teluk - Karangnanas",
+      "agency_id": "ag-0002",
+      "nilai": 493336221,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sokawera - Karangnanas",
+      "agency_id": "ag-0002",
+      "nilai": 489045523,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Wlahar Wetan - Pekaja (Akses TPA BLE dan Rencana Lap Golf)",
+      "agency_id": "ag-0002",
+      "nilai": 466229827,
+      "tahun": 2022
+    }
+  ]
+}

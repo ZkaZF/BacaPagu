@@ -1,45 +1,34 @@
 {
   "id": "vd-0075",
-  "nama": "CV.ADHI LAKSANA",
-  "n_kontrak": 4,
-  "total_nilai": 2163815538,
-  "rasio_rata_rata": 0.9623,
+  "nama": "AQEL JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1618323210,
+  "rasio_rata_rata": 0.8105,
   "instansi": [
     {
-      "agency_id": "ag-0024",
+      "agency_id": "ag-0026",
       "n": 3,
-      "nilai": 1613434000
-    },
-    {
-      "agency_id": "ag-0022",
-      "n": 1,
-      "nilai": 550381538
+      "nilai": 1618323210
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penambahan sumur dalam terlindungi/broncaptering Desa Sendangmulyo Kecamatan Bulu  Kab.Rembang (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 550381538,
-      "tahun": 2023
+      "nama": "Penataan Gedung Rawat Inap Baruna",
+      "agency_id": "ag-0026",
+      "nilai": 1076729184,
+      "tahun": 2020
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Pandak, Sidoharjo",
-      "agency_id": "ag-0024",
-      "nilai": 545724000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Warurejo - Sumberharjo",
+      "agency_id": "ag-0026",
+      "nilai": 307935464,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Krikilan, Kecamtan Kalijambe",
-      "agency_id": "ag-0024",
-      "nilai": 545586000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Sambi, Kecamatan Sambirejo",
-      "agency_id": "ag-0024",
-      "nilai": 522124000,
-      "tahun": 2023
+      "nama": "PEMBANGUNAN JALAN USAHA TANI (JUT)   DESA PENUJAH KEC KEDUNGBANTENG",
+      "agency_id": "ag-0026",
+      "nilai": 233658562,
+      "tahun": 2019
     }
   ]
 }

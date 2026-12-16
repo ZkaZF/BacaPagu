@@ -1,0 +1,45 @@
+{
+  "id": "vd-4942",
+  "nama": "PT Jasamedika Saranatama",
+  "n_kontrak": 4,
+  "total_nilai": 6187580636,
+  "rasio_rata_rata": 0.9683,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 4195302361
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 1992278275
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Aset Tak Berwujud - Sistem Informasi Manajemen (Sim) Rs",
+      "agency_id": "ag-0036",
+      "nilai": 4195302361,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan SIMRS  Rumah Sakit Tipe B",
+      "agency_id": "ag-0016",
+      "nilai": 836000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA MODAL ASET TAK BERWUJUD- PENGADAAN SOFTWARE",
+      "agency_id": "ag-0016",
+      "nilai": 611250000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan SIMRS Rumah Sakit Tipe D",
+      "agency_id": "ag-0016",
+      "nilai": 545028275,
+      "tahun": 2019
+    }
+  ]
+}

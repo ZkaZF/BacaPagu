@@ -1,0 +1,81 @@
+{
+  "id": "vd-2331",
+  "nama": "CV. MAWAR MERAH",
+  "n_kontrak": 12,
+  "total_nilai": 15988763884,
+  "rasio_rata_rata": 0.8612,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 10,
+      "nilai": 10049417866
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 5939346018
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan  Jalan Peganjaran - Besito",
+      "agency_id": "ag-0015",
+      "nilai": 3431792146,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bts. Kab. Pati/Sukolilo - Grobogan",
+      "agency_id": "ag-0036",
+      "nilai": 2971153036,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Todanan - Ngawen",
+      "agency_id": "ag-0036",
+      "nilai": 2968192982,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Mejoobo-Kirig (lanjutan) Kec. Mejobo Kab. Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 1176113023,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kapten Ali Mahmudi",
+      "agency_id": "ag-0015",
+      "nilai": 1137090056,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan KH. Wachid Hasyim (271)",
+      "agency_id": "ag-0015",
+      "nilai": 1048812765,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkar Utara - Bae",
+      "agency_id": "ag-0015",
+      "nilai": 751842196,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Barongan - Kantor Pos (249)",
+      "agency_id": "ag-0015",
+      "nilai": 684822475,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jurang - Soco",
+      "agency_id": "ag-0015",
+      "nilai": 619389011,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan  Jalan Besito - Jurang",
+      "agency_id": "ag-0015",
+      "nilai": 501712256,
+      "tahun": 2021
+    }
+  ]
+}

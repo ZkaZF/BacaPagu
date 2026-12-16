@@ -1,0 +1,34 @@
+{
+  "id": "vd-4655",
+  "nama": "PT. BUDHIJAYA KONSTRUKSI UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 8706324315,
+  "rasio_rata_rata": 0.9972,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 8706324315
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kedungsri - Sidomulyo (77)",
+      "agency_id": "ag-0021",
+      "nilai": 3268108972,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG KELURAHAN KLEDUNG KARANGDALEM",
+      "agency_id": "ag-0021",
+      "nilai": 2796519995,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ketawang-  Laban (120) Lanjutan",
+      "agency_id": "ag-0021",
+      "nilai": 2641695348,
+      "tahun": 2019
+    }
+  ]
+}

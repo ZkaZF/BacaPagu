@@ -1,28 +1,34 @@
 {
   "id": "vd-0146",
-  "nama": "cv. anugerah lima utama",
-  "n_kontrak": 2,
-  "total_nilai": 4239413000,
-  "rasio_rata_rata": 0.9904,
+  "nama": "Bina Karya",
+  "n_kontrak": 3,
+  "total_nilai": 4657641276,
+  "rasio_rata_rata": 0.9628,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 2,
-      "nilai": 4239413000
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 4657641276
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan JAMBANGAN - RINGINANOM KECAMATAN KEDAWUNG KAB. SRAGEN",
-      "agency_id": "ag-0024",
-      "nilai": 2951338000,
-      "tahun": 2023
+      "nama": "Pembangunan Jalan Miri - Lemahbang Kecamatan Kismantoro (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 3944715661,
+      "tahun": 2021
     },
     {
-      "nama": "Penanganan Long Segment Jalan Kedungringin - Manyarejo",
-      "agency_id": "ag-0024",
-      "nilai": 1288075000,
-      "tahun": 2023
+      "nama": "Pembangunan Pusat Informasi Wisata (TIC) dan Perlengkapannya Belanja Modal Pengadaan Konstruksi/Pembelian Gedung Kantor Kegiatan DAK Bidang Pariwisata DISPORA Kab. Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 393808532,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN JEMBATAN GONDANG 2 KECAMATAN PURWANTORO",
+      "agency_id": "ag-0028",
+      "nilai": 319117083,
+      "tahun": 2019
     }
   ]
 }

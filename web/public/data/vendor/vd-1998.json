@@ -1,0 +1,34 @@
+{
+  "id": "vd-1998",
+  "nama": "cv.karya trimukti",
+  "n_kontrak": 3,
+  "total_nilai": 1215868022,
+  "rasio_rata_rata": 0.9405,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 1215868022
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Bangunan  SMP Satya Wiguna",
+      "agency_id": "ag-0031",
+      "nilai": 434184612,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Sarana dan Prasarana Puskesmas/Puskesmas Pembantu dan Sarana Kesehatan lainnya - Rehab Gedung Puskesmas Krapyak Kidul",
+      "agency_id": "ag-0031",
+      "nilai": 428099257,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan sarana dan prasarana puskesmas/puskesmas pembantu dan sarana kesehatan lainnya- Rehab Puskesmas Dukuh",
+      "agency_id": "ag-0031",
+      "nilai": 353584153,
+      "tahun": 2020
+    }
+  ]
+}

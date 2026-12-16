@@ -1,0 +1,40 @@
+{
+  "id": "vd-5495",
+  "nama": "PT SWARA BUMI PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 17032359659,
+  "rasio_rata_rata": 0.9306,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 17032359659
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karanganyar - Karanggedang Kec. Gandrungmangu",
+      "agency_id": "ag-0007",
+      "nilai": 4690830266,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Maos Kidul - Karangrena (Maos)",
+      "agency_id": "ag-0007",
+      "nilai": 4635903147,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Seukeut - Caringin (85) Kec. Wanareja",
+      "agency_id": "ag-0007",
+      "nilai": 4543956360,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bantarsari - Cikerang (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 3161669886,
+      "tahun": 2020
+    }
+  ]
+}

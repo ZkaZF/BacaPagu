@@ -1,0 +1,56 @@
+{
+  "id": "vd-5124",
+  "nama": "PT. MITRA ANDALAN SAKTI",
+  "n_kontrak": 5,
+  "total_nilai": 145376985810,
+  "rasio_rata_rata": 0.8669,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 68285637726
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 58278724649
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 18812623435
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Pembangunan Gedung 12 Lantai Tahap 1",
+      "agency_id": "ag-0033",
+      "nilai": 45596378073,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Paket I Pembangunan Gedung Onkologi Terpadu",
+      "agency_id": "ag-0036",
+      "nilai": 32981490000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Kedokteran Nuklir dan Radioterapi Tahap IV",
+      "agency_id": "ag-0036",
+      "nilai": 25297234649,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Rawat Inap Kelas III (Gedung Sadewa)",
+      "agency_id": "ag-0033",
+      "nilai": 22689259653,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Pembangunan Gedung IBS",
+      "agency_id": "ag-0020",
+      "nilai": 18812623435,
+      "tahun": 2019
+    }
+  ]
+}

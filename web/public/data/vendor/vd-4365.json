@@ -1,0 +1,56 @@
+{
+  "id": "vd-4365",
+  "nama": "MITRA YORI",
+  "n_kontrak": 5,
+  "total_nilai": 4459707345,
+  "rasio_rata_rata": 0.8198,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 3786164104
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 414143393
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 259399848
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan UGB TK Kgt Pembangunan/Rehabilitasi/Pengadaan Sarpras PAUD/TK",
+      "agency_id": "ag-0033",
+      "nilai": 1550892971,
+      "tahun": 2019
+    },
+    {
+      "nama": "Demplot dan Penguat Prasarana Pertanian Regeneratif P4S DAK FISIK",
+      "agency_id": "ag-0033",
+      "nilai": 1200111172,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan/rehabilitasi SMP Negeri 20",
+      "agency_id": "ag-0033",
+      "nilai": 1035159961,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan Kerusakan Minimal Sedang SDN 03 Tugu",
+      "agency_id": "ag-0011",
+      "nilai": 414143393,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Perpustakaan  SDN 2 Pagergunung Kecamatan Pageruyung",
+      "agency_id": "ag-0013",
+      "nilai": 259399848,
+      "tahun": 2021
+    }
+  ]
+}

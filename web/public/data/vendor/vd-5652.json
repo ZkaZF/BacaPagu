@@ -1,0 +1,74 @@
+{
+  "id": "vd-5652",
+  "nama": "RADJA",
+  "n_kontrak": 8,
+  "total_nilai": 16132720975,
+  "rasio_rata_rata": 0.9056,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 7909538664
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 7650077861
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 573104450
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konstruksi Pembangunan Gedung SDN Jagalan Tahap II",
+      "agency_id": "ag-0034",
+      "nilai": 3296218263,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Modular Operating Theater (MOT) dan Tata Udara Ruang Operasi Tahap III (RSUD Dr. R. Soedjati S)",
+      "agency_id": "ag-0009",
+      "nilai": 2726552775,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Modular Operating Theater (MOT) dan Tata Udara Ruang Operasi",
+      "agency_id": "ag-0009",
+      "nilai": 2616981188,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas TOROH - DIMORO",
+      "agency_id": "ag-0009",
+      "nilai": 2566004701,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Kontruksi Pembangunan Jembatan Blag Bligan RW. 12 Pajang (Lanjutan)",
+      "agency_id": "ag-0034",
+      "nilai": 1662299298,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Saluran SMP 3 dan Drainase Kota Lainnya",
+      "agency_id": "ag-0034",
+      "nilai": 1433248176,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XI",
+      "agency_id": "ag-0034",
+      "nilai": 1258312124,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya - Pembangunan Talud (Saluran) Rumah Sakit",
+      "agency_id": "ag-0024",
+      "nilai": 573104450,
+      "tahun": 2021
+    }
+  ]
+}

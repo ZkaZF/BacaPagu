@@ -1,0 +1,51 @@
+{
+  "id": "vd-4045",
+  "nama": "Dewandaru utama",
+  "n_kontrak": 5,
+  "total_nilai": 4602958064,
+  "rasio_rata_rata": 0.9712,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 3300100599
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1302857465
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan HOS Cokroaminoto",
+      "agency_id": "ag-0015",
+      "nilai": 1302857465,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Datar - Damarjati Kab.Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1092964515,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN GIDANGLO - GUWOSOBOKERTO",
+      "agency_id": "ag-0010",
+      "nilai": 969850000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI. Belik ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 643995587,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN PANGERAN SYARIF (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 593290497,
+      "tahun": 2022
+    }
+  ]
+}

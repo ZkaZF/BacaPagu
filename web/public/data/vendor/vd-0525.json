@@ -1,34 +1,79 @@
 {
   "id": "vd-0525",
-  "nama": "CV. HASNA AULIA",
-  "n_kontrak": 3,
-  "total_nilai": 884427000,
-  "rasio_rata_rata": 0.9697,
+  "nama": "CV.ANYAR",
+  "n_kontrak": 8,
+  "total_nilai": 6117442387,
+  "rasio_rata_rata": 0.8427,
   "instansi": [
     {
-      "agency_id": "ag-0014",
+      "agency_id": "ag-0019",
       "n": 3,
-      "nilai": 884427000
+      "nilai": 2655978465
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 1676901065
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1264400000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 520162857
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pemeliharaan Rutin Bangunan Pelengkap Jalan Paket 1",
-      "agency_id": "ag-0014",
-      "nilai": 411607000,
-      "tahun": 2023
+      "nama": "Rehab Gedung SMPN 2 Ulujami (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 1367300000,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Bendung Sanggrahan",
-      "agency_id": "ag-0014",
-      "nilai": 261500000,
-      "tahun": 2023
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Islamiyah Adiwerna Kab. Tegal DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1264400000,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi DI. Cleput",
-      "agency_id": "ag-0014",
-      "nilai": 211320000,
-      "tahun": 2023
+      "nama": "REHABILITASI / PEMELIHARAAN JARINGAN IRIGASI DI. JAMBANGAN DESA SENGARE KECAMATAN TALUN",
+      "agency_id": "ag-0018",
+      "nilai": 1102284326,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi DI. Siebeg",
+      "agency_id": "ag-0019",
+      "nilai": 928759168,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi D.I. Sijumbleng Kec. Kandangserang",
+      "agency_id": "ag-0018",
+      "nilai": 574616739,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan/ pembangunan IPAL puskesmas Mulyoharjo",
+      "agency_id": "ag-0019",
+      "nilai": 359919297,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) KB Mulia Bulakwaru; Pembangunan Ruang Kelas Baru (RKB)  KB Pertiwi Bogares Lor Kec. Pangkah",
+      "agency_id": "ag-0026",
+      "nilai": 303764231,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SDN Sumingkir 01, Kedungbanteng; Rehabilitasi Ruang Kelas SDN Kedunbanteng 01, Kedungbanteng; Rehabilitasi Ruang Kelas SDN 02 Dukuhjati Wetan, Kedungbanteng.",
+      "agency_id": "ag-0026",
+      "nilai": 216398626,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1533",
+  "nama": "CV. GLOBALINDO ADITAMA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 1521709616,
+  "rasio_rata_rata": 0.9513,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 1521709616
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Normalisasi Kali Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 815833397,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Klambu - Terkesi R. 231",
+      "agency_id": "ag-0009",
+      "nilai": 235448106,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Truko   Jeketro",
+      "agency_id": "ag-0009",
+      "nilai": 235326230,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Mojo   Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 235101883,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "vd-2422",
+  "nama": "CV. MITRA KERJA",
+  "n_kontrak": 18,
+  "total_nilai": 32035705005,
+  "rasio_rata_rata": 0.9648,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 11,
+      "nilai": 19420182142
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 7,
+      "nilai": 12615522863
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kapasitas Struktur Jalan Temon - Kacangan (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 5782964166,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Klumpit - Batas Karanganyar Wonogiri Kecamatan Wonogiri Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3740968804,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Puskesmas Gladagsari",
+      "agency_id": "ag-0005",
+      "nilai": 2866000796,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN SARANA DISTRIBUSI PERDAGANGAN DI PASAR HEWAN PRACIMANTORO (DID PAKET II) DINAS KUKM DAN PERINDAG KABUPATEN WONOGIRI TAHUN 2021",
+      "agency_id": "ag-0028",
+      "nilai": 2307925000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/ Revitalisasi Pasar Tambak Tahap III",
+      "agency_id": "ag-0005",
+      "nilai": 2012000491,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Srempang Ds/ Kel. Gondang Kec. Purwantoro (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 1916134000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan dan Rehab Gedung Kantor di Jalan Pandanaran tahap II.",
+      "agency_id": "ag-0005",
+      "nilai": 1647700083,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kenti Ds/Kel. Purwantoro Kec. Purwantoro (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 1630960000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Singkil-Pasekan",
+      "agency_id": "ag-0005",
+      "nilai": 1497500825,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Banyudono 1",
+      "agency_id": "ag-0005",
+      "nilai": 1394766855,
+      "tahun": 2022
+    }
+  ]
+}

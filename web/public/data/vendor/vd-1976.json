@@ -1,0 +1,46 @@
+{
+  "id": "vd-1976",
+  "nama": "CV.KARYA PUTRA MAS",
+  "n_kontrak": 5,
+  "total_nilai": 2408917308,
+  "rasio_rata_rata": 0.9733,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 5,
+      "nilai": 2408917308
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Cangkring - Tosari (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 878000846,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Nolokerto - Protomulyo Paket 2",
+      "agency_id": "ag-0013",
+      "nilai": 497941177,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Jl. Pegandon - Magangan",
+      "agency_id": "ag-0013",
+      "nilai": 418624197,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Jl. Pegandon - Magangan",
+      "agency_id": "ag-0013",
+      "nilai": 369600983,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gorong-gorong Jl. Kalisuren - Pakeman",
+      "agency_id": "ag-0013",
+      "nilai": 244750105,
+      "tahun": 2019
+    }
+  ]
+}

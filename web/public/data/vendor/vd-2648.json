@@ -1,0 +1,70 @@
+{
+  "id": "vd-2648",
+  "nama": "CV NUSA JADI",
+  "n_kontrak": 9,
+  "total_nilai": 11153532176,
+  "rasio_rata_rata": 0.942,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 11153532176
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Trotoar  Jl. Perwira (Cilacap Tengah)",
+      "agency_id": "ag-0007",
+      "nilai": 2298110953,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Munggur (Cilacap Utara)",
+      "agency_id": "ag-0007",
+      "nilai": 1849460132,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan D.I. Ciebeg (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 1400799130,
+      "tahun": 2023
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Keplek",
+      "agency_id": "ag-0007",
+      "nilai": 1300000564,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi DI. Cilopadang (IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 1085730937,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sirsidah dan Munggur Barat Kec. Cilacap Utara",
+      "agency_id": "ag-0007",
+      "nilai": 936203892,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Trotoar Jl. Jend. A. Yani(340)(Cilacap Selatan)",
+      "agency_id": "ag-0007",
+      "nilai": 935668331,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Kalen Anyar II Kec. Patimuan (419)",
+      "agency_id": "ag-0007",
+      "nilai": 826099871,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Drainase Jl. Kokosan, Jl. Wuni, dan Jl. Kapten P. Tendean (Cilacap Selatan)",
+      "agency_id": "ag-0007",
+      "nilai": 521458366,
+      "tahun": 2023
+    }
+  ]
+}

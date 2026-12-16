@@ -3,21 +3,21 @@
   "nama": "Pemda Kabupaten Blora",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 188,
-  "total_nilai": 126233065004,
-  "skor": 4,
+  "n_paket": 923,
+  "total_nilai": 1186802038284,
+  "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.0577,
+      "nilai": 0.0683,
       "skor": 0.0,
-      "n": 188,
+      "n": 923,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.2394,
-      "skor": 0.0984,
-      "n": 188,
+      "nilai": 0.1213,
+      "skor": 0.0,
+      "n": 923,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-0972",
-      "nilai": 7282417953,
-      "porsi": 0.0577,
-      "n": 3
+      "vendor_id": "vd-4618",
+      "nilai": 81100854271,
+      "porsi": 0.0683,
+      "n": 6
     },
     {
-      "vendor_id": "vd-0159",
-      "nilai": 6916362011,
-      "porsi": 0.0548,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0649",
-      "nilai": 5599761333,
-      "porsi": 0.0444,
-      "n": 4
-    },
-    {
-      "vendor_id": "vd-0498",
-      "nilai": 4787325439,
-      "porsi": 0.0379,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0679",
-      "nilai": 4666831503,
-      "porsi": 0.037,
+      "vendor_id": "vd-5427",
+      "nilai": 67301541230,
+      "porsi": 0.0567,
       "n": 8
+    },
+    {
+      "vendor_id": "vd-1095",
+      "nilai": 34044856335,
+      "porsi": 0.0287,
+      "n": 8
+    },
+    {
+      "vendor_id": "vd-0558",
+      "nilai": 30924293653,
+      "porsi": 0.0261,
+      "n": 6
+    },
+    {
+      "vendor_id": "vd-5400",
+      "nilai": 28797108953,
+      "porsi": 0.0243,
+      "n": 5
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 275,
+      "nilai": 294585077992
+    },
+    {
+      "tahun": 2020,
+      "n": 122,
+      "nilai": 177867643639
+    },
+    {
+      "tahun": 2021,
+      "n": 195,
+      "nilai": 215151723186
+    },
+    {
+      "tahun": 2022,
+      "n": 143,
+      "nilai": 372964528463
+    },
     {
       "tahun": 2023,
       "n": 188,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Kunduran -Doplang Kec.Kunduran/Jati Kab.Blora",
-      "vendor_id": "vd-0159",
-      "nilai": 6916362011,
-      "tahun": 2023
+      "nama": "Peningkatan jalan Kunduran - Goa terawang",
+      "vendor_id": "vd-4618",
+      "nilai": 27453121711,
+      "tahun": 2022
     },
     {
-      "nama": "Pekerjaan Lanjutan Gedung IBS",
-      "vendor_id": "vd-0972",
-      "nilai": 5915934146,
-      "tahun": 2023
+      "nama": "Pembangunan gedung Radiologi dan Laboratorium RSUD Dr. R. Soetijono Blora",
+      "vendor_id": "vd-0192",
+      "nilai": 23219444652,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Jembatan Badong Ruas Jalan Kamolan - Klopoduwur Kec. Blora/Banjarejo",
-      "vendor_id": "vd-0498",
-      "nilai": 4787325439,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Menden - Ketuwan Kecamatan Kradenan",
+      "vendor_id": "vd-4618",
+      "nilai": 17601389230,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Jembatan Gulingan Ruas Jalan Patalan - Tempurejo Kec. Blora",
-      "vendor_id": "vd-0790",
-      "nilai": 3867261355,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Kalisari - Wulung Kecamatan Randublatung",
+      "vendor_id": "vd-5427",
+      "nilai": 15766651642,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Embung Nglebok Kec. Cepu",
-      "vendor_id": "vd-0562",
-      "nilai": 3600000814,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Kamolan - Klopoduwur - Ngliron Kec. Blora/Banjarejo/Randublatung",
+      "vendor_id": "vd-4895",
+      "nilai": 15458523280,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Prigi - Pelemsengir Kec. Todanan",
-      "vendor_id": "vd-0649",
-      "nilai": 2916312799,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Wulung - Klatak Kec. Randublatung/Jati",
+      "vendor_id": "vd-4618",
+      "nilai": 15063884570,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Gedung Penunjang RS Randublatung",
-      "vendor_id": "vd-1198",
-      "nilai": 2896339895,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Peting - Sumber - Balong - Menden Kec. Randublatung /Kradenan",
+      "vendor_id": "vd-5400",
+      "nilai": 14764015431,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Dologan - Banat - Bedingin",
-      "vendor_id": "vd-1306",
-      "nilai": 2625589100,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Pakis - Pelem - Kamolan Kec. Blora",
+      "vendor_id": "vd-5427",
+      "nilai": 14742118380,
+      "tahun": 2022
     },
     {
-      "nama": "Pengembangan Kawasan Taman Budaya Cepu",
-      "vendor_id": "vd-1679",
-      "nilai": 2525000441,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Ngliron - Kalisari - Wulung Kec. Randublatung",
+      "vendor_id": "vd-0109",
+      "nilai": 14548530136,
+      "tahun": 2022
     },
     {
-      "nama": "rehabilitasi jalan sambeng - prigi kecamatan todanan kab.blora",
-      "vendor_id": "vd-0649",
-      "nilai": 1946973890,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Ngawen - Karangtalun - Banjarejo Kec. Ngawen/Banjarejo",
+      "vendor_id": "vd-5427",
+      "nilai": 14511907340,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2488",
+  "nama": "CV. MULTI GUNA PRAKASA",
+  "n_kontrak": 3,
+  "total_nilai": 2268365752,
+  "rasio_rata_rata": 0.9544,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 2268365752
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kolam Retensi dan Pompa Kramatsari",
+      "agency_id": "ag-0031",
+      "nilai": 1464165165,
+      "tahun": 2021
+    },
+    {
+      "nama": "02.2.01.08 Rehab Ruang Kelas SD Negeri Kandang Panjang 02 (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 574450386,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Rw.II Kel.Jenggot",
+      "agency_id": "ag-0031",
+      "nilai": 229750201,
+      "tahun": 2019
+    }
+  ]
+}

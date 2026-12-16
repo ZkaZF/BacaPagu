@@ -1,0 +1,75 @@
+{
+  "id": "vd-1927",
+  "nama": "CV. KARYA BUDI",
+  "n_kontrak": 9,
+  "total_nilai": 13227061744,
+  "rasio_rata_rata": 0.8601,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 8,
+      "nilai": 12739930651
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 487131093
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Al Madani Dan SMK Negeri 1 Kalikajar Kab. Wonosobo DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1981523088,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Ar Rahman Watusalam Dan SMK Muhammadiyah Kesesi Kab. Pekalongan DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1925795563,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Putra Bangsa Salaman Kab. Magelang Dan SMKS Muhammadiyah Magelang Kota Magelang DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1913220435,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Bina Karya 2 Karanganyar Dan SMKS Tamtama Karanganyar Kab. Kebumen DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1904545001,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan dermaga dan pengerukan kolam pelabuhan di PPP Wonokerto",
+      "agency_id": "ag-0036",
+      "nilai": 1886348531,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 1 KALIBAGOR KABUPATEN BANYUMAS",
+      "agency_id": "ag-0036",
+      "nilai": 1598164263,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Kertek-Kepil 164 (DPT)",
+      "agency_id": "ag-0036",
+      "nilai": 1022972588,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Jalan",
+      "agency_id": "ag-0036",
+      "nilai": 507361182,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi 4 Ruang Kelas SD Negeri 1 Pesodongan - Kecamatan Kaliwiro",
+      "agency_id": "ag-0029",
+      "nilai": 487131093,
+      "tahun": 2021
+    }
+  ]
+}

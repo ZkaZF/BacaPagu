@@ -1,0 +1,46 @@
+{
+  "id": "vd-1881",
+  "nama": "CV. KARINDO TAMA",
+  "n_kontrak": 5,
+  "total_nilai": 6189077320,
+  "rasio_rata_rata": 0.9089,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 6189077320
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jl. Lintas Cinyawang - Bulupayung (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 2188664464,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pelebaran Jalan Lintas Cinyawang - Bulupayung (534) Kec. Patimuan (lanjutan TMMD)",
+      "agency_id": "ag-0007",
+      "nilai": 1440300199,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Kaminem Kec. Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 942443473,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tambaksari - Rejamulya (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 924828702,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cipari - Segaralangu(514)(Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 692840482,
+      "tahun": 2022
+    }
+  ]
+}

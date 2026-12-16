@@ -1,0 +1,61 @@
+{
+  "id": "vd-2788",
+  "nama": "CV PILAR EMPAT SEKAWAN",
+  "n_kontrak": 5,
+  "total_nilai": 5612477367,
+  "rasio_rata_rata": 0.8903,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 3073078261
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 1162909061
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1133403820
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 243086225
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala / Rehabilitasi Jalan Sodong (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 3073078261,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Perintis Kemerdekaan dan Jalan Jenderal Sudirman",
+      "agency_id": "ag-0019",
+      "nilai": 1133403820,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Paninggaran - Notogiwang",
+      "agency_id": "ag-0018",
+      "nilai": 712466129,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jeruksari - Mulyorejo",
+      "agency_id": "ag-0018",
+      "nilai": 450442932,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pelebaran Ruas Jalan Pasekaran-Pandansari",
+      "agency_id": "ag-0003",
+      "nilai": 243086225,
+      "tahun": 2022
+    }
+  ]
+}

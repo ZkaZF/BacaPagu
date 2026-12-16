@@ -3,21 +3,21 @@
   "nama": "Pemda Kabupaten Semarang",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 84,
-  "total_nilai": 78999639981,
+  "n_paket": 738,
+  "total_nilai": 713116042839,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.1614,
+      "nilai": 0.0309,
       "skor": 0.0,
-      "n": 84,
+      "n": 738,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.0595,
+      "nilai": 0.0393,
       "skor": 0.0,
-      "n": 84,
+      "n": 738,
       "status": "ok"
     },
     "peserta_tunggal": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-0958",
-      "nilai": 12746878380,
-      "porsi": 0.1614,
+      "vendor_id": "vd-5140",
+      "nilai": 22048201000,
+      "porsi": 0.0309,
+      "n": 3
+    },
+    {
+      "vendor_id": "vd-4703",
+      "nilai": 18636392000,
+      "porsi": 0.0261,
       "n": 1
     },
     {
-      "vendor_id": "vd-0401",
-      "nilai": 7884345024,
-      "porsi": 0.0998,
-      "n": 2
+      "vendor_id": "vd-5688",
+      "nilai": 17293766183,
+      "porsi": 0.0243,
+      "n": 5
     },
     {
-      "vendor_id": "vd-1648",
-      "nilai": 5271795890,
-      "porsi": 0.0667,
+      "vendor_id": "vd-5380",
+      "nilai": 16888000000,
+      "porsi": 0.0237,
       "n": 1
     },
     {
-      "vendor_id": "vd-0663",
-      "nilai": 5147487172,
-      "porsi": 0.0652,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0700",
-      "nilai": 2900502703,
-      "porsi": 0.0367,
-      "n": 2
+      "vendor_id": "vd-4544",
+      "nilai": 15409654646,
+      "porsi": 0.0216,
+      "n": 5
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 214,
+      "nilai": 226099703866
+    },
+    {
+      "tahun": 2020,
+      "n": 69,
+      "nilai": 78152687502
+    },
+    {
+      "tahun": 2021,
+      "n": 185,
+      "nilai": 145604597907
+    },
+    {
+      "tahun": 2022,
+      "n": 186,
+      "nilai": 184259413583
+    },
     {
       "tahun": 2023,
       "n": 84,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pengadaan dan Pemasangan Penerangan Jalan Umum Tenaga Surya Kabupaten Semarang",
+      "vendor_id": "vd-4703",
+      "nilai": 18636392000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEKERJAAN PEMBANGUNAN GEDUNG RAWAT INAP LANJUTAN  BESERTA LIFT PASIEN RSUD AMBARAWA",
+      "vendor_id": "vd-5380",
+      "nilai": 16888000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Jetis-Papringan (No. Ruas 97)-DAK",
+      "vendor_id": "vd-5248",
+      "nilai": 12801112013,
+      "tahun": 2022
+    },
+    {
       "nama": "Pembangunan Gedung Lantai 4 beserta Jembatan PenghubungdanRamp",
-      "vendor_id": "vd-0958",
+      "vendor_id": "vd-3003",
       "nilai": 12746878380,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Gedung IBS (Instalasi Bedah Sentral) RSUD dr Gondo Suwarno",
-      "vendor_id": "vd-0401",
-      "nilai": 7099828287,
-      "tahun": 2023
+      "nama": "PENINGKATAN KAPASITAS DAN STRUKTUR JALAN SURUH - BONOMERTO (DAK)",
+      "vendor_id": "vd-5140",
+      "nilai": 11680001000,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Rumah Kemasan",
-      "vendor_id": "vd-1648",
-      "nilai": 5271795890,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Suruh - Semagu (Ruas 84) - DAK",
+      "vendor_id": "vd-1910",
+      "nilai": 11202573407,
+      "tahun": 2022
     },
     {
-      "nama": "Pemb jalan dan drainase kawasan kumuh Penawangan Kec. Pringapus Tahap II",
-      "vendor_id": "vd-0663",
-      "nilai": 5147487172,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Bedono - Lanjan (Ruas 41) - DAK",
+      "vendor_id": "vd-4076",
+      "nilai": 9872791053,
+      "tahun": 2022
     },
     {
-      "nama": "PEMBANGUNAN SARANA DAN PRASARANA PENDUKUNG WISATA DI KAMPUNG WISATA BERGAS LOR",
-      "vendor_id": "vd-0794",
-      "nilai": 2860413850,
-      "tahun": 2023
+      "nama": "PENINGKATAN JALAN BANYUBIRU - CANDRAN",
+      "vendor_id": "vd-5013",
+      "nilai": 9123300191,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I.Karanglo",
-      "vendor_id": "vd-0700",
-      "nilai": 2457979810,
-      "tahun": 2023
+      "nama": "PENINGKATAN JALAN KLERO - SEMAGU (DAK)",
+      "vendor_id": "vd-4551",
+      "nilai": 8568650956,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Tirip",
-      "vendor_id": "vd-0033",
-      "nilai": 1842560161,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penambahan Ruang Kelas Baru SMP N 3 Bringin (APBD)",
-      "vendor_id": "vd-0168",
-      "nilai": 1438614136,
-      "tahun": 2023
-    },
-    {
-      "nama": "REHAB GEDUNG B KANTOR BUPATI SEMARANG",
-      "vendor_id": "vd-0854",
-      "nilai": 1372567825,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan dan Rehabilitasi SMP Islam Sudirman Banyubiru (DAK)",
-      "vendor_id": "vd-1680",
-      "nilai": 1241278122,
-      "tahun": 2023
+      "nama": "Pelebaran Jalan Lerep - Branjang Kec. Ungaran Barat, Kab Semarang ( No Ruas 08 )",
+      "vendor_id": "vd-1548",
+      "nilai": 7904500134,
+      "tahun": 2022
     }
   ]
 }

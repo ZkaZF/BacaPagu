@@ -1,22 +1,40 @@
 {
   "id": "vd-1578",
-  "nama": "PT. SURYA BAYU SEJAHTERA",
-  "n_kontrak": 1,
-  "total_nilai": 24413464196,
-  "rasio_rata_rata": 0.9574,
+  "nama": "CV. GUNTHA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 2610377131,
+  "rasio_rata_rata": 0.8844,
   "instansi": [
     {
-      "agency_id": "ag-0013",
-      "n": 1,
-      "nilai": 24413464196
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2610377131
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Diagnostik Center",
-      "agency_id": "ag-0013",
-      "nilai": 24413464196,
+      "nama": "Peningkatan Jalan Jl. Mangga 2 (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 1209142429,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Penyarang - Karangreja (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 684159990,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cigintung - Palugon(487)(Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 491598947,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan RW.XX Kelurahan Sidanegara",
+      "agency_id": "ag-0007",
+      "nilai": 225475765,
+      "tahun": 2019
     }
   ]
 }

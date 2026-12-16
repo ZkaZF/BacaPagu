@@ -1,0 +1,39 @@
+{
+  "id": "vd-5122",
+  "nama": "PT. Mina Fajar Abadi",
+  "n_kontrak": 3,
+  "total_nilai": 25151545928,
+  "rasio_rata_rata": 0.8951,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 15212735363
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 9938810565
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Kawasan Stadion Citarum Tahap I",
+      "agency_id": "ag-0033",
+      "nilai": 15212735363,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung dan Fasilitasi Cabor Tennis Outdor dan Tribun",
+      "agency_id": "ag-0036",
+      "nilai": 5682371809,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Fasilitasi Lapangan Tennis Outdoor dan Tribun",
+      "agency_id": "ag-0036",
+      "nilai": 4256438756,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-2246",
+  "nama": "CV. MAHNEERA OPTIMA",
+  "n_kontrak": 5,
+  "total_nilai": 1682781744,
+  "rasio_rata_rata": 0.9431,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 5,
+      "nilai": 1682781744
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Cengang II Desa Pringamba Kec. Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 564836945,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Paseh - Sipedang Kec. Banjarmangu",
+      "agency_id": "ag-0001",
+      "nilai": 484848783,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Kertosari, Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 219780780,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Plorengan, Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 213303170,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 4 Lengkong, Rakit",
+      "agency_id": "ag-0001",
+      "nilai": 200012066,
+      "tahun": 2021
+    }
+  ]
+}

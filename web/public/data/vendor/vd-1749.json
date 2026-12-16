@@ -1,0 +1,86 @@
+{
+  "id": "vd-1749",
+  "nama": "CV. INTI BUMI",
+  "n_kontrak": 17,
+  "total_nilai": 22878797139,
+  "rasio_rata_rata": 0.9219,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 15,
+      "nilai": 20159753389
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 2165056551
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 553987199
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Layanan Perpustakaan",
+      "agency_id": "ag-0009",
+      "nilai": 4817415713,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas WARUKARANGANYAR - KENTENG",
+      "agency_id": "ag-0009",
+      "nilai": 3195800436,
+      "tahun": 2022
+    },
+    {
+      "nama": "PERLUASAN BANGUNAN GEDUNG KANTOR PUSAT",
+      "agency_id": "ag-0009",
+      "nilai": 2169956734,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Gedung Kejaksaan Negeri Kudus (Lanjutan)",
+      "agency_id": "ag-0015",
+      "nilai": 2165056551,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Baru Puskesmas Kradenan 1",
+      "agency_id": "ag-0009",
+      "nilai": 1880010015,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 2 Penawangan,Rehabilitasi ruang guru dengan tingkat kerusakan minimal sedang besertaperabotnya (DAK FISIK) SMPN 2 Penawangan,Rehabilitasi ruang laboratorium komputer dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 2 Penawangan,Rehabilitasi ruang tata usaha dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 2 Penawangan,Rehabilitasi toilet (jamban) dengan tingkat kerusakan minimal sedang beserta sanitasinya (DAK FISIK) SMPN 2 Penawangan",
+      "agency_id": "ag-0009",
+      "nilai": 1530300822,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI SMPN 4 SATU ATAP KARANGRAYUNG (DAK FISIK)",
+      "agency_id": "ag-0009",
+      "nilai": 1343339944,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan gedung/ruang baru Puskesmas Klambu (DAK TA. 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 1290009036,
+      "tahun": 2020
+    },
+    {
+      "nama": "REVITALISASI SDN 1 PADAS KEC. KEDUNGJATI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1141763232,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBUATAN JALUR PENDESTRIAN, TOWER DAN BAK PENAMPUNGAN AIR, PEMBUATAN PANGGUNG KESENIAN + LISTRIK DI BLEDUG KUWU",
+      "agency_id": "ag-0009",
+      "nilai": 768500501,
+      "tahun": 2019
+    }
+  ]
+}

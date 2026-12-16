@@ -1,0 +1,50 @@
+{
+  "id": "vd-0658",
+  "nama": "CV.ASVANUSANTARA",
+  "n_kontrak": 4,
+  "total_nilai": 3062322382,
+  "rasio_rata_rata": 0.8765,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 1345189000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 918504097
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 798629285
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN PLAJAN - GRONGGONG KECAMATAN PAKIS AJI (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1345189000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Jeding Ruas Bts.Lingkar Pati - Pati (201)",
+      "agency_id": "ag-0036",
+      "nilai": 798629285,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Larikrejo - Kaliyoso (350)",
+      "agency_id": "ag-0015",
+      "nilai": 487420804,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan saluran drainase jalan mijen - lingkar selatan ka/ki",
+      "agency_id": "ag-0015",
+      "nilai": 431083293,
+      "tahun": 2019
+    }
+  ]
+}

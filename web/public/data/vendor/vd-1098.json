@@ -1,0 +1,58 @@
+{
+  "id": "vd-1098",
+  "nama": "CV.CENTRAL KARYA",
+  "n_kontrak": 7,
+  "total_nilai": 13759265163,
+  "rasio_rata_rata": 0.8122,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 7,
+      "nilai": 13759265163
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Laboratorium Kesehatan Daerah",
+      "agency_id": "ag-0011",
+      "nilai": 4647242300,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Bendungan - Banjarharjo",
+      "agency_id": "ag-0011",
+      "nilai": 3765666860,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Kutho - Ngargoyoso",
+      "agency_id": "ag-0011",
+      "nilai": 1953099606,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I DIMORO",
+      "agency_id": "ag-0011",
+      "nilai": 1187203281,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngori - Mojorejo",
+      "agency_id": "ag-0011",
+      "nilai": 851390051,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Krendowahono-Bojong (Menuju Pesantren Karimah-Shobiroh)",
+      "agency_id": "ag-0011",
+      "nilai": 817330459,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pojok - Mojoroto",
+      "agency_id": "ag-0011",
+      "nilai": 537332606,
+      "tahun": 2019
+    }
+  ]
+}

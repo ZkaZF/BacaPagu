@@ -1,44 +1,55 @@
 {
   "id": "vd-0325",
-  "nama": "CV. CAHAYA UTAMA",
-  "n_kontrak": 4,
-  "total_nilai": 5478837346,
-  "rasio_rata_rata": 0.9215,
+  "nama": "CV. AGRIS KARYA MANDIRI",
+  "n_kontrak": 5,
+  "total_nilai": 2078270844,
+  "rasio_rata_rata": 0.8385,
   "instansi": [
     {
-      "agency_id": "ag-0035",
-      "n": 1,
-      "nilai": 3726092346
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 916461336
     },
     {
-      "agency_id": "ag-0014",
-      "n": 3,
-      "nilai": 1752745000
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 681448501
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 480361007
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Mintaragen 2 dan 6",
-      "agency_id": "ag-0035",
-      "nilai": 3726092346,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Lebeng I",
+      "agency_id": "ag-0002",
+      "nilai": 681448501,
+      "tahun": 2022
     },
     {
-      "nama": "Belanja Modal Bangunan Gedung Kantor",
-      "agency_id": "ag-0014",
-      "nilai": 822083000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Gorong-Gorong Padangjaya, Cs (Gorong-Gorong Padangjaya II Ruas Cilopodang - Salem ; Gorong-Gorong Padangjaya III Ruas Cilopodang - Salem ; Gorong-Gorong Padangjaya V Ruas Cilopodang - Salem)",
+      "agency_id": "ag-0036",
+      "nilai": 480361007,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Jalan Wijaya Kusuma (Penataan Trotoar)",
-      "agency_id": "ag-0014",
-      "nilai": 681770000,
-      "tahun": 2023
+      "nama": "Rehabilitasi sedang/berat gedung kantor",
+      "agency_id": "ag-0007",
+      "nilai": 428885525,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Bendung Neketan",
-      "agency_id": "ag-0014",
-      "nilai": 248892000,
+      "nama": "Penataan dan Perapihan Lahan Destinasi Wisata Air Panas Cipari",
+      "agency_id": "ag-0007",
+      "nilai": 259172593,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Rapat Balai KB Kec. Sampang",
+      "agency_id": "ag-0007",
+      "nilai": 228403218,
       "tahun": 2023
     }
   ]

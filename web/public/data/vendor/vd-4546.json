@@ -1,0 +1,34 @@
+{
+  "id": "vd-4546",
+  "nama": "PT. ARSI GRANADA MUDA",
+  "n_kontrak": 3,
+  "total_nilai": 938269080,
+  "rasio_rata_rata": 0.7986,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 938269080
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaaaan Prasarana Fasilitas Layanan Kesehatan berupa Jasa Konsultansi Pengawasan Pembangunan Gedung Lima Lantai Tahap 4",
+      "agency_id": "ag-0036",
+      "nilai": 419372800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan (DBHCHT) Pembangunan Lantai 3 Gedung Rawat Inap Lima Lantai (08.04)",
+      "agency_id": "ag-0036",
+      "nilai": 399375780,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsultasi Pengawas Penyelesaian Pembangunan Gedung Rawat Inap Terpadu Tahap III",
+      "agency_id": "ag-0036",
+      "nilai": 119520500,
+      "tahun": 2019
+    }
+  ]
+}

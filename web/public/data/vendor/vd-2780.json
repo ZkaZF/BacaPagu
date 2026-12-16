@@ -1,0 +1,96 @@
+{
+  "id": "vd-2780",
+  "nama": "CV.PERWIRA KARYA",
+  "n_kontrak": 12,
+  "total_nilai": 32085154355,
+  "rasio_rata_rata": 0.8039,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 13448459079
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 5,
+      "nilai": 10474291000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 4833258943
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 1994939038
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 1334206295
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bangunan Gedung Tempat Ibadah Permanen Pembangunan Masjid Agung Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 9208459000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN UNIT SEKOLAH BARU (USB) SMK NEGERI DI KECAMATAN LUMBIR KABUPATEN BANYUMAS",
+      "agency_id": "ag-0036",
+      "nilai": 4833258943,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kapasitas Jalan Karangjambu - Danasari (DAK)",
+      "agency_id": "ag-0020",
+      "nilai": 4653999000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Masjid Agung",
+      "agency_id": "ag-0002",
+      "nilai": 4240000079,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Pasar Rakyat Sinduraja",
+      "agency_id": "ag-0020",
+      "nilai": 3197197000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan pada ruas jalan Sangkanayu - Kutabawa",
+      "agency_id": "ag-0020",
+      "nilai": 1609000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Gedung SMPN 1 Belik (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 1585938795,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Negeri 4 Kutasari",
+      "agency_id": "ag-0020",
+      "nilai": 787095000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Kalisat Ruas Jalan Bubak - Werdi",
+      "agency_id": "ag-0018",
+      "nilai": 745000245,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Panggung Kesenian/ Pertunjukan (DAK)",
+      "agency_id": "ag-0018",
+      "nilai": 589206050,
+      "tahun": 2019
+    }
+  ]
+}

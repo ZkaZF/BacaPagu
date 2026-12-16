@@ -1,46 +1,74 @@
 {
   "id": "vd-0926",
-  "nama": "CV. PUSPITA DHARMA PERTIWI",
-  "n_kontrak": 5,
-  "total_nilai": 2352802371,
-  "rasio_rata_rata": 0.8635,
+  "nama": "CV.BINTANG HARAPAN",
+  "n_kontrak": 8,
+  "total_nilai": 5122157818,
+  "rasio_rata_rata": 0.8416,
   "instansi": [
     {
-      "agency_id": "ag-0003",
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 2947872766
+    },
+    {
+      "agency_id": "ag-0016",
       "n": 5,
-      "nilai": 2352802371
+      "nilai": 1803188392
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 371096660
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Halaman Parkir dan Saluran Drainase",
-      "agency_id": "ag-0003",
-      "nilai": 903884542,
+      "nama": "Pembangunan Gedung Puskesmas Bumijawa",
+      "agency_id": "ag-0026",
+      "nilai": 2536184766,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi Sigelap, Klatak dan Bibit Kec. Limpung",
-      "agency_id": "ag-0003",
-      "nilai": 519635006,
+      "nama": "Peningkatan Jaringan Irigasi D.I.Butuh II Ds.Butuh Kec.Sawangan",
+      "agency_id": "ag-0016",
+      "nilai": 524261225,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Talud dan Drainase Jalan DPU Tanjungsari - Kranggan Kecamatan Tersono",
-      "agency_id": "ag-0003",
-      "nilai": 384978635,
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Sigedong 01",
+      "agency_id": "ag-0026",
+      "nilai": 411688000,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan jalan penghubung Desa Timbang ke Desa Ketanggan Kecamatan Banyuputih",
-      "agency_id": "ag-0003",
-      "nilai": 346303441,
-      "tahun": 2023
+      "nama": "Pembangunan dan Peningkatan Pelengkap Jalan Warangan Munengwarangan",
+      "agency_id": "ag-0016",
+      "nilai": 395981600,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi Kijing Desa Kalangsono Kec. Banyuputih",
-      "agency_id": "ag-0003",
-      "nilai": 198000747,
-      "tahun": 2023
+      "nama": "REHABILITASI GEDUNG BAPPEDA KABUPATEN TEMANGGUNG",
+      "agency_id": "ag-0027",
+      "nilai": 371096660,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan dan Peningkatan Pelengkap Jalan Dusun Bateh Desa Bawang",
+      "agency_id": "ag-0016",
+      "nilai": 315189600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan BPP Kecamatan Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 315088531,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Daru",
+      "agency_id": "ag-0016",
+      "nilai": 252667436,
+      "tahun": 2022
     }
   ]
 }

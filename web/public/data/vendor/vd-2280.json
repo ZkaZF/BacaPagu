@@ -1,0 +1,52 @@
+{
+  "id": "vd-2280",
+  "nama": "CV. MANDIRI SEJAHTERA",
+  "n_kontrak": 6,
+  "total_nilai": 4831199815,
+  "rasio_rata_rata": 0.9511,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 6,
+      "nilai": 4831199815
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Desa Mergowati Kab. Temanggung (Bankeu Prov)",
+      "agency_id": "ag-0027",
+      "nilai": 1779889204,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ngipik - Karangwuni",
+      "agency_id": "ag-0027",
+      "nilai": 840000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SMPN 2 Kandangan",
+      "agency_id": "ag-0027",
+      "nilai": 672600218,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tegowanuh - Termas",
+      "agency_id": "ag-0027",
+      "nilai": 533195393,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SDN Wates",
+      "agency_id": "ag-0027",
+      "nilai": 515515000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pakaian Sipil Harian (PSH)",
+      "agency_id": "ag-0027",
+      "nilai": 490000000,
+      "tahun": 2022
+    }
+  ]
+}

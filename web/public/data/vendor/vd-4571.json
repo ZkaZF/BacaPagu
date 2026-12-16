@@ -1,0 +1,91 @@
+{
+  "id": "vd-4571",
+  "nama": "PT. AVELDA TRISNA PRATAMA",
+  "n_kontrak": 12,
+  "total_nilai": 9952616758,
+  "rasio_rata_rata": 0.8548,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 7,
+      "nilai": 3946378108
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 3462761367
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 2131118083
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 412359200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Talud Rusun Putri Cempo",
+      "agency_id": "ag-0034",
+      "nilai": 2131118083,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Konstruksi  Pemb. Lap. Olahraga Kecamatan Paket 1",
+      "agency_id": "ag-0033",
+      "nilai": 1431341564,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Perekaman Data Kependudukan Lokasi 3 : Semarang Tengah",
+      "agency_id": "ag-0033",
+      "nilai": 1292660087,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN KLEPU-KEMASAN (No. Ruas 13)",
+      "agency_id": "ag-0023",
+      "nilai": 1069755262,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Punung",
+      "agency_id": "ag-0023",
+      "nilai": 1051935951,
+      "tahun": 2020
+    },
+    {
+      "nama": "rehab puskesmas ngesrep",
+      "agency_id": "ag-0033",
+      "nilai": 738759716,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Legi",
+      "agency_id": "ag-0023",
+      "nilai": 613552610,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket pekerjaan Penataan Situation Room Kegiatan Pemeliharaan Rutin Berkala Rumah Jabatan/Rumah Dinas/Gedung Kantor Setda Provinsi Jawa Tengah Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 412359200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan TPS3R Desa Branjang Kecamatan Ungaran Barat",
+      "agency_id": "ag-0023",
+      "nilai": 345097904,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik beserta perabotnya SKB Susukan",
+      "agency_id": "ag-0023",
+      "nilai": 344262986,
+      "tahun": 2022
+    }
+  ]
+}

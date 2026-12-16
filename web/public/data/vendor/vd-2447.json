@@ -1,0 +1,34 @@
+{
+  "id": "vd-2447",
+  "nama": "CV. MONEK ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 1399225304,
+  "rasio_rata_rata": 0.9097,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1399225304
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Welahan Wetan - Jepara Kulon (Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 669409251,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Mujur - Grujugan(387)(Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 484700485,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Rawa Teratai Desa Kesugihan Kidul Kecamatan Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 245115568,
+      "tahun": 2020
+    }
+  ]
+}

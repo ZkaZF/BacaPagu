@@ -1,0 +1,76 @@
+{
+  "id": "vd-2327",
+  "nama": "CV. MATUR RAYA",
+  "n_kontrak": 10,
+  "total_nilai": 4053168286,
+  "rasio_rata_rata": 0.818,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 10,
+      "nilai": 4053168286
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMPN 1 Cimanggu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 516649600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Penyarang 01 Kec. Sidareja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 459765473,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Sungai Cihejo penghubung desa malabar ke desa limbangan Kec. Wanareja",
+      "agency_id": "ag-0007",
+      "nilai": 447084468,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cipriuk - Bangunreja (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 443260796,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Cilibang 01 Kec. Jeruklegi (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 442563371,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Kedungwadas Kec. Bantarsari",
+      "agency_id": "ag-0007",
+      "nilai": 400350184,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Beringin Kel. Tritih Kulon Kec. Cilacap Utara",
+      "agency_id": "ag-0007",
+      "nilai": 399830585,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Nila (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 390662807,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan RKB SMP Negeri 3 Patimuan Satu Atap",
+      "agency_id": "ag-0007",
+      "nilai": 382000579,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ciawitali - Cisumur (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 171000423,
+      "tahun": 2020
+    }
+  ]
+}

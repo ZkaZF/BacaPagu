@@ -1,0 +1,57 @@
+{
+  "id": "vd-4668",
+  "nama": "PT Bumi Purwakarta Perkasa",
+  "n_kontrak": 6,
+  "total_nilai": 58475000000,
+  "rasio_rata_rata": 0.94,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 49725000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 8750000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Gerilya - Sudirman Tahap IV",
+      "agency_id": "ag-0002",
+      "nilai": 19450000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sokawera - Sumpiuh",
+      "agency_id": "ag-0002",
+      "nilai": 11990000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cilongok -   Jatisaba",
+      "agency_id": "ag-0002",
+      "nilai": 9900000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kebonagung - Bts. Kab. Batang (Kab. Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 8750000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Karanggandul - Gununglurah (Dana Alokasi Khusus)",
+      "agency_id": "ag-0002",
+      "nilai": 6045000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan berkala/Rehabilitasi Jalan Patikraja - Kebasen (Dana Alokasi Khusus)",
+      "agency_id": "ag-0002",
+      "nilai": 2340000000,
+      "tahun": 2021
+    }
+  ]
+}

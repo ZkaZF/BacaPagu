@@ -1,0 +1,91 @@
+{
+  "id": "vd-3510",
+  "nama": "CV. SRIKANDI",
+  "n_kontrak": 14,
+  "total_nilai": 9911669099,
+  "rasio_rata_rata": 0.8719,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 4064947989
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 6,
+      "nilai": 4005888110
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1201590000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 639243000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 32 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 1512173945,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Pemeliharaan Berkala Jalan (Peningkatan Jalan Harjasari - Dukuh Randu); Pemeliharaan Berkala Jalan (peningkatan ruas jalan shanseat Jatibogor - Blubuk ((Kendalan)); pengaspalan jalan Ruas Jalan Suradadi - Suradadi, Kab. Tegal, Suradadi, Suradadi; Pengaspalan Jalan Ruas Sidamulya -Semedo; Peningkatan Jalan Desa Jatibogor - Purwahamba; Peningkatan Jalan Karangmulya simendot, Kab. Tegal, Suradadi, Karangmulya; Peningkatan Jalan Kertasari -Jatimulya (Jl. Mbah Rawidem), Kab. Tegal, Suradadi, Kertasari; Peningkatan Jalan Ruas Jalan Karangmulya - Lodadi; peningkatan jalan ruas purwahamba - blubuk; dan Shandseet jalan desa harjasari Ruas Jalan Harjasari - Harjasari, Kab. Tegal, Suradadi, Harjasari",
+      "agency_id": "ag-0026",
+      "nilai": 1445567000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Bank Sampah Induk Kapasitas 3 Ton/Hari (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 828204431,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pusat Daur Ulang Kapasitas 10 Ton/Hari (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 794951200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Dental Aerosol Suction Mesin",
+      "agency_id": "ag-0004",
+      "nilai": 639243000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Peralatan Microwave Digester",
+      "agency_id": "ag-0036",
+      "nilai": 636790000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan tembus YON407",
+      "agency_id": "ag-0026",
+      "nilai": 604340000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 4 Bumijawa (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 597180000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Alat Laboratorium Kualitas udara",
+      "agency_id": "ag-0036",
+      "nilai": 564800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SD Negeri Tembokluwung 01 Kec. Adiwerna",
+      "agency_id": "ag-0026",
+      "nilai": 561447216,
+      "tahun": 2023
+    }
+  ]
+}

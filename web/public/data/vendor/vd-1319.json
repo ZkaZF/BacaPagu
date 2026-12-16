@@ -1,0 +1,121 @@
+{
+  "id": "vd-1319",
+  "nama": "CV. DUTA",
+  "n_kontrak": 18,
+  "total_nilai": 5004512600,
+  "rasio_rata_rata": 0.9354,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 1134475500
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 885285000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 606980000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 573650000
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 407880000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 395375200
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 284926400
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 275220000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 240025500
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 200695000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi",
+      "agency_id": "ag-0011",
+      "nilai": 606980000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Pageruyung",
+      "agency_id": "ag-0013",
+      "nilai": 593683500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Patean",
+      "agency_id": "ag-0013",
+      "nilai": 540792000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Masterplan Pengembangan Wilayah Bantarsari",
+      "agency_id": "ag-0007",
+      "nilai": 308220000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penataan Ruang-Jasa Perencanaan dan Perancangan Perkotaan (Penyusunan Materi Teknis dan Draft Ranperbup RDTR Kecamatan Pati)",
+      "agency_id": "ag-0017",
+      "nilai": 298590000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan KLHS RTR Kawasan Agropolitan Mangga Emas (Pemalang, Purbalingga, Brebes, Banyumas)",
+      "agency_id": "ag-0036",
+      "nilai": 275220000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pendampingan Persetujuan Substansi Rencana Detail Tata Ruang (RDTR) Kawasan Perkotaan di Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 265430000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penataan Ruang-Jasa Perencanaan dan Perancangan Perkotaan (Penyusunan Materi Teknis dan Draft Ranperbup RDTR Kecamatan Juwana)",
+      "agency_id": "ag-0017",
+      "nilai": 248973000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan rencana tata bangunan dan lingkungan Belanja Jasa Konsultansi Perencanaan RTBL Kawasan Gajah Mada",
+      "agency_id": "ag-0009",
+      "nilai": 240025500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan RDTR Kawasan Kecamatan Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 209990000,
+      "tahun": 2019
+    }
+  ]
+}

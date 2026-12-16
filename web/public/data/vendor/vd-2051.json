@@ -1,0 +1,45 @@
+{
+  "id": "vd-2051",
+  "nama": "CV. KHARISMA PUTRA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 3721093734,
+  "rasio_rata_rata": 0.9381,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 3430126134
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 290967600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan Sarana dan Prasarana Air Bersih di IKK Bulakamba",
+      "agency_id": "ag-0006",
+      "nilai": 1850034092,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI BULUSARI 02 KECAMATAN BULAKAMBA",
+      "agency_id": "ag-0006",
+      "nilai": 825826547,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sitanggal - Larangan",
+      "agency_id": "ag-0006",
+      "nilai": 754265495,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyempurnaan pagar keliling SMPN 13",
+      "agency_id": "ag-0035",
+      "nilai": 290967600,
+      "tahun": 2019
+    }
+  ]
+}

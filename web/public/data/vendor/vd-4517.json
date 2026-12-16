@@ -1,0 +1,58 @@
+{
+  "id": "vd-4517",
+  "nama": "PT.ANUGERAH KARYA ANDALAN",
+  "n_kontrak": 7,
+  "total_nilai": 6753631166,
+  "rasio_rata_rata": 0.9642,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 7,
+      "nilai": 6753631166
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Kebersihan Pasar-pasar",
+      "agency_id": "ag-0034",
+      "nilai": 3603125000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja jasa keamanan",
+      "agency_id": "ag-0034",
+      "nilai": 832659000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Outsourching Security",
+      "agency_id": "ag-0034",
+      "nilai": 602465688,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Pengemudi",
+      "agency_id": "ag-0034",
+      "nilai": 575669880,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan Kantor Dinas Sosial",
+      "agency_id": "ag-0034",
+      "nilai": 461514806,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Outsourching Cleaning Service",
+      "agency_id": "ag-0034",
+      "nilai": 364449432,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Outsourching Cleaning Service",
+      "agency_id": "ag-0034",
+      "nilai": 313747360,
+      "tahun": 2020
+    }
+  ]
+}

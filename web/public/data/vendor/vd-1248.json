@@ -1,0 +1,76 @@
+{
+  "id": "vd-1248",
+  "nama": "CV DHITO UTOMO",
+  "n_kontrak": 13,
+  "total_nilai": 10636906164,
+  "rasio_rata_rata": 0.9101,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 13,
+      "nilai": 10636906164
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Parakan - Bansari",
+      "agency_id": "ag-0027",
+      "nilai": 1606522619,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kandangan - Dakaran",
+      "agency_id": "ag-0027",
+      "nilai": 1577924091,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Sengonpandak - Banaran (M)",
+      "agency_id": "ag-0027",
+      "nilai": 1046467465,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kranggan - Kaloran",
+      "agency_id": "ag-0027",
+      "nilai": 887000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Dr. Wahidin",
+      "agency_id": "ag-0027",
+      "nilai": 886480193,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bejen - Prangkokan",
+      "agency_id": "ag-0027",
+      "nilai": 829371133,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Tlogo - Plososari (M)",
+      "agency_id": "ag-0027",
+      "nilai": 813217215,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tlogomulyo - Jrangan",
+      "agency_id": "ag-0027",
+      "nilai": 711009191,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Geblok - Gentan",
+      "agency_id": "ag-0027",
+      "nilai": 707707712,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehablitasi Gedung Kantor",
+      "agency_id": "ag-0027",
+      "nilai": 676172000,
+      "tahun": 2021
+    }
+  ]
+}

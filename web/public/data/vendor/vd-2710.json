@@ -1,0 +1,76 @@
+{
+  "id": "vd-2710",
+  "nama": "CV. PANDU PUTRA WIJAYA",
+  "n_kontrak": 10,
+  "total_nilai": 8854845177,
+  "rasio_rata_rata": 0.9865,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 8854845177
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Ruas Jalan Ampel - Selo",
+      "agency_id": "ag-0005",
+      "nilai": 2150616978,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Lahan Parkir dan Penata Lingkungan",
+      "agency_id": "ag-0005",
+      "nilai": 1116276363,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Serba Guna Desa Kembang Kuning Kec. Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 1089157030,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Relokasi Pasar Cepogo Tahap III",
+      "agency_id": "ag-0005",
+      "nilai": 935021179,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Eks Pasar Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 880144267,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gagan-Banyuanyar",
+      "agency_id": "ag-0005",
+      "nilai": 693555848,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jln Akses New Selo",
+      "agency_id": "ag-0005",
+      "nilai": 693498881,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jarigan Irigasi DI Tempel (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 495034560,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP BK Musuk",
+      "agency_id": "ag-0005",
+      "nilai": 427950338,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas  SD NEGERI 3 JRAKAH",
+      "agency_id": "ag-0005",
+      "nilai": 373589733,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "vd-2651",
+  "nama": "CV. NUSANTARA JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 7331545791,
+  "rasio_rata_rata": 0.8241,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 4,
+      "nilai": 4797681338
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2533864453
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Bina Bangsa Kersana Dan SMKS Izzul Islam Salem Kab. Brebes DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1950336754,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 1 Suradadi 7 Ruang (DAK), Rehabilitasi Ruang Tata Usaha SMP Negeri 1 Suradadi 1 Ruang (DAK), Rehabilitasi Ruang Kelas SMP Negeri 1 Kramat 8 Ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1743251379,
+      "tahun": 2021
+    },
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP Negeri 2 Dukuhturi, 8 ruang (DAK);  Rehabilitasi Laboratorium IPA SMP Negeri 2 Dukuhtuir, 1 ruang (DAK);  Rehabilitasi Ruang Kepala Sekolah SMP Negeri 2 Dukuhturi, 1 ruang (DAK);  Rehabilitasi Ruang Tata Usaha SMP Negeri 2 Dukuhturi, 1 ruang (DAK);  Rehabilitasi toilet (jamban) SMP Negeri 2 Dukuhturi, 3 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1570000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 2 Jatinegara 6 Ruang (DAK), Rehabilitasi Ruang Tata Usaha SMP Negeri 2 Jatinegara 1 Ruang (DAK), Rehabilitasi Ruang Laboratorium IPA SMP Negeri 2 Jatinegara 1 Ruang (DAK), Rehabilitasi Ruang Guru SMP Negeri 2 Jatinegara 1 Ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1221840354,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hadiah Lomba/Penghargaan/Suvenir   Perbaikan dan Pembangunan Prasarana dan Sarana (Hadiah Lomba Hari Habitat Juara 2)",
+      "agency_id": "ag-0036",
+      "nilai": 583527699,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SDN 01 Karangmulya ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah - Pembangunan Sarana, Prasarana dan Utilitas Sekolah : SDN 01 Karangmulya Kec. Suradadi, Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 262589605,
+      "tahun": 2023
+    }
+  ]
+}

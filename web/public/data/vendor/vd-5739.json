@@ -1,0 +1,46 @@
+{
+  "id": "vd-5739",
+  "nama": "Serayu Jaya Abadi",
+  "n_kontrak": 5,
+  "total_nilai": 2985808758,
+  "rasio_rata_rata": 0.9897,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 2985808758
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP N 2 Watumalang",
+      "agency_id": "ag-0029",
+      "nilai": 1220020600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 3 Kaliwiro",
+      "agency_id": "ag-0029",
+      "nilai": 502187287,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi Lanang Desa Siwuran Garung",
+      "agency_id": "ag-0029",
+      "nilai": 496171038,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 1 Pucungwetan Kecamatan Sukoharjo",
+      "agency_id": "ag-0029",
+      "nilai": 475690402,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung SMP N 4 Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 291739431,
+      "tahun": 2023
+    }
+  ]
+}

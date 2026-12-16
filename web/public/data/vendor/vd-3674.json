@@ -1,0 +1,46 @@
+{
+  "id": "vd-3674",
+  "nama": "CV.TEGUH MANDIRI PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 2009307850,
+  "rasio_rata_rata": 0.8595,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 2009307850
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bantuan Material Pembangunan Rumah Baru di Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 659322950,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket Konsolidasi Pengadaan Bahan Jalan dan Jembatan Kab Temanggung",
+      "agency_id": "ag-0036",
+      "nilai": 464108150,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bantuan Material Pembangunan Rumah Baru di Kabupaten Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 359630700,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bantuan Material Pembangunan Rumah Baru di Kabupaten Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 286492250,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bantuan Material Pembangunan Rumah Baru di Kabupaten Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 239753800,
+      "tahun": 2020
+    }
+  ]
+}

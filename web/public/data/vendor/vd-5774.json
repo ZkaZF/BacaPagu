@@ -1,0 +1,75 @@
+{
+  "id": "vd-5774",
+  "nama": "SUMBER ARTHA JAYA",
+  "n_kontrak": 9,
+  "total_nilai": 7081837278,
+  "rasio_rata_rata": 0.8548,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 8,
+      "nilai": 6582281278
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 499556000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Tapen - Tanjunganom",
+      "agency_id": "ag-0001",
+      "nilai": 1842012124,
+      "tahun": 2022
+    },
+    {
+      "nama": "Renovasi/Penambahan Ruang Puskesmas Poned Mandiraja 1",
+      "agency_id": "ag-0001",
+      "nilai": 1385116499,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Trotoar Jalan Raya Semampir - Pucang Kabupaten Banjarnegara (Banprov))",
+      "agency_id": "ag-0001",
+      "nilai": 771129000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung SMPN 2 Susukan (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 639661372,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Penambangan I",
+      "agency_id": "ag-0001",
+      "nilai": 586178725,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung SMPN 2 Banjarmangu (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 581106145,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Banger I",
+      "agency_id": "ag-0001",
+      "nilai": 533329808,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Pamijen Kec. Sokaraja",
+      "agency_id": "ag-0002",
+      "nilai": 499556000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Desa Kebutuh Duwur Kecamatan Pagedongan",
+      "agency_id": "ag-0001",
+      "nilai": 243747605,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vd-4117",
+  "nama": "GIBRAN JAYA PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 2257342889,
+  "rasio_rata_rata": 0.8485,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1753552025
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 503790864
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Caruy - Kutasari (101) Kec. Cipari",
+      "agency_id": "ag-0007",
+      "nilai": 845689158,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kalijeruk - Sarwadadi (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 474912255,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kawunganten - Kalijeruk (25) Kec. Kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 432950612,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gorong-Gorong Km. Bms. 105+100 Ruas Sidareja-Cukangleuleus dan Gorong-Gorong Km. Bms. 100+250 Ruas Sidareja-Cukangleuleus",
+      "agency_id": "ag-0036",
+      "nilai": 302363612,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gorong-gorong Gembong II KM.BMS. 26+380 (Ruas Purbalingga - Bobotsari)",
+      "agency_id": "ag-0036",
+      "nilai": 201427252,
+      "tahun": 2019
+    }
+  ]
+}

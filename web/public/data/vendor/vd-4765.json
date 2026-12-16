@@ -1,0 +1,89 @@
+{
+  "id": "vd-4765",
+  "nama": "PT DUTA MEDIA CITRA",
+  "n_kontrak": 8,
+  "total_nilai": 5789009800,
+  "rasio_rata_rata": 0.9039,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 2391503400
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 1472276190
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 734190140
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 568700000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 323300010
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 299040060
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Printer KTP Elektronik, Finger Print dan Iris Scanner",
+      "agency_id": "ag-0008",
+      "nilai": 1753118400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Ribbon, Cartridge dan Tinta Printer",
+      "agency_id": "ag-0026",
+      "nilai": 1472276190,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Peralatan Alat Rekam KTP el",
+      "agency_id": "ag-0016",
+      "nilai": 734190140,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Finger Print Scanner dan Irish Scanner (Tender Cepat)",
+      "agency_id": "ag-0033",
+      "nilai": 568700000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Pengadaan Mesin Anjungan Dukcapil Mandiri",
+      "agency_id": "ag-0008",
+      "nilai": 359865000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Ribbon Evolis dan Cleaning Kit Evolis",
+      "agency_id": "ag-0006",
+      "nilai": 323300010,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja ATK untuk Penerbitan Dokumen Kependudukan (Pengadaan Toner Laserjet)",
+      "agency_id": "ag-0009",
+      "nilai": 299040060,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja ATK Pengadaan Ribbon, Retrasnfer Film, dan Cleaning Kit kegiatan Peningkatan Pelayanan Publik dalam Bidang Kependudukan",
+      "agency_id": "ag-0008",
+      "nilai": 278520000,
+      "tahun": 2020
+    }
+  ]
+}

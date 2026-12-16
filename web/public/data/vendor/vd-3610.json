@@ -1,0 +1,51 @@
+{
+  "id": "vd-3610",
+  "nama": "cv. surya putra utama",
+  "n_kontrak": 5,
+  "total_nilai": 3256457720,
+  "rasio_rata_rata": 0.9432,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 2465936720
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 790521000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Talud Pengaman Jl. Kaliwungu - Darupono",
+      "agency_id": "ag-0013",
+      "nilai": 1259422838,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi jembatan Jl. jalur lambat barat Kendal (Perumda)",
+      "agency_id": "ag-0013",
+      "nilai": 722443104,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Penyangkringan",
+      "agency_id": "ag-0013",
+      "nilai": 484070778,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SDN Cokro Kec. Blado",
+      "agency_id": "ag-0003",
+      "nilai": 443977000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Kapasitas dan Pembangunan SPAM Desa Keputon Kec. Blado",
+      "agency_id": "ag-0003",
+      "nilai": 346544000,
+      "tahun": 2021
+    }
+  ]
+}

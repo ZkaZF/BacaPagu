@@ -1,0 +1,81 @@
+{
+  "id": "vd-4677",
+  "nama": "PT. CAHAYA SEMPURNA SEJATI",
+  "n_kontrak": 12,
+  "total_nilai": 118853837299,
+  "rasio_rata_rata": 0.8404,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 96538984737
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 22314852562
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN JALAN BANDUNGSARI - SALEM - Bts.Kab.BREBES (Relokasi)",
+      "agency_id": "ag-0036",
+      "nilai": 36556437003,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN BUNTU - KROYA - SLARANG",
+      "agency_id": "ag-0036",
+      "nilai": 21098913465,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sidareja - Cukangleuleus",
+      "agency_id": "ag-0036",
+      "nilai": 17164023690,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sidareja - Cukangleuleus (Kab. Cilacap )",
+      "agency_id": "ag-0036",
+      "nilai": 11890752529,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan SIdareja - Cukangleuleus",
+      "agency_id": "ag-0036",
+      "nilai": 9828858050,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Pemintalan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 4348384973,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Adipala - Bunton (111) Kec. Adipala",
+      "agency_id": "ag-0007",
+      "nilai": 3633611102,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kesugihan - Lebeng (rigid) Kec. Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 3503493814,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kuripan - Lebeng (rigid) (517) Kec. Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 3491567704,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan  Gandrungmangu - Ciloning (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 2456331280,
+      "tahun": 2021
+    }
+  ]
+}

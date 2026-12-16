@@ -1,0 +1,76 @@
+{
+  "id": "vd-1172",
+  "nama": "CV.COSTARIKA",
+  "n_kontrak": 12,
+  "total_nilai": 8168321626,
+  "rasio_rata_rata": 0.9503,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 12,
+      "nilai": 8168321626
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Popda",
+      "agency_id": "ag-0034",
+      "nilai": 1950755697,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Pedestrian, Trotoar dan Citywalk",
+      "agency_id": "ag-0034",
+      "nilai": 1781550000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket IV",
+      "agency_id": "ag-0034",
+      "nilai": 986505746,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan Kerusakan Saluran Sekunder Perkotaan",
+      "agency_id": "ag-0034",
+      "nilai": 791735491,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ipal Komunal di Kel. Nusukan",
+      "agency_id": "ag-0034",
+      "nilai": 462874672,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Meja Pedagang dan Landscape Pasar Purwosari",
+      "agency_id": "ag-0034",
+      "nilai": 377510320,
+      "tahun": 2021
+    },
+    {
+      "nama": "pengadaan bangunan pembawa air kotor",
+      "agency_id": "ag-0034",
+      "nilai": 336140201,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan IPAL Komunil dan Saluran Kerumah Paket 2",
+      "agency_id": "ag-0034",
+      "nilai": 335576176,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan (Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SKB Surakarta (DAK),Rehabilitasi Ruang Praktik dengan Tingkat Kerusakan Minimal Sedang beserta Perabotnya SKB Surakarta (DAK),Rehabilitasi Kantor Administrasi dengan Tingkat Kerusakan Minimal Sedang beserta Perabotnya SKB Surakarta (DAK))",
+      "agency_id": "ag-0034",
+      "nilai": 332867923,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan IPAL Komunal di Kel. Mojosongo Kec. Jebres (Bantuan Keuangan Provinsi)",
+      "agency_id": "ag-0034",
+      "nilai": 323831322,
+      "tahun": 2021
+    }
+  ]
+}

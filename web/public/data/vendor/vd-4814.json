@@ -1,0 +1,39 @@
+{
+  "id": "vd-4814",
+  "nama": "PT. GADING KENCANA MULYA",
+  "n_kontrak": 3,
+  "total_nilai": 24822474636,
+  "rasio_rata_rata": 0.8625,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 20296942035
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 4525532601
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Singget/Bts. Kab. Grobogan - Doplang - Cepu ( Kab. Blora )",
+      "agency_id": "ag-0036",
+      "nilai": 11320080259,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Lasem - Sale / Bts. Prov. Jatim",
+      "agency_id": "ag-0036",
+      "nilai": 8976861776,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Doplang - Kunduran Kecamatan Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 4525532601,
+      "tahun": 2020
+    }
+  ]
+}

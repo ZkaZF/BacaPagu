@@ -1,0 +1,73 @@
+{
+  "id": "vd-0764",
+  "nama": "CV Banowati Enco",
+  "n_kontrak": 7,
+  "total_nilai": 21436679537,
+  "rasio_rata_rata": 0.855,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 16582064115
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1950353375
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1815984709
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1088277338
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Kaca Tinjomoyo",
+      "agency_id": "ag-0033",
+      "nilai": 11102762062,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN SALURAN JL. EMPU TANTULAR",
+      "agency_id": "ag-0033",
+      "nilai": 2924789600,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN SALURAN JL. PEMUDA",
+      "agency_id": "ag-0033",
+      "nilai": 2230394400,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Stasiun Pompa Pasirkratonkramat Sisi Barat Sungai Bremi",
+      "agency_id": "ag-0031",
+      "nilai": 1950353375,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Longsoran Anak Sungai Lusi Desa Ngampel Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1815984709,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Dermaga PPP Klidanglor (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 1088277338,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Kedung Kreo (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 324118053,
+      "tahun": 2021
+    }
+  ]
+}

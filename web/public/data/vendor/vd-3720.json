@@ -1,0 +1,45 @@
+{
+  "id": "vd-3720",
+  "nama": "CV. TIMUR JAYA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 3896898604,
+  "rasio_rata_rata": 0.9477,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 3,
+      "nilai": 3117397815
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 779500789
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karangrejo - Kuniran Kec. Juwana/Batangan (DID)",
+      "agency_id": "ag-0017",
+      "nilai": 1428000582,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Guyangan - Runting, Kec. Pati ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 976397103,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kasreman - Punjulharjo Kec. Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 779500789,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pekalongan - Kropak, Kec. Winong ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 713000130,
+      "tahun": 2020
+    }
+  ]
+}

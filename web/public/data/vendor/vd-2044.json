@@ -1,0 +1,76 @@
+{
+  "id": "vd-2044",
+  "nama": "CV. KHARISMA ADITAMA",
+  "n_kontrak": 10,
+  "total_nilai": 37766185075,
+  "rasio_rata_rata": 0.9797,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 10,
+      "nilai": 37766185075
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Bubutan - Watukuro (38)",
+      "agency_id": "ag-0021",
+      "nilai": 7815778818,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Purwodadi  - Bubutan (37)",
+      "agency_id": "ag-0021",
+      "nilai": 7528801920,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Klepu - Pituruh (85)",
+      "agency_id": "ag-0021",
+      "nilai": 7307582735,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Cangkrep - Kemanukan (20) Kab. Purworejo (Banprov)",
+      "agency_id": "ag-0021",
+      "nilai": 5834615239,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Jenderal Sudirman (62)",
+      "agency_id": "ag-0021",
+      "nilai": 2929989653,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Seren-Winong (28) (Lanjutan) KAB. PURWOREJO (BANPROV)",
+      "agency_id": "ag-0021",
+      "nilai": 1983253828,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pemuda (146)",
+      "agency_id": "ag-0021",
+      "nilai": 1919045287,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Halaman Pendopo Kabupaten Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 875396073,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bandungkidul - Jatingarang",
+      "agency_id": "ag-0021",
+      "nilai": 800080336,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Proklamasi (195)",
+      "agency_id": "ag-0021",
+      "nilai": 771641186,
+      "tahun": 2022
+    }
+  ]
+}

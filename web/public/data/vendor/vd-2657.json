@@ -1,0 +1,56 @@
+{
+  "id": "vd-2657",
+  "nama": "CV OEMAH KARYA BERSAMA",
+  "n_kontrak": 5,
+  "total_nilai": 4874016532,
+  "rasio_rata_rata": 0.8751,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2043159976
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 1516306552
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 1314550004
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Baku Bangunan",
+      "agency_id": "ag-0036",
+      "nilai": 2043159976,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja lainnya (Gedung Shelter)",
+      "agency_id": "ag-0006",
+      "nilai": 1110894662,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Area Terbuka di DTW Water Park muncul (Tempat Parkir, Papan Interpretasi Kawasan, Lampu Taman dan Gazebo(Tidak Sederhana)",
+      "agency_id": "ag-0023",
+      "nilai": 693658150,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Ledok",
+      "agency_id": "ag-0023",
+      "nilai": 620891854,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pembangunan Gedung Balai Pertemuan Warga (Balai Pelatihan Seni,Budaya dan Olahraga) Kel.Gandasuli, Kec.Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 405411890,
+      "tahun": 2021
+    }
+  ]
+}

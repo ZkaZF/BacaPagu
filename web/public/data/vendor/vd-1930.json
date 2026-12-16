@@ -1,0 +1,90 @@
+{
+  "id": "vd-1930",
+  "nama": "CV. KARYA CIPTA MANDIRI",
+  "n_kontrak": 9,
+  "total_nilai": 6731541215,
+  "rasio_rata_rata": 0.869,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 3183568282
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1920006065
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 754111906
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 652551573
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 221303389
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Rumah Dinas Polres Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 1920006065,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 2 CILACAP KABUPATEN CILACAP",
+      "agency_id": "ag-0036",
+      "nilai": 1685189675,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Mejagong Kab. Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 838378607,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Sapi Bakalan",
+      "agency_id": "ag-0036",
+      "nilai": 660000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Lanjutan Penataan Lingkungan PMI Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 652551573,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan drainase Jl. Lingkar Kecamatan Gandrungmangu (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 280278834,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Gandrungmanis - Layansari (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 237598314,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan RKB SMPN 3 Satap Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 236234758,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Desa Karangtengah Kecamatan Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 221303389,
+      "tahun": 2020
+    }
+  ]
+}

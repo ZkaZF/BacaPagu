@@ -1,0 +1,46 @@
+{
+  "id": "vd-3305",
+  "nama": "CV. SATRIA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 4026251100,
+  "rasio_rata_rata": 0.9687,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 4026251100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sekolahan dan komplek alun-alun banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 1097906144,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kabupaten 1 Ruas (Losari - Karanglewas)",
+      "agency_id": "ag-0002",
+      "nilai": 854999328,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pageralang - Alasmalang",
+      "agency_id": "ag-0002",
+      "nilai": 748000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Cirahab - Canduk",
+      "agency_id": "ag-0002",
+      "nilai": 747845298,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Kalicupak Lor - Kalicupak Kidul Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 577500330,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-3609",
+  "nama": "CV SURYA PUTRA KONTRAKTOR",
+  "n_kontrak": 4,
+  "total_nilai": 24183625729,
+  "rasio_rata_rata": 0.9359,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 22001322562
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 2182303167
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor (Pembangunan Gedung Kantor Mall Pelayanan Publik Tahap 2)",
+      "agency_id": "ag-0024",
+      "nilai": 10132984562,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ngebuk - Miri",
+      "agency_id": "ag-0024",
+      "nilai": 6382089000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Camat Miri",
+      "agency_id": "ag-0024",
+      "nilai": 5486249000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Beji - Pojok",
+      "agency_id": "ag-0011",
+      "nilai": 2182303167,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-4756",
+  "nama": "PT. Dipo Area Lohjinawi",
+  "n_kontrak": 3,
+  "total_nilai": 1282929423,
+  "rasio_rata_rata": 0.9592,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 807539274
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 475390149
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sumur Dalam (DID)",
+      "agency_id": "ag-0019",
+      "nilai": 807539274,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Air Baku Melalui Metode Sumur Bor Dalam di Desa Cilopadang Kecamatan Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 239982049,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sumur Bor di Desa Wringinharjo Kec. Gandrungmangu",
+      "agency_id": "ag-0007",
+      "nilai": 235408100,
+      "tahun": 2019
+    }
+  ]
+}

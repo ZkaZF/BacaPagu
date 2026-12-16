@@ -1,0 +1,45 @@
+{
+  "id": "vd-3064",
+  "nama": "CV RAHMI AJI",
+  "n_kontrak": 4,
+  "total_nilai": 3291496765,
+  "rasio_rata_rata": 0.8945,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 2719912765
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 571584000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pahlawan, Jalan Sutoyo, Jalan Veteran Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 1237912259,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jembatan pada Ruas Jalan Karanggayam - Kebakalan",
+      "agency_id": "ag-0012",
+      "nilai": 875000275,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jembatan pada Ruas Jalan Tembono - Peniron",
+      "agency_id": "ag-0012",
+      "nilai": 607000231,
+      "tahun": 2022
+    },
+    {
+      "nama": "Material Jalan Kab. Purworejo",
+      "agency_id": "ag-0036",
+      "nilai": 571584000,
+      "tahun": 2019
+    }
+  ]
+}

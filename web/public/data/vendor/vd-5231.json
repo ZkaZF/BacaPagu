@@ -1,0 +1,95 @@
+{
+  "id": "vd-5231",
+  "nama": "PT. PERLENGKAPAN JALAN INDONESIA",
+  "n_kontrak": 9,
+  "total_nilai": 10848983690,
+  "rasio_rata_rata": 0.9799,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 4952842400
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 2311525810
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 3,
+      "nilai": 2283862410
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 742003570
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 297423500
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 261326000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Intelegence Transportation System (ITS)",
+      "agency_id": "ag-0027",
+      "nilai": 4952842400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Traffic Light",
+      "agency_id": "ag-0030",
+      "nilai": 1608743950,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Rambu Bersuar Lalu Lintas Darat - Belanja Modal Peralatan dan Mesin Traffic Light ATCS",
+      "agency_id": "ag-0014",
+      "nilai": 1340249900,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin (Pengadaan Traffic Light ATCS)",
+      "agency_id": "ag-0014",
+      "nilai": 971275910,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Traffic Light ITS",
+      "agency_id": "ag-0035",
+      "nilai": 742003570,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Traffic Light ATCS",
+      "agency_id": "ag-0030",
+      "nilai": 382929910,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jaringan dan Perlengkapan ATCS",
+      "agency_id": "ag-0005",
+      "nilai": 297423500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Rambu Tidak Bersuar (cermin cembung dan Rambu lalu lintas)",
+      "agency_id": "ag-0030",
+      "nilai": 292188550,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENGADAAN DAN PEMASANGAN MARKA DAN JALUR SEPEDA",
+      "agency_id": "ag-0032",
+      "nilai": 261326000,
+      "tahun": 2019
+    }
+  ]
+}

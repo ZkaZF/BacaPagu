@@ -1,0 +1,34 @@
+{
+  "id": "vd-2751",
+  "nama": "cv. peni aufa",
+  "n_kontrak": 3,
+  "total_nilai": 1704658333,
+  "rasio_rata_rata": 0.9763,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 1704658333
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Sudipayung - Ngampelkulon (Tahap 4)",
+      "agency_id": "ag-0013",
+      "nilai": 965332054,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Balai Penyuluhan KB Kec. Boja",
+      "agency_id": "ag-0013",
+      "nilai": 496905698,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Gorong-gorong Jl. Donomerto - Gentinggunung",
+      "agency_id": "ag-0013",
+      "nilai": 242420581,
+      "tahun": 2019
+    }
+  ]
+}

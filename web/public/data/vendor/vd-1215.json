@@ -1,40 +1,34 @@
 {
   "id": "vd-1215",
-  "nama": "CV. Tunggal Tri Perkasa",
-  "n_kontrak": 4,
-  "total_nilai": 8996091000,
-  "rasio_rata_rata": 0.7011,
+  "nama": "CV. DELIMA KENCANA",
+  "n_kontrak": 3,
+  "total_nilai": 1301133811,
+  "rasio_rata_rata": 0.8591,
   "instansi": [
     {
-      "agency_id": "ag-0025",
-      "n": 4,
-      "nilai": 8996091000
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 1301133811
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jembatan Bleki 1 dan 2",
-      "agency_id": "ag-0025",
-      "nilai": 5940691000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi Sidayu Desa Sidayu Kecamatan Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 653325020,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Jalan Celep - Juron",
-      "agency_id": "ag-0025",
-      "nilai": 1374195000,
-      "tahun": 2023
+      "nama": "Pengelolaan Pendidikan Sekolah Menengah Pertama (SMP N 3 Kandeman)",
+      "agency_id": "ag-0003",
+      "nilai": 452008492,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Kriwen - Pojok",
-      "agency_id": "ag-0025",
-      "nilai": 1324457000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Parangjoro - Bulakrejo",
-      "agency_id": "ag-0025",
-      "nilai": 356748000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi Siglutuk Desa Cokro Kecamatan Blado",
+      "agency_id": "ag-0003",
+      "nilai": 195800299,
+      "tahun": 2021
     }
   ]
 }

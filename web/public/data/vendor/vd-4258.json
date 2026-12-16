@@ -1,0 +1,46 @@
+{
+  "id": "vd-4258",
+  "nama": "KARYA UTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 2149663154,
+  "rasio_rata_rata": 0.8121,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 5,
+      "nilai": 2149663154
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bangunan Gedung Kantor/ Bangunan Gedung Kantor Rehabilitasi RSUD Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 1062755245,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Paket 3 Rehabilitasi Ruang Kelas Sekolah SMPN 3 Pakis",
+      "agency_id": "ag-0016",
+      "nilai": 309446029,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket 2 Pembangunan Perpustakaan Sekolah SDN Sugihmas 2 Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 294478425,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Mangunsari 3 Sawangan (Paket 9)",
+      "agency_id": "ag-0016",
+      "nilai": 266027804,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Ruang Laboratorium IPA SMPN 2 Tempuran",
+      "agency_id": "ag-0016",
+      "nilai": 216955651,
+      "tahun": 2021
+    }
+  ]
+}

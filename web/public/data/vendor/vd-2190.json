@@ -1,0 +1,44 @@
+{
+  "id": "vd-2190",
+  "nama": "CV LUCKY BERJAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1086175125,
+  "rasio_rata_rata": 0.8971,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 406568800
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 364580000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 315026325
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Makanan dan Minuman pada Fasilitas Pelayanan Urusan Kesehatan (Belanja Bahan Pangan Pajak Rokok)",
+      "agency_id": "ag-0002",
+      "nilai": 406568800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bantuan Sembako",
+      "agency_id": "ag-0035",
+      "nilai": 364580000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman pada Fasilitas Pelayanan Urusan Kesehatan",
+      "agency_id": "ag-0015",
+      "nilai": 315026325,
+      "tahun": 2022
+    }
+  ]
+}

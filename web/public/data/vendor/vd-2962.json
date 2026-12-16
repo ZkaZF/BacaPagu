@@ -1,0 +1,58 @@
+{
+  "id": "vd-2962",
+  "nama": "CV. PUTRA MAHKOTA",
+  "n_kontrak": 7,
+  "total_nilai": 11726582826,
+  "rasio_rata_rata": 0.9815,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 7,
+      "nilai": 11726582826
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Gedung Farmasi (Gudang Obat)",
+      "agency_id": "ag-0005",
+      "nilai": 3902700960,
+      "tahun": 2023
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Agar Tetap Berjalan Melalui pekerjaan Penataan Lingkungan Stadion",
+      "agency_id": "ag-0005",
+      "nilai": 2437000973,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Fisik Gokart",
+      "agency_id": "ag-0005",
+      "nilai": 1900000351,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan peningkatan jalan masuk, penataan lahan, bangunan dan RTH gedung pengujian kendaraan bermotor",
+      "agency_id": "ag-0005",
+      "nilai": 1827457622,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Area jembatan Kebun Raya",
+      "agency_id": "ag-0005",
+      "nilai": 922621986,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Guwo II Desa Ngaglik Kecamatan Sambi (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 443000651,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Pasar Pengging - DID",
+      "agency_id": "ag-0005",
+      "nilai": 293800283,
+      "tahun": 2022
+    }
+  ]
+}

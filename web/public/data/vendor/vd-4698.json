@@ -1,0 +1,28 @@
+{
+  "id": "vd-4698",
+  "nama": "PT. CIPTA ADHI GUNA",
+  "n_kontrak": 2,
+  "total_nilai": 17922738298,
+  "rasio_rata_rata": 0.9288,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 17922738298
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Kali Keruh Plompong Kec. Sirampog (lanjutan)",
+      "agency_id": "ag-0006",
+      "nilai": 11097314531,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Keruh Plompong Kec. Sirampog",
+      "agency_id": "ag-0006",
+      "nilai": 6825423767,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-5114",
+  "nama": "PT. MEGA CIPTA SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 2187458150,
+  "rasio_rata_rata": 0.8446,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 2187458150
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengelolaan Ruang Terbuka Hijau (RTH)",
+      "agency_id": "ag-0034",
+      "nilai": 872855510,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Alun - alun Utara",
+      "agency_id": "ag-0034",
+      "nilai": 860238822,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Taman Terbuka Lanjutan",
+      "agency_id": "ag-0034",
+      "nilai": 454363818,
+      "tahun": 2020
+    }
+  ]
+}

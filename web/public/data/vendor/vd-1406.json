@@ -1,0 +1,61 @@
+{
+  "id": "vd-1406",
+  "nama": "CV. ESA BUANA",
+  "n_kontrak": 5,
+  "total_nilai": 2715706637,
+  "rasio_rata_rata": 0.8827,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 918785764
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 914097769
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 555500082
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 327323022
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan RKB SMK Negeri Pandanarum Kabupaten Banjarnegara,Rehabilitasi Ruang Kelas Sekolah di SMKN Pandanarum",
+      "agency_id": "ag-0036",
+      "nilai": 918785764,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket Bankeu Penataan Sarana Prasarana Lingkungan Permukiman Kelurahan Sumurejo Kecamatan Gunungpati",
+      "agency_id": "ag-0033",
+      "nilai": 600610539,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan Jaringan Perpipaan Desa Semampir Kecamatan Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 555500082,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sarpras Air Bersih / Minum /Pembangunan Sumur Pantau di Desa Tedunan (Tender Ulang)",
+      "agency_id": "ag-0010",
+      "nilai": 327323022,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMPN 41 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 313487230,
+      "tahun": 2023
+    }
+  ]
+}

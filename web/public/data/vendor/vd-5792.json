@@ -1,0 +1,91 @@
+{
+  "id": "vd-5792",
+  "nama": "SYAFIRA JAYA ABADI",
+  "n_kontrak": 10,
+  "total_nilai": 3509034292,
+  "rasio_rata_rata": 0.8044,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 1350406800
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 1298551608
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 505232000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 354843884
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket 3 - Pembangunan Toilet (Jamban) dan Ruang Laboratorium Komputer SMP Negeri 2 Pracimantoro, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 531221000,
+      "tahun": 2023
+    },
+    {
+      "nama": "PAKET 3 DAU - Rehabilitasi Ruang Kelas SDN 2 Siyonoharjo Kec. Eromoko, SDN 2 Puloharjo Kec. Eromoko dan SDN 6 Bero Kec. Manyaran Kegiatan DAU Fisik Bidang Pendidikan SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 483867511,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Bangunan BPP Nguter",
+      "agency_id": "ag-0025",
+      "nilai": 480063000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer Beserta Perabotnya SMP Negeri 4 Polokarto (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 375999000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sabrang",
+      "agency_id": "ag-0011",
+      "nilai": 354843884,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Sekolah SMP N 1 Sambungmacan",
+      "agency_id": "ag-0024",
+      "nilai": 294592000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 9 - Rehabilitasi Ruang Laboratorium IPA dan Pembangunan Toilet (Jamban) SMP Negeri 1 Manyaran, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 283463097,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Rusak Sedang Beserta Perabotnya SMP Negeri 2 Tawangsari (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 253948800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas rusak sedang beserta perabotnya SMP Negeri 1 Polokarto (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 240396000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan toilet (jamban) beserta sanitasinya SMP N 1 JENAR DAK SMP 2022",
+      "agency_id": "ag-0024",
+      "nilai": 210640000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-4289",
+  "nama": "Kusuma",
+  "n_kontrak": 4,
+  "total_nilai": 22457679960,
+  "rasio_rata_rata": 0.9703,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 20683996960
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 1773683000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Fungsi Puskesmas Gubug 1 menjadi Rumah Sakit",
+      "agency_id": "ag-0009",
+      "nilai": 9169999759,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pangkalan Truck",
+      "agency_id": "ag-0009",
+      "nilai": 6549999530,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Kontruksi Taman Kuliner dan Revolusi Mental Simpang Lima Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 4963997671,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan IPJ",
+      "agency_id": "ag-0032",
+      "nilai": 1773683000,
+      "tahun": 2020
+    }
+  ]
+}

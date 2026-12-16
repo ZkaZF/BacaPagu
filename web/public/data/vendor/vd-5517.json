@@ -1,0 +1,46 @@
+{
+  "id": "vd-5517",
+  "nama": "PT. THIAS PRIAKAS AFLAH",
+  "n_kontrak": 5,
+  "total_nilai": 3594744548,
+  "rasio_rata_rata": 0.8378,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 3594744548
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi DI. Buniasih (Program IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 1948319222,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi D.I Jambu (610)",
+      "agency_id": "ag-0007",
+      "nilai": 538000782,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. DR. Sutomo - Wahidin(88)(Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 494410101,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DI Cipicung Kadupandak 40 Ha (593) Desa Datar Kec Dayeuhluhur (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 384013946,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi D.I Cibuganglutung, Rehabilitasi D.I Cilubang",
+      "agency_id": "ag-0007",
+      "nilai": 230000497,
+      "tahun": 2023
+    }
+  ]
+}

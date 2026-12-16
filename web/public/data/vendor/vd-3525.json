@@ -1,0 +1,34 @@
+{
+  "id": "vd-3525",
+  "nama": "CV. SUDIRO PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 2664417212,
+  "rasio_rata_rata": 0.9466,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 2664417212
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan dan Pembangunan Talud Jalan Jl. Cinyawang - Kalenlingga (S.Parman)(535)(Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 1207000014,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Karangpucung - Tayem Timur (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 994000792,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Jambusari - Citepus (Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 463416406,
+      "tahun": 2021
+    }
+  ]
+}

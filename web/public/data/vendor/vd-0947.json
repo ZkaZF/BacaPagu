@@ -1,28 +1,46 @@
 {
   "id": "vd-0947",
-  "nama": "CV. PUTRA MAJAPAHIT",
-  "n_kontrak": 2,
-  "total_nilai": 2154545797,
-  "rasio_rata_rata": 0.8376,
+  "nama": "CV. BIRAWA",
+  "n_kontrak": 5,
+  "total_nilai": 5185635189,
+  "rasio_rata_rata": 0.9194,
   "instansi": [
     {
-      "agency_id": "ag-0003",
-      "n": 2,
-      "nilai": 2154545797
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 5185635189
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi SDN Karanganyar Kec. Reban (DAK 2023)",
-      "agency_id": "ag-0003",
-      "nilai": 1097086911,
+      "nama": "Peningkatan Jalan Jl. Segara Anakan(539)(Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 1705034724,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Suratman - Mertameja (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 1461533432,
       "tahun": 2023
     },
     {
-      "nama": "Revitalisasi SDN Tegalsari 03 Kec. Kandeman (DAK 2023)",
-      "agency_id": "ag-0003",
-      "nilai": 1057458886,
-      "tahun": 2023
+      "nama": "Pembangunan UPT Puskesmas GANDRUNGMANGU I",
+      "agency_id": "ag-0007",
+      "nilai": 1142312888,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Jl. Gabus (Jl. Suryoatmojo) (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 460909663,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Pasar Binangun",
+      "agency_id": "ag-0007",
+      "nilai": 415844482,
+      "tahun": 2021
     }
   ]
 }

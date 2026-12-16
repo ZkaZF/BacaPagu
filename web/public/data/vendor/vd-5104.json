@@ -1,0 +1,22 @@
+{
+  "id": "vd-5104",
+  "nama": "PT. MATRA KARYA",
+  "n_kontrak": 1,
+  "total_nilai": 20850000000,
+  "rasio_rata_rata": 0.9929,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 20850000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Destinasi Pariwisata Daerah Moga",
+      "agency_id": "ag-0019",
+      "nilai": 20850000000,
+      "tahun": 2019
+    }
+  ]
+}

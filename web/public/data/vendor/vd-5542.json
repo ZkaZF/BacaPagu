@@ -1,0 +1,28 @@
+{
+  "id": "vd-5542",
+  "nama": "PT. TRI JAYA CIPTA MAKMUR",
+  "n_kontrak": 2,
+  "total_nilai": 27982697083,
+  "rasio_rata_rata": 0.9458,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 27982697083
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN LINGKAR KOTA WONOGIRI ( SEGMEN 1 )",
+      "agency_id": "ag-0028",
+      "nilai": 22354163000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sambiroto - Jimbar - Pucanganom Kecamatan Pracimantoro/Giritontro",
+      "agency_id": "ag-0028",
+      "nilai": 5628534083,
+      "tahun": 2020
+    }
+  ]
+}

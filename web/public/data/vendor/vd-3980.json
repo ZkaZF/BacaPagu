@@ -1,0 +1,70 @@
+{
+  "id": "vd-3980",
+  "nama": "CV.WISTARA",
+  "n_kontrak": 9,
+  "total_nilai": 6040938348,
+  "rasio_rata_rata": 0.9084,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 6040938348
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jl. Kompeni - Manunggal (Cilacap Selatan)",
+      "agency_id": "ag-0007",
+      "nilai": 921593433,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Danasri - Nusawungu (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 897827674,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Mekarsari - Pegadingan (Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 875211768,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Taklang - Purwosari (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 873274918,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Penanggapan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 770072712,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tegalsari - Cibenon(12)(Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 484789769,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Jl. Bandeng 3 (Jl. Lapang) (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 480000001,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Binangun - Bendagede (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 435000056,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Binangun 04 dan Binangun 05 Kec. Bantarsari (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 303168017,
+      "tahun": 2023
+    }
+  ]
+}

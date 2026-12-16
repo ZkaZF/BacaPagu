@@ -1,0 +1,39 @@
+{
+  "id": "vd-2887",
+  "nama": "CV. PURI ANEKA LAKSANA",
+  "n_kontrak": 3,
+  "total_nilai": 2273007345,
+  "rasio_rata_rata": 0.9162,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 1442779833
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 830227512
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Lengkong - Wonorejo",
+      "agency_id": "ag-0013",
+      "nilai": 967761222,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dadirejo - Karangjati",
+      "agency_id": "ag-0018",
+      "nilai": 830227512,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Paraan - Tanjunganom",
+      "agency_id": "ag-0013",
+      "nilai": 475018611,
+      "tahun": 2019
+    }
+  ]
+}

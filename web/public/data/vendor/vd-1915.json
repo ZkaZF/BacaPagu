@@ -1,0 +1,40 @@
+{
+  "id": "vd-1915",
+  "nama": "CV KARYA ANDHINI",
+  "n_kontrak": 4,
+  "total_nilai": 3818969927,
+  "rasio_rata_rata": 0.992,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 4,
+      "nilai": 3818969927
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Workshop IKM Logam Tembaga",
+      "agency_id": "ag-0005",
+      "nilai": 1339307224,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna Desa klakah kec Selo",
+      "agency_id": "ag-0005",
+      "nilai": 992749712,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan IPAL (DBHCHT)",
+      "agency_id": "ag-0005",
+      "nilai": 917545676,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Evakuasi Desa Mriyan-Desa Lanjaran Kegiatan Pemberian stimulan pembangunan desa",
+      "agency_id": "ag-0005",
+      "nilai": 569367315,
+      "tahun": 2019
+    }
+  ]
+}

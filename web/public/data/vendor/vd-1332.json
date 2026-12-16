@@ -1,39 +1,58 @@
 {
   "id": "vd-1332",
-  "nama": "JAKON PRIMA",
-  "n_kontrak": 3,
-  "total_nilai": 1446756411,
-  "rasio_rata_rata": 0.7563,
+  "nama": "CV. DUTA KINARYA",
+  "n_kontrak": 7,
+  "total_nilai": 5109515283,
+  "rasio_rata_rata": 0.8872,
   "instansi": [
     {
-      "agency_id": "ag-0036",
-      "n": 2,
-      "nilai": 1113756411
-    },
-    {
-      "agency_id": "ag-0033",
-      "n": 1,
-      "nilai": 333000000
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 5109515283
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Nglasep (Lanjutan) Kab. Wonogiri",
-      "agency_id": "ag-0036",
-      "nilai": 701978392,
+      "nama": "Pembangunan jembatan Kertajaya (lanjutan) Kec. Gandrungmangu",
+      "agency_id": "ag-0007",
+      "nilai": 1643324377,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan  Nusawungu - Larangan (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 930669105,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Nusawangkal - Karangpakis (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 918716541,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Cisuru 05 Kec. Cipari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 677335942,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas Sekolah Cabdindikwil V",
-      "agency_id": "ag-0036",
-      "nilai": 411778019,
+      "nama": "Rehab Ruang Kelas SDN Panikel 01 dan Panikel 03 Kec. Kampunglaut (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 353366305,
       "tahun": 2023
     },
     {
-      "nama": "Renovasi Gedung BPP DAK FISIK (BPP MIJEN)",
-      "agency_id": "ag-0033",
-      "nilai": 333000000,
+      "nama": "Rehab Ruang Kelas SMPN 3 dan SMPN 6 Kroya (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 343852616,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehab Jembatan Jl. Jati (321) Kel. Karangtalun Kec. Cilacap Utara",
+      "agency_id": "ag-0007",
+      "nilai": 242250397,
+      "tahun": 2019
     }
   ]
 }

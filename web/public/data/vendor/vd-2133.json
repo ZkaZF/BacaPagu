@@ -1,0 +1,58 @@
+{
+  "id": "vd-2133",
+  "nama": "CV. LANGGENG AGUNG",
+  "n_kontrak": 7,
+  "total_nilai": 25927833748,
+  "rasio_rata_rata": 0.9672,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 7,
+      "nilai": 25927833748
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gedawung - Gombong ( DAU Fiskal) Kecamatan Kismantoro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 5977861000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Ngadirejo - Minggarharjo (DAU Fiskal) Kecamatan Eromoko Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 5765294803,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Dalam Kota Wonogiri Kecamatan Wonogiri Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 5192988000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Pasar Rakyat Ngadirojo (Banprov)-Kegiatan Pembangunan dan Pengelolaan Sarana Distribusi Perdagangan Sub Kegiatan Penyediaan Sarana Distribusi Perdagangan Dinas KUKM dan Perindag Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 4836131000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Ngandong - Pijiharjo (Dana Banprov)  Kecamatan Eromoko/Manyaran Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2842544993,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung Kantor Kecamatan Kegiatan Rehabilitasi Sedang/Berat Gedung Kantor Kecamatan Karangtengah",
+      "agency_id": "ag-0028",
+      "nilai": 687559952,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Balai Penyuluhan Keluarga Berencana Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 625454000,
+      "tahun": 2021
+    }
+  ]
+}

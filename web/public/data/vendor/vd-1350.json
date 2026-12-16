@@ -1,39 +1,40 @@
 {
   "id": "vd-1350",
-  "nama": "KARYA CATUR PUTRA",
-  "n_kontrak": 3,
-  "total_nilai": 926548441,
-  "rasio_rata_rata": 0.9465,
+  "nama": "CV.DWI DAYA",
+  "n_kontrak": 4,
+  "total_nilai": 3408463815,
+  "rasio_rata_rata": 0.9191,
   "instansi": [
     {
-      "agency_id": "ag-0016",
-      "n": 2,
-      "nilai": 536975422
-    },
-    {
-      "agency_id": "ag-0030",
-      "n": 1,
-      "nilai": 389573019
+      "agency_id": "ag-0031",
+      "n": 4,
+      "nilai": 3408463815
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengadaan Pembangunan Ruang Pusat Sumber Pendidikan Inklusif- sub kegiatan Penambahan Ruang Kelas Baru SMP Negeri 13",
-      "agency_id": "ag-0030",
-      "nilai": 389573019,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Pelayanan Sosial (Pembangunan gedung kantor)",
+      "agency_id": "ag-0031",
+      "nilai": 1810272235,
+      "tahun": 2019
     },
     {
-      "nama": "Bangunan Pelengkap Jalan : Trotoar Ruas Jalan Tegalrejo - Candimulyo",
-      "agency_id": "ag-0016",
-      "nilai": 274949067,
-      "tahun": 2023
+      "nama": "Pembangunan Stasiun Pompa Randujajar Selatan",
+      "agency_id": "ag-0031",
+      "nilai": 1000790163,
+      "tahun": 2021
     },
     {
-      "nama": "Pelengkap Jalan Sukoyoso - Butuh",
-      "agency_id": "ag-0016",
-      "nilai": 262026355,
-      "tahun": 2023
+      "nama": "Pembangunan Pagar, Parkir motor dan Paving (Pembangunan gedung kantor)",
+      "agency_id": "ag-0031",
+      "nilai": 319719366,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 12 Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 277682051,
+      "tahun": 2021
     }
   ]
 }

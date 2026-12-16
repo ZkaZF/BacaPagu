@@ -1,0 +1,34 @@
+{
+  "id": "vd-0137",
+  "nama": "BHAGAVADGITA",
+  "n_kontrak": 3,
+  "total_nilai": 2473545973,
+  "rasio_rata_rata": 0.8244,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 2473545973
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Ecobrics DLH",
+      "agency_id": "ag-0033",
+      "nilai": 1073423386,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Kawasan TBRS",
+      "agency_id": "ag-0033",
+      "nilai": 1067467000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana Prasarana Air Minum Kelurahan Sambiroto Kecamatan Tembalang",
+      "agency_id": "ag-0033",
+      "nilai": 332655587,
+      "tahun": 2020
+    }
+  ]
+}

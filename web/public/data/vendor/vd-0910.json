@@ -1,22 +1,76 @@
 {
   "id": "vd-0910",
-  "nama": "CV. PRIMAKARYA",
-  "n_kontrak": 1,
-  "total_nilai": 468245154,
-  "rasio_rata_rata": 0.9909,
+  "nama": "CV. BINA KARYA UTAMA",
+  "n_kontrak": 11,
+  "total_nilai": 8224906987,
+  "rasio_rata_rata": 0.9273,
   "instansi": [
     {
-      "agency_id": "ag-0008",
-      "n": 1,
-      "nilai": 468245154
+      "agency_id": "ag-0027",
+      "n": 11,
+      "nilai": 8224906987
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Barang untuk Dijual/Diserahkan kepada Masyarakat - Pekerjaan lanjutan Pembangunan Gedung Mes Dalmas dan Sat Reskrim Polres Demak",
-      "agency_id": "ag-0008",
-      "nilai": 468245154,
+      "nama": "Peningkatan SPAM jaringan Perpipaan Desa Glapansari Kecamatan Parakan",
+      "agency_id": "ag-0027",
+      "nilai": 1876372754,
       "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Sasana Budaya Tahap II",
+      "agency_id": "ag-0027",
+      "nilai": 1299461523,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Pagar Pengaman Gedung",
+      "agency_id": "ag-0027",
+      "nilai": 1258830822,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Morobongo Kecamatan Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 918466929,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Tegallurung Kecamatan Bulu",
+      "agency_id": "ag-0027",
+      "nilai": 755811422,
+      "tahun": 2023
+    },
+    {
+      "nama": "BELANJA HIBAH BARANG KEPADA BADAN DAN LEMBAGA NIRLABA, SUKARELA DAN SOSIAL YANG TELAH MEMILIKI SURAT KETERANGAN TERDAFTAR DAK AIR MINUM MONDORETNO",
+      "agency_id": "ag-0027",
+      "nilai": 630821184,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan Material Kelurahan Parakan Kauman",
+      "agency_id": "ag-0027",
+      "nilai": 424399509,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Kataan Kecamatan Ngadirejo",
+      "agency_id": "ag-0027",
+      "nilai": 390068771,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bahan-Bahan Bangunan dan Konstruksi Kegiatan Pembangunan Sarana dan Prasarana Kelurahan",
+      "agency_id": "ag-0027",
+      "nilai": 252708983,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan- bahan Bangunan dan Kontruksi",
+      "agency_id": "ag-0027",
+      "nilai": 219765000,
+      "tahun": 2022
     }
   ]
 }

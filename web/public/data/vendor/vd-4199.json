@@ -1,0 +1,55 @@
+{
+  "id": "vd-4199",
+  "nama": "JAYA KARYA KONSTRUKSI",
+  "n_kontrak": 4,
+  "total_nilai": 3204811838,
+  "rasio_rata_rata": 0.8345,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1138110467
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 840459678
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 803502693
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 422739000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Renovasi Puskesmas Jaten I",
+      "agency_id": "ag-0011",
+      "nilai": 1138110467,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan GOR Jatayu",
+      "agency_id": "ag-0031",
+      "nilai": 840459678,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Pagar dan Paving Gedung Arsip",
+      "agency_id": "ag-0034",
+      "nilai": 803502693,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Tugu/Tanda Batas Lainnya",
+      "agency_id": "ag-0025",
+      "nilai": 422739000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "vd-1558",
+  "nama": "CV. Greenterra Mapindo",
+  "n_kontrak": 5,
+  "total_nilai": 877432000,
+  "rasio_rata_rata": 0.9328,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 330114000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 287431000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 141747000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 118140000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Studi EHRA",
+      "agency_id": "ag-0014",
+      "nilai": 330114000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Dokumen Kajian Resiko Bencana ( KRB )",
+      "agency_id": "ag-0009",
+      "nilai": 149347000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Dokumen Rencana Penanggulangan Kedaruratan Bencana",
+      "agency_id": "ag-0005",
+      "nilai": 141747000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Dokumen Rencana Penanggulangan Bencana (RPB)",
+      "agency_id": "ag-0009",
+      "nilai": 138084000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Jasa Konsultansi Pelaksanaan Inventarisasi dan Identifikasi Tanah",
+      "agency_id": "ag-0007",
+      "nilai": 118140000,
+      "tahun": 2019
+    }
+  ]
+}

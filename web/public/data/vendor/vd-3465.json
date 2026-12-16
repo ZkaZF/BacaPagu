@@ -1,0 +1,81 @@
+{
+  "id": "vd-3465",
+  "nama": "CV. SINAR NUSANTARA",
+  "n_kontrak": 13,
+  "total_nilai": 5481832621,
+  "rasio_rata_rata": 0.9274,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 12,
+      "nilai": 5006578504
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 475254117
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SDN 1 ASEMRUDUNG KEC. GEYER (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 849279890,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Kropak Kec. Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 628407049,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN RUANG LABORATORIUM TIK SDN 3 PLOSOHARJO KEC. TOROH,PEMBANGUNAN RUANG UKS SDN 3 PLOSOHARJO KEC. TOROH,REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 3 PLOSOHARJO KEC. TAWANGHARJO,REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 3 PLOSOHARJO KEC. TOROH",
+      "agency_id": "ag-0009",
+      "nilai": 527113194,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Kedungrejo Kecamatan Tunjungan (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 475254117,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Ds. Jatilor,Ds. Tinanding",
+      "agency_id": "ag-0009",
+      "nilai": 420954312,
+      "tahun": 2021
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Latak dan Desa Sambung Kecamatan Godong",
+      "agency_id": "ag-0009",
+      "nilai": 384904293,
+      "tahun": 2023
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Tambahrejo Kecamatan Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 369243369,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Ds Tarub, Ds Selo",
+      "agency_id": "ag-0009",
+      "nilai": 361006299,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Longsoran Kali Taman Ds. Tanjungharjo Kec. Ngaringan",
+      "agency_id": "ag-0009",
+      "nilai": 322226326,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 10 PURWODADI KEC. PURWODADI",
+      "agency_id": "ag-0009",
+      "nilai": 318063080,
+      "tahun": 2021
+    }
+  ]
+}

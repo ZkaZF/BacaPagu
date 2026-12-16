@@ -1,40 +1,81 @@
 {
   "id": "vd-1324",
-  "nama": "IDEA CAHAYA MUDA",
-  "n_kontrak": 4,
-  "total_nilai": 1932108236,
-  "rasio_rata_rata": 0.9746,
+  "nama": "CV. DUTA HARAPAN",
+  "n_kontrak": 12,
+  "total_nilai": 4264640971,
+  "rasio_rata_rata": 0.9383,
   "instansi": [
     {
-      "agency_id": "ag-0022",
-      "n": 4,
-      "nilai": 1932108236
+      "agency_id": "ag-0009",
+      "n": 11,
+      "nilai": 3752684561
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 511956410
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Lambangan Kulon Kec. Bulu (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 786682421,
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Pulokulon Kec. Pulokulon",
+      "agency_id": "ag-0009",
+      "nilai": 609549395,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Ds. Mrisi",
+      "agency_id": "ag-0009",
+      "nilai": 556033371,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Piji Kecamatan Dawe",
+      "agency_id": "ag-0015",
+      "nilai": 511956410,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Maguan Kec. Kaliori (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 386987349,
+      "nama": "Uprating Instalasi Pengolahan Air Desa Termas Kecamatan Karangrayung (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 459300971,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Kedungasem Kec. Sumber (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 379640431,
-      "tahun": 2023
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Ketro, Desa Putatnganten, Desa Mangin Kec. Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 439588105,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 2 Kedungasem Kec. Sumber (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 378798035,
-      "tahun": 2023
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 6 NAMPU KEC. KARANGRAYUNG",
+      "agency_id": "ag-0009",
+      "nilai": 315766848,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Gunung Tumpeng Kec. Karangrayung (DAK 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 289527131,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perkuatan Tebing Avour Nampu Kec. Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 226913186,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Di Kawasan Perdesaan (Hibah Air Minum Pedesaan) Desa Glapan Kecamatan Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 217955782,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perkuatan Tebing  Sungai Cekel Kec. Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 216328549,
+      "tahun": 2022
     }
   ]
 }

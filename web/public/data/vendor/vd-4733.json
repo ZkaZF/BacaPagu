@@ -1,0 +1,34 @@
+{
+  "id": "vd-4733",
+  "nama": "PT. DAPOT MAHADY JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 34413244097,
+  "rasio_rata_rata": 0.8378,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 34413244097
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Gedung Administrasi & Parkir",
+      "agency_id": "ag-0036",
+      "nilai": 15816138840,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyelesaian pembangunan gedung rawat inap terpadu tahap IV",
+      "agency_id": "ag-0036",
+      "nilai": 12487527466,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Kesehatan - Pembangunan Gedung Rawat Inap 5 Lantai Tahap III",
+      "agency_id": "ag-0036",
+      "nilai": 6109577791,
+      "tahun": 2019
+    }
+  ]
+}

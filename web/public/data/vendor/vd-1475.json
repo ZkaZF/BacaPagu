@@ -1,0 +1,58 @@
+{
+  "id": "vd-1475",
+  "nama": "CV. GANESHA",
+  "n_kontrak": 7,
+  "total_nilai": 5675068910,
+  "rasio_rata_rata": 0.909,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 7,
+      "nilai": 5675068910
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Pantai Jodo - Krengseng Kecamatan Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 2137770824,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Rehab Gedung SMP Negeri 3 Reban (Revitalisasi DAK)",
+      "agency_id": "ag-0003",
+      "nilai": 950313283,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung PSC 119",
+      "agency_id": "ag-0003",
+      "nilai": 937884903,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengaspalan Jalan Poros Desa Pesalakan - Desa Tombo",
+      "agency_id": "ag-0003",
+      "nilai": 912734923,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Gandu A Desa Jatisari Kec. Subah",
+      "agency_id": "ag-0003",
+      "nilai": 254768012,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi  jaringan Irigasi Glutuk  Desa Sukomangli Kecamatan Reban",
+      "agency_id": "ag-0003",
+      "nilai": 242528731,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Kesehatan Pustu Kedawung",
+      "agency_id": "ag-0003",
+      "nilai": 239068234,
+      "tahun": 2019
+    }
+  ]
+}

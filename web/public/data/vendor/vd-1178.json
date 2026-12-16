@@ -1,0 +1,64 @@
+{
+  "id": "vd-1178",
+  "nama": "CV DAMAR ABADI",
+  "n_kontrak": 8,
+  "total_nilai": 3296976290,
+  "rasio_rata_rata": 0.8803,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 8,
+      "nilai": 3296976290
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Bombong II Desa Kalibombong Kec. Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 677430715,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Nyangkuh II Desa Sokayasa Kec. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 581918536,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung SMPN 2 Satap Pagedongan (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 505372185,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Dungbarung Desa Sigaluh Kec. Sigaluh Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 484690875,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Cengang I Desa Pringamba Kec. Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 316053030,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Madukara 1",
+      "agency_id": "ag-0001",
+      "nilai": 279976650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Mandiraja 1",
+      "agency_id": "ag-0001",
+      "nilai": 239957287,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 5 Batur, Batur",
+      "agency_id": "ag-0001",
+      "nilai": 211577012,
+      "tahun": 2021
+    }
+  ]
+}

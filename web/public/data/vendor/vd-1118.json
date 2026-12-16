@@ -1,0 +1,40 @@
+{
+  "id": "vd-1118",
+  "nama": "CV. CIPTA JASA",
+  "n_kontrak": 4,
+  "total_nilai": 4318720322,
+  "rasio_rata_rata": 0.9413,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 4318720322
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Laboratorium Kesehatan Daerah",
+      "agency_id": "ag-0027",
+      "nilai": 2467801352,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Pitrosari Kecamatan Wonoboyo",
+      "agency_id": "ag-0027",
+      "nilai": 1336616598,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Ruang Multifungsi, Lab. Mini, Pembangunan Green House dan Sarana Pendukungnya BPP Kranggan",
+      "agency_id": "ag-0027",
+      "nilai": 281644382,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN RUANG LABORATORIUM KOMPUTER  SD NEGERI TEMBARAK",
+      "agency_id": "ag-0027",
+      "nilai": 232657990,
+      "tahun": 2023
+    }
+  ]
+}

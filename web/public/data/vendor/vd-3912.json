@@ -1,0 +1,45 @@
+{
+  "id": "vd-3912",
+  "nama": "CV. Wana bakti Nusantara",
+  "n_kontrak": 4,
+  "total_nilai": 1901046620,
+  "rasio_rata_rata": 0.927,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 1290282620
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 610764000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Penyediaan Fasilitas Akses Rumah Belajar (Komputer/PC, Komputer/Laptop, Jaringan Nirkabel, Hardisk Eksternal) dan Belanja Penyediaan Tablet Pembelajaran",
+      "agency_id": "ag-0034",
+      "nilai": 640338600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat Pencegahan Dini Rem Blong dan Mesin Overheat",
+      "agency_id": "ag-0029",
+      "nilai": 610764000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Peralatan dan Bahan Kebersihan BOSP SD Negeri",
+      "agency_id": "ag-0034",
+      "nilai": 390830220,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Perlengkapan Olahraga BOSP SD Negeri",
+      "agency_id": "ag-0034",
+      "nilai": 259113800,
+      "tahun": 2019
+    }
+  ]
+}

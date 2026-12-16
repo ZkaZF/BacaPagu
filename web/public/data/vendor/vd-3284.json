@@ -1,0 +1,86 @@
+{
+  "id": "vd-3284",
+  "nama": "CV. SARI AGUNG",
+  "n_kontrak": 10,
+  "total_nilai": 6790409048,
+  "rasio_rata_rata": 0.9399,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 8,
+      "nilai": 4385359184
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 1986480000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 418569864
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Baki - Pajang",
+      "agency_id": "ag-0025",
+      "nilai": 1986480000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pasar Sragi",
+      "agency_id": "ag-0018",
+      "nilai": 1599517930,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Halaman dan Rehabilitasi Ruang Kelas SD NEGERI 02 BLACANAN",
+      "agency_id": "ag-0018",
+      "nilai": 541220000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI KARANGJOMPO",
+      "agency_id": "ag-0018",
+      "nilai": 495556000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Pasar Ikan (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 418569864,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Toilet dan Rehabilitasi Ruang Kelas SD NEGERI 02 SIMEGO",
+      "agency_id": "ag-0018",
+      "nilai": 392171000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban) SD Negeri 02 Sinangohprendeng",
+      "agency_id": "ag-0018",
+      "nilai": 380192851,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGADAAN PEMBANGUNAN,RENOVASI DAN REHAB GEDUNG ( PAKET PENGADAAN RUMAH GENSET )",
+      "agency_id": "ag-0018",
+      "nilai": 377412431,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan fisik aula puskesmas sragi II",
+      "agency_id": "ag-0018",
+      "nilai": 329016569,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab bendung simbang singonolo",
+      "agency_id": "ag-0018",
+      "nilai": 270272403,
+      "tahun": 2021
+    }
+  ]
+}

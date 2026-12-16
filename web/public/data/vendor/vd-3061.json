@@ -1,0 +1,39 @@
+{
+  "id": "vd-3061",
+  "nama": "CV. RAHMANYA",
+  "n_kontrak": 3,
+  "total_nilai": 2605157543,
+  "rasio_rata_rata": 0.745,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 2210157000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 395000543
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemenuhan Prasarana SMP N 1 Karangjambu",
+      "agency_id": "ag-0020",
+      "nilai": 1117318000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 1 Kemangkon",
+      "agency_id": "ag-0020",
+      "nilai": 1092839000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungreja - Ciklapa (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 395000543,
+      "tahun": 2020
+    }
+  ]
+}

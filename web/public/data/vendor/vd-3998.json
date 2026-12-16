@@ -1,0 +1,46 @@
+{
+  "id": "vd-3998",
+  "nama": "CV. YOGA SETIA KARYA",
+  "n_kontrak": 5,
+  "total_nilai": 4561076317,
+  "rasio_rata_rata": 0.9458,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 4561076317
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Sarana dan Prasarana SMPN 2 Gubug (DAK FISIK) SMP",
+      "agency_id": "ag-0009",
+      "nilai": 1529273567,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SDN 2 KALANGDOSARI KEC. NGARINGAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1172777597,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 2 TAMBIREJO (DAK),REHABILITASI SEDANG/BERAT RUANG GURU SD NEGERI 2 TAMBIREJO KEC. TOROH (DAK),REHABILITASI SEDANG/BERAT RUANG KEPALA SEKOLAH  SD NEGERI 2 TAMBIREJO KEC. TOROH (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 1081423894,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pakaian Dinas DPRD Kabupaten Grobogan Tahun 2023",
+      "agency_id": "ag-0009",
+      "nilai": 400710000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Fasilitas Sarana dan Prasarana Pasar Umum Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 376891259,
+      "tahun": 2022
+    }
+  ]
+}

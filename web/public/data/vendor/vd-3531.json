@@ -1,0 +1,57 @@
+{
+  "id": "vd-3531",
+  "nama": "CV.Sujinah",
+  "n_kontrak": 6,
+  "total_nilai": 3591187500,
+  "rasio_rata_rata": 0.925,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 3388687500
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 202500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bantuan Benih Kacang Tanah Kab. Blora",
+      "agency_id": "ag-0036",
+      "nilai": 1515000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Bantuan Benih Kacang Tanah Kab. Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 579600000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Gabah Kering Giling untuk Pengisian Lumbung Pangan Masyarakat (LPM)",
+      "agency_id": "ag-0036",
+      "nilai": 567000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bantuan Benih Kacang Tanah Kab. Karanganyar",
+      "agency_id": "ag-0036",
+      "nilai": 455400000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Benih Kacang Hijau Kab. Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 271687500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Bibit Kacang Tanah",
+      "agency_id": "ag-0010",
+      "nilai": 202500000,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-3784",
+  "nama": "CV. TRI SAKTI",
+  "n_kontrak": 3,
+  "total_nilai": 5003263866,
+  "rasio_rata_rata": 0.8915,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 4411347720
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 591916146
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Plumbon - Rowobungkul - Kemiri - Sonokidul Kec. Ngawen/Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 4411347720,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Turap Jalan Kubangkangkung- Ujungmanik (166) Desa Ujungmanik Kec. Kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 317368504,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi gedung kantor LANAL Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 274547642,
+      "tahun": 2019
+    }
+  ]
+}

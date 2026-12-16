@@ -1,0 +1,116 @@
+{
+  "id": "vd-4029",
+  "nama": "CV. ZULTAN DEWATA",
+  "n_kontrak": 11,
+  "total_nilai": 10309268471,
+  "rasio_rata_rata": 0.834,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 4621165000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1504551510
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 1179129600
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 776298600
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 674300000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 584717760
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 424787501
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 358462500
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 185856000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan PMT Ibu Hamil KEK (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 4621165000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Water Meter  1/2 (DN 15mm) Sambungan Rumah Air Bersih Program Air Minum Perkotaan",
+      "agency_id": "ag-0009",
+      "nilai": 1504551510,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Alat Kesehatan Umum Lainnya - Pengadaan Alat Kesehatan/Alat Penunjang Medik Fasilitas Pelayanan Kesehatan Sanitarian Kit",
+      "agency_id": "ag-0024",
+      "nilai": 1179129600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja modal pengadaan alat-alat laboratorium peternakan",
+      "agency_id": "ag-0004",
+      "nilai": 674300000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan  Belanja Pemberian Makanan Tambahan Bumil KEK /Gizi Buruk/MP-ASI",
+      "agency_id": "ag-0026",
+      "nilai": 584717760,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Sanitarian Kit (DAK FISIK_PENUGASAN_Penguatan Intervensi Stunting) (Sie. Kesling)",
+      "agency_id": "ag-0022",
+      "nilai": 424787501,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Alat Laboratorium Kualitas Air dan Tanah",
+      "agency_id": "ag-0015",
+      "nilai": 361224600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Suplemen Gizi Balita dan Ibu Hamil",
+      "agency_id": "ag-0001",
+      "nilai": 358462500,
+      "tahun": 2021
+    },
+    {
+      "nama": "PMT Balita KEP/Stunting",
+      "agency_id": "ag-0015",
+      "nilai": 228442500,
+      "tahun": 2021
+    },
+    {
+      "nama": "PMT Ibu Hamil KEK",
+      "agency_id": "ag-0015",
+      "nilai": 186631500,
+      "tahun": 2021
+    }
+  ]
+}

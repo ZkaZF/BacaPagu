@@ -1,0 +1,52 @@
+{
+  "id": "vd-3486",
+  "nama": "CV. SIP",
+  "n_kontrak": 6,
+  "total_nilai": 3923662143,
+  "rasio_rata_rata": 0.9846,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 6,
+      "nilai": 3923662143
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Kali Dare No. 24.487.001 Desa Sangreman Kec. Rawalo",
+      "agency_id": "ag-0002",
+      "nilai": 1194151255,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 2 Babakan, Kec. Karanglewas",
+      "agency_id": "ag-0002",
+      "nilai": 1032110624,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Bahu Jalan , Talud dan Drainase Jalan Tinggarjaya - Bantar",
+      "agency_id": "ag-0002",
+      "nilai": 498965041,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan PDU Kel.Karangklesem Kec. Purwokerto Selatan",
+      "agency_id": "ag-0002",
+      "nilai": 478030591,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 2 Gebangsari, Tambak",
+      "agency_id": "ag-0002",
+      "nilai": 371358572,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jambu - Kaliurip Tahap IV",
+      "agency_id": "ag-0002",
+      "nilai": 349046060,
+      "tahun": 2019
+    }
+  ]
+}

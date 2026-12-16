@@ -1,0 +1,45 @@
+{
+  "id": "vd-2269",
+  "nama": "CV.MANDALA GIRI",
+  "n_kontrak": 4,
+  "total_nilai": 1888291360,
+  "rasio_rata_rata": 0.8228,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 3,
+      "nilai": 1439163000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 449128360
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pengadegan - Tegalpingen",
+      "agency_id": "ag-0020",
+      "nilai": 627752000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi jaringan irigasi dan rawa DI Limpakdau (DAK) Kec. Kemangkon",
+      "agency_id": "ag-0020",
+      "nilai": 491578000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Bogorejo Kecamatan Japah (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 449128360,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi jaringan irigasi dan rawa DI Pingit (DAK) Kec. Padamara",
+      "agency_id": "ag-0020",
+      "nilai": 319833000,
+      "tahun": 2019
+    }
+  ]
+}

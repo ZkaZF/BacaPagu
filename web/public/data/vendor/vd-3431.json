@@ -1,0 +1,86 @@
+{
+  "id": "vd-3431",
+  "nama": "CV. SIDODADI",
+  "n_kontrak": 16,
+  "total_nilai": 8697366491,
+  "rasio_rata_rata": 0.9641,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 9,
+      "nilai": 6285947843
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 1516829680
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 894588968
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung Dan Bangunan - Belanja Modal Bangunan Gedung Pertokoan/Koperasi/Pasar (Konstruksi Kuliner Jatimalang)",
+      "agency_id": "ag-0021",
+      "nilai": 1389590010,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan/Revitalisasi Pasar Khusus Beras Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 1328452817,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Teges",
+      "agency_id": "ag-0021",
+      "nilai": 801539979,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Guntur (Rehabilitasi Saluran Sekunder)",
+      "agency_id": "ag-0021",
+      "nilai": 748958083,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Kedungagung Kecamatan Butuh",
+      "agency_id": "ag-0021",
+      "nilai": 485032546,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Jatirejo Kecamatan Jepon (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 478705331,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Brondong Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 472430749,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Puspo Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 422107002,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Bor Kapasitas 1,5 L/dtk Kelurahan Tambakromo Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 364563406,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Cepedak Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 353767999,
+      "tahun": 2023
+    }
+  ]
+}

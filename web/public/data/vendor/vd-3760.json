@@ -1,0 +1,76 @@
+{
+  "id": "vd-3760",
+  "nama": "CV. TRIBHAKTI",
+  "n_kontrak": 12,
+  "total_nilai": 12427334649,
+  "rasio_rata_rata": 0.9409,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 12,
+      "nilai": 12427334649
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Penunjang RS Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 2896339895,
+      "tahun": 2023
+    },
+    {
+      "nama": "BELANJA MODAL KONTRUKSI FISIK PENDOPO PAGELARAN",
+      "agency_id": "ag-0004",
+      "nilai": 1632507857,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan II",
+      "agency_id": "ag-0004",
+      "nilai": 1382890850,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pasar Rakyat 2 Kunduran (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 1293624077,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan gedung puskesmas ngawen (APBD)",
+      "agency_id": "ag-0004",
+      "nilai": 921534323,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konstruksi Pembangunan Gedung UPTD Metrologi",
+      "agency_id": "ag-0004",
+      "nilai": 848885076,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Se Kabupaten Blora II",
+      "agency_id": "ag-0004",
+      "nilai": 822305000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Ruas Jalan Bapangan - Kuwung",
+      "agency_id": "ag-0004",
+      "nilai": 758405831,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pasar Sido Makmur Blora",
+      "agency_id": "ag-0004",
+      "nilai": 696575164,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Kec. Cepu, Kec. Jiken dan Kec. Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 545493963,
+      "tahun": 2020
+    }
+  ]
+}

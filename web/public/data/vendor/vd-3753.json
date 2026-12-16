@@ -1,0 +1,46 @@
+{
+  "id": "vd-3753",
+  "nama": "CV. TRAJU MAS",
+  "n_kontrak": 5,
+  "total_nilai": 3941563316,
+  "rasio_rata_rata": 0.9194,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 3941563316
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Cigintung - Palugon (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 1420742218,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Penyarang - Karanggedang (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 803773709,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Karangreja - Cikantot(508)(Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 730388073,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Sidareja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 590613945,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Trotoar Jalan Perwira (179)",
+      "agency_id": "ag-0007",
+      "nilai": 396045371,
+      "tahun": 2020
+    }
+  ]
+}

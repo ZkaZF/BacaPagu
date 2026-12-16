@@ -1,0 +1,70 @@
+{
+  "id": "vd-3734",
+  "nama": "CV.TIRTA PERSADA",
+  "n_kontrak": 9,
+  "total_nilai": 4040339365,
+  "rasio_rata_rata": 0.976,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 9,
+      "nilai": 4040339365
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Desa Patihan, Kecamatan Sidoharjo",
+      "agency_id": "ag-0024",
+      "nilai": 618696000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Sambungmacan, Kecamatan Sambungmacan",
+      "agency_id": "ag-0024",
+      "nilai": 543208000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Mojodoyong, Kecamatan Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 542959000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Jenggrik, Kecamatan Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 537837000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Kaloran, Kecamatan Gemolong",
+      "agency_id": "ag-0024",
+      "nilai": 387596649,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Pilangsari, Kecamatan Ngrampal",
+      "agency_id": "ag-0024",
+      "nilai": 387580941,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Tegalombo, Kecamatan Kalijambe",
+      "agency_id": "ag-0024",
+      "nilai": 342604123,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Desa Sidodadi, Kecamatan Masaran",
+      "agency_id": "ag-0024",
+      "nilai": 340286934,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Japoh, Kecamatan Jenar",
+      "agency_id": "ag-0024",
+      "nilai": 339570718,
+      "tahun": 2019
+    }
+  ]
+}

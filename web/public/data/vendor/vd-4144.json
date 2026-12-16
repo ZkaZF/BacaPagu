@@ -1,0 +1,96 @@
+{
+  "id": "vd-4144",
+  "nama": "HKM",
+  "n_kontrak": 17,
+  "total_nilai": 37598756010,
+  "rasio_rata_rata": 0.8744,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 14390517000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 9,
+      "nilai": 9151260700
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 6078277499
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 4733393261
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 3245307550
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Pracimantoro - Sumberagung (Pelebaran) Kecamatan Pracimantoro (Dana Banprov)",
+      "agency_id": "ag-0028",
+      "nilai": 10706650000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Gatot Subroto",
+      "agency_id": "ag-0011",
+      "nilai": 4733393261,
+      "tahun": 2019
+    },
+    {
+      "nama": "PemeliharaanBerkala Ruas Jalan Kaibon-Kaliwungu (No. Ruas 96) -DAK",
+      "agency_id": "ag-0023",
+      "nilai": 4347237868,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Gumiwang Lor - Lemahbang Kecamatan Wuryantoro (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 3683867000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Mall Pelayanan Publik (Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 2854549000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kecamatan Ceper",
+      "agency_id": "ag-0014",
+      "nilai": 2819033000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Kedungboyo Kab. Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 1945130243,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN PAPRINGAN-PAGER (No. Ruas 98)",
+      "agency_id": "ag-0023",
+      "nilai": 1731039631,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karangturi - Kragilan",
+      "agency_id": "ag-0014",
+      "nilai": 1164032000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan CAP Untuk Jalan ( Kab. Klaten, Kab. Boyolali, Kab. Karanganyar, Kota Surakarta )",
+      "agency_id": "ag-0036",
+      "nilai": 1063757277,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-2641",
+  "nama": "CV. NUR SADEWA",
+  "n_kontrak": 4,
+  "total_nilai": 11668390927,
+  "rasio_rata_rata": 0.9603,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 11668390927
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Jalan Baturraden - Serang (No. Ruas 62)",
+      "agency_id": "ag-0002",
+      "nilai": 9479178000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Wiradadi - Pegalongan",
+      "agency_id": "ag-0002",
+      "nilai": 959560627,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan Piasa-Kemawi",
+      "agency_id": "ag-0002",
+      "nilai": 665500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Losari - Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 564152300,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,34 +1,76 @@
 {
   "id": "vd-0630",
-  "nama": "cv.kedung jaya",
-  "n_kontrak": 3,
-  "total_nilai": 1835302202,
-  "rasio_rata_rata": 0.9862,
+  "nama": "CV.ASCO JAYA",
+  "n_kontrak": 10,
+  "total_nilai": 8701410970,
+  "rasio_rata_rata": 0.9595,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 3,
-      "nilai": 1835302202
+      "agency_id": "ag-0013",
+      "n": 10,
+      "nilai": 8701410970
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "PEMBANGUNAN SPAM DESA TAWANGREJO KEC.KUNDURAN",
-      "agency_id": "ag-0004",
-      "nilai": 965365650,
-      "tahun": 2023
+      "nama": "Rehab Gedung Kecamatan Tahap IV",
+      "agency_id": "ag-0013",
+      "nilai": 1374400000,
+      "tahun": 2022
     },
     {
-      "nama": "PEMBANGUNAN SPAM DESA NGLANDEYAN KEC. KEDUNGTUBAN",
-      "agency_id": "ag-0004",
-      "nilai": 489673570,
-      "tahun": 2023
+      "nama": "Pembuatan Brak Pasar Kaliwungu (terkena kebakaran)",
+      "agency_id": "ag-0013",
+      "nilai": 1274066689,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Aula/Ruang Pertemuan Balai Penyuluhan KB Kec. Kedungtuban  (DAK)",
-      "agency_id": "ag-0004",
-      "nilai": 380262982,
-      "tahun": 2023
+      "nama": "Belanja pemeliharaan gedung dan bangunan penataan ruang pelayanan MPP",
+      "agency_id": "ag-0013",
+      "nilai": 1217605102,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lapangan dan Lampu Sorot Stadion Madya",
+      "agency_id": "ag-0013",
+      "nilai": 1033859864,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Sukomulyo - Penjalin (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 959113546,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Los Pasar Kangkung",
+      "agency_id": "ag-0013",
+      "nilai": 864009348,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Pemancar Radio",
+      "agency_id": "ag-0013",
+      "nilai": 656690970,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Ketapang - Sukodono (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 656278156,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Senderan Afvour Kentrung Kec. Rowosari",
+      "agency_id": "ag-0013",
+      "nilai": 376377838,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Pemeliharaan Gedung",
+      "agency_id": "ag-0013",
+      "nilai": 289009457,
+      "tahun": 2022
     }
   ]
 }

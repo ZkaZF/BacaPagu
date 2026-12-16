@@ -1,0 +1,45 @@
+{
+  "id": "vd-2427",
+  "nama": "cv mitra mandiri sejahtera",
+  "n_kontrak": 4,
+  "total_nilai": 13564945080,
+  "rasio_rata_rata": 0.942,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 7877925036
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 5687020044
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Sendang - Gunung Joglo (Dana DAK) Kecamatan Wonogiri Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 5687020044,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Tambakan - Tlogomulyo R.172 (DAK Bidang Jalan Tahun 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 4697299468,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Wirosari - Pendem R.210 (DAK Bidang Jalan Tahun 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 2215001848,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Ngrambat - Batas Boyolali Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 965623720,
+      "tahun": 2022
+    }
+  ]
+}

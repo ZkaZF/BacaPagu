@@ -1,0 +1,45 @@
+{
+  "id": "vd-0782",
+  "nama": "CV. BAROKAH LESTARI",
+  "n_kontrak": 4,
+  "total_nilai": 3291376498,
+  "rasio_rata_rata": 0.8787,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2824500920
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 466875578
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 21 Di Kabupaten Rembang (SMAN 1 Lasem dan SMAN 1 Kragan) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1553315314,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 13 Kabupaten Rembang (SMAN 1 Sale Kab. Rembang dan SMAN 1 Sulang Kab. Rembang) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1271185606,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Laboratorium IPA dengan tingkat kerusakan minimal sedang SMP N 2 Bulu",
+      "agency_id": "ag-0022",
+      "nilai": 252072353,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan tingkat kerusakan minimal sedang SMP N 3 Satap Sale",
+      "agency_id": "ag-0022",
+      "nilai": 214803225,
+      "tahun": 2021
+    }
+  ]
+}

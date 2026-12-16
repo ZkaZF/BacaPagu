@@ -1,39 +1,51 @@
 {
   "id": "vd-0649",
-  "nama": "CV. KUKUH PERKASA",
-  "n_kontrak": 4,
-  "total_nilai": 5599761333,
-  "rasio_rata_rata": 0.9883,
+  "nama": "cv. asta bangkit merdeka",
+  "n_kontrak": 6,
+  "total_nilai": 4883445000,
+  "rasio_rata_rata": 0.9665,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 4,
-      "nilai": 5599761333
+      "agency_id": "ag-0018",
+      "n": 6,
+      "nilai": 4883445000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Prigi - Pelemsengir Kec. Todanan",
-      "agency_id": "ag-0004",
-      "nilai": 2916312799,
+      "nama": "Peningkatan Jalan Gumelem - Igirgede",
+      "agency_id": "ag-0018",
+      "nilai": 1238238000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 1 KAJEN",
+      "agency_id": "ag-0018",
+      "nilai": 1195922000,
       "tahun": 2023
     },
     {
-      "nama": "rehabilitasi jalan sambeng - prigi kecamatan todanan kab.blora",
-      "agency_id": "ag-0004",
-      "nilai": 1946973890,
+      "nama": "PENINGKATAN JALAN DOROREJO - ROGOSELO",
+      "agency_id": "ag-0018",
+      "nilai": 1194525000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 01 WONOSARI",
+      "agency_id": "ag-0018",
+      "nilai": 498647000,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Sendangwungu - Balongrejo",
-      "agency_id": "ag-0004",
-      "nilai": 392155029,
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas dan Perpustakaan SMP NEGERI 3 TIRTO",
+      "agency_id": "ag-0018",
+      "nilai": 477400000,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan  Santren - Plosorejo",
-      "agency_id": "ag-0004",
-      "nilai": 344319615,
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 2 SRAGI",
+      "agency_id": "ag-0018",
+      "nilai": 278713000,
       "tahun": 2023
     }
   ]

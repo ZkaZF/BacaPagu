@@ -1,0 +1,40 @@
+{
+  "id": "vd-1415",
+  "nama": "CV. FAJAR",
+  "n_kontrak": 4,
+  "total_nilai": 1929091583,
+  "rasio_rata_rata": 0.9831,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 4,
+      "nilai": 1929091583
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembuatan Block Pembangunan Sampah Baru di TPA",
+      "agency_id": "ag-0005",
+      "nilai": 739739475,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jaringan Perpipaan SPAM Wonosegoro untuk desa Karangjati (DAK Reguler)",
+      "agency_id": "ag-0005",
+      "nilai": 515250032,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Instalasi IPAL RPH",
+      "agency_id": "ag-0005",
+      "nilai": 460770520,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan IPAL Biogas Ternak (APBD)",
+      "agency_id": "ag-0005",
+      "nilai": 213331556,
+      "tahun": 2019
+    }
+  ]
+}

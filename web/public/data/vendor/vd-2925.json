@@ -1,0 +1,58 @@
+{
+  "id": "vd-2925",
+  "nama": "CV. PUTRA BERLIAN",
+  "n_kontrak": 7,
+  "total_nilai": 11618554340,
+  "rasio_rata_rata": 0.9583,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 7,
+      "nilai": 11618554340
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Gandil - Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 3696000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Dung Nolo - Gringging",
+      "agency_id": "ag-0024",
+      "nilai": 2755755000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Tampungan - Ngrejeng",
+      "agency_id": "ag-0024",
+      "nilai": 1487487000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Jaringan Irigasi DI. Toro",
+      "agency_id": "ag-0024",
+      "nilai": 1187154015,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Guworejo - Saradan",
+      "agency_id": "ag-0024",
+      "nilai": 1134431000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Bulakrejo - Boyolayar",
+      "agency_id": "ag-0024",
+      "nilai": 883253325,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ahmad Yani",
+      "agency_id": "ag-0024",
+      "nilai": 474474000,
+      "tahun": 2020
+    }
+  ]
+}

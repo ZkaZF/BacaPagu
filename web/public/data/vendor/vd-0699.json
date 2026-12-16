@@ -1,33 +1,66 @@
 {
   "id": "vd-0699",
-  "nama": "CV. MAHADEWA",
-  "n_kontrak": 3,
-  "total_nilai": 2174198495,
-  "rasio_rata_rata": 0.9761,
+  "nama": "CV.BAGAS RAHARJA",
+  "n_kontrak": 6,
+  "total_nilai": 3183210552,
+  "rasio_rata_rata": 0.9225,
   "instansi": [
     {
-      "agency_id": "ag-0006",
+      "agency_id": "ag-0004",
       "n": 3,
-      "nilai": 2174198495
+      "nilai": 1356169264
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 852613367
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 720667921
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 253760000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Bandungsari Kec. Banjarharjo Kab. Brebes",
-      "agency_id": "ag-0006",
-      "nilai": 878460702,
-      "tahun": 2023
+      "nama": "Rehab Balai Keluarahan Muktiharjo Kidul",
+      "agency_id": "ag-0033",
+      "nilai": 852613367,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,0 liter/detik di Desa Jatisawit Kec. Bumiayu Kab. Brebes",
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Capar Kec. Salem Kab. Brebes",
       "agency_id": "ag-0006",
-      "nilai": 742281055,
-      "tahun": 2023
+      "nilai": 720667921,
+      "tahun": 2021
     },
     {
-      "nama": "Pengembangan Jaringan Perpipaan SPAM di Desa Luwungbata Kec. Tanjung Kab. Brebes",
-      "agency_id": "ag-0006",
-      "nilai": 553456738,
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Kalen Kecamatan Kedungtuban (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 469407619,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Pelemsengir Kecamatan Todanan (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 446678551,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Tawangrejo Kecamatan Kunduran (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 440083094,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Gunden",
+      "agency_id": "ag-0014",
+      "nilai": 253760000,
       "tahun": 2023
     }
   ]

@@ -1,0 +1,57 @@
+{
+  "id": "vd-4552",
+  "nama": "PT. ARTHA BUANA GEMILANG",
+  "n_kontrak": 6,
+  "total_nilai": 5321778418,
+  "rasio_rata_rata": 0.9698,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 3256285918
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2065492500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Penyelenggaraan Pekan Raya Kendal-Kendal Expo 2023",
+      "agency_id": "ag-0013",
+      "nilai": 1307098260,
+      "tahun": 2023
+    },
+    {
+      "nama": "Sewa Bus / Kendaraan / Mudik Lebaran",
+      "agency_id": "ag-0036",
+      "nilai": 1150237500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Sewa Kendaraan Mudik Lebaran",
+      "agency_id": "ag-0036",
+      "nilai": 915255000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Penyelenggaraan Kendal Expo",
+      "agency_id": "ag-0013",
+      "nilai": 840167658,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Penyelenggaraan Kendal Expo",
+      "agency_id": "ag-0013",
+      "nilai": 802912000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Event Organizer Penyelenggaraan Kegiatan Hari Pers Nasional",
+      "agency_id": "ag-0013",
+      "nilai": 306108000,
+      "tahun": 2022
+    }
+  ]
+}

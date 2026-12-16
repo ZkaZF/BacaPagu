@@ -1,0 +1,46 @@
+{
+  "id": "vd-2481",
+  "nama": "CV. MULIA AZZAHRAH",
+  "n_kontrak": 5,
+  "total_nilai": 2301859305,
+  "rasio_rata_rata": 0.8915,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 2301859305
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Peniron Desa Peniron, Kec. Pejagoan (63,83 Ha) (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 667000151,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 1 Mirit (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 629629894,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pusat Kesehatan Hewan Alian",
+      "agency_id": "ag-0012",
+      "nilai": 450000163,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kabuaran Kecamatan Prembun (DAK Penugasan)",
+      "agency_id": "ag-0012",
+      "nilai": 305098826,
+      "tahun": 2019
+    },
+    {
+      "nama": "pengembangan SPAM Desa Balingasal",
+      "agency_id": "ag-0012",
+      "nilai": 250130271,
+      "tahun": 2019
+    }
+  ]
+}

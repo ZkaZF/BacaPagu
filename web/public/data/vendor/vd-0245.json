@@ -1,0 +1,70 @@
+{
+  "id": "vd-0245",
+  "nama": "CV. ADHIGANA MANUNGGAL",
+  "n_kontrak": 9,
+  "total_nilai": 4691703988,
+  "rasio_rata_rata": 0.8555,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 4691703988
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan RKB SD Kemala Bhayangkari Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 889327751,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Jeruklegi (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 754570196,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Gandrungmangu - Bulaksari (20) Kec. Bantarsari",
+      "agency_id": "ag-0007",
+      "nilai": 671520128,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Citepus - Jambusari (Jeruklegi), Pembangunan Talud Jalan Jl. Benggala (Cilacap Utara), Pembangunan Drainase Tritih Wetan - Gunung Gembor (Jeruklegi), Pembangunan Talud Jalan Jl. Mahesa (Cilacap Utara)",
+      "agency_id": "ag-0007",
+      "nilai": 583078298,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Sarwadadi 04 Kec. Kawunganten (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 498298578,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Area Kolam Depan Kawasan Buah Jambusari",
+      "agency_id": "ag-0007",
+      "nilai": 419479758,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Hanum - Palugon Kec. Dayeuhluhur",
+      "agency_id": "ag-0007",
+      "nilai": 328582993,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD NEGERI MENTASAN 04 KAWUNGANTEN",
+      "agency_id": "ag-0007",
+      "nilai": 296678002,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Mertasinga 06 Kec. Cilacap Utara (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 250168284,
+      "tahun": 2022
+    }
+  ]
+}

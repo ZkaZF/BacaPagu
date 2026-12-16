@@ -2,11 +2,15 @@
   "versi_data": "2026-12-13",
   "sumber": "Opentender.net (ICW/LKPP) — OCDS, lisensi ODbL",
   "tahun": [
+    2019,
+    2020,
+    2021,
+    2022,
     2023
   ],
   "cakupan": "Jawa Tengah",
-  "n_paket": 3154,
-  "total_nilai": 4685945684584,
+  "n_paket": 22762,
+  "total_nilai": 33918372630652,
   "n_instansi": 36,
   "versi_metodologi": "1.0"
 }

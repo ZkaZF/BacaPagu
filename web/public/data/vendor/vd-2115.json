@@ -1,0 +1,86 @@
+{
+  "id": "vd-2115",
+  "nama": "cv. kuto makmur",
+  "n_kontrak": 16,
+  "total_nilai": 20690218300,
+  "rasio_rata_rata": 0.8743,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 10,
+      "nilai": 14719217702
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 4831480598
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1139520000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor (Pembangunan Gedung Puskesmas Plupuh 1)",
+      "agency_id": "ag-0024",
+      "nilai": 4733000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Finishing Gedung IGD Lantai 3 RSUD",
+      "agency_id": "ag-0024",
+      "nilai": 2737000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyiapan Lahan dan Pembangunan Gedung IGD",
+      "agency_id": "ag-0024",
+      "nilai": 2364803382,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Cokroaminoto Kab. Sukoharjo Dan SMKS Al Islam Kalijambe Kab. Sragen DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1949098315,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung IGD Lantai 3",
+      "agency_id": "ag-0024",
+      "nilai": 1462400000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung Puskesmas Gesi",
+      "agency_id": "ag-0024",
+      "nilai": 1314200000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 30 Di Kabupaten Wonogiri (SMAN 1 Manyaran, SMAN 1 Girimarto dan SMAN 1 Slogohimo) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1178223109,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Renovasi Puskesmas Matesih",
+      "agency_id": "ag-0011",
+      "nilai": 1139520000,
+      "tahun": 2022
+    },
+    {
+      "nama": "42_13_01 Belanja Modal Bangunan Gedung Kantor LPHP Wilayah Surakarta (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 759759000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi Pasar Sumberlawang ( Fisik Bangunan Pasar Sumberlawang)",
+      "agency_id": "ag-0024",
+      "nilai": 595500019,
+      "tahun": 2020
+    }
+  ]
+}

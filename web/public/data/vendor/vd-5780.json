@@ -1,0 +1,58 @@
+{
+  "id": "vd-5780",
+  "nama": "SUMBER REJEKI PUTRA",
+  "n_kontrak": 7,
+  "total_nilai": 4794847362,
+  "rasio_rata_rata": 0.9544,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 7,
+      "nilai": 4794847362
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembuatan Jembatan  Kali blimbing (Ruas Jl. Mantrianom-Masaran)",
+      "agency_id": "ag-0001",
+      "nilai": 1783291337,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pasar Jatilawang",
+      "agency_id": "ag-0001",
+      "nilai": 691446061,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Babadan Desa Babadan Kec. Pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 556677213,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi jaringan Irigasi Tratasuren II Desa Slatri Kec. Karangkobar Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 492061529,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Gesek Desa Tanjungtirta Kec. Punggelan Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 489819226,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kantor Kelurahan Wangon ( Lanjutan )",
+      "agency_id": "ag-0001",
+      "nilai": 422365442,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Krangean I Desa Pandansari Kec. Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 359186554,
+      "tahun": 2020
+    }
+  ]
+}

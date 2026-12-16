@@ -1,0 +1,74 @@
+{
+  "id": "vd-5777",
+  "nama": "SUMBER MITRA JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 27205339956,
+  "rasio_rata_rata": 0.8793,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 4,
+      "nilai": 12156749444
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 9212540460
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 5836050052
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kolam Retensi Tegalsari",
+      "agency_id": "ag-0035",
+      "nilai": 4803600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pasar Induk Sisi Timur",
+      "agency_id": "ag-0029",
+      "nilai": 4686242424,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Kolam Retensi Tegalsari (Penyempurnaan)",
+      "agency_id": "ag-0035",
+      "nilai": 4408940460,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan / Rehabilitasi Gedung / bangunan Puskesmas Tarub",
+      "agency_id": "ag-0026",
+      "nilai": 4153000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas Kramat",
+      "agency_id": "ag-0026",
+      "nilai": 4148757000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Kramat",
+      "agency_id": "ag-0026",
+      "nilai": 2855999000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 2 Wadaslintang",
+      "agency_id": "ag-0029",
+      "nilai": 1149807628,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konsolidasi Pemeliharaan Berkala Jalan Nuri 2 RT 02/08 Slawi Kulon; Pemeliharaan Berkala Jalan (Pengaspalan jalan cucut kalisapu RW01 dan 02); Pemeliharaan Berkala Jalan (Peningkatan Jalan Kuda kec.slawi); Pemeliharaan Berkala Jalan (Peningkatan Jalan Rambutan Procot); Pemeliharaan Berkala Jalan (Peningkatan Jalan ruas jalan Lele Kalisapu RW 03); Pemeliharaan Berkala Jalan (Peningkatan Ruas Jalan Glatik Slawi); dan Pemeliharaan Berkala Jalan (Peningkatan Ruas Jalan Ketilang Slawi)",
+      "agency_id": "ag-0026",
+      "nilai": 998993444,
+      "tahun": 2022
+    }
+  ]
+}

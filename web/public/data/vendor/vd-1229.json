@@ -1,51 +1,81 @@
 {
   "id": "vd-1229",
-  "nama": "CV. VARIA USAHA MANDIRI",
-  "n_kontrak": 5,
-  "total_nilai": 2405815184,
-  "rasio_rata_rata": 0.9806,
+  "nama": "CV. DEOVA JAYATAMA",
+  "n_kontrak": 11,
+  "total_nilai": 3688193261,
+  "rasio_rata_rata": 0.9185,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 4,
-      "nilai": 2018814961
+      "agency_id": "ag-0017",
+      "n": 10,
+      "nilai": 3244692657
     },
     {
-      "agency_id": "ag-0022",
+      "agency_id": "ag-0015",
       "n": 1,
-      "nilai": 387000223
+      "nilai": 443500604
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penanganan Longsoran Jembatan Ruas Jalan Sembongin - Plosorejo",
-      "agency_id": "ag-0004",
-      "nilai": 861314259,
-      "tahun": 2023
+      "nama": "Perkuatan Tanggul Sungai DUNGGONG Desa Kedalingan Kec. Tambakromo (Banprov Sarpras)",
+      "agency_id": "ag-0017",
+      "nilai": 520263044,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Dalangan - Bedingin",
-      "agency_id": "ag-0004",
-      "nilai": 457000283,
-      "tahun": 2023
+      "nama": "Peningkatan SPAM Desa Talun Kec. Kayen ( DAK- Penugasan )",
+      "agency_id": "ag-0017",
+      "nilai": 461207329,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Sudo Kec. Sulang (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 387000223,
-      "tahun": 2023
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Mijen Kecamatan Kaliwungu",
+      "agency_id": "ag-0015",
+      "nilai": 443500604,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Indoor dan Pemasangan Paving SMP Negeri 1 Kunduran",
-      "agency_id": "ag-0004",
-      "nilai": 351000103,
-      "tahun": 2023
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Kedumulyo Kec. Sukolilo (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 393521172,
+      "tahun": 2020
     },
     {
-      "nama": "Peningkatan Jalan Mojowetan - Kedungnongo",
-      "agency_id": "ag-0004",
-      "nilai": 349500316,
-      "tahun": 2023
+      "nama": "Rehabilitasi Daerah Irigasi BUBAR Desa Gesengan Kec. Cluwak (Dana Bantuan Keuangan Sarana dan Prasarana Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 378071766,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Prawoto Kec. Sukolilo (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 337966499,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Sumberejo Kec. Jaken (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 302217319,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Cengkalsewu Kec. Sukolilo (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 227451450,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Wegil Kec. Sukolilo (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 218857508,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Ngawen Kec. Cluwak (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 202822161,
+      "tahun": 2019
     }
   ]
 }

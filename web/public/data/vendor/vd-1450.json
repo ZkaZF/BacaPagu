@@ -1,22 +1,46 @@
 {
   "id": "vd-1450",
-  "nama": "PT. AZA BANAR",
-  "n_kontrak": 1,
-  "total_nilai": 30202652596,
-  "rasio_rata_rata": 0.9598,
+  "nama": "CV. Forcadela",
+  "n_kontrak": 5,
+  "total_nilai": 2087401700,
+  "rasio_rata_rata": 0.9305,
   "instansi": [
     {
-      "agency_id": "ag-0016",
-      "n": 1,
-      "nilai": 30202652596
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 2087401700
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Gedung Tempat Olahraga Pembangunan GOR Keg Sarana Prasarana Olahraga",
-      "agency_id": "ag-0016",
-      "nilai": 30202652596,
-      "tahun": 2023
+      "nama": "Rehabilitasi ruang kelas dan Toilet dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 2 Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 543995000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Konstruksi/ Pembelian Bangunan BLUD Puskesmas Kedungwuni II",
+      "agency_id": "ag-0018",
+      "nilai": 500600700,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SMP Negeri 2 Talun",
+      "agency_id": "ag-0018",
+      "nilai": 447530000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD NEGERI 02 WATUSALAM (DAK SD)",
+      "agency_id": "ag-0018",
+      "nilai": 360276000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru SD Negeri 02 Kebonrowopucang",
+      "agency_id": "ag-0018",
+      "nilai": 235000000,
+      "tahun": 2021
     }
   ]
 }

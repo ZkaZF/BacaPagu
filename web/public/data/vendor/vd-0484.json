@@ -1,34 +1,40 @@
 {
   "id": "vd-0484",
-  "nama": "CV. Generasi Baru Harsya",
-  "n_kontrak": 3,
-  "total_nilai": 2394101490,
-  "rasio_rata_rata": 0.9838,
+  "nama": "CV. ANISSA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 4482349139,
+  "rasio_rata_rata": 0.9453,
   "instansi": [
     {
-      "agency_id": "ag-0029",
-      "n": 3,
-      "nilai": 2394101490
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 4482349139
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "] Rekonstruksi Jalan Ruas 201 Pucungkerep - Kaliguo",
-      "agency_id": "ag-0029",
-      "nilai": 1473657749,
+      "nama": "REVITALISASI SDN 2  MLOWOKARANGTALUN KEC. PULOKULON (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1740186013,
       "tahun": 2023
     },
     {
-      "nama": "Tempat Pendaratan Ikan (TPI) Perairan Darat",
-      "agency_id": "ag-0029",
-      "nilai": 493018664,
+      "nama": "Pembangunan Ruang Tunggu dan Selasar",
+      "agency_id": "ag-0009",
+      "nilai": 1391751002,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SDN 1 KEDUNGJATI KEC. KEDUNGJATI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 900862124,
       "tahun": 2023
     },
     {
-      "nama": "Revitalisasi TK Pertiwi Sumberdalem Kec. Kertek",
-      "agency_id": "ag-0029",
-      "nilai": 427425077,
-      "tahun": 2023
+      "nama": "Pengadaan Cadangan Pangan Pemerintah Kabupaten / Kota",
+      "agency_id": "ag-0009",
+      "nilai": 449550000,
+      "tahun": 2022
     }
   ]
 }

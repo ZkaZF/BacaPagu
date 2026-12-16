@@ -1,0 +1,39 @@
+{
+  "id": "vd-5755",
+  "nama": "SINAR JAYAA",
+  "n_kontrak": 3,
+  "total_nilai": 6669400387,
+  "rasio_rata_rata": 0.819,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 4294245536
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 2375154851
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Slamet Riyadi",
+      "agency_id": "ag-0022",
+      "nilai": 4294245536,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi D.I GABUS Ds. Gabus, Ds. Sugihrejo, Ds. Tanjung Anom, Ds. Sunggingwarno Kec. Gabus  - (Kegiatan IPDMIP )",
+      "agency_id": "ag-0017",
+      "nilai": 1756926756,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Ruas Jalan Buloh - Kayen Kec. Kayen",
+      "agency_id": "ag-0017",
+      "nilai": 618228095,
+      "tahun": 2022
+    }
+  ]
+}

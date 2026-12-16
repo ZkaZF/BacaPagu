@@ -1,0 +1,44 @@
+{
+  "id": "vd-4483",
+  "nama": "PT. Alas Sanggoro Yasa Consultants",
+  "n_kontrak": 3,
+  "total_nilai": 1160219500,
+  "rasio_rata_rata": 0.9394,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 424572500
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 397320000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 338327000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyusunan AMDAL Pembangunan TPA Ketanggungan",
+      "agency_id": "ag-0006",
+      "nilai": 424572500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Konsultan Penyusunan Dokumen AMDAL Kawasan Solo Technopark",
+      "agency_id": "ag-0034",
+      "nilai": 397320000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan AMDAL Pasar Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 338327000,
+      "tahun": 2020
+    }
+  ]
+}

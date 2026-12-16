@@ -1,0 +1,52 @@
+{
+  "id": "vd-2688",
+  "nama": "CV. PANCA GUNA",
+  "n_kontrak": 6,
+  "total_nilai": 3979737011,
+  "rasio_rata_rata": 0.8402,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 6,
+      "nilai": 3979737011
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab GOR Gembira",
+      "agency_id": "ag-0012",
+      "nilai": 1128883940,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium komputer 1 ruang, Rehabilitasi ruang kelas 1 ruang, Rehabilitasi ruang laboratorium IPA 1 ruang, Rehabilitasi Ruang Tata Usaha  1 ruang SMPN 1 Sruweng (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 849848496,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Konstruksi Hibah prasarana Usaha Garam bagi Kugar Pandan Kuning Berkah Samudra Desa Karanggadung Kecamatan Petanahan (DID)",
+      "agency_id": "ag-0012",
+      "nilai": 772864338,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan TPS 3R Kelurahan Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 631910000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi Tebing Sungai Krembeng Desa Kedungwaru Kec. Karangsambung",
+      "agency_id": "ag-0012",
+      "nilai": 306997267,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Bangunan IGD",
+      "agency_id": "ag-0012",
+      "nilai": 289232970,
+      "tahun": 2022
+    }
+  ]
+}

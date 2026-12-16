@@ -1,0 +1,55 @@
+{
+  "id": "vd-1962",
+  "nama": "CV KARYA NAFA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 6056119780,
+  "rasio_rata_rata": 0.8795,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 2497766849
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 2279351331
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 800000000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 479001600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan KH. Ahmad Dahlan (Bankeu)",
+      "agency_id": "ag-0031",
+      "nilai": 2497766849,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Kawasan Gemek",
+      "agency_id": "ag-0018",
+      "nilai": 2279351331,
+      "tahun": 2019
+    },
+    {
+      "nama": "rehab Kantor Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 800000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Kantor dan Balai Kelurahan Kembang Arum",
+      "agency_id": "ag-0033",
+      "nilai": 479001600,
+      "tahun": 2022
+    }
+  ]
+}

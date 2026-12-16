@@ -1,0 +1,40 @@
+{
+  "id": "vd-1883",
+  "nama": "CV. KARMILA",
+  "n_kontrak": 4,
+  "total_nilai": 1115997328,
+  "rasio_rata_rata": 0.871,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 1115997328
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi/Perbaikan Talud Kali Kuntulwulung Desa Sukomulyo Kecamatan Rowokele,Bronjong Kali Gombong Kelurahan Wonokriyo Kecamatan Gombong",
+      "agency_id": "ag-0012",
+      "nilai": 314741441,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Adimulyo - Sidomulyo (Ds. Sidomulyo Kec. Adimulyo)",
+      "agency_id": "ag-0012",
+      "nilai": 291222078,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyempurnaan Pembangunan Puskesmas Buayan",
+      "agency_id": "ag-0012",
+      "nilai": 290782109,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Patemon Kecamatan Gombong (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 219251700,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2584",
+  "nama": "CV. NATA GRIYA AULIYA",
+  "n_kontrak": 3,
+  "total_nilai": 1378238400,
+  "rasio_rata_rata": 0.9372,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1378238400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan mebeluer SMP (Distrik Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 591822000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan mebeluer SMP (Distrik Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 424208400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan mebeluer SD (Distrik Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 362208000,
+      "tahun": 2019
+    }
+  ]
+}

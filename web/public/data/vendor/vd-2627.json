@@ -1,0 +1,40 @@
+{
+  "id": "vd-2627",
+  "nama": "CV. NUGRAHA MURNI",
+  "n_kontrak": 4,
+  "total_nilai": 3709323584,
+  "rasio_rata_rata": 0.9128,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 3709323584
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Rawat Inap Puskesmas Ayah I",
+      "agency_id": "ag-0012",
+      "nilai": 1853443103,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung BLK (Kej.TIK), Tahap II",
+      "agency_id": "ag-0012",
+      "nilai": 1148000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruang Pelayanan Puskesmas Kebumen III (DID)",
+      "agency_id": "ag-0012",
+      "nilai": 507879494,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Kalirancang Kecamatan Alian",
+      "agency_id": "ag-0012",
+      "nilai": 200000987,
+      "tahun": 2022
+    }
+  ]
+}

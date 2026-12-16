@@ -1,0 +1,45 @@
+{
+  "id": "vd-5870",
+  "nama": "WASTU CIPTA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 3291643256,
+  "rasio_rata_rata": 0.856,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 2723360422
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 568282834
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Drainase dan Trotoar Jalan Limpung - Banyuputih",
+      "agency_id": "ag-0003",
+      "nilai": 1300336328,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Trotoar dan Drainase Jalan Dr. Wahidin Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 1195018545,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Jogoloyo Desa Donowangu Kec. Talun",
+      "agency_id": "ag-0018",
+      "nilai": 568282834,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi  Irigasi Sidomulyo Desa Manggis Kec. Tulis",
+      "agency_id": "ag-0003",
+      "nilai": 228005549,
+      "tahun": 2021
+    }
+  ]
+}

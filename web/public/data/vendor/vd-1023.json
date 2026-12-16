@@ -1,0 +1,57 @@
+{
+  "id": "vd-1023",
+  "nama": "CV. CAHAYA ALAM",
+  "n_kontrak": 6,
+  "total_nilai": 7893755224,
+  "rasio_rata_rata": 0.9546,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 6369968132
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 1523787092
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor (Pembangunan Kantor Balai Pengujian dan Peralatan (BP2))",
+      "agency_id": "ag-0036",
+      "nilai": 6369968132,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 3 KRANGGANHARJO (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 350815701,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN TRISARI KEC. GUBUG",
+      "agency_id": "ag-0009",
+      "nilai": 317255540,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 1 JEKETRO KEC. GUBUG",
+      "agency_id": "ag-0009",
+      "nilai": 315000107,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 1 TERKESI KEC. KLAMBU,REHABILITASI RUANG JAMBAN/TOILET SDN 1 TERKESI KEC. KLAMBU,PEMBANGUNAN RUANG UKS SDN 1 TERKESI KEC. KLAMBU",
+      "agency_id": "ag-0009",
+      "nilai": 297694886,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN RUANG LABORATOTIUM TIK SDN 1 PANIMBO KEC. KEDUNGJATI,REHABILITASI RUANG PERPUSTAKAAN SEKOLAHAN SDN 1 PANIMBO KEC. KEDUNGJATI",
+      "agency_id": "ag-0009",
+      "nilai": 243020858,
+      "tahun": 2021
+    }
+  ]
+}

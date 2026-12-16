@@ -1,0 +1,91 @@
+{
+  "id": "vd-0242",
+  "nama": "CV. ADHI BERKAH UTAMA",
+  "n_kontrak": 31,
+  "total_nilai": 28337366071,
+  "rasio_rata_rata": 0.8368,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 23,
+      "nilai": 16096434970
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 7774433473
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 6,
+      "nilai": 3669104028
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 797393600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor Reskrim  Kab. Karanganyar.",
+      "agency_id": "ag-0011",
+      "nilai": 7774433473,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jbt. Babalan Ruas Jati - Klambu Bts. Kab. Grobogan (199), cs",
+      "agency_id": "ag-0036",
+      "nilai": 2036442126,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 1554886990,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Widodaren Kab. Pati",
+      "agency_id": "ag-0036",
+      "nilai": 1273900755,
+      "tahun": 2020
+    },
+    {
+      "nama": "CAP Jalan Wilayah 2 ( Kab Sukoharjo, Kab Wonogiri )",
+      "agency_id": "ag-0036",
+      "nilai": 1006200782,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Salatiga - Kedungjati Bts. Kab. Grobogan Pasca Longsor",
+      "agency_id": "ag-0036",
+      "nilai": 949214630,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan/Material Perkerasan Aspal Ruas Singget - Cepu",
+      "agency_id": "ag-0036",
+      "nilai": 902550000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Campuran Aspal Panas (CAP) Wilayah BPJ Pati 1",
+      "agency_id": "ag-0036",
+      "nilai": 874368000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kayuapu - Karangbener",
+      "agency_id": "ag-0015",
+      "nilai": 824000181,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Ruang Kelas Baru (RKB) 4 Unit/Ruang SMK Negeri 1 Jati Kabupaten Blora",
+      "agency_id": "ag-0036",
+      "nilai": 799299224,
+      "tahun": 2023
+    }
+  ]
+}

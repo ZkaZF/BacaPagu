@@ -1,0 +1,116 @@
+{
+  "id": "vd-0876",
+  "nama": "CV. BHAKTI KARYA MULYA",
+  "n_kontrak": 12,
+  "total_nilai": 3266873071,
+  "rasio_rata_rata": 0.7306,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 836720400
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 545231100
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 435290000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 393433471
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 297000000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 225500000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 205265600
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 181080000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 147352500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bilik suara, Kotak suara dan logistik PILKADES",
+      "agency_id": "ag-0016",
+      "nilai": 577646400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kontainer Sampah (Kapasitas 6 m3) Arm Roll Truck (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 393433471,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Alat Tanam Padi gogo dan Mesin penyiang Gulma untuk Kegiatan IPDMIP",
+      "agency_id": "ag-0017",
+      "nilai": 361515000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Kontainer Sampah",
+      "agency_id": "ag-0012",
+      "nilai": 297000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Kontainer Sampah ",
+      "agency_id": "ag-0016",
+      "nilai": 259074000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Perlengkapan Budidaya Ikan untuk Kegiatan Optimalisasi Pemanfaatan Pekarangan",
+      "agency_id": "ag-0036",
+      "nilai": 245100000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Kontainer Sampah",
+      "agency_id": "ag-0013",
+      "nilai": 225500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan itik",
+      "agency_id": "ag-0009",
+      "nilai": 205265600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Peralatan dan Bibit F2 Budidaya Jamur Tiram",
+      "agency_id": "ag-0036",
+      "nilai": 190190000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat tanam padi transplanter manual - IPDMIP",
+      "agency_id": "ag-0017",
+      "nilai": 183716100,
+      "tahun": 2022
+    }
+  ]
+}

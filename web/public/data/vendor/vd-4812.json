@@ -1,0 +1,22 @@
+{
+  "id": "vd-4812",
+  "nama": "PT. Fokus Indo Lighting",
+  "n_kontrak": 1,
+  "total_nilai": 9428498697,
+  "rasio_rata_rata": 0.9991,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 9428498697
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Lampu Peningkatan LPJU Jalan Protokol Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 9428498697,
+      "tahun": 2020
+    }
+  ]
+}

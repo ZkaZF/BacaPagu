@@ -1,0 +1,52 @@
+{
+  "id": "vd-2469",
+  "nama": "CV.MUHAMMAD BAGUS BINTANG MULIA(MB2M)",
+  "n_kontrak": 6,
+  "total_nilai": 7202304277,
+  "rasio_rata_rata": 0.8913,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 6,
+      "nilai": 7202304277
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Kadirejo",
+      "agency_id": "ag-0014",
+      "nilai": 3030000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Nangsri - Tanjungsari",
+      "agency_id": "ag-0014",
+      "nilai": 2043458000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Bangunan Gedung Puskesmas Cawas 1",
+      "agency_id": "ag-0014",
+      "nilai": 734556573,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi Paket 5",
+      "agency_id": "ag-0014",
+      "nilai": 532500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 1",
+      "agency_id": "ag-0014",
+      "nilai": 456789000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Affour Balong",
+      "agency_id": "ag-0014",
+      "nilai": 405000704,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-2523",
+  "nama": "CV. MUSTIKA JAYA TEKNIK",
+  "n_kontrak": 3,
+  "total_nilai": 1941815016,
+  "rasio_rata_rata": 0.9165,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 1212999000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 728816016
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN SUROBAYAN - BOJONG",
+      "agency_id": "ag-0018",
+      "nilai": 963000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab ruang kelas dan ruang guru SDN Bendan 01",
+      "agency_id": "ag-0031",
+      "nilai": 728816016,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban) SD Negeri 02 Harjosari",
+      "agency_id": "ag-0018",
+      "nilai": 249999000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-2448",
+  "nama": "CV. MONGGO MAS",
+  "n_kontrak": 5,
+  "total_nilai": 1686875935,
+  "rasio_rata_rata": 0.9494,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 5,
+      "nilai": 1686875935
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SD NEGERI BULAN",
+      "agency_id": "ag-0027",
+      "nilai": 453186290,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI LOSARI",
+      "agency_id": "ag-0027",
+      "nilai": 350830250,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas TK Negeri Kecamatan Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 329105000,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 2 KARANGWUNI",
+      "agency_id": "ag-0027",
+      "nilai": 315755864,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Tembarak",
+      "agency_id": "ag-0027",
+      "nilai": 237998531,
+      "tahun": 2022
+    }
+  ]
+}

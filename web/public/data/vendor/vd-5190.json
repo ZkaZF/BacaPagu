@@ -1,0 +1,86 @@
+{
+  "id": "vd-5190",
+  "nama": "PT. NEW CAKTI",
+  "n_kontrak": 11,
+  "total_nilai": 86969371843,
+  "rasio_rata_rata": 0.9511,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 8,
+      "nilai": 56878173518
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 21256637475
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 8834560850
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN KUTOARJO - BRUNO Bts.Kab.WONOSOBO",
+      "agency_id": "ag-0036",
+      "nilai": 16608109295,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Popongan- Banyuurip (92)",
+      "agency_id": "ag-0021",
+      "nilai": 11489958648,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Popongan - Banyuurip",
+      "agency_id": "ag-0021",
+      "nilai": 10318263375,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan di Ruas No. 39 Jl. Soepardjo Rustam  (Andongsili - Madukoro) Kecamatan Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 8834560850,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bagelen - Soko (11) Kecamatan Bagelen, Kabupaten Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 8547677965,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kemiri - Pituruh (83)",
+      "agency_id": "ag-0021",
+      "nilai": 7149983699,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Banyuasin -  Cacaban Lor (111) Paket II",
+      "agency_id": "ag-0021",
+      "nilai": 6805275854,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Banyuasin -  Cacaban Lor (111) Paket I",
+      "agency_id": "ag-0021",
+      "nilai": 4988977615,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Sejiwan (lanjutan)",
+      "agency_id": "ag-0021",
+      "nilai": 4857823961,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kutoarjo - Bruno Bts. Kab.  Wonosobo ( Kab. Purworejo)",
+      "agency_id": "ag-0036",
+      "nilai": 4648528180,
+      "tahun": 2019
+    }
+  ]
+}

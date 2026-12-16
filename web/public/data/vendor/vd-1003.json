@@ -1,33 +1,75 @@
 {
   "id": "vd-1003",
-  "nama": "CV. RESTU",
-  "n_kontrak": 3,
-  "total_nilai": 7138364288,
-  "rasio_rata_rata": 0.9963,
+  "nama": "CV. BUMI ARTHA",
+  "n_kontrak": 14,
+  "total_nilai": 7726469000,
+  "rasio_rata_rata": 0.8563,
   "instansi": [
     {
-      "agency_id": "ag-0021",
-      "n": 3,
-      "nilai": 7138364288
+      "agency_id": "ag-0025",
+      "n": 14,
+      "nilai": 7726469000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Kemiri - Pakisarum (103) Lanjutan",
-      "agency_id": "ag-0021",
-      "nilai": 3450306079,
+      "nama": "Peningkatan Jalan Pajang - Parangtejo",
+      "agency_id": "ag-0025",
+      "nilai": 1952040000,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Kedungsri - Sidomulyo (77)",
-      "agency_id": "ag-0021",
-      "nilai": 2021391179,
+      "nama": "Pembangunan Embung di Gapoktan Tani Subur, Desa Tanjung, Kecamatan Nguter",
+      "agency_id": "ag-0025",
+      "nilai": 615463000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DI Bareng",
+      "agency_id": "ag-0025",
+      "nilai": 559912000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi Sungai Ambil-ambil (Pekerjaan Lanjutan)",
+      "agency_id": "ag-0025",
+      "nilai": 457887000,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Kalirejo - Hargorojo (118)",
-      "agency_id": "ag-0021",
-      "nilai": 1666667030,
+      "nama": "Rehabilitasi Jalan Pasar Sanggang - Pranjang, Kec. Bulu",
+      "agency_id": "ag-0025",
+      "nilai": 445979000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi DI Karangasem",
+      "agency_id": "ag-0025",
+      "nilai": 432900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Instalasi Air Kotor Lainnya Pembangunan IPAL Puskesmas Gatak",
+      "agency_id": "ag-0025",
+      "nilai": 428220000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Instalasi Air Kotor lainnya Pembangunan IPAL Puskesmas Bulu",
+      "agency_id": "ag-0025",
+      "nilai": 427995000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Instalasi Air Kotor Lainnya Pembangunan IPAL Puskesmas Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 427752000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Embung Sedang di KT. Cendono Sari, Desa Pandeyan, Kecamatan Grogol",
+      "agency_id": "ag-0025",
+      "nilai": 414734000,
       "tahun": 2023
     }
   ]

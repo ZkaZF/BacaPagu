@@ -1,0 +1,45 @@
+{
+  "id": "vd-1219",
+  "nama": "cv.deltadengkeng",
+  "n_kontrak": 4,
+  "total_nilai": 5524085934,
+  "rasio_rata_rata": 0.905,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 4349324934
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1174761000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Regional Petanglong Paket 2",
+      "agency_id": "ag-0036",
+      "nilai": 4349324934,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi Paket 4",
+      "agency_id": "ag-0014",
+      "nilai": 417400000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Slegrengan",
+      "agency_id": "ag-0014",
+      "nilai": 383792000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Kecemen Kec Manisrenggo",
+      "agency_id": "ag-0014",
+      "nilai": 373569000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0697",
+  "nama": "CV. BAGASKARA",
+  "n_kontrak": 3,
+  "total_nilai": 4266183705,
+  "rasio_rata_rata": 0.9692,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 4266183705
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Panimbang - Babakan (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 1889469831,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Doplang - Kalikudi (Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 1428965499,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungbenda - Jetis(45)(Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 947748375,
+      "tahun": 2022
+    }
+  ]
+}

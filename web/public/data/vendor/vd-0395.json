@@ -1,0 +1,34 @@
+{
+  "id": "vd-0395",
+  "nama": "CV. ALIYA KONSTRUKSI",
+  "n_kontrak": 3,
+  "total_nilai": 1035975931,
+  "rasio_rata_rata": 0.9204,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1035975931
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan  Gedung Tempat Olahraga GOR Kolonel Sunandar",
+      "agency_id": "ag-0004",
+      "nilai": 497759211,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Checkdam Kedinding Desa Ngraho Kec. Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 317256911,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi (DI) Biting Kecamatan Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 220959809,
+      "tahun": 2019
+    }
+  ]
+}

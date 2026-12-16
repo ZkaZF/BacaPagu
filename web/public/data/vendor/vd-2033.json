@@ -1,0 +1,46 @@
+{
+  "id": "vd-2033",
+  "nama": "CV KENCONO WULAN",
+  "n_kontrak": 5,
+  "total_nilai": 2905547694,
+  "rasio_rata_rata": 0.8775,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 5,
+      "nilai": 2905547694
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Tegalsari - Grogol",
+      "agency_id": "ag-0025",
+      "nilai": 982655000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pemeliharaan Gedung dan Bangunan (Pemeliharaan Pasar Bekonang)",
+      "agency_id": "ag-0025",
+      "nilai": 746999000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan  Muwardi",
+      "agency_id": "ag-0025",
+      "nilai": 680169000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Gedung Kantor atau Bangunan Lainnya - Pembangunan Gedung Belakang Dinas Pertanian Tahap 2",
+      "agency_id": "ag-0025",
+      "nilai": 261757694,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Guru Rusak Sedang Beserta Perabotnya SMP Negeri 1 Weru (DAK-SMP)",
+      "agency_id": "ag-0025",
+      "nilai": 233967000,
+      "tahun": 2021
+    }
+  ]
+}

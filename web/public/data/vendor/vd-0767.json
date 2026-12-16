@@ -1,34 +1,57 @@
 {
   "id": "vd-0767",
-  "nama": "CV. MITRA NIAGA",
-  "n_kontrak": 3,
-  "total_nilai": 2217881804,
-  "rasio_rata_rata": 0.9936,
+  "nama": "CV. BANYU MILI",
+  "n_kontrak": 6,
+  "total_nilai": 3475350000,
+  "rasio_rata_rata": 0.7215,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 3,
-      "nilai": 2217881804
+      "agency_id": "ag-0025",
+      "n": 5,
+      "nilai": 2236967000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 1238383000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 2 Karangjati, Kec. Kemranjen",
-      "agency_id": "ag-0002",
-      "nilai": 1105183004,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Suro Kec. Karangmoncol",
+      "agency_id": "ag-0020",
+      "nilai": 1238383000,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Tangki Septik Skala Individu Desa Datar, Kawungcarang, Karanggintung Kec. Sumbang",
-      "agency_id": "ag-0002",
-      "nilai": 800000000,
-      "tahun": 2023
+      "nama": "Normalisasi Sungai Ambil - ambil, Kec. Nguter",
+      "agency_id": "ag-0025",
+      "nilai": 670741000,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Banyumas",
-      "agency_id": "ag-0002",
-      "nilai": 312698800,
-      "tahun": 2023
+      "nama": "Rehabilitasi Saluran Drainase Telukan - Ngombakan",
+      "agency_id": "ag-0025",
+      "nilai": 637103000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Sarana dan Prasarana Pengelolaan Persampahan di TPA/TPST/SPA Kabupaten/Kota - Pembangunan Rumah Kompos",
+      "agency_id": "ag-0025",
+      "nilai": 389058000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Jalan Baki - Pajang, Kec. Baki",
+      "agency_id": "ag-0025",
+      "nilai": 318016000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Dk. Krenen RW.05, Kel. Kriwen, Kec. Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 222049000,
+      "tahun": 2020
     }
   ]
 }

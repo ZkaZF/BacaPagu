@@ -1,0 +1,22 @@
+{
+  "id": "vd-4785",
+  "nama": "PT. EMERALD PUTRA PERWIRA",
+  "n_kontrak": 1,
+  "total_nilai": 8478000005,
+  "rasio_rata_rata": 0.9595,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 8478000005
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Gedung RSUD Kesesi Tahap II",
+      "agency_id": "ag-0018",
+      "nilai": 8478000005,
+      "tahun": 2020
+    }
+  ]
+}

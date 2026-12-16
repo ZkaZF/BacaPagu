@@ -1,0 +1,45 @@
+{
+  "id": "vd-3673",
+  "nama": "CV.TEGUH JAYA MAKMUR",
+  "n_kontrak": 4,
+  "total_nilai": 4268567855,
+  "rasio_rata_rata": 0.8301,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3093571713
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1174996142
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Banjaran Kab. Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 2197255307,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Mejagong Kab. Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 896316406,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan BPP Kec. Gumelar",
+      "agency_id": "ag-0002",
+      "nilai": 700000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen Rehab Gedung Kodim",
+      "agency_id": "ag-0002",
+      "nilai": 474996142,
+      "tahun": 2022
+    }
+  ]
+}

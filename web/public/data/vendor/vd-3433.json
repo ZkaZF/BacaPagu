@@ -1,0 +1,46 @@
+{
+  "id": "vd-3433",
+  "nama": "CV. SIDO MUKTI",
+  "n_kontrak": 5,
+  "total_nilai": 3395111432,
+  "rasio_rata_rata": 0.9747,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 5,
+      "nilai": 3395111432
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Sambeng Kecamatan Juwangi",
+      "agency_id": "ag-0005",
+      "nilai": 1099513434,
+      "tahun": 2021
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Jrebeng - Cukilan",
+      "agency_id": "ag-0005",
+      "nilai": 959577143,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dan ruang UKS SMP NEGERI 2 KEMUSU",
+      "agency_id": "ag-0005",
+      "nilai": 586527766,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM melalui Penambahan Kapasitas dan/atau volume dari sarana dan prasarana SPAM Terbangun Desa Klari Kecamatan Karanggede",
+      "agency_id": "ag-0005",
+      "nilai": 476590306,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jembatan Bandung (Jrebeng - Repaking)",
+      "agency_id": "ag-0005",
+      "nilai": 272902783,
+      "tahun": 2022
+    }
+  ]
+}

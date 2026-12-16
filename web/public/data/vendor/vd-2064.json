@@ -1,0 +1,46 @@
+{
+  "id": "vd-2064",
+  "nama": "CV. KIRANA MULYA",
+  "n_kontrak": 5,
+  "total_nilai": 1536169192,
+  "rasio_rata_rata": 0.8265,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 5,
+      "nilai": 1536169192
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Rutin Jalan Dan Jembatan Paket 25",
+      "agency_id": "ag-0014",
+      "nilai": 378705000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Banyumalang",
+      "agency_id": "ag-0014",
+      "nilai": 309910192,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 3",
+      "agency_id": "ag-0014",
+      "nilai": 290300000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 11",
+      "agency_id": "ag-0014",
+      "nilai": 288000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 3",
+      "agency_id": "ag-0014",
+      "nilai": 269254000,
+      "tahun": 2020
+    }
+  ]
+}

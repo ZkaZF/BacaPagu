@@ -1,0 +1,39 @@
+{
+  "id": "vd-5466",
+  "nama": "PT.SUNDUS KARYA PERDANA",
+  "n_kontrak": 3,
+  "total_nilai": 7355090350,
+  "rasio_rata_rata": 0.8577,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 5411763261
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 1943327089
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung SDN 1 Jladri Kec. Buayan (DID)",
+      "agency_id": "ag-0012",
+      "nilai": 3230086588,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Puskesmas Ayah II",
+      "agency_id": "ag-0012",
+      "nilai": 2181676673,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Daerah Irigasi Cipicung / Cibaganjing 280 Ha desa Madura Kec. Wanareja (320)",
+      "agency_id": "ag-0007",
+      "nilai": 1943327089,
+      "tahun": 2019
+    }
+  ]
+}

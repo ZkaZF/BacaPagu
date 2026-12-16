@@ -1,0 +1,76 @@
+{
+  "id": "vd-1001",
+  "nama": "CV. BUMI ABADI PRATAMA",
+  "n_kontrak": 13,
+  "total_nilai": 8950100127,
+  "rasio_rata_rata": 0.9599,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 13,
+      "nilai": 8950100127
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan jalan REKSODIPUTRO",
+      "agency_id": "ag-0004",
+      "nilai": 1571506719,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Cabak - Bleboh Kec. Jiken Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1321075630,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Sumberejo Ruas Jalan Kediren - Sumber",
+      "agency_id": "ag-0004",
+      "nilai": 1084628124,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Semawur - Srigading Kec. Ngawen Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1064505179,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Sumberejo Ruas Jalan Sumberejo - Karangtengah",
+      "agency_id": "ag-0004",
+      "nilai": 908806169,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliwangan - Buluroto Kec. Blora/Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 729816871,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Blora - Nglangitan",
+      "agency_id": "ag-0004",
+      "nilai": 456008802,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Tambahrejo - Tawangrejo Kec. Tunjungan Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 365837580,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gayam - Gandu",
+      "agency_id": "ag-0004",
+      "nilai": 360334388,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bradag - Krocok - Srigading Kecamatan Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 277000181,
+      "tahun": 2023
+    }
+  ]
+}

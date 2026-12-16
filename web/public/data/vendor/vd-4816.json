@@ -1,0 +1,28 @@
+{
+  "id": "vd-4816",
+  "nama": "PT. GALA KARYA",
+  "n_kontrak": 2,
+  "total_nilai": 44664838705,
+  "rasio_rata_rata": 0.7769,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 44664838705
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Sumber Daya Air (Pembangunan JDU SPAM Regional Keburejo)",
+      "agency_id": "ag-0036",
+      "nilai": 35039064828,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jaringan Distribusi Utama (JDU) SPAM Regional Petanglong (Perbaikan dan Pembangunan Prasarana dan Sarana)",
+      "agency_id": "ag-0036",
+      "nilai": 9625773877,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "vd-2092",
+  "nama": "CV. KUNCI WIJAYA",
+  "n_kontrak": 7,
+  "total_nilai": 2887493643,
+  "rasio_rata_rata": 0.91,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 2887493643
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cigintung - Palugon (Cigintung)(Wanareja), Peningkatan Jalan Ciheulet - Cigintung (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 684411830,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bolang - Cijeruk(308)(Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 490747296,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan D.I Cisagu I, Peningkatan D.I Kiadeg, Peningkatan D.I Nusalarang",
+      "agency_id": "ag-0007",
+      "nilai": 430984858,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bolang - Cijeruk (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 395814957,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium ilmu pengetahuan alam (IPA) SMP Muhammadiyah 2 Bolang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 395359095,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Cikokol Girang 31 Ha (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 245571944,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kopeng - Kuningan (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 244603663,
+      "tahun": 2023
+    }
+  ]
+}

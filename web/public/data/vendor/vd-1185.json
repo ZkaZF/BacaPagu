@@ -1,44 +1,76 @@
 {
   "id": "vd-1185",
-  "nama": "CV. TIGA SEKAWAN UTAMA",
-  "n_kontrak": 3,
-  "total_nilai": 2828432994,
-  "rasio_rata_rata": 0.8069,
+  "nama": "cv. danan jaya",
+  "n_kontrak": 12,
+  "total_nilai": 17855144437,
+  "rasio_rata_rata": 0.8203,
   "instansi": [
     {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 1255576000
-    },
-    {
-      "agency_id": "ag-0006",
-      "n": 1,
-      "nilai": 991992994
-    },
-    {
-      "agency_id": "ag-0026",
-      "n": 1,
-      "nilai": 580864000
+      "agency_id": "ag-0034",
+      "n": 12,
+      "nilai": 17855144437
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Pemeliharaan Gedung dan Bangunan - Renovasi Atap Selasar Utara IRNA 1 dan Penunjang Non Medis",
-      "agency_id": "ag-0036",
-      "nilai": 1255576000,
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Puskesmas Sangkrah",
+      "agency_id": "ag-0034",
+      "nilai": 6412299781,
       "tahun": 2023
     },
     {
-      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP PUTRA BANGSA BANTARKAWUNG",
-      "agency_id": "ag-0006",
-      "nilai": 991992994,
+      "nama": "Rehabilitasi Sedang/Berat Sarana, Prasarana dan Utilitas Sekolah Menegah Pertama Khusus Olahraga",
+      "agency_id": "ag-0034",
+      "nilai": 3844849626,
       "tahun": 2023
     },
     {
-      "nama": "Penambahan Ruang Kelas Baru SD Negeri Rembul 03 Kec. Bojong, 3 ruang",
-      "agency_id": "ag-0026",
-      "nilai": 580864000,
+      "nama": "PEMBANGUNAN GEDUNG TAMAN CERDAS",
+      "agency_id": "ag-0034",
+      "nilai": 2063610211,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan",
+      "agency_id": "ag-0034",
+      "nilai": 914131524,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Produksi dalam Sentra IKM (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 788405702,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung SDN Kleco I dan SDN Kleco II Tahap II (APBD)",
+      "agency_id": "ag-0034",
+      "nilai": 747152460,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Pedestrian Jalan Hasyim Ashari",
+      "agency_id": "ag-0034",
+      "nilai": 725733601,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Perpustakaan",
+      "agency_id": "ag-0034",
+      "nilai": 606657786,
       "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan gedung dan bangunan",
+      "agency_id": "ag-0034",
+      "nilai": 544796731,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Fasilitas Plaza Sisi Barat, Perbaikan Fasilitas Taman dan Pagar Ramah Anak Taman Jaya Wijaya",
+      "agency_id": "ag-0034",
+      "nilai": 478570536,
+      "tahun": 2022
     }
   ]
 }

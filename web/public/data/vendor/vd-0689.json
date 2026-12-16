@@ -1,0 +1,63 @@
+{
+  "id": "vd-0689",
+  "nama": "CV. AZZA",
+  "n_kontrak": 7,
+  "total_nilai": 10527236547,
+  "rasio_rata_rata": 0.9187,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 9423466740
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 1103769807
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Kegiatan Pembangunan Puskesmas Tasikmadu",
+      "agency_id": "ag-0011",
+      "nilai": 4119295402,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Puskesmas Jaten II",
+      "agency_id": "ag-0011",
+      "nilai": 3866516375,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Long Segment ( Pemeliharaan rutin, Pemeliharaan Berkala, Peningkatan/ Rekontuksi) Ruas Jalan Singit - Talpitu",
+      "agency_id": "ag-0011",
+      "nilai": 1437654963,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN DI RW 05 DUKUH SAMPIT DESA SIDOREJO KEC. SAYUNG",
+      "agency_id": "ag-0008",
+      "nilai": 298473970,
+      "tahun": 2022
+    },
+    {
+      "nama": "BETONISASI JALAN DUKUH PERBALAN DESA PILANGSARI KEC. SAYUNG",
+      "agency_id": "ag-0008",
+      "nilai": 298443931,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan  -  Rehabilitasi ruang laboratorium ilmu pengetahuan alam (IPA) dengan tingkat kerusakan minimal sedang SMP Negeri 2 Bonang",
+      "agency_id": "ag-0008",
+      "nilai": 264036548,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Pembangunan toilet (jamban) beserta sanitasinya SMP Negeri 1 Bonang",
+      "agency_id": "ag-0008",
+      "nilai": 242815358,
+      "tahun": 2022
+    }
+  ]
+}

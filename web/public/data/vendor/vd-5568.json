@@ -1,0 +1,39 @@
+{
+  "id": "vd-5568",
+  "nama": "PT. UNGGUL PERDANA MULYA",
+  "n_kontrak": 3,
+  "total_nilai": 14315016697,
+  "rasio_rata_rata": 0.9135,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 7750016753
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 6564999944
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Temperak Kecamatan Sarang",
+      "agency_id": "ag-0022",
+      "nilai": 7750016753,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Walanda Maramis (Lanjutan)",
+      "agency_id": "ag-0034",
+      "nilai": 4164999944,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Joko Tingkir (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 2400000000,
+      "tahun": 2021
+    }
+  ]
+}
