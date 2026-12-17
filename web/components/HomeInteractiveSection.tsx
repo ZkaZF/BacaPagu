@@ -142,35 +142,32 @@ export function HomeInteractiveSection({
     return [...set].sort((a, b) => b - a);
   }, [availableYears, graph.edges]);
 
-  const initialTingkat = parseFilterTingkat(searchParams.get("tingkat"));
-  const initialTahunRaw = Number(searchParams.get("tahun") ?? "0");
-  const initialTahun =
-    Number.isFinite(initialTahunRaw) && yearsList.includes(initialTahunRaw)
-      ? initialTahunRaw
+  const urlTingkatParam = searchParams.get("tingkat");
+  const urlTahunParam = searchParams.get("tahun");
+  const urlMinParam = searchParams.get("min");
+  const urlNodeParam = searchParams.get("node");
+
+  const filterTingkat = parseFilterTingkat(urlTingkatParam);
+  const parsedTahun = Number(urlTahunParam ?? "0");
+  const selectedYear =
+    Number.isFinite(parsedTahun) && yearsList.includes(parsedTahun)
+      ? parsedTahun
       : 0;
-  const initialMinRaw = Number(searchParams.get("min") ?? "0");
-  const initialMinValue =
-    Number.isFinite(initialMinRaw) && initialMinRaw > 0 ? initialMinRaw : 0;
-  const initialNodeParam = searchParams.get("node");
+  const parsedMin = Number(urlMinParam ?? "0");
+  const minValue =
+    Number.isFinite(parsedMin) && parsedMin > 0 ? parsedMin : 0;
+  const selectedNodeId = urlNodeParam ?? defaultSelectedId;
 
   const [viewMode, setViewMode] = useState<ViewMode>(
-    initialNodeParam ? "graf" : "auto"
+    urlNodeParam ? "graf" : "auto"
   );
   const [isDesktop, setIsDesktop] = useState(false);
   const [hasHydratedMedia, setHasHydratedMedia] = useState(false);
   const [graphEverMounted, setGraphEverMounted] = useState(
-    Boolean(initialNodeParam)
+    Boolean(urlNodeParam)
   );
-  const [filterTingkat, setFilterTingkat] =
-    useState<FilterTingkat>(initialTingkat);
-  const [selectedYear, setSelectedYear] = useState<number>(initialTahun);
-  const [minValue, setMinValue] = useState<number>(initialMinValue);
-  const [selectedNodeId, setSelectedNodeId] = useState<string | null>(
-    initialNodeParam ?? defaultSelectedId
-  );
-  const [focusNonce, setFocusNonce] = useState<number>(
-    initialNodeParam ? 1 : 0
-  );
+  const [prevUrlNode, setPrevUrlNode] = useState<string | null>(urlNodeParam);
+  const [focusNonce, setFocusNonce] = useState<number>(urlNodeParam ? 1 : 0);
 
   const [searchText, setSearchText] = useState("");
   const [searchOpen, setSearchOpen] = useState(false);
@@ -182,25 +179,10 @@ export function HomeInteractiveSection({
     getOnboardingServerSnapshot
   );
 
-  const urlKey = searchParams.toString();
-  const [syncedUrlKey, setSyncedUrlKey] = useState(urlKey);
-  if (urlKey !== syncedUrlKey) {
-    setSyncedUrlKey(urlKey);
-    const nextTahunRaw = Number(searchParams.get("tahun") ?? "0");
-    const nextMinRaw = Number(searchParams.get("min") ?? "0");
-    const nextNodeId = searchParams.get("node") ?? defaultSelectedId;
-    setFilterTingkat(parseFilterTingkat(searchParams.get("tingkat")));
-    setSelectedYear(
-      Number.isFinite(nextTahunRaw) && yearsList.includes(nextTahunRaw)
-        ? nextTahunRaw
-        : 0
-    );
-    setMinValue(Number.isFinite(nextMinRaw) && nextMinRaw > 0 ? nextMinRaw : 0);
-    if (nextNodeId !== selectedNodeId) {
-      setSelectedNodeId(nextNodeId);
-      if (searchParams.get("node")) {
-        setFocusNonce((n) => n + 1);
-      }
+  if (urlNodeParam !== prevUrlNode) {
+    setPrevUrlNode(urlNodeParam);
+    if (urlNodeParam) {
+      setFocusNonce((n) => n + 1);
     }
   }
 
@@ -255,7 +237,6 @@ export function HomeInteractiveSection({
       const qs = params.toString();
       const hash = typeof window !== "undefined" ? window.location.hash : "";
       const nextUrl = qs ? `${pathname}?${qs}${hash}` : `${pathname}${hash}`;
-      setSyncedUrlKey(qs);
       if (typeof window !== "undefined") {
         window.history.replaceState(null, "", nextUrl);
       }
@@ -401,38 +382,34 @@ export function HomeInteractiveSection({
     filterTingkat !== "semua" || selectedYear > 0 || minValue > 0;
 
   const handleFilterTingkatChange = (next: FilterTingkat) => {
-    setFilterTingkat(next);
     syncUrlParams({
       tingkat: next,
       tahun: selectedYear,
       min: minValue,
-      node: effectiveSelectedNodeId,
+      node: urlNodeParam,
     });
   };
 
   const handleYearChange = (nextYear: number) => {
-    setSelectedYear(nextYear);
     syncUrlParams({
       tingkat: filterTingkat,
       tahun: nextYear,
       min: minValue,
-      node: effectiveSelectedNodeId,
+      node: urlNodeParam,
     });
   };
 
   const handleMinValueChange = (nextMin: number) => {
-    setMinValue(nextMin);
     syncUrlParams({
       tingkat: filterTingkat,
       tahun: selectedYear,
       min: nextMin,
-      node: effectiveSelectedNodeId,
+      node: urlNodeParam,
     });
   };
 
   const handleSelectNode = (nodeId: string, focusOnCanvas = false) => {
-    setSelectedNodeId(nodeId);
-    if (focusOnCanvas) {
+    if (focusOnCanvas && nodeId === urlNodeParam) {
       setFocusNonce((n) => n + 1);
     }
     syncUrlParams({
@@ -447,33 +424,27 @@ export function HomeInteractiveSection({
     setSearchText(node.label);
     setSearchOpen(false);
     setActiveSuggestionIdx(-1);
-    if (!visibleNodeIds.has(node.id)) {
-      setFilterTingkat("semua");
-      setSelectedYear(0);
-      setMinValue(0);
-    }
     setGraphEverMounted(true);
     setViewMode("graf");
-    setSelectedNodeId(node.id);
-    setFocusNonce((n) => n + 1);
     scrollConsoleIntoView();
+    const keepCurrentFilters = visibleNodeIds.has(node.id);
+    if (node.id === urlNodeParam) {
+      setFocusNonce((n) => n + 1);
+    }
     syncUrlParams({
-      tingkat: visibleNodeIds.has(node.id) ? filterTingkat : "semua",
-      tahun: visibleNodeIds.has(node.id) ? selectedYear : 0,
-      min: visibleNodeIds.has(node.id) ? minValue : 0,
+      tingkat: keepCurrentFilters ? filterTingkat : "semua",
+      tahun: keepCurrentFilters ? selectedYear : 0,
+      min: keepCurrentFilters ? minValue : 0,
       node: node.id,
     });
   };
 
   const handleResetFilter = () => {
-    setFilterTingkat("semua");
-    setSelectedYear(0);
-    setMinValue(0);
     syncUrlParams({
       tingkat: "semua",
       tahun: 0,
       min: 0,
-      node: defaultSelectedId,
+      node: null,
     });
   };
 
