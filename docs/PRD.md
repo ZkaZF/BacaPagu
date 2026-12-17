@@ -119,7 +119,7 @@
 |---|---|---|---|---|
 | FR-01 | **Beranda**: judul, penjelasan satu kalimat, statistik (jumlah paket, total nilai, instansi, rentang tahun, tanggal data), CTA ke graf, disclaimer singkat | Must | Semua angka berasal dari `meta.json`; disclaimer terlihat tanpa scroll pada desktop | FE |
 | FR-02 | **Graf jaringan**: node persegi = instansi, bulat = vendor; ukuran = nilai; warna + ikon = tingkat perhatian (instansi); garis tebal = nilai kontrak; garis disorot bila hubungan dominan; legenda; tombol reset | Must | Render ≤ 400 node < 3 dtk; zoom/pan/drag; hover = tooltip; klik = panel samping; layout dari `x,y` preset | FE |
-| FR-03 | **Filter**: rentang tahun, tingkat perhatian, kategori pengadaan, nilai minimum | Must | Filter hanya menyembunyikan/menampilkan node (tanpa hitung ulang layout); state tersimpan di query string | FE |
+| FR-03 | **Filter**: rentang tahun, tingkat perhatian, nilai minimum *(pencarian cepat tersedia di FR-04; filter kategori pengadaan ditunda ke pasca-penyisihan karena membutuhkan perluasan kontrak data)* | Must | Filter hanya menyembunyikan/menampilkan node (tanpa hitung ulang layout); state tersimpan di query string | FE |
 | FR-04 | **Pencarian** instansi/vendor | Must | Ketik ≥ 2 huruf → ≤ 10 saran < 100 ms; pilih saran → fokus ke node atau buka detail | FE |
 | FR-05 | **Detail instansi**: ringkasan, skor dan tingkat, 3–4 kartu indikator, 5 vendor teratas (bar), tren per tahun, 10 paket terbesar, tautan sumber | Must | Angka sama dengan `agency/{id}.json`; kartu indikator memuat nilai, ambang, penjelasan, penjelasan alternatif | FE |
 | FR-06 | **Detail vendor**: ringkasan, instansi pemberi kerja, paket terbesar, rasio rata-rata | Must | **Tanpa skor atau label negatif**; hanya data deskriptif | FE |
@@ -135,7 +135,7 @@
 
 ## 9. Spesifikasi indikator dan skor
 
-Seluruh indikator dihitung **per instansi** untuk rentang tahun terpilih. Parameter ada di `data-pipeline/config/indikator.yaml` (satu sumber kebenaran, dikutip otomatis di halaman Metodologi).
+Seluruh indikator I1–I2 dan skor dihitung **per instansi** pada **tahun fokus 2023** (satu-satunya tahun dengan pagu RUP lengkap dan telah diaudit ke LPSE), sedangkan ringkasan tren per tahun mencakup **2019–2023**. Parameter ada di `data-pipeline/config/indikator.yaml` (satu sumber kebenaran, dikutip otomatis di halaman Metodologi).
 
 | Kode | Nama | Definisi `x` | n minimum | lo | hi | Bobot | Prioritas |
 |---|---|---|---|---|---|---|---|
@@ -146,7 +146,7 @@ Seluruh indikator dihitung **per instansi** untuk rentang tahun terpilih. Parame
 
 > **Verifikasi `T` sebelum dipakai.** Isi dari regulasi pengadaan yang berlaku saat ini (ambang pernah berubah). Jangan memakai angka dari ingatan atau dokumen ini. I4 hanya aktif bila data non-tender tersedia.
 >
-> **Status implementasi di `data-pipeline/config/indikator.yaml`:** **I1** dan **I2** aktif; **I3** (`peserta_tunggal`) dinonaktifkan sementara karena berkas OCDS Opentender 2023–2025 tidak memuat jumlah peserta; **I4** (`bawah_ambang`) nonaktif karena data non-tender belum tersedia.
+> **Status implementasi di `data-pipeline/config/indikator.yaml`:** **I1** dan **I2** aktif; **I3** (`peserta_tunggal`) dinonaktifkan sementara karena berkas OCDS Opentender tidak memuat jumlah peserta (`docs/DATA_NOTES.md §3`); **I4** (`bawah_ambang`) nonaktif karena data non-tender belum tersedia.
 
 **Skor indikator:** `s_i = clamp((x_i − lo_i) / (hi_i − lo_i), 0, 1)`
 **Skor instansi (0–100):** `100 × Σ(w_i · s_i) / Σ(w_i)` hanya atas indikator yang `status = ok` (sampel cukup dan data tersedia).
@@ -175,7 +175,7 @@ Aturan wajib:
 | 4 | Scraping satu portal LPSE | Jika OCDS tidak memuat kolom wajib |
 | **No-go** | **Pivot ide** (kandidat: Sidang Warga Real-time) | Jika tidak ada tingkat yang layak pada **G0, Kam 10 Des 22:00** |
 
-> **Keputusan G0 aktual:** Cakupan snapshot aktif adalah **36 pemda di Jawa Tengah tahun 2023** (3.154 tender bersih senilai `Rp4.685.945.684.584`; rincian di `docs/DATA_NOTES.md`).
+> **Keputusan cakupan aktual (G0 + perluasan tren PR #27):** Cakupan snapshot aktif adalah **36 pemda di Jawa Tengah rentang 2019–2023** (22.762 tender bersih senilai `Rp33.918.372.630.652`) untuk tren dan graf jaringan, dengan **tahun fokus 2023** (3.154 tender bersih senilai `Rp4.685.945.684.584`) sebagai dasar perhitungan indikator, skor instansi, dan penanda hubungan dominan; rincian audit serta keterbatasan antartahun dicatat di `docs/DATA_NOTES.md`.
 
 ### 10.3 Alur pipeline (`data-pipeline/`)
 
@@ -259,7 +259,7 @@ Semua uang berupa **integer rupiah**. Semua nilai yang tak tersedia `null` + `st
 }
 ```
 
-Anggaran ukuran: `graph.json` ≤ 2 MB, seluruh `public/data` ≤ 15 MB. Halaman statis `/vendor/[id]` dibuat untuk semua vendor dengan ≥ 3 kontrak atau yang tampil di graf (635 vendor pada snapshot aktif).
+Anggaran ukuran: `graph.json` ≤ 2 MB, seluruh `public/data` ≤ 15 MB. Halaman statis `/vendor/[id]` dibuat untuk semua vendor dengan ≥ 3 kontrak atau yang tampil di graf (2.888 vendor pada snapshot aktif).
 
 ### 10.5 Kualitas data
 - Audit 20 paket acak melawan sumber (G1 dan G3), hasilnya dicatat di `docs/DATA_NOTES.md`.
@@ -290,7 +290,7 @@ Opentender OCDS ──► data-pipeline (Python) ──► web/public/data/*.jso
 |---|---|---|
 | 01 | **Static export, tanpa backend/DB** | Cepat, minim bug, tidak ada proses yang bisa crash saat juri menilai |
 | 02 | **Pra-komputasi di Python**, hasil JSON di-commit | Pemrosesan berat dilakukan sekali; UI hanya membaca |
-| 03 | **Cytoscape.js + layout preset** dari pipeline (networkx, seed tetap) | Render instan dan deterministik; filter hanya show/hide |
+| 03 | **Cytoscape.js + layout preset** deterministik (koordinat `x, y` dari pipeline `networkx` seed tetap, dengan opsi penataan klaster radial deterministik di client tanpa simulasi fisika acak) | Render instan dan deterministik; filter hanya show/hide |
 | 04 | **Skor hanya untuk instansi** | Mengurangi risiko pencemaran nama baik; fokus pada akuntabilitas lembaga publik |
 | 05 | **Deploy atomik** dengan symlink rilis di VPS | Rollback satu perintah |
 | 06 | **Monorepo** | Disyaratkan rulebook bila ada lebih dari satu proyek |

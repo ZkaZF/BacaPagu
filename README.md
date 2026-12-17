@@ -56,8 +56,8 @@ Opentender OCDS ──► data-pipeline/ (Python 3.12) ──► web/public/data
 
 | Jalur | Isi | Status Saat Ini |
 |---|---|---|
-| `data-pipeline/` | Konfigurasi `indikator.yaml`, pipeline ingest/indikator/graf/export, validasi skema `validate_output.py`, dan unit test `pytest` | Aktif (snapshot 36 pemda Jawa Tengah 2023, 3.154 tender bersih) |
-| `web/` | Aplikasi Next.js (App Router, TypeScript strict, Tailwind CSS v4, Cytoscape.js) | Aktif (`output: 'export'`, `/graf`, `/instansi`, 635 halaman `/vendor/[id]`) |
+| `data-pipeline/` | Konfigurasi `indikator.yaml`, pipeline ingest/indikator/graf/export, validasi skema `validate_output.py`, dan unit test `pytest` | Aktif (snapshot 36 pemda Jawa Tengah 2019–2023: 22.762 tender bersih untuk tren & graf; tahun fokus 2023 dengan 3.154 tender untuk indikator & skor) |
+| `web/` | Aplikasi Next.js (App Router, TypeScript strict, Tailwind CSS v4, Cytoscape.js) | Aktif (`output: 'export'`, `/graf`, `/instansi`, 2.888 halaman `/vendor/[id]`) |
 | `docs/` | [PRD](docs/PRD.md), [Style Guide](docs/STYLE.md), [Panduan Tim](docs/PANDUAN_TIM.md), [Progres Sprint](docs/PROGRESS.md) | Tersedia |
 | `.github/` | Workflow CI (`ci.yml`), script cek keamanan & `copy-lint` (`hygiene.py`), template Issue & PR | Aktif (`CI Gate` hijau) |
 | `mockupBacaPagu.pen` | Mockup desain UI 5 layar (Desktop `1440px` + Mobile `360px`) bergaya *Obsidian Engineering Console* | Tersedia (buka di Pencil / pen.dev) |

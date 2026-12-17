@@ -27,9 +27,9 @@ indikator:
     kode: "I1"
     judul: "Konsentrasi Pemenang"
     apa_polanya: >-
-      Mengukur seberapa besar porsi total nilai kontrak di instansi ini yang
-      terpusat pada satu penyedia (vendor) terbesar dibandingkan total seluruh
-      kontrak tercatat.
+      Mengukur seberapa besar porsi total nilai kontrak tahun fokus (2023) di
+      instansi ini yang terpusat pada satu penyedia (vendor) terbesar
+      dibandingkan total nilai kontrak pada tahun tersebut.
     mengapa_dilihat: >-
       Pola konsentrasi tinggi perlu dicek untuk memahami apakah pasar penyedia di
       sektor atau wilayah tersebut memang terbatas, atau perlu ditanyakan
@@ -47,10 +47,11 @@ indikator:
     kode: "I2"
     judul: "Kontrak Mendekati HPS"
     apa_polanya: >-
-      Mengukur porsi paket tender yang nilai kontrak menurut arsip tahap Pemenang
-      Opentender sangat dekat dengan Harga Perkiraan Sendiri (nilai kontrak
-      dibagi HPS >= 0,99). Nilai tersebut dapat sedikit berbeda dari Harga
-      Negosiasi pada tahap Pemenang Berkontrak LPSE.
+      Mengukur porsi paket tender tahun fokus (2023) yang nilai kontrak menurut
+      arsip tahap Pemenang Opentender sangat dekat dengan Harga Perkiraan Sendiri
+      (nilai kontrak dibagi HPS >= 0,99). Nilai tersebut dapat sedikit berbeda
+      dari Harga Negosiasi maupun hasil Reverse Auction pada tahap Pemenang
+      Berkontrak LPSE.
     mengapa_dilihat: >-
       Ketika banyak kontrak berakhir sangat dekat dengan Harga Perkiraan Sendiri,
       pola ini layak ditanyakan untuk memahami dinamika penawaran dan cara
