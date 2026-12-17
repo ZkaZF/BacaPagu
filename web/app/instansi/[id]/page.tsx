@@ -352,7 +352,11 @@ export default async function InstansiDetailPage({
                       </h3>
                       {key === "rasio_hps" && (
                         <p className="text-[13px] font-medium text-graphite-fill">
-                          <GlossaryTerm term="HPS" label="Apa itu HPS?" />
+                          <GlossaryTerm
+                            term="HPS"
+                            label="Apa itu HPS?"
+                            align="left"
+                          />
                         </p>
                       )}
                     </div>
