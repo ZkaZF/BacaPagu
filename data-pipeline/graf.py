@@ -22,13 +22,25 @@ def pilih_vendor(kontrak: pd.DataFrame, wajib: set[str], jumlah_instansi: int) -
     return terpilih
 
 
+def ringkas_tahun(agency: dict, tahun: int) -> tuple[int, int]:
+    """Jumlah paket dan total nilai instansi pada satu tahun; (0, 0) bila tahun itu kosong."""
+    for item in agency["per_tahun"]:
+        if item["tahun"] == tahun:
+            return item["n"], item["nilai"]
+    return 0, 0
+
+
 def susun_graf(
     instansi: list[dict],
     kontrak: pd.DataFrame,
     vendor_wajib: set[str],
     ambang_dominan: float,
     minimal_kontrak: int,
+    tahun_fokus: int | None = None,
 ) -> dict:
+    """Susun graf. Bila `tahun_fokus` diisi, penanda `dominan` hanya dinilai pada tahun itu;
+    nilai, jumlah, dan tahun edge tetap mencakup seluruh tahun. Tanpa `tahun_fokus`,
+    `dominan` dihitung dari seluruh tahun (perilaku 1 tahun)."""
     vendor = pilih_vendor(kontrak, vendor_wajib, len(instansi))
     per_id = {item["id"]: item for item in instansi}
     dipakai = kontrak[kontrak["vendor_id"].isin(vendor)]
@@ -38,9 +50,19 @@ def susun_graf(
         agency = per_id[agency_id]
         nilai = int(kelompok["nilai"].sum())
         # "Dominan" hanya disorot bila sampel instansi cukup
-        dominan = (
-            agency["n_paket"] >= minimal_kontrak and nilai / agency["total_nilai"] >= ambang_dominan
-        )
+        if tahun_fokus is None:
+            dominan = (
+                agency["n_paket"] >= minimal_kontrak
+                and nilai / agency["total_nilai"] >= ambang_dominan
+            )
+        else:
+            n_fokus, total_fokus = ringkas_tahun(agency, tahun_fokus)
+            nilai_fokus = int(kelompok.loc[kelompok["tahun"] == tahun_fokus, "nilai"].sum())
+            dominan = (
+                n_fokus >= minimal_kontrak
+                and total_fokus > 0
+                and nilai_fokus / total_fokus >= ambang_dominan
+            )
         edges.append(
             {
                 "source": agency_id,

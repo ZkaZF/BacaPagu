@@ -17,8 +17,12 @@ FOLDER_MENTAH = DASAR / "raw"
 FOLDER_HASIL = DASAR.parent / "web" / "public" / "data"
 # Tahun yang dibaca dari raw/<tahun>. Data 2024-2025 hampir kosong (docs/DATA_NOTES.md §1)
 TAHUN_DATA = (2019, 2020, 2021, 2022, 2023)
+# Indikator, skor, tingkat, dan penanda dominan graf hanya dihitung dari tahun ini (keputusan PM
+# di PR #27: hanya 2023 yang pagu RUP-nya lengkap dan sudah diaudit ke LPSE). Ringkasan lain
+# (n_paket, total_nilai, per_tahun, top_vendor, paket_terbesar, graf) tetap mencakup 2019-2023.
+TAHUN_FOKUS = 2023
 # Ditulis tetap agar hasil pipeline deterministik; ubah saat data diperbarui
-VERSI_DATA = "2026-12-13"
+VERSI_DATA = "2026-12-17"
 JUMLAH_TERATAS = 5
 # FR-05: 10 paket terbesar per instansi dan vendor
 JUMLAH_PAKET = 10
@@ -54,7 +58,25 @@ def susun_per_tahun(tender: pd.DataFrame) -> list[dict]:
     ]
 
 
-def susun_instansi(data: DataBersih, config: dict):
+def vendor_dominan_fokus(
+    tender_fokus: pd.DataFrame, milik_fokus: pd.DataFrame, aturan: dict
+) -> set[str]:
+    """Vendor yang memegang porsi nilai tahun fokus >= ambang dominan (konsentrasi.lo).
+
+    Aturannya sama dengan penanda `dominan` di graf (graf.py), termasuk syarat sampel minimal.
+    """
+    total_fokus = int(tender_fokus["nilai"].sum())
+    if len(tender_fokus) < aturan["n_min"] or total_fokus <= 0:
+        return set()
+    nilai_vendor = milik_fokus.groupby("vendor_id")["nilai"].sum()
+    return {
+        vendor_id
+        for vendor_id, nilai in nilai_vendor.items()
+        if int(nilai) / total_fokus >= aturan["lo"]
+    }
+
+
+def susun_instansi(data: DataBersih, config: dict, tahun_fokus: int = TAHUN_FOKUS):
     id_pemda, kontrak = beri_id(data)
     daftar, vendor_wajib = [], set()
 
@@ -62,7 +84,11 @@ def susun_instansi(data: DataBersih, config: dict):
         tender = data.tender[data.tender["pemda"] == nama]
         milik = kontrak[kontrak["agency_id"] == agency_id]
         total = int(tender["nilai"].sum())
-        indikator = hitung_indikator(tender, milik, config)
+        # Indikator dan skor hanya dari tahun fokus; n_paket, total_nilai, per_tahun,
+        # top_vendor, dan paket_terbesar di bawah tetap memakai seluruh tahun.
+        tender_fokus = tender[tender["tahun"] == tahun_fokus]
+        milik_fokus = milik[milik["tahun"] == tahun_fokus]
+        indikator = hitung_indikator(tender_fokus, milik_fokus, config)
         skor, tingkat = skor_instansi(indikator, config)
 
         per_vendor = milik.groupby("vendor_id").agg(nilai=("nilai", "sum"), n=("ocid", "nunique"))
@@ -94,6 +120,8 @@ def susun_instansi(data: DataBersih, config: dict):
 
         vendor_wajib.update(item["vendor_id"] for item in top_vendor)
         vendor_wajib.update(item["vendor_id"] for item in paket_terbesar)
+        # Vendor dominan tahun fokus harus ada di graf walau kecil secara lintas tahun
+        vendor_wajib.update(vendor_dominan_fokus(tender_fokus, milik_fokus, config["konsentrasi"]))
 
         daftar.append(
             {
@@ -157,8 +185,8 @@ def susun_vendor(data: DataBersih, di_graf: set[str]) -> list[dict]:
     return daftar
 
 
-def export(data: DataBersih, folder: Path, config: dict) -> dict:
-    instansi, kontrak, vendor_wajib = susun_instansi(data, config)
+def export(data: DataBersih, folder: Path, config: dict, tahun_fokus: int = TAHUN_FOKUS) -> dict:
+    instansi, kontrak, vendor_wajib = susun_instansi(data, config, tahun_fokus)
     meta = {
         "versi_data": VERSI_DATA,
         "sumber": "Opentender.net (ICW/LKPP) — OCDS, lisensi ODbL",
@@ -185,6 +213,7 @@ def export(data: DataBersih, folder: Path, config: dict) -> dict:
         vendor_wajib,
         ambang_dominan=config["konsentrasi"]["lo"],
         minimal_kontrak=config["konsentrasi"]["n_min"],
+        tahun_fokus=tahun_fokus,
     )
     tulis_json(folder / "graph.json", graf)
     di_graf = {node["id"] for node in graf["nodes"] if node["type"] == "vendor"}

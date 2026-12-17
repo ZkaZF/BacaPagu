@@ -246,7 +246,13 @@ def baca_folder(folder: Path, tahun: int) -> DataBersih:
 
 
 def gabung_tahun(daftar: list[DataBersih]) -> DataBersih:
-    """Gabungkan hasil per tahun. Tender dengan ocid yang sama hanya dipakai sekali."""
+    """Gabungkan hasil per tahun. Tender dengan ocid yang sama hanya dipakai sekali.
+
+    Urutan `daftar` menentukan pemenangnya: yang dipertahankan adalah ocid dari berkas yang
+    dibaca lebih dulu. `export.TAHUN_DATA` membaca 2019, 2020, ..., 2023, jadi bila ocid yang sama
+    muncul di dua berkas, tahun yang lebih awal dipakai. Irisan 2023 sudah diverifikasi utuh
+    (3.154 paket, Rp4.685.945.684.584), jadi urutan tidak perlu dibalik (docs/DATA_NOTES.md §8).
+    """
     daftar_tender, daftar_kontrak, daftar_dibuang = [], [], []
     sudah_ada: set[str] = set()
     for data in daftar:
