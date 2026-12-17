@@ -88,7 +88,7 @@ Supaya 3 orang bisa kerja paralel tanpa konflik merge atau saling tunggu:
 #### Urutan 4 — Filter, Pencarian, & Detail Instansi (`T-12` · target 13 Des)
 - **Acuan desain:** [`mockupBacaPagu.pen`](../mockupBacaPagu.pen) Screen 1 (console bar) & Screen 2.
 - **Yang dikerjakan:**
-  - **Filter (FR-03):** rentang tahun, tingkat perhatian, kategori pengadaan, nilai minimum. Hanya show/hide elemen graf (jangan hitung ulang layout); simpan state di query string (`useSearchParams` wajib dibungkus `<Suspense>`).
+  - **Filter (FR-03):** rentang tahun, tingkat perhatian, nilai minimum *(filter kategori pengadaan ditunda ke pasca-penyisihan sesuai keputusan PM pra-G3)*. Hanya show/hide elemen graf (jangan hitung ulang layout); simpan state di query string (`useSearchParams` wajib dibungkus `<Suspense>`).
   - **Pencarian (FR-04):** ketik ≥ 2 huruf → muncul ≤ 10 saran < 100 ms; pilih saran → fokus node di graf atau buka halaman detail.
   - **Detail Instansi `/instansi/[id]` (FR-05, FR-07):** wajib `generateStaticParams()`. Tampilkan skor & tingkat, 3–4 kartu indikator + temuan (integrasikan teks dari PM: *apa polanya*, *kemungkinan penjelasan lain*, *hal yang bisa ditanyakan*, serta state `"Data belum cukup"` bila status bukan `ok`), grafik Recharts (5 vendor teratas + tren tahunan), 10 paket terbesar, tautan sumber & tombol ke `/permohonan`.
 - **Selesai bila:** filter bisa di-refresh/bagikan via URL; seluruh angka di `/instansi/[id]` persis sama dengan `agency/{id}.json`.

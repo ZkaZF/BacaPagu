@@ -2,7 +2,7 @@
 
 Diperbarui PM setiap malam dari GitHub Project. Status: ⬜ belum · 🟨 jalan · ✅ selesai · 🟥 terhambat. Urutan kerja per orang ada di [`docs/PANDUAN_TIM.md`](PANDUAN_TIM.md).
 
-**Update terakhir:** 16 Des 2026 (PR #21, #22, dan #24 sudah di-merge ke `main`; data nyata 36 pemda Jawa Tengah 2023 + peta graf `/graf` + 635 halaman `/vendor/[id]` aktif) · **Hambatan:** branch protection dikunci GitHub Free pada repo private (pakai disiplin PR + `CI Gate`); deploy VPS & domain (`T-03`, `T-08`) belum selesai
+**Update terakhir:** 17 Des 2026 (PR #25, #26, dan #27 sudah di-merge ke `main`; cakupan 36 pemda Jawa Tengah 2019–2023 dengan 22.762 paket untuk tren & graf, tahun fokus 2023 untuk indikator/skor/relasi dominan, serta 2.888 halaman `/vendor/[id]` aktif; PR #28 QA FE dalam revisi) · **Hambatan:** branch protection dikunci GitHub Free pada repo private (pakai disiplin PR + `CI Gate`); deploy VPS & domain (`T-03`, `T-08`), penyelarasan copy `/metodologi` pasca-#27, dan video (`T-18`) perlu diselesaikan sebelum submit
 
 ## Gate
 | Gate | Batas (WIB) | Status |
