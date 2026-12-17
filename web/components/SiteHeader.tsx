@@ -109,7 +109,6 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
             onClick={() => setMobileMenuOpen(false)}
             className="inline-flex min-h-[44px] items-center gap-2.5 rounded-[10px] py-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse"
           >
-            {/* Brand radar mark aligned with mockupBacaPagu.pen */}
             <span
               aria-hidden="true"
               className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-deep-abyss"

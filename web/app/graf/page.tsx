@@ -6,6 +6,7 @@ import {
   getAgencies,
   getAgencyQuickDetails,
   getGraphData,
+  getIndikatorConfig,
   getMeta,
 } from "@/lib/data";
 import { isSampleDataset } from "@/lib/format";
@@ -45,6 +46,7 @@ export default function GrafPage() {
   const agencies = getAgencies();
   const agencyQuickDetails = getAgencyQuickDetails();
   const graph = getGraphData();
+  const indikatorConfig = getIndikatorConfig();
   const isSample = isSampleDataset(meta.versi_data, meta.sumber);
 
   return (
@@ -58,7 +60,7 @@ export default function GrafPage() {
           <div
             role="status"
             aria-live="polite"
-            className="flex min-h-[480px] items-center justify-center rounded-[28px] bg-mint-frost p-8 font-display text-[16px] font-bold text-obsidian-shell sm:rounded-[40px]"
+            className="flex min-h-[480px] items-center justify-center rounded-[28px] bg-mint-frost p-8 font-display text-[16px] font-bold text-obsidian-shell lg:rounded-[60px]"
           >
             Memuat konsol eksplorasi jaringan…
           </div>
@@ -69,6 +71,7 @@ export default function GrafPage() {
           agencyQuickDetails={agencyQuickDetails}
           graph={graph}
           availableYears={meta.tahun}
+          indikatorConfig={indikatorConfig}
           isSample={isSample}
         />
       </Suspense>

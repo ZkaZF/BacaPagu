@@ -1,3 +1,12 @@
+import type { GraphEdge } from "@/lib/types";
+
+export function buildEdgeKey(
+  edge: Pick<GraphEdge, "source" | "target">,
+  idx: number
+): string {
+  return `edge-${idx}-${edge.source}-${edge.target}`;
+}
+
 export function formatRupiahRingkas(nilai: number): string {
   if (nilai >= 1_000_000_000_000) {
     return `Rp${(nilai / 1_000_000_000_000).toFixed(1).replace(".", ",")} T`;

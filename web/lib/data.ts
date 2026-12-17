@@ -10,6 +10,7 @@ import type {
   IndikatorMap,
   MetaData,
   PenjelasanItem,
+  PenjelasanUmum,
   VendorDetail,
   VendorGraphNode,
 } from "@/lib/types";
@@ -294,6 +295,91 @@ export function getPenjelasanConfig(): Partial<
           pertanyaan: item.pertanyaan,
         };
       }
+    }
+  }
+
+  jsonCache.set(cacheKey, result);
+  return result;
+}
+
+const DEFAULT_PENJELASAN_UMUM: PenjelasanUmum = {
+  label_temuan: "Pola yang perlu dicek",
+  disclaimer:
+    "Temuan hanya menunjukkan pola statistik yang layak ditanyakan; kemungkinan penjelasan lain yang wajar selalu ada.",
+  status_pesan: {
+    sampel_kurang:
+      "Data belum cukup untuk menilai indikator ini karena jumlah paket yang memenuhi syarat masih di bawah batas minimum sampel. Indikator ini tidak dimasukkan ke perhitungan skor instansi.",
+    data_tidak_tersedia:
+      "Data belum cukup untuk menilai indikator ini karena kolom sumber yang dibutuhkan tidak tersedia pada arsip data terbuka. Nilai tidak diperkirakan dan indikator tidak dimasukkan ke perhitungan skor instansi.",
+    nonaktif:
+      "Indikator ini belum diaktifkan pada rilis saat ini karena parameter ambang regulasi atau data paket non-tender terkait belum tersedia.",
+  },
+};
+
+export function getPenjelasanUmum(): PenjelasanUmum {
+  const cacheKey = "__penjelasan_umum_yaml__";
+  const cached = jsonCache.get(cacheKey);
+  if (cached !== undefined) return cached as PenjelasanUmum;
+
+  const result: PenjelasanUmum = {
+    ...DEFAULT_PENJELASAN_UMUM,
+    status_pesan: { ...DEFAULT_PENJELASAN_UMUM.status_pesan },
+  };
+  const yamlPath = path.join(PIPELINE_CONFIG_DIR, "penjelasan.yaml");
+  if (fs.existsSync(yamlPath)) {
+    const lines = fs.readFileSync(yamlPath, "utf-8").split(/\r?\n/);
+    const start = lines.findIndex((line) => /^umum:\s*$/.test(line));
+    if (start >= 0) {
+      const setField = (name: string, value: string) => {
+        if (!value) return;
+        if (name === "label_temuan") result.label_temuan = value;
+        else if (name === "disclaimer") result.disclaimer = value;
+        else if (
+          name === "sampel_kurang" ||
+          name === "data_tidak_tersedia" ||
+          name === "nonaktif"
+        ) {
+          result.status_pesan[name] = value;
+        }
+      };
+
+      let fieldName = "";
+      let fieldIndent = -1;
+      let block: string[] = [];
+      const flush = () => {
+        if (fieldName) {
+          setField(fieldName, block.join(" ").replace(/\s+/g, " ").trim());
+        }
+        fieldName = "";
+        block = [];
+      };
+
+      for (const line of lines.slice(start + 1)) {
+        const trimmed = line.trim();
+        if (!trimmed || trimmed.startsWith("#")) continue;
+        const indent = line.search(/\S/);
+        if (indent === 0) break;
+        if (fieldName && indent > fieldIndent) {
+          block.push(trimmed);
+          continue;
+        }
+        flush();
+        const match = trimmed.match(/^([a-z_]+)\s*:\s*(.*)$/);
+        if (!match) continue;
+        const rawVal = match[2].trim();
+        if (
+          rawVal === ">-" ||
+          rawVal === ">" ||
+          rawVal === "|-" ||
+          rawVal === "|"
+        ) {
+          fieldName = match[1];
+          fieldIndent = indent;
+        } else if (rawVal) {
+          setField(match[1], cleanYamlText(rawVal));
+        }
+      }
+      flush();
     }
   }
 

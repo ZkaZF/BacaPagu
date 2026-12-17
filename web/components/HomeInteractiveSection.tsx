@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 import {
   useCallback,
   useEffect,
@@ -15,13 +15,13 @@ import { BadgeLevel } from "@/components/BadgeLevel";
 import { EntityEmblem } from "@/components/EntityEmblem";
 import { GraphErrorBoundary } from "@/components/GraphErrorBoundary";
 import { GraphQuickPanel } from "@/components/GraphQuickPanel";
-import { buildEdgeKey } from "@/components/NetworkGraphCanvas";
-import { formatRupiahRingkas } from "@/lib/format";
+import { buildEdgeKey, formatRupiahRingkas } from "@/lib/format";
 import type {
   AgencyQuickDetail,
   AgencySummary,
   GraphData,
   GraphNode,
+  IndikatorConfigMap,
   TingkatPerhatian,
 } from "@/lib/types";
 
@@ -58,6 +58,7 @@ interface HomeInteractiveSectionProps {
   agencyQuickDetails: Record<string, AgencyQuickDetail>;
   graph: GraphData;
   availableYears: number[];
+  indikatorConfig: IndikatorConfigMap;
   isSample: boolean;
 }
 
@@ -122,9 +123,9 @@ export function HomeInteractiveSection({
   agencyQuickDetails,
   graph,
   availableYears,
+  indikatorConfig,
   isSample,
 }: HomeInteractiveSectionProps) {
-  const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
 
@@ -141,35 +142,32 @@ export function HomeInteractiveSection({
     return [...set].sort((a, b) => b - a);
   }, [availableYears, graph.edges]);
 
-  const initialTingkat = parseFilterTingkat(searchParams.get("tingkat"));
-  const initialTahunRaw = Number(searchParams.get("tahun") ?? "0");
-  const initialTahun =
-    Number.isFinite(initialTahunRaw) && yearsList.includes(initialTahunRaw)
-      ? initialTahunRaw
+  const urlTingkatParam = searchParams.get("tingkat");
+  const urlTahunParam = searchParams.get("tahun");
+  const urlMinParam = searchParams.get("min");
+  const urlNodeParam = searchParams.get("node");
+
+  const filterTingkat = parseFilterTingkat(urlTingkatParam);
+  const parsedTahun = Number(urlTahunParam ?? "0");
+  const selectedYear =
+    Number.isFinite(parsedTahun) && yearsList.includes(parsedTahun)
+      ? parsedTahun
       : 0;
-  const initialMinRaw = Number(searchParams.get("min") ?? "0");
-  const initialMinValue =
-    Number.isFinite(initialMinRaw) && initialMinRaw > 0 ? initialMinRaw : 0;
-  const initialNodeParam = searchParams.get("node");
+  const parsedMin = Number(urlMinParam ?? "0");
+  const minValue =
+    Number.isFinite(parsedMin) && parsedMin > 0 ? parsedMin : 0;
+  const selectedNodeId = urlNodeParam ?? defaultSelectedId;
 
   const [viewMode, setViewMode] = useState<ViewMode>(
-    initialNodeParam ? "graf" : "auto"
+    urlNodeParam ? "graf" : "auto"
   );
   const [isDesktop, setIsDesktop] = useState(false);
   const [hasHydratedMedia, setHasHydratedMedia] = useState(false);
   const [graphEverMounted, setGraphEverMounted] = useState(
-    Boolean(initialNodeParam)
+    Boolean(urlNodeParam)
   );
-  const [filterTingkat, setFilterTingkat] =
-    useState<FilterTingkat>(initialTingkat);
-  const [selectedYear, setSelectedYear] = useState<number>(initialTahun);
-  const [minValue, setMinValue] = useState<number>(initialMinValue);
-  const [selectedNodeId, setSelectedNodeId] = useState<string | null>(
-    initialNodeParam ?? defaultSelectedId
-  );
-  const [focusNonce, setFocusNonce] = useState<number>(
-    initialNodeParam ? 1 : 0
-  );
+  const [prevUrlNode, setPrevUrlNode] = useState<string | null>(urlNodeParam);
+  const [focusNonce, setFocusNonce] = useState<number>(urlNodeParam ? 1 : 0);
 
   const [searchText, setSearchText] = useState("");
   const [searchOpen, setSearchOpen] = useState(false);
@@ -180,6 +178,13 @@ export function HomeInteractiveSection({
     getOnboardingVisibleSnapshot,
     getOnboardingServerSnapshot
   );
+
+  if (urlNodeParam !== prevUrlNode) {
+    setPrevUrlNode(urlNodeParam);
+    if (urlNodeParam) {
+      setFocusNonce((n) => n + 1);
+    }
+  }
 
   const sectionRef = useRef<HTMLElement | null>(null);
   const quickStripRef = useRef<HTMLDivElement | null>(null);
@@ -230,11 +235,13 @@ export function HomeInteractiveSection({
       if (next.min > 0) params.set("min", String(next.min));
       if (next.node) params.set("node", next.node);
       const qs = params.toString();
-      router.replace(qs ? `${pathname}?${qs}` : pathname, {
-        scroll: false,
-      });
+      const hash = typeof window !== "undefined" ? window.location.hash : "";
+      const nextUrl = qs ? `${pathname}?${qs}${hash}` : `${pathname}${hash}`;
+      if (typeof window !== "undefined") {
+        window.history.replaceState(null, "", nextUrl);
+      }
     },
-    [pathname, router]
+    [pathname]
   );
 
   const activeVisualTab: "graf" | "daftar" =
@@ -375,38 +382,34 @@ export function HomeInteractiveSection({
     filterTingkat !== "semua" || selectedYear > 0 || minValue > 0;
 
   const handleFilterTingkatChange = (next: FilterTingkat) => {
-    setFilterTingkat(next);
     syncUrlParams({
       tingkat: next,
       tahun: selectedYear,
       min: minValue,
-      node: effectiveSelectedNodeId,
+      node: urlNodeParam,
     });
   };
 
   const handleYearChange = (nextYear: number) => {
-    setSelectedYear(nextYear);
     syncUrlParams({
       tingkat: filterTingkat,
       tahun: nextYear,
       min: minValue,
-      node: effectiveSelectedNodeId,
+      node: urlNodeParam,
     });
   };
 
   const handleMinValueChange = (nextMin: number) => {
-    setMinValue(nextMin);
     syncUrlParams({
       tingkat: filterTingkat,
       tahun: selectedYear,
       min: nextMin,
-      node: effectiveSelectedNodeId,
+      node: urlNodeParam,
     });
   };
 
   const handleSelectNode = (nodeId: string, focusOnCanvas = false) => {
-    setSelectedNodeId(nodeId);
-    if (focusOnCanvas) {
+    if (focusOnCanvas && nodeId === urlNodeParam) {
       setFocusNonce((n) => n + 1);
     }
     syncUrlParams({
@@ -421,33 +424,27 @@ export function HomeInteractiveSection({
     setSearchText(node.label);
     setSearchOpen(false);
     setActiveSuggestionIdx(-1);
-    if (!visibleNodeIds.has(node.id)) {
-      setFilterTingkat("semua");
-      setSelectedYear(0);
-      setMinValue(0);
-    }
     setGraphEverMounted(true);
     setViewMode("graf");
-    setSelectedNodeId(node.id);
-    setFocusNonce((n) => n + 1);
     scrollConsoleIntoView();
+    const keepCurrentFilters = visibleNodeIds.has(node.id);
+    if (node.id === urlNodeParam) {
+      setFocusNonce((n) => n + 1);
+    }
     syncUrlParams({
-      tingkat: visibleNodeIds.has(node.id) ? filterTingkat : "semua",
-      tahun: visibleNodeIds.has(node.id) ? selectedYear : 0,
-      min: visibleNodeIds.has(node.id) ? minValue : 0,
+      tingkat: keepCurrentFilters ? filterTingkat : "semua",
+      tahun: keepCurrentFilters ? selectedYear : 0,
+      min: keepCurrentFilters ? minValue : 0,
       node: node.id,
     });
   };
 
   const handleResetFilter = () => {
-    setFilterTingkat("semua");
-    setSelectedYear(0);
-    setMinValue(0);
     syncUrlParams({
       tingkat: "semua",
       tahun: 0,
       min: 0,
-      node: defaultSelectedId,
+      node: null,
     });
   };
 
@@ -672,9 +669,8 @@ export function HomeInteractiveSection({
     <section
       ref={sectionRef}
       id="konsol-graf"
-      className="scroll-mt-20 rounded-[24px] bg-mint-frost p-3.5 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[32px] sm:p-4 lg:p-5"
+      className="scroll-mt-20 rounded-[28px] bg-mint-frost p-3.5 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-4 lg:rounded-[60px] lg:p-6"
     >
-      {/* Top header bar with borderless view toggle */}
       <div className="flex flex-col gap-2 border-b border-fog-border pb-3 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
           <h2 className="font-display text-[20px] font-extrabold leading-[1.12] tracking-[-0.03em] text-obsidian-shell sm:text-[22px]">
@@ -690,7 +686,7 @@ export function HomeInteractiveSection({
               type="button"
               onClick={handleDismissOnboarding}
               title="Klik untuk menutup panduan singkat"
-              className="inline-flex min-h-[32px] items-center gap-1.5 rounded-[56px] bg-pure-white px-3 py-1 text-[11px] font-bold text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white"
+              className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[56px] bg-pure-white px-3 py-1 text-[11px] font-bold text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white"
             >
               <span>Tip: Klik logo · Cek penjelasan · Draf PPID</span>
               <span aria-hidden="true" className="text-[13px] leading-none">
@@ -700,7 +696,6 @@ export function HomeInteractiveSection({
           )}
         </div>
 
-        {/* Borderless segmented tab switch matching mockupBacaPagu.pen */}
         <div
           role="tablist"
           aria-label="Mode tampilan konsol jaringan"
@@ -716,7 +711,7 @@ export function HomeInteractiveSection({
             tabIndex={activeVisualTab === "graf" ? 0 : -1}
             onClick={openGraphTab}
             onKeyDown={handleTabKeyDown}
-            className={`min-h-[40px] rounded-[56px] px-3.5 py-1.5 text-[12.5px] font-bold tracking-[-0.01em] transition-colors md:min-h-[34px] ${
+            className={`min-h-[44px] rounded-[56px] px-3.5 py-1.5 text-[12.5px] font-bold tracking-[-0.01em] transition-colors ${
               activeVisualTab === "graf"
                 ? "bg-neon-pulse text-obsidian-shell"
                 : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
@@ -734,7 +729,7 @@ export function HomeInteractiveSection({
             tabIndex={activeVisualTab === "daftar" ? 0 : -1}
             onClick={() => setViewMode("daftar")}
             onKeyDown={handleTabKeyDown}
-            className={`min-h-[40px] rounded-[56px] px-3.5 py-1.5 text-[12.5px] font-bold tracking-[-0.01em] transition-colors md:min-h-[34px] ${
+            className={`min-h-[44px] rounded-[56px] px-3.5 py-1.5 text-[12.5px] font-bold tracking-[-0.01em] transition-colors ${
               activeVisualTab === "daftar"
                 ? "bg-neon-pulse text-obsidian-shell"
                 : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
@@ -745,7 +740,6 @@ export function HomeInteractiveSection({
         </div>
       </div>
 
-      {/* Filter and search bar with borderless toggles */}
       <div className="mt-2.5 flex flex-col gap-2 xl:flex-row xl:items-center">
         <div className="relative min-w-[220px] flex-1">
           <label htmlFor="cari-node-graf" className="sr-only">
@@ -758,6 +752,11 @@ export function HomeInteractiveSection({
             aria-expanded={searchOpen && searchSuggestions.length > 0}
             aria-controls="saran-node-graf"
             aria-autocomplete="list"
+            aria-activedescendant={
+              searchOpen && activeSuggestionIdx >= 0
+                ? `saran-node-opt-${activeSuggestionIdx}`
+                : undefined
+            }
             value={searchText}
             onFocus={() => setSearchOpen(true)}
             onBlur={() => setTimeout(() => setSearchOpen(false), 150)}
@@ -806,6 +805,7 @@ export function HomeInteractiveSection({
                     key={node.id}
                     type="button"
                     role="option"
+                    id={`saran-node-opt-${idx}`}
                     aria-selected={idx === activeSuggestionIdx}
                     onMouseDown={(e) => {
                       e.preventDefault();
@@ -836,7 +836,6 @@ export function HomeInteractiveSection({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          {/* Borderless level filter tray */}
           <div
             role="group"
             aria-label="Filter tingkat perhatian"
@@ -850,7 +849,7 @@ export function HomeInteractiveSection({
                   type="button"
                   aria-pressed={selected}
                   onClick={() => handleFilterTingkatChange(option.value)}
-                  className={`min-h-[38px] rounded-[56px] px-3.5 py-1.5 text-[12.5px] font-bold transition-colors ${
+                  className={`min-h-[44px] rounded-[56px] px-3.5 py-1.5 text-[12.5px] font-bold transition-colors ${
                     selected
                       ? "bg-obsidian-shell text-pure-white"
                       : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
@@ -973,7 +972,7 @@ export function HomeInteractiveSection({
                       selectedNodeId={effectiveSelectedNodeId}
                       focusNonce={focusNonce}
                       isSample={isSample}
-                      onSelectNode={(id) => handleSelectNode(id)}
+                      onSelectNode={(id) => handleSelectNode(id, true)}
                       onResetFilter={handleResetFilter}
                     />
                   </GraphErrorBoundary>
@@ -981,6 +980,7 @@ export function HomeInteractiveSection({
                 <div className="lg:col-span-5 xl:col-span-4">
                   <GraphQuickPanel
                     selectedNode={selectedNode}
+                    indikatorConfig={indikatorConfig}
                     agencyMap={agencyMap}
                     agencyQuickDetails={agencyQuickDetails}
                     graph={graph}
@@ -989,7 +989,6 @@ export function HomeInteractiveSection({
                 </div>
               </div>
 
-              {/* Horizontal auto-scroll quick node strip (borderless, no multi-line overflow) */}
               {keyboardSelectableNodes.length > 0 && (
                 <div className="flex items-center gap-2 rounded-[16px] bg-pure-white px-3 py-1.5">
                   <span className="shrink-0 pl-1 text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
@@ -1000,7 +999,7 @@ export function HomeInteractiveSection({
                     type="button"
                     onClick={() => scrollQuickStrip(-1)}
                     aria-label="Geser daftar cepat ke kiri"
-                    className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-[56px] bg-mint-frost text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:inline-flex"
+                    className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-[56px] bg-mint-frost text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:inline-flex"
                   >
                     <svg
                       aria-hidden="true"
@@ -1037,7 +1036,7 @@ export function HomeInteractiveSection({
                           type="button"
                           aria-pressed={isSelected}
                           onClick={() => handleSelectNode(node.id, true)}
-                          className={`inline-flex min-h-[40px] shrink-0 snap-center items-center gap-2 rounded-[56px] px-3.5 py-1.5 text-[12px] font-bold whitespace-nowrap transition-colors ${
+                          className={`inline-flex min-h-[44px] shrink-0 snap-center items-center gap-2 rounded-[56px] px-3.5 py-1.5 text-[12px] font-bold whitespace-nowrap transition-colors ${
                             isSelected
                               ? "bg-obsidian-shell text-pure-white"
                               : "bg-mint-frost text-obsidian-shell hover:bg-mint-whisper"
@@ -1067,7 +1066,7 @@ export function HomeInteractiveSection({
                     type="button"
                     onClick={() => scrollQuickStrip(1)}
                     aria-label="Geser daftar cepat ke kanan"
-                    className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-[56px] bg-mint-frost text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:inline-flex"
+                    className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-[56px] bg-mint-frost text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:inline-flex"
                   >
                     <svg
                       aria-hidden="true"

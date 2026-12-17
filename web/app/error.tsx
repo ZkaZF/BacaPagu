@@ -10,7 +10,7 @@ interface ErrorPageProps {
 export default function GlobalError({ reset }: ErrorPageProps) {
   return (
     <main className="mx-auto flex max-w-[1200px] flex-col items-center justify-center px-4 py-20 text-center sm:px-6">
-      <div className="max-w-lg space-y-5 rounded-[28px] bg-mint-frost p-8 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[48px] sm:p-12">
+      <div className="max-w-lg space-y-5 rounded-[28px] bg-mint-frost p-8 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-12 lg:rounded-[60px]">
         <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-graphite-fill">
           TERJADI GANGGUAN TAMPILAN
         </p>

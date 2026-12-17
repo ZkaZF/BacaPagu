@@ -29,7 +29,7 @@ export class GraphErrorBoundary extends Component<
           className="flex min-h-[440px] flex-col items-center justify-center gap-4 rounded-[20px] bg-deep-abyss p-6 text-center text-pure-white"
         >
           <p className="font-display text-[20px] font-extrabold text-pure-white">
-            Kanvas graf gagal dimuat
+            Peta jaringan gagal dimuat
           </p>
           <p className="max-w-md text-[14px] font-medium leading-[1.55] text-fog-border">
             Terjadi kendala saat merender peta jaringan pada browser Anda. Anda

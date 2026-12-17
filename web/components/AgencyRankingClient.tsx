@@ -72,8 +72,7 @@ export function AgencyRankingClient({
   }, [agencies, filterTingkat, query, sortAsc, sortBy]);
 
   return (
-    <section className="rounded-[24px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[36px] sm:p-6">
-      {/* Borderless filter & sort toolbar */}
+    <section className="rounded-[28px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-6 lg:rounded-[60px] lg:p-8">
       <div className="flex flex-col gap-3 border-b border-fog-border pb-4 lg:flex-row lg:items-end lg:justify-between">
         <div className="space-y-1.5">
           <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
@@ -99,7 +98,7 @@ export function AgencyRankingClient({
                   type="button"
                   aria-pressed={active}
                   onClick={() => setFilterTingkat(item.value)}
-                  className={`min-h-[42px] rounded-[56px] px-4 py-2 text-[13px] font-bold transition-colors ${
+                  className={`min-h-[44px] rounded-[56px] px-4 py-2 text-[13px] font-bold transition-colors ${
                     active
                       ? "bg-obsidian-shell text-pure-white"
                       : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
@@ -157,7 +156,7 @@ export function AgencyRankingClient({
                     type="button"
                     aria-pressed={active}
                     onClick={() => handleSort(opt.key)}
-                    className={`min-h-[42px] rounded-[56px] px-4 py-2 text-[13px] font-bold transition-colors ${
+                    className={`min-h-[44px] rounded-[56px] px-4 py-2 text-[13px] font-bold transition-colors ${
                       active
                         ? "bg-neon-pulse text-obsidian-shell"
                         : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
@@ -213,7 +212,6 @@ export function AgencyRankingClient({
         </div>
       ) : (
         <>
-          {/* Mobile & narrow-tablet cards (zero horizontal clipping) */}
           <div className="mt-5 grid gap-4 lg:hidden">
             {rows.map((agency) => {
               const skorVal = agency.skor ?? 0;
@@ -310,7 +308,6 @@ export function AgencyRankingClient({
             })}
           </div>
 
-          {/* Desktop ranking table */}
           <div className="scroll-rail mt-3.5 hidden overflow-x-auto rounded-[18px] bg-pure-white lg:block">
             <table className="w-full border-collapse text-left text-[13.5px]">
               <caption className="sr-only">
@@ -406,14 +403,14 @@ export function AgencyRankingClient({
                         <div className="inline-flex items-center gap-2">
                           <Link
                             href={`/graf?node=${encodeURIComponent(agency.id)}`}
-                            className="inline-flex min-h-[40px] items-center rounded-[56px] bg-mint-frost px-3.5 py-2 text-[12.5px] font-bold text-obsidian-shell transition-colors hover:bg-mint-whisper"
+                            className="inline-flex min-h-[44px] items-center rounded-[56px] bg-mint-frost px-3.5 py-2 text-[12.5px] font-bold text-obsidian-shell transition-colors hover:bg-mint-whisper"
                           >
                             Graf
                           </Link>
                           <Link
                             href={`/instansi/${agency.id}`}
                             aria-label={`Lihat detail ${agency.nama}`}
-                            className="inline-flex min-h-[40px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                            className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-opacity hover:opacity-90"
                           >
                             Detail
                           </Link>

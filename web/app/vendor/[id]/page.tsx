@@ -161,7 +161,7 @@ export default async function VendorDetailPage({
         </div>
       </section>
 
-      <section className="rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[48px] sm:p-10">
+      <section className="rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-10 lg:rounded-[60px]">
         <div className="space-y-1.5 border-b border-fog-border pb-6">
           <h2 className="font-display text-[24px] font-extrabold tracking-[-0.025em] text-obsidian-shell sm:text-[32px]">
             Instansi Pemberi Kerja

@@ -126,26 +126,25 @@ export default function MetodologiPage() {
           </p>
         </div>
 
-        {/* Borderless quick-jump bar */}
         <nav
           aria-label="Lompat ke bagian metodologi"
           className="no-scrollbar flex w-fit max-w-full shrink-0 items-center gap-1 overflow-x-auto rounded-[56px] bg-deep-abyss p-1"
         >
           <a
             href="#indikator"
-            className="inline-flex min-h-[38px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
           >
             Rumus &amp; Tabel
           </a>
           <a
             href="#glosarium"
-            className="inline-flex min-h-[38px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
           >
             Glosarium
           </a>
           <a
             href="#sumber-data"
-            className="inline-flex min-h-[38px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
           >
             Sumber &amp; JSON
           </a>
@@ -154,7 +153,7 @@ export default function MetodologiPage() {
 
       <section
         id="indikator"
-        className="scroll-mt-24 rounded-[24px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:rounded-[36px] sm:p-6"
+        className="scroll-mt-24 rounded-[28px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-6 lg:rounded-[60px] lg:p-8"
       >
         <div className="flex flex-col gap-1 border-b border-fog-border pb-3.5 sm:flex-row sm:items-baseline sm:justify-between">
           <h2 className="font-display text-[22px] font-extrabold tracking-[-0.03em] text-obsidian-shell sm:text-[26px]">
@@ -192,7 +191,6 @@ export default function MetodologiPage() {
           </div>
         </div>
 
-        {/* Mobile-friendly indicator cards (no horizontal cut-off on 360px) */}
         <div className="mt-6 grid gap-4 lg:hidden">
           {indikatorRows.map((row) => (
             <article key={row.kode} className="rounded-[20px] bg-pure-white p-5">
@@ -253,7 +251,6 @@ export default function MetodologiPage() {
           ))}
         </div>
 
-        {/* Desktop table */}
         <div className="scroll-rail mt-4 hidden overflow-x-auto rounded-[16px] bg-pure-white lg:block">
           <table className="w-full border-collapse text-left text-[13px]">
             <caption className="sr-only">
