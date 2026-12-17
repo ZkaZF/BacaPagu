@@ -245,7 +245,11 @@ Data 2019–2023 sudah diproses: 36 pemda, 22.762 paket, total nilai Rp33.918.37
 
 - Alasan rentang: berkas 2024 hanya 2.629 baris dan 2025 hanya 1 baris (§1), jadi tidak cukup untuk tren.
 - Aturan pipeline: tahun tender = tahun berkas; `ocid` yang sama di dua berkas hanya dipakai sekali; nama vendor disatukan lintas tahun (155 nama digabung, 184 nama mirip tidak digabung); pagu RUP hanya dibandingkan bila rencananya ada di berkas tahun yang sama.
-- Skor dan indikator dihitung atas seluruh rentang tahun. Tren per tahun hanya jumlah paket dan total nilai (`per_tahun`).
+- **Tahun fokus 2023 (keputusan PM, review PR #27, Opsi B).** `indikator`, `skor`, `tingkat`, dan penanda `dominan` pada graf dihitung hanya dari tahun fokus 2023 (`TAHUN_FOKUS` di `export.py`): satu-satunya tahun dengan pagu RUP lengkap dan sudah diaudit ke LPSE. Jadi `indikator[*].n` mengikuti paket 2023 (mis. Kab. Demak n = 11, Kab. Kebumen n = 3 yang berstatus `sampel_kurang`).
+- Ringkasan lain mencakup 2019–2023: `n_paket`, `total_nilai`, `per_tahun`, `top_vendor`, `paket_terbesar`, `vendor/*.json`, serta node dan edge graf (`value`, `count`, `tahun`). `per_tahun` hanya berisi `tahun`, `n`, `nilai`; indikator per tahun tidak ditambahkan (menghindari `contract-change`).
+- Vendor yang dominan pada 2023 (porsi >= `konsentrasi.lo` dari nilai tender 2023, pemda dengan >= `n_min` paket 2023) selalu dimasukkan ke graf, walau tidak termasuk 5 besar atau 10 paket terbesar lintas tahun.
+- Alasan tidak memakai gabungan 5 tahun: porsi vendor terbesar (I1) seluruh 36 pemda turun ke 0,0309–0,1549, semuanya di bawah `konsentrasi.lo` = 0,25. Akibatnya 36/36 pemda berskor I1 0,0, 29/36 berskor akhir 0, tidak ada pemda berstatus tinggi, dan 0 dari 952 relasi di graf berstatus dominan.
+- `gabung_tahun` (`ingest.py`): berkas dibaca berurutan 2019 → 2023. Bila `ocid` yang sama ada di dua berkas, yang dipertahankan adalah berkas yang dibaca lebih dulu (tahun lebih awal). Irisan 2023 sudah diverifikasi utuh (3.154 paket, Rp4.685.945.684.584), jadi urutan `TAHUN_DATA` tidak dibalik dan angka tabel di bawah serta audit 2019–2022 tetap konsisten.
 - Angka di §1–§7 dan lampiran adalah hasil untuk 2023 saja, kecuali disebut lain.
 
 | Tahun | Baris `main.csv` | Tender Jateng sebelum dibersihkan | Pemda | Pagu RUP | Tender dibuang | Paket dipakai |
@@ -258,7 +262,7 @@ Data 2019–2023 sudah diproses: 36 pemda, 22.762 paket, total nilai Rp33.918.37
 
 - Cek HPS vs pagu tidak berjalan pada 2019 dan kemungkinan terbatas pada 2020, sehingga pembersihan antartahun tidak setara.
 - Perbedaan jumlah paket antartahun belum tentu perubahan nyata; kelengkapan sumber per tahun belum dibuktikan.
-- Sebaran tingkat bila skor dihitung gabungan 5 tahun: 35 rendah, 1 sedang, 0 tinggi (menunggu keputusan PM).
+- Sebaran tingkat (tahun fokus 2023): 30 Rendah, 4 Sedang (Kab. Banjarnegara 58, Kab. Pekalongan 49, Kota Tegal 40, Kab. Purworejo 35), 1 Tinggi (Kab. Demak 73), 1 tanpa skor (Kab. Kebumen, `sampel_kurang`), dengan 13 relasi dominan di graf. Sama dengan sebaran kalibrasi §7. Sebagai pembanding, skor gabungan 5 tahun: 35 Rendah, 1 Sedang, 0 Tinggi.
 
 ### Audit sampel 12 paket 2019–2022 (`random_state=42`, 3 per tahun)
 Dicek 16 Des 2026 lewat tab Pengumuman, Pemenang, dan Pemenang Berkontrak di LPSE.
