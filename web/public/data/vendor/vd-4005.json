@@ -1,0 +1,61 @@
+{
+  "id": "vd-4005",
+  "nama": "CV. YUDHA PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 10789332596,
+  "rasio_rata_rata": 0.9214,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 6088295735
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 2305919429
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 2188031986
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 207085446
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Sekararum - Dresi",
+      "agency_id": "ag-0022",
+      "nilai": 6088295735,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Trotoar dan Drainase Jl. Gajah Mada Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 2188031986,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Tambaksari - Tanjunganom",
+      "agency_id": "ag-0013",
+      "nilai": 1437068781,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Surokonto - Nguwok (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 868850648,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Tempat Parkir Sepeda Motor",
+      "agency_id": "ag-0031",
+      "nilai": 207085446,
+      "tahun": 2019
+    }
+  ]
+}

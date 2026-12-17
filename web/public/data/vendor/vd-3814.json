@@ -1,0 +1,76 @@
+{
+  "id": "vd-3814",
+  "nama": "CV. Tunggal Tri Perkasa",
+  "n_kontrak": 14,
+  "total_nilai": 13027018000,
+  "rasio_rata_rata": 0.7528,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 14,
+      "nilai": 13027018000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Bleki 1 dan 2",
+      "agency_id": "ag-0025",
+      "nilai": 5940691000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Celep - Juron",
+      "agency_id": "ag-0025",
+      "nilai": 1374195000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kriwen - Pojok",
+      "agency_id": "ag-0025",
+      "nilai": 1324457000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Alasombo - Sanggang",
+      "agency_id": "ag-0025",
+      "nilai": 673847000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Songgorunggi - Malangsari",
+      "agency_id": "ag-0025",
+      "nilai": 612891000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Dompilan-Gawangan",
+      "agency_id": "ag-0025",
+      "nilai": 577445000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangmojo - Sirahan",
+      "agency_id": "ag-0025",
+      "nilai": 466561000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Tiga Negeri",
+      "agency_id": "ag-0025",
+      "nilai": 378023000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Menggah - Mondokan Desa Pranan, Kec. Polokarto",
+      "agency_id": "ag-0025",
+      "nilai": 365789000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Parangjoro - Bulakrejo",
+      "agency_id": "ag-0025",
+      "nilai": 356748000,
+      "tahun": 2023
+    }
+  ]
+}

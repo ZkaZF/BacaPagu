@@ -1,0 +1,34 @@
+{
+  "id": "vd-3019",
+  "nama": "cv. putri pantura",
+  "n_kontrak": 3,
+  "total_nilai": 1204821702,
+  "rasio_rata_rata": 0.8754,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 1204821702
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kramatsari III Lanjutan",
+      "agency_id": "ag-0031",
+      "nilai": 664433000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Saluran Pematus Jalan Sekitar TPI",
+      "agency_id": "ag-0031",
+      "nilai": 285265245,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan rob jalan jlamprang untuk drainase dengan tutupnya",
+      "agency_id": "ag-0031",
+      "nilai": 255123457,
+      "tahun": 2020
+    }
+  ]
+}

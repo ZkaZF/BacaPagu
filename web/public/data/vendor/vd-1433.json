@@ -1,0 +1,40 @@
+{
+  "id": "vd-1433",
+  "nama": "CV. FARRUL PUTRA PRATAMA",
+  "n_kontrak": 4,
+  "total_nilai": 3334271500,
+  "rasio_rata_rata": 0.863,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 4,
+      "nilai": 3334271500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Hydro Teraphy DTW Guci",
+      "agency_id": "ag-0026",
+      "nilai": 1377177000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 2 Balapulang 6 Ruang(DAK), Rehabilitasi Ruang Laboratorium IPA SMP Negeri 2 Balapulang 1 Ruang (DAK), Rehabilitasi Ruang Perpustakaan SMP Negeri 2 Balapulang 1 Ruang(DAK), Rehabilitasi Ruang Tata Usaha  SMP Negeri 2 Balapulang 1 Ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1197608500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran / Peningkatan Jalan Bogares - Pangkah",
+      "agency_id": "ag-0026",
+      "nilai": 464486000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SD Negeri Pagerbarang 04, Rehabilitasi MCK/Sanitasi SD Negeri Pagerbarang 04 - DAK",
+      "agency_id": "ag-0026",
+      "nilai": 295000000,
+      "tahun": 2022
+    }
+  ]
+}

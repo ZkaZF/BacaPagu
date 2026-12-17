@@ -1,0 +1,34 @@
+{
+  "id": "vd-4082",
+  "nama": "eling wong tua",
+  "n_kontrak": 3,
+  "total_nilai": 2846918559,
+  "rasio_rata_rata": 0.9989,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 2846918559
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kebasen - sawangan Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1148904084,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Margasana - Tipar Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 999128971,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pancasan - Sawangan",
+      "agency_id": "ag-0002",
+      "nilai": 698885504,
+      "tahun": 2019
+    }
+  ]
+}

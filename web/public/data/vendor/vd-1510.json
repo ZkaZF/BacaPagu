@@ -1,22 +1,52 @@
 {
   "id": "vd-1510",
-  "nama": "PT. JAYA KARYA KONTRUKSI",
-  "n_kontrak": 1,
-  "total_nilai": 19714666883,
-  "rasio_rata_rata": 0.9594,
+  "nama": "CV GENTAR JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 2393613820,
+  "rasio_rata_rata": 0.8212,
   "instansi": [
     {
-      "agency_id": "ag-0006",
-      "n": 1,
-      "nilai": 19714666883
+      "agency_id": "ag-0003",
+      "n": 6,
+      "nilai": 2393613820
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Kretek - Kaligua (DAK)",
-      "agency_id": "ag-0006",
-      "nilai": 19714666883,
+      "nama": "Rehabilitasi Jl. Surodadi - Pujud Kecamatan Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 815565260,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Jaringan Irigasi Posong Ds. Posong Kec. Tulis",
+      "agency_id": "ag-0003",
+      "nilai": 503809715,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Cempereng  Pertigaan Botolambat Kecamatan Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 412412489,
       "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Irigasi Kali Arus Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 288205883,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Bendungan Kali Sente Desa Plumbon",
+      "agency_id": "ag-0003",
+      "nilai": 191893268,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi saluran irigasi Sarangan desa Madugowongjati Kecamatan Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 181727205,
+      "tahun": 2021
     }
   ]
 }

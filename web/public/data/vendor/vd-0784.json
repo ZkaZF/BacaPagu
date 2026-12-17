@@ -1,0 +1,111 @@
+{
+  "id": "vd-0784",
+  "nama": "CV. BAROKAH UTAMA SAKTI",
+  "n_kontrak": 11,
+  "total_nilai": 17538817207,
+  "rasio_rata_rata": 0.9595,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 8429948867
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3616256490
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 1500174500
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1308179400
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 860200000
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 751779600
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 664398350
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 407880000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan alat berat",
+      "agency_id": "ag-0001",
+      "nilai": 8429948867,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bantuan Sosial yang diserahkan kepada masyarakat/pihak ketiga berupa stimulan jamban sehat (Brebes, Pemalang, Demak, Blora, Grobogan, Rembang)",
+      "agency_id": "ag-0036",
+      "nilai": 2049375240,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bantuan Sosial Barang Yang akan diserahkan Kepada Pihak Ketiga/Masyarakat (Banjarnegara, Kebumen, Purworejo, Temanggung, Wonosobo)",
+      "agency_id": "ag-0036",
+      "nilai": 1566881250,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan cold storage limbah medis",
+      "agency_id": "ag-0011",
+      "nilai": 1308179400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Cold Storage Limbah Medis",
+      "agency_id": "ag-0015",
+      "nilai": 1143450000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mini Vibrator Tandem Roller 1000 kg",
+      "agency_id": "ag-0029",
+      "nilai": 860200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Pangan",
+      "agency_id": "ag-0033",
+      "nilai": 664398350,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN MOBIL PROMKES-MOBIL PROMOSI KESEHATAN",
+      "agency_id": "ag-0016",
+      "nilai": 407880000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Kendaraan Bermotor/Angkutan Barang (Truk)",
+      "agency_id": "ag-0012",
+      "nilai": 379500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bantuan Sosial diserahkan kepada pihak ketiga / masyarakat berupa KUBE E Warung",
+      "agency_id": "ag-0012",
+      "nilai": 372279600,
+      "tahun": 2019
+    }
+  ]
+}

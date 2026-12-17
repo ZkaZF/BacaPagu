@@ -1,0 +1,34 @@
+{
+  "id": "vd-3600",
+  "nama": "CV. SURYA KENDAGA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 2615565441,
+  "rasio_rata_rata": 0.9848,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 2615565441
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Workshop IKM Pengolahan Kopi Desa Banyuanyar Kec. Ampel (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 1472833890,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Lingkungan Gedung Kantor Dinas Perumahan dan Kawasan Permukiman Kabupaten Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 646759913,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ngangkruk-Brongkos",
+      "agency_id": "ag-0005",
+      "nilai": 495971638,
+      "tahun": 2019
+    }
+  ]
+}

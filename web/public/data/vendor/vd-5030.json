@@ -1,0 +1,50 @@
+{
+  "id": "vd-5030",
+  "nama": "PT. KOKOH PRIMA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 31646558629,
+  "rasio_rata_rata": 0.8309,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 18547434488
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 9605076164
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 3494047977
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan TPI Karangmangu - Temperak Kec. Sarang",
+      "agency_id": "ag-0022",
+      "nilai": 18547434488,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bajomulyo, Kec. Juwana Kab. Pati",
+      "agency_id": "ag-0017",
+      "nilai": 5947783566,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Guwo Pancur - Kayen, Kec. Kayen Kab. Pati",
+      "agency_id": "ag-0017",
+      "nilai": 3657292598,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN PASAR AYAM",
+      "agency_id": "ag-0032",
+      "nilai": 3494047977,
+      "tahun": 2019
+    }
+  ]
+}

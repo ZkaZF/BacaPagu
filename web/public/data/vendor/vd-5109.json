@@ -1,0 +1,40 @@
+{
+  "id": "vd-5109",
+  "nama": "PT. MEDIA SARANA AKSES",
+  "n_kontrak": 4,
+  "total_nilai": 16454083701,
+  "rasio_rata_rata": 0.9618,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 16454083701
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadan dan Pemasangan Jaringan Fiber Optic Segmen 3",
+      "agency_id": "ag-0036",
+      "nilai": 5306816240,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Jaringan Fiber Optic Segmen 4",
+      "agency_id": "ag-0036",
+      "nilai": 4237036870,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Backbone Fiber Optic",
+      "agency_id": "ag-0036",
+      "nilai": 3774541221,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Jaringan Fiber Optic Segmen 2",
+      "agency_id": "ag-0036",
+      "nilai": 3135689370,
+      "tahun": 2019
+    }
+  ]
+}

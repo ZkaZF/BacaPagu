@@ -1,34 +1,81 @@
 {
   "id": "vd-0133",
-  "nama": "CV.ANGGITA TEHNIK",
-  "n_kontrak": 3,
-  "total_nilai": 1848725373,
-  "rasio_rata_rata": 0.8176,
+  "nama": "Berkah Bersama",
+  "n_kontrak": 16,
+  "total_nilai": 39363238374,
+  "rasio_rata_rata": 0.9118,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 3,
-      "nilai": 1848725373
+      "agency_id": "ag-0016",
+      "n": 14,
+      "nilai": 31555907374
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 7807331000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi D.I. Cibeet (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 771315611,
+      "nama": "Penataan Sarana Prasarana Daya Tarik Wisata Taman Wisata Air Kalibening",
+      "agency_id": "ag-0016",
+      "nilai": 9953936336,
       "tahun": 2023
     },
     {
-      "nama": "Revitalisasi SDN Kubangkangkung 06 Kec Kawunganten (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 694188051,
+      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Secang",
+      "agency_id": "ag-0016",
+      "nilai": 6419538104,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Saluran Pembuang Kali Jagang (337) Perbatasan Karangjengkol-Ciwuni",
-      "agency_id": "ag-0007",
-      "nilai": 383221711,
-      "tahun": 2023
+      "nama": "DAK Fisik - Pembangunan Amenitas Taman Wisata Sejarah Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 4814764000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Rehab Puskesmas Secang 2",
+      "agency_id": "ag-0016",
+      "nilai": 3917231944,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Taman Wisata Religi",
+      "agency_id": "ag-0032",
+      "nilai": 2992567000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Salam",
+      "agency_id": "ag-0016",
+      "nilai": 2313926027,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Rumah Dinas Kepala Kejaksaan Negeri Kabupaten",
+      "agency_id": "ag-0016",
+      "nilai": 1664113740,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung Kantor Setda",
+      "agency_id": "ag-0016",
+      "nilai": 1599962076,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung  Kantor - Pengembangan Puskesmas Grabag 1",
+      "agency_id": "ag-0016",
+      "nilai": 1468508170,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Sarana dan Prasarana Daya Tarik Wisata Pemandian Air Hangat Candi Umbul",
+      "agency_id": "ag-0016",
+      "nilai": 1441169394,
+      "tahun": 2019
     }
   ]
 }

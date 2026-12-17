@@ -1,0 +1,44 @@
+{
+  "id": "vd-3716",
+  "nama": "CV. TIGA SEKAWAN UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 2828432994,
+  "rasio_rata_rata": 0.8069,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1255576000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 991992994
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 580864000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemeliharaan Gedung dan Bangunan - Renovasi Atap Selasar Utara IRNA 1 dan Penunjang Non Medis",
+      "agency_id": "ag-0036",
+      "nilai": 1255576000,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP PUTRA BANGSA BANTARKAWUNG",
+      "agency_id": "ag-0006",
+      "nilai": 991992994,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SD Negeri Rembul 03 Kec. Bojong, 3 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 580864000,
+      "tahun": 2023
+    }
+  ]
+}

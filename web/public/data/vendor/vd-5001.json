@@ -1,0 +1,62 @@
+{
+  "id": "vd-5001",
+  "nama": "PT. KARYA BARATA SAKTI",
+  "n_kontrak": 6,
+  "total_nilai": 47391620914,
+  "rasio_rata_rata": 0.8264,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 4,
+      "nilai": 33322018818
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 10469164657
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 3600437439
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kapasitas Ruas Jalan Ujunggede - Blimbing",
+      "agency_id": "ag-0019",
+      "nilai": 15904188354,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN KEBONAGUNG - Bts.Kab.BATANG (Kab. Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 10469164657,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Comal - Tumbal",
+      "agency_id": "ag-0019",
+      "nilai": 6930313730,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan DI Pandjaitan",
+      "agency_id": "ag-0019",
+      "nilai": 5688028610,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Purwoharjo - Gintung dan Jalan Purwoharjo - Susukan",
+      "agency_id": "ag-0019",
+      "nilai": 4799488124,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bubak - Wiyoro dan Wiyoro - Cangkring",
+      "agency_id": "ag-0018",
+      "nilai": 3600437439,
+      "tahun": 2020
+    }
+  ]
+}

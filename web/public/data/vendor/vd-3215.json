@@ -1,0 +1,73 @@
+{
+  "id": "vd-3215",
+  "nama": "CV.SAHABAT",
+  "n_kontrak": 7,
+  "total_nilai": 3671352130,
+  "rasio_rata_rata": 0.7994,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 1247663288
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 3,
+      "nilai": 1179207000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 710926842
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 533555000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP Negeri 1 Ngadirejo",
+      "agency_id": "ag-0027",
+      "nilai": 954382337,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Kejaksaan Negeri Batang (lanjutan)",
+      "agency_id": "ag-0003",
+      "nilai": 710926842,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan BPP Kaligondang",
+      "agency_id": "ag-0020",
+      "nilai": 608831000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Mebeler/Perabot Ruang Laboratorium Komputer dan Ruang Perpustakaan (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 533555000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Perpipaan Perdesaan Desa Nangkasawit Kecamatan Kejobong",
+      "agency_id": "ag-0020",
+      "nilai": 374042000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Toilet SMP Negeri 1 Ngadirejo",
+      "agency_id": "ag-0027",
+      "nilai": 293280951,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Pekiringan Kecamatan Karangmoncol",
+      "agency_id": "ag-0020",
+      "nilai": 196334000,
+      "tahun": 2022
+    }
+  ]
+}

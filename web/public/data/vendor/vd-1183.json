@@ -1,0 +1,46 @@
+{
+  "id": "vd-1183",
+  "nama": "CV DANADIPA",
+  "n_kontrak": 5,
+  "total_nilai": 23237306022,
+  "rasio_rata_rata": 0.9667,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 5,
+      "nilai": 23237306022
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Sigambir - Kalikamal",
+      "agency_id": "ag-0006",
+      "nilai": 10060114785,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Koridor Jl. P. Diponegoro",
+      "agency_id": "ag-0006",
+      "nilai": 9599211175,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pamengger - Kramat Kec. Jatibarang Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1974599566,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Cimohong Kec. Bulakamba - Kemurang Wetan Kec. Tanjung",
+      "agency_id": "ag-0006",
+      "nilai": 963822248,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Cisereuh Kec. Ketanggungan",
+      "agency_id": "ag-0006",
+      "nilai": 639558248,
+      "tahun": 2019
+    }
+  ]
+}

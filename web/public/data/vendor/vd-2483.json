@@ -1,0 +1,39 @@
+{
+  "id": "vd-2483",
+  "nama": "cv.muliajaya",
+  "n_kontrak": 3,
+  "total_nilai": 8202052540,
+  "rasio_rata_rata": 0.9649,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 4975138080
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 3226914460
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kain Seragam SMP/MTs Negeri/Swasta Kegiatan Penyediaan Biaya Personil Peserta Didik Sekolah Menengah Pertama pada Tahun Anggaran 2021",
+      "agency_id": "ag-0028",
+      "nilai": 4975138080,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Pakaian Dinas Harian dan atributnya",
+      "agency_id": "ag-0013",
+      "nilai": 2082053600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Seragam Agen Kebangsaan",
+      "agency_id": "ag-0013",
+      "nilai": 1144860860,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vd-5193",
+  "nama": "PT. NGUDI MULYO UTOMO",
+  "n_kontrak": 5,
+  "total_nilai": 1911000666,
+  "rasio_rata_rata": 0.9664,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1462427666
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 448573000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Abonemen di Kecamatan Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 460351552,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN SALURAN JALAN S. PARMAN",
+      "agency_id": "ag-0023",
+      "nilai": 448573000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Abonemen di Kecamatan Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 384107742,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemasangan Lampu Tenaga Surya Di Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 383681283,
+      "tahun": 2019
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang Kec. Cimanggu; Meterisasi LPJU Kec. Cimanggu, Ds. Cisalak, Dsn. Ciberong)",
+      "agency_id": "ag-0007",
+      "nilai": 234287089,
+      "tahun": 2020
+    }
+  ]
+}

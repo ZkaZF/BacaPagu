@@ -1,0 +1,40 @@
+{
+  "id": "vd-5188",
+  "nama": "PT.NELAPUTRIBANJARAN",
+  "n_kontrak": 4,
+  "total_nilai": 16199558536,
+  "rasio_rata_rata": 0.9261,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 16199558536
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Warung Batok - Panulisan (96) Kec. Dayeuhluhur",
+      "agency_id": "ag-0007",
+      "nilai": 4730965751,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Moncolimo - Dayeuhluhur (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 4642274910,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Cigaru - Nyakra Kec. Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 4505670872,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Tebing Saluran Pembuang Ciseda Desa Sindangsari (Saluran Pembuang Cisea (245), Saluran Pembuang Cikalong (493), Saluran Pembuang Ciguling (261)) Kecamatan Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 2320647003,
+      "tahun": 2019
+    }
+  ]
+}

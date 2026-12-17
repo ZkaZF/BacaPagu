@@ -1,0 +1,40 @@
+{
+  "id": "vd-2507",
+  "nama": "CV. MULYO HUTOMO",
+  "n_kontrak": 4,
+  "total_nilai": 1315170040,
+  "rasio_rata_rata": 0.9951,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 1315170040
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Yang Akan Diserahkan Kepada Masyarakat - Pembangunan/Rehabilitasi Sarpras Unit Pembenihan Rakyat (UPR) Kepada Kelompok Maju Makmur Desa Pamongan Kecamatan Guntur (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 370400802,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Yang Akan Diserahkan Kepada Masyarakat - Pembangunan/Rehabilitasi Sarpras Unit Pembenihan Rakyat (UPR) Kepada Kelompok Ulam Sari Desa Karangawen Kecamatan Karangawen (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 370320769,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Desa Kerangkulon Kecamatan Wonosalam Demak",
+      "agency_id": "ag-0008",
+      "nilai": 296712472,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Bakung - Mlaten Kecamatan Mijen",
+      "agency_id": "ag-0008",
+      "nilai": 277735997,
+      "tahun": 2021
+    }
+  ]
+}

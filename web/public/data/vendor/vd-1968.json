@@ -1,0 +1,34 @@
+{
+  "id": "vd-1968",
+  "nama": "CV. KARYA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 2090370000,
+  "rasio_rata_rata": 0.9798,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 2090370000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sengare - Jolotigo",
+      "agency_id": "ag-0018",
+      "nilai": 953941000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Guru, Tata Usaha dan Kepala Sekolah SMP NEGERI 2 KARANGANYAR",
+      "agency_id": "ag-0018",
+      "nilai": 593744000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik beserta Perabotnya dan Toilet (Jamban) beserta Sanitasinya SKB Kabupaten Pekalongan Desa Pekiringan Alit Kecamatan Kajen (DAK)",
+      "agency_id": "ag-0018",
+      "nilai": 542685000,
+      "tahun": 2023
+    }
+  ]
+}

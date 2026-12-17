@@ -1,0 +1,70 @@
+{
+  "id": "vd-2917",
+  "nama": "Cv. Putra Agung",
+  "n_kontrak": 9,
+  "total_nilai": 6054695992,
+  "rasio_rata_rata": 0.9433,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 9,
+      "nilai": 6054695992
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi/Penambahan Ruang Puskesmas Karangdadap",
+      "agency_id": "ag-0018",
+      "nilai": 1359421000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Gedung SMP Satap Luragung",
+      "agency_id": "ag-0018",
+      "nilai": 946946947,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jalan Lingkar Gejlig",
+      "agency_id": "ag-0018",
+      "nilai": 854854857,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru dan Rehabilitasi Ruang Kelas SD NEGERI 02 PEKIRINGANALIT",
+      "agency_id": "ag-0018",
+      "nilai": 592904000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kwasen - Kaibahan",
+      "agency_id": "ag-0018",
+      "nilai": 578265420,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyempurnaan Gedung AKN Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 535535536,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru/Kepala Sekolah/TU SD NEGERI 02 KWASEN",
+      "agency_id": "ag-0018",
+      "nilai": 399231000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Karangjompo - Mulyorejo",
+      "agency_id": "ag-0018",
+      "nilai": 398615747,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban) SD Negeri Bantarkulon",
+      "agency_id": "ag-0018",
+      "nilai": 388921485,
+      "tahun": 2021
+    }
+  ]
+}

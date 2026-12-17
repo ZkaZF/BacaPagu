@@ -1,0 +1,34 @@
+{
+  "id": "vd-3960",
+  "nama": "Cv. Willys nusantara",
+  "n_kontrak": 3,
+  "total_nilai": 1285518295,
+  "rasio_rata_rata": 0.972,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1285518295
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perluasan Jaringan Perpipaan Desa Cabak Kecamatan Jiken",
+      "agency_id": "ag-0004",
+      "nilai": 564467726,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Embung Kelurahan Kunduran  Kec. Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 449379817,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Temurejo Kecamatan Blora (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 271670752,
+      "tahun": 2021
+    }
+  ]
+}

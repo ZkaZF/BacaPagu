@@ -1,0 +1,39 @@
+{
+  "id": "vd-0857",
+  "nama": "CV.BERKAH SOLO",
+  "n_kontrak": 3,
+  "total_nilai": 3865465620,
+  "rasio_rata_rata": 0.837,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 3244805200
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 620660420
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan Konsumsi Pengelolaan SMK Boarding Di Purbalingga Periode Januari s.d. Desember Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 3244805200,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja makanan dan minuman",
+      "agency_id": "ag-0034",
+      "nilai": 332676420,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Makan Minum Pegawai dan Event Khusus (kerja bakti, Agenda Kegiatan Kota, Kejadian Luar Biasa)",
+      "agency_id": "ag-0034",
+      "nilai": 287984000,
+      "tahun": 2020
+    }
+  ]
+}

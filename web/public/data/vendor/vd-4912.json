@@ -1,0 +1,40 @@
+{
+  "id": "vd-4912",
+  "nama": "PT. INDIRA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 15859842020,
+  "rasio_rata_rata": 0.8863,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 15859842020
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Panikel - Ujung Gagak (Kampung Laut)",
+      "agency_id": "ag-0007",
+      "nilai": 4819076384,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Patimuan - Purwodadi (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 4592158271,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tambakerja - Cisumur (rigid) (311) Kec. Kedungreja",
+      "agency_id": "ag-0007",
+      "nilai": 4497982796,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Dehem Kec. Dayeuhluhur (407)",
+      "agency_id": "ag-0007",
+      "nilai": 1950624569,
+      "tahun": 2019
+    }
+  ]
+}

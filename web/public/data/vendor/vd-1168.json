@@ -1,34 +1,45 @@
 {
   "id": "vd-1168",
-  "nama": "CV. TATA KONSTRUKSI",
-  "n_kontrak": 3,
-  "total_nilai": 877906366,
-  "rasio_rata_rata": 0.9526,
+  "nama": "cv. citra wedar",
+  "n_kontrak": 4,
+  "total_nilai": 1435497743,
+  "rasio_rata_rata": 0.8785,
   "instansi": [
     {
-      "agency_id": "ag-0022",
-      "n": 3,
-      "nilai": 877906366
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 1003620000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 431877743
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Gegunung Kulon Kec. Rembang (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 377610871,
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Panusupan Kecamatan Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 569620000,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Tasikharjo Kec. Kaliori (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 253965390,
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Bantarbarang Kecamatan Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 434000000,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 1 Doropayung Kec. Pancur (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 246330105,
-      "tahun": 2023
+      "nama": "pembangunan sab desa panerusan wetan kecamatan susukan",
+      "agency_id": "ag-0001",
+      "nilai": 216322367,
+      "tahun": 2022
+    },
+    {
+      "nama": "pembangunan sab desa karangsari kecamatan pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 215555376,
+      "tahun": 2022
     }
   ]
 }

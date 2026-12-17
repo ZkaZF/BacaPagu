@@ -1,0 +1,80 @@
+{
+  "id": "vd-1844",
+  "nama": "CV. JODITA KARYA",
+  "n_kontrak": 9,
+  "total_nilai": 17548924187,
+  "rasio_rata_rata": 0.7984,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 13388882487
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 3563330500
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 596711200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Wisata Religi Depok",
+      "agency_id": "ag-0033",
+      "nilai": 4127577000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Laboratorium Kesehatan Daerah (DAK FISIK Bidang Kesehatan)",
+      "agency_id": "ag-0033",
+      "nilai": 3701701000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Kampoeng Wisata Taman Lele (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 2827777000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMPN 34 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 1900000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 27 Kabupaten Wonosobo (SMAN 2 Wonosobo Kab. Wonosobo dan SMAN 1 Sapuran Kab. Wonosobo) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1830777000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Paket II Renovasi Selasar IRNA I Lantai I",
+      "agency_id": "ag-0036",
+      "nilai": 868000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium / Ruang Praktek SMKN 2 Purbalingga",
+      "agency_id": "ag-0036",
+      "nilai": 864553500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi SDN Randugarut",
+      "agency_id": "ag-0033",
+      "nilai": 831827487,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi Ruang Banggar, Fraksi, Transit, dan Graha Paripurna DPRD Kota Surakarta Tahun Anggaran 2022",
+      "agency_id": "ag-0034",
+      "nilai": 596711200,
+      "tahun": 2022
+    }
+  ]
+}

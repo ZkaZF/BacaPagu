@@ -1,34 +1,86 @@
 {
   "id": "vd-1067",
-  "nama": "CV.SEMANGAT MERAIH CITA ( smartco )",
-  "n_kontrak": 3,
-  "total_nilai": 4229047000,
-  "rasio_rata_rata": 0.9862,
+  "nama": "CV. CAKRA BERLIAN",
+  "n_kontrak": 18,
+  "total_nilai": 20261951878,
+  "rasio_rata_rata": 0.9389,
   "instansi": [
     {
-      "agency_id": "ag-0014",
-      "n": 3,
-      "nilai": 4229047000
+      "agency_id": "ag-0004",
+      "n": 16,
+      "nilai": 18276982937
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1600364474
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 384604467
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Masjid Al Aqsha",
-      "agency_id": "ag-0014",
-      "nilai": 1964500000,
+      "nama": "Peningkatan Jalan Jepon - Karang - Bogorejo Kec. Jepon/Bogorejo",
+      "agency_id": "ag-0004",
+      "nilai": 9206754480,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Checkdam Talokwohmojo Kec. Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 1795047057,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan Ruang Puskesmas Sluke (DAK Fisik Reguler YANDAS)",
+      "agency_id": "ag-0022",
+      "nilai": 1600364474,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Puskesmas Sonokidul",
+      "agency_id": "ag-0004",
+      "nilai": 979508658,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kebidanan dan Rawat Inap",
+      "agency_id": "ag-0004",
+      "nilai": 942668760,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Gedebeg Kecamatan Ngawen (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 924597961,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan gudang limbah B3,Gedung peralatan, pagar dan pavingisasi puskesmas todanan",
+      "agency_id": "ag-0004",
+      "nilai": 588009521,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Karanggeneng Kec. Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 491000892,
       "tahun": 2023
     },
     {
-      "nama": ",BELANJA PEMELIHARAAN BANGUNAN GEDUNG- BANGUNAN GEDUNG TEMPAT KERJA- BANGUNAN GEDUNG KANTOR (REHABILITASI SEDANG/BERAT RUANG KELAS DAU SG) SDN 1 KAJEN CEPER, SDN 1 KRADENAN TRUCUK, SDN 2 WANGLU TRUCUK, SDN 2 PALAR TRUCUK, SDN 2 TUGU CAWAS, SDN 3 JOMBORAN KLATEN TENGAH",
-      "agency_id": "ag-0014",
-      "nilai": 1494197000,
+      "nama": "PEMBANGUNAN SPAM DESA MOJOWETAN KECAMATAN BANJAREJO",
+      "agency_id": "ag-0004",
+      "nilai": 482632082,
       "tahun": 2023
     },
     {
-      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan-Pembangunan Toilet(Jamban) beserta Sanitasinya SDN (DAK)",
-      "agency_id": "ag-0014",
-      "nilai": 770350000,
-      "tahun": 2023
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Balong Kecamatan Jepon (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 480892386,
+      "tahun": 2021
     }
   ]
 }

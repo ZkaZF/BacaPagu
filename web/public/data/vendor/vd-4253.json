@@ -1,0 +1,40 @@
+{
+  "id": "vd-4253",
+  "nama": "Karya Putra Utama",
+  "n_kontrak": 4,
+  "total_nilai": 1091239083,
+  "rasio_rata_rata": 0.92,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 1091239083
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Kelengkapan Pakaian Kerja Lapangan",
+      "agency_id": "ag-0021",
+      "nilai": 368021500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Persediaan Makanan Pokok Bagi UPT Tat Twam Asi",
+      "agency_id": "ag-0021",
+      "nilai": 271054800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Persediaan Makanan Pokok",
+      "agency_id": "ag-0021",
+      "nilai": 251019450,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Persediaan Makanan Pokok Sub Kegiatan Penjangkauan Anak-Anak Terlantar",
+      "agency_id": "ag-0021",
+      "nilai": 201143333,
+      "tahun": 2022
+    }
+  ]
+}

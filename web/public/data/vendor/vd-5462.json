@@ -1,0 +1,39 @@
+{
+  "id": "vd-5462",
+  "nama": "PT. SUMBER MURIA ABADI SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 12914664672,
+  "rasio_rata_rata": 0.7932,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 8801248857
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 4113415815
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Drainase dan Trotoar Jalan P. Sudirman Kec. Pati (No. Ruas 2) (Lanjutan )",
+      "agency_id": "ag-0017",
+      "nilai": 5035075941,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Karanglangu - Panimbo R.234 (Bantuan Provinsi Tahun Anggaran 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 4113415815,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Drainase dan Trotoar Jalan Pemuda Kec. Pati (No. Ruas 1)",
+      "agency_id": "ag-0017",
+      "nilai": 3766172916,
+      "tahun": 2020
+    }
+  ]
+}

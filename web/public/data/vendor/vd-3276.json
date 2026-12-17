@@ -1,0 +1,74 @@
+{
+  "id": "vd-3276",
+  "nama": "CV. SARANA KARYA",
+  "n_kontrak": 8,
+  "total_nilai": 5186982243,
+  "rasio_rata_rata": 0.8685,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1822136274
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1774361760
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1590484209
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Puskesmas Sidorekso",
+      "agency_id": "ag-0015",
+      "nilai": 1774361760,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Kalijaran - Mernek (Maos)",
+      "agency_id": "ag-0007",
+      "nilai": 707000581,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Puskesmas Pembantu Lembu Bancak",
+      "agency_id": "ag-0023",
+      "nilai": 576908000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskeswan Tuntang (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 539925154,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Danasri - Kemranjen(55)(Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 484897685,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Truko Desa Truko - Dusun Prangkokan Desa Banding - Dusun Ngasinan Desa Padaan Kec. Pabelan (BRN 003)",
+      "agency_id": "ag-0023",
+      "nilai": 458316501,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Sentul RSUD (Jl. Bromo) Desa Tegal Kamulyan Kecamatan Cilacap Tengah",
+      "agency_id": "ag-0007",
+      "nilai": 398585943,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kalikendang",
+      "agency_id": "ag-0023",
+      "nilai": 246986619,
+      "tahun": 2021
+    }
+  ]
+}

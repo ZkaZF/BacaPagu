@@ -1,0 +1,45 @@
+{
+  "id": "vd-3057",
+  "nama": "CV. RAHAYU BHUANA CIPTA",
+  "n_kontrak": 4,
+  "total_nilai": 3886247107,
+  "rasio_rata_rata": 0.9269,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 3647698082
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 238549025
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan (Khusus Kota) Jalan Nanggulan Kec. Tingkir (556)",
+      "agency_id": "ag-0032",
+      "nilai": 1275194940,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Latasir",
+      "agency_id": "ag-0032",
+      "nilai": 1263667873,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan Pengadaan Latasir",
+      "agency_id": "ag-0032",
+      "nilai": 1108835269,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material Jembatan Kab. Temanggung",
+      "agency_id": "ag-0036",
+      "nilai": 238549025,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "vd-1632",
+  "nama": "CV. HARI PAMUJI",
+  "n_kontrak": 8,
+  "total_nilai": 4933579000,
+  "rasio_rata_rata": 0.9891,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 8,
+      "nilai": 4933579000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Penghubung Desa Karangjati Desa Kecila Kec. Kemranjen",
+      "agency_id": "ag-0002",
+      "nilai": 996919512,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bogangin - Kronjot Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 899956975,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Purwodadi - watuagung",
+      "agency_id": "ag-0002",
+      "nilai": 789837991,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pelebaran Bahu Jalan , Talud dan Drainase Jalan Kedungbanteng - Semaya",
+      "agency_id": "ag-0002",
+      "nilai": 613267333,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kemiri - Selandaka",
+      "agency_id": "ag-0002",
+      "nilai": 499888673,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 2 Tambak",
+      "agency_id": "ag-0002",
+      "nilai": 419278959,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru SD Negeri 2 Adisana",
+      "agency_id": "ag-0002",
+      "nilai": 415872274,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Sikepel",
+      "agency_id": "ag-0002",
+      "nilai": 298557283,
+      "tahun": 2020
+    }
+  ]
+}

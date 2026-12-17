@@ -1,0 +1,39 @@
+{
+  "id": "vd-4885",
+  "nama": "PT. HASTA KARYA UTAMA SURAKARTA",
+  "n_kontrak": 3,
+  "total_nilai": 3115308615,
+  "rasio_rata_rata": 0.9221,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2935808415
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 179500200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Makanan dan Minuman Pasien RSJD Dr. RM. Soedjarwadi",
+      "agency_id": "ag-0036",
+      "nilai": 1977777000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman pada Fasilitas Pelayanan Urusan Kesehatan berupa Penyediaan Makan Minum Pasien di RSJD Surakarta",
+      "agency_id": "ag-0036",
+      "nilai": 958031415,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Penyediaan Peralatan Kebersihan dan Bahan Pembersih",
+      "agency_id": "ag-0034",
+      "nilai": 179500200,
+      "tahun": 2021
+    }
+  ]
+}

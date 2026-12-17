@@ -1,45 +1,34 @@
 {
   "id": "vd-0160",
-  "nama": "CV. ARIS JAYA",
-  "n_kontrak": 4,
-  "total_nilai": 1253438961,
-  "rasio_rata_rata": 0.8482,
+  "nama": "BRAJA YASA",
+  "n_kontrak": 3,
+  "total_nilai": 7634414903,
+  "rasio_rata_rata": 0.9589,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 2,
-      "nilai": 785437316
-    },
-    {
-      "agency_id": "ag-0007",
-      "n": 2,
-      "nilai": 468001645
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 7634414903
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rebalitasi Ruang Kelas SDN Batuagung 02 ;  Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SDN Batuagung 02 Kec. Balapulang",
-      "agency_id": "ag-0026",
-      "nilai": 478347210,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung dan Bangunan (Pembangunan Fasilitas Sarpras Obwis PAP Krakal/Pembangunan Gedung dan Bangunan)",
+      "agency_id": "ag-0012",
+      "nilai": 4795066645,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rebalitasi Ruang Kelas SDN Bulakwaru 03",
-      "agency_id": "ag-0026",
-      "nilai": 307090106,
-      "tahun": 2023
+      "nama": "Pembangunan Jalan Lingkar Selatan Karangsambung - Sadang",
+      "agency_id": "ag-0012",
+      "nilai": 1890747268,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Binangun - Pesawahan (94) (Binangun)",
-      "agency_id": "ag-0007",
-      "nilai": 253000885,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Karangkemiri - Karangrena (Maos)",
-      "agency_id": "ag-0007",
-      "nilai": 215000760,
-      "tahun": 2023
+      "nama": "Pemeliharaan Dak Gedung RSUD dr. Soedirman Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 948600990,
+      "tahun": 2021
     }
   ]
 }

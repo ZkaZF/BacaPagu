@@ -1,0 +1,75 @@
+{
+  "id": "vd-3227",
+  "nama": "CV. SAKTI MEDIA REKATAMA",
+  "n_kontrak": 9,
+  "total_nilai": 17649276853,
+  "rasio_rata_rata": 0.9345,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 9870932091
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 6,
+      "nilai": 7778344762
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung (Belanja Jasa Konstruksi Pekerjaan Penataan Pasar Tani Desa Tegalarum Kecamatan Borobudur Kabupaten Magelang)",
+      "agency_id": "ag-0036",
+      "nilai": 7781653499,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Kantor",
+      "agency_id": "ag-0029",
+      "nilai": 3341185662,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Kejajar 2",
+      "agency_id": "ag-0029",
+      "nilai": 2823778799,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 20 Kabupaten Wonosobo (SMAN 1 Selomerto Kab. Wonosobo dan SMAN 1 Kaliwiro Kab. Wonosobo) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1238285008,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Perpustakaan dan Pembuatan Jamban Untuk SMKN 1 Kalikajar Kab. Wonosobo dan SMKN 1 Bojongsari Kab. Purbalingga Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 850993584,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pustu Medono Kaliwiro",
+      "agency_id": "ag-0029",
+      "nilai": 518321128,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Posmil Kalibawang",
+      "agency_id": "ag-0029",
+      "nilai": 479646642,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 1 Banyukembar Kecamatan Watumalang",
+      "agency_id": "ag-0029",
+      "nilai": 397806845,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi 2 Ruang Kelas SD Negeri 1 Somogede - Kecamatan Wadaslintang",
+      "agency_id": "ag-0029",
+      "nilai": 217605686,
+      "tahun": 2021
+    }
+  ]
+}

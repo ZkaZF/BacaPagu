@@ -1,22 +1,39 @@
 {
   "id": "vd-0818",
-  "nama": "CV. NISSA KARYA PERSADA",
-  "n_kontrak": 1,
-  "total_nilai": 5331670562,
-  "rasio_rata_rata": 0.9678,
+  "nama": "CV. Berdikari",
+  "n_kontrak": 3,
+  "total_nilai": 2259897897,
+  "rasio_rata_rata": 0.9722,
   "instansi": [
     {
-      "agency_id": "ag-0030",
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 1921330453
+    },
+    {
+      "agency_id": "ag-0004",
       "n": 1,
-      "nilai": 5331670562
+      "nilai": 338567444
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Fisik Pembangunan Shelter Ngesengan",
-      "agency_id": "ag-0030",
-      "nilai": 5331670562,
-      "tahun": 2023
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket III",
+      "agency_id": "ag-0034",
+      "nilai": 1636939576,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Kedungrejo Kecamatan Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 338567444,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan / Rehabilitasi Sarana Prasarana Sanitasi SD Paket I (SDN Nayu Barat II, SDN Prawit II, SDN Bibis Wetan, SDN Soropadan)",
+      "agency_id": "ag-0034",
+      "nilai": 284390877,
+      "tahun": 2019
     }
   ]
 }

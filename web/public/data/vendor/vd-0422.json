@@ -1,0 +1,46 @@
+{
+  "id": "vd-0422",
+  "nama": "cv amarta arsy perdana",
+  "n_kontrak": 5,
+  "total_nilai": 2330985368,
+  "rasio_rata_rata": 0.997,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 2330985368
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Linggasari - Silado",
+      "agency_id": "ag-0002",
+      "nilai": 749200191,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kemawi - Piasa",
+      "agency_id": "ag-0002",
+      "nilai": 499000797,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan TPST / hanggar Sumpiuh Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 470470966,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Karanglewas",
+      "agency_id": "ag-0002",
+      "nilai": 313313000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan PDU Pasir Kulon",
+      "agency_id": "ag-0002",
+      "nilai": 299000414,
+      "tahun": 2019
+    }
+  ]
+}

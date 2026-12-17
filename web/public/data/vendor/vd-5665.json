@@ -1,0 +1,44 @@
+{
+  "id": "vd-5665",
+  "nama": "raja kembar",
+  "n_kontrak": 3,
+  "total_nilai": 3581000000,
+  "rasio_rata_rata": 0.8453,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1782000000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 1610000000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 189000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Gedung Puskesmas Rejosari",
+      "agency_id": "ag-0015",
+      "nilai": 1782000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Puri Baru",
+      "agency_id": "ag-0017",
+      "nilai": 1610000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Balai Penyuluhan KB Kecamatan Sumber (Pembangunan/Alih Fungsi/Pengembangan Balai Penyuluhan KB)",
+      "agency_id": "ag-0022",
+      "nilai": 189000000,
+      "tahun": 2020
+    }
+  ]
+}

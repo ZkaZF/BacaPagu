@@ -1,0 +1,81 @@
+{
+  "id": "vd-1977",
+  "nama": "CV. KARYA PUTRA PERDANA",
+  "n_kontrak": 11,
+  "total_nilai": 9152235359,
+  "rasio_rata_rata": 0.8136,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 10,
+      "nilai": 8468535462
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 683699897
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jedug - Pagerbarang (No. Ruas 2) (Banprov)",
+      "agency_id": "ag-0026",
+      "nilai": 2197593226,
+      "tahun": 2022
+    },
+    {
+      "nama": " Rehabilitasi Ruang kelas SMO Negeri 1 Margasari, 15 ruang (DAK);  Rehabilitasi Ruang Perpustakaan SMP negeri 1 Margasari, 1 ruang (DAK);  Rehabilitasi Ruang Laboratorium IPA SMP Negeri 1 Margasari, 1 ruang (DAK);  Rehabilitasi toilet (jamban) SMP Negeri 1 Margasari, 1 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 2083310033,
+      "tahun": 2022
+    },
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP Negeri 3 Margasari, 3 ruang (DAK);  Rehabilitasi Laboratorium IPA SMP Negeri 3 Margasari, 1 ruang (DAK);  Rehabilitasi Ruang Guru SMP Negeri 3 Margasari, 1 ruang (DAK);  Rehabilitasi Ruang Lab. Komputer SMP Negeri 3 Margasari, 1 ruang (DAK);  Rehabilitasi toilet (jamban) SMP Negeri 3 Margasari, 3 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1109691091,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sangkan Jaya - Danareja",
+      "agency_id": "ag-0026",
+      "nilai": 1023136850,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Maribaya - Kepel",
+      "agency_id": "ag-0026",
+      "nilai": 764409760,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KALIGIRI 02 KECAMATAN SIRAMPOG",
+      "agency_id": "ag-0006",
+      "nilai": 683699897,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Penghubung Desa Kabunan Desa Tegalandong",
+      "agency_id": "ag-0026",
+      "nilai": 438900860,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN/ REHABILITASI DAN PEMELIHARAAN JARINGAN IRIGASI USAHA TANI - JITUT BLOK KEMIRI ADIWERNA KEC ADIWERNA",
+      "agency_id": "ag-0026",
+      "nilai": 278010530,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SD Negeri Pedeslohor 01 Kec. Adiwerna",
+      "agency_id": "ag-0026",
+      "nilai": 194047247,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rebalitasi Ruang Kelas SDN Cibunar ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah : SDN 01 Cibunar Kec. Balapulang, Kab. Tegal - Pagar",
+      "agency_id": "ag-0026",
+      "nilai": 192481043,
+      "tahun": 2023
+    }
+  ]
+}

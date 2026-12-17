@@ -1,0 +1,61 @@
+{
+  "id": "vd-3959",
+  "nama": "CV. Wilis Fhylosopia",
+  "n_kontrak": 5,
+  "total_nilai": 3318531232,
+  "rasio_rata_rata": 0.9908,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 1508677000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 712890989
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 602582243
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 494381000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan APILL",
+      "agency_id": "ag-0034",
+      "nilai": 870677000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan ATCS",
+      "agency_id": "ag-0002",
+      "nilai": 712890989,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan APILL",
+      "agency_id": "ag-0034",
+      "nilai": 638000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Fasilitas Perlengkapan Jalan APILL (simpang KPU, simpang tambakboyo)",
+      "agency_id": "ag-0023",
+      "nilai": 602582243,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan ATCS",
+      "agency_id": "ag-0025",
+      "nilai": 494381000,
+      "tahun": 2020
+    }
+  ]
+}

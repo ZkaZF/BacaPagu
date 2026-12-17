@@ -1,0 +1,96 @@
+{
+  "id": "vd-4512",
+  "nama": "PT. ANNABA PERSADA",
+  "n_kontrak": 14,
+  "total_nilai": 6080880770,
+  "rasio_rata_rata": 0.919,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 4351419270
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 926439500
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 446880500
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 256575000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 99566500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan PHJD",
+      "agency_id": "ag-0036",
+      "nilai": 1795413345,
+      "tahun": 2023
+    },
+    {
+      "nama": "Core Team",
+      "agency_id": "ag-0036",
+      "nilai": 1353480425,
+      "tahun": 2022
+    },
+    {
+      "nama": "Masterplan Pembangunan Outer Ring Road Kota Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 480744000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengawasan Jembatan Blandongan",
+      "agency_id": "ag-0036",
+      "nilai": 460762500,
+      "tahun": 2020
+    },
+    {
+      "nama": "DED Jalan & Pedestrian Jl. Brig. Jend Sudiarto (segmen Gajah - Arteri Soetta)",
+      "agency_id": "ag-0033",
+      "nilai": 298023000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Studi Kelayakan Jalan Lingkar di Kabupaten Blora",
+      "agency_id": "ag-0004",
+      "nilai": 256575000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Peningkatan Jalan Paket I",
+      "agency_id": "ag-0032",
+      "nilai": 239145500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Perencanaan (DED Jembatan Mlonggo (Jepara - Keling/Bts. Kab. Pati))",
+      "agency_id": "ag-0036",
+      "nilai": 209440000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Perencanaan Leger Jalan (Dana DID)",
+      "agency_id": "ag-0032",
+      "nilai": 206550000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Perencanaan (DED Jembatan Sengoro (Kutoarjo - Ketawang))",
+      "agency_id": "ag-0036",
+      "nilai": 195965000,
+      "tahun": 2019
+    }
+  ]
+}

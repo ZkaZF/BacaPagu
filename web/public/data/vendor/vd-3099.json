@@ -1,0 +1,75 @@
+{
+  "id": "vd-3099",
+  "nama": "CV. REDJO PAWIRO",
+  "n_kontrak": 9,
+  "total_nilai": 12573009459,
+  "rasio_rata_rata": 0.8197,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 8,
+      "nilai": 12050062913
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 522946546
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Dinas Pertanian, Pangan dan Perikanan",
+      "agency_id": "ag-0011",
+      "nilai": 4623877183,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja",
+      "agency_id": "ag-0011",
+      "nilai": 3796977459,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Renovasi Puskesmas Kerjo",
+      "agency_id": "ag-0011",
+      "nilai": 1139538054,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Renovasi Puskesmas Ngargoyoso",
+      "agency_id": "ag-0011",
+      "nilai": 1137704855,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0024",
+      "nilai": 522946546,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0011",
+      "nilai": 403000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Pembangunan Gedung Kantor Kelurahan Gayamdompo",
+      "agency_id": "ag-0011",
+      "nilai": 362190171,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Plumbon",
+      "agency_id": "ag-0011",
+      "nilai": 302818538,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan/Rehabilitasi Gedung Kantor dan Bangunan Lainnya",
+      "agency_id": "ag-0011",
+      "nilai": 283956653,
+      "tahun": 2021
+    }
+  ]
+}

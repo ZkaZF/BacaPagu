@@ -1,0 +1,76 @@
+{
+  "id": "vd-3361",
+  "nama": "CV. SELLA",
+  "n_kontrak": 14,
+  "total_nilai": 21798211238,
+  "rasio_rata_rata": 0.98,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 14,
+      "nilai": 21798211238
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sambi - Tanjungsari",
+      "agency_id": "ag-0005",
+      "nilai": 2903297910,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Susiloharjo-Doyo",
+      "agency_id": "ag-0005",
+      "nilai": 2484755415,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Kacangan - Kedungrejo",
+      "agency_id": "ag-0005",
+      "nilai": 2419617713,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pelebaran Jalan Kuncen - Winong",
+      "agency_id": "ag-0005",
+      "nilai": 2376050859,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Logerit - Tempel",
+      "agency_id": "ag-0005",
+      "nilai": 2083483597,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Nogosari-Gondangrawe",
+      "agency_id": "ag-0005",
+      "nilai": 2046821522,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sambi-Tanjungsari",
+      "agency_id": "ag-0005",
+      "nilai": 1381978176,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Arsip di jalan Perintis Kemerdekaan",
+      "agency_id": "ag-0005",
+      "nilai": 1302490964,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Revitalisasi Pasar Karanggede Tahap II",
+      "agency_id": "ag-0005",
+      "nilai": 1181573825,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tegalgiri - Kepoh",
+      "agency_id": "ag-0005",
+      "nilai": 942472369,
+      "tahun": 2022
+    }
+  ]
+}

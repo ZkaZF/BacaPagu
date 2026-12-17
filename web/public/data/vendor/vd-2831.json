@@ -1,0 +1,57 @@
+{
+  "id": "vd-2831",
+  "nama": "CV. PRASOJO",
+  "n_kontrak": 6,
+  "total_nilai": 4453062487,
+  "rasio_rata_rata": 0.9287,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 3563826487
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 889236000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jl. Ronggolawe Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 1370922598,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Jaringan Irigasi DI. Dayu",
+      "agency_id": "ag-0024",
+      "nilai": 889236000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sambong - Ngroto Kec. Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 775447132,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Drainase Rw 1 Rt 1,Rt 2 Rw 2,Rt 5 Rt 6,Rw 3 Rt 6 Kel.Ngroto Kec.Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 539023785,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jaling Depan Puskesmas Kel.Randublatung Kec.Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 531433365,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan RT 5 RW 4 Kelurahan Wulung",
+      "agency_id": "ag-0004",
+      "nilai": 346999607,
+      "tahun": 2019
+    }
+  ]
+}

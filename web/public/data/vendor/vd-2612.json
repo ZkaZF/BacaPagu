@@ -1,0 +1,52 @@
+{
+  "id": "vd-2612",
+  "nama": "CV. NITIS DITA SAKTI",
+  "n_kontrak": 6,
+  "total_nilai": 3715463427,
+  "rasio_rata_rata": 0.9488,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 3715463427
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Gedung Kantor Satpol PP (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 1295648638,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Sumingkir - Mandala (Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 708250405,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Madura - Langensari(439)(Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 678940303,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kepudang - Karangso(268)(Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 484398552,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungbenda - Bodo (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 290274440,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kedawung - Gentasari (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 257951089,
+      "tahun": 2023
+    }
+  ]
+}

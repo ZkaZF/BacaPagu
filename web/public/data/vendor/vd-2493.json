@@ -1,0 +1,81 @@
+{
+  "id": "vd-2493",
+  "nama": "CV. MULTI USAHA JAYA LESTARI (MUSYARI)",
+  "n_kontrak": 10,
+  "total_nilai": 13812579221,
+  "rasio_rata_rata": 0.9165,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 9,
+      "nilai": 10739464743
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 3073114478
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ir. H. Juanda Kec. Slawi (No. 410)",
+      "agency_id": "ag-0026",
+      "nilai": 3073114478,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Bawang Sengon Kec. Tanjung (Bantuan Gubernur)",
+      "agency_id": "ag-0006",
+      "nilai": 3006566279,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan Jembatan Kali Rambatan Desa Kamal",
+      "agency_id": "ag-0006",
+      "nilai": 1878003568,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 3 KETANGGUNGAN",
+      "agency_id": "ag-0006",
+      "nilai": 1423535499,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ketanggungan - Sutamaja",
+      "agency_id": "ag-0006",
+      "nilai": 954854992,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Kabuyutan Desa Pengaradan Kec. Tanjung (lanjutan)",
+      "agency_id": "ag-0006",
+      "nilai": 912121065,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Rambatan Desa Jemasih Ruas Jalan Pamulihan - Jemasih",
+      "agency_id": "ag-0006",
+      "nilai": 911503665,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI JATISAWIT 02 KECAMATAN LOSARI",
+      "agency_id": "ag-0006",
+      "nilai": 718405032,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Klampok - Banjaratma PG",
+      "agency_id": "ag-0006",
+      "nilai": 477774107,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Sayap Jembatan Cisereuh Kec. Ketanggungan",
+      "agency_id": "ag-0006",
+      "nilai": 456700536,
+      "tahun": 2023
+    }
+  ]
+}

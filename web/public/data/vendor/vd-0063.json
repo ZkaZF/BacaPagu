@@ -1,0 +1,81 @@
+{
+  "id": "vd-0063",
+  "nama": "ANIKATAMA WIRAPERKASA",
+  "n_kontrak": 23,
+  "total_nilai": 35968408158,
+  "rasio_rata_rata": 0.8305,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 8,
+      "nilai": 19296912083
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 15,
+      "nilai": 16671496075
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Diponegoro (233)",
+      "agency_id": "ag-0021",
+      "nilai": 6370000064,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kebangsan (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 5005000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Brigjend Katamso (61)",
+      "agency_id": "ag-0021",
+      "nilai": 3045708511,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penggantian Jembatan Semawung Daleman (Ruas Jl. Semawung - SemawungDaleman)",
+      "agency_id": "ag-0021",
+      "nilai": 2445000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Tamansiswa Karanganyar Dan SMKS Ristek Rowokele Kab. Kebumen DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1922023082,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Islam Randudongkal Kab. Pemalang Dan SMK Negeri 1 Warureja Kab. Tegal DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1872869785,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan jalan pesantren, jalan kemloko dan jalan kantor kelurahan menuju jalan arah semawung (Kelurahan Cangkrep Kidul) - paket 1",
+      "agency_id": "ag-0021",
+      "nilai": 1650100383,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 21 Kabupaten Grobogan (SMAN 1 Toroh Kab. Grobogan dan SMAN 1 Geyer Kab. Grobogan) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1646778082,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 2 WONOSOBO KABUPATEN WONOSOBO",
+      "agency_id": "ag-0036",
+      "nilai": 1639607066,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 1 WIROSARI KABUPATEN GROBOGAN",
+      "agency_id": "ag-0036",
+      "nilai": 1611318081,
+      "tahun": 2020
+    }
+  ]
+}

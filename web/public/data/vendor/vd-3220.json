@@ -1,0 +1,40 @@
+{
+  "id": "vd-3220",
+  "nama": "CV. SAHWAHITA KONTRUKSI",
+  "n_kontrak": 4,
+  "total_nilai": 2034637939,
+  "rasio_rata_rata": 0.8205,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 2034637939
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Sekolah (DID) SDN 3 Tambakmulyo, Kecamatan Puring",
+      "agency_id": "ag-0012",
+      "nilai": 970960537,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SSC, Wetland dan Pagar Pembatas IPLT Desa Kaligending",
+      "agency_id": "ag-0012",
+      "nilai": 490708002,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Jatijajar Kecamatan Ayah (DAK Penugasan)",
+      "agency_id": "ag-0012",
+      "nilai": 406355565,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud SD (DID) SDN 1 dan 2 Kalipuru, Kecamatan Karangsambung",
+      "agency_id": "ag-0012",
+      "nilai": 166613835,
+      "tahun": 2019
+    }
+  ]
+}

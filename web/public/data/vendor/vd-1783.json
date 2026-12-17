@@ -1,0 +1,58 @@
+{
+  "id": "vd-1783",
+  "nama": "CV. JANUR KUNING",
+  "n_kontrak": 7,
+  "total_nilai": 12303389022,
+  "rasio_rata_rata": 0.9665,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 7,
+      "nilai": 12303389022
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Embung Nglebok Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 3600000814,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Peting Sumber - Balong - Menden",
+      "agency_id": "ag-0004",
+      "nilai": 2641427801,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan Longsoran Sungai Giyanti Kec.Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 2290000625,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan bahan Material pemeliharaan rutin jalan dan jembatan UPT Wilayah II",
+      "agency_id": "ag-0004",
+      "nilai": 1098958795,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Watulumbung",
+      "agency_id": "ag-0004",
+      "nilai": 1060000542,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D IMursapa",
+      "agency_id": "ag-0004",
+      "nilai": 933000015,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi  Pemeliharaan Rutin Jalan Dan Jembatan UPT Wilayah II",
+      "agency_id": "ag-0004",
+      "nilai": 680000430,
+      "tahun": 2023
+    }
+  ]
+}

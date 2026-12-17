@@ -1,0 +1,46 @@
+{
+  "id": "vd-0534",
+  "nama": "CV. Arco Tunggal",
+  "n_kontrak": 5,
+  "total_nilai": 2740762366,
+  "rasio_rata_rata": 0.9376,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 2740762366
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jajarwayang - Karangjati",
+      "agency_id": "ag-0018",
+      "nilai": 930389111,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Bronjong Tebing Kali Sragi Desa Mulyorejo Kec. Kesesi",
+      "agency_id": "ag-0018",
+      "nilai": 634210275,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sistem Drainase Rob Tratebang",
+      "agency_id": "ag-0018",
+      "nilai": 600557285,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI 03 TEMBELANGGUNUNG",
+      "agency_id": "ag-0018",
+      "nilai": 328278000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Senderan Irigasi Desa Tosaran Rt 1 Rw 2 Kec. Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 247327695,
+      "tahun": 2019
+    }
+  ]
+}

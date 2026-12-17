@@ -1,0 +1,91 @@
+{
+  "id": "vd-2951",
+  "nama": "CV. PUTRA KALINGGA",
+  "n_kontrak": 11,
+  "total_nilai": 23144092075,
+  "rasio_rata_rata": 0.7838,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 10191902098
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 5893565974
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 5159202003
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 1899422000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab /Pemeliharaan Berkala Jalan Rake Watuhumalang (Mutisari-Sikunang (269)",
+      "agency_id": "ag-0029",
+      "nilai": 6365927024,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sugiyo Pranoto",
+      "agency_id": "ag-0011",
+      "nilai": 3888417178,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab /Pemeliharaan Berkala Jalan Kapulogo - Batas Kabupaten (MGL) (168)",
+      "agency_id": "ag-0029",
+      "nilai": 3825975074,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sanggir - Gajahan",
+      "agency_id": "ag-0011",
+      "nilai": 2005148796,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Kontruksi Pembangunan Jembatan Underpass Transito (Lanjutan)",
+      "agency_id": "ag-0034",
+      "nilai": 1230374715,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Gadingan - Palur",
+      "agency_id": "ag-0025",
+      "nilai": 1132321000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan di Kec. Laweyan (khusus Ulas)",
+      "agency_id": "ag-0034",
+      "nilai": 1104413982,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan di Kec. Pasar Kliwon (khusus Ulas)",
+      "agency_id": "ag-0034",
+      "nilai": 1081261600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkungan Paket 2",
+      "agency_id": "ag-0034",
+      "nilai": 887884177,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan S. Sambas",
+      "agency_id": "ag-0034",
+      "nilai": 855267529,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "vd-1013",
+  "nama": "CV. BUMI RANCANG",
+  "n_kontrak": 7,
+  "total_nilai": 14823644700,
+  "rasio_rata_rata": 0.8587,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 7,
+      "nilai": 14823644700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Ruas Jalan Petarukan - Klareyan",
+      "agency_id": "ag-0019",
+      "nilai": 5948085799,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Ruas Jalan DI Panjaitan",
+      "agency_id": "ag-0019",
+      "nilai": 3199984000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Kapolres dan Wakapolres Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 2648219205,
+      "tahun": 2022
+    },
+    {
+      "nama": "Renovasi/Penambahan Ruang  Puskesmas Watukumpul",
+      "agency_id": "ag-0019",
+      "nilai": 1468850154,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer dan Toilet (Jamban) SMPN 5 COMAL (DAK 2023),Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 5 COMAL (DAK 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 1123766400,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 8 PEMALANG (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 220493120,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN 07 Jebed ( DAU 2023 )",
+      "agency_id": "ag-0019",
+      "nilai": 214246022,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-3883",
+  "nama": "CV.WAHYU ADI",
+  "n_kontrak": 5,
+  "total_nilai": 7507931377,
+  "rasio_rata_rata": 0.8108,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 5,
+      "nilai": 7507931377
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Tuban-Wonosari (Ruas 10)",
+      "agency_id": "ag-0011",
+      "nilai": 4601438519,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Renovasi Puskesmas Jatiyoso",
+      "agency_id": "ag-0011",
+      "nilai": 1127617205,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Audiovisual dan perlengkapan Pendukung",
+      "agency_id": "ag-0011",
+      "nilai": 841814000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin/Berkala Jalan Kranggan - Tangkilan",
+      "agency_id": "ag-0011",
+      "nilai": 751586178,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I KACUMAS",
+      "agency_id": "ag-0011",
+      "nilai": 185475475,
+      "tahun": 2019
+    }
+  ]
+}

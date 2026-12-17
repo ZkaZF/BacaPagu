@@ -1,0 +1,40 @@
+{
+  "id": "vd-0336",
+  "nama": "CV. AGUNG SEDAYU",
+  "n_kontrak": 4,
+  "total_nilai": 2142168412,
+  "rasio_rata_rata": 0.9965,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 2142168412
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tumiyang - Menggala Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 646778384,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Nusamangir - Karangjati",
+      "agency_id": "ag-0002",
+      "nilai": 499034919,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Alasmalang - Karangsalam Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 498747519,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pandansari - Kalisari Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 497607590,
+      "tahun": 2020
+    }
+  ]
+}

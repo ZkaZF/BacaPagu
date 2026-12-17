@@ -1,0 +1,51 @@
+{
+  "id": "vd-5214",
+  "nama": "PT. Panca Karya Sentosa",
+  "n_kontrak": 5,
+  "total_nilai": 44076005333,
+  "rasio_rata_rata": 0.856,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 25127044757
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 18948960576
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN SIDAREJA - CUKANGLEULEUS",
+      "agency_id": "ag-0036",
+      "nilai": 18948960576,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Kantor Kejaksaan Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 9211660898,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Pesanggrahan-Ciwuni Kec. Kesugihan ( Ruas No.316 )",
+      "agency_id": "ag-0007",
+      "nilai": 7769915789,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangtengah - Brani (Sampang)",
+      "agency_id": "ag-0007",
+      "nilai": 4216539460,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Lebeng - Ciwuni (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 3928928610,
+      "tahun": 2019
+    }
+  ]
+}

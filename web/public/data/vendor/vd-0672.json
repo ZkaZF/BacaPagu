@@ -1,0 +1,51 @@
+{
+  "id": "vd-0672",
+  "nama": "CV. ATTAYA WIRA MANGGALA",
+  "n_kontrak": 5,
+  "total_nilai": 6946226100,
+  "rasio_rata_rata": 0.9321,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 6675626100
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 270600000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Pupuk KNO3",
+      "agency_id": "ag-0036",
+      "nilai": 2155725000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pupuk KNO3 untuk Tanaman Tembakau di Kabupaten Blora, Grobogan, Demak, Rembang, Pati, Kendal, Pekalongan, Pemalang dan Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 2006416500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pupuk KNO3 untuk Tanaman Tembakau di Kabupaten Boyolali, Karanganyar, Klaten, Sukoharjo, Sragen, Wonogiri dan Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 1340740500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pupuk KNO3 untuk Tanaman Tembakau di Kabupaten Banjarnegara, Cilacap, Banyumas, Wonosobo, Magelang, Kebumen dan Purworejo",
+      "agency_id": "ag-0036",
+      "nilai": 1172744100,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pupuk KNO3",
+      "agency_id": "ag-0005",
+      "nilai": 270600000,
+      "tahun": 2019
+    }
+  ]
+}

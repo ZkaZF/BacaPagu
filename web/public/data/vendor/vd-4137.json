@@ -1,0 +1,39 @@
+{
+  "id": "vd-4137",
+  "nama": "Hansa Akurasa",
+  "n_kontrak": 3,
+  "total_nilai": 2408312665,
+  "rasio_rata_rata": 0.8784,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1732914216
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 675398449
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Mebel Sekolah",
+      "agency_id": "ag-0026",
+      "nilai": 945052416,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mebelair Sekolah Rehabilitasi Ruang Kelas Sekolah Dasar ( DAK )",
+      "agency_id": "ag-0026",
+      "nilai": 787861800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Barang yang Diserahkan Kepada Masyarakat",
+      "agency_id": "ag-0008",
+      "nilai": 675398449,
+      "tahun": 2021
+    }
+  ]
+}

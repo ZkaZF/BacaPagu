@@ -1,0 +1,34 @@
+{
+  "id": "vd-1888",
+  "nama": "cv. karsa putra abadi",
+  "n_kontrak": 3,
+  "total_nilai": 3167029000,
+  "rasio_rata_rata": 0.8369,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 3167029000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Pertokoan/Koperasi/Pasar (Pembangunan Pasar Sraten)",
+      "agency_id": "ag-0025",
+      "nilai": 1307682000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasin Jembatan Godog, Kecamatan Polokarto",
+      "agency_id": "ag-0025",
+      "nilai": 1065363000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Belanja Modal Bangunan Gedung Kantor - Sarana Puskesmas Mampu Poned Puskesmas Nguter",
+      "agency_id": "ag-0025",
+      "nilai": 793984000,
+      "tahun": 2022
+    }
+  ]
+}

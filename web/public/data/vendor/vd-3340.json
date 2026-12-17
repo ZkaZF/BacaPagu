@@ -1,0 +1,34 @@
+{
+  "id": "vd-3340",
+  "nama": "CV. SEJATI KARYA PRIMA",
+  "n_kontrak": 3,
+  "total_nilai": 3026782687,
+  "rasio_rata_rata": 0.9678,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 3026782687
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 1 BANJARHARJO",
+      "agency_id": "ag-0006",
+      "nilai": 1063491825,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI LIMBANGAN 02 KECAMATAN KERSANA",
+      "agency_id": "ag-0006",
+      "nilai": 989313633,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Klampok - Sitanggal",
+      "agency_id": "ag-0006",
+      "nilai": 973977229,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "vd-2719",
+  "nama": "CV. PANJI MAHAJAYA",
+  "n_kontrak": 5,
+  "total_nilai": 2094647445,
+  "rasio_rata_rata": 0.8338,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1120474760
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 573187570
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 400985115
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 1 Dukuhwaru 6 Ruang (DAK), Rehabilitasi Ruang Tata Usaha SMP Negeri 1 Dukuhwaru 1 Ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 791209760,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 1 BULAKAMBA",
+      "agency_id": "ag-0006",
+      "nilai": 400985115,
+      "tahun": 2021
+    },
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP Negeri 1 Dukuhwaru, 3 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 329265000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Krandon 3 (DAK Fisik Reguler 2022)",
+      "agency_id": "ag-0035",
+      "nilai": 320478063,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Pusat Sumber Pendidikan Inklusif SMP Negeri 9 (DAK Fisik Reguler 2022)",
+      "agency_id": "ag-0035",
+      "nilai": 252709507,
+      "tahun": 2022
+    }
+  ]
+}

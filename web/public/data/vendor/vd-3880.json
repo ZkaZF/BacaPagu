@@ -1,0 +1,40 @@
+{
+  "id": "vd-3880",
+  "nama": "CV. WAHANA TIRTA",
+  "n_kontrak": 4,
+  "total_nilai": 4643467942,
+  "rasio_rata_rata": 0.8756,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 4,
+      "nilai": 4643467942
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd.Pentil  Kec.Kaliori  ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 1844611598,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd.Ceper Kec.Kragan ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 1730730730,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Sendangagung - Gunungsari Kec. Kaliori",
+      "agency_id": "ag-0022",
+      "nilai": 782600971,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N 1 Tlogotunggal Kec. Sumber",
+      "agency_id": "ag-0022",
+      "nilai": 285524643,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-5234",
+  "nama": "PT PERMATA ANUGERAH YALAPERSADA",
+  "n_kontrak": 1,
+  "total_nilai": 93810231124,
+  "rasio_rata_rata": 0.9501,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 93810231124
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor Pemerintah Daerah Terpadu Kabupaten Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 93810231124,
+      "tahun": 2023
+    }
+  ]
+}

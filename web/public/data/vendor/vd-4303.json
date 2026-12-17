@@ -1,0 +1,70 @@
+{
+  "id": "vd-4303",
+  "nama": "lingga karya",
+  "n_kontrak": 9,
+  "total_nilai": 4148696745,
+  "rasio_rata_rata": 0.8324,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 9,
+      "nilai": 4148696745
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi D.I PANDI Ds. Margorejo, Ds. Ngawen Kec. Margorejo - (Kegiatan IPDMIP )",
+      "agency_id": "ag-0017",
+      "nilai": 720318817,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Winong ( Lanjutan)",
+      "agency_id": "ag-0017",
+      "nilai": 550000486,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang - SMPN 2 Pucakwangi",
+      "agency_id": "ag-0017",
+      "nilai": 549424164,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Kelengkapan TPI Juwana Unit I  ( Peninggian Lantai lelang dan Kanopi )",
+      "agency_id": "ag-0017",
+      "nilai": 534700737,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SD Negeri Bumirejo Kec. Juwana",
+      "agency_id": "ag-0017",
+      "nilai": 493570659,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perkuatan Tanggul Sungai GODO Desa Gabus Kec. Gabus (Banprov Sarpras)",
+      "agency_id": "ag-0017",
+      "nilai": 482738479,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Medani Kec. Cluwak (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 381700495,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Kedungwinong Kec. Sukolilo (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 236042620,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Perpipaan SPAM Desa Purwokerto Kec. Kayen (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 200200288,
+      "tahun": 2019
+    }
+  ]
+}

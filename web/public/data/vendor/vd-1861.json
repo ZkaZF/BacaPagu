@@ -1,0 +1,89 @@
+{
+  "id": "vd-1861",
+  "nama": "CV.KALINGGA PUTRA",
+  "n_kontrak": 8,
+  "total_nilai": 11741941819,
+  "rasio_rata_rata": 0.9086,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 7704269769
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1384710908
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 896115000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 754609461
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 638195824
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 364040857
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 38",
+      "agency_id": "ag-0033",
+      "nilai": 5528190777,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SMP 45 Tahap II",
+      "agency_id": "ag-0033",
+      "nilai": 2176078992,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan GYM Center Jatidiri",
+      "agency_id": "ag-0036",
+      "nilai": 1384710908,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor",
+      "agency_id": "ag-0015",
+      "nilai": 896115000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan ruang praktek baru,Rebah kantor administrasi SKB,Rehab ruang kelas SKB,Rehabilitasi toilet (jamban) dengan tingkat kerusakan minimal sedang beserta sanitasinya SKB Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 754609461,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kios Obyek Wisata Pantai Kartini",
+      "agency_id": "ag-0010",
+      "nilai": 410046543,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Pranti Kec. Sulang",
+      "agency_id": "ag-0022",
+      "nilai": 364040857,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 1 SIDIGEDE (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 228149281,
+      "tahun": 2021
+    }
+  ]
+}

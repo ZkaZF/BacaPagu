@@ -1,0 +1,62 @@
+{
+  "id": "vd-1666",
+  "nama": "CV. HIDEAS CIPTA PERSADA",
+  "n_kontrak": 6,
+  "total_nilai": 3679324910,
+  "rasio_rata_rata": 0.7592,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 1782221888
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1257103022
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 640000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kapasitas dan Struktur Jalan Lamuk - Pandansari - (Totogan)",
+      "agency_id": "ag-0020",
+      "nilai": 948888888,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Kawasan Pedagang Kaki Lima (PKL) Gor Goentoer Darjono Tahap II",
+      "agency_id": "ag-0020",
+      "nilai": 833333000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Rejasa, Ruas Randudongkal - Belik/Bts.Kab.Purbalingga (Pengamanan Bangunan Bawah)",
+      "agency_id": "ag-0036",
+      "nilai": 640000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Jengok",
+      "agency_id": "ag-0002",
+      "nilai": 525173391,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Datar",
+      "agency_id": "ag-0002",
+      "nilai": 518837929,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Pembangunan balai penyuluhan KB kec lumbir",
+      "agency_id": "ag-0002",
+      "nilai": 213091702,
+      "tahun": 2021
+    }
+  ]
+}

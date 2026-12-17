@@ -1,0 +1,45 @@
+{
+  "id": "vd-5070",
+  "nama": "PT. MAHAGRA ADHI KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 16085353072,
+  "rasio_rata_rata": 0.9162,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 12087099122
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 3998253950
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Puskesmas II Pekuncen Tahap 1",
+      "agency_id": "ag-0002",
+      "nilai": 4639002671,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Renovasi Puskesmas PONED Jatilawang",
+      "agency_id": "ag-0002",
+      "nilai": 4253096172,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi Pasar Martoloyo",
+      "agency_id": "ag-0035",
+      "nilai": 3998253950,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas Patikraja",
+      "agency_id": "ag-0002",
+      "nilai": 3195000279,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,39 +1,80 @@
 {
   "id": "vd-0878",
-  "nama": "CV. PETRACO",
-  "n_kontrak": 4,
-  "total_nilai": 5918749000,
-  "rasio_rata_rata": 0.9522,
+  "nama": "CV. Bhakti Pertiwi",
+  "n_kontrak": 12,
+  "total_nilai": 5923329801,
+  "rasio_rata_rata": 0.9707,
   "instansi": [
     {
-      "agency_id": "ag-0014",
-      "n": 4,
-      "nilai": 5918749000
+      "agency_id": "ag-0021",
+      "n": 11,
+      "nilai": 5564854669
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 358475132
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Gatak Grojogan - Bayat",
-      "agency_id": "ag-0014",
-      "nilai": 4545000000,
+      "nama": "Pembangunan Jalan Poros Desa Paket 5",
+      "agency_id": "ag-0021",
+      "nilai": 1295833537,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan jalan kelurahan paket 2",
+      "agency_id": "ag-0021",
+      "nilai": 852072339,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Keburuhan Kecamatan Ngombol",
+      "agency_id": "ag-0021",
+      "nilai": 606020005,
+      "tahun": 2021
+    },
+    {
+      "nama": "Talud Pengaman Jalan Ruas Pandanrejo - Pucungroto",
+      "agency_id": "ag-0021",
+      "nilai": 520477304,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 7 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 409663443,
+      "tahun": 2022
+    },
+    {
+      "nama": "Talud Bronjong Pengaman Jalan ruas Jalan Banyuasin - Pagerharjo",
+      "agency_id": "ag-0021",
+      "nilai": 380592783,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi  SDN Karangrejo Kecamatan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 374325185,
       "tahun": 2023
     },
     {
-      "nama": "Pemeliharaan Rutin Jalan Paket 3",
-      "agency_id": "ag-0014",
-      "nilai": 528011000,
+      "nama": "Peningkatan SPAM Desa Karangsari Kec. Cluwak (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 358475132,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kaliwatu Kecamatan Butuh",
+      "agency_id": "ag-0021",
+      "nilai": 352802975,
       "tahun": 2023
     },
     {
-      "nama": "Pemeliharaan Rutin Jalan Paket 21",
-      "agency_id": "ag-0014",
-      "nilai": 496900000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi Bendung Kowang I dan Gombang",
-      "agency_id": "ag-0014",
-      "nilai": 348838000,
+      "nama": "Pemeliharaan Talud Bronjong Ruas Jalan Soko - Semagung",
+      "agency_id": "ag-0021",
+      "nilai": 351679909,
       "tahun": 2023
     }
   ]

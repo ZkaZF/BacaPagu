@@ -1,0 +1,34 @@
+{
+  "id": "vd-3748",
+  "nama": "CV. T- NUR",
+  "n_kontrak": 3,
+  "total_nilai": 1439243907,
+  "rasio_rata_rata": 0.9582,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1439243907
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kedungwringin - Sidabowa",
+      "agency_id": "ag-0002",
+      "nilai": 619042768,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Aula Kantor Kelurahan Karangpucung",
+      "agency_id": "ag-0002",
+      "nilai": 592947139,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Tata Usaha, Kepala Sekolah dan Ruang UKS SMPN 2 Somagede",
+      "agency_id": "ag-0002",
+      "nilai": 227254000,
+      "tahun": 2021
+    }
+  ]
+}

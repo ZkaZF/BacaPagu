@@ -1,0 +1,76 @@
+{
+  "id": "vd-5191",
+  "nama": "PT. NEW CHARISMA PADMA",
+  "n_kontrak": 10,
+  "total_nilai": 17056524576,
+  "rasio_rata_rata": 0.9762,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 17056524576
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Lampu penerangan Jalan Umum",
+      "agency_id": "ag-0005",
+      "nilai": 2628343640,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Lampu Penerangan Jalan Umum",
+      "agency_id": "ag-0005",
+      "nilai": 2571831713,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan penerangan jalan umum",
+      "agency_id": "ag-0005",
+      "nilai": 2142223046,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mesin/Peralatan Sentra IKM Industri Kayu/Meubeler- Desa Manggung Kec. Ngemplak",
+      "agency_id": "ag-0005",
+      "nilai": 2024121000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Mesin/Peralatan Sentra IKM Industri Kayu/Meubeler- Desa Ketitang Kec. Nogosari",
+      "agency_id": "ag-0005",
+      "nilai": 2013638000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Lampu Penerangan Jalan Umum Lingkungan/ Desa",
+      "agency_id": "ag-0005",
+      "nilai": 1977726300,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lampu Penerangan Jalan Umum di Kabupaten Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 1834020977,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan mesin produksi sentra IKM pengolah kopi (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 901690900,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Generator Set",
+      "agency_id": "ag-0005",
+      "nilai": 675009500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Peralatan Studio Audio",
+      "agency_id": "ag-0005",
+      "nilai": 287919500,
+      "tahun": 2021
+    }
+  ]
+}

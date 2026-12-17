@@ -1,0 +1,46 @@
+{
+  "id": "vd-4999",
+  "nama": "PT. KARYA BANGUN NASIONAL",
+  "n_kontrak": 5,
+  "total_nilai": 3366671038,
+  "rasio_rata_rata": 0.9778,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 5,
+      "nilai": 3366671038
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Stasiun Pompa Panjang Wetan",
+      "agency_id": "ag-0031",
+      "nilai": 1954136908,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan Taman Sisi Timur Jalan HOS Cokroaminoto (Pengelolaan Ruang Terbuka Hijau (RTH))",
+      "agency_id": "ag-0031",
+      "nilai": 446123257,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konstruksi Rehab Gedung Balai KB Pekalongan Barat",
+      "agency_id": "ag-0031",
+      "nilai": 432303930,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Distribusi dan Sambungan Rumah (SR) di Kelurahan Pasirkratonkramat, Kecamatan Pekalongan Barat (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 307566515,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Distribusi dan Sambungan Rumah (SR) di Kelurahan Podosugih, Kecamatan Pekalongan Barat (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 226540428,
+      "tahun": 2022
+    }
+  ]
+}

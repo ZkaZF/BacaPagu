@@ -1,0 +1,28 @@
+{
+  "id": "vd-4684",
+  "nama": "PT CAKRAWALA SURYA JAYA",
+  "n_kontrak": 2,
+  "total_nilai": 10066450650,
+  "rasio_rata_rata": 0.9657,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 10066450650
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bantuan sosial barang yang diserahkan kepada masyarakat berupa bibit kambing",
+      "agency_id": "ag-0012",
+      "nilai": 7377120000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Pengadaan Bahan Makan dan Makanan Pasien",
+      "agency_id": "ag-0012",
+      "nilai": 2689330650,
+      "tahun": 2019
+    }
+  ]
+}

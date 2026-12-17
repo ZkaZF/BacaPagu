@@ -1,28 +1,44 @@
 {
   "id": "vd-0382",
-  "nama": "CV.DANUSAKTI",
-  "n_kontrak": 2,
-  "total_nilai": 7407881409,
-  "rasio_rata_rata": 0.7882,
+  "nama": "CV. ALFA KARUNIA",
+  "n_kontrak": 3,
+  "total_nilai": 2531171426,
+  "rasio_rata_rata": 0.9106,
   "instansi": [
     {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 1193865467
+    },
+    {
       "agency_id": "ag-0036",
-      "n": 2,
-      "nilai": 7407881409
+      "n": 1,
+      "nilai": 1134905959
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 202400000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Unit Sekolah Baru (USB) SMA Negeri Tawangmangu Tahap III",
-      "agency_id": "ag-0036",
-      "nilai": 3882322776,
+      "nama": "Revitalisasi SD Negeri 3 Garung Kec. Garung",
+      "agency_id": "ag-0029",
+      "nilai": 1193865467,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Terminal Tipe B Kutoarjo Tahap III",
+      "nama": "Paket Konsolidasi Rehabilitasi Saluran ( Saluran U-Ditch) dan Jembatan Tukluk I Ruas Jalan Ngadirojo - Biting",
       "agency_id": "ag-0036",
-      "nilai": 3525558633,
-      "tahun": 2023
+      "nilai": 1134905959,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Box Culvert",
+      "agency_id": "ag-0014",
+      "nilai": 202400000,
+      "tahun": 2019
     }
   ]
 }

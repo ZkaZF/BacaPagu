@@ -1,55 +1,70 @@
 {
   "id": "vd-0610",
-  "nama": "CV. KARYA NUGRAHA",
-  "n_kontrak": 4,
-  "total_nilai": 3463400965,
-  "rasio_rata_rata": 0.9277,
+  "nama": "CV. ARUM JAYA",
+  "n_kontrak": 9,
+  "total_nilai": 5921326290,
+  "rasio_rata_rata": 0.9646,
   "instansi": [
     {
-      "agency_id": "ag-0019",
-      "n": 1,
-      "nilai": 2109156488
-    },
-    {
-      "agency_id": "ag-0007",
-      "n": 1,
-      "nilai": 866666666
-    },
-    {
-      "agency_id": "ag-0016",
-      "n": 1,
-      "nilai": 265561724
-    },
-    {
-      "agency_id": "ag-0023",
-      "n": 1,
-      "nilai": 222016087
+      "agency_id": "ag-0004",
+      "n": 9,
+      "nilai": 5921326290
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengadaan Tempat Pendaratan Ikan (TPI) Perairan Darat (DAK)",
-      "agency_id": "ag-0019",
-      "nilai": 2109156488,
+      "nama": "Peningkatan Jalan Ngawenan - Pasarsore - Temengeng  - Gubug Payung Kec. Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 2058114067,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Galuk - Nglangkrang - Temengeng Kec. Kedungtuban/Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 1649260136,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Wonosemi Ruas Jalan Wonosemi - wadek - Sendanggayam Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 452932559,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jaling (Pavingisasi) Dukuh Pojok Kel.Randublatung Kec.Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 388735674,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan /Paving Rt 01,02,03 dan RW 08 Kel.Balun Kec.Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 306716448,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Jalan Bangun Asri Megalrejo Kel.Balun Kec.Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 306574897,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Paving Perum Mentul Indah",
+      "agency_id": "ag-0004",
+      "nilai": 303796165,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Wado - Tanduran - Kemantren",
+      "agency_id": "ag-0004",
+      "nilai": 262914369,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jembatan Kuning Jalan Keong Mas RT 04 RW 12 (Mertasinga)(Cilacap Utara), Rehabilitasi Jembatan Lebeng (Kesugihan)",
-      "agency_id": "ag-0007",
-      "nilai": 866666666,
-      "tahun": 2023
-    },
-    {
-      "nama": "Bangunan Penampung dan Saluran Irigasi M.A.Kalisari, Desa Ngluwar Kec.Ngluwar",
-      "agency_id": "ag-0016",
-      "nilai": 265561724,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi Gedung Balai KB Kecamatan Getasan",
-      "agency_id": "ag-0023",
-      "nilai": 222016087,
-      "tahun": 2023
+      "nama": "Pavingisasi Griya Mustika RT 02 RW 06 Kel. Karangboyo Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 192281975,
+      "tahun": 2019
     }
   ]
 }

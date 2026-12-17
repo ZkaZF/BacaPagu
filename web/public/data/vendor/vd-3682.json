@@ -1,0 +1,64 @@
+{
+  "id": "vd-3682",
+  "nama": "CV . TELAGA INDAH",
+  "n_kontrak": 8,
+  "total_nilai": 6340913511,
+  "rasio_rata_rata": 0.9966,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 8,
+      "nilai": 6340913511
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN BRAMBANG - WARU RUAS (45) DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 997733627,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kuripan - Wonosekar ( Ruas 28 ) Kec Karangawen Kabupaten Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 996615094,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Batursari - Pucanggading ( Ruas 241 ) Kabupaten Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 996372321,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Meubelair untuk SD dan SMP",
+      "agency_id": "ag-0008",
+      "nilai": 996265600,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN KARANGAWEN - PAMONGAN RUAS (05) DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 897126415,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kangkung - Wonosekar",
+      "agency_id": "ag-0008",
+      "nilai": 724891361,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gemulak - Timbulsloko",
+      "agency_id": "ag-0008",
+      "nilai": 478205093,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Meubelair Sekolah (Silpa DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 253704000,
+      "tahun": 2019
+    }
+  ]
+}

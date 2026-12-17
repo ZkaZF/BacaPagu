@@ -1,0 +1,86 @@
+{
+  "id": "vd-4984",
+  "nama": "PT.KARISMA JAYA TEKNOLOGI",
+  "n_kontrak": 14,
+  "total_nilai": 8471859688,
+  "rasio_rata_rata": 0.9255,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 4,
+      "nilai": 5061689000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 1741860167
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 1668310521
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pengadaan dan Pemasangan LPJU (Ban-Gub)",
+      "agency_id": "ag-0020",
+      "nilai": 3927870000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Rumah Tangga Miskin di Kab. Brebes (Kec. Losari)",
+      "agency_id": "ag-0036",
+      "nilai": 569343667,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga Kurang Mampu (Kota Surakarta, Kab. Karanganyar,  dan Kab. Sragen)",
+      "agency_id": "ag-0036",
+      "nilai": 516260500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Lampu Hias",
+      "agency_id": "ag-0020",
+      "nilai": 473326000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan dan Pemasangan LPJU-Pengadaan dan Pemasangan LPJU di Wilayah Kec. Kaligondang",
+      "agency_id": "ag-0020",
+      "nilai": 410494000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Abonemen di Kecamatan Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 376354000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Abonemen di Kec Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 370186850,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah Dan Hemat Untuk Rumah Tangga Miskin di Kabupaten Brebes Tahap II (Paket 2)",
+      "agency_id": "ag-0036",
+      "nilai": 358035500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah Dan Hemat Untuk Rumah Tangga Miskin di Kabupaten Brebes Tahap II (Paket 1)",
+      "agency_id": "ag-0036",
+      "nilai": 298220500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi LPJU di Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 267002705,
+      "tahun": 2020
+    }
+  ]
+}

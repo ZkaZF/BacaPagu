@@ -1,0 +1,52 @@
+{
+  "id": "vd-3037",
+  "nama": "CV. RABIH ADITIYA SADAD",
+  "n_kontrak": 6,
+  "total_nilai": 5138609757,
+  "rasio_rata_rata": 0.8824,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 6,
+      "nilai": 5138609757
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Kantor dan Rumah Dinas Kelurahan Bantarsoka",
+      "agency_id": "ag-0002",
+      "nilai": 1297680820,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Gombong Bolong Desa Pasiraman Kidul - Karangklesem Kec. Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 997250234,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Karanggude - Langgongsari",
+      "agency_id": "ag-0002",
+      "nilai": 898017341,
+      "tahun": 2020
+    },
+    {
+      "nama": "Taman Permanen Pembangunan Sapras Halaman Komplek Menara Teratai",
+      "agency_id": "ag-0002",
+      "nilai": 832000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Pancurendang - Sawangan",
+      "agency_id": "ag-0002",
+      "nilai": 698661362,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pustu Dermaji",
+      "agency_id": "ag-0002",
+      "nilai": 415000000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,46 +1,61 @@
 {
   "id": "vd-1164",
-  "nama": "CV.TAPAK LIMAN",
+  "nama": "CV. CITRA SARANA",
   "n_kontrak": 5,
-  "total_nilai": 3862377650,
-  "rasio_rata_rata": 0.9676,
+  "total_nilai": 1862172719,
+  "rasio_rata_rata": 0.8712,
   "instansi": [
     {
-      "agency_id": "ag-0021",
-      "n": 5,
-      "nilai": 3862377650
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 656424989
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 457083000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 399005200
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 349659530
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Pekerjaan Konstruksi Bangunan TIC, termasuk Ruang Serbaguna dan Kantor Pengelola) (Jatimalang) (DAK)",
-      "agency_id": "ag-0021",
-      "nilai": 1943970306,
-      "tahun": 2023
+      "nama": "Kantong Plastik Limbah B3 Medis (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 457083000,
+      "tahun": 2021
     },
     {
-      "nama": "Revitalisasi SDN Pekacangan Kecamatan Bener",
-      "agency_id": "ag-0021",
-      "nilai": 764739043,
-      "tahun": 2023
+      "nama": "Pengadaan Mulsa Plastik untuk Bawang Putih musim kemarau.Kab. Batang",
+      "agency_id": "ag-0036",
+      "nilai": 411125000,
+      "tahun": 2019
     },
     {
-      "nama": "Revitalisasi SMP Negeri 39 Purworejo",
-      "agency_id": "ag-0021",
-      "nilai": 543658068,
-      "tahun": 2023
+      "nama": "Pengadaan Mesin Pencacah Sampah - Mesin Penghancur Sampah Organik dan Pemilah Sampah Plastik",
+      "agency_id": "ag-0002",
+      "nilai": 399005200,
+      "tahun": 2021
     },
     {
-      "nama": "KONSTRUKSI GEDUNG REHAB GUDANG FARMASI",
-      "agency_id": "ag-0021",
-      "nilai": 397169368,
-      "tahun": 2023
+      "nama": "Belanja Modal Jalan, Irigasi dan Jaringan - Pengadaan Instalasi Pengolahan Sampah Non Organik\tPengadaan Mesin Pengolah Sampah",
+      "agency_id": "ag-0016",
+      "nilai": 349659530,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Tambakrejo Kecamatan Purworejo",
-      "agency_id": "ag-0021",
-      "nilai": 212840865,
-      "tahun": 2023
+      "nama": "Belanja Hibah Barang Pengadaan APPO",
+      "agency_id": "ag-0036",
+      "nilai": 245299989,
+      "tahun": 2020
     }
   ]
 }

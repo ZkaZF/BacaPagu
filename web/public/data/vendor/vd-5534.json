@@ -1,0 +1,45 @@
+{
+  "id": "vd-5534",
+  "nama": "PT TOTAL CIPTA PERSADA",
+  "n_kontrak": 4,
+  "total_nilai": 1815844750,
+  "rasio_rata_rata": 0.9338,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 1544044750
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 271800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Pendataan Septictank Program Layanan Lumpur Tinja di Kecamatan Laweyan, Kecamatan Pasar Kliwon dan Kecamatan Serengan",
+      "agency_id": "ag-0034",
+      "nilai": 674410000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pendataan Septictank Program Layanan Lumpur Tinja Kecamatan Serengan dan Kecamatan Pasar Kliwon",
+      "agency_id": "ag-0034",
+      "nilai": 492401250,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Layanan - Jasa Khusus Kegiatan Pendataan Septictank Program L2T2 Kecamatan Laweyan dan Penyusunan Data Septictank Program L2T2 di 5 Kecamatan",
+      "agency_id": "ag-0034",
+      "nilai": 377233500,
+      "tahun": 2022
+    },
+    {
+      "nama": "6. Penyusunan Sistem Aplikasi Jaringan Distribusi Perdagangan Antar Provinsi (SIPAP)",
+      "agency_id": "ag-0036",
+      "nilai": 271800000,
+      "tahun": 2020
+    }
+  ]
+}

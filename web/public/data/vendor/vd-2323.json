@@ -1,0 +1,76 @@
+{
+  "id": "vd-2323",
+  "nama": "CV. MATARAM",
+  "n_kontrak": 10,
+  "total_nilai": 10471150944,
+  "rasio_rata_rata": 0.8671,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 10,
+      "nilai": 10471150944
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Desa Paten, Kec. Dukun",
+      "agency_id": "ag-0016",
+      "nilai": 5714438000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Bujet di Ds. Jambewangi Kec. Pakis",
+      "agency_id": "ag-0016",
+      "nilai": 1260004805,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jambewangi - Plalar",
+      "agency_id": "ag-0016",
+      "nilai": 771674734,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Ngablak 1 (Paket 1)",
+      "agency_id": "ag-0016",
+      "nilai": 625371775,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Tundan Desa Kalipucang Kec. Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 471976245,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengaman Jalan Grabag - Pirikan, Kec. Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 385085907,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I.Cokro",
+      "agency_id": "ag-0016",
+      "nilai": 365806926,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Madyocondro Secang (Paket 6)",
+      "agency_id": "ag-0016",
+      "nilai": 307653732,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Donomulyo Secang (Paket 5)",
+      "agency_id": "ag-0016",
+      "nilai": 302894942,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengaspalan Jalan Desa Dusun Gusaran dan Kawanan",
+      "agency_id": "ag-0016",
+      "nilai": 266243878,
+      "tahun": 2019
+    }
+  ]
+}

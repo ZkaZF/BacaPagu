@@ -1,0 +1,76 @@
+{
+  "id": "vd-0147",
+  "nama": "BINA KARYA GRAHA",
+  "n_kontrak": 10,
+  "total_nilai": 7418382503,
+  "rasio_rata_rata": 0.895,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 10,
+      "nilai": 7418382503
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemugaran Fosade dan Perluasan Area Masjid DPRD Kota Surakarta Tahun 2019",
+      "agency_id": "ag-0034",
+      "nilai": 1616194666,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket X",
+      "agency_id": "ag-0034",
+      "nilai": 1095571369,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket IV",
+      "agency_id": "ag-0034",
+      "nilai": 1051903204,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket III",
+      "agency_id": "ag-0034",
+      "nilai": 1030009096,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket I",
+      "agency_id": "ag-0034",
+      "nilai": 995247319,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Mataram Utama",
+      "agency_id": "ag-0034",
+      "nilai": 445272612,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan pembangunan Ipal komunil dan Septictank bersama.",
+      "agency_id": "ag-0034",
+      "nilai": 337769914,
+      "tahun": 2019
+    },
+    {
+      "nama": "pekerjaan pembangunan komunil dan 16 saluran rumah tangga, 1 paket septank, perbaikan 2 MCK (DAU tambahan dana kelurahan) (DAU Tambahan dana kelurahan)",
+      "agency_id": "ag-0034",
+      "nilai": 324834565,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan  Papan Nama dan Papan Potensi Sentra IKM Kota Surakarta (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 274970760,
+      "tahun": 2021
+    },
+    {
+      "nama": "KONTRUKSI Pembuat Ipal Mini RW III & V",
+      "agency_id": "ag-0034",
+      "nilai": 246608998,
+      "tahun": 2019
+    }
+  ]
+}

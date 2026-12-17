@@ -1,0 +1,58 @@
+{
+  "id": "vd-4230",
+  "nama": "KARTINI MUSTIKA",
+  "n_kontrak": 7,
+  "total_nilai": 4417265985,
+  "rasio_rata_rata": 0.9942,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 7,
+      "nilai": 4417265985
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Drainase/Talud Jalan Plumbon - Rowobungkul Kec. Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 924625165,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Dologan - Banat - Bedingin",
+      "agency_id": "ag-0004",
+      "nilai": 884100358,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Embung Gedangdowo Kec. Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 745480062,
+      "tahun": 2022
+    },
+    {
+      "nama": "rehabilitasi embung bangsri kec.jepon kab.blora",
+      "agency_id": "ag-0004",
+      "nilai": 597000111,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Embung Desa Tutup Kecamatan Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 497583012,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan/Paving Sidodadi RW 06 - RW 16 Kel. Cepu Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 497200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sambongwangan - Gembyungan Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 271277277,
+      "tahun": 2019
+    }
+  ]
+}

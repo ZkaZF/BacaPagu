@@ -1,0 +1,46 @@
+{
+  "id": "vd-3103",
+  "nama": "CV REJEKI INGGIL",
+  "n_kontrak": 5,
+  "total_nilai": 5675936277,
+  "rasio_rata_rata": 0.8417,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 5675936277
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Lingkungan Balaikota Gedung B,C,D dan E Tahap 1",
+      "agency_id": "ag-0033",
+      "nilai": 3357644400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Pekerjaan Fisik Rehab Gedung Kantor",
+      "agency_id": "ag-0033",
+      "nilai": 986665835,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan kebersihan gedung Mr. Moch. Ichsan",
+      "agency_id": "ag-0033",
+      "nilai": 685539184,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan dan Perawatan Taman Wilayah V",
+      "agency_id": "ag-0033",
+      "nilai": 454044238,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan kebersihan taman lingk. Balaikota",
+      "agency_id": "ag-0033",
+      "nilai": 192042620,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-5788",
+  "nama": "SURYA TITIAN MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 1289497950,
+  "rasio_rata_rata": 0.8136,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1079527950
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 209970000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan sarana produksi cabai rawit dan cabai besar (Mulsa, pupuk KNO3 dan pengendali OPT)",
+      "agency_id": "ag-0036",
+      "nilai": 715545600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan sarana produksi bawang merah umbi (Benih, Pupuk KNO3, dan Pengendali OPT)",
+      "agency_id": "ag-0036",
+      "nilai": 224482350,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pupuk NPK, Pupuk Kandang dan Insektisida Demfarm Jagung 100 Ha Desa Setrojenar Kecamatan Buluspesantren",
+      "agency_id": "ag-0012",
+      "nilai": 209970000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan benih/bibit tanaman sayuran Bawang Putih",
+      "agency_id": "ag-0036",
+      "nilai": 139500000,
+      "tahun": 2021
+    }
+  ]
+}

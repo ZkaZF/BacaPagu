@@ -1,0 +1,46 @@
+{
+  "id": "vd-3327",
+  "nama": "cv. SAYLA AFA",
+  "n_kontrak": 5,
+  "total_nilai": 2939459388,
+  "rasio_rata_rata": 0.9967,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 5,
+      "nilai": 2939459388
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karangmlati - Weding Kec. Bonang Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997791882,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Undaan Kidul - Lengkur Tuwang Kab. Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 832777257,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Utama Gojoyo Wedung Demak",
+      "agency_id": "ag-0008",
+      "nilai": 483448098,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan JUT Dk. Kedung Banteng Desa Wonorejo Kec. Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 388705775,
+      "tahun": 2019
+    },
+    {
+      "nama": "Betonisasi Jalan Desa Banjarsari -Gedangalas Kec Gajah",
+      "agency_id": "ag-0008",
+      "nilai": 236736376,
+      "tahun": 2019
+    }
+  ]
+}

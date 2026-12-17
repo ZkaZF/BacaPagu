@@ -1,0 +1,40 @@
+{
+  "id": "vd-1316",
+  "nama": "CV. DUNIA BARU",
+  "n_kontrak": 4,
+  "total_nilai": 848496727,
+  "rasio_rata_rata": 0.9859,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 4,
+      "nilai": 848496727
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tambahan Sumur dangkal 1,5 L/dtk Desa Kepakisan Kecamatan Batur (BP-SPAMS Semembut)",
+      "agency_id": "ag-0001",
+      "nilai": 230210518,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur dalam 1,5 L/dtk Desa Kemranggon Kecamatan Susukan (BP-SPAMS Punakawan)",
+      "agency_id": "ag-0001",
+      "nilai": 219616344,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air 1,5 L/dtk Desa Sawal Kecamatan Sigaluh (BP-SPAMS Sendang Lestari)",
+      "agency_id": "ag-0001",
+      "nilai": 200124700,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air 1,5 L,dtk Desa Tegal Jeruk Kecamatan Pagentan (BP-SPAMS Sumber Rejeki)",
+      "agency_id": "ag-0001",
+      "nilai": 198545165,
+      "tahun": 2019
+    }
+  ]
+}

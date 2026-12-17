@@ -1,0 +1,22 @@
+{
+  "id": "vd-5084",
+  "nama": "PT. MAM ENERGINDO",
+  "n_kontrak": 1,
+  "total_nilai": 89496986148,
+  "rasio_rata_rata": 0.9313,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 89496986148
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Masjid Agung",
+      "agency_id": "ag-0011",
+      "nilai": 89496986148,
+      "tahun": 2020
+    }
+  ]
+}

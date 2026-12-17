@@ -1,0 +1,50 @@
+{
+  "id": "vd-2394",
+  "nama": "CV. MIFZAL WIGUNA",
+  "n_kontrak": 4,
+  "total_nilai": 1728346521,
+  "rasio_rata_rata": 0.9308,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 720970389
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 600000000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 407376132
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Bumi Perkemahan",
+      "agency_id": "ag-0032",
+      "nilai": 600000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Taman di Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 472901829,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pemeliharaan Tugu Adi Pura Depan Kantor DPRD Kabupaten Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 407376132,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Irigasi Air tanah Dalam Gemiring Lor",
+      "agency_id": "ag-0010",
+      "nilai": 248068560,
+      "tahun": 2022
+    }
+  ]
+}

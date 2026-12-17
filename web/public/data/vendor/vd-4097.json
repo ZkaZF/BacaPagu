@@ -1,0 +1,76 @@
+{
+  "id": "vd-4097",
+  "nama": "FAJAR BINTANG ABADI",
+  "n_kontrak": 17,
+  "total_nilai": 14036611000,
+  "rasio_rata_rata": 0.8036,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 17,
+      "nilai": 14036611000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi / Peningkatan Kapasitas Struktur Jalan Bancar - Pagembrungan",
+      "agency_id": "ag-0020",
+      "nilai": 3056000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan City Walk Kawasan GOR Goentoer Darjono",
+      "agency_id": "ag-0020",
+      "nilai": 1658586000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pengadegan - PPL Bedagas",
+      "agency_id": "ag-0020",
+      "nilai": 1404000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pekiringan - Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 1160000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan DPRD (Lanjutan)",
+      "agency_id": "ag-0020",
+      "nilai": 1151000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jalan Danasari - Sirau",
+      "agency_id": "ag-0020",
+      "nilai": 838000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 1 Pengadegan",
+      "agency_id": "ag-0020",
+      "nilai": 648997000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 1 Bojongsari",
+      "agency_id": "ag-0020",
+      "nilai": 608000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Kleang Kec. Bojongsari",
+      "agency_id": "ag-0020",
+      "nilai": 555000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Panusupan - Bojongsana",
+      "agency_id": "ag-0020",
+      "nilai": 540000000,
+      "tahun": 2020
+    }
+  ]
+}

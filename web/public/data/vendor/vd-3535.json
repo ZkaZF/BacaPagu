@@ -1,0 +1,70 @@
+{
+  "id": "vd-3535",
+  "nama": "CV. SUKSES ABADI",
+  "n_kontrak": 9,
+  "total_nilai": 7245872391,
+  "rasio_rata_rata": 0.8611,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 7245872391
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan (Rigid) Kamulyan - Cikedondong (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 1591115814,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cikerang - Panikel (558)(Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 1415145759,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kertajaya - Kedungwadas (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 886016803,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Bantarsari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 879816000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ir. Sutami Kec. Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 629321443,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Aula SDN Tritihwetan 01 Kec.Jeruklegi",
+      "agency_id": "ag-0007",
+      "nilai": 594936367,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Mangga 1 (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 471029899,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Purnama Gandrungmangu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 407381710,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan drainase Jl. Stasiun Maos (Maos)",
+      "agency_id": "ag-0007",
+      "nilai": 371108596,
+      "tahun": 2020
+    }
+  ]
+}

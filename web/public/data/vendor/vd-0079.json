@@ -1,22 +1,55 @@
 {
   "id": "vd-0079",
-  "nama": "cv.adi karya perkasa",
-  "n_kontrak": 1,
-  "total_nilai": 1045034000,
-  "rasio_rata_rata": 0.9087,
+  "nama": "ARETAS WICAKSANA KONSULTAN",
+  "n_kontrak": 4,
+  "total_nilai": 5212168375,
+  "rasio_rata_rata": 0.8015,
   "instansi": [
     {
-      "agency_id": "ag-0010",
+      "agency_id": "ag-0011",
       "n": 1,
-      "nilai": 1045034000
+      "nilai": 1968147500
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 1145764000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1107871875
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 990385000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penataan Kawasan Kumuh Bulu",
-      "agency_id": "ag-0010",
-      "nilai": 1045034000,
+      "nama": "Belanja Konsultan Managemen Konstruksi Pembangunan Masjid Agung Karanganyar",
+      "agency_id": "ag-0011",
+      "nilai": 1968147500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Manajemen Konstruksi Bangunan Pembangunan Poli RSUD",
+      "agency_id": "ag-0014",
+      "nilai": 1145764000,
       "tahun": 2023
+    },
+    {
+      "nama": "Manajemen Konstruksi",
+      "agency_id": "ag-0015",
+      "nilai": 1107871875,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultan MK Pembangunan Gedung Pertemuan",
+      "agency_id": "ag-0025",
+      "nilai": 990385000,
+      "tahun": 2021
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "id": "vd-3370",
+  "nama": "Sembilan Runny, Cv",
+  "n_kontrak": 6,
+  "total_nilai": 8172188918,
+  "rasio_rata_rata": 0.8803,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 4724000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 3035021125
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 208167793
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 205000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN SISTEM DRAINASE DESA API API DAN DESA SIJAMBE KECAMATAN WONOKERTO KABUPATEN PEKALONGAN (Bankeu)",
+      "agency_id": "ag-0018",
+      "nilai": 4724000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Lawatan Kab. Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 2364689635,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana  (Hadiah Barang Bagi Pemenang Lomba Hari Habitat Juara 1)",
+      "agency_id": "ag-0036",
+      "nilai": 407631490,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Sarana Prasarana di Loka BIAP Maribaya",
+      "agency_id": "ag-0036",
+      "nilai": 262700000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Tanggul sungai Tuntang Dusun Dawung Desa Candirejo",
+      "agency_id": "ag-0023",
+      "nilai": 208167793,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan /Rehabilitasi Gedung Balai Penyuluh KB di  Kecamatan Margasari",
+      "agency_id": "ag-0026",
+      "nilai": 205000000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-0411",
+  "nama": "cv. alv prima education",
+  "n_kontrak": 5,
+  "total_nilai": 6459469470,
+  "rasio_rata_rata": 0.9692,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 5,
+      "nilai": 6459469470
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan WR. Supratman (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 4443243054,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Binagriya Raya",
+      "agency_id": "ag-0031",
+      "nilai": 703862143,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Seruni Utara SMP 10 (Klego - Slamaran)",
+      "agency_id": "ag-0031",
+      "nilai": 487286132,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Degayu 02",
+      "agency_id": "ag-0031",
+      "nilai": 454467218,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru TK Negeri Gamer",
+      "agency_id": "ag-0031",
+      "nilai": 370610923,
+      "tahun": 2019
+    }
+  ]
+}

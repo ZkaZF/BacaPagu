@@ -1,0 +1,86 @@
+{
+  "id": "vd-2893",
+  "nama": "CV. PURNAMA KARYA",
+  "n_kontrak": 16,
+  "total_nilai": 13572385335,
+  "rasio_rata_rata": 0.854,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 8,
+      "nilai": 8981661103
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 5,
+      "nilai": 2947351652
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1643372580
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Konstruksi Pembangunan Lanjutan Gedung Balai Labkes dan PAK",
+      "agency_id": "ag-0036",
+      "nilai": 2235501055,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Veteran I Sukoharjo dan SMK Pembangunan Nasional Kab. Sukoharjo",
+      "agency_id": "ag-0036",
+      "nilai": 1824363347,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Negeri 1 Kutasari Dan SMK Negeri Jawa Tengah Di Purbalingga DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1571498240,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi  Saluran Drainase Ruas Boyolali - Selo -  Jrakah /Bts. Kab. Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 1183952673,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Karangmulyo - Sumbersari (DBHCHT)",
+      "agency_id": "ag-0013",
+      "nilai": 969000131,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Kolam Balai Benih Ikan",
+      "agency_id": "ag-0013",
+      "nilai": 822850032,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kedawung - Pucung Lor Kec. Kroya",
+      "agency_id": "ag-0007",
+      "nilai": 800000644,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengerukan Alur Sungai dan Kolam PPP Larangan",
+      "agency_id": "ag-0036",
+      "nilai": 793633146,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Dinding Penahan Tanah Cilopadang - Salem (10.08.1)",
+      "agency_id": "ag-0036",
+      "nilai": 769939286,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Cangkring - Jaro (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 495000401,
+      "tahun": 2019
+    }
+  ]
+}

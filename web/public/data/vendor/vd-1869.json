@@ -1,0 +1,106 @@
+{
+  "id": "vd-1869",
+  "nama": "CV. Kana Surya Perkasa",
+  "n_kontrak": 10,
+  "total_nilai": 9385705704,
+  "rasio_rata_rata": 0.9259,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 3,
+      "nilai": 3573218004
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 1979261000
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 1309777800
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 829990000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 699600000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 546108900
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 447750000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Alat Alat Angkutan Darat Bermotor Station Wagon",
+      "agency_id": "ag-0033",
+      "nilai": 1574901000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Medium Bus (Karoseri)",
+      "agency_id": "ag-0030",
+      "nilai": 1366915000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Ambulans Jenazah, Ambulans transport Belanja Modal Kendaraan Bermotor Khusus - Pengadaan Sarana Fasilitas Pelayanan Kesehatan",
+      "agency_id": "ag-0030",
+      "nilai": 1317459000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Vibratory Roller",
+      "agency_id": "ag-0021",
+      "nilai": 1309777800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Medium Bus (Chassis)",
+      "agency_id": "ag-0030",
+      "nilai": 888844004,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat Pemadat (Combination Roller)",
+      "agency_id": "ag-0032",
+      "nilai": 829990000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembelian kendaran kemetrologian (DAK)",
+      "agency_id": "ag-0019",
+      "nilai": 699600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Armroll (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 546108900,
+      "tahun": 2022
+    },
+    {
+      "nama": "Kendaraan Roda Dua Yang Diberikan Kepada Petugas Lapangan KB (PLKB)",
+      "agency_id": "ag-0008",
+      "nilai": 447750000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Alat Angkut Sampah Dump Truck (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 404360000,
+      "tahun": 2019
+    }
+  ]
+}

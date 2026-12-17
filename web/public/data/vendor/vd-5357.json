@@ -1,0 +1,50 @@
+{
+  "id": "vd-5357",
+  "nama": "PT. SAMATOR GAS INDUSTRI",
+  "n_kontrak": 4,
+  "total_nilai": 2393858260,
+  "rasio_rata_rata": 0.9691,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 2,
+      "nilai": 1297825760
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 781660000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 314372500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Alat Kedokteran Umum (Sentral Gas Medis)",
+      "agency_id": "ag-0016",
+      "nilai": 781660000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang HCU (Pengadaan Instalasi Gas Medik) DAK",
+      "agency_id": "ag-0005",
+      "nilai": 778679660,
+      "tahun": 2021
+    },
+    {
+      "nama": "pembangunan ruang rawat inap (pengadaan instalasi gas medis) (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 519146100,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Gas Medis",
+      "agency_id": "ag-0034",
+      "nilai": 314372500,
+      "tahun": 2020
+    }
+  ]
+}

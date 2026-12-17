@@ -1,0 +1,40 @@
+{
+  "id": "vd-2344",
+  "nama": "CV. MEGA GARDEN",
+  "n_kontrak": 4,
+  "total_nilai": 5302904454,
+  "rasio_rata_rata": 0.9151,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 5302904454
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Lapangan Eks Batalyon Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 2296000141,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengurugan calon lokasi kantor Kecamatan Bantarsari",
+      "agency_id": "ag-0007",
+      "nilai": 1199287708,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Taman Setda",
+      "agency_id": "ag-0007",
+      "nilai": 992609301,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Alun-alun Kab. Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 815007304,
+      "tahun": 2019
+    }
+  ]
+}

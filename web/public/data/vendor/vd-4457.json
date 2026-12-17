@@ -1,0 +1,75 @@
+{
+  "id": "vd-4457",
+  "nama": "PT. ADI NUGROHO KONSTRUKSINDO",
+  "n_kontrak": 9,
+  "total_nilai": 54609375674,
+  "rasio_rata_rata": 0.9685,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 27696929278
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 26912446396
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tempat Parkir dan Jalur Pejalan Kaki (Pedestrian) di Obyek Wisata Waduk Gajah Mungkur Sub Kegiatan Pengadaan/Pemeliharaan/Rehabilitasi Sarana dan Prasarana dalam Pengelolaan Destinasi Pariwisata Kabupaten/Kota DISPORA Kab. Wonogiri (DAK Fisik Penugasan)",
+      "agency_id": "ag-0028",
+      "nilai": 10955852000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 10003335656,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN SUDIMORO -SENGIR KEC. SIDOHARJO",
+      "agency_id": "ag-0028",
+      "nilai": 7765509932,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung",
+      "agency_id": "ag-0034",
+      "nilai": 5523466151,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pasekan - Ngandong Kecamatan Eromoko",
+      "agency_id": "ag-0028",
+      "nilai": 4770218150,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ngadirejo - Puhpelem Kecamatan Puhpelem",
+      "agency_id": "ag-0028",
+      "nilai": 4205349196,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Gunung Slamet (DAK Reguler)",
+      "agency_id": "ag-0034",
+      "nilai": 3878072201,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konstruksi Pembangunan SDN Beskalan Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 3770323078,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan gedung kantor",
+      "agency_id": "ag-0034",
+      "nilai": 3737249310,
+      "tahun": 2019
+    }
+  ]
+}

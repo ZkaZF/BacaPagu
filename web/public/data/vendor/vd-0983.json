@@ -1,40 +1,46 @@
 {
   "id": "vd-0983",
-  "nama": "cv. rajawali raya",
-  "n_kontrak": 4,
-  "total_nilai": 1911442217,
-  "rasio_rata_rata": 0.9839,
+  "nama": "Cv.buana raya",
+  "n_kontrak": 5,
+  "total_nilai": 4161118400,
+  "rasio_rata_rata": 0.8536,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 4,
-      "nilai": 1911442217
+      "agency_id": "ag-0014",
+      "n": 5,
+      "nilai": 4161118400
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Tangki Septik Skala Individu Desa Gandatapa, Kotayasa, Banteran, Sikapat Kec. Sumbang",
-      "agency_id": "ag-0002",
-      "nilai": 805440717,
+      "nama": "Pembuatan Panggung Kesenian/ Pertunjukan",
+      "agency_id": "ag-0014",
+      "nilai": 1270000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan (Rehabilitasi Sedang/Berat Ruang Kelas Sekolah Paket 1)",
+      "agency_id": "ag-0014",
+      "nilai": 1195974400,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Kantor-Rehabilitasi Sedang/Berat Ruang Kelas Sekolah Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 960000000,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SD N Karangturi, Sumbang",
-      "agency_id": "ag-0002",
-      "nilai": 493201500,
-      "tahun": 2023
+      "nama": "Belanja modal pembangunan kios di Pasar Buah Sungkur",
+      "agency_id": "ag-0014",
+      "nilai": 394458000,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan TPS3R Kedungrandu Tahap II",
-      "agency_id": "ag-0002",
-      "nilai": 361800000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Area Bermain, Rehabilitasi Ruang Kelas , Rehabilitasi Ruang Guru dan Kepala Sekolah TK Diponegoro 7 Panusupan Kec. Cilongok",
-      "agency_id": "ag-0002",
-      "nilai": 251000000,
-      "tahun": 2023
+      "nama": "Rehab gedung kantor",
+      "agency_id": "ag-0014",
+      "nilai": 340686000,
+      "tahun": 2019
     }
   ]
 }

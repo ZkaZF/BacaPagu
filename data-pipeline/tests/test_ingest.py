@@ -1,6 +1,17 @@
 import pandas as pd
+import pytest
 
-from ingest import bersihkan, cari_nama_mirip, daftar_pemda, kunci_vendor, tanggal_janggal
+from ingest import (
+    DataBersih,
+    baca_folder,
+    bersihkan,
+    cari_nama_mirip,
+    daftar_pemda,
+    gabung_tahun,
+    kunci_vendor,
+    periksa_berkas,
+    tanggal_janggal,
+)
 
 BATANG = "Pemerintah Daerah Kabupaten Batang"
 
@@ -60,3 +71,81 @@ def test_tanggal_janggal():
     assert not tanggal_janggal("2022-12-22T00:00:00.000000Z")
     assert not tanggal_janggal(None)  # tanggal kosong tidak dianggap janggal
     assert not tanggal_janggal(float("nan"))
+
+
+def hasil_tahun(tahun: int, ocid: str, vendor: str, nama_asli: str) -> DataBersih:
+    """Satu tender buatan untuk satu tahun."""
+    tender = pd.DataFrame(
+        [
+            {
+                "ocid": ocid,
+                "nama_paket": "Paket",
+                "pemda": "Pemda Kabupaten Batang",
+                "tipe": "kabupaten",
+                "hps": 100,
+                "nilai": 90,
+                "tahun": tahun,
+            }
+        ]
+    )
+    kontrak = pd.DataFrame(
+        [
+            {
+                "ocid": ocid,
+                "pemda": "Pemda Kabupaten Batang",
+                "vendor_kunci": vendor,
+                "nama_asli": nama_asli,
+                "nilai": 90,
+                "tahun": tahun,
+            }
+        ]
+    )
+    kosong = pd.DataFrame(columns=["ocid", "buyer_name", "alasan"])
+    return DataBersih(tender, kontrak, kosong, {}, [])
+
+
+def test_gabung_tahun_menyatukan_vendor_dan_membuang_ocid_ganda():
+    data = gabung_tahun(
+        [
+            hasil_tahun(2022, "x-1", "CVMAJU", "CV. Maju"),
+            hasil_tahun(2023, "x-2", "CVMAJU", "CV MAJU"),
+            hasil_tahun(2023, "x-1", "CVMAJU", "CV. Maju"),
+        ]
+    )
+    assert sorted(data.tender["ocid"]) == ["x-1", "x-2"]
+    assert sorted(data.tender["tahun"]) == [2022, 2023]
+    assert data.kontrak["vendor_nama"].nunique() == 1
+    assert list(data.dibuang["alasan"]) == ["ocid sama muncul di berkas tahun lain"]
+
+
+def test_periksa_berkas_melaporkan_kolom_yang_hilang(tmp_path):
+    pd.DataFrame(columns=["ocid", "buyer_name"]).to_csv(tmp_path / "main.csv", index=False)
+    with pytest.raises(ValueError) as galat:
+        periksa_berkas(tmp_path)
+    pesan = str(galat.value)
+    assert "main.csv: kolom tidak ada" in pesan
+    assert "awards.csv: berkas tidak ada" in pesan
+
+
+def tulis_tahun_lama(folder):
+    """Berkas tahun lama (mis. 2019): tanpa kolom pagu dan tanpa relatedProcesses.csv."""
+    kolom = ["ocid", "tender_status", "buyer_name", "tender_title", "tender_minValue_amount"]
+    baris = [["x-1", "complete", BATANG, "A", 100.0]]
+    pd.DataFrame(baris, columns=kolom).to_csv(folder / "main.csv", index=False)
+    pd.DataFrame({"main_ocid": ["x-1"], "value_amount": [90.0]}).to_csv(
+        folder / "awards.csv", index=False
+    )
+    pd.DataFrame({"main_ocid": ["x-1"], "name": ["CV Uji"]}).to_csv(
+        folder / "awards_suppliers.csv", index=False
+    )
+
+
+def test_pagu_dan_related_processes_opsional(tmp_path):
+    tulis_tahun_lama(tmp_path)
+    assert periksa_berkas(tmp_path) == [
+        "kolom pagu RUP tidak ada",
+        "relatedProcesses.csv tidak ada",
+    ]
+    data = baca_folder(tmp_path, 2019)
+    assert list(data.tender["ocid"]) == ["x-1"]
+    assert data.dibuang.empty

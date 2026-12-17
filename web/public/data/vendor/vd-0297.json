@@ -1,39 +1,34 @@
 {
   "id": "vd-0297",
-  "nama": "CV. BRYTAMA MULYA",
+  "nama": "CV. ADITAMA PUTRA PERSADA",
   "n_kontrak": 3,
-  "total_nilai": 2131913728,
-  "rasio_rata_rata": 0.9246,
+  "total_nilai": 1104167000,
+  "rasio_rata_rata": 0.8407,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 2,
-      "nilai": 1929229300
-    },
-    {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 202684428
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1104167000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (OW Kolam Renang Kartika)",
-      "agency_id": "ag-0024",
-      "nilai": 1409138000,
-      "tahun": 2023
+      "nama": "Belanja Konstruksi Gedung TPS 3R beserta sarana pendukung paket III",
+      "agency_id": "ag-0014",
+      "nilai": 575000000,
+      "tahun": 2019
     },
     {
-      "nama": ",Belanja Modal  Instalasi Air Kotor Lainnya (Belanja Pembuatan Lindi dan Belanja Pembuatan Lindi di Lahan TPA Baru)",
-      "agency_id": "ag-0024",
-      "nilai": 520091300,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi DI Tempel",
+      "agency_id": "ag-0014",
+      "nilai": 386967000,
+      "tahun": 2021
     },
     {
-      "nama": "FASILITASI PENGELOLAAN SAMPAH BERUPA BANGUNAN TPS3R KAB. KARANGANYAR (BID2PSLB3_16_13)",
-      "agency_id": "ag-0036",
-      "nilai": 202684428,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi DI Jetak, Kec. Kebonarum",
+      "agency_id": "ag-0014",
+      "nilai": 142200000,
+      "tahun": 2020
     }
   ]
 }

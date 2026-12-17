@@ -1,0 +1,85 @@
+{
+  "id": "vd-3678",
+  "nama": "CV. TEJAKUSUMA PUTRA",
+  "n_kontrak": 9,
+  "total_nilai": 13166224459,
+  "rasio_rata_rata": 0.9161,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 6,
+      "nilai": 9228327917
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1939086454
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 1108933236
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 889876852
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "ACWC",
+      "agency_id": "ag-0015",
+      "nilai": 3581524375,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan KH. R. Asnawi",
+      "agency_id": "ag-0015",
+      "nilai": 1987408568,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pati - Bts. Lingkar Pati , Cs",
+      "agency_id": "ag-0036",
+      "nilai": 1939086454,
+      "tahun": 2019
+    },
+    {
+      "nama": "Asphalt Concrete Wearing Course (ACWC)",
+      "agency_id": "ag-0015",
+      "nilai": 1200198706,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jalan Bawang - Dieng",
+      "agency_id": "ag-0003",
+      "nilai": 1108933236,
+      "tahun": 2020
+    },
+    {
+      "nama": "AC WC",
+      "agency_id": "ag-0015",
+      "nilai": 1077864711,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Rengas - Tangkil Kulon",
+      "agency_id": "ag-0018",
+      "nilai": 889876852,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sunan Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 803652431,
+      "tahun": 2019
+    },
+    {
+      "nama": "AC WC (Perubahan)",
+      "agency_id": "ag-0015",
+      "nilai": 577679126,
+      "tahun": 2020
+    }
+  ]
+}

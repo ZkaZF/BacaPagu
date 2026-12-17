@@ -1,0 +1,58 @@
+{
+  "id": "vd-3559",
+  "nama": "CV. Sumber jaya mandiri",
+  "n_kontrak": 7,
+  "total_nilai": 9125371833,
+  "rasio_rata_rata": 0.9015,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 7,
+      "nilai": 9125371833
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi dan Penataan Gedung Instalasi Gawat Darurat dan Renovasi Gudang Farmasi RSUD Muntilan",
+      "agency_id": "ag-0016",
+      "nilai": 5544866357,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembanguan Gedung Instalasi Gizi",
+      "agency_id": "ag-0016",
+      "nilai": 2006155478,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I.Ngemplak III",
+      "agency_id": "ag-0016",
+      "nilai": 456241196,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Senderan Jalan Tempat Wisata Mbah Mangli Desa Madyogondo Kec. Ngablak",
+      "agency_id": "ag-0016",
+      "nilai": 385000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Irigasi Sekunder Desa Ngawonggo",
+      "agency_id": "ag-0016",
+      "nilai": 255994590,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jembatan K. Tutol di Ds. Banyusidi Kec. Pakis",
+      "agency_id": "ag-0016",
+      "nilai": 239581412,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Desa Ngablak",
+      "agency_id": "ag-0016",
+      "nilai": 237532800,
+      "tahun": 2022
+    }
+  ]
+}

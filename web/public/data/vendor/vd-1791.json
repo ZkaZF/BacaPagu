@@ -1,0 +1,44 @@
+{
+  "id": "vd-1791",
+  "nama": "cv jasmet global perkasa",
+  "n_kontrak": 3,
+  "total_nilai": 1141662000,
+  "rasio_rata_rata": 0.8198,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 521048000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 408375000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 212239000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Peralatan Metrologi Standar (DAK)",
+      "agency_id": "ag-0029",
+      "nilai": 521048000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Alat Laboratorium Metrologi",
+      "agency_id": "ag-0025",
+      "nilai": 408375000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Anak Timbangan/Biara dan Belanja Modal Alat Laboratorium Lain",
+      "agency_id": "ag-0014",
+      "nilai": 212239000,
+      "tahun": 2022
+    }
+  ]
+}

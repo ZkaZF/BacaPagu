@@ -1,0 +1,45 @@
+{
+  "id": "vd-1706",
+  "nama": "CV. INDAH JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 3220627648,
+  "rasio_rata_rata": 0.9331,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 1903627648
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 1317000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP Negeri 3 Adiwerna, 7 ruang (DAK);  Rehabilitasi Ruang Laboratorium IPA SMP Negeri 3 Adiwerna, 1 ruang (DAK);  Rehabilitasi Ruang Guru SMP Negeri 3 Adiwerna, 1 ruang (DAK);  Rehabilitasi Ruang Kepala Sekolah SMP Negeri 3 Adiwerna, 1 ruang (DAK);  Rehabilitasi Ruang Tata Usaha SMP Negeri 3 Adiwerna (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1317000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Pedawang - Perum Graha",
+      "agency_id": "ag-0015",
+      "nilai": 959519729,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Lingkar Tenggara - Kirig",
+      "agency_id": "ag-0015",
+      "nilai": 483089511,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi D.I. Druju Desa Piji",
+      "agency_id": "ag-0015",
+      "nilai": 461018408,
+      "tahun": 2019
+    }
+  ]
+}

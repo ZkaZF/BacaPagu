@@ -1,34 +1,70 @@
 {
   "id": "vd-0468",
-  "nama": "CV.GALUR",
-  "n_kontrak": 3,
-  "total_nilai": 827504638,
-  "rasio_rata_rata": 0.9934,
+  "nama": "CV. ANGGUN JAYA MANDIRI",
+  "n_kontrak": 9,
+  "total_nilai": 5079819649,
+  "rasio_rata_rata": 0.9351,
   "instansi": [
     {
       "agency_id": "ag-0021",
-      "n": 3,
-      "nilai": 827504638
+      "n": 9,
+      "nilai": 5079819649
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Kambangan Kecamatan Bruno",
+      "nama": "Pembangunan Jalan Poros Desa Paket 10",
       "agency_id": "ag-0021",
-      "nilai": 353928704,
+      "nilai": 1376250138,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Poros Desa  Paket 4",
+      "agency_id": "ag-0021",
+      "nilai": 707533000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Poros Desa Tlogorejo-Hardimulyo Kaligesing, Kab. Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 672835804,
       "tahun": 2023
     },
     {
-      "nama": "Revitalisasi SDN Paitan Kecamatan Kemiri",
+      "nama": "Talud Bronjong Pengaman Jalan Ruas Jalan Guntur - Ngasinan",
       "agency_id": "ag-0021",
-      "nilai": 237900168,
-      "tahun": 2023
+      "nilai": 547137260,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Kemiri Kecamatan Kemiri",
+      "nama": "Pengadaan Material Pembangunan Jalan,drainase dan senderan Kel. Kledung Karangdalem",
       "agency_id": "ag-0021",
-      "nilai": 235675766,
-      "tahun": 2023
+      "nilai": 546691095,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material Jalan Rabat Beton RW II Kelurahan Sucenjurutengah",
+      "agency_id": "ag-0021",
+      "nilai": 414090600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SDN Rowodadi",
+      "agency_id": "ag-0021",
+      "nilai": 384130152,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material Jalan Rabat Beton RW I Kelurahan Sucenjurutengah",
+      "agency_id": "ag-0021",
+      "nilai": 220013200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Matreial Sarana dan prasarana  DAU Tambahan kelurahan cangkrep kidul",
+      "agency_id": "ag-0021",
+      "nilai": 211138400,
+      "tahun": 2019
     }
   ]
 }

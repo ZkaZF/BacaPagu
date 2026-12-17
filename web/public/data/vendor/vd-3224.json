@@ -1,0 +1,57 @@
+{
+  "id": "vd-3224",
+  "nama": "CV. SAKA TUNGGAL",
+  "n_kontrak": 6,
+  "total_nilai": 4047806332,
+  "rasio_rata_rata": 0.9335,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2521152815
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 1526653517
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Menuju Skipan",
+      "agency_id": "ag-0011",
+      "nilai": 1111715802,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangjati - Gentasari (Sampang)",
+      "agency_id": "ag-0007",
+      "nilai": 967600273,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan  Hanum - Datar (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 729595213,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cimrutu - Ciputri(583)(Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 489000244,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jalan Karangpandan -  Bakalan",
+      "agency_id": "ag-0011",
+      "nilai": 414937715,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Kendeng(142)(Cilacap Tengah)",
+      "agency_id": "ag-0007",
+      "nilai": 334957085,
+      "tahun": 2022
+    }
+  ]
+}

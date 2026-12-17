@@ -1,0 +1,76 @@
+{
+  "id": "vd-3332",
+  "nama": "CV. SECERCAH HARAPAN",
+  "n_kontrak": 19,
+  "total_nilai": 7077804024,
+  "rasio_rata_rata": 0.9784,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 19,
+      "nilai": 7077804024
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Jambangan, Kecamatan Mondokan)",
+      "agency_id": "ag-0024",
+      "nilai": 577344475,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Sribit, Kecamatan Sidoharjo)",
+      "agency_id": "ag-0024",
+      "nilai": 555302000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Padas, Kecamatan Tanon)",
+      "agency_id": "ag-0024",
+      "nilai": 533794000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Ngembatpadas, Kecamatan Gemolong)",
+      "agency_id": "ag-0024",
+      "nilai": 490287484,
+      "tahun": 2022
+    },
+    {
+      "nama": ",Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Jenalas, Kecamatan Gemolong",
+      "agency_id": "ag-0024",
+      "nilai": 481171000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Soko, Kecamatan Miri)",
+      "agency_id": "ag-0024",
+      "nilai": 445748000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Sidoharjo, Kecamatan Sidoharjo",
+      "agency_id": "ag-0024",
+      "nilai": 379032000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Jabung, Kecamatan Plupuh",
+      "agency_id": "ag-0024",
+      "nilai": 364800469,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Jirapan, Kecamatan Masaran",
+      "agency_id": "ag-0024",
+      "nilai": 342990461,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Blangu, Kecamatan Gesi",
+      "agency_id": "ag-0024",
+      "nilai": 342978503,
+      "tahun": 2019
+    }
+  ]
+}

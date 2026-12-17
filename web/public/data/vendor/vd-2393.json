@@ -1,0 +1,111 @@
+{
+  "id": "vd-2393",
+  "nama": "cvmichrileo",
+  "n_kontrak": 28,
+  "total_nilai": 12847342360,
+  "rasio_rata_rata": 0.7883,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 13,
+      "nilai": 5469659550
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 5,
+      "nilai": 1807584576
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 1234491703
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 1212081600
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 1196575217
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 1024711751
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 622237963
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 280000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Infrastruktur DI Kaligede Kelurahan Kadipaten Kec. Selomerto Kab. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 1196575217,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembuatan Saluran dan DPT Ruas Jalan Magelang-Kaliangkrik/ Bts. Kab. Wonosobo Ruas. 174",
+      "agency_id": "ag-0036",
+      "nilai": 1015414088,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) Paket 4 (Empat) Kab. Sukoharjo (SMAN 1 Mojolaban, SMAN 1 Polokarto, SMAN 1 Nguter)",
+      "agency_id": "ag-0036",
+      "nilai": 978131162,
+      "tahun": 2019
+    },
+    {
+      "nama": "rehabilitasi bangunan kolam pembenihan udang indoor loka piap sluke (dak)",
+      "agency_id": "ag-0036",
+      "nilai": 893910011,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Baru SPAM Jaringan Perpipaan Desa Jlegong Kec. Keling Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 844593600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Rehabilitasi Ruang Guru dengan tingkat kerusakan minimal sedang SMP N 3 Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 833535200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tempat Parkir Syeh Jangkung Kec. Kayen (Lanjutan)",
+      "agency_id": "ag-0017",
+      "nilai": 762667725,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gudang Kerja TPA Randukuning",
+      "agency_id": "ag-0003",
+      "nilai": 693700000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan/Material Jalan Kab. Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 443914790,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bangunan Talud",
+      "agency_id": "ag-0034",
+      "nilai": 422237963,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "vd-5648",
+  "nama": "PUTRA WASILAH",
+  "n_kontrak": 4,
+  "total_nilai": 8777823068,
+  "rasio_rata_rata": 0.8082,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 5317670815
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 2032319207
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1427833046
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kandang Sapi",
+      "agency_id": "ag-0033",
+      "nilai": 3632495292,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Kubah Masjid Baitunnur Kab. Pati",
+      "agency_id": "ag-0017",
+      "nilai": 2032319207,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kelurahan Gajahmungkur",
+      "agency_id": "ag-0033",
+      "nilai": 1685175523,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 16 Kabupaten Demak (SMAN 1 Dempet Kab. Demak ) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1427833046,
+      "tahun": 2021
+    }
+  ]
+}

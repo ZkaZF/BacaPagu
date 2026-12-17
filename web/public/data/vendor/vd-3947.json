@@ -1,0 +1,81 @@
+{
+  "id": "vd-3947",
+  "nama": "CV.WIDYATAMA",
+  "n_kontrak": 13,
+  "total_nilai": 14845203249,
+  "rasio_rata_rata": 0.9539,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 11,
+      "nilai": 13068353128
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1776850121
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Singonegoro - Ketringan Kec. Jiken",
+      "agency_id": "ag-0004",
+      "nilai": 5538913849,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Pengendali Banjir Kecamatan Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 1796302413,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru, Gedung Perpustakaan, dan Pembuatan Jamban Untuk SMKN Satu Atap Tuntang Kab. Semarang dan SMKN 1 Alian Kab. Kebumen Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 1290498020,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Gedung Rawat Jalan RS Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 1120656399,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan jalan Sambongwangan - gembyungan",
+      "agency_id": "ag-0004",
+      "nilai": 940310127,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor",
+      "agency_id": "ag-0004",
+      "nilai": 901559093,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Ngampon - Jepangrejo",
+      "agency_id": "ag-0004",
+      "nilai": 897765174,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung Kantor Panti Pelayanan Sosial Disabilitas Fisik Gondang Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 486352101,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Jiken Kec. Jiken (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 469262051,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sambongwangan - Gembyungan",
+      "agency_id": "ag-0004",
+      "nilai": 441654189,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,40 +1,40 @@
 {
   "id": "vd-1393",
-  "nama": "MITRA KONSTRUKSI",
+  "nama": "CV.ELWAN PRATAMA",
   "n_kontrak": 4,
-  "total_nilai": 4212967265,
-  "rasio_rata_rata": 0.8118,
+  "total_nilai": 1790771339,
+  "rasio_rata_rata": 0.789,
   "instansi": [
     {
-      "agency_id": "ag-0036",
+      "agency_id": "ag-0024",
       "n": 4,
-      "nilai": 4212967265
+      "nilai": 1790771339
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan USB SMK Negeri Pagentan (Tahap III)",
-      "agency_id": "ag-0036",
-      "nilai": 1759106124,
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0024",
+      "nilai": 627742000,
       "tahun": 2023
     },
     {
-      "nama": "42_13_01 Belanja Modal Bangunan Gedung Kantor LPHP Wilayah Semarang (DAK)",
-      "agency_id": "ag-0036",
-      "nilai": 1618262813,
-      "tahun": 2023
+      "nama": "Belanja Modal Bangunan Gedung Kantor Rehabilitasi Gedung Kantor Dinas Pendidikan dan Kebudayaan (Ruang Bidang Tendik dan SMP) TA,2022",
+      "agency_id": "ag-0024",
+      "nilai": 558421000,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Gedung Arsip UPPD Grobogan",
-      "agency_id": "ag-0036",
-      "nilai": 466672416,
-      "tahun": 2023
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang besertaperabotnya SDN GUWOREJO 4 DAK SD 2021",
+      "agency_id": "ag-0024",
+      "nilai": 392616339,
+      "tahun": 2021
     },
     {
-      "nama": "Rehab Sarana dan Prasarana Pembenihan dalam rangka Pengembangan Ikan Endemik Lokal di Loka Ngrajek",
-      "agency_id": "ag-0036",
-      "nilai": 368925912,
-      "tahun": 2023
+      "nama": "Rehabilitasi Gedung Kantor Dinas Pendidikan dan Kebudayaan (Ruang Bidang PNF) TA. 2022",
+      "agency_id": "ag-0024",
+      "nilai": 211992000,
+      "tahun": 2022
     }
   ]
 }

@@ -1,28 +1,86 @@
 {
   "id": "vd-1158",
-  "nama": "CV. TAMA BUENA DAHIN",
-  "n_kontrak": 2,
-  "total_nilai": 5432000000,
-  "rasio_rata_rata": 0.8807,
+  "nama": "CV.CITRA MANDIRI UTAMA",
+  "n_kontrak": 14,
+  "total_nilai": 18116727320,
+  "rasio_rata_rata": 0.9796,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 2,
-      "nilai": 5432000000
+      "agency_id": "ag-0013",
+      "n": 9,
+      "nilai": 11300720316
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 4,
+      "nilai": 6409217910
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 406789094
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Kesehatan-Pembangunan Tahap 3 RS Sukowati Tangen-Dana DAU",
-      "agency_id": "ag-0024",
-      "nilai": 4933000000,
+      "nama": "PEMBANGUNAN RUMAH KEMASAN DAN PUSAT PENGEMBANGAN SENTRA IKM KABUPATEN WONOSOBO",
+      "agency_id": "ag-0029",
+      "nilai": 3967566753,
       "tahun": 2023
     },
     {
-      "nama": "Penambahan Ruang Kelas Baru SMP N 2 Kedawung",
-      "agency_id": "ag-0024",
-      "nilai": 499000000,
+      "nama": "Belanja Modal Bangunan Gedung Kantor Kecamatan Kaliwungu Selatan",
+      "agency_id": "ag-0013",
+      "nilai": 3642987917,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Tamanrejo Kecamatan Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 1846766775,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Plososari Kecamatan Patean",
+      "agency_id": "ag-0013",
+      "nilai": 1421814865,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pasar Hewan Sapuran (DAK)",
+      "agency_id": "ag-0029",
+      "nilai": 1399019830,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Kaliwungu - Mororejo",
+      "agency_id": "ag-0013",
+      "nilai": 978054000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Mojo - Kedungasri (Tahap 4)",
+      "agency_id": "ag-0013",
+      "nilai": 969881403,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jungsemi Kecamatan Kangkung",
+      "agency_id": "ag-0013",
+      "nilai": 793672631,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 2 Tegalombo - Kecamatan Kalikajar",
+      "agency_id": "ag-0029",
+      "nilai": 600616323,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan tambahan sumur kapasitas 1,5 liter/detik, Desa Selo Kecamatan Patean Kabupaten Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 587130224,
+      "tahun": 2019
     }
   ]
 }

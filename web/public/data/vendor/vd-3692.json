@@ -1,0 +1,46 @@
+{
+  "id": "vd-3692",
+  "nama": "CV. THO'IF JAYA KONSTRUKSI",
+  "n_kontrak": 5,
+  "total_nilai": 2777818944,
+  "rasio_rata_rata": 0.9197,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 2777818944
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN PANGGUNG - SURODADI",
+      "agency_id": "ag-0010",
+      "nilai": 959313000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan dan Penataan Gedung DP3AP2KB",
+      "agency_id": "ag-0010",
+      "nilai": 609267829,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan tambahan Sumur Air Tanah dalam kapasitas 1,5 liter/detik Desa Pule Kecamatan Mayong Kabupaten Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 445320609,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan dan Drainase Jalan Al Maarif Saripan Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 400000011,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan MCK Komunal/IPAL Komunal Paket IV Desa Kepuk Kecamatan Bangsri",
+      "agency_id": "ag-0010",
+      "nilai": 363917495,
+      "tahun": 2020
+    }
+  ]
+}

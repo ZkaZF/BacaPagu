@@ -1,0 +1,40 @@
+{
+  "id": "vd-0052",
+  "nama": "ALVARENDRA",
+  "n_kontrak": 4,
+  "total_nilai": 9504505111,
+  "rasio_rata_rata": 0.9832,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 9504505111
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kalirejo - Hargorojo (118)",
+      "agency_id": "ag-0021",
+      "nilai": 3262000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan JALAN BRENGGONG -TLOGOREJO (DESA KEDUNGGUBAH) KAB. PURWOREJO (BANPROV)",
+      "agency_id": "ag-0021",
+      "nilai": 2998281650,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN PITURUH - KESAWEN - MEGULUNG (81) DESA KALIKOTES KECAMATAN PITURUH KABUPATEN PURWOREJO (Banprov)",
+      "agency_id": "ag-0021",
+      "nilai": 1876258040,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Pekerjaan Konstruksi Jalan dalam Kawasan) (Jatimalang) (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 1367965421,
+      "tahun": 2023
+    }
+  ]
+}

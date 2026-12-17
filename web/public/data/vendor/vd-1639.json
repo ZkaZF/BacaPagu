@@ -1,0 +1,79 @@
+{
+  "id": "vd-1639",
+  "nama": "CV. HASIL BUMI",
+  "n_kontrak": 8,
+  "total_nilai": 4937641040,
+  "rasio_rata_rata": 0.8247,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1983205823
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1846084780
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 812850437
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 295500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Laboratorium Komputer SMPN 1 Rawalo",
+      "agency_id": "ag-0002",
+      "nilai": 1049881952,
+      "tahun": 2022
+    },
+    {
+      "nama": "Senderan Saluran Keputihan Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 812850437,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Perpustakaan dan Pembangunan Toilet SMPN 2 Rawalo",
+      "agency_id": "ag-0002",
+      "nilai": 796202828,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Sidaurip 04 Kec. Gandrungmangu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 773158989,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Gubed/bleder Kelurahan Tambak Reja Kecamatan Cilacap Selatan",
+      "agency_id": "ag-0007",
+      "nilai": 474595152,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Paketingan 01 Kec. Sampang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 416445788,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cipriuk - Bangunreja (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 319005894,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Jaringan Irigasi KB Bojongsari",
+      "agency_id": "ag-0036",
+      "nilai": 295500000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-1966",
+  "nama": "CV. KARYA NUSANTARA",
+  "n_kontrak": 3,
+  "total_nilai": 2136180275,
+  "rasio_rata_rata": 0.9717,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 2136180275
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karangtalun - Sembungin Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 1049280737,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Longsoran Ruas Jalan Cabak - Bleboh Kec. Jiken Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 851460918,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase Ruas Jalan Kemloko - Wuni Kec. Jepon Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 235438620,
+      "tahun": 2019
+    }
+  ]
+}

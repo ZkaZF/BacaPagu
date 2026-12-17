@@ -1,33 +1,64 @@
 {
   "id": "vd-0814",
-  "nama": "CV. NGUPADI JAYA",
-  "n_kontrak": 2,
-  "total_nilai": 6666866803,
-  "rasio_rata_rata": 0.9924,
+  "nama": "cv. bengawan abadi",
+  "n_kontrak": 8,
+  "total_nilai": 19875888734,
+  "rasio_rata_rata": 0.9666,
   "instansi": [
     {
-      "agency_id": "ag-0018",
-      "n": 1,
-      "nilai": 5191415000
-    },
-    {
-      "agency_id": "ag-0031",
-      "n": 1,
-      "nilai": 1475451803
+      "agency_id": "ag-0028",
+      "n": 8,
+      "nilai": 19875888734
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Timbangsari - Songgodadi Kecamatan Lebakbarang KAB. PEKALONGAN",
-      "agency_id": "ag-0018",
-      "nilai": 5191415000,
+      "nama": "Pembangunan Jalan Setrorejo - Kedungombo Kecamatan Baturetno Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 11591868000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Embung Winong Ds. Temon Kec. Baturetno, SubKeg Pembangunan Embung dan Penampung Air Lainnya, Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2826600000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Boto - Genangan ( DAU Fiskal) Kecamatan Baturetno Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2364619000,
       "tahun": 2023
     },
     {
-      "nama": "1.01.02.2.02.12 Pembangunan Ruang Kelas SMPN 6 Pekalongan",
-      "agency_id": "ag-0031",
-      "nilai": 1475451803,
+      "nama": "PAKET 6 DAK - Rehabilitasi Ruang Kelas - Pembangunan Ruang Lab. Komputer SDN 1 Bulusulur Kec. Wonogiri dan Rehabilitasi Ruang Kelas SDN 1 Wonokarto Kec. Wonogiri Keg. DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 989501000,
       "tahun": 2023
+    },
+    {
+      "nama": "PAKET 6 - REHABILITASI RUANG KELAS SMPN 1 NGUNTORONADI DAN SMPN 1 NGADIROJO DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 887834010,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 14 - Rehabilitasi Ruang Kelas SDN 3 Ngadirojo Kec. Ngadirojo, SDN 1 Ngadirojo Lor Kec. Ngadirojo, dan SDN 2 Mlokokulon Kec. Ngadirojo Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 699247000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN TALUD JALAN SEMEN - BRENGGOLO KECAMATAN SLOGOHIMO",
+      "agency_id": "ag-0028",
+      "nilai": 313211671,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Talud Jalan Dusun Beji, Kecamatan Nguntoronadi Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 203008053,
+      "tahun": 2020
     }
   ]
 }

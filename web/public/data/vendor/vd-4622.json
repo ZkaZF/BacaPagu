@@ -1,0 +1,62 @@
+{
+  "id": "vd-4622",
+  "nama": "PT. BHAJA SEJAHTERA PERKASA",
+  "n_kontrak": 6,
+  "total_nilai": 5031104357,
+  "rasio_rata_rata": 0.9534,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 3233317209
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 935098010
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 862689138
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Tenaga Pengamanan 11 Bulan",
+      "agency_id": "ag-0036",
+      "nilai": 1230126187,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konsolidasi Jasa Keamanan Bapenda / UPPD Paket 6 (Kab Banyumas, Kab Banjarnegara, Kab Purbalingga, Kab Cilacap)",
+      "agency_id": "ag-0036",
+      "nilai": 1223188360,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Keamanan",
+      "agency_id": "ag-0018",
+      "nilai": 935098010,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Keamanan Disnakertrans Prov.Jateng 10 Bulan",
+      "agency_id": "ag-0036",
+      "nilai": 780002662,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Jasa Pengamanan Kantor",
+      "agency_id": "ag-0003",
+      "nilai": 659359422,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Pengamanan Kantor",
+      "agency_id": "ag-0003",
+      "nilai": 203329716,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "vd-0826",
+  "nama": "CV. BERKAH ABADI",
+  "n_kontrak": 30,
+  "total_nilai": 25975041342,
+  "rasio_rata_rata": 0.8593,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 10,
+      "nilai": 6849953483
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 5321571876
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 4250793322
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2973104122
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 2083393295
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 2052986992
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 756558796
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 650554921
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 472547482
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 290338363
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 273238690
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Mojopahit - Pahlawan",
+      "agency_id": "ag-0022",
+      "nilai": 4418768383,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Sirukem Kec. Pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 2364291138,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas GUBUG - TUNJUNGHARJO",
+      "agency_id": "ag-0009",
+      "nilai": 2353569378,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 13 Di Kabupaten Banjarnegara (SMAN 1 Wanadadi dan SMAN 1 Batur) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1862931679,
+      "tahun": 2022
+    },
+    {
+      "nama": "Renovasi/Penambahan Ruang Puskesmas Poned Purwareja Klampok 1",
+      "agency_id": "ag-0001",
+      "nilai": 1208706599,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Penawangan - Truko",
+      "agency_id": "ag-0009",
+      "nilai": 1171510201,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PAKET 6 KABUPATEN KUDUS ( SLB NEGERI PURWOSARI KUDUS), KABUPATEN GROBOGAN ( SLB NEGERI GROBOGAN) DAN KABUPATEN BLORA ( SLB NEGERI JEPON) DANA ALOKASI KHUSUS (DAK) FISIK BIDANG PEMBINAAN PENDIDIKAN KHUSUS TAHUN ANGGARAN 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1110172443,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Sarpras MAKO POLRES TEMANGGUNG",
+      "agency_id": "ag-0027",
+      "nilai": 1046175584,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Gemawang",
+      "agency_id": "ag-0027",
+      "nilai": 1037217711,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Jati Wetan - Lingkar Tenggara",
+      "agency_id": "ag-0015",
+      "nilai": 814927199,
+      "tahun": 2019
+    }
+  ]
+}

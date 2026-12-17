@@ -1,0 +1,62 @@
+{
+  "id": "vd-1226",
+  "nama": "CV.DELTA PRIMA TEKNIKA",
+  "n_kontrak": 6,
+  "total_nilai": 3643462235,
+  "rasio_rata_rata": 0.9158,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 1759325737
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1560313878
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 323822620
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas  SD Negeri Pagongan 01, 5 ruang, Rehabilitasi Ruang Kelas SD Negeri Langgen, 3 ruang, Rehabilitasi Ruang Kelasa SD Negeri Bumiharja 02, 6 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 1341585146,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Donowangun",
+      "agency_id": "ag-0018",
+      "nilai": 838558000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM JP Kel. Kedungwuni Timur",
+      "agency_id": "ag-0018",
+      "nilai": 513265000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM JP Kel Kedungwuni Barat",
+      "agency_id": "ag-0018",
+      "nilai": 407502737,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Dawuhan Kec. Sirampog Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 323822620,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SD N 01 Kendalserut, Pangkah; Pembangunan Ruang Kelas Baru SDN 02 Grobog Wetan, Pangkah.",
+      "agency_id": "ag-0026",
+      "nilai": 218728732,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-4335",
+  "nama": "Mataram Bragam Engineering",
+  "n_kontrak": 3,
+  "total_nilai": 1185425631,
+  "rasio_rata_rata": 0.8941,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1185425631
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan PLTS Rooftop di Kabupaten Tegal 1 dan Kabupaten Tegal 2",
+      "agency_id": "ag-0036",
+      "nilai": 673772331,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Sambungan Rumah Listrik Murah Untuk Keluarga Kurang Mampu Di Kota Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 269100000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan PLTS Rooftop di Kabupaten Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 242553300,
+      "tahun": 2021
+    }
+  ]
+}

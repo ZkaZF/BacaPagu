@@ -1,0 +1,81 @@
+{
+  "id": "vd-0493",
+  "nama": "CV ANUGERAH",
+  "n_kontrak": 11,
+  "total_nilai": 8138216165,
+  "rasio_rata_rata": 0.8168,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 8,
+      "nilai": 7011163798
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 1127052367
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Kaliwuluh - Deles",
+      "agency_id": "ag-0014",
+      "nilai": 3713725000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jaringanan Irigasi DI. Tegal Gading",
+      "agency_id": "ag-0014",
+      "nilai": 1037340000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 12",
+      "agency_id": "ag-0014",
+      "nilai": 539862000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Konstruksi Gedung TPS 3R beserta sarana pendukung paket I",
+      "agency_id": "ag-0014",
+      "nilai": 517110891,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Kuwarasan Kec. Jambu",
+      "agency_id": "ag-0023",
+      "nilai": 486526745,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Dan Jembatan Paket 20",
+      "agency_id": "ag-0014",
+      "nilai": 439619000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Leyangan Kec. Ungaran Timur",
+      "agency_id": "ag-0023",
+      "nilai": 363592474,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 4",
+      "agency_id": "ag-0014",
+      "nilai": 332635000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Lodoyong 02 Ambarawa (Banggar APBD II)",
+      "agency_id": "ag-0023",
+      "nilai": 276933148,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pembangunan Bank Sampah Beserta Prasarana Pendukung - Belangwetan",
+      "agency_id": "ag-0014",
+      "nilai": 258618000,
+      "tahun": 2019
+    }
+  ]
+}

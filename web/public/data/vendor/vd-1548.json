@@ -1,0 +1,86 @@
+{
+  "id": "vd-1548",
+  "nama": "CV. GRAHACAYA RYSTYAS",
+  "n_kontrak": 15,
+  "total_nilai": 33379091556,
+  "rasio_rata_rata": 0.9068,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 5,
+      "nilai": 13901723486
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 10534090649
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 8943277421
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Lerep - Branjang Kec. Ungaran Barat, Kab Semarang ( No Ruas 08 )",
+      "agency_id": "ag-0023",
+      "nilai": 7904500134,
+      "tahun": 2022
+    },
+    {
+      "nama": "Preservasi Jalan Sukorejo-Boja-Cangkiran-Ungaran",
+      "agency_id": "ag-0036",
+      "nilai": 7585400021,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Paket III",
+      "agency_id": "ag-0032",
+      "nilai": 5288586000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase dan Trotoar Jl. Soekarno Hatta Kota Salatiga (Bankeu)",
+      "agency_id": "ag-0032",
+      "nilai": 2900700000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan struktur Jl. Buk Suling",
+      "agency_id": "ag-0032",
+      "nilai": 2834587000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan berkala jalan taman pahlawan II (969)",
+      "agency_id": "ag-0032",
+      "nilai": 2250900486,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN PASEKAN-BANYUKUNING",
+      "agency_id": "ag-0023",
+      "nilai": 948300292,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bapi - Sukoharjo",
+      "agency_id": "ag-0023",
+      "nilai": 800090048,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Latasir",
+      "agency_id": "ag-0032",
+      "nilai": 626950000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Semowo Desa Semowo - Dusun Bendungan Desa Bendungan (PBL 002)",
+      "agency_id": "ag-0023",
+      "nilai": 460900057,
+      "tahun": 2021
+    }
+  ]
+}

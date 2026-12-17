@@ -1,0 +1,34 @@
+{
+  "id": "vd-5829",
+  "nama": "TRIESNA KARYA SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 1045728698,
+  "rasio_rata_rata": 0.861,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1045728698
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cinangsi - Rungkang (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 414415003,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Penyarang - Karanggedang (383) Kec. Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 392064009,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD NEGERI MARGASARI 01 SIDAREJA",
+      "agency_id": "ag-0007",
+      "nilai": 239249686,
+      "tahun": 2021
+    }
+  ]
+}

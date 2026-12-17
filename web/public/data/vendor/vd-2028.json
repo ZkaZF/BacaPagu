@@ -1,0 +1,64 @@
+{
+  "id": "vd-2028",
+  "nama": "CV. Kemenangan",
+  "n_kontrak": 8,
+  "total_nilai": 3494576670,
+  "rasio_rata_rata": 0.9718,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 8,
+      "nilai": 3494576670
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Alun - Alun Sasono Langen Putro",
+      "agency_id": "ag-0024",
+      "nilai": 709586542,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Desa Ngargosari, Kecamatan Sumberlawang",
+      "agency_id": "ag-0024",
+      "nilai": 541424000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pagar dan Penataan Lingkungan Kantor Kecamatan Sambungmacan",
+      "agency_id": "ag-0024",
+      "nilai": 475358717,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Karang Pelem, Kecamatan Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 389794238,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Denanyar, Kecamatan Tangen",
+      "agency_id": "ag-0024",
+      "nilai": 389114817,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan RTH Makam SI",
+      "agency_id": "ag-0024",
+      "nilai": 363350000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Slendro, Kecamatan Gesi",
+      "agency_id": "ag-0024",
+      "nilai": 330105009,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Sambi, Kecamatan Sambirejo",
+      "agency_id": "ag-0024",
+      "nilai": 295843347,
+      "tahun": 2020
+    }
+  ]
+}

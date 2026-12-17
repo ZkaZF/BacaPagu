@@ -1,22 +1,51 @@
 {
   "id": "vd-1076",
-  "nama": "CV. SENDIKO",
-  "n_kontrak": 1,
-  "total_nilai": 1428567770,
-  "rasio_rata_rata": 0.9664,
+  "nama": "CV. CALIARSA",
+  "n_kontrak": 5,
+  "total_nilai": 7612820341,
+  "rasio_rata_rata": 0.8149,
   "instansi": [
     {
-      "agency_id": "ag-0022",
-      "n": 1,
-      "nilai": 1428567770
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 5724719606
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1888100735
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sb.Brubulan  Kec.Sale  ( DAK )",
-      "agency_id": "ag-0022",
-      "nilai": 1428567770,
+      "nama": "Pembangunan TPST Jalingkos (Kagok)",
+      "agency_id": "ag-0026",
+      "nilai": 3246089057,
       "tahun": 2023
+    },
+    {
+      "nama": "Pemasangan Jembatan Kali Cacaban Ruas Jalan Karangwuluh-Gembongdadi",
+      "agency_id": "ag-0026",
+      "nilai": 1760000549,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa Tembongwah Kecamatan Balapulang, Desa Dukuhbenda Kecamatan Bumijawa, dan Desa Mokaha Kecamatan Jatinegara Kabupaten Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 1199060735,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tema Penanggulangan Kemiskinan Pelaksana Desa Batunyana Kec. Bojong",
+      "agency_id": "ag-0026",
+      "nilai": 718630000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Rambut 1, Ruas Randudongkal - Jatinegara/Bts.Kab.Tegal (Pengamanan Bangunan Bawah)",
+      "agency_id": "ag-0036",
+      "nilai": 689040000,
+      "tahun": 2022
     }
   ]
 }

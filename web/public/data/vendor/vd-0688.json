@@ -1,40 +1,40 @@
 {
   "id": "vd-0688",
-  "nama": "CV. LUMBUNG RIZKI",
+  "nama": "CV. AZTRA",
   "n_kontrak": 4,
-  "total_nilai": 1444509780,
-  "rasio_rata_rata": 0.9564,
+  "total_nilai": 7585015637,
+  "rasio_rata_rata": 0.9119,
   "instansi": [
     {
-      "agency_id": "ag-0002",
+      "agency_id": "ag-0001",
       "n": 4,
-      "nilai": 1444509780
+      "nilai": 7585015637
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan RKB dan Rehabilitasi Ruang Kelas SD N 1 Gunung Lurah, Kec. Cilongok",
-      "agency_id": "ag-0002",
-      "nilai": 520000000,
+      "nama": "Rehabilitasi Puskesmas Wanadadi 1",
+      "agency_id": "ag-0001",
+      "nilai": 4380988064,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Ruang Kelas Baru (RKB) SD N 1 Paningkaban, Gumelar",
-      "agency_id": "ag-0002",
-      "nilai": 350000000,
-      "tahun": 2023
+      "nama": "Perbaikan Trotoar dan Drainase Perkotaan Jalan Dipayuda (L)",
+      "agency_id": "ag-0001",
+      "nilai": 1868591094,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SMPN 2 Sumpiuh",
-      "agency_id": "ag-0002",
-      "nilai": 296541015,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Ruas Jalan Gumiwang - Pucungbedug",
+      "agency_id": "ag-0001",
+      "nilai": 864857080,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SMPN 5 Purwokerto",
-      "agency_id": "ag-0002",
-      "nilai": 277968765,
-      "tahun": 2023
+      "nama": "Peningkatan SPAM Gununggiana Madukara",
+      "agency_id": "ag-0001",
+      "nilai": 470579399,
+      "tahun": 2022
     }
   ]
 }

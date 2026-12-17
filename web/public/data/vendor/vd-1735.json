@@ -1,0 +1,40 @@
+{
+  "id": "vd-1735",
+  "nama": "CV. INDRA TAMA",
+  "n_kontrak": 4,
+  "total_nilai": 1451491365,
+  "rasio_rata_rata": 0.987,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 1451491365
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Puskesmas Kemiri",
+      "agency_id": "ag-0021",
+      "nilai": 477434667,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Ngombol",
+      "agency_id": "ag-0021",
+      "nilai": 413058394,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi TK Susuk Ngombol  Rehabilitasi sedang/berat gedung ruang kelas ruang Guru PAUD, Rehabilitasi Sedang /Berat Pembangunan Sarana Prasarana dan Utilitas PAUD,Pembangunan Area Bermain",
+      "agency_id": "ag-0021",
+      "nilai": 307429897,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri Wingkomulyo",
+      "agency_id": "ag-0021",
+      "nilai": 253568407,
+      "tahun": 2021
+    }
+  ]
+}

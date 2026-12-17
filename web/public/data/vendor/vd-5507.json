@@ -1,0 +1,95 @@
+{
+  "id": "vd-5507",
+  "nama": "PT. TEJA BERLIAN CABANG CILACAP",
+  "n_kontrak": 9,
+  "total_nilai": 4075300001,
+  "rasio_rata_rata": 0.988,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 1217500000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 905000000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 888550000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 425900000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 332000001
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 306350000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Dumptruck (Pengadaan Alat Angkutan Darat Bermotor (DAK))",
+      "agency_id": "ag-0031",
+      "nilai": 770500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Truck Tinja",
+      "agency_id": "ag-0018",
+      "nilai": 486250000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Truk Tinja",
+      "agency_id": "ag-0007",
+      "nilai": 447800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Armroll (Pengadaan Alat Angkutan Darat Bermotor (DAK))",
+      "agency_id": "ag-0031",
+      "nilai": 447000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Sedot Tinja",
+      "agency_id": "ag-0007",
+      "nilai": 440750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Truk Dalmas",
+      "agency_id": "ag-0026",
+      "nilai": 425900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dump truck",
+      "agency_id": "ag-0018",
+      "nilai": 418750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kendaraan Bermotor khusus (ambulan jenazah)",
+      "agency_id": "ag-0001",
+      "nilai": 332000001,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kendaraan Dinas Operasional Kemetrologian (DAK) Cabin Chassis Mini Bus",
+      "agency_id": "ag-0029",
+      "nilai": 306350000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "vd-0485",
+  "nama": "Anjally Corp, CV",
+  "n_kontrak": 13,
+  "total_nilai": 16713266912,
+  "rasio_rata_rata": 0.7819,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 11,
+      "nilai": 13339123000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3374143912
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Stadion Goentoer Darjono",
+      "agency_id": "ag-0020",
+      "nilai": 4029000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Letjend. S. Parman (DAK)",
+      "agency_id": "ag-0020",
+      "nilai": 3297000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Al Falah Sumberadi Dan SMKS Al Ghazali Mirit Kab. Kebumen DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1902734847,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 1 ALIAN KABUPATEN KEBUMEN",
+      "agency_id": "ag-0036",
+      "nilai": 1471409065,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Kapasitas Jalan Ponpes Lawigede",
+      "agency_id": "ag-0020",
+      "nilai": 1351752000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Trotoar dan Drainase Jalan Sudirman Timur",
+      "agency_id": "ag-0020",
+      "nilai": 1143900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kertanegara - Mergasana",
+      "agency_id": "ag-0020",
+      "nilai": 854900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 4 Purbalingga",
+      "agency_id": "ag-0020",
+      "nilai": 739201000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Destinasi Wisata (DAK)",
+      "agency_id": "ag-0020",
+      "nilai": 698074000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 2 Karangreja",
+      "agency_id": "ag-0020",
+      "nilai": 508649000,
+      "tahun": 2021
+    }
+  ]
+}

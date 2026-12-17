@@ -1,0 +1,76 @@
+{
+  "id": "vd-4900",
+  "nama": "PT HUTA INSPIRA",
+  "n_kontrak": 81,
+  "total_nilai": 56835073851,
+  "rasio_rata_rata": 0.9407,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 81,
+      "nilai": 56835073851
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Jasa Keamanan Bapenda / UPPD Paket 1 (Bapenda, Kota Semarang I, Kota Semarang II, Kota Semarang III, Kab Semarang, Kab Kendal, Kab Demak)",
+      "agency_id": "ag-0036",
+      "nilai": 2274160036,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsolidasi Jasa Keamanan Bapenda / UPPD Paket 3 (Kota Pekalongan, Kab Pekalongan, Kab Brebes, Kota Tegal, Kab Tegal, Kab Pemalang, Kab Batang)",
+      "agency_id": "ag-0036",
+      "nilai": 2049338320,
+      "tahun": 2020
+    },
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Keamanan / Satpam Bapenda Provinsi Jawa Tengah Paket 5 (Koordinator Wilayah Kedu)",
+      "agency_id": "ag-0036",
+      "nilai": 1915313296,
+      "tahun": 2020
+    },
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Keamanan / Satpam Bapenda Provinsi Jawa Tengah Paket 4 (Koordinator Wilayah Pati)",
+      "agency_id": "ag-0036",
+      "nilai": 1898248152,
+      "tahun": 2020
+    },
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Keamanan / Satpam Bapenda Provinsi Jawa Tengah Paket 1 (Koordinator Wilayah Semarang)",
+      "agency_id": "ag-0036",
+      "nilai": 1868372360,
+      "tahun": 2020
+    },
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Kebersihan / Cleaning Service Bapenda Provinsi Jawa Tengah Paket 3 (Koordinator Wilayah Pekalongan)",
+      "agency_id": "ag-0036",
+      "nilai": 1755558520,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsolidasi Jasa Kebersihan Bapenda / UPPD Paket 1 (Bapenda, Kota Semarang I, Kota Semarang II, Kota Semarang III, Kab Semarang, Kab Kendal, Kab Demak)",
+      "agency_id": "ag-0036",
+      "nilai": 1724985444,
+      "tahun": 2020
+    },
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Keamanan / Satpam Bapenda Provinsi Jawa Tengah Paket 3.2 (UPPD Kabupaten Pemalang, UPPD Kota Tegal, UPPD Kabupaten Tegal, dan UPPD Kabupaten Brebes)",
+      "agency_id": "ag-0036",
+      "nilai": 1650181480,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Keamanan (Security)",
+      "agency_id": "ag-0036",
+      "nilai": 1625630520,
+      "tahun": 2020
+    },
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Keamanan / Satpam Bapenda Provinsi Jawa Tengah Paket 2.2 (UPPD Kabupaten Sukoharjo, UPPD Kabupaten Karanganyar, UPPD Kabupaten Wonogiri, UPPD Kabupaten Sragen)",
+      "agency_id": "ag-0036",
+      "nilai": 1579104200,
+      "tahun": 2020
+    }
+  ]
+}

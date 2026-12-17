@@ -1,0 +1,76 @@
+{
+  "id": "vd-2560",
+  "nama": "CV.NAGA SAKTI",
+  "n_kontrak": 12,
+  "total_nilai": 6472686125,
+  "rasio_rata_rata": 0.858,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 12,
+      "nilai": 6472686125
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Baku Bangunan Pasar Klaten III Lantai",
+      "agency_id": "ag-0014",
+      "nilai": 1759000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rumah Kompos",
+      "agency_id": "ag-0014",
+      "nilai": 755085000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 19",
+      "agency_id": "ag-0014",
+      "nilai": 617027000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 20",
+      "agency_id": "ag-0014",
+      "nilai": 543644000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Lingkar Rawa Jombor",
+      "agency_id": "ag-0014",
+      "nilai": 505770000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sawo",
+      "agency_id": "ag-0014",
+      "nilai": 480046000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Parkir Pembangunan Track Wisata Alam Bukit Sidoguro",
+      "agency_id": "ag-0014",
+      "nilai": 470203000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pagar TPA Troketon",
+      "agency_id": "ag-0014",
+      "nilai": 413411125,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 10",
+      "agency_id": "ag-0014",
+      "nilai": 373644000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Gedung Kantor",
+      "agency_id": "ag-0014",
+      "nilai": 224584000,
+      "tahun": 2022
+    }
+  ]
+}

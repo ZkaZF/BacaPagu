@@ -1,22 +1,64 @@
 {
   "id": "vd-1588",
-  "nama": "PT. TOLERANSI ACEH",
-  "n_kontrak": 1,
-  "total_nilai": 11758372137,
-  "rasio_rata_rata": 0.8,
+  "nama": "CV. GUNUNG PUNJUL",
+  "n_kontrak": 8,
+  "total_nilai": 2524718750,
+  "rasio_rata_rata": 0.8841,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 1,
-      "nilai": 11758372137
+      "agency_id": "ag-0001",
+      "n": 8,
+      "nilai": 2524718750
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan RS IGD/PONEK",
-      "agency_id": "ag-0026",
-      "nilai": 11758372137,
-      "tahun": 2023
+      "nama": "Rehabilitasi Drainase - alun -alun Kota Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 476033613,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Drainase dan Talud Ruas Paseh - Sipedang",
+      "agency_id": "ag-0001",
+      "nilai": 438888756,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Kandangwangi II",
+      "agency_id": "ag-0001",
+      "nilai": 425251193,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perluasan SPAM Desa Prendengan Kecamatan Banjarmangu",
+      "agency_id": "ag-0001",
+      "nilai": 255804121,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket 6 Pembangunan Jalan Usaha Tani (JUT) Desa Metawana  Kec. Pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 251041735,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Desa Sijeruk Kecamatan Banjarmangu (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 243043164,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Sijeruk, Banjarmangu",
+      "agency_id": "ag-0001",
+      "nilai": 219462452,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Slatri Kecamatan Karangkobar (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 215193716,
+      "tahun": 2021
     }
   ]
 }

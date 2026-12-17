@@ -1,0 +1,81 @@
+{
+  "id": "vd-2591",
+  "nama": "CV.NAUFARA JAYA ABADI",
+  "n_kontrak": 10,
+  "total_nilai": 3583335832,
+  "rasio_rata_rata": 0.9702,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 9,
+      "nilai": 3195336220
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 387999612
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan PDU Bobosan",
+      "agency_id": "ag-0002",
+      "nilai": 498836957,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Individual Kec. Kedungbanteng (HALS)",
+      "agency_id": "ag-0002",
+      "nilai": 436484401,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Bardiman I",
+      "agency_id": "ag-0002",
+      "nilai": 418304651,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan TPST Karangwangkal",
+      "agency_id": "ag-0002",
+      "nilai": 399699915,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan IPAL Puskesmas Watukumpul (DAK YANDAS)",
+      "agency_id": "ag-0019",
+      "nilai": 387999612,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan IPAL/TS Komunal Kel. Tanjung Kec. Purwokerto Selatan",
+      "agency_id": "ag-0002",
+      "nilai": 324549566,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Wangon",
+      "agency_id": "ag-0002",
+      "nilai": 313588625,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan IPAL Puskesmas Lumbir",
+      "agency_id": "ag-0002",
+      "nilai": 298887420,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Pasiraman Lor, Desa Pekuncen Kec. Pekuncen dan Desa Pancasan Kec. AJibarang",
+      "agency_id": "ag-0002",
+      "nilai": 257244830,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan IPAl/TS Kel. Bancarkembar Kec. Purwokerto Utara",
+      "agency_id": "ag-0002",
+      "nilai": 247739855,
+      "tahun": 2019
+    }
+  ]
+}

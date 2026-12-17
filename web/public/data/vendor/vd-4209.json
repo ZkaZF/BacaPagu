@@ -1,0 +1,52 @@
+{
+  "id": "vd-4209",
+  "nama": "JAYA UTAMA MAKMUR",
+  "n_kontrak": 6,
+  "total_nilai": 4442647000,
+  "rasio_rata_rata": 0.7984,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 6,
+      "nilai": 4442647000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Nguter - Celep",
+      "agency_id": "ag-0025",
+      "nilai": 1725480000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Juron - Serut",
+      "agency_id": "ag-0025",
+      "nilai": 1020536000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kamal - Gentan",
+      "agency_id": "ag-0025",
+      "nilai": 623087000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer Beserta Perabotnya SMP Negeri 2 Gatak (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 416321000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Nguter-Celep",
+      "agency_id": "ag-0025",
+      "nilai": 406449000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Laboratorium Komputer Rusak Sedang Beserta Perabotnya SMP Negeri 6 Sukoharjo (DAK-SMP)",
+      "agency_id": "ag-0025",
+      "nilai": 250774000,
+      "tahun": 2021
+    }
+  ]
+}

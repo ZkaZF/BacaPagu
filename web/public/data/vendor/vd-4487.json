@@ -1,0 +1,40 @@
+{
+  "id": "vd-4487",
+  "nama": "PT.ALEXIS MITRA BANGUN",
+  "n_kontrak": 4,
+  "total_nilai": 50915465029,
+  "rasio_rata_rata": 0.9879,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 4,
+      "nilai": 50915465029
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 21250000313,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan se Kecamatan Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 12250000115,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan ruas jalan Sembawa   Semingkir",
+      "agency_id": "ag-0001",
+      "nilai": 10985040960,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas jalan Plorengan-Simego kec. Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 6430423641,
+      "tahun": 2021
+    }
+  ]
+}

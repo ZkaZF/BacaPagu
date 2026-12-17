@@ -1,0 +1,86 @@
+{
+  "id": "vd-3738",
+  "nama": "CV. TIRTO BUMI SAKTI",
+  "n_kontrak": 12,
+  "total_nilai": 10347417943,
+  "rasio_rata_rata": 0.8712,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 9,
+      "nilai": 8829221980
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1043961660
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 474234303
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 19 Kabupaten Jepara (SMAN 1 Jepara Kab. Jepara, SMAS Masehi Kab. Jepara, SMAS PGRI Kab. Jepara dan SMAS Nurul Muslim Batealit Kab. Jepara) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1409652050,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 31 Di Kabupaten Jepara (SMAN 1 Mayong, SMAN 1 Bangsri dan SMAN 1 Nalumsari) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1270622093,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan/Material untuk Perkerasan Beton Ruas Singget - Cepu",
+      "agency_id": "ag-0036",
+      "nilai": 1250847950,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bahan/Material Jalan di BPJ Wilayah Purwodadi 2",
+      "agency_id": "ag-0036",
+      "nilai": 1206206689,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan ETLE/ Semi ETLE",
+      "agency_id": "ag-0009",
+      "nilai": 1043961660,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Konsolidasi Pengadaan Bahan - Material Jalan dan Jembatan BPJ Wilayah Purwodadi 2",
+      "agency_id": "ag-0036",
+      "nilai": 1002594476,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PAKET 2 KABUPATEN GROBOGAN (SLB NEGERI GROBOGAN) DANA ALOKASI KHUSUS (DAK) FISIK BIDANG PEMBINAAN PENDIDIKAN KHUSUS TAHUN ANGGARAN 2022",
+      "agency_id": "ag-0036",
+      "nilai": 961147363,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Konsolidasi Belanja Bahan - Material Jalan dan Jembatan BPJ Wilayah Purwodadi 1",
+      "agency_id": "ag-0036",
+      "nilai": 922497070,
+      "tahun": 2020
+    },
+    {
+      "nama": "Hibah Sarana dan Prasarana  (Kab. Jepara)",
+      "agency_id": "ag-0036",
+      "nilai": 568677542,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Pasar ( Musrenbangcam )",
+      "agency_id": "ag-0010",
+      "nilai": 239999931,
+      "tahun": 2022
+    }
+  ]
+}

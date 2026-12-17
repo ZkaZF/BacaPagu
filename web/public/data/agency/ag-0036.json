@@ -3,8 +3,8 @@
   "nama": "Pemda Provinsi Jawa Tengah",
   "tipe": "provinsi",
   "wilayah": "Jawa Tengah",
-  "n_paket": 206,
-  "total_nilai": 594883392581,
+  "n_paket": 2358,
+  "total_nilai": 5612608617276,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1509",
-      "nilai": 103209369556,
-      "porsi": 0.1735,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1527",
-      "nilai": 50290500000,
-      "porsi": 0.0845,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1513",
-      "nilai": 27750000000,
-      "porsi": 0.0466,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1435",
-      "nilai": 25274505448,
-      "porsi": 0.0425,
+      "vendor_id": "vd-4764",
+      "nilai": 199176886402,
+      "porsi": 0.0355,
       "n": 2
     },
     {
-      "vendor_id": "vd-1486",
-      "nilai": 18523255361,
-      "porsi": 0.0311,
+      "vendor_id": "vd-4448",
+      "nilai": 118988288000,
+      "porsi": 0.0212,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-4651",
+      "nilai": 109037051431,
+      "porsi": 0.0194,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-4449",
+      "nilai": 106466328000,
+      "porsi": 0.019,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-4951",
+      "nilai": 103209369556,
+      "porsi": 0.0184,
       "n": 1
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 821,
+      "nilai": 1395506204479
+    },
+    {
+      "tahun": 2020,
+      "n": 450,
+      "nilai": 1504746797024
+    },
+    {
+      "tahun": 2021,
+      "n": 474,
+      "nilai": 985250776150
+    },
+    {
+      "tahun": 2022,
+      "n": 407,
+      "nilai": 1132221447042
+    },
     {
       "tahun": 2023,
       "n": 206,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Renovasi Stadion Jatidiri",
+      "vendor_id": "vd-4764",
+      "nilai": 139176886180,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung (Belanja Jasa Konstruksi Pekerjaan Pembangunan Masjid Agung Jawa Tengah di Kab. Magelang)",
+      "vendor_id": "vd-4448",
+      "nilai": 118988288000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN FLYOVER GANEFO (MRANGGEN) RUAS SEMARANG-GODONG (Kabupaten Demak) (Kontrak Tahun Jamak)",
+      "vendor_id": "vd-4651",
+      "nilai": 109037051431,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung (Belanja Jasa Konstruksi Pekerjaan Pembangunan Gedung Kantor DPRD Provinsi Jawa Tengah Pembangunan Gedung Kantor DPRD Provinsi Jawa Tengah (Kontrak Tahun Jamak)",
+      "vendor_id": "vd-4449",
+      "nilai": 106466328000,
+      "tahun": 2020
+    },
+    {
       "nama": "Pembangunan Gedung Critical Center dan Pelayanan Penunjang",
-      "vendor_id": "vd-1509",
+      "vendor_id": "vd-4951",
       "nilai": 103209369556,
       "tahun": 2023
     },
     {
-      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Belanja Pembangunan Gedung Dialisa dan HCU",
-      "vendor_id": "vd-1527",
-      "nilai": 50290500000,
-      "tahun": 2023
+      "nama": "Renovasi Stadion Jatidiri Tahap VI",
+      "vendor_id": "vd-5225",
+      "nilai": 87153334395,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Gedung (Rumah Sakit Khusus Mata  Provinsi Jawa Tengah)",
-      "vendor_id": "vd-1513",
-      "nilai": 27750000000,
-      "tahun": 2023
+      "nama": "Pengadaan Pembangunan Gedung Administrasi & Parkir",
+      "vendor_id": "vd-5535",
+      "nilai": 82253082763,
+      "tahun": 2022
     },
     {
-      "nama": "Preservasi Jalan Kertek - Kepil - Kemiri (10.04)",
-      "vendor_id": "vd-1486",
-      "nilai": 18523255361,
-      "tahun": 2023
+      "nama": "Mekanikal Elektrikal Renovasi Stadion Jatidiri",
+      "vendor_id": "vd-4790",
+      "nilai": 75467107022,
+      "tahun": 2019
     },
     {
-      "nama": "PEMBANGUNAN BREAKWATER SISI TIMUR PPP TASIKAGUNG (DAK)",
-      "vendor_id": "vd-1497",
-      "nilai": 17278409840,
-      "tahun": 2023
+      "nama": "Renovasi Stadion Jatidiri Tahap V",
+      "vendor_id": "vd-4723",
+      "nilai": 61308070024,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan SPAM Regional Keburejo (DAK) Paket 1",
-      "vendor_id": "vd-1553",
-      "nilai": 17133836709,
-      "tahun": 2023
-    },
-    {
-      "nama": "Preservasi Jalan Lasem-Sale/Bts. Jatim (DAK) (10.03)",
-      "vendor_id": "vd-1372",
-      "nilai": 16057483422,
-      "tahun": 2023
-    },
-    {
-      "nama": "Gedung Administrasi & Parkir",
-      "vendor_id": "vd-1473",
-      "nilai": 15816138840,
-      "tahun": 2023
-    },
-    {
-      "nama": "Preservasi Jalan Magelang-Kaliangkrik-Sapuran (10.04)",
-      "vendor_id": "vd-1427",
-      "nilai": 15664526663,
-      "tahun": 2023
-    },
-    {
-      "nama": "Preservasi Jalan Wonosobo - Kejajar - Dieng - Batur (10.04)",
-      "vendor_id": "vd-1570",
-      "nilai": 14569503581,
-      "tahun": 2023
+      "nama": "Pembangunan gedung kedokteran nuklir dan Radioterapi Tahap III ( Paket II)",
+      "vendor_id": "vd-4764",
+      "nilai": 60000000222,
+      "tahun": 2020
     }
   ]
 }

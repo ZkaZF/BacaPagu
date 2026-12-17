@@ -1,34 +1,34 @@
 {
   "id": "vd-0378",
-  "nama": "cv. danan jaya",
+  "nama": "CV ALBRAMA CONTRACTORS",
   "n_kontrak": 3,
-  "total_nilai": 10863807193,
-  "rasio_rata_rata": 0.8421,
+  "total_nilai": 849789751,
+  "rasio_rata_rata": 0.9268,
   "instansi": [
     {
-      "agency_id": "ag-0034",
+      "agency_id": "ag-0012",
       "n": 3,
-      "nilai": 10863807193
+      "nilai": 849789751
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Puskesmas Sangkrah",
-      "agency_id": "ag-0034",
-      "nilai": 6412299781,
-      "tahun": 2023
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Kantor",
+      "agency_id": "ag-0012",
+      "nilai": 314577100,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Sedang/Berat Sarana, Prasarana dan Utilitas Sekolah Menegah Pertama Khusus Olahraga",
-      "agency_id": "ag-0034",
-      "nilai": 3844849626,
-      "tahun": 2023
+      "nama": "Pembangunan Kantor Kecamatan  Karangsambung (Lanjutan)",
+      "agency_id": "ag-0012",
+      "nilai": 292999383,
+      "tahun": 2021
     },
     {
-      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Perpustakaan",
-      "agency_id": "ag-0034",
-      "nilai": 606657786,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Adimulyo - Duduhan (Ds. Banyurata Kec. Adimulyo)",
+      "agency_id": "ag-0012",
+      "nilai": 242213268,
+      "tahun": 2021
     }
   ]
 }

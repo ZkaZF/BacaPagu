@@ -1,0 +1,76 @@
+{
+  "id": "vd-4996",
+  "nama": "PT. KARUNIA MEKAR SEJATI",
+  "n_kontrak": 18,
+  "total_nilai": 19613758376,
+  "rasio_rata_rata": 0.9708,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 18,
+      "nilai": 19613758376
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja jasa outsourcing cleaning service",
+      "agency_id": "ag-0034",
+      "nilai": 4055357966,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan Kantor dan Jasa Keahlian Khusus Dinas Kepemudaan dan Olahraga Kota Surakarta TA 2020",
+      "agency_id": "ag-0034",
+      "nilai": 2452507894,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan jasa tenaga kebersihan kantor dan keahlian khusus (Lapangan)",
+      "agency_id": "ag-0034",
+      "nilai": 2075195013,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Rutin/ Berkala Jalan (Tahap II)",
+      "agency_id": "ag-0034",
+      "nilai": 1301960000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Outsourcing Cleaning Service (4 bln)",
+      "agency_id": "ag-0034",
+      "nilai": 1241172468,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Outsourcing Tenaga Persampahan",
+      "agency_id": "ag-0034",
+      "nilai": 1155980320,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Outsourching Persampahan : Belanja Jasa Outsourching cleaning service",
+      "agency_id": "ag-0034",
+      "nilai": 921667868,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Pemerintahan",
+      "agency_id": "ag-0034",
+      "nilai": 915711368,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Outsourcing Persampahan",
+      "agency_id": "ag-0034",
+      "nilai": 903743558,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa perawatan dan pemeliharaan Stadion Manahan",
+      "agency_id": "ag-0034",
+      "nilai": 703658754,
+      "tahun": 2021
+    }
+  ]
+}

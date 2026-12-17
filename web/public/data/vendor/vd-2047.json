@@ -1,0 +1,46 @@
+{
+  "id": "vd-2047",
+  "nama": "CV. KHARISMA JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 3280483837,
+  "rasio_rata_rata": 0.8741,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 3280483837
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) Paket 1 (Satu) Kota Semarang (SMAN 10 Semarang, SMAN 1 Semarang, SMAN 12 Semarang dan SMAN 6 Semarang)",
+      "agency_id": "ag-0036",
+      "nilai": 1441571871,
+      "tahun": 2019
+    },
+    {
+      "nama": "Hadiah Barang Bagi Pemenang Lomba Hari Habitat ((Hadiah lomba peringatan hari Habitat Juara 1)",
+      "agency_id": "ag-0036",
+      "nilai": 847360052,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peninggian Lantai Ruangan Kerja",
+      "agency_id": "ag-0036",
+      "nilai": 498545491,
+      "tahun": 2019
+    },
+    {
+      "nama": "Hadiah Barang Bagi Pemenang Lomba Hari Habitat (Hadiah lomba peringatan hari habitat juara harapan 2)",
+      "agency_id": "ag-0036",
+      "nilai": 278654929,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pagar Samping Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 214351494,
+      "tahun": 2019
+    }
+  ]
+}

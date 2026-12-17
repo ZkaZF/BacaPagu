@@ -1,0 +1,45 @@
+{
+  "id": "vd-1611",
+  "nama": "CV. HANCASA HUTAMA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 8348294938,
+  "rasio_rata_rata": 0.9071,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 4961051803
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 3387243135
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tegaldowo-Mulyorejo",
+      "agency_id": "ag-0018",
+      "nilai": 4961051803,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jalan Surodadi - Pujut",
+      "agency_id": "ag-0003",
+      "nilai": 1815385348,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemelihraan Jalan Desa Ketanggan Ruas Jalan Plelen - Kedawung Kec. Banyuputih",
+      "agency_id": "ag-0003",
+      "nilai": 1279565623,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jalan Makam Pahlawan Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 292292164,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-0644",
+  "nama": "cv. as-sakha",
+  "n_kontrak": 5,
+  "total_nilai": 10871449075,
+  "rasio_rata_rata": 0.9604,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 5,
+      "nilai": 10871449075
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Camat Gesi",
+      "agency_id": "ag-0024",
+      "nilai": 5002279000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Pengkok",
+      "agency_id": "ag-0024",
+      "nilai": 4413253000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Jalan Kelud",
+      "agency_id": "ag-0024",
+      "nilai": 929567000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Wonorejo",
+      "agency_id": "ag-0024",
+      "nilai": 317028000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Laboratorium Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 1 JENAR DAK SMP 2021",
+      "agency_id": "ag-0024",
+      "nilai": 209322075,
+      "tahun": 2021
+    }
+  ]
+}

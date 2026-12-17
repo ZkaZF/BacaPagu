@@ -1,0 +1,52 @@
+{
+  "id": "vd-2706",
+  "nama": "CV PANDEGA UTAMA",
+  "n_kontrak": 6,
+  "total_nilai": 2228295891,
+  "rasio_rata_rata": 0.9804,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 6,
+      "nilai": 2228295891
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 6 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 502514345,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Winong Kecamatan Kemiri",
+      "agency_id": "ag-0021",
+      "nilai": 471417965,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Material Untuk Pembangunan Jalan Permukiman Kelurahan Lugosobo",
+      "agency_id": "ag-0021",
+      "nilai": 430870935,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kemranggen Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 353702035,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Kemanukan",
+      "agency_id": "ag-0021",
+      "nilai": 256315703,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Sumbersari",
+      "agency_id": "ag-0021",
+      "nilai": 213474908,
+      "tahun": 2022
+    }
+  ]
+}

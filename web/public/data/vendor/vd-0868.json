@@ -1,0 +1,100 @@
+{
+  "id": "vd-0868",
+  "nama": "CV.Bersaudara",
+  "n_kontrak": 9,
+  "total_nilai": 13619064155,
+  "rasio_rata_rata": 0.8762,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 7751387199
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 1712761115
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 1317729500
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 887268800
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 874500000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 694540000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 380877541
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Buldozer",
+      "agency_id": "ag-0033",
+      "nilai": 4180271211,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Lift",
+      "agency_id": "ag-0033",
+      "nilai": 3571115988,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sanitarian Kit",
+      "agency_id": "ag-0013",
+      "nilai": 1317729500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan UPS",
+      "agency_id": "ag-0011",
+      "nilai": 888751115,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Sanitarian KIT DKK",
+      "agency_id": "ag-0017",
+      "nilai": 887268800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Alat-alat Laboratorium",
+      "agency_id": "ag-0021",
+      "nilai": 874500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat Kesenian Tradisional",
+      "agency_id": "ag-0011",
+      "nilai": 824010000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan alat kesenian tradisional SD (Pengadaan Sarana Belajar SD (DAK))",
+      "agency_id": "ag-0007",
+      "nilai": 694540000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat Pengujian Kendaraan Bermotor",
+      "agency_id": "ag-0022",
+      "nilai": 380877541,
+      "tahun": 2020
+    }
+  ]
+}

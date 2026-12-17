@@ -1,0 +1,91 @@
+{
+  "id": "vd-5007",
+  "nama": "PT. KARYAJATI TATA MANDIRI",
+  "n_kontrak": 12,
+  "total_nilai": 58968751672,
+  "rasio_rata_rata": 0.9144,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 7,
+      "nilai": 37365208116
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 8855171607
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 7955402949
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 4792969000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Nguwer - Cungul (DAK APBN)",
+      "agency_id": "ag-0024",
+      "nilai": 7449604051,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jambean - Sukorejo, Kec. Sambirejo (DAK APBN)",
+      "agency_id": "ag-0024",
+      "nilai": 6576549436,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan Sonorejo - Gondang",
+      "agency_id": "ag-0024",
+      "nilai": 6149359185,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMELIHARAAN BERKALA  JALAN DALAM KOTA WONOGIRI KECAMATAN WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 5771114414,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gondang - Glonggong - Tunggul, Kec. Gondang, Kab. Sragen (APBD Provinsi/Bankeu)",
+      "agency_id": "ag-0024",
+      "nilai": 5666635151,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sidoharjo - Janti",
+      "agency_id": "ag-0014",
+      "nilai": 4792969000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Karanganyar - Tawamangu - Kalisoro (Kab. Karanganyar)",
+      "agency_id": "ag-0036",
+      "nilai": 4685035215,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karangwaru - Dari, Kec. Plupuh",
+      "agency_id": "ag-0024",
+      "nilai": 4429765028,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sidodadi - Bejingan (versi LPA), Kec. Masaran",
+      "agency_id": "ag-0024",
+      "nilai": 4076325305,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan A. Yani ( Kota Surakarta )",
+      "agency_id": "ag-0036",
+      "nilai": 3270367734,
+      "tahun": 2019
+    }
+  ]
+}

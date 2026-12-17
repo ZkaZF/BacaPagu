@@ -1,40 +1,46 @@
 {
   "id": "vd-0202",
-  "nama": "CV.AYU ANDIRA JAYA",
-  "n_kontrak": 4,
-  "total_nilai": 1159743330,
-  "rasio_rata_rata": 0.8266,
+  "nama": "Cipta Sarana Buana",
+  "n_kontrak": 5,
+  "total_nilai": 1384570220,
+  "rasio_rata_rata": 0.9038,
   "instansi": [
     {
-      "agency_id": "ag-0019",
-      "n": 4,
-      "nilai": 1159743330
+      "agency_id": "ag-0022",
+      "n": 5,
+      "nilai": 1384570220
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Ruang Kelas Baru SMPN 1 MOGA (DAU 2023)",
-      "agency_id": "ag-0019",
-      "nilai": 515999200,
-      "tahun": 2023
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Bancang, Kecamatan Sale",
+      "agency_id": "ag-0022",
+      "nilai": 316578031,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SMPN SATAP PARUNGGALIH (DAU 2023)",
-      "agency_id": "ag-0019",
-      "nilai": 233747450,
-      "tahun": 2023
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Ngajaran, Kecamatan Sale",
+      "agency_id": "ag-0022",
+      "nilai": 311184203,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Ruang Kelas Baru (RKB) SDN 01 Wangkelang ( DAU 2023 )",
-      "agency_id": "ag-0019",
-      "nilai": 209997480,
-      "tahun": 2023
+      "nama": "Rehabilitasi Ruang Kelas dengan tingkat kerusakan minimal sedang SMP N 2 Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 256733510,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Ruang Kelas Baru SMPN 4 BANTARBOLANG (DAU 2023)",
-      "agency_id": "ag-0019",
-      "nilai": 199999200,
-      "tahun": 2023
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N 1 Sumber Kec. Sumber",
+      "agency_id": "ag-0022",
+      "nilai": 256101373,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Seren, Kecamatan Sulang",
+      "agency_id": "ag-0022",
+      "nilai": 243973103,
+      "tahun": 2021
     }
   ]
 }

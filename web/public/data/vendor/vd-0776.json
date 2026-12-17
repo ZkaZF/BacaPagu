@@ -1,51 +1,85 @@
 {
   "id": "vd-0776",
-  "nama": "CV. MUBAROK JAYA",
-  "n_kontrak": 5,
-  "total_nilai": 2785404807,
-  "rasio_rata_rata": 0.9034,
+  "nama": "CV. BAROKAH",
+  "n_kontrak": 9,
+  "total_nilai": 6378816171,
+  "rasio_rata_rata": 0.902,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 4,
-      "nilai": 1823563017
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2787835000
     },
     {
-      "agency_id": "ag-0036",
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 2406948321
+    },
+    {
+      "agency_id": "ag-0021",
       "n": 1,
-      "nilai": 961841790
+      "nilai": 933032850
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 251000000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Konsolidasi Peningkatan Terminal Tipe B Pracimantoro, Jatisrono dan Purwantoro",
+      "nama": "Pengadaan Sapi Potong (Pengembangan kawasan budidaya sapi potong untuk 25 kelompok @5 ekor/klp)",
       "agency_id": "ag-0036",
-      "nilai": 961841790,
+      "nilai": 1676875000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN MATERIAL AGREGAT",
+      "agency_id": "ag-0023",
+      "nilai": 1496448250,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kambing (Pengembangan kawasan budidaya kambing untuk 15 kelompok @20 ekor betina/klp dan 4 ekor pejantan/klp)",
+      "agency_id": "ag-0036",
+      "nilai": 942960000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kambing, Sapi dan Obat Ternak",
+      "agency_id": "ag-0021",
+      "nilai": 933032850,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Jembatan Kali Mulungan Kec. Getasan",
+      "agency_id": "ag-0023",
+      "nilai": 345200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Pembantu Ujung - Ujung Pabelan",
+      "agency_id": "ag-0023",
+      "nilai": 287584000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Asinan 01 Bawen (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 277716071,
       "tahun": 2023
     },
     {
-      "nama": "Revitalisasi SMP Alma Ata Majenang (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 692700000,
-      "tahun": 2023
+      "nama": "Pengadaan Bibit Ternak Kambing/Domba",
+      "agency_id": "ag-0016",
+      "nilai": 251000000,
+      "tahun": 2019
     },
     {
-      "nama": "Revitalisasi SMP Al Manaar Kutawaru Cilacap (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 564845582,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan ruang laboratorium komputer SMPN 1 Kampunglaut (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 323973524,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Jl. Udang (Patimuan)",
-      "agency_id": "ag-0007",
-      "nilai": 242043911,
-      "tahun": 2023
+      "nama": "Pengadaan Kambing (Pengembangan Kawasan Perbibitan Kambing 3 Kawasan)",
+      "agency_id": "ag-0036",
+      "nilai": 168000000,
+      "tahun": 2019
     }
   ]
 }

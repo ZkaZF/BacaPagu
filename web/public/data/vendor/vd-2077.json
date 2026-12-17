@@ -1,0 +1,64 @@
+{
+  "id": "vd-2077",
+  "nama": "CV. KREASI PRATAMA KARYA",
+  "n_kontrak": 8,
+  "total_nilai": 17486248056,
+  "rasio_rata_rata": 0.9529,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 8,
+      "nilai": 17486248056
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gembong-Klasem-Lengsar KAB. PEKALONGAN",
+      "agency_id": "ag-0018",
+      "nilai": 7488306003,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jalan Mandurorejo",
+      "agency_id": "ag-0018",
+      "nilai": 3205000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Domyang - Notogiwang",
+      "agency_id": "ag-0018",
+      "nilai": 2788500053,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi D.I. Simbang",
+      "agency_id": "ag-0018",
+      "nilai": 2111000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "JERUKSARI - MULYOREJO",
+      "agency_id": "ag-0018",
+      "nilai": 697480000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Drainase Bligo - Podo",
+      "agency_id": "ag-0018",
+      "nilai": 558000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Saluran Lingkungan Pondok Pesantren Insaf Paesan Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 365962000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Bronjong Tebing Kali Dukuh Rt.14, Rt.15 Rw.05 Ds. Wonorejo Kec.Wonopringgo",
+      "agency_id": "ag-0018",
+      "nilai": 272000000,
+      "tahun": 2019
+    }
+  ]
+}

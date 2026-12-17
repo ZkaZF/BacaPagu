@@ -1,0 +1,58 @@
+{
+  "id": "vd-2506",
+  "nama": "CV. MULYO ASIH",
+  "n_kontrak": 7,
+  "total_nilai": 6897678453,
+  "rasio_rata_rata": 0.9816,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 7,
+      "nilai": 6897678453
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ngangkruk - Brongkos (Lanjutan)",
+      "agency_id": "ag-0005",
+      "nilai": 1447274651,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Simo - Kalioso",
+      "agency_id": "ag-0005",
+      "nilai": 1427946653,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan / Relokasi Pasar Kebonagung Tahap III",
+      "agency_id": "ag-0005",
+      "nilai": 1385139536,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Tretes - Banyusri",
+      "agency_id": "ag-0005",
+      "nilai": 969614941,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Singkil-Kragilan",
+      "agency_id": "ag-0005",
+      "nilai": 783789304,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kedung Pilang (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 494917445,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM melalui Penambahan Kapasitas dan/atau volume dari sarana dan prasarana SPAM Terbangun (untuk desa Pasca PAMSIMAS Kategori Hijau) Desa Kemasan Kecamatan Sawit",
+      "agency_id": "ag-0005",
+      "nilai": 388995923,
+      "tahun": 2020
+    }
+  ]
+}

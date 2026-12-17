@@ -1,0 +1,55 @@
+{
+  "id": "vd-4343",
+  "nama": "MEKAR JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 15350191389,
+  "rasio_rata_rata": 0.9178,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 7462476363
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 3622970402
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 2708430678
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 1556313946
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Kompak Cerdas Lanjutan",
+      "agency_id": "ag-0032",
+      "nilai": 7462476363,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Aset Tetap Dalam Renovasi-Pembangunan RTH Kaliwungu",
+      "agency_id": "ag-0013",
+      "nilai": 3622970402,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi Alun-Alun Kota Tegal Tahap II",
+      "agency_id": "ag-0035",
+      "nilai": 2708430678,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Lingkungan Lapangan drh. Soepardi",
+      "agency_id": "ag-0016",
+      "nilai": 1556313946,
+      "tahun": 2021
+    }
+  ]
+}

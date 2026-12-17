@@ -1,34 +1,76 @@
 {
   "id": "vd-0439",
-  "nama": "CV.Dwi Perkasa",
-  "n_kontrak": 3,
-  "total_nilai": 3521924889,
-  "rasio_rata_rata": 0.8945,
+  "nama": "CV. ANAS PUTRA PERKASA",
+  "n_kontrak": 13,
+  "total_nilai": 5624146677,
+  "rasio_rata_rata": 0.9607,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 3,
-      "nilai": 3521924889
+      "agency_id": "ag-0004",
+      "n": 13,
+      "nilai": 5624146677
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Markas Sebelah Timur",
-      "agency_id": "ag-0009",
-      "nilai": 1784753130,
+      "nama": "Peningkatan Jalan Adirejo - Sembungin Kec. Tunjungan/Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 914794183,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Temurejo - Gempolrejo",
+      "agency_id": "ag-0004",
+      "nilai": 889065953,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jaringan Irigasi DI Pasiraman Kec. Brati (DAK Bidang Irigasi Tahun 2023)",
-      "agency_id": "ag-0009",
-      "nilai": 1392619179,
+      "nama": "Rehabilitasi Ruang Kelas SMPN 2 Tunjungan (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 495591411,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jaling Jl. Manggar Kel. Kedungjenar Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 452563037,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jaling/Drainase Jl.Melati dan Jl.Mawar Kel.Mlangsen Kec.Blora",
+      "agency_id": "ag-0004",
+      "nilai": 451078926,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tunjungan - Nglangitan Kec. Tunjungan Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 443027171,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Adirejo - Sembungin",
+      "agency_id": "ag-0004",
+      "nilai": 440979770,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Gedung Arsip (lanjutan)",
-      "agency_id": "ag-0009",
-      "nilai": 344552580,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Dumpul Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 339738450,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jaling Rw 02 Kel.Sonorejo",
+      "agency_id": "ag-0004",
+      "nilai": 294355526,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Perpustakaan SMP Muhammadiyah Kedungtuban (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 235094945,
+      "tahun": 2021
     }
   ]
 }

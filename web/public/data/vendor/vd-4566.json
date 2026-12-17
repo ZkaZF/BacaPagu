@@ -1,0 +1,68 @@
+{
+  "id": "vd-4566",
+  "nama": "PT. ASURANSI RAMAYANA TBK",
+  "n_kontrak": 7,
+  "total_nilai": 7967191579,
+  "rasio_rata_rata": 0.8146,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 4180000000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 2888807984
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 898383595
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Premi Asuransi Nelayan",
+      "agency_id": "ag-0036",
+      "nilai": 3230000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Jasa Asuransi",
+      "agency_id": "ag-0018",
+      "nilai": 971161168,
+      "tahun": 2019
+    },
+    {
+      "nama": "Premi Asuransi Nelayan",
+      "agency_id": "ag-0036",
+      "nilai": 950000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyediaan Jasa Jaminan Barang Milik Daerah",
+      "agency_id": "ag-0035",
+      "nilai": 898383595,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Jasa Asuransi",
+      "agency_id": "ag-0018",
+      "nilai": 835285536,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Premi Asuransi Barang Milik Daerah",
+      "agency_id": "ag-0018",
+      "nilai": 555017280,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Premi Asuransi Barang Milik Daerah",
+      "agency_id": "ag-0018",
+      "nilai": 527344000,
+      "tahun": 2022
+    }
+  ]
+}

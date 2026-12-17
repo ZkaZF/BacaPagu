@@ -1,0 +1,50 @@
+{
+  "id": "vd-5827",
+  "nama": "Tri Bangun Kencana",
+  "n_kontrak": 4,
+  "total_nilai": 3035260852,
+  "rasio_rata_rata": 0.8027,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2093122284
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 624067050
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 318071518
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 6 Kabupaten Magelang (SMAN 1 Bandongan Kab. Magelang dan SMAS Bentara Wacana Muntilan Kab. Magelang) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1101502286,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 5 Kabupaten Magelang (SMAS Islam Sudirman Grabag Kab. Magelang) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 991619998,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Geneng 1 Candimulyo  1 (Paket 15)",
+      "agency_id": "ag-0016",
+      "nilai": 624067050,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Bringin 02 (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 318071518,
+      "tahun": 2021
+    }
+  ]
+}

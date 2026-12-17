@@ -1,0 +1,34 @@
+{
+  "id": "vd-0136",
+  "nama": "BERMUDA",
+  "n_kontrak": 3,
+  "total_nilai": 2785848737,
+  "rasio_rata_rata": 0.9229,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 2785848737
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Berat Gedung Kantor",
+      "agency_id": "ag-0018",
+      "nilai": 1365842411,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SMP Negeri 2 Wonokerto",
+      "agency_id": "ag-0018",
+      "nilai": 762849000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jalan  Limbangan - Kulu Kec. Karanganyar",
+      "agency_id": "ag-0018",
+      "nilai": 657157326,
+      "tahun": 2019
+    }
+  ]
+}

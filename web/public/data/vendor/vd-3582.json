@@ -1,0 +1,34 @@
+{
+  "id": "vd-3582",
+  "nama": "CV. SURYA ADIPURA",
+  "n_kontrak": 3,
+  "total_nilai": 1459782945,
+  "rasio_rata_rata": 0.9727,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 1459782945
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Saluran Pematus Jalan Jl. Urip Sumoharjo (Lanjutan)",
+      "agency_id": "ag-0031",
+      "nilai": 675375634,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENATAAN LINGKUNGAN OBYEK WISATA PUSAT INFORMASI MANGROVE",
+      "agency_id": "ag-0031",
+      "nilai": 439377255,
+      "tahun": 2019
+    },
+    {
+      "nama": "02.2.01.08 Rehab Ruang Kelas SD Negeri Duwet (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 345030056,
+      "tahun": 2022
+    }
+  ]
+}

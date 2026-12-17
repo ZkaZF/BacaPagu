@@ -1,0 +1,40 @@
+{
+  "id": "vd-2704",
+  "nama": "CV. PANDAWA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 4203493060,
+  "rasio_rata_rata": 0.8893,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 4203493060
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN  JALAN TULAKAN - BANDUNGHARJO",
+      "agency_id": "ag-0010",
+      "nilai": 2040546477,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Lebak - Bringin (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1484997452,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarpras Air Bersih Desa Kedungcino dan Guyangan",
+      "agency_id": "ag-0010",
+      "nilai": 379307564,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi  sedang/berat ruang kelas SMP TAKHASSUS AL QUR AN SADAMIYYAH BANGSRI (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 298641567,
+      "tahun": 2022
+    }
+  ]
+}

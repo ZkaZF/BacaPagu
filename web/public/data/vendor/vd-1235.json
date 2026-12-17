@@ -1,0 +1,46 @@
+{
+  "id": "vd-1235",
+  "nama": "CV. DEWO RUCI",
+  "n_kontrak": 5,
+  "total_nilai": 3856823895,
+  "rasio_rata_rata": 0.9721,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 5,
+      "nilai": 3856823895
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang SMP (DAK) Locus SMPN 6 Pekalongan:  REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG GURU DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG LABORATORIUM KOMPUTER DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  ",
+      "agency_id": "ag-0031",
+      "nilai": 1086267041,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang SMPN 2 Pekalongan (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 953476712,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Drainase Kandang Ayam (Barat DLH)",
+      "agency_id": "ag-0031",
+      "nilai": 692364305,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang SMPN 4 Pekalongan (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 642213268,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Kelas, Ruang Guru, Pembangunan Ruang UKS Dan Pembangunan Area Bermain Beserta Ape Luarnya TK MNU 17 Kebulen",
+      "agency_id": "ag-0031",
+      "nilai": 482502569,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-0622",
+  "nama": "CV ARYUKA BUILDER",
+  "n_kontrak": 4,
+  "total_nilai": 5051665839,
+  "rasio_rata_rata": 0.9008,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 2965168312
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 2086497527
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Drainase Jalan WR Supratman",
+      "agency_id": "ag-0021",
+      "nilai": 2086497527,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Sasana Budaya Tahap III",
+      "agency_id": "ag-0027",
+      "nilai": 1400459718,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Renovasi Ruang Puskesmas Bejen",
+      "agency_id": "ag-0027",
+      "nilai": 1300062550,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Wadas",
+      "agency_id": "ag-0027",
+      "nilai": 264646044,
+      "tahun": 2023
+    }
+  ]
+}

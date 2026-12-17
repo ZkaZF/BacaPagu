@@ -1,0 +1,74 @@
+{
+  "id": "vd-5500",
+  "nama": "PT. TATA INDAH LESTARI",
+  "n_kontrak": 8,
+  "total_nilai": 4383258211,
+  "rasio_rata_rata": 0.9512,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 2281702700
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 1317624967
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 783930544
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Kebersihan kantor (Mei-Oktober)",
+      "agency_id": "ag-0003",
+      "nilai": 1317624967,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Outsourcing Kebersihan Dinas Pendidikan Dan Kebudayaan Provinsi Jawa Tengah Tahun Anggaran 2020",
+      "agency_id": "ag-0036",
+      "nilai": 880681936,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Tenaga Kebersihan GOR, kolam renang, stadion dan area sport centre",
+      "agency_id": "ag-0015",
+      "nilai": 783930544,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Outsourcing Kebersihan Sekretariat",
+      "agency_id": "ag-0036",
+      "nilai": 582280744,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Tenaga Outsourcing Kebersihan UPPD Kabupaten Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 234273113,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Tenaga Outsourcing Kebersihan UPPD Kabupaten Cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 230565133,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Tenaga Outsourcing Kebersihan UPPD Kota Surakarta",
+      "agency_id": "ag-0036",
+      "nilai": 200929202,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Tenaga Outsourcing Kebersihan UPPD Kabupaten Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 152972572,
+      "tahun": 2019
+    }
+  ]
+}

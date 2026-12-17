@@ -1,0 +1,86 @@
+{
+  "id": "vd-0783",
+  "nama": "CV. BAROKAH PUTRA",
+  "n_kontrak": 13,
+  "total_nilai": 18582349882,
+  "rasio_rata_rata": 0.9506,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 5,
+      "nilai": 12460353150
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 5645915319
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 476081413
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Purwantoro - Bulukerto (Dana Banprov)  Kecamatan Purwantoro/Bulukerto Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 7634016737,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN AKSES DAN HALAMAN PASAR DI DISTRIK PURWANTORO, DISTRIK BATURETNO DAN DISTRIK WONOGIRI (DID PAKET III) KEGIATAN PENYEDIAAN SARANA DISTRIBUSI PERDAGANGAN DINAS KUKM DAN PERINDAG KABUPATEN WONOGIRI TAHUN 2021",
+      "agency_id": "ag-0028",
+      "nilai": 2733067000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas MANGIN - TLAWAH",
+      "agency_id": "ag-0009",
+      "nilai": 2530725000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Embung Dusun Ngunut RT02/10 Ds. Ngambarsari Kec. Karangtengah, SubKeg Pembangunan Embung dan Penampung Air Lainnya, Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 1161507000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Ds. Temurejo",
+      "agency_id": "ag-0009",
+      "nilai": 744613735,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Ds. Dimoro",
+      "agency_id": "ag-0009",
+      "nilai": 617718004,
+      "tahun": 2021
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Sumberjosari dan Desa Pangkalan Kecamatan Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 488525958,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Kadengan Kecamatan Randublatung (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 476081413,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja modal pengadaan kontruksi / pembangunan pos damkar",
+      "agency_id": "ag-0028",
+      "nilai": 465961413,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI EMBUNG TANJUNG DESA BELIKURIP KECAMATAN BATURETNO",
+      "agency_id": "ag-0028",
+      "nilai": 465801000,
+      "tahun": 2019
+    }
+  ]
+}

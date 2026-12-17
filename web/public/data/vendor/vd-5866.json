@@ -1,0 +1,52 @@
+{
+  "id": "vd-5866",
+  "nama": "WAHYU KARSA MANUNGGAL",
+  "n_kontrak": 6,
+  "total_nilai": 2311081800,
+  "rasio_rata_rata": 0.8929,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 6,
+      "nilai": 2311081800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pembangunan Pasar Ngalian",
+      "agency_id": "ag-0025",
+      "nilai": 584400000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMP Negeri 1 Tawangsari",
+      "agency_id": "ag-0025",
+      "nilai": 500000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kedungjambal 04 Kecamatan Tawangsari",
+      "agency_id": "ag-0025",
+      "nilai": 425233000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jalak",
+      "agency_id": "ag-0025",
+      "nilai": 336300000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas rusak sedang beserta perabotnya SMP Negeri 2 Sukoharjo (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 264000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang UKS dan Pembangunan Area Bermain Beserta APE Luar Ruang TK IT Fatahillah Sukoharjo (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 201148800,
+      "tahun": 2023
+    }
+  ]
+}

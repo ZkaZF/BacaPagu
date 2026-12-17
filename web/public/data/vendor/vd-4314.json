@@ -1,0 +1,50 @@
+{
+  "id": "vd-4314",
+  "nama": "MAESTRA PERSADA SEJAHTERA",
+  "n_kontrak": 4,
+  "total_nilai": 17925066794,
+  "rasio_rata_rata": 0.9352,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 8991377719
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 5874694075
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 3058995000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Jaringan Distribusi Umum Perpipaan (Juwana - Trangkil) PDAM Desa Bringin Kec. Juwana",
+      "agency_id": "ag-0017",
+      "nilai": 8991377719,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Puskesmas Doro II",
+      "agency_id": "ag-0018",
+      "nilai": 3058995000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Mendelem - Simpur",
+      "agency_id": "ag-0019",
+      "nilai": 2964835995,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Ruas Jalan DI Pandjaitan",
+      "agency_id": "ag-0019",
+      "nilai": 2909858080,
+      "tahun": 2021
+    }
+  ]
+}

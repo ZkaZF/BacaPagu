@@ -1,0 +1,81 @@
+{
+  "id": "vd-3938",
+  "nama": "CV WICAKSONO ABADI WULANTAMA",
+  "n_kontrak": 20,
+  "total_nilai": 29513207059,
+  "rasio_rata_rata": 0.8397,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 15,
+      "nilai": 24324977600
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 5188229459
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Unit Sekolah Baru (USB) SMA Negeri Tawangmangu Kabupaten Karanganyar Tahap II",
+      "agency_id": "ag-0036",
+      "nilai": 5448694895,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Kesesi, Ruas Kesesi/Bts.Kab.Pekalongan - Bantarbolang (Pembuatan Groundsill)",
+      "agency_id": "ag-0036",
+      "nilai": 4016675068,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Pemali/ Anak Sungai Pemali (Kab. Brebes)",
+      "agency_id": "ag-0036",
+      "nilai": 2889527940,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Perkuatan Tebing Sungai Bremi Meduri Kota./Kab Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 2486909226,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Perkuatan Tebing Sungai Loji Kota Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 2239212831,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Poros Desa Paket 4",
+      "agency_id": "ag-0021",
+      "nilai": 1837121562,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri  42 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 1673260019,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Parakan - Patean (Overlay)",
+      "agency_id": "ag-0036",
+      "nilai": 1440324937,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Bangkong (Banyuputih - Plantungan  Bts. Kab. Kendal)",
+      "agency_id": "ag-0036",
+      "nilai": 1266937620,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 9 Kabupaten Wonogiri (SMAN 1 Wuryantoro Kab. Wonogiri dan SMAS Pancasila 3 Paranggupito Kab. Wonogiri) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1079180094,
+      "tahun": 2021
+    }
+  ]
+}

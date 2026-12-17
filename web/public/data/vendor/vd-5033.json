@@ -1,0 +1,45 @@
+{
+  "id": "vd-5033",
+  "nama": "PT. KONSTRUKSI MULTI CIPTA SARANA",
+  "n_kontrak": 4,
+  "total_nilai": 9344438764,
+  "rasio_rata_rata": 0.8083,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 6758647051
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 2585791713
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan DI Embung Glebeg Desa Glebeg Kecamatan Sulang ( BANPROV )",
+      "agency_id": "ag-0022",
+      "nilai": 2585791713,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 4 Di Kabupaten Grobogan (SMAN 1 Pulokulon, SMAS Muhammadiyah Tawangharjo) dan Di Kabupaten Blora (SMAN 1 Jepon) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 2521415828,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 7 Di Kabupaten Grobogan (SMAN 1 Karangrayung dan SMAS Islam Plus Asis) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 2212316958,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 11 Di Kabupaten Demak (SMAN 2 Mranggen dan SMAN 1 Sayung) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 2024914265,
+      "tahun": 2022
+    }
+  ]
+}

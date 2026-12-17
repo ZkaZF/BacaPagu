@@ -1,0 +1,68 @@
+{
+  "id": "vd-4544",
+  "nama": "PT. ARMADA HADA GRAHA",
+  "n_kontrak": 7,
+  "total_nilai": 25513519562,
+  "rasio_rata_rata": 0.9055,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 15409654646
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 5856430854
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 4247434062
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyelesaian Pembangunan Gedung Rawat Inap Terpadu Tahap III",
+      "agency_id": "ag-0036",
+      "nilai": 5856430854,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Hotmix",
+      "agency_id": "ag-0023",
+      "nilai": 4454616772,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Oprit Jembatan Pejengkolan Pada Ruas Jalan Pejengkolan - Balingasal",
+      "agency_id": "ag-0012",
+      "nilai": 4247434062,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Hotmix Tahap II",
+      "agency_id": "ag-0023",
+      "nilai": 3281210652,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan aspal hotmix",
+      "agency_id": "ag-0023",
+      "nilai": 2875004862,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN LOSARI - KESENENG",
+      "agency_id": "ag-0023",
+      "nilai": 2555032000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan aspal hotmix",
+      "agency_id": "ag-0023",
+      "nilai": 2243790360,
+      "tahun": 2021
+    }
+  ]
+}

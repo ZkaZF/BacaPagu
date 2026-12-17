@@ -1,0 +1,46 @@
+{
+  "id": "vd-2346",
+  "nama": "CV. MEGAH KARYA",
+  "n_kontrak": 5,
+  "total_nilai": 1853002989,
+  "rasio_rata_rata": 0.8675,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 1853002989
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jaringan Irigasi D.I. Siwaru",
+      "agency_id": "ag-0015",
+      "nilai": 769070584,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan barang/material untuk TMMD di Desa Lau",
+      "agency_id": "ag-0015",
+      "nilai": 313057800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan barang/material untuk TMMD di Desa Peganjaran",
+      "agency_id": "ag-0015",
+      "nilai": 294428750,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Pemerintah Pusat ( TMMD Desa Kajar )",
+      "agency_id": "ag-0015",
+      "nilai": 243777645,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang Kepada Pemerintah Pusat (TMMD Desa Terban)",
+      "agency_id": "ag-0015",
+      "nilai": 232668210,
+      "tahun": 2022
+    }
+  ]
+}

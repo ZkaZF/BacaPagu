@@ -1,0 +1,34 @@
+{
+  "id": "vd-5683",
+  "nama": "RODA BERKAH",
+  "n_kontrak": 3,
+  "total_nilai": 22510495520,
+  "rasio_rata_rata": 0.9984,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 22510495520
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Biaya Operasional Kendaraan BRT Trans Jateng Semarang-Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 9428382040,
+      "tahun": 2020
+    },
+    {
+      "nama": "Biaya Operasional Kendaraan BRT Trans Jateng Semarang - Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 9338281326,
+      "tahun": 2020
+    },
+    {
+      "nama": "biaya operasional kendaraan brt trans jateng rute Semarang - Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 3743832154,
+      "tahun": 2019
+    }
+  ]
+}

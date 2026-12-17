@@ -1,0 +1,69 @@
+{
+  "id": "vd-0584",
+  "nama": "CV. ARSHANDY BERKAH MAKMUR",
+  "n_kontrak": 8,
+  "total_nilai": 3559258350,
+  "rasio_rata_rata": 0.7415,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 6,
+      "nilai": 3075628000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 483630350
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karangjengkol Kecamatan Kutasari",
+      "agency_id": "ag-0020",
+      "nilai": 752288000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Binangun Kecamatan Mrebet",
+      "agency_id": "ag-0020",
+      "nilai": 715802000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Perpipaan Perdesaan Desa Kradenan Kecamatan Mrebet",
+      "agency_id": "ag-0020",
+      "nilai": 599947000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Siceting Kec. Kalimanah",
+      "agency_id": "ag-0020",
+      "nilai": 348480000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Perpipaan Perdesaan Desa Lamuk Kecamatan Kejobong",
+      "agency_id": "ag-0020",
+      "nilai": 331314000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Slinga - Kembaran Wetan",
+      "agency_id": "ag-0020",
+      "nilai": 327797000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Bandingan Rakit",
+      "agency_id": "ag-0001",
+      "nilai": 263948800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Berta I Desa Berta Kec. Susukan",
+      "agency_id": "ag-0001",
+      "nilai": 219681550,
+      "tahun": 2022
+    }
+  ]
+}

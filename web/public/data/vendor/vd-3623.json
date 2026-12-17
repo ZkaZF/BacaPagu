@@ -1,0 +1,64 @@
+{
+  "id": "vd-3623",
+  "nama": "CV. SWARNA DWIPA SENTOSA",
+  "n_kontrak": 8,
+  "total_nilai": 5523278605,
+  "rasio_rata_rata": 0.9359,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 8,
+      "nilai": 5523278605
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Silumut (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 1450852433,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sipengkol (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 850745309,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Kontruksi Puskesmas Banjarsari",
+      "agency_id": "ag-0027",
+      "nilai": 767609217,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Siences",
+      "agency_id": "ag-0027",
+      "nilai": 728077674,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja bahan baku bangunan pembangunan jalan lingkungan",
+      "agency_id": "ag-0027",
+      "nilai": 519071300,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBUATAN JEMBATAN TIMBANG DI TPA SANGGRAHAN",
+      "agency_id": "ag-0027",
+      "nilai": 459345775,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja bahan bangunan dan kontruksi",
+      "agency_id": "ag-0027",
+      "nilai": 385453161,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan Bangunan dan Konstruksi, Belanja Bahan Baku, dan Perabot Kantor Keg. Sarpras Kel. Kowangan",
+      "agency_id": "ag-0027",
+      "nilai": 362123736,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-4898",
+  "nama": "PT. HUMAIRA",
+  "n_kontrak": 3,
+  "total_nilai": 10208614364,
+  "rasio_rata_rata": 0.7767,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 10208614364
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Saluran Gatot Subroto",
+      "agency_id": "ag-0033",
+      "nilai": 4663638523,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Veteran",
+      "agency_id": "ag-0033",
+      "nilai": 3636016730,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI KALI SEMARANG LANJUTAN",
+      "agency_id": "ag-0033",
+      "nilai": 1908959111,
+      "tahun": 2021
+    }
+  ]
+}

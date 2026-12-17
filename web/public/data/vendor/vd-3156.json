@@ -1,0 +1,44 @@
+{
+  "id": "vd-3156",
+  "nama": "CV. RISKY AMANDA",
+  "n_kontrak": 3,
+  "total_nilai": 3157494706,
+  "rasio_rata_rata": 0.9433,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1715277751
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 1191416955
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 250800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Makan Minuman Pasien Bahan Makanan Kering Paket I RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2020",
+      "agency_id": "ag-0036",
+      "nilai": 1715277751,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Bantuan UEP Mesin Jahit",
+      "agency_id": "ag-0007",
+      "nilai": 1191416955,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bantuan sosial diberikan kepada pihak ketiga/masyarakat berupa mesin jahit otomatis",
+      "agency_id": "ag-0012",
+      "nilai": 250800000,
+      "tahun": 2019
+    }
+  ]
+}

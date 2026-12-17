@@ -1,0 +1,52 @@
+{
+  "id": "vd-4050",
+  "nama": "dian kartika",
+  "n_kontrak": 6,
+  "total_nilai": 4172054749,
+  "rasio_rata_rata": 0.9326,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 6,
+      "nilai": 4172054749
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Miritpetikusan - Pantai",
+      "agency_id": "ag-0012",
+      "nilai": 1271955712,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Sidogede - Pejagatan",
+      "agency_id": "ag-0012",
+      "nilai": 1048999168,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SMPN 4 Gombong 5 ruang (DAK), Rehabilitasi ruang laboratorium komputer 2 ruang (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 926395702,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Jalan-jalan di Kelurahan Bumirejo",
+      "agency_id": "ag-0012",
+      "nilai": 379948373,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Peneket - Sidoluhur (Ds. Wirogaten Kec. Mirit)",
+      "agency_id": "ag-0012",
+      "nilai": 327559070,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Perpustakaan SMPN 2 Rowokele (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 217196724,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "vd-3908",
+  "nama": "CV. WALET JAYA KARYA",
+  "n_kontrak": 8,
+  "total_nilai": 4909061279,
+  "rasio_rata_rata": 0.8787,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 6,
+      "nilai": 4160000422
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 500000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 249060857
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Fasilitas Sarpras Obwis Pantai Karangbolong",
+      "agency_id": "ag-0012",
+      "nilai": 1170000422,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Peniron Ds. Peniron Kec. Pejagoan",
+      "agency_id": "ag-0012",
+      "nilai": 990000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "pengembangan jaringan distribusi SPAM keburejo",
+      "agency_id": "ag-0012",
+      "nilai": 805000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Perlengkapan Jalan di Jalan Kabupaten/Kota-Belanja Modal Rambu-rambu",
+      "agency_id": "ag-0020",
+      "nilai": 500000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kalibangkang Kecamatan Ayah (DAK Penugasan)",
+      "agency_id": "ag-0012",
+      "nilai": 460000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang guru SMPN 2 Sruweng 1 ruang (DAK), Rehabilitasi Ruang Tata Usaha SMPN 2 Sruweng 1 ruang (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 400000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Rumah Dinas Dokter",
+      "agency_id": "ag-0012",
+      "nilai": 335000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "FASILITASI PENGELOLAAN SAMPAH BERUPA BANGUNAN TPS3R KAB. KEBUMEN (BID2PSLB3_13_01)",
+      "agency_id": "ag-0036",
+      "nilai": 249060857,
+      "tahun": 2022
+    }
+  ]
+}

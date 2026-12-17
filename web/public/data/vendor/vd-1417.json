@@ -1,22 +1,63 @@
 {
   "id": "vd-1417",
-  "nama": "PERMATA WIJAYA SAKTI",
-  "n_kontrak": 1,
-  "total_nilai": 2060381148,
-  "rasio_rata_rata": 0.987,
+  "nama": "CV. FAJAR KARYA",
+  "n_kontrak": 7,
+  "total_nilai": 5799295193,
+  "rasio_rata_rata": 0.9019,
   "instansi": [
     {
-      "agency_id": "ag-0027",
-      "n": 1,
-      "nilai": 2060381148
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 4537295073
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 4,
+      "nilai": 1262000120
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Jonggolan (DAK)",
-      "agency_id": "ag-0027",
-      "nilai": 2060381148,
+      "nama": "Peningkatan Jalan Padasugih Wangandalem  Pemaron Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1958881460,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Laboratorium (Penyempurnaan gedung layanan medik dan penunjang medik (laboratorium rumah sakit))",
+      "agency_id": "ag-0006",
+      "nilai": 1621132171,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perbaikan jembatan penghubung dukuh Bangbayang Hilir ds bangbayang Kec. Bantarkawung  dukuh Karanganyar ds Kalinusu Kec. Bumiayu",
+      "agency_id": "ag-0006",
+      "nilai": 957281442,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Pacet Dsn Manggoran - Dukunan Ds Bondowoso Kec. Mertoyudan",
+      "agency_id": "ag-0016",
+      "nilai": 378000004,
       "tahun": 2023
+    },
+    {
+      "nama": "Paket 7 Pembangunan Perpustakaan Sekolah SDN Sobowono Pakis",
+      "agency_id": "ag-0016",
+      "nilai": 304000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Pucang",
+      "agency_id": "ag-0016",
+      "nilai": 300000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I.  Kalisegoro",
+      "agency_id": "ag-0016",
+      "nilai": 280000116,
+      "tahun": 2019
     }
   ]
 }

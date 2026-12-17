@@ -1,0 +1,34 @@
+{
+  "id": "vd-2499",
+  "nama": "CV.MULYA PERDANA",
+  "n_kontrak": 3,
+  "total_nilai": 946376209,
+  "rasio_rata_rata": 0.9459,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 946376209
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dusun Bandongan Desa Gedangan - Kelurahan Kecandran Kota Salatiga (TNT 002)",
+      "agency_id": "ag-0023",
+      "nilai": 433910000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI Getas",
+      "agency_id": "ag-0023",
+      "nilai": 272004232,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Gedung Balai KB Kecamatan Bawen",
+      "agency_id": "ag-0023",
+      "nilai": 240461977,
+      "tahun": 2023
+    }
+  ]
+}

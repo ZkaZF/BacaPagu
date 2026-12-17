@@ -1,0 +1,57 @@
+{
+  "id": "vd-1609",
+  "nama": "CV HANAN JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 5335649927,
+  "rasio_rata_rata": 0.8939,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 4,
+      "nilai": 3374581153
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 1961068774
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 2 Warureja 7 Ruang (DAK), Rehabilitasi Ruang Laboratorium Komputer SMP Negeri 2 Warureja 1 Ruang (DAK), Rehabilitasi Ruang Kelas SMP Negeri 3 Satu Atap Warureja 5 Ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1638257130,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung kantor/kantor Tangki ukur Mobil",
+      "agency_id": "ag-0035",
+      "nilai": 1040051689,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyempurnaan Rumah Pompa Gebang 2",
+      "agency_id": "ag-0035",
+      "nilai": 921017085,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas  SD Negeri Kedungkelor 01, 4 ruang, Rehabilitasi Ruang Kelas SD Negeri Rangimulya, 3 ruang, Rehabilitasi Ruang Kelas SD Negeri Banjaragung 03, 2 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 909970110,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Pagar Keliling Barat Laut Sentra IKM LIK Takaru",
+      "agency_id": "ag-0026",
+      "nilai": 588361020,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsolidasi  Penataan Lingkungan sekolah SDN 4 Kertayasa, Kramat; Penataan Lingkungan Sarana dan Prasarana SDN 2 Kertayasa, Kramat; Penataan Lingkungan sarana dan prasarana SDN 5 Kertayasa, Kramat.",
+      "agency_id": "ag-0026",
+      "nilai": 237992893,
+      "tahun": 2022
+    }
+  ]
+}

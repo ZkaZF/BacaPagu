@@ -1,0 +1,76 @@
+{
+  "id": "vd-0588",
+  "nama": "CV. ARTA MAJU PERKASA",
+  "n_kontrak": 11,
+  "total_nilai": 9471725691,
+  "rasio_rata_rata": 0.9067,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 11,
+      "nilai": 9471725691
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET BUKIT BINTANG",
+      "agency_id": "ag-0002",
+      "nilai": 3600000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N Pasirwetan, Kec. Karanglewas",
+      "agency_id": "ag-0002",
+      "nilai": 1126615159,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan jalan Baseh - Peninis Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 898705679,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kalikesur - Melung",
+      "agency_id": "ag-0002",
+      "nilai": 749282188,
+      "tahun": 2019
+    },
+    {
+      "nama": "[#] Pembangunan Drainase Jalan Lingkungan Wilayah Kel Kober Kec. Purwokerto Barat",
+      "agency_id": "ag-0002",
+      "nilai": 677241636,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Kedungwadas",
+      "agency_id": "ag-0002",
+      "nilai": 541132809,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Karangkemiri - Kranggan",
+      "agency_id": "ag-0002",
+      "nilai": 514102093,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kedunggede - Pekunden",
+      "agency_id": "ag-0002",
+      "nilai": 472804814,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet ( Jamban ) SD Negeri Melung",
+      "agency_id": "ag-0002",
+      "nilai": 382994231,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Rehabilitasi Ruang Kelas SDN 4 Samudra",
+      "agency_id": "ag-0002",
+      "nilai": 295554638,
+      "tahun": 2022
+    }
+  ]
+}

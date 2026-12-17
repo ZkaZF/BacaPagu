@@ -1,0 +1,52 @@
+{
+  "id": "vd-4027",
+  "nama": "CV. ZONA TATA PERSADA",
+  "n_kontrak": 6,
+  "total_nilai": 4812080510,
+  "rasio_rata_rata": 0.8369,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 6,
+      "nilai": 4812080510
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Dukuhdamu 02, 5 ruang, Rehabilitasi Ruang Kelas SD Negeri Lebaksiu lor 01, 10 ruang, Rehabilitasi Ruang Kelas SD Negeri Jatimulya 01, 6 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 1506994928,
+      "tahun": 2021
+    },
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP N 5 Adiwerna, 8 ruang;  Rehabilitasi Ruang Tata Usaha SMP N 5 Adiwerna, 1 ruang (DAK);  Rehabilitasi Ruang Kepala Sekolah/Pimpinan SMP Negeri 5 Adiwerna, 1 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1128009698,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Jejeg - Cenggini",
+      "agency_id": "ag-0026",
+      "nilai": 940543084,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rebalitasi Ruang Kelas SDN Bandasari ; Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SDN Bandasari Kab. Tegal ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah - Pembangunan Sarana, Prasarana dan Utilitas Sekolah : SDN 01 Bandasari Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 540655200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SD Negeri Kemantran 01 Kec. Kramat ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah SDN 01 Kemantran Kec Kramat, Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 352877600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Wangon Desa Muncanglarang Kec. Bumijawa",
+      "agency_id": "ag-0026",
+      "nilai": 343000000,
+      "tahun": 2021
+    }
+  ]
+}

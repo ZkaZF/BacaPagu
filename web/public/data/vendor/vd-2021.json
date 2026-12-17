@@ -1,0 +1,40 @@
+{
+  "id": "vd-2021",
+  "nama": "cv.keluarga jaya",
+  "n_kontrak": 4,
+  "total_nilai": 2201801053,
+  "rasio_rata_rata": 0.9716,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 2201801053
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Halmahera ( Perempatan Biandono)",
+      "agency_id": "ag-0004",
+      "nilai": 695414155,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cabak - Bleboh Kec. Jiken Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 636589160,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tempelemahbang - Prantaan Kec. jepon/bogorejo Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 452083738,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan  Adirejo - Sembungin",
+      "agency_id": "ag-0004",
+      "nilai": 417714000,
+      "tahun": 2021
+    }
+  ]
+}

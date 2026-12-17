@@ -1,0 +1,51 @@
+{
+  "id": "vd-0805",
+  "nama": "CV. BeJe",
+  "n_kontrak": 5,
+  "total_nilai": 4123952419,
+  "rasio_rata_rata": 0.9859,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 2674037257
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1449915162
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan aset pariwisata milik pemerintah daerah provinsi jawa tengah di karimunjawa kab. jepara",
+      "agency_id": "ag-0036",
+      "nilai": 1449915162,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Honggosoco Kecamatan Jekulo Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 1063636043,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Taman Menara",
+      "agency_id": "ag-0015",
+      "nilai": 675536104,
+      "tahun": 2022
+    },
+    {
+      "nama": "Hibah pembangunan tambahan sumur dalam kapasitas 1,5 liter/detik kepada LKM Tirta Sari Desa Rejosari Kecamatan Dawe Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 470416588,
+      "tahun": 2019
+    },
+    {
+      "nama": "Hibah pembangunan tambahan sumur dalam kapasitas 1,5 liter/detik kepada LKM Sumber Makmur Desa Tanjungrejo Kecamatan Jekulo Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 464448522,
+      "tahun": 2019
+    }
+  ]
+}

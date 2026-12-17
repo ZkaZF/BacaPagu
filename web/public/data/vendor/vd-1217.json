@@ -1,22 +1,50 @@
 {
   "id": "vd-1217",
-  "nama": "Cv.Turfindo farm",
-  "n_kontrak": 1,
-  "total_nilai": 3307305255,
-  "rasio_rata_rata": 0.8268,
+  "nama": "CV. Delina",
+  "n_kontrak": 4,
+  "total_nilai": 1430732760,
+  "rasio_rata_rata": 0.7867,
   "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 834342510
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 413490000
+    },
     {
       "agency_id": "ag-0026",
       "n": 1,
-      "nilai": 3307305255
+      "nilai": 182900250
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penataan Koridor I Jalan Gajah Mada",
+      "nama": "Belanja Alat/Bahan untuk Kegiatan Kantor-Alat Tulis Kantor",
+      "agency_id": "ag-0012",
+      "nilai": 634490000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bantuan Sarana Prasarana Pencegahan Penularan COVID-19 Di pasar Rakyat",
+      "agency_id": "ag-0036",
+      "nilai": 413490000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Cetak Blangko Rekam Medis",
+      "agency_id": "ag-0012",
+      "nilai": 199852510,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja persediaan untuk dijual/diserahkan-persediaan untuk dijual/diserahkan kepada masyarakat",
       "agency_id": "ag-0026",
-      "nilai": 3307305255,
-      "tahun": 2023
+      "nilai": 182900250,
+      "tahun": 2022
     }
   ]
 }

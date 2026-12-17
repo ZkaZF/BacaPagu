@@ -1,0 +1,52 @@
+{
+  "id": "vd-4106",
+  "nama": "GADA PERKASA",
+  "n_kontrak": 6,
+  "total_nilai": 8815917441,
+  "rasio_rata_rata": 0.9703,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 6,
+      "nilai": 8815917441
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dologan - Banat - Bedingin",
+      "agency_id": "ag-0004",
+      "nilai": 2625589100,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dologan - Banat - Bedingin Kec. Japah/Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 1765181121,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tlogotuwung - Gempol",
+      "agency_id": "ag-0004",
+      "nilai": 1753360730,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bangkleyan - Bendosengon",
+      "agency_id": "ag-0004",
+      "nilai": 1281395935,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Gempol - Bangkleyan Kec. Jati",
+      "agency_id": "ag-0004",
+      "nilai": 946542911,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Bodeh - Kepoh - Kemadoh Kec.Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 443847644,
+      "tahun": 2022
+    }
+  ]
+}

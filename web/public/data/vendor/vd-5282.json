@@ -1,0 +1,64 @@
+{
+  "id": "vd-5282",
+  "nama": "PT.PUTAT ALAM MUKTI",
+  "n_kontrak": 8,
+  "total_nilai": 30340149418,
+  "rasio_rata_rata": 0.9821,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 8,
+      "nilai": 30340149418
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Mojosongo - Pasekan",
+      "agency_id": "ag-0005",
+      "nilai": 5484000588,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Nogosari-Mangu",
+      "agency_id": "ag-0005",
+      "nilai": 4889287132,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jln Ketitang - Donohudan",
+      "agency_id": "ag-0005",
+      "nilai": 3727200705,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Selo, Desa Samiran, Kecamatan Selo",
+      "agency_id": "ag-0005",
+      "nilai": 3681000346,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Prof. Soeharso",
+      "agency_id": "ag-0005",
+      "nilai": 3667017962,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/ Relokasi Pasar Pengging Tahap III",
+      "agency_id": "ag-0005",
+      "nilai": 3355000127,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Tompak - Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 2922569178,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Pembangunan Jalan Lingkungan RS, dan Lanjutan koridor RS",
+      "agency_id": "ag-0005",
+      "nilai": 2614073380,
+      "tahun": 2020
+    }
+  ]
+}

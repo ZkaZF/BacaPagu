@@ -1,45 +1,45 @@
 {
   "id": "vd-1597",
-  "nama": "PT. Vasa Sarwahita",
+  "nama": "CV. HAIBA BANGUN PERKASA",
   "n_kontrak": 4,
-  "total_nilai": 1148625459,
-  "rasio_rata_rata": 0.9995,
+  "total_nilai": 4417479049,
+  "rasio_rata_rata": 0.8219,
   "instansi": [
     {
       "agency_id": "ag-0034",
-      "n": 2,
-      "nilai": 587124510
+      "n": 1,
+      "nilai": 3092179083
     },
     {
-      "agency_id": "ag-0033",
-      "n": 2,
-      "nilai": 561500949
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 1325299966
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Jasa Konsultansi Penyusunan RTBL Kawasan Puro Mangkunegaran",
+      "nama": "Belanja Kontruksi Pembangunan Jembatan Ketandan",
       "agency_id": "ag-0034",
-      "nilai": 387407760,
-      "tahun": 2023
+      "nilai": 3092179083,
+      "tahun": 2021
     },
     {
-      "nama": "Perwal tentang ketentuan teknis pemanfaatan dan pengendalian ruang",
-      "agency_id": "ag-0033",
-      "nilai": 375077603,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Ganesha I - Pasuruhan Kidul",
+      "agency_id": "ag-0015",
+      "nilai": 724504679,
+      "tahun": 2020
     },
     {
-      "nama": "Penyusunan Dokumen Strategi  dan Pengembangan Inter  Koneksi  Kawasan Pusat dan Sub  Pusat Kegiatan",
-      "agency_id": "ag-0034",
-      "nilai": 199716750,
-      "tahun": 2023
+      "nama": "Rehabilitasi Sedang/berat Ruang Kelas dan Pembangunan Lapangan Upacara SD 6 Jekulo",
+      "agency_id": "ag-0015",
+      "nilai": 311787232,
+      "tahun": 2020
     },
     {
-      "nama": "Masterplan Kawasan Kesehatan Terpadu (Sampangan)",
-      "agency_id": "ag-0033",
-      "nilai": 186423346,
-      "tahun": 2023
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD Glantengan",
+      "agency_id": "ag-0015",
+      "nilai": 289008055,
+      "tahun": 2021
     }
   ]
 }

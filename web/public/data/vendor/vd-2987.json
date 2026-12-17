@@ -1,0 +1,52 @@
+{
+  "id": "vd-2987",
+  "nama": "cv. putra prakasa",
+  "n_kontrak": 6,
+  "total_nilai": 1904405000,
+  "rasio_rata_rata": 0.9438,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 6,
+      "nilai": 1904405000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Struktur Jalan Lingkungan Jl. Kemiri II Kel. Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 456494000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Kawasan Kumuh RW.IV Kalitaman",
+      "agency_id": "ag-0032",
+      "nilai": 391240000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RT 07 RW 03 Kelurahan Blotongan",
+      "agency_id": "ag-0032",
+      "nilai": 358814000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan saluran drainase RT. 03 RW. 09 Noborejo",
+      "agency_id": "ag-0032",
+      "nilai": 259259000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Trotoar Perumahan Salatiga Permai RW. 12 Kel. Blotongan",
+      "agency_id": "ag-0032",
+      "nilai": 241942000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Sungai RT 02 RW 04 Candiwesi Kelurahan Bugel (Lanjutan)",
+      "agency_id": "ag-0032",
+      "nilai": 196656000,
+      "tahun": 2022
+    }
+  ]
+}

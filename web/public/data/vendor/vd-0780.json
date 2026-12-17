@@ -1,0 +1,79 @@
+{
+  "id": "vd-0780",
+  "nama": "CV. BAROKAH JAYA MANDIRI",
+  "n_kontrak": 8,
+  "total_nilai": 11968707175,
+  "rasio_rata_rata": 0.8843,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 5295844673
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 3582465639
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1821899068
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1268497795
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan Jalan Lingkungan dan Saluran Drainase di Kawasan Kumuh Desa Karimunjawa (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 3643260534,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Negeri 1 Kedawung dan SMK Muhammadiyah 5 Miri Kab. Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 2006820390,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngelo-Dersalam",
+      "agency_id": "ag-0015",
+      "nilai": 1821899068,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Kawasan Bukit Jatikerep Karimunjawa Kabupaten Jepara (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1652584139,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan  Kantor Polsek Colomadu , Kab. Karanganyar.",
+      "agency_id": "ag-0011",
+      "nilai": 1268497795,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan dan Saluran Jalan Jati - Klambu Bts. Kab. Grobogan (199), cs",
+      "agency_id": "ag-0036",
+      "nilai": 805951448,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Kawasan PPP Karimunjawa (Shelter Nelayan di Dermaga, Toilet Umum Dibawah Mushola, Pemagaran BRC, Pavingisasi)",
+      "agency_id": "ag-0036",
+      "nilai": 386075233,
+      "tahun": 2019
+    },
+    {
+      "nama": "rehabilitasi bak pembenihan kerapu bial karimunjawa (dak)",
+      "agency_id": "ag-0036",
+      "nilai": 383618568,
+      "tahun": 2019
+    }
+  ]
+}

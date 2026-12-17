@@ -1,0 +1,69 @@
+{
+  "id": "vd-5855",
+  "nama": "vastu purasha",
+  "n_kontrak": 8,
+  "total_nilai": 3954444064,
+  "rasio_rata_rata": 0.9467,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 7,
+      "nilai": 3113992108
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 840451956
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cilongok - Batuanten",
+      "agency_id": "ag-0002",
+      "nilai": 895924019,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Dinding Penahan Tanah Buntu - Kroya - Slarang",
+      "agency_id": "ag-0036",
+      "nilai": 840451956,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Banyumas - Binangun Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 748831438,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Sokaraja",
+      "agency_id": "ag-0002",
+      "nilai": 323200000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Purwokerto Timur",
+      "agency_id": "ag-0002",
+      "nilai": 313000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Jl.Rajawali, Gg. Merpati, Gg. Gelatik, Gg. Perkutut, Gg. Manyar, Gg. Cendrawasih, Gg. Kaswari, Gg. Kepudang dan Jl. Pucung Kidul Kel. Kober Kec. Purwokerto Barat",
+      "agency_id": "ag-0002",
+      "nilai": 298036680,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 1 Gambarsari, Kebasen",
+      "agency_id": "ag-0002",
+      "nilai": 296999971,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Desa Kemutug Kidul Kec. Baturaden",
+      "agency_id": "ag-0002",
+      "nilai": 238000000,
+      "tahun": 2023
+    }
+  ]
+}

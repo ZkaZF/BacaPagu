@@ -1,0 +1,81 @@
+{
+  "id": "vd-3870",
+  "nama": "CV.WAHANA KARYA",
+  "n_kontrak": 12,
+  "total_nilai": 15018773770,
+  "rasio_rata_rata": 0.9742,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 7706739115
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 7,
+      "nilai": 7312034655
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN SISTEM DRAINASE DESA PECAKARAN KECAMATAN WONOKERTO KABUPATEN PEKALONGAN (Bankeu)",
+      "agency_id": "ag-0018",
+      "nilai": 4697000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN KABUPATEN RUAS JALAN TRIDADI - SUMOWONO ( DESA TAWANGSARI ) KEC. KALIGESING KABUPATEN PURWOREJO (Banprov)",
+      "agency_id": "ag-0021",
+      "nilai": 2614090951,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Poros Desa Paket 2",
+      "agency_id": "ag-0021",
+      "nilai": 1915084294,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Guntur - Ngasinan (1)",
+      "agency_id": "ag-0021",
+      "nilai": 1672003232,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Bandar Pekiringan Desa Pekiringan Ageng Kec. Kajen (DAK Fisik Irigasi)",
+      "agency_id": "ag-0018",
+      "nilai": 1548612000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sistem Drainase Desa Jeruksari",
+      "agency_id": "ag-0018",
+      "nilai": 893300000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Pangenrejo Kecamatan Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 327360778,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Toilet dan Rehabilitasi Ruang Kelas SD NEGERI KARANGJATI",
+      "agency_id": "ag-0018",
+      "nilai": 318300000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kaliharjo",
+      "agency_id": "ag-0021",
+      "nilai": 269564927,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 35 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 259215089,
+      "tahun": 2023
+    }
+  ]
+}

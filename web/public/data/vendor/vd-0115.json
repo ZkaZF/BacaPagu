@@ -1,0 +1,73 @@
+{
+  "id": "vd-0115",
+  "nama": "BANGSAKU",
+  "n_kontrak": 7,
+  "total_nilai": 3404097677,
+  "rasio_rata_rata": 0.8706,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 1415409101
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 808797324
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 802266623
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 377624629
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Gandrirojo",
+      "agency_id": "ag-0022",
+      "nilai": 808797324,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi Kantor Administrasi Pendidikan Nonformal/Kesetaraan SKB (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 780369297,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Bugangan 02",
+      "agency_id": "ag-0033",
+      "nilai": 502265821,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Karangrowo - Larikrejo",
+      "agency_id": "ag-0015",
+      "nilai": 377624629,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 1 WEDELAN (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 354900204,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Kalibanteng Kulon 02",
+      "agency_id": "ag-0033",
+      "nilai": 300000802,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri 2 Lebak (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 280139600,
+      "tahun": 2022
+    }
+  ]
+}

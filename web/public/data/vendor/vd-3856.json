@@ -1,0 +1,51 @@
+{
+  "id": "vd-3856",
+  "nama": "CV. VICTORIA AFISTHANA",
+  "n_kontrak": 5,
+  "total_nilai": 3000997386,
+  "rasio_rata_rata": 0.8396,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 1564687791
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 1436309595
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 2 Bajingjowo Kec. Sarang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 831717206,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Mlatirejo Kec. Bulu (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 732970585,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Polorejo ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 612613413,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Rombong",
+      "agency_id": "ag-0010",
+      "nilai": 446095395,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Gedung Arsip Setda",
+      "agency_id": "ag-0010",
+      "nilai": 377600787,
+      "tahun": 2022
+    }
+  ]
+}

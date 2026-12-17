@@ -1,0 +1,22 @@
+{
+  "id": "vd-5535",
+  "nama": "PT.TOTALINDO EKA PERSADA Tbk",
+  "n_kontrak": 1,
+  "total_nilai": 82253082763,
+  "rasio_rata_rata": 0.8308,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 82253082763
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Pembangunan Gedung Administrasi & Parkir",
+      "agency_id": "ag-0036",
+      "nilai": 82253082763,
+      "tahun": 2022
+    }
+  ]
+}

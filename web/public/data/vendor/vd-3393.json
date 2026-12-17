@@ -1,0 +1,40 @@
+{
+  "id": "vd-3393",
+  "nama": "CV. SETIA BANGKIT",
+  "n_kontrak": 4,
+  "total_nilai": 4363117725,
+  "rasio_rata_rata": 0.9473,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 4363117725
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMELIHARAAN BERKALA JALAN SOWAN LOR - SOWAN KIDUL - TEDUNAN (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 2271450043,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Panggung - Surodadi",
+      "agency_id": "ag-0010",
+      "nilai": 808762682,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kaligede ( DAK )",
+      "agency_id": "ag-0010",
+      "nilai": 641775000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Tambur ( DAK )",
+      "agency_id": "ag-0010",
+      "nilai": 641130000,
+      "tahun": 2019
+    }
+  ]
+}

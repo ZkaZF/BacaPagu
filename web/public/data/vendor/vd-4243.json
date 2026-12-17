@@ -1,0 +1,45 @@
+{
+  "id": "vd-4243",
+  "nama": "Karya Jannata",
+  "n_kontrak": 4,
+  "total_nilai": 4527917650,
+  "rasio_rata_rata": 0.8428,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3527877650
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 1000040000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket Belanja Makanan dan Minuman Pada Fasilitas Pelayanan Urusan Sosial",
+      "agency_id": "ag-0036",
+      "nilai": 3174358550,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sembako",
+      "agency_id": "ag-0017",
+      "nilai": 513936760,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Barang Sembako",
+      "agency_id": "ag-0017",
+      "nilai": 486103240,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan dan Pangan Tahap II",
+      "agency_id": "ag-0036",
+      "nilai": 353519100,
+      "tahun": 2021
+    }
+  ]
+}

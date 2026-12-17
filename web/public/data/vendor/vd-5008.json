@@ -1,0 +1,77 @@
+{
+  "id": "vd-5008",
+  "nama": "PT. KARYA JAYA MANDIRI MEGAH PRAKOSO",
+  "n_kontrak": 6,
+  "total_nilai": 10034890000,
+  "rasio_rata_rata": 0.9886,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 2389200000
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 1977690000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1793000000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1344200000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1309800000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 1221000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENGADAAN KENDARAAN PEMADAM KEBAKARAN DAN WATER SUPLY",
+      "agency_id": "ag-0021",
+      "nilai": 2389200000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Alat Angkutan Darat Bermotor",
+      "agency_id": "ag-0029",
+      "nilai": 1977690000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kendaraan Bermotor Pemadam Kebakaran",
+      "agency_id": "ag-0019",
+      "nilai": 1793000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Pemadam Kebakaran",
+      "agency_id": "ag-0022",
+      "nilai": 1344200000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Pemadam Kebakaran",
+      "agency_id": "ag-0009",
+      "nilai": 1309800000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Mobil Kendaraan Pemadam Kebakaran ( Pengadaan Kendaraan Water Suplay Pemadam Kebakaran )",
+      "agency_id": "ag-0005",
+      "nilai": 1221000000,
+      "tahun": 2022
+    }
+  ]
+}

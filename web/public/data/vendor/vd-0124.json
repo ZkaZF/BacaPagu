@@ -1,39 +1,64 @@
 {
   "id": "vd-0124",
-  "nama": "CV. AMARTA JAYA SENTOSA",
-  "n_kontrak": 3,
-  "total_nilai": 5286461073,
-  "rasio_rata_rata": 0.8715,
+  "nama": "BAROKAH JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 10153306800,
+  "rasio_rata_rata": 0.9312,
   "instansi": [
     {
-      "agency_id": "ag-0019",
-      "n": 2,
-      "nilai": 4026664799
-    },
-    {
-      "agency_id": "ag-0009",
-      "n": 1,
-      "nilai": 1259796274
+      "agency_id": "ag-0027",
+      "n": 8,
+      "nilai": 10153306800
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pemasangan Jaringan Pipa Jl. Brigjen Katamso Pemalang",
-      "agency_id": "ag-0019",
-      "nilai": 2300082598,
+      "nama": "Belanja Modal Konstruksi/Pembelian Gedung Kantor Puskesmas Kandangan",
+      "agency_id": "ag-0027",
+      "nilai": 4573638354,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Renovasi Ruang Puskesmas Pringsurat",
+      "agency_id": "ag-0027",
+      "nilai": 1303224165,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Bandunggede Kecamatan Kedu",
+      "agency_id": "ag-0027",
+      "nilai": 1199767975,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Purwosari Kecamatan Kranggan",
+      "agency_id": "ag-0027",
+      "nilai": 988784372,
       "tahun": 2023
     },
     {
-      "nama": "Pengembangan Jaringan perpipaan SPAM Desa Gunungsari Kec.Pulosari Kab.Pemalang",
-      "agency_id": "ag-0019",
-      "nilai": 1726582201,
-      "tahun": 2023
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Gedongsari Kecamatan Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 946062733,
+      "tahun": 2022
     },
     {
-      "nama": "Pekerjaan Pengadaan dan Pemasangan Jaringan Pipa Air Bersih dan Sambungan Rumah Program Hibah Air Minum Perkotaan Cabang Tengah Perumda Air Minum Purwa Tirta Dharma Kabupaten Grobogan Tahun Anggaran 2023",
-      "agency_id": "ag-0009",
-      "nilai": 1259796274,
-      "tahun": 2023
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karangwuni Kecamatan Pringsurat",
+      "agency_id": "ag-0027",
+      "nilai": 565912702,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SDN 1 Banaran",
+      "agency_id": "ag-0027",
+      "nilai": 345912000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Halaman Kantor",
+      "agency_id": "ag-0027",
+      "nilai": 230004499,
+      "tahun": 2019
     }
   ]
 }

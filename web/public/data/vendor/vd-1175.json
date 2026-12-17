@@ -1,0 +1,64 @@
+{
+  "id": "vd-1175",
+  "nama": "CV. DADI MULYO",
+  "n_kontrak": 8,
+  "total_nilai": 7995925054,
+  "rasio_rata_rata": 0.9653,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 8,
+      "nilai": 7995925054
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 1968600000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pasar Tradisional Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 1626594373,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pasar Tradisional Cepiring",
+      "agency_id": "ag-0013",
+      "nilai": 1298935359,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan kios pasar kendal",
+      "agency_id": "ag-0013",
+      "nilai": 863751215,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung Kantor",
+      "agency_id": "ag-0013",
+      "nilai": 833231859,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Pasar Boja",
+      "agency_id": "ag-0013",
+      "nilai": 731114926,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Balai Penyuluhan KB Kec. Gemuh",
+      "agency_id": "ag-0013",
+      "nilai": 381685704,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Jl. Sinom - Rowosari",
+      "agency_id": "ag-0013",
+      "nilai": 292011618,
+      "tahun": 2020
+    }
+  ]
+}

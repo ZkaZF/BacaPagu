@@ -1,21 +1,49 @@
 {
   "id": "vd-1595",
-  "nama": "PT. UNEDO PHAZIPPO UTAMA",
-  "n_kontrak": 1,
-  "total_nilai": 11773974787,
-  "rasio_rata_rata": 0.7929,
+  "nama": "CV. GUYUB ANUGERAH",
+  "n_kontrak": 4,
+  "total_nilai": 2410042064,
+  "rasio_rata_rata": 0.8432,
   "instansi": [
     {
-      "agency_id": "ag-0036",
+      "agency_id": "ag-0032",
       "n": 1,
-      "nilai": 11773974787
+      "nilai": 887989000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 780796000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 741257064
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Fasilitas Panjat Tebing",
-      "agency_id": "ag-0036",
-      "nilai": 11773974787,
+      "nama": "Pembangunan Lapangan Belakang Kecamatan Argomulyo",
+      "agency_id": "ag-0032",
+      "nilai": 887989000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Kodok (Jl. Glendangan) Kelurahan Sidakaya",
+      "agency_id": "ag-0007",
+      "nilai": 741257064,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Perpipaan Perdesaan Desa Bandingan Kecamatan Kejobong",
+      "agency_id": "ag-0020",
+      "nilai": 514196000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Perpipaan Perdesaan Desa Kedungbenda Kecamatan Kemangkon",
+      "agency_id": "ag-0020",
+      "nilai": 266600000,
       "tahun": 2023
     }
   ]

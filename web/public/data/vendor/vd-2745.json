@@ -1,0 +1,76 @@
+{
+  "id": "vd-2745",
+  "nama": "CV. PELAWANGAN",
+  "n_kontrak": 14,
+  "total_nilai": 8729646437,
+  "rasio_rata_rata": 0.905,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 14,
+      "nilai": 8729646437
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Bazar Bisnis Center (DID)",
+      "agency_id": "ag-0003",
+      "nilai": 1593493459,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Polsek Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 1569018021,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan dan Tebing Jalan Madugowong - Tedunan Kec. Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 952178844,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Trotoar ,Taman Kota lampu penerangan,Tugu bundaran dan Penataan Lingkungan Kecamatan Reban ( Pagar ,Musohola dan Tempat parkir )",
+      "agency_id": "ag-0003",
+      "nilai": 791421481,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung BPL LKMD dan Rumah Dinas Camat Limpung (Lanjutan)",
+      "agency_id": "ag-0003",
+      "nilai": 583245116,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jalan Deles - Sigemplong Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 491621790,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Baru beserta perabotnya-SKB Subah",
+      "agency_id": "ag-0003",
+      "nilai": 480630280,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengelolaan Pendidikan Sekolah Menengah Pertama (SMP N 2 Kandeman)",
+      "agency_id": "ag-0003",
+      "nilai": 413851418,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SDN Ngaliyan",
+      "agency_id": "ag-0003",
+      "nilai": 381425294,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Trotoar Jalan Kabupaten, Ruas Jalan Gapuro - Pandansari, Desa Gapuro s/d Desa Warungasem Kecamatan Warungasem",
+      "agency_id": "ag-0003",
+      "nilai": 379975769,
+      "tahun": 2023
+    }
+  ]
+}

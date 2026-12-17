@@ -1,0 +1,40 @@
+{
+  "id": "vd-2628",
+  "nama": "CV. Nugraha Perkasa",
+  "n_kontrak": 4,
+  "total_nilai": 6444720104,
+  "rasio_rata_rata": 0.8337,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 4,
+      "nilai": 6444720104
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Jasa Konstruksi Pembangunan Gedung Kantor Dinas Sosial Kabupaten Karanganyar Tahap ke-2",
+      "agency_id": "ag-0011",
+      "nilai": 3667797543,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gudang",
+      "agency_id": "ag-0011",
+      "nilai": 1146963649,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung Workshop Kejuruan, Desain Grafis dan Kejuruan Otomotif Mobil Ringan",
+      "agency_id": "ag-0011",
+      "nilai": 1065065313,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharan Sedang/Berat Pasar Nglano",
+      "agency_id": "ag-0011",
+      "nilai": 564893599,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1574",
+  "nama": "CV GUNA KARYA PUTRA",
+  "n_kontrak": 4,
+  "total_nilai": 4799759708,
+  "rasio_rata_rata": 0.9912,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 4799759708
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN UJUNGWATU - CLERING (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 2476385298,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tulakan -Bandungharjo",
+      "agency_id": "ag-0010",
+      "nilai": 990085375,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN KEONGSARI - BLEBAK",
+      "agency_id": "ag-0010",
+      "nilai": 748886887,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN PECANGAAN KULON - SOWAN KIDUL KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 584402148,
+      "tahun": 2020
+    }
+  ]
+}

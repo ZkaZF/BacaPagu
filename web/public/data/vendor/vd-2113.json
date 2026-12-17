@@ -1,0 +1,46 @@
+{
+  "id": "vd-2113",
+  "nama": "cv. kusuma karya",
+  "n_kontrak": 5,
+  "total_nilai": 1398287707,
+  "rasio_rata_rata": 0.9913,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 1398287707
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan dalam Kota Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 385084134,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Longsoran Tebing Avour Sobo Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 288255739,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan Jalan dalam Kota Geyer Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 276381243,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Drainase Kota Geyer Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 236049506,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Keyongan    Batas Sragen R. 205",
+      "agency_id": "ag-0009",
+      "nilai": 212517085,
+      "tahun": 2019
+    }
+  ]
+}

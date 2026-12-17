@@ -1,0 +1,63 @@
+{
+  "id": "vd-0313",
+  "nama": "CV. AECON",
+  "n_kontrak": 7,
+  "total_nilai": 1549769100,
+  "rasio_rata_rata": 0.9273,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 816667500
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 733101600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Bidang-Telematika",
+      "agency_id": "ag-0033",
+      "nilai": 356262500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja jasa pembuatan peta planning kota semarang",
+      "agency_id": "ag-0033",
+      "nilai": 275935000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Kegiatan Kajian Pencadangan Kawasan Konservasi di Jawa Tengah di Karangjeruk Kab. Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 266722500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Road Map Pengembangan Balai Benih",
+      "agency_id": "ag-0036",
+      "nilai": 189090000,
+      "tahun": 2019
+    },
+    {
+      "nama": "STUDI POTENSI SUMBER DAYA ALAM DI KOTA SEMARANG",
+      "agency_id": "ag-0033",
+      "nilai": 184470000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGEMBANGAN DPP BOROBUDUR - DIENG (PENYUSUNAN MASTERPLAN KSPP DIENG DST)",
+      "agency_id": "ag-0036",
+      "nilai": 159275600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Sistem Informasi  Perumahan Kawasan Permukiman dan Pertanahan",
+      "agency_id": "ag-0036",
+      "nilai": 118013500,
+      "tahun": 2019
+    }
+  ]
+}

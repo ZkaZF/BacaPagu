@@ -1,0 +1,45 @@
+{
+  "id": "vd-0078",
+  "nama": "ARDIAN JAYA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 2297646607,
+  "rasio_rata_rata": 0.8947,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 1422923962
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 874722645
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bandar - Gerlang Kecamatan Bandar (Perkerasan Beton Semen)",
+      "agency_id": "ag-0003",
+      "nilai": 874722645,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sendang Mudal Kec. Tanggungharjo (DAK Bidang Irigasi Tahun 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 726211287,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG JAMBAN/TOILET SDN 1 KALONGAN KEC. PURWODADI,REHABILITASI RUANG PERPUSTAKAAN SEKOLAHAN SDN 1 KALONGAN KEC. PURWODADI,REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 1 KALONGAN KEC. PURWODADI",
+      "agency_id": "ag-0009",
+      "nilai": 419994019,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Gebangan I Kec. Tegowanu",
+      "agency_id": "ag-0009",
+      "nilai": 276718656,
+      "tahun": 2022
+    }
+  ]
+}

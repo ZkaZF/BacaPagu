@@ -1,0 +1,40 @@
+{
+  "id": "vd-2621",
+  "nama": "CV. NUANSA HARAPAN INDAH",
+  "n_kontrak": 4,
+  "total_nilai": 4548122013,
+  "rasio_rata_rata": 0.948,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 4548122013
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHAB BERAT RAWAT INAP PUSKESMAS JATIROKEH",
+      "agency_id": "ag-0006",
+      "nilai": 2393301434,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tangglog - Songgom",
+      "agency_id": "ag-0006",
+      "nilai": 973645239,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Baros Kec.Ketanggungan Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 693315110,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM di IKK Bulakamba",
+      "agency_id": "ag-0006",
+      "nilai": 487860230,
+      "tahun": 2023
+    }
+  ]
+}

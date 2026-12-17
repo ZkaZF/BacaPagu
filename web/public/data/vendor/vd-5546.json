@@ -1,0 +1,131 @@
+{
+  "id": "vd-5546",
+  "nama": "PT. TRIKREASINDO MANDIRI SENTOSA",
+  "n_kontrak": 12,
+  "total_nilai": 8877211154,
+  "rasio_rata_rata": 0.8909,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 2346836350
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 1086112280
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 888272000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 837851143
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 758883400
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 696264472
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 662091411
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 526469350
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 316304148
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 290004000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 249431600
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 218691000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Ribbon dan Film Clear",
+      "agency_id": "ag-0017",
+      "nilai": 2346836350,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Belanja Pengadaan Dokumen Kependudukan Selain Blangko KTP-El, Formulir, dan Buku Terkait Pendaftaran Penduduk sesuai Dengan Kebutuhan",
+      "agency_id": "ag-0001",
+      "nilai": 1086112280,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Ribbon Fargo dan Cleaning Kit Fargo",
+      "agency_id": "ag-0006",
+      "nilai": 888272000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Ribbon Pencetakan KTP-Elektronik",
+      "agency_id": "ag-0024",
+      "nilai": 837851143,
+      "tahun": 2020
+    },
+    {
+      "nama": "ATK KTP elektronik",
+      "agency_id": "ag-0023",
+      "nilai": 758883400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Ribbon Ktp -el (Alat Cetak KTP-el)",
+      "agency_id": "ag-0016",
+      "nilai": 696264472,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan ATK Penerbitan Dokumen Kependudukan",
+      "agency_id": "ag-0021",
+      "nilai": 662091411,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan  Server High Performance, Rak server dan Laptop core i7",
+      "agency_id": "ag-0015",
+      "nilai": 526469350,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja ATK Ribbon",
+      "agency_id": "ag-0004",
+      "nilai": 316304148,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Peralatan Cetak (ID Card/Smart Card Printer)",
+      "agency_id": "ag-0002",
+      "nilai": 290004000,
+      "tahun": 2020
+    }
+  ]
+}

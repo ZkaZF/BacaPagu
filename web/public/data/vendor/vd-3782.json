@@ -1,0 +1,46 @@
+{
+  "id": "vd-3782",
+  "nama": "CV. TRIPLE - M",
+  "n_kontrak": 5,
+  "total_nilai": 1764672386,
+  "rasio_rata_rata": 0.9499,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 1764672386
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 5 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 409210411,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Onggowangsan (Rehabilitasi Saluran Primer)",
+      "agency_id": "ag-0021",
+      "nilai": 390300379,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri Grabag",
+      "agency_id": "ag-0021",
+      "nilai": 378927664,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Katerban Kecamatan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 349694050,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Karangluas Kecamatan Kemiri",
+      "agency_id": "ag-0021",
+      "nilai": 236539882,
+      "tahun": 2023
+    }
+  ]
+}

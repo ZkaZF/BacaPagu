@@ -1,0 +1,34 @@
+{
+  "id": "vd-1853",
+  "nama": "CV. Juta Bina",
+  "n_kontrak": 3,
+  "total_nilai": 2575766917,
+  "rasio_rata_rata": 0.9272,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 2575766917
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung Rumah Sakit Kartika Husada (Kodim 0722 Kudus)",
+      "agency_id": "ag-0015",
+      "nilai": 1198617413,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkar Tenggara - Payaman",
+      "agency_id": "ag-0015",
+      "nilai": 715415107,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Kutuk - Batas Pati",
+      "agency_id": "ag-0015",
+      "nilai": 661734397,
+      "tahun": 2019
+    }
+  ]
+}

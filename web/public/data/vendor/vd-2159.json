@@ -1,0 +1,91 @@
+{
+  "id": "vd-2159",
+  "nama": "CV. LESTARI",
+  "n_kontrak": 14,
+  "total_nilai": 13711084511,
+  "rasio_rata_rata": 0.931,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 9,
+      "nilai": 8586177057
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 2665722351
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1727299624
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 731885479
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jembatan Dusun Dologan Desa Ketro Kecamatan Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 3030300215,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN PUSKESMAS GONDORIYO (FISIK)",
+      "agency_id": "ag-0004",
+      "nilai": 1727299624,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Diklat dan Hall",
+      "agency_id": "ag-0022",
+      "nilai": 1727174388,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Ruas Jl Bangsri - Bts Sragen",
+      "agency_id": "ag-0009",
+      "nilai": 1030000875,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Penunjang (Lanjutan 2)",
+      "agency_id": "ag-0022",
+      "nilai": 938547963,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI SDN 3 TEGUHAN KEC. GROBOGAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 867447984,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI RUANG JAMBAN/TOILET SDN  KOPEK KEC. GODONG,PEMBANGUNAN RUANG UKS SDN KOPEK KEC. GODONG,PEMBANGUNAN RUANG PERPUSTAKAAN SDN KOPEK KEC. GODONG,PEMBANGUNAN RUANG LABORATORIUM TIK SDN KOPEK KEC. GODONG,REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN KOPEK KEC. GODONG",
+      "agency_id": "ag-0009",
+      "nilai": 835000516,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Diponegoro R. 310",
+      "agency_id": "ag-0009",
+      "nilai": 781259712,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI SDN 1 CANDISARI KEC. PURWODADI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 723011417,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 5 NGRAJI KEC. PURWODADI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 721307472,
+      "tahun": 2023
+    }
+  ]
+}

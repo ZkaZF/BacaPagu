@@ -1,39 +1,56 @@
 {
   "id": "vd-1236",
-  "nama": "cv wahana tama",
-  "n_kontrak": 3,
-  "total_nilai": 2961347901,
-  "rasio_rata_rata": 0.9451,
+  "nama": "CV. DEYAN PUTRA UTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 3501533530,
+  "rasio_rata_rata": 0.8369,
   "instansi": [
     {
-      "agency_id": "ag-0015",
+      "agency_id": "ag-0036",
       "n": 2,
-      "nilai": 2351902339
+      "nilai": 2689966800
     },
     {
-      "agency_id": "ag-0013",
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 413692780
+    },
+    {
+      "agency_id": "ag-0033",
       "n": 1,
-      "nilai": 609445562
+      "nilai": 397873950
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Renovasi Puskesmas Sidorekso",
-      "agency_id": "ag-0015",
-      "nilai": 1442165033,
-      "tahun": 2023
+      "nama": "Pengadaan obat hewan",
+      "agency_id": "ag-0036",
+      "nilai": 1395116800,
+      "tahun": 2019
     },
     {
-      "nama": "Renovasi Puskesmas Tanjungrejo",
-      "agency_id": "ag-0015",
-      "nilai": 909737306,
-      "tahun": 2023
+      "nama": "Pengadaan Hibah ternak itik, pakan dan Probiotik",
+      "agency_id": "ag-0036",
+      "nilai": 1294850000,
+      "tahun": 2022
     },
     {
-      "nama": "Rekonstruksi Jl. Sojomerto - Cipluk - Kalisuren",
-      "agency_id": "ag-0013",
-      "nilai": 609445562,
-      "tahun": 2023
+      "nama": "Belanja Obat Penanggulangan PMK",
+      "agency_id": "ag-0033",
+      "nilai": 397873950,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Obat-obatan",
+      "agency_id": "ag-0012",
+      "nilai": 218503500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Obat-Obatan",
+      "agency_id": "ag-0012",
+      "nilai": 195189280,
+      "tahun": 2021
     }
   ]
 }

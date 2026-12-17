@@ -1,0 +1,85 @@
+{
+  "id": "vd-5770",
+  "nama": "Subur Makmur",
+  "n_kontrak": 9,
+  "total_nilai": 22266865162,
+  "rasio_rata_rata": 0.9385,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 8177765356
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 5956151667
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 4496854407
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 3636093732
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Rumah Kemasan",
+      "agency_id": "ag-0023",
+      "nilai": 5271795890,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Praktek Balai Latihan Kerja Dinas Ketenagakerjaan Kabupaten Batang",
+      "agency_id": "ag-0003",
+      "nilai": 4877777777,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JL. NGARINGAN - DUMPIL R. 91 ( BANPROV 2019 )",
+      "agency_id": "ag-0009",
+      "nilai": 4496854407,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gedung MPP",
+      "agency_id": "ag-0032",
+      "nilai": 2277777000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perbaikan Jembatan Simbangdesa - Simbangjati",
+      "agency_id": "ag-0003",
+      "nilai": 1859995401,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Watubangkong Kec. Blado",
+      "agency_id": "ag-0003",
+      "nilai": 1439992178,
+      "tahun": 2021
+    },
+    {
+      "nama": "Paket Pembangunan rumah Singgah",
+      "agency_id": "ag-0032",
+      "nilai": 878300481,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI Jurug",
+      "agency_id": "ag-0023",
+      "nilai": 684355777,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gudang Peralatan dan Material Bina Marga DPUPR",
+      "agency_id": "ag-0032",
+      "nilai": 480016251,
+      "tahun": 2019
+    }
+  ]
+}

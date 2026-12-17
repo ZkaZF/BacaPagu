@@ -1,0 +1,106 @@
+{
+  "id": "vd-5368",
+  "nama": "PT. Sarana Elektrika Indah",
+  "n_kontrak": 12,
+  "total_nilai": 13762276269,
+  "rasio_rata_rata": 0.9285,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 5350099540
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 4019988093
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1845488169
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 857838525
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 821324132
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 494097125
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 373440685
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang Pakai Habis Peralatan IKM/DAK Fisik Gula Kelapa,Belanja Barang Pakai Habis Peralatan IKM/DAK Fisik Gula Kelapa, Sub Kegiatan Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat, Bidang Perindustrian, Dinas KUKM dan Perindag",
+      "agency_id": "ag-0028",
+      "nilai": 5149083540,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan LPJU di Kabupaten Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 4019988093,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyediaan Perlengkapan Jalan di Jalan kabupaten /Kota (LPJU) Tahap I",
+      "agency_id": "ag-0010",
+      "nilai": 857838525,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Sumber Tenaga",
+      "agency_id": "ag-0033",
+      "nilai": 690898098,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Electric Generating Set",
+      "agency_id": "ag-0033",
+      "nilai": 669590071,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMASANGAN PJU DAN KONTRUKSI  BANDAR - BATIOMBO (DS. PUCANG GADING) KEC. BANDAR, TUMBREP - KLUWIH KEC.BANDAR, LIMPUNG - KALISALAK KEC. LIMPUNG KABUPATEN BATANG",
+      "agency_id": "ag-0003",
+      "nilai": 494097125,
+      "tahun": 2022
+    },
+    {
+      "nama": "Optimalisasi PJU di Jl. Jend. Sudirman",
+      "agency_id": "ag-0033",
+      "nilai": 485000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pemasangan PJU jln Gandrungmangu - Ciloning (No Ruas 83)  Kec. Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 374464280,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan perlengkapan jalan di jalan Kabupaten/Kota",
+      "agency_id": "ag-0011",
+      "nilai": 373440685,
+      "tahun": 2021
+    },
+    {
+      "nama": "Meterisasi LPJU Jalan Kabupaten di Wilayah Kab.Cilacap (Meterisasi LPJU Jalan Kamulyan - Cikedondong (Bantarsari); Meterisasi LPJU Jalan Medeng - Binangun (Bantarsari); Meterisasi LPJU Jalan Kertajaya - Kedungwadas (Gandrungmangu); Meterisasi LPJU Jalan Sidanegara - Cinyawang (Kedungreja))",
+      "agency_id": "ag-0007",
+      "nilai": 224384133,
+      "tahun": 2020
+    }
+  ]
+}

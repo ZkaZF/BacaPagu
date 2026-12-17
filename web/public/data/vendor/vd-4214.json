@@ -1,0 +1,106 @@
+{
+  "id": "vd-4214",
+  "nama": "JURUS TRAFFINDO",
+  "n_kontrak": 13,
+  "total_nilai": 14578210667,
+  "rasio_rata_rata": 0.9401,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 6946587367
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 3452640688
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 2664896971
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 606776872
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 387387000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 298044102
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 221877667
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pos 4 Pelabuhan Tanjung Mas",
+      "agency_id": "ag-0033",
+      "nilai": 3906633767,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN DRAINASE KAWASAN HASANUDIN",
+      "agency_id": "ag-0033",
+      "nilai": 3039953600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Konsolidasi Pengadaan dan Pemasangan LPJU Listrik (1 Lengan) di Ruas Jalan Ngadirojo - Biting/Bts. Jatim (Lanjutan) dan Pengadaan dan Pemasangan LPJU Listrik (1 Lengan) di Ruas Jalan Purwantoro - Nawangan/Bts. Jatim",
+      "agency_id": "ag-0036",
+      "nilai": 1649385649,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan/peremajaan Traffic Light",
+      "agency_id": "ag-0015",
+      "nilai": 1005608422,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Pengadaan dan Pemasangan APILL, Simpang 3 Ruas Jl. Randublatung KM. 3 Cepu, Simpang 4 Purwantoro Kabupaten Wonogiri, Simpang 4 Watucongol Kabupaten Magelang, Simpang 4 Kaliori-Patikraja Pegalongan Kabupaten Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 878231638,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Trafic Light",
+      "agency_id": "ag-0015",
+      "nilai": 874928721,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Warning Light",
+      "agency_id": "ag-0015",
+      "nilai": 784359828,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pagar Pengaman Jalan",
+      "agency_id": "ag-0012",
+      "nilai": 606776872,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Rambu Lalu Lintas",
+      "agency_id": "ag-0036",
+      "nilai": 476804103,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan APILL",
+      "agency_id": "ag-0036",
+      "nilai": 448219298,
+      "tahun": 2021
+    }
+  ]
+}

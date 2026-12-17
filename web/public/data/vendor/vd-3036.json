@@ -1,0 +1,76 @@
+{
+  "id": "vd-3036",
+  "nama": "cv. qurata jaya",
+  "n_kontrak": 15,
+  "total_nilai": 11568793158,
+  "rasio_rata_rata": 0.971,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 15,
+      "nilai": 11568793158
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Longsoran Jalan Peting - Sumber",
+      "agency_id": "ag-0004",
+      "nilai": 1640381367,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penanganan Longsoran Bapangan - Kuwung",
+      "agency_id": "ag-0004",
+      "nilai": 1310540465,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ngumbul - pelemsengir",
+      "agency_id": "ag-0004",
+      "nilai": 1262105119,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tambahrejo - Tunjungan Kec. Tunjungan Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 932313272,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN SAMBONGREJO - KALANGAN KEC.TUNJUNGAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 881465083,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tunjungan - Keser Kec. Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 857857290,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN MEDANG - NGLANGITAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 855113553,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tawangrejo - Bergolo Kec. Kunduran/Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 805168535,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sambong - Ngroto",
+      "agency_id": "ag-0004",
+      "nilai": 716789094,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Gempol - Bangkleyan Kec. Jati",
+      "agency_id": "ag-0004",
+      "nilai": 484480306,
+      "tahun": 2023
+    }
+  ]
+}

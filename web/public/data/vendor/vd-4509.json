@@ -1,0 +1,28 @@
+{
+  "id": "vd-4509",
+  "nama": "PT. ANGGAZA WIDYA RIDHAMULIA",
+  "n_kontrak": 2,
+  "total_nilai": 51464934079,
+  "rasio_rata_rata": 0.86,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 51464934079
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Masjid Agung Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 39579634079,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Rumah Sakit Tipe D Randudongkal",
+      "agency_id": "ag-0019",
+      "nilai": 11885300000,
+      "tahun": 2019
+    }
+  ]
+}

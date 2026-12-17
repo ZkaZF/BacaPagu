@@ -1,0 +1,45 @@
+{
+  "id": "vd-4091",
+  "nama": "Era Estetika",
+  "n_kontrak": 4,
+  "total_nilai": 7764730214,
+  "rasio_rata_rata": 0.8654,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 6786106623
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 978623591
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN SALURAN ERLANGGA DAN CROSSING A. YANI",
+      "agency_id": "ag-0033",
+      "nilai": 2834488000,
+      "tahun": 2023
+    },
+    {
+      "nama": "pembangunan gedung BSL-2 Labkes (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 2167104540,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN SALURAN KEDUNGMUNDU LANJUTAN",
+      "agency_id": "ag-0033",
+      "nilai": 1784514083,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 34 Di Kabupaten Pekalongan (SMAN 1 Kedungwuni) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 978623591,
+      "tahun": 2022
+    }
+  ]
+}

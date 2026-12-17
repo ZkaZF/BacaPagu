@@ -1,0 +1,34 @@
+{
+  "id": "vd-2927",
+  "nama": "CV. PUTRA BINTORO",
+  "n_kontrak": 3,
+  "total_nilai": 2061313765,
+  "rasio_rata_rata": 0.9946,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 2061313765
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penambahan ruangan puskesmas Sayung 1 dan urug  peninggian tanah (DBHCHT)",
+      "agency_id": "ag-0008",
+      "nilai": 1285772400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tembus Bogorame - Demak (Lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 478864906,
+      "tahun": 2020
+    },
+    {
+      "nama": "Betonisasi Jalan Dukuh Kedung ke Dukuh Norowito Desa Ketanjung Kecamatan Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 296676459,
+      "tahun": 2019
+    }
+  ]
+}

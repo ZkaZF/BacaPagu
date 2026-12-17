@@ -1,0 +1,39 @@
+{
+  "id": "vd-5763",
+  "nama": "SMS",
+  "n_kontrak": 3,
+  "total_nilai": 1719576346,
+  "rasio_rata_rata": 0.84,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1519110346
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 200466000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "42_10_01 Rehab dan Pembangunan Gudang Promosi di Kebun Benih TPH Tawangmangu (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 759556489,
+      "tahun": 2023
+    },
+    {
+      "nama": "42_10_01 Rehab Gedung Benih, Prosesing dan Promosi di Kebun Benih TPH Tegalgondo (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 759553857,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium IPA rusak sedang beserta perabotnya SMP Negeri 5 Sukoharjo (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 200466000,
+      "tahun": 2022
+    }
+  ]
+}

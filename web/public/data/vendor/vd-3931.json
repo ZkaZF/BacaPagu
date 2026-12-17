@@ -1,0 +1,34 @@
+{
+  "id": "vd-3931",
+  "nama": "CV WAWAN KONSTRUKSI",
+  "n_kontrak": 3,
+  "total_nilai": 1454263689,
+  "rasio_rata_rata": 0.9499,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1454263689
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kadengan - Tanggel Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 955533978,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gedung Kantor",
+      "agency_id": "ag-0004",
+      "nilai": 275035170,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan rumah dinas puskesmas Randublatung (pengganti) DAK",
+      "agency_id": "ag-0004",
+      "nilai": 223694541,
+      "tahun": 2021
+    }
+  ]
+}

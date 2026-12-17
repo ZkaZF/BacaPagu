@@ -1,0 +1,81 @@
+{
+  "id": "vd-3728",
+  "nama": "CV. TIRTA JAYA",
+  "n_kontrak": 18,
+  "total_nilai": 15464565531,
+  "rasio_rata_rata": 0.9895,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 17,
+      "nilai": 14387361620
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1077203911
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bedono - Purwosari (Lanjutan) (Ruas No. 57)",
+      "agency_id": "ag-0008",
+      "nilai": 1921422938,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kyai Turmudi (Ruas No. 83)",
+      "agency_id": "ag-0008",
+      "nilai": 1915700983,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Kyai Natsir",
+      "agency_id": "ag-0008",
+      "nilai": 1156066067,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan dilingkungan TPA Berahan Kulon Kec. Wedung (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1077763845,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ngembalrejo-Kemangkrompol (Lanjutan Tahun 2018)",
+      "agency_id": "ag-0015",
+      "nilai": 1077203911,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Surodadi - Bedono",
+      "agency_id": "ag-0008",
+      "nilai": 965244300,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Jragung Ke Kab. Semarang",
+      "agency_id": "ag-0008",
+      "nilai": 952222301,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Turirejo - Pasir (Ruas No. 226)",
+      "agency_id": "ag-0008",
+      "nilai": 932233647,
+      "tahun": 2020
+    },
+    {
+      "nama": "Betonisasi Jalan Poros Penghubung Betahwalang - Serangan Kecamatan Bonang Kabupaten Demak",
+      "agency_id": "ag-0008",
+      "nilai": 787463045,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Onggorawe - Bulusari",
+      "agency_id": "ag-0008",
+      "nilai": 715320710,
+      "tahun": 2021
+    }
+  ]
+}

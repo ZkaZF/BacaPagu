@@ -1,0 +1,52 @@
+{
+  "id": "vd-0570",
+  "nama": "CV. ARLISA",
+  "n_kontrak": 6,
+  "total_nilai": 6387788311,
+  "rasio_rata_rata": 0.9048,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 6,
+      "nilai": 6387788311
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Wanayasa 2",
+      "agency_id": "ag-0001",
+      "nilai": 2460237667,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Sidamulya Kec. Pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 1845558704,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Pasar Purwasaba",
+      "agency_id": "ag-0001",
+      "nilai": 983579076,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Silumbu",
+      "agency_id": "ag-0001",
+      "nilai": 463501908,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan jalan ruas jalan Sampang   Sikokol Kec. Punggelan",
+      "agency_id": "ag-0001",
+      "nilai": 340912715,
+      "tahun": 2019
+    },
+    {
+      "nama": "Talud pengaman jalan ruas jalan Karangtengah   Wangon Kec. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 293998241,
+      "tahun": 2019
+    }
+  ]
+}

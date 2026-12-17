@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Rembang",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 79,
-  "total_nilai": 59408080673,
+  "n_paket": 297,
+  "total_nilai": 427010970978,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1573",
-      "nilai": 9733632397,
-      "porsi": 0.1638,
+      "vendor_id": "vd-5030",
+      "nilai": 18547434488,
+      "porsi": 0.0434,
       "n": 1
     },
     {
-      "vendor_id": "vd-1325",
-      "nilai": 6537508469,
-      "porsi": 0.11,
+      "vendor_id": "vd-0877",
+      "nilai": 13573156184,
+      "porsi": 0.0318,
+      "n": 12
+    },
+    {
+      "vendor_id": "vd-1802",
+      "nilai": 13217349946,
+      "porsi": 0.031,
       "n": 1
     },
     {
-      "vendor_id": "vd-0054",
-      "nilai": 2706662442,
-      "porsi": 0.0456,
-      "n": 2
-    },
-    {
-      "vendor_id": "vd-1222",
-      "nilai": 1962952800,
-      "porsi": 0.033,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1324",
-      "nilai": 1932108236,
-      "porsi": 0.0325,
+      "vendor_id": "vd-0203",
+      "nilai": 12271681624,
+      "porsi": 0.0287,
       "n": 4
+    },
+    {
+      "vendor_id": "vd-4463",
+      "nilai": 12167446908,
+      "porsi": 0.0285,
+      "n": 2
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 46,
+      "nilai": 85567042103
+    },
+    {
+      "tahun": 2020,
+      "n": 23,
+      "nilai": 41317638354
+    },
+    {
+      "tahun": 2021,
+      "n": 84,
+      "nilai": 77064424654
+    },
+    {
+      "tahun": 2022,
+      "n": 65,
+      "nilai": 163653785194
+    },
     {
       "tahun": 2023,
       "n": 79,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pembangunan Jalan TPI Karangmangu - Temperak Kec. Sarang",
+      "vendor_id": "vd-5030",
+      "nilai": 18547434488,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sarang Bonjor Lodan Wetan",
+      "vendor_id": "vd-1802",
+      "nilai": 13217349946,
+      "tahun": 2022
+    },
+    {
       "nama": "Pembangunan Puskesmas Lasem (BANPROV)",
-      "vendor_id": "vd-1573",
+      "vendor_id": "vd-5411",
       "nilai": 9733632397,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Kantor Dinas Pendidikan, Pemuda, dan Olah Raga Kabupaten Rembang",
-      "vendor_id": "vd-1325",
-      "nilai": 6537508469,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Pasar pentungan - Sendangagung - Ngotet",
+      "vendor_id": "vd-2474",
+      "nilai": 9245257551,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Kantor DPUTARU Kabupaten Rembang",
-      "vendor_id": "vd-0054",
-      "nilai": 2322101637,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Kampus UNDIP",
+      "vendor_id": "vd-5210",
+      "nilai": 9188965286,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 1 PAMOTAN (DAK)",
-      "vendor_id": "vd-1222",
-      "nilai": 1962952800,
-      "tahun": 2023
+      "nama": "peningkatan jalan dresi - sekararum kec. kaliori kec. sumber",
+      "vendor_id": "vd-4463",
+      "nilai": 8389059747,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd.Pentil  Kec.Kaliori  ( DAK )",
-      "vendor_id": "vd-1237",
-      "nilai": 1844611598,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Temperak Kec. Sarang Kab. Rembang",
+      "vendor_id": "vd-0194",
+      "nilai": 7993192550,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sb.Brubulan  Kec.Sale  ( DAK )",
-      "vendor_id": "vd-1076",
-      "nilai": 1428567770,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Temperak Kecamatan Sarang",
+      "vendor_id": "vd-5568",
+      "nilai": 7750016753,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd.Mojokerto  Kec.Kragan  ( DAK )",
-      "vendor_id": "vd-0196",
-      "nilai": 1411609381,
-      "tahun": 2023
+      "nama": "Pelebaran Jalan Tahunan  - Sale",
+      "vendor_id": "vd-4134",
+      "nilai": 6999954931,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bd.Ngulakan Kec.Pamotan ( DAK )",
-      "vendor_id": "vd-1057",
-      "nilai": 1309182227,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Pulo Kec.Rembang Kab.Rembang (DAK",
-      "vendor_id": "vd-1671",
-      "nilai": 1181719687,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Ngotet Kec.Rembang Kab.Rembang (DAK)",
-      "vendor_id": "vd-0268",
-      "nilai": 998263559,
-      "tahun": 2023
+      "nama": "Pelebaran Jln Pamotan - Gunem",
+      "vendor_id": "vd-1010",
+      "nilai": 6607509672,
+      "tahun": 2022
     }
   ]
 }

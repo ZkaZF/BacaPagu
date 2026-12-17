@@ -1,0 +1,64 @@
+{
+  "id": "vd-3597",
+  "nama": "cv. Surya Jaya",
+  "n_kontrak": 8,
+  "total_nilai": 9418164468,
+  "rasio_rata_rata": 0.9922,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 8,
+      "nilai": 9418164468
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Nalumsari - Ngetuk (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 2488622334,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN MAYONG KIDUL - PAREN KEC. MAYONG KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1981381241,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Poros Daren - Gemiring Lor Nalumsari (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1491429882,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN SALURAN DRAINASE JALAN NGETUK - BATEGEDE KEC. NALUMSARI KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 994438000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pringtulis - Nalumsari",
+      "agency_id": "ag-0010",
+      "nilai": 988233981,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Desa Banjaran Kec. Bangsri Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 653259196,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan tambahan Sumur Air Tanah Dalam kapasitas 2 liter/detik Desa Tunahan Kecamatan Keling Kabupaten Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 494898308,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA)  SMPN 2 Nalumsari  (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 325901526,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "vd-5824",
+  "nama": "TMR",
+  "n_kontrak": 8,
+  "total_nilai": 3289019167,
+  "rasio_rata_rata": 0.783,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 2263720167
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 1025299000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sambiroto II Ds. Sambiroto Kec. Pracimantoro, Subkeg Rehabilitasi Jaringan Irigasi Permukaan, Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 770880000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Janggir Ds/Kel. Gedawung Kec. Kismantoro (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 699990000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sanggomo Ds/ Kel. Selomarto Kec. Giriwoyo (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 523300167,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Blorong Tambangan (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 379500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Eromoko Ds/ Kel. Ngadirejo Kec. Eromoko (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 269550000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab jaringan irigasi tersier Kel. Polaman Kec. Mijen (bankeu provinsi jateng)",
+      "agency_id": "ag-0033",
+      "nilai": 234300000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Saluran Sekunder D.I Reko Kec. Gunungpati",
+      "agency_id": "ag-0033",
+      "nilai": 212300000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Saluran Sekunder D.I Sisabuk Kec. Gunungpati",
+      "agency_id": "ag-0033",
+      "nilai": 199199000,
+      "tahun": 2019
+    }
+  ]
+}

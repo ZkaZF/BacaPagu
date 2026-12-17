@@ -1,0 +1,45 @@
+{
+  "id": "vd-5088",
+  "nama": "PT. MANDIRI ABADI JAYA INDONESIA",
+  "n_kontrak": 4,
+  "total_nilai": 4025835700,
+  "rasio_rata_rata": 0.9719,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 2784954920
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1240880780
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemeliharaan Rutin PJU Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 2784954920,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan rumah listrik murah dan hemat untuk keluarga kurang mampu di Kota Surakarta, Kabupaten Sragen dan Kabupaten Karanganyar",
+      "agency_id": "ag-0036",
+      "nilai": 534827280,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan listrik murah di kec. sidomukti, sidorejo, tingkir, argomulyo, bejen, kaloran, bulu, kandangan, bandungan, bergas, ungaran timur dan sumowono",
+      "agency_id": "ag-0036",
+      "nilai": 371375000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan rumah untuk keluarga kurang mampu di kab sragen, (kec. karangmalang, kec. ngrampal, kec. kedawung), Kota Surakarta (Kec. Pasar Kliwon, Kec. Jebres, dan Kec. Banjarsari), dan Kab. Karanganyar (Kec. Jenawi, Kec. Tawangmangu, Kec. Kerjo)",
+      "agency_id": "ag-0036",
+      "nilai": 334678500,
+      "tahun": 2019
+    }
+  ]
+}

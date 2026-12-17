@@ -1,0 +1,105 @@
+{
+  "id": "vd-3070",
+  "nama": "CV. Rajawali Diesel",
+  "n_kontrak": 9,
+  "total_nilai": 14618116200,
+  "rasio_rata_rata": 0.8914,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 7722981200
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2257530000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 2131305000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 864000000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 533500000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 528000000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 315150000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 265650000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Genset 30 KVA,Pengadaan Genset 15 KVA",
+      "agency_id": "ag-0012",
+      "nilai": 7328981000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Electric Generating Set: Genset 1000-1250Kva",
+      "agency_id": "ag-0036",
+      "nilai": 2257530000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Prasarana dan Sarana Pendukung Fasyankes (Non Medis) - Generator Listrik",
+      "agency_id": "ag-0020",
+      "nilai": 2131305000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Genset",
+      "agency_id": "ag-0016",
+      "nilai": 864000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Electric Generating Set",
+      "agency_id": "ag-0013",
+      "nilai": 533500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Alat Kesehatan Umum Lainnya - Pengadaan Genset, Jaringan dan Panel Otomatis",
+      "agency_id": "ag-0024",
+      "nilai": 528000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Elektric Generating Set",
+      "agency_id": "ag-0012",
+      "nilai": 394000200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Instalasi Pembangkit Listrik Lainnya-Generator Diesel 130 KVA",
+      "agency_id": "ag-0007",
+      "nilai": 315150000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Genset",
+      "agency_id": "ag-0019",
+      "nilai": 265650000,
+      "tahun": 2019
+    }
+  ]
+}

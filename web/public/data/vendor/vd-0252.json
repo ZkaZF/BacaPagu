@@ -1,0 +1,34 @@
+{
+  "id": "vd-0252",
+  "nama": "CV. ADHI KUSUMA",
+  "n_kontrak": 3,
+  "total_nilai": 804090530,
+  "rasio_rata_rata": 0.9752,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 804090530
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tebing Penahan Longsor Sungai Bojong Pejawaran di Penusupan Kec. Pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 369691251,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan sab desa biting kecamatan pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 217450670,
+      "tahun": 2022
+    },
+    {
+      "nama": "pembangunan sab desa penusupan kecamatan pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 216948609,
+      "tahun": 2022
+    }
+  ]
+}

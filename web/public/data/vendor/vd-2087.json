@@ -1,0 +1,34 @@
+{
+  "id": "vd-2087",
+  "nama": "Cv. Kroya Makmur Sejahtera",
+  "n_kontrak": 3,
+  "total_nilai": 1125016537,
+  "rasio_rata_rata": 0.9514,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 1125016537
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pagar dan Penataan Lingkungan Kantor Kecamatan Mondokan",
+      "agency_id": "ag-0024",
+      "nilai": 512340840,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan Pengadaan Bangunan Gedung Garasi/Pool - Gedung/Tempat Parkir",
+      "agency_id": "ag-0024",
+      "nilai": 375742147,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar",
+      "agency_id": "ag-0024",
+      "nilai": 236933550,
+      "tahun": 2021
+    }
+  ]
+}

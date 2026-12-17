@@ -1,0 +1,40 @@
+{
+  "id": "vd-2739",
+  "nama": "CV. PB. JOKO TOLE",
+  "n_kontrak": 4,
+  "total_nilai": 1795174222,
+  "rasio_rata_rata": 0.9629,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 4,
+      "nilai": 1795174222
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Wates (6 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 832647211,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pembangunan Jalan Menuju Rusunawa Tidar Utara",
+      "agency_id": "ag-0030",
+      "nilai": 418818768,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Rehab/Peningkatan Saluran drainase / gorong-gorong RW IV Kelurahan Kemirirejo",
+      "agency_id": "ag-0030",
+      "nilai": 277339583,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Masjid Kantor Walikota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 266368660,
+      "tahun": 2020
+    }
+  ]
+}

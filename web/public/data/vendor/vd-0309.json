@@ -1,34 +1,57 @@
 {
   "id": "vd-0309",
-  "nama": "CV. BUMI ARTHA",
-  "n_kontrak": 3,
-  "total_nilai": 2824661000,
-  "rasio_rata_rata": 0.7913,
+  "nama": "CV. ADNAN MANDIRI ADITAMA",
+  "n_kontrak": 6,
+  "total_nilai": 15781492700,
+  "rasio_rata_rata": 0.8608,
   "instansi": [
     {
-      "agency_id": "ag-0025",
-      "n": 3,
-      "nilai": 2824661000
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 11684447900
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 4097044800
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Pajang - Parangtejo",
-      "agency_id": "ag-0025",
-      "nilai": 1952040000,
-      "tahun": 2023
+      "nama": "Belanja Makanan dan Minuman Harian Siswa Sekolah (PMT) Kelas Khusus Olahraga (KKO )",
+      "agency_id": "ag-0034",
+      "nilai": 4485558000,
+      "tahun": 2019
     },
     {
-      "nama": "Normalisasi Sungai Ambil-ambil (Pekerjaan Lanjutan)",
-      "agency_id": "ag-0025",
-      "nilai": 457887000,
-      "tahun": 2023
+      "nama": "Pekerjaan Penyediaaan Konsumsi Pengelolaan SMK Boarding di Semarang Periode Maret s.d Desember Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 4097044800,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Embung Sedang di KT. Cendono Sari, Desa Pandeyan, Kecamatan Grogol",
-      "agency_id": "ag-0025",
-      "nilai": 414734000,
-      "tahun": 2023
+      "nama": "BELANJA MAKANAN DAN MINUMAN PADA FASILITAS PELAYANAN URUSAN PENDIDIKAN (BELANJA MAKANAN DAN MINUMAN KKO)",
+      "agency_id": "ag-0034",
+      "nilai": 2813662500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman pada Fasilitas Pelayanan Urusan Pendidikan - Belanja makanan dan minuman KKO",
+      "agency_id": "ag-0034",
+      "nilai": 2670727400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman (Reses I)",
+      "agency_id": "ag-0034",
+      "nilai": 873000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Makan Minum  (Snack dan Makan/ Prasmanan) Pelaksanaan Reses 2 Tahun 2019",
+      "agency_id": "ag-0034",
+      "nilai": 841500000,
+      "tahun": 2019
     }
   ]
 }

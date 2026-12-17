@@ -1,0 +1,45 @@
+{
+  "id": "vd-1275",
+  "nama": "CV. DIMAS KAMAL PUTRA",
+  "n_kontrak": 4,
+  "total_nilai": 1480195248,
+  "rasio_rata_rata": 0.9874,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 1045843582
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 434351666
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN GUDANG PUSKESMAS BONANG I",
+      "agency_id": "ag-0008",
+      "nilai": 446980196,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungbacin - Kalinanas Kec. Todanan/japah  Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 434351666,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung serba guna desa Purwosari Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 386636742,
+      "tahun": 2020
+    },
+    {
+      "nama": "Betonisasi Jalan antara Desa Ngaluran arah Desa Bandungrejo sepanjang 3000 m",
+      "agency_id": "ag-0008",
+      "nilai": 212226644,
+      "tahun": 2021
+    }
+  ]
+}

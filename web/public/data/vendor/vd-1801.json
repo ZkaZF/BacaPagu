@@ -1,0 +1,91 @@
+{
+  "id": "vd-1801",
+  "nama": "CV.JATI UTAMA",
+  "n_kontrak": 21,
+  "total_nilai": 11395508665,
+  "rasio_rata_rata": 0.9522,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 18,
+      "nilai": 9406761255
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 855379466
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 837071944
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 296296000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Supervisi Konstruksi Rehabilitasi Prasarana dan Sarana Sungai dan Pantai",
+      "agency_id": "ag-0036",
+      "nilai": 885280000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan dan Pengembangan Kawasan Obyek Wisata Taman Budaya Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 855379466,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Studi Kelayakan Bendung Karet Sungai Pemali di Kabupaten Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 854658200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Babalan - Batas Pati",
+      "agency_id": "ag-0015",
+      "nilai": 837071944,
+      "tahun": 2019
+    },
+    {
+      "nama": "DD. S. Pemali Kab. Brebes (Lanjutan)",
+      "agency_id": "ag-0036",
+      "nilai": 782782000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Review Rencana Pengelolaan Sumber Daya Air Wilayah Sungai Pemali Comal",
+      "agency_id": "ag-0036",
+      "nilai": 767973250,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Konstruksi Rehabilitasi Air Baku P.1",
+      "agency_id": "ag-0036",
+      "nilai": 591341400,
+      "tahun": 2023
+    },
+    {
+      "nama": "DD. Pengamanan Pantai Kabupaten Brebes dan Kota Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 585250600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Review Pola PSDA WS Pemali Comal",
+      "agency_id": "ag-0036",
+      "nilai": 581900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Alokasi Air di Wilayah Sungai Pemali Comal",
+      "agency_id": "ag-0036",
+      "nilai": 564883000,
+      "tahun": 2022
+    }
+  ]
+}

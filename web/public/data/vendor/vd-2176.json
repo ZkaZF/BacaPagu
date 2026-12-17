@@ -1,0 +1,34 @@
+{
+  "id": "vd-2176",
+  "nama": "CV LINGKAR MATRA",
+  "n_kontrak": 3,
+  "total_nilai": 2301389537,
+  "rasio_rata_rata": 0.8629,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2301389537
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHABILITASI JALAN RUAS TEMANGGUNG-KALORAN/BTS KAB SEMARANG (SALURAN UDITCH DAN DPT)",
+      "agency_id": "ag-0036",
+      "nilai": 1746569096,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tempat Parkir Balai (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 306389206,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling Taman Ternak Sumberejo (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 248431235,
+      "tahun": 2019
+    }
+  ]
+}

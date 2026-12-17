@@ -1,0 +1,121 @@
+{
+  "id": "vd-2490",
+  "nama": "CV. Multi Lisensi",
+  "n_kontrak": 10,
+  "total_nilai": 2843474375,
+  "rasio_rata_rata": 0.8919,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 582472500
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 376860000
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 344177700
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 327781890
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 308000000
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 244514380
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 206804730
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 196475550
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 141350000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 115037625
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyusunan Konsep serta Pengembangan Rencana Bisnis dan Proses Bisnis Sentra Mebel",
+      "agency_id": "ag-0024",
+      "nilai": 582472500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan RDTR Kecamatan Tawangmangu",
+      "agency_id": "ag-0011",
+      "nilai": 376860000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Dokumen Survey Kondisi Jembatan",
+      "agency_id": "ag-0012",
+      "nilai": 344177700,
+      "tahun": 2022
+    },
+    {
+      "nama": "Review Rencana Induk Jaringan LLAJ Provinsi",
+      "agency_id": "ag-0036",
+      "nilai": 327781890,
+      "tahun": 2023
+    },
+    {
+      "nama": "KEGIATAN PENYUSUNAN DOKUMEN EHRA",
+      "agency_id": "ag-0016",
+      "nilai": 308000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Dokumen RPIJM Jalan",
+      "agency_id": "ag-0021",
+      "nilai": 244514380,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENYUSUNAN RENCANA INDUK PARIWISATA DAERAH (RIPPARDA) KOTA SALATIGA TAHUN 2020 - 2030",
+      "agency_id": "ag-0032",
+      "nilai": 206804730,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Layanan-Jasa Studi Penelitian dan Bantuan Teknik",
+      "agency_id": "ag-0002",
+      "nilai": 196475550,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Masterplan Kawasan Pertanian",
+      "agency_id": "ag-0007",
+      "nilai": 141350000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa konsultansi pembuatan dokumen kajian resiko bencana",
+      "agency_id": "ag-0005",
+      "nilai": 115037625,
+      "tahun": 2022
+    }
+  ]
+}

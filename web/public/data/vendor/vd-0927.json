@@ -1,0 +1,34 @@
+{
+  "id": "vd-0927",
+  "nama": "Cv. Bintang Jaya",
+  "n_kontrak": 3,
+  "total_nilai": 1192776276,
+  "rasio_rata_rata": 0.8058,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 3,
+      "nilai": 1192776276
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan ruang laboratorium komputer SDN Tegalsari 2 (DAK Fisik Reguler 2023),Pembangunan ruang UKS SDN Tegalsari 2 (DAK Fisik Reguler 2023),Pembangunan toilet (jamban) SDN Tegalsari 2 (DAK Fisik Reguler 2023)",
+      "agency_id": "ag-0035",
+      "nilai": 610757520,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Laboratorium SMPN 14",
+      "agency_id": "ag-0035",
+      "nilai": 388005595,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling SMPN 15",
+      "agency_id": "ag-0035",
+      "nilai": 194013161,
+      "tahun": 2020
+    }
+  ]
+}

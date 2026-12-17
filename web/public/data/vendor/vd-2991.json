@@ -1,0 +1,46 @@
+{
+  "id": "vd-2991",
+  "nama": "CV. PUTRA SATRIA",
+  "n_kontrak": 5,
+  "total_nilai": 6823437355,
+  "rasio_rata_rata": 0.9619,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 6823437355
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dermaji-Citunggal (Bantuan Gubernur)",
+      "agency_id": "ag-0002",
+      "nilai": 4050000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sawangan - Jatisaba Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 868108290,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Banjarsari - Batuanten",
+      "agency_id": "ag-0002",
+      "nilai": 748472274,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Halte Pendukung BTS",
+      "agency_id": "ag-0002",
+      "nilai": 658378834,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kembaran - Karangtengah Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 498477957,
+      "tahun": 2019
+    }
+  ]
+}

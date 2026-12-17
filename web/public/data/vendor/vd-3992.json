@@ -1,0 +1,46 @@
+{
+  "id": "vd-3992",
+  "nama": "CV. YARIS BANGKIT LESTARI",
+  "n_kontrak": 5,
+  "total_nilai": 2909805971,
+  "rasio_rata_rata": 0.9573,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 2909805971
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Kedungsari - Menawan",
+      "agency_id": "ag-0015",
+      "nilai": 750411428,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Ngeseng - Batas Pati",
+      "agency_id": "ag-0015",
+      "nilai": 711265169,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi PSU Perumahan Megawon Indah",
+      "agency_id": "ag-0015",
+      "nilai": 543872866,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kantor SAB",
+      "agency_id": "ag-0015",
+      "nilai": 526858052,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pasangan Talud Sungai Jati Pasean",
+      "agency_id": "ag-0015",
+      "nilai": 377398456,
+      "tahun": 2020
+    }
+  ]
+}

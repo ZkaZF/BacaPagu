@@ -1,0 +1,22 @@
+{
+  "id": "vd-5570",
+  "nama": "PT. UNITEKNINDO INTI SARANA",
+  "n_kontrak": 1,
+  "total_nilai": 21902052021,
+  "rasio_rata_rata": 0.9564,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 21902052021
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET 1 GERILYA SUDIRMAN",
+      "agency_id": "ag-0002",
+      "nilai": 21902052021,
+      "tahun": 2021
+    }
+  ]
+}

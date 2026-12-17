@@ -1,22 +1,101 @@
 {
   "id": "vd-1451",
-  "nama": "PT. BAKTI PUTRA PELITA",
-  "n_kontrak": 1,
-  "total_nilai": 5920815653,
-  "rasio_rata_rata": 0.9475,
+  "nama": "cv.fortuna",
+  "n_kontrak": 21,
+  "total_nilai": 10039489852,
+  "rasio_rata_rata": 0.8192,
   "instansi": [
     {
+      "agency_id": "ag-0017",
+      "n": 6,
+      "nilai": 4191185782
+    },
+    {
       "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1920009960
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 3,
+      "nilai": 1263164844
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 5,
+      "nilai": 1215753000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 809277876
+    },
+    {
+      "agency_id": "ag-0026",
       "n": 1,
-      "nilai": 5920815653
+      "nilai": 640098390
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jalan Bandungsari - Salem - Bts. Kab. Brebes (10.04)",
+      "nama": "Pengadaan pembangunan sarana OW Gua Pancur (DAK reguler bidang pariwisata) Kegiatan Pengembangan Objek Pariwisata Unggulan",
+      "agency_id": "ag-0017",
+      "nilai": 1481384782,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material / Bahan Jalan di Balai Pengelolaan Jalan Wilayah Tegal 2",
       "agency_id": "ag-0036",
-      "nilai": 5920815653,
-      "tahun": 2023
+      "nilai": 930946060,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/ Rehabilitasi Kelengkapan Prasarana TPI Juwana Unit II",
+      "agency_id": "ag-0017",
+      "nilai": 810922001,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lanjutan Fasilitas Parkir Pangkalan Truk",
+      "agency_id": "ag-0017",
+      "nilai": 796593145,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material / Bahan Jalan di Balai Pengelolaan Jalan Wilayah Tegal 1",
+      "agency_id": "ag-0036",
+      "nilai": 656617500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan TMMD Tahap II",
+      "agency_id": "ag-0026",
+      "nilai": 640098390,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perkuatan Tanggul Sungai SAT Desa Cebolek Kidul Kec. Margoyoso (Banprov Sarpras)",
+      "agency_id": "ag-0017",
+      "nilai": 583757290,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan showroom dan ruang pertemuan griya batik",
+      "agency_id": "ag-0035",
+      "nilai": 545202657,
+      "tahun": 2021
+    },
+    {
+      "nama": "Paket 4 - Perbaikan Sal. K. H Mustofa kel. Debong Kidul",
+      "agency_id": "ag-0035",
+      "nilai": 404133287,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan Material Jembatan Wilayah Surakarta 1",
+      "agency_id": "ag-0036",
+      "nilai": 332446400,
+      "tahun": 2022
     }
   ]
 }

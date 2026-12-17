@@ -1,0 +1,51 @@
+{
+  "id": "vd-2526",
+  "nama": "CV MUSTIKA PERSADA",
+  "n_kontrak": 5,
+  "total_nilai": 8469736306,
+  "rasio_rata_rata": 0.9497,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 7601736306
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 868000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Selomerto Leksono",
+      "agency_id": "ag-0029",
+      "nilai": 5785947601,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi  SD Negeri 1 Sumberdalem Kecamatan Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 1339973285,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI / PEMELIHARAAN JARINGAN IRIGASI DI. BERANSIKETEK DS. KEDUNGKEBO KEC. KARANGDADAP",
+      "agency_id": "ag-0018",
+      "nilai": 608000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 2 Purwojiwo - Kecamatan Kalikajar",
+      "agency_id": "ag-0029",
+      "nilai": 475815420,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan Saluran Sekunder DI Jinggan Desa Tanjungkulon Kec. Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 260000000,
+      "tahun": 2019
+    }
+  ]
+}

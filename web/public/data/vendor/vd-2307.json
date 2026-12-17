@@ -1,0 +1,34 @@
+{
+  "id": "vd-2307",
+  "nama": "CV .MARGO BERKAH",
+  "n_kontrak": 3,
+  "total_nilai": 641800440,
+  "rasio_rata_rata": 0.9524,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 641800440
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Kalibenda, Sigaluh",
+      "agency_id": "ag-0001",
+      "nilai": 223875675,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 3 Jenggawur, Banjarmangu",
+      "agency_id": "ag-0001",
+      "nilai": 222368356,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Desa Karanganyar Kecamatan Purwanegara (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 195556409,
+      "tahun": 2021
+    }
+  ]
+}

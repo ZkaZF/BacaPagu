@@ -1,0 +1,44 @@
+{
+  "id": "vd-5828",
+  "nama": "TRICO INDONESIA",
+  "n_kontrak": 3,
+  "total_nilai": 2868569300,
+  "rasio_rata_rata": 0.8861,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1557600000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 819703500
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 491265800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Alat Uji Kendaraan Bermotor",
+      "agency_id": "ag-0009",
+      "nilai": 1557600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN CD PEMBELAJARAN KURIKULUM 2013",
+      "agency_id": "ag-0026",
+      "nilai": 819703500,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENGADAAN SARANA PENDIDIKAN JASMANI OLAHRAGA DAN KESEHATAN (PJOK) KEGIATAN DAK BIDANG PENDIDIKAN SUB BIDANG SD TAHUN ANGGARAN 2020",
+      "agency_id": "ag-0028",
+      "nilai": 491265800,
+      "tahun": 2020
+    }
+  ]
+}

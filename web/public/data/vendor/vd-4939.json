@@ -1,0 +1,50 @@
+{
+  "id": "vd-4939",
+  "nama": "PT.ISTIANA GRAHA FARMA",
+  "n_kontrak": 4,
+  "total_nilai": 2082733794,
+  "rasio_rata_rata": 0.9018,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 969439440
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 731316300
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 381978054
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Obat",
+      "agency_id": "ag-0006",
+      "nilai": 731316300,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Obat-Obatan-Obat - Pengadaan Obat -  Pengadaan Obat Penunjang-DKK",
+      "agency_id": "ag-0034",
+      "nilai": 558402594,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Obat Non e Katalog",
+      "agency_id": "ag-0034",
+      "nilai": 411036846,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan obat puskesmas DAK tender",
+      "agency_id": "ag-0035",
+      "nilai": 381978054,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1739",
+  "nama": "CV. INOVASI PUTRA SAKTI",
+  "n_kontrak": 4,
+  "total_nilai": 6846225097,
+  "rasio_rata_rata": 0.8112,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 4,
+      "nilai": 6846225097
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung SMPN 1 Moga (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 3179989692,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi  Pusk.Kabunan",
+      "agency_id": "ag-0019",
+      "nilai": 1919235405,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pusk.Warungpring",
+      "agency_id": "ag-0019",
+      "nilai": 1266666667,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi DI. Badak",
+      "agency_id": "ag-0019",
+      "nilai": 480333333,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "vd-3435",
+  "nama": "CV. SIDOMULYO",
+  "n_kontrak": 17,
+  "total_nilai": 32674611228,
+  "rasio_rata_rata": 0.9018,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 10,
+      "nilai": 14965259551
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 11653544789
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3930273748
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1059172975
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 574189460
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 492170705
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konstruksi Jembatan Penyebrangan Diatas Air - Pemasangan Kerangka Baja",
+      "agency_id": "ag-0027",
+      "nilai": 6663477661,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas KARANGANYAR - BATAS KAB. SRAGEN",
+      "agency_id": "ag-0009",
+      "nilai": 3930273748,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 6 Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 2587155312,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Pucuk - Bejing",
+      "agency_id": "ag-0024",
+      "nilai": 2407879054,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Muntung - Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 2402911816,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kaloran - Ngrendeng, Kec. Gemolong",
+      "agency_id": "ag-0024",
+      "nilai": 2360049996,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jabung - Sidokerto, Kec. Plupuh",
+      "agency_id": "ag-0024",
+      "nilai": 1813906428,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan + Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Made - Karangudi",
+      "agency_id": "ag-0024",
+      "nilai": 1696502000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Pelemgadung - Ngarum",
+      "agency_id": "ag-0024",
+      "nilai": 1445152000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Lingkungan Ex Gedung Pancamarga",
+      "agency_id": "ag-0024",
+      "nilai": 1374365831,
+      "tahun": 2020
+    }
+  ]
+}

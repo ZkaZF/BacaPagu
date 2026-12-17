@@ -1,0 +1,62 @@
+{
+  "id": "vd-3877",
+  "nama": "CV. WAHANA PEMBANGUNAN",
+  "n_kontrak": 6,
+  "total_nilai": 3914171383,
+  "rasio_rata_rata": 0.9331,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 1849155000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1673416379
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 391600004
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pengadaan Mesin RMU  (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 1570800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KETANGGUNGAN 02 KEC. KETANGGUNGAN",
+      "agency_id": "ag-0006",
+      "nilai": 636242617,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI RAJAWETAN 01 KEC. TONJONG",
+      "agency_id": "ag-0006",
+      "nilai": 589769366,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 3 SATU ATAP SALEM",
+      "agency_id": "ag-0006",
+      "nilai": 447404396,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Alat Pendingin",
+      "agency_id": "ag-0014",
+      "nilai": 391600004,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja modal alat uji kualitas air (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 278355000,
+      "tahun": 2019
+    }
+  ]
+}

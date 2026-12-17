@@ -1,0 +1,46 @@
+{
+  "id": "vd-0586",
+  "nama": "CV, ARSY TATA KARYA",
+  "n_kontrak": 5,
+  "total_nilai": 7022595584,
+  "rasio_rata_rata": 0.9946,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 7022595584
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Mojowali ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 2313314671,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan Mayong Kidul - Dorang (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1990286468,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN PECANGAAN KULON - SOWAN KIDUL KEC. PECANGAAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 994180000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN NALUMSARI - TUNGGULPANDEAN",
+      "agency_id": "ag-0010",
+      "nilai": 978683000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN BATEGEDE - KEDUNGSARI ( BATAS KUDUS) KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 746131445,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "vd-0427",
+  "nama": "CV. Ambulance Pintar Indonesia",
+  "n_kontrak": 5,
+  "total_nilai": 3956859700,
+  "rasio_rata_rata": 0.9984,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 939180000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 896999700
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 771780000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 749100000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 599800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Ambulance 118",
+      "agency_id": "ag-0004",
+      "nilai": 939180000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Kendaraan Bermotor Khusus (Mobil Ambulance) (DBHCHT)",
+      "agency_id": "ag-0024",
+      "nilai": 896999700,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Prasarana dan Pendukung Fasilitas Pelayanan Kesehatan-Pengadaan Mobil Ambulance PSC",
+      "agency_id": "ag-0020",
+      "nilai": 771780000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGADAAN KENDARAAN BERMOTOR KHUSUS - MOBIL AMBULANCE",
+      "agency_id": "ag-0006",
+      "nilai": 749100000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Kendaraan Bermotor Khusus \t[#] Mobil Promkes",
+      "agency_id": "ag-0017",
+      "nilai": 599800000,
+      "tahun": 2021
+    }
+  ]
+}

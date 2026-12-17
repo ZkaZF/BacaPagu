@@ -1,0 +1,40 @@
+{
+  "id": "vd-5276",
+  "nama": "PT. Puri Dimensi",
+  "n_kontrak": 4,
+  "total_nilai": 3913391680,
+  "rasio_rata_rata": 0.8958,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 3913391680
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Survey Kondisi Jalan DAK",
+      "agency_id": "ag-0036",
+      "nilai": 1106747180,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan (Pengawasan Jalan dan Jembatan BPJ Wilayah Wonosobo )",
+      "agency_id": "ag-0036",
+      "nilai": 955295000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ wilayah Surakarta",
+      "agency_id": "ag-0036",
+      "nilai": 944845000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 906504500,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "vd-5675",
+  "nama": "rekan rukun berkarya",
+  "n_kontrak": 10,
+  "total_nilai": 14527134124,
+  "rasio_rata_rata": 0.905,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 3,
+      "nilai": 5865017759
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 4932574745
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 2775795080
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 607524720
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 346221820
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Rake Panangkaran",
+      "agency_id": "ag-0029",
+      "nilai": 4932574745,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Warungpring - Tegalharja",
+      "agency_id": "ag-0019",
+      "nilai": 3837893788,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliboja - Ketingkrang Kec. Paninggaran",
+      "agency_id": "ag-0018",
+      "nilai": 1343726162,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Pedurungan - Serang",
+      "agency_id": "ag-0019",
+      "nilai": 1177202600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kwasen - Windurojo",
+      "agency_id": "ag-0018",
+      "nilai": 1127981107,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Gejos - Tlagasana",
+      "agency_id": "ag-0019",
+      "nilai": 849921371,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Antasari",
+      "agency_id": "ag-0035",
+      "nilai": 346221820,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material CAP untuk Pekerjaan Jalan Kab. Batang dan Kab. Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 327776020,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Produksi Tambak Jeruksari (DAK)",
+      "agency_id": "ag-0018",
+      "nilai": 304087811,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material Campuran Aspal Panas (CAP) Untuk Pekerjaan Jalan Lokasi Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 279748700,
+      "tahun": 2022
+    }
+  ]
+}

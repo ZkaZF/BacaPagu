@@ -1,0 +1,58 @@
+{
+  "id": "vd-3551",
+  "nama": "cv sumber arta berkah",
+  "n_kontrak": 7,
+  "total_nilai": 5868974646,
+  "rasio_rata_rata": 0.9304,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 5868974646
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Selasar Tahap II (RSUD Dr. R. Soedjati S)",
+      "agency_id": "ag-0009",
+      "nilai": 2164059756,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 4 PANDANHARUM KEC. GABUS (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 923469768,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 4 BENDOHARJO KEC. GABUS (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 821641748,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dan Ruang Guru dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMP SMPN 7 Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 722764536,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perkuatan Tebing Avour Karanganyar Kecamatan Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 450456698,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Lebak Kec. Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 412855652,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perkuatan Tebing Avour Dadabong Kecamatan Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 373726488,
+      "tahun": 2022
+    }
+  ]
+}

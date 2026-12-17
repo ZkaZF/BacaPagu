@@ -1,0 +1,50 @@
+{
+  "id": "vd-2909",
+  "nama": "CV.PUTERA KUDUS",
+  "n_kontrak": 4,
+  "total_nilai": 6777175300,
+  "rasio_rata_rata": 0.8784,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 4777248100
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1199927200
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 800000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Berugenjang - Wonosoco 02",
+      "agency_id": "ag-0015",
+      "nilai": 3877999823,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jati - Klambu / Bts. Kab. Grobogan",
+      "agency_id": "ag-0036",
+      "nilai": 1199927200,
+      "tahun": 2022
+    },
+    {
+      "nama": "pembangunan saluran jalan loram wetan 3 (153)",
+      "agency_id": "ag-0015",
+      "nilai": 899248277,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Pembangunan Gedung Islamic Center",
+      "agency_id": "ag-0010",
+      "nilai": 800000000,
+      "tahun": 2022
+    }
+  ]
+}

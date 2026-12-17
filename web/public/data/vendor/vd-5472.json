@@ -1,0 +1,61 @@
+{
+  "id": "vd-5472",
+  "nama": "PT. SURYA BAYU SEJAHTERA",
+  "n_kontrak": 5,
+  "total_nilai": 106123954371,
+  "rasio_rata_rata": 0.9146,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 40067937617
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 24413464196
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 23381857148
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 18260695410
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN GEDUNG INDOOR LANJUTAN",
+      "agency_id": "ag-0034",
+      "nilai": 29567973838,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Diagnostik Center",
+      "agency_id": "ag-0013",
+      "nilai": 24413464196,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Operasi,Pembangunan Ruang ICU",
+      "agency_id": "ag-0009",
+      "nilai": 23381857148,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Rumah Sakit Tangen",
+      "agency_id": "ag-0024",
+      "nilai": 18260695410,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konstruksi Lanjutan Pembangunan GOR Indoor Manahan (Bankeu Propinsi) Lanjutan Pembangunan GOR Indoor Manahan",
+      "agency_id": "ag-0034",
+      "nilai": 10499963779,
+      "tahun": 2020
+    }
+  ]
+}

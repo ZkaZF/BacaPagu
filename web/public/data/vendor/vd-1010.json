@@ -1,0 +1,28 @@
+{
+  "id": "vd-1010",
+  "nama": "CV. BUMI KONSTRUKSI",
+  "n_kontrak": 2,
+  "total_nilai": 10538106646,
+  "rasio_rata_rata": 0.9037,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 10538106646
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jln Pamotan - Gunem",
+      "agency_id": "ag-0022",
+      "nilai": 6607509672,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dadapmulyo - Kalipang",
+      "agency_id": "ag-0022",
+      "nilai": 3930596974,
+      "tahun": 2022
+    }
+  ]
+}

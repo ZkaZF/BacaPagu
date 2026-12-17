@@ -1,0 +1,63 @@
+{
+  "id": "vd-3295",
+  "nama": "CV. SARI MULYO",
+  "n_kontrak": 7,
+  "total_nilai": 10780895977,
+  "rasio_rata_rata": 0.8843,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 5,
+      "nilai": 9071380862
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 1709515115
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN DRAINASE RUAS JALAN MOJO - SUMUR, KEC. CLUWAK KAB. PATI (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 2489451778,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN SALURAN DRAINASE RUAS JALAN SUMUR - PUNCEL KEC. CLUWAK DUKUHSETI (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 2478757455,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase dan Trotoar Jalan K.H. Wachid Hasim Kec. Pati (No. Ruas 17)",
+      "agency_id": "ag-0017",
+      "nilai": 1959774338,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Drainase dan Trotoar Jalan Jiwonolo Kec. Pati (No. Ruas 20)",
+      "agency_id": "ag-0017",
+      "nilai": 1925997133,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN KUNDEN - TAMANREJO KEC.BLORA/TUNJUNGAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 856115501,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN TALUD/DRAINASE JALAN KAMOLAN - BANJAREJO KEC.BLORA/BANJAREJO KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 853399614,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gedung Haji Kab. Pati",
+      "agency_id": "ag-0017",
+      "nilai": 217400158,
+      "tahun": 2020
+    }
+  ]
+}

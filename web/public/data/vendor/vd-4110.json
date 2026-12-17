@@ -1,0 +1,34 @@
+{
+  "id": "vd-4110",
+  "nama": "GANESHA BANGUN KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 9833480010,
+  "rasio_rata_rata": 0.9722,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 9833480010
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN PUSK RANDUBLATUNG",
+      "agency_id": "ag-0004",
+      "nilai": 3868741996,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 3222103142,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Embung Tambakromo Kec. Cepu (lanjutan)",
+      "agency_id": "ag-0004",
+      "nilai": 2742634872,
+      "tahun": 2019
+    }
+  ]
+}

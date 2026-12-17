@@ -1,0 +1,46 @@
+{
+  "id": "vd-3496",
+  "nama": "CV. SNAHS KARYA",
+  "n_kontrak": 5,
+  "total_nilai": 2007511846,
+  "rasio_rata_rata": 0.9722,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 2007511846
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Perpustakaan SD NEGERI 01 SIJERUK",
+      "agency_id": "ag-0018",
+      "nilai": 497581000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Perpustakaan  dan Toilet (Jamban) SD Negeri 02 Lambanggelun",
+      "agency_id": "ag-0018",
+      "nilai": 480060355,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer beserta Perabotnya SMPN 3 Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 477596000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 1 WONOPRINGGO",
+      "agency_id": "ag-0018",
+      "nilai": 277185000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dan Toilet dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 1 Karangdadap",
+      "agency_id": "ag-0018",
+      "nilai": 275089491,
+      "tahun": 2022
+    }
+  ]
+}

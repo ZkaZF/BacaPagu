@@ -1,34 +1,52 @@
 {
   "id": "vd-0267",
-  "nama": "CV. BERSINERGI KARYA GEMILANG",
-  "n_kontrak": 3,
-  "total_nilai": 1388501688,
-  "rasio_rata_rata": 0.9945,
+  "nama": "CV. ADI JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 3482293216,
+  "rasio_rata_rata": 0.9378,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 3,
-      "nilai": 1388501688
+      "agency_id": "ag-0032",
+      "n": 6,
+      "nilai": 3482293216
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Sumpiuh",
-      "agency_id": "ag-0002",
-      "nilai": 697239121,
-      "tahun": 2023
+      "nama": "Perluasan SPAM Kel. Kumpulrejo Kec. Argomulyo (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 1202879000,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Tangki Septik Skala Individual Desa Adisana dan Desa Sawangan Kec. Kebasen",
-      "agency_id": "ag-0002",
-      "nilai": 454000000,
-      "tahun": 2023
+      "nama": "Penataan Makam Mbah Wahid Lanjutan",
+      "agency_id": "ag-0032",
+      "nilai": 580990000,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Tangki Septik Skala Individual Desa Kebarongan Kec. Kemranjen",
-      "agency_id": "ag-0002",
-      "nilai": 237262567,
-      "tahun": 2023
+      "nama": "Penataan Kawasan Kumuh Salatiga RW.IV dan RW.VII (Salatiga 1 dan Salatiga 4)",
+      "agency_id": "ag-0032",
+      "nilai": 535256000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Kel. Randuacir Kec. Argomulyo (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 494162118,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RW.1 Tingkir Lor (Tingkir Lor 1)",
+      "agency_id": "ag-0032",
+      "nilai": 391460000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan Jaringan SPAM RW 8 Kel. Blotongan (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 277546098,
+      "tahun": 2019
     }
   ]
 }

@@ -1,0 +1,69 @@
+{
+  "id": "vd-3871",
+  "nama": "CV. WAHANA KARYA MANDIRI",
+  "n_kontrak": 8,
+  "total_nilai": 6158796877,
+  "rasio_rata_rata": 0.8382,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 7,
+      "nilai": 5798593877
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 360203000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Lahar - Gunungsari Kec. Tlogowungu (DID)",
+      "agency_id": "ag-0017",
+      "nilai": 1494616631,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Karangrejo - Kuniran Kec. Juwana/Batangan",
+      "agency_id": "ag-0017",
+      "nilai": 1454343372,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kayen - Beketel, Kec. Kayen ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 987312698,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Wangunrejo - Sukobubuk Kec. Margorejo",
+      "agency_id": "ag-0017",
+      "nilai": 642505558,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pemeliharaan GOR Pesantenan Kab. Pati",
+      "agency_id": "ag-0017",
+      "nilai": 495773062,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Pohgading - Jolong, Kec. Gembong ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 489174199,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMPN 5 Satu Atap Rembang (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 360203000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jalan Produksi Tambak Desa Dororejo Kec. Tayu (DAK)",
+      "agency_id": "ag-0017",
+      "nilai": 234868357,
+      "tahun": 2022
+    }
+  ]
+}

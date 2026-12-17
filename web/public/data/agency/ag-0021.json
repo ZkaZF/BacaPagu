@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Purworejo",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 133,
-  "total_nilai": 177739726728,
+  "n_paket": 633,
+  "total_nilai": 1110463905117,
   "skor": 35,
   "tingkat": "sedang",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1438",
-      "nilai": 23987695275,
-      "porsi": 0.135,
+      "vendor_id": "vd-0018",
+      "nilai": 66516633722,
+      "porsi": 0.0599,
       "n": 1
     },
     {
-      "vendor_id": "vd-0912",
-      "nilai": 10730043583,
-      "porsi": 0.0604,
-      "n": 1
+      "vendor_id": "vd-5190",
+      "nilai": 56878173518,
+      "porsi": 0.0512,
+      "n": 8
     },
     {
-      "vendor_id": "vd-0337",
-      "nilai": 10251393748,
-      "porsi": 0.0577,
+      "vendor_id": "vd-5283",
+      "nilai": 46307320803,
+      "porsi": 0.0417,
       "n": 2
     },
     {
-      "vendor_id": "vd-1083",
-      "nilai": 9496085972,
-      "porsi": 0.0534,
-      "n": 1
+      "vendor_id": "vd-2044",
+      "nilai": 37766185075,
+      "porsi": 0.034,
+      "n": 10
     },
     {
-      "vendor_id": "vd-1003",
-      "nilai": 7138364288,
-      "porsi": 0.0402,
-      "n": 3
+      "vendor_id": "vd-5502",
+      "nilai": 33908650823,
+      "porsi": 0.0305,
+      "n": 8
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 161,
+      "nilai": 272984943473
+    },
+    {
+      "tahun": 2020,
+      "n": 70,
+      "nilai": 157826310582
+    },
+    {
+      "tahun": 2021,
+      "n": 122,
+      "nilai": 215897370953
+    },
+    {
+      "tahun": 2022,
+      "n": 147,
+      "nilai": 286015553381
+    },
     {
       "tahun": 2023,
       "n": 133,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pembangunan Rumah Sakit Kelas C tahap II",
+      "vendor_id": "vd-0018",
+      "nilai": 66516633722,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pasar Purworejo",
+      "vendor_id": "vd-5283",
+      "nilai": 33236142106,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Gedung Dan Bangunan  - Belanja Modal Bangunan Gedung Tempat Pertemuan (Konstruksi Hotel Bintang 3)",
+      "vendor_id": "vd-4501",
+      "nilai": 29906270944,
+      "tahun": 2022
+    },
+    {
       "nama": "Belanja Modal Gedung dan Bangunan - Belanja Modal Bangunan Gedung Tempat Pertemuan (Konstruksi Hotel Bintang 3 Tahap II)",
-      "vendor_id": "vd-1438",
+      "vendor_id": "vd-4529",
       "nilai": 23987695275,
       "tahun": 2023
     },
     {
+      "nama": "Rehabilitasi Gedung (revitalisasi Gedung Wanita)",
+      "vendor_id": "vd-5043",
+      "nilai": 18850000603,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHAB GEDUNG DPRD",
+      "vendor_id": "vd-4940",
+      "nilai": 14772675340,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan ICCU",
+      "vendor_id": "vd-5283",
+      "nilai": 13071178697,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Popongan- Banyuurip (92)",
+      "vendor_id": "vd-5190",
+      "nilai": 11489958648,
+      "tahun": 2021
+    },
+    {
       "nama": "Pekerjaan Konstruksi Pembangunan Sport Center Lanjutan 2023",
-      "vendor_id": "vd-0912",
+      "vendor_id": "vd-2864",
       "nilai": 10730043583,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan/Revitalisasi Pasar Pituruh",
-      "vendor_id": "vd-0337",
-      "nilai": 9685779642,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Pekerjaan Konstruksi Pembangunan Lansekap Mini Zoo)",
-      "vendor_id": "vd-1083",
-      "nilai": 9496085972,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penggantian Jembatan Sedayu 3 (Ruas Jalan Banyuasin-Pagerharjo) KAB. PURWOREJO (BANPROV)",
-      "vendor_id": "vd-0504",
-      "nilai": 6001517173,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Landscape, Pagar Keliling, Sarana Pengamanan, Unit Kemasan dan Unit Administrasi Rumah Kemasan (DAK)",
-      "vendor_id": "vd-1065",
-      "nilai": 4363266356,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung Lanjutan Perpustakaaan",
-      "vendor_id": "vd-1046",
-      "nilai": 3917221749,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Kemiri - Pakisarum (103) Lanjutan",
-      "vendor_id": "vd-1003",
-      "nilai": 3450306079,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Kalimeneng - Purbayan (160)",
-      "vendor_id": "vd-1103",
-      "nilai": 3398431927,
-      "tahun": 2023
-    },
-    {
-      "nama": "Revitalisasi  SMP Negeri 10 Purworejo",
-      "vendor_id": "vd-1359",
-      "nilai": 3392008945,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Popongan - Banyuurip",
+      "vendor_id": "vd-5190",
+      "nilai": 10318263375,
+      "tahun": 2020
     }
   ]
 }

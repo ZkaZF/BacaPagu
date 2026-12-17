@@ -1,0 +1,34 @@
+{
+  "id": "vd-0879",
+  "nama": "CV. Bhakti Praja",
+  "n_kontrak": 3,
+  "total_nilai": 1139968117,
+  "rasio_rata_rata": 0.8632,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 1139968117
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Adiresa",
+      "agency_id": "ag-0001",
+      "nilai": 446811803,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Gugikan",
+      "agency_id": "ag-0001",
+      "nilai": 403176156,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Silak",
+      "agency_id": "ag-0001",
+      "nilai": 289980158,
+      "tahun": 2020
+    }
+  ]
+}

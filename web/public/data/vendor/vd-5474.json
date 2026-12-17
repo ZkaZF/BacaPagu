@@ -1,0 +1,46 @@
+{
+  "id": "vd-5474",
+  "nama": "PT. SURYA CIPTA SARANA",
+  "n_kontrak": 5,
+  "total_nilai": 55178030751,
+  "rasio_rata_rata": 0.869,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 55178030751
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung SMP N 13",
+      "agency_id": "ag-0034",
+      "nilai": 16888020003,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor : Pembangunan Gedung SMPN 26 (DAU)",
+      "agency_id": "ag-0034",
+      "nilai": 13993840000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Parkir Ketandan",
+      "agency_id": "ag-0034",
+      "nilai": 12799940000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung SDN Sabrang Lor Tahap II (DID)",
+      "agency_id": "ag-0034",
+      "nilai": 7087497408,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan pasar sidodadi",
+      "agency_id": "ag-0034",
+      "nilai": 4408733340,
+      "tahun": 2019
+    }
+  ]
+}

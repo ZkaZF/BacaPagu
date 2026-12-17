@@ -1,0 +1,76 @@
+{
+  "id": "vd-2825",
+  "nama": "CV. PRAMUDITO",
+  "n_kontrak": 10,
+  "total_nilai": 12031841787,
+  "rasio_rata_rata": 0.9508,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 10,
+      "nilai": 12031841787
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Kedungreja - Ciklapa (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 1455304772,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Wanareja - Candipura (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 1432511980,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Kertajaya - Kedungwadas (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 1430592744,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Karangtengah - Brani (Sampang)",
+      "agency_id": "ag-0007",
+      "nilai": 1425266858,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Jl. Taklang - Purwosari (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 1411374220,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bandeng 2 (ruas no. 532) Desa Kaliwungu, Kec. Kedungreja, Kab Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 1154242137,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Nangka(505)(Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 949275268,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kalijaran - Mernek(527)(Maos)",
+      "agency_id": "ag-0007",
+      "nilai": 946071550,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Cinangsi - Cingebul (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 914702826,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cileumeuh - Napel (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 912499432,
+      "tahun": 2023
+    }
+  ]
+}

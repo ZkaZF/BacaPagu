@@ -1,0 +1,58 @@
+{
+  "id": "vd-1640",
+  "nama": "CV. HASNA AULIA",
+  "n_kontrak": 7,
+  "total_nilai": 2179939000,
+  "rasio_rata_rata": 0.8907,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 7,
+      "nilai": 2179939000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Rutin Bangunan Pelengkap Jalan Paket 1",
+      "agency_id": "ag-0014",
+      "nilai": 411607000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Nglarangan",
+      "agency_id": "ag-0014",
+      "nilai": 399967000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 339978000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 6",
+      "agency_id": "ag-0014",
+      "nilai": 282300000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 273267000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Bendung Sanggrahan",
+      "agency_id": "ag-0014",
+      "nilai": 261500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Cleput",
+      "agency_id": "ag-0014",
+      "nilai": 211320000,
+      "tahun": 2023
+    }
+  ]
+}

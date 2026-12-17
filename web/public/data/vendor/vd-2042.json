@@ -1,0 +1,39 @@
+{
+  "id": "vd-2042",
+  "nama": "CV. KHAMAL SAKTI",
+  "n_kontrak": 3,
+  "total_nilai": 1311856250,
+  "rasio_rata_rata": 0.9403,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 714903750
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 596952500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bibit Kopi Arabika dan Robusta",
+      "agency_id": "ag-0036",
+      "nilai": 714903750,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bibit Tanaman Kopi",
+      "agency_id": "ag-0016",
+      "nilai": 304360000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Bibit Kopi Robusta dan Kopi Arabika",
+      "agency_id": "ag-0016",
+      "nilai": 292592500,
+      "tahun": 2019
+    }
+  ]
+}

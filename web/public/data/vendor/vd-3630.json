@@ -1,0 +1,40 @@
+{
+  "id": "vd-3630",
+  "nama": "CV.SYAUQIJAYA",
+  "n_kontrak": 4,
+  "total_nilai": 4292300001,
+  "rasio_rata_rata": 0.7748,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 4292300001
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pusat Studi Lingkungan DLH",
+      "agency_id": "ag-0033",
+      "nilai": 1954700000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 10",
+      "agency_id": "ag-0033",
+      "nilai": 801600000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi SDN Bendan Ngisor",
+      "agency_id": "ag-0033",
+      "nilai": 777000001,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Tandang 01",
+      "agency_id": "ag-0033",
+      "nilai": 759000000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vd-3460",
+  "nama": "CV. SINAR KARYA BUANA",
+  "n_kontrak": 5,
+  "total_nilai": 2406537286,
+  "rasio_rata_rata": 0.9038,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1921550267
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 484987019
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor CIS SMEsCo (PLUT KUMKM) Cilacap (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 776523222,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan  Jl. Pasar - Delima (Cilacap Selatan)",
+      "agency_id": "ag-0007",
+      "nilai": 485676229,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan PDU Pabuaran",
+      "agency_id": "ag-0002",
+      "nilai": 484987019,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Lengkong (Cilacap Utara)",
+      "agency_id": "ag-0007",
+      "nilai": 438545666,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Darusman Kel. Karangtalun Kec. Cilacap Utara",
+      "agency_id": "ag-0007",
+      "nilai": 220805150,
+      "tahun": 2019
+    }
+  ]
+}

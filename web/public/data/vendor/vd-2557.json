@@ -1,0 +1,46 @@
+{
+  "id": "vd-2557",
+  "nama": "CV. NAFIT MULYA SEJAHTERA",
+  "n_kontrak": 5,
+  "total_nilai": 1480061444,
+  "rasio_rata_rata": 0.9725,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 5,
+      "nilai": 1480061444
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Urang II Desa Kalisat Kidul Kec. Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 490542640,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Beji, Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 329748437,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Purwodadi, Karangkobar",
+      "agency_id": "ag-0001",
+      "nilai": 219972957,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Pringamba, Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 219905598,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Karangtengah, Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 219891812,
+      "tahun": 2021
+    }
+  ]
+}

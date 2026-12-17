@@ -1,0 +1,58 @@
+{
+  "id": "vd-0707",
+  "nama": "CV. BAHTERA JAYA",
+  "n_kontrak": 7,
+  "total_nilai": 7366471368,
+  "rasio_rata_rata": 0.9802,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 7,
+      "nilai": 7366471368
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Embung Talakbroto",
+      "agency_id": "ag-0005",
+      "nilai": 1705262504,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Pasar Bangak",
+      "agency_id": "ag-0005",
+      "nilai": 1677620008,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Penjalinan - Tanjungsari",
+      "agency_id": "ag-0005",
+      "nilai": 1087592743,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Metuk - Dlingo",
+      "agency_id": "ag-0005",
+      "nilai": 935623769,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Simo - Kalioso",
+      "agency_id": "ag-0005",
+      "nilai": 831404267,
+      "tahun": 2020
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Rigid Pavement Ngaren",
+      "agency_id": "ag-0005",
+      "nilai": 775808377,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Gedung Tempat Pertemuan",
+      "agency_id": "ag-0005",
+      "nilai": 353159700,
+      "tahun": 2022
+    }
+  ]
+}

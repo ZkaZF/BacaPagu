@@ -1,0 +1,22 @@
+{
+  "id": "vd-5533",
+  "nama": "PT TOTAL CAKRA ALAM",
+  "n_kontrak": 1,
+  "total_nilai": 27857811705,
+  "rasio_rata_rata": 0.9303,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 27857811705
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan lanjutan gedung rawat inap 7 lantai",
+      "agency_id": "ag-0027",
+      "nilai": 27857811705,
+      "tahun": 2019
+    }
+  ]
+}

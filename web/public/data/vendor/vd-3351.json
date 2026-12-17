@@ -1,0 +1,51 @@
+{
+  "id": "vd-3351",
+  "nama": "CV. SEKAWAN DAYA",
+  "n_kontrak": 5,
+  "total_nilai": 1309603680,
+  "rasio_rata_rata": 0.997,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 960295600
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 349308080
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Perencanaan Sentra Mebel",
+      "agency_id": "ag-0024",
+      "nilai": 349308080,
+      "tahun": 2022
+    },
+    {
+      "nama": "Manajemen Konstruksi Gedung RSUD Juwana Kec. Juwana",
+      "agency_id": "ag-0017",
+      "nilai": 349305000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Pengawasan Manajemen Konstruksi Pembangunan RSUD Kayen Tahap 2",
+      "agency_id": "ag-0017",
+      "nilai": 349250000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Integrasi Pegaraman",
+      "agency_id": "ag-0017",
+      "nilai": 138900300,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengawas Pembangunan Dermaga Tambat Kapal",
+      "agency_id": "ag-0017",
+      "nilai": 122840300,
+      "tahun": 2021
+    }
+  ]
+}

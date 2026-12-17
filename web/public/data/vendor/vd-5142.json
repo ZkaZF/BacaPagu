@@ -1,0 +1,61 @@
+{
+  "id": "vd-5142",
+  "nama": "PT. MUARA PERDANA",
+  "n_kontrak": 5,
+  "total_nilai": 17839540794,
+  "rasio_rata_rata": 0.9363,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 6654760654
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 6020648090
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 4110772050
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 1053360000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Aspal",
+      "agency_id": "ag-0013",
+      "nilai": 6654760654,
+      "tahun": 2019
+    },
+    {
+      "nama": "Aspal Pen 60/70",
+      "agency_id": "ag-0017",
+      "nilai": 4110772050,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembelian Aspal Drum",
+      "agency_id": "ag-0010",
+      "nilai": 3313471425,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembelian Aspal Drum",
+      "agency_id": "ag-0010",
+      "nilai": 2707176665,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Drum",
+      "agency_id": "ag-0026",
+      "nilai": 1053360000,
+      "tahun": 2019
+    }
+  ]
+}

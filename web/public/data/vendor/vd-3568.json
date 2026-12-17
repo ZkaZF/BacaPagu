@@ -1,0 +1,70 @@
+{
+  "id": "vd-3568",
+  "nama": "cv. sumber sejahtera",
+  "n_kontrak": 9,
+  "total_nilai": 7294786980,
+  "rasio_rata_rata": 0.9341,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 9,
+      "nilai": 7294786980
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja makanan dan minum pada fasilitas pelayanan urusan kesehatan ( pengolahan makanan/gizi )",
+      "agency_id": "ag-0012",
+      "nilai": 1788966000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja makanan dan minum aktivitas lapangan ( pengolahan makanan/gizi )",
+      "agency_id": "ag-0012",
+      "nilai": 1181565000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Persediaan Makanan Pokok",
+      "agency_id": "ag-0012",
+      "nilai": 1139413770,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja makanan dan minuman aktivitas lapangan",
+      "agency_id": "ag-0012",
+      "nilai": 812438000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bahan Makan dan Makanan Pasien",
+      "agency_id": "ag-0012",
+      "nilai": 599934510,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja makanan dan minuman pada fasilitas pelayanan urusan kesehatan",
+      "agency_id": "ag-0012",
+      "nilai": 543609800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pengadaan Bibit/Benih Tanaman dan Sarana/Peralatan untuk Pemanfaatan Pekarangan",
+      "agency_id": "ag-0012",
+      "nilai": 499382000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Benih Dan Pakan Ikan Desa Kedungweru Kec. Ayah",
+      "agency_id": "ag-0012",
+      "nilai": 422865000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Suku Cadang Kendaraan Bermotor Hadiah Pemacu Pelunasan PBB Tahun 2018",
+      "agency_id": "ag-0012",
+      "nilai": 306612900,
+      "tahun": 2019
+    }
+  ]
+}

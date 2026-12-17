@@ -1,0 +1,44 @@
+{
+  "id": "vd-4583",
+  "nama": "PT. BAKTI PUTRA PELITA",
+  "n_kontrak": 3,
+  "total_nilai": 18673181531,
+  "rasio_rata_rata": 0.9242,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 6639114290
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 6113251588
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 5920815653
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Kaibahan - Watupayung - Krandon",
+      "agency_id": "ag-0018",
+      "nilai": 6639114290,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Kretek - Kaligua",
+      "agency_id": "ag-0006",
+      "nilai": 6113251588,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Bandungsari - Salem - Bts. Kab. Brebes (10.04)",
+      "agency_id": "ag-0036",
+      "nilai": 5920815653,
+      "tahun": 2023
+    }
+  ]
+}

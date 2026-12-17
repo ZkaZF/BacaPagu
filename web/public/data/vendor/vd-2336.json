@@ -1,0 +1,76 @@
+{
+  "id": "vd-2336",
+  "nama": "CV. MBAROKAHI",
+  "n_kontrak": 11,
+  "total_nilai": 7116242962,
+  "rasio_rata_rata": 0.9731,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 11,
+      "nilai": 7116242962
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas WIROSARI - PENDEM",
+      "agency_id": "ag-0009",
+      "nilai": 2415789687,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pakaian Dinas DPRD Kabupaten Grobogan Tahun Anggaran 2022",
+      "agency_id": "ag-0009",
+      "nilai": 668009100,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Gubug - Trisari Kec. Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 582809909,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Lingkungan Kantor",
+      "agency_id": "ag-0009",
+      "nilai": 527424315,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangsari - Menduran Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 490988248,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi  Gedung Kantor",
+      "agency_id": "ag-0009",
+      "nilai": 488166194,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Kenteng - Bangsri R. 200",
+      "agency_id": "ag-0009",
+      "nilai": 483200243,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Dalam Kota Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 481163038,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Lingkar Simpang Lima  (ATB)",
+      "agency_id": "ag-0009",
+      "nilai": 394010204,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Tegowanu-Tanggungharjo Kec. Tegowanu",
+      "agency_id": "ag-0009",
+      "nilai": 293068690,
+      "tahun": 2022
+    }
+  ]
+}

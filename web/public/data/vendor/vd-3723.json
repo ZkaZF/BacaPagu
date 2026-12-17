@@ -1,0 +1,40 @@
+{
+  "id": "vd-3723",
+  "nama": "cv. tirai cipta",
+  "n_kontrak": 4,
+  "total_nilai": 6020576898,
+  "rasio_rata_rata": 0.9442,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 4,
+      "nilai": 6020576898
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan KH. Bukhori (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 3764217995,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Klego Slamaran",
+      "agency_id": "ag-0031",
+      "nilai": 1455961631,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SDN Bandengan 02",
+      "agency_id": "ag-0031",
+      "nilai": 488848277,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Pasirsari 01",
+      "agency_id": "ag-0031",
+      "nilai": 311548995,
+      "tahun": 2021
+    }
+  ]
+}

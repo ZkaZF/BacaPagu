@@ -1,0 +1,34 @@
+{
+  "id": "vd-5818",
+  "nama": "TIRTA KENCANA",
+  "n_kontrak": 3,
+  "total_nilai": 6845437913,
+  "rasio_rata_rata": 0.8723,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 6845437913
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kenongo - Menoro (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 3324883341,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kepoh Agung - Pragen (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 2784097972,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Gedongmulyo - Caruban (Jalan Wisata Pantai Caruban)",
+      "agency_id": "ag-0022",
+      "nilai": 736456600,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "vd-3809",
+  "nama": "cv.tunas perdana",
+  "n_kontrak": 6,
+  "total_nilai": 3011048014,
+  "rasio_rata_rata": 0.8048,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 1000000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 872715495
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 772826423
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 365506096
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bangunan Olah Raga Terbuka Permanen Pembangunan Lapangan Tenis Indor",
+      "agency_id": "ag-0006",
+      "nilai": 1000000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Drainase Ruas Brigjen Sudiarto",
+      "agency_id": "ag-0036",
+      "nilai": 610960650,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Saluran Komplek Nanas (Lanjutan)",
+      "agency_id": "ag-0035",
+      "nilai": 409001085,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kemaron Desa Tuwel Kec. Bojong",
+      "agency_id": "ag-0026",
+      "nilai": 365506096,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan GOR Wisanggeni",
+      "agency_id": "ag-0035",
+      "nilai": 363825338,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PENATAAN DAN PEMELIHARAAN SARANA DAN PRASARANA KAWASAN DAYA TARIK WISATA PROVINSI JAWA TENGAH DI GOA SEPLAWAN KABUPATEN PURWOREJO",
+      "agency_id": "ag-0036",
+      "nilai": 261754845,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,40 +1,39 @@
 {
   "id": "vd-0905",
-  "nama": "CV. Pratama Wijaya",
-  "n_kontrak": 4,
-  "total_nilai": 2430796303,
-  "rasio_rata_rata": 0.9826,
+  "nama": "CV.BINA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 3939893841,
+  "rasio_rata_rata": 0.919,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 4,
-      "nilai": 2430796303
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 3115031760
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 824862081
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 1 Karangrau, Kec. Banyumas",
-      "agency_id": "ag-0002",
-      "nilai": 1022221221,
-      "tahun": 2023
+      "nama": "Tugu Batas Kab. Tegal - Pemalang",
+      "agency_id": "ag-0026",
+      "nilai": 2788420760,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Patikraja",
-      "agency_id": "ag-0002",
-      "nilai": 626828192,
-      "tahun": 2023
+      "nama": "Penyiapan Lahan Prasarana Publik",
+      "agency_id": "ag-0006",
+      "nilai": 824862081,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan TPS 3R Kel. Purwokerto Kulon",
-      "agency_id": "ag-0002",
-      "nilai": 543210000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Tangki Septik Skala Individual Desa Sawangan Wetan Kec. Patikraja",
-      "agency_id": "ag-0002",
-      "nilai": 238536890,
-      "tahun": 2023
+      "nama": "Landscape Taman dan Gapura Selamat Datang Museum Semedo",
+      "agency_id": "ag-0026",
+      "nilai": 326611000,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "id": "vd-3681",
+  "nama": "CV.TEKUN JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 2457532072,
+  "rasio_rata_rata": 0.8365,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 935135435
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 915876141
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 406188217
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 200332279
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kesaran",
+      "agency_id": "ag-0016",
+      "nilai": 618693960,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Jurangjero",
+      "agency_id": "ag-0011",
+      "nilai": 514475587,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Watu Surupan",
+      "agency_id": "ag-0011",
+      "nilai": 420659848,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Gedung Koramil Rowokele",
+      "agency_id": "ag-0012",
+      "nilai": 406188217,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang Rehabilitasi Sedang / Berat Ruang Kelas SD Muh Menoreh Salaman (Paket 2)",
+      "agency_id": "ag-0016",
+      "nilai": 297182181,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Tahap II Ruang Kelas SD Negeri Cemoro Satu Atap Desa Cemoro Kecamatan Wonoboyo",
+      "agency_id": "ag-0027",
+      "nilai": 200332279,
+      "tahun": 2021
+    }
+  ]
+}

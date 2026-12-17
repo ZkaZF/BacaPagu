@@ -1,28 +1,96 @@
 {
   "id": "vd-0646",
-  "nama": "CV. KREASI PRATAMA KARYA",
-  "n_kontrak": 2,
-  "total_nilai": 8185786003,
-  "rasio_rata_rata": 0.9977,
+  "nama": "cv.assalamah walbarokah",
+  "n_kontrak": 11,
+  "total_nilai": 9465207067,
+  "rasio_rata_rata": 0.8593,
   "instansi": [
     {
-      "agency_id": "ag-0018",
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 4569865640
+    },
+    {
+      "agency_id": "ag-0003",
       "n": 2,
-      "nilai": 8185786003
+      "nilai": 1515688560
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 1509172450
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1091280417
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 779200000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Gembong-Klasem-Lengsar KAB. PEKALONGAN",
-      "agency_id": "ag-0018",
-      "nilai": 7488306003,
+      "nama": "Pembangunan Fasilitas Rekreasi Penunjang Kegiatan Wisata di Destinasi Wisata Pantai Bandengan - DAK Fisik Bidang Pariwisata (Konsolidasi)",
+      "agency_id": "ag-0010",
+      "nilai": 1844000000,
       "tahun": 2023
     },
     {
-      "nama": "JERUKSARI - MULYOREJO",
-      "agency_id": "ag-0018",
-      "nilai": 697480000,
+      "nama": "Pengembangan Ruang PONED dan Ruang Kunjungan Sehat Puskesmas Welahan I",
+      "agency_id": "ag-0010",
+      "nilai": 1139999769,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Panca Bhakti Rakit Kab. Banjarnegara DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1091280417,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan halaman depan Pasar Rakyat Bangsri",
+      "agency_id": "ag-0010",
+      "nilai": 1046688000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Kabupaten di Desa Loireng",
+      "agency_id": "ag-0008",
+      "nilai": 981538256,
+      "tahun": 2022
+    },
+    {
+      "nama": "Lanjutan Pembangunan Puskesmas Gringsing I",
+      "agency_id": "ag-0003",
+      "nilai": 908850247,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP N 3 Gemolong",
+      "agency_id": "ag-0024",
+      "nilai": 779200000,
       "tahun": 2023
+    },
+    {
+      "nama": "Pengelolaan Pendidikan Sekolah Menengah Pertama (DAK Fisik SMP N 1 Pecalungan)",
+      "agency_id": "ag-0003",
+      "nilai": 606838313,
+      "tahun": 2021
+    },
+    {
+      "nama": "Lanjutan pembangunan puskesmas Pecangaan laintai II (APBD)",
+      "agency_id": "ag-0010",
+      "nilai": 539177871,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan tangki septik skala individual Desa SIDOREJO Kecamatan Sayung (APBD)",
+      "agency_id": "ag-0008",
+      "nilai": 278954329,
+      "tahun": 2022
     }
   ]
 }

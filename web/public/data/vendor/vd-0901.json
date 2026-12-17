@@ -1,0 +1,34 @@
+{
+  "id": "vd-0901",
+  "nama": "CV. BIMOLUKAR",
+  "n_kontrak": 3,
+  "total_nilai": 2304376530,
+  "rasio_rata_rata": 0.9952,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 2304376530
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Kawasan Situs Bimo Lukar",
+      "agency_id": "ag-0029",
+      "nilai": 1347500000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Lamuk-Kaliguwo",
+      "agency_id": "ag-0029",
+      "nilai": 481279465,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 10 L/dtk  Desa Surojoyo Kecamatan Sapuran Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 475597065,
+      "tahun": 2019
+    }
+  ]
+}

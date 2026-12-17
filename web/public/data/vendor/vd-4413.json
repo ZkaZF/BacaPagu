@@ -1,0 +1,75 @@
+{
+  "id": "vd-4413",
+  "nama": "PERDANA",
+  "n_kontrak": 9,
+  "total_nilai": 11235040968,
+  "rasio_rata_rata": 0.8871,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 8,
+      "nilai": 10235040968
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1000000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Krisak Ds. Singodutan Kec. Selogiri, Subkeg Rehabilitasi Jaringan Irigasi Permukaan, Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2587008000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan (UPTD Puskesmas Selogiri) subkeg Pengembangan Puskesmas",
+      "agency_id": "ag-0028",
+      "nilai": 2490000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Ruang PONED Rawat Inap UPTD Puskesmas Pracimantoro 1",
+      "agency_id": "ag-0028",
+      "nilai": 1300000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Kawasan Tugu Adipura",
+      "agency_id": "ag-0028",
+      "nilai": 1251497500,
+      "tahun": 2019
+    },
+    {
+      "nama": ",Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Pringkuku (Lanjutan) Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 1000000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Gremeng Ds. Bangsri Kec. Purwantoro, Subkeg Rehabilitasi Jaringan Irigasi Permukaan, Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 805000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 11 - Rehabilitasi Ruang Kelas SDN 2 Kismantoro Kec. Kismantoro, SDN 2 Gesing Kec. Kismantoro dan SDN 2 Sendang Kec. Purwantoro Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 689916851,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 9 - Rehabilitasi Ruang Kelas SDN 3 Jatisrono Kec. Jatisrono, SDN 1 Watangsono Kec. Jatisrono, dan SDN 2 Watangsono Kec. Jatisrono Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 611618617,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Temon Ds. Gambiranom Kec. Baturetno, Subkeg Rehabilitasi Jaringan Irigasi Permukaan, Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 500000000,
+      "tahun": 2022
+    }
+  ]
+}

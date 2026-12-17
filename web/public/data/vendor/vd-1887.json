@@ -1,0 +1,39 @@
+{
+  "id": "vd-1887",
+  "nama": "CV. KARSA MUDA MANDIRI",
+  "n_kontrak": 3,
+  "total_nilai": 4984803960,
+  "rasio_rata_rata": 0.8285,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 3216035960
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 1768768000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMPN 45 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 2263490310,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan konstruksi revitalisasi Pasar Plumutan",
+      "agency_id": "ag-0023",
+      "nilai": 1768768000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SDN Ngesrep 01",
+      "agency_id": "ag-0033",
+      "nilai": 952545650,
+      "tahun": 2022
+    }
+  ]
+}

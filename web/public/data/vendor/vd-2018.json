@@ -1,0 +1,34 @@
+{
+  "id": "vd-2018",
+  "nama": "CV. KEJORA",
+  "n_kontrak": 3,
+  "total_nilai": 1680642315,
+  "rasio_rata_rata": 0.9728,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1680642315
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Prapagan - Citepus (Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 705565805,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Mangga 2(538)(Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 490225139,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sumingkir - Mandala(302)(Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 484851371,
+      "tahun": 2022
+    }
+  ]
+}

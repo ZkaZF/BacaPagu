@@ -1,0 +1,81 @@
+{
+  "id": "vd-4788",
+  "nama": "PT. ENDIRA BUMI PRAKARSA",
+  "n_kontrak": 10,
+  "total_nilai": 3329418239,
+  "rasio_rata_rata": 0.9027,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 1814581268
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 1514836971
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sambungan rumah listrik murah dan hemat untuk keluarga kurang mampu di Kabupaten Cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 679426122,
+      "tahun": 2021
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap Kec. Bantarsari; Meterisasi LPJU Kec. Bantarsari, Ds. Bulaksari, Jl. Binangun  Grujugan; Meterisasi LPJU Kec. Bantarsari, Ds. Bulaksari, Dsn. Sidasari, Jl. Sidasari; Meterisasi LPJU Kec. Bantarsari, Ds. Kamulyan; Meterisasi LPJU Kec. Bantarsari, Ds. Bulaksari, Jl.Klepusari; Meterisasi LPJU Kec. Bantarsari, Ds. Rawajaya, Dsn. Rawasari Rt 06, 07 RW 06)",
+      "agency_id": "ag-0007",
+      "nilai": 466580852,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan listrik murah untuk keluarga kurang mampu pokmas kec. dayeuhluhur, pokmas kec. cimanggu, pokmas kec. cipari, pokmas kec. sidareja, pokmas kec. majenang, pokmas kec. karangpucung, pokmas kec. jeruklegi, pokmas kec. kesugihan di kabupaten cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 334690425,
+      "tahun": 2019
+    },
+    {
+      "nama": "pekerjaan sambungan rumah listrik murah untuk kelompok masyarakat di kec. kebonarum, kec. karanganom, kec. manisrenggo, kec. ngawen kabupaten klaten; dan kec. mojosongo, kec. banyudono, kec. nogosari, kec. boyolali kabupaten boyolali serta kec. ngluwar, kec. dukun, kec. mungkid, kec. muntilan kabupaten magelang",
+      "agency_id": "ag-0036",
+      "nilai": 333449139,
+      "tahun": 2019
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap Kec. Bantarsari; Meterisasi LPJU Kec. Bantarsari, Ds. Kamulyan, Jl. Kebogoran; Meterisasi LPJU Kec. Bantarsari, Ds. Kamulyan, Dsn. Mulyadadi, Jl. Mulyadadi; Meterisasi LPJU Kec. Bantarsari, Ds. Binangun; Meterisai LPJU Kec. Bantarsari, Ds. Bantarsari Jl.Petenangan; Meterisasi LPJU Kec. Bantarsari, Ds. Kedungwadas, Jl. Kedungwadas - Kertajaya)",
+      "agency_id": "ag-0007",
+      "nilai": 320765193,
+      "tahun": 2020
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap (Meterisasi LPJU Kec. Kampunglaut, Ds. Ujunggagak, Jl.Pelindukan - Ciberem; Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap Kec. Kawunganten; Meterisasi LPJU Kec. Kawunganten, Ds. Kalijeruk; Meterisasi LPJU Kec. Kawunganten, Ds. Bojong, Karya Mekar Jaya)",
+      "agency_id": "ag-0007",
+      "nilai": 300585022,
+      "tahun": 2020
+    },
+    {
+      "nama": "Sambungan Listrik Murah dan Hemat di Kab. Pati Paket I (Kec. Pucakwangi,Kayen, Sukolilo, Tambakromo, Gabus, Batangan, Jakenan)",
+      "agency_id": "ag-0036",
+      "nilai": 250939819,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan Listrik Murah dan Hemat di Kab. Pati Paket II (Kec. Gunungwungkal, Jaken, Tayu, Wedarijaksa, Margorejo, Cluwak, Pati)",
+      "agency_id": "ag-0036",
+      "nilai": 216075763,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Konstruksi Meterisasi LPJU Abonemen di Kec. Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 214024305,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Jalan Sampang - Nusajati (No. Ruas 35), Jalan Karangtengah - Brani (No. Ruas 216),  Jalan Jl. SMU Sampang (No. Ruas 471) di Kecamatan Sampang )",
+      "agency_id": "ag-0007",
+      "nilai": 212881599,
+      "tahun": 2019
+    }
+  ]
+}

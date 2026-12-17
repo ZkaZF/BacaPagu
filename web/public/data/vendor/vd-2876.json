@@ -1,0 +1,64 @@
+{
+  "id": "vd-2876",
+  "nama": "CV.PUJAYA PUTRA",
+  "n_kontrak": 8,
+  "total_nilai": 6565580956,
+  "rasio_rata_rata": 0.9758,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 8,
+      "nilai": 6565580956
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas PLOSOREJO - TANGGUNGHARJO",
+      "agency_id": "ag-0009",
+      "nilai": 3155487623,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SDN 3 KEYONGAN KEC. GABUS (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 847485224,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN CURUT KEC. PENAWANGAN",
+      "agency_id": "ag-0009",
+      "nilai": 636323877,
+      "tahun": 2021
+    },
+    {
+      "nama": "REVITALISASI SDN 3 BANJAREJO KEC. GABUS (DAK FISIK TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 591244837,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 1 MENAWAN KEC. KLAMBU",
+      "agency_id": "ag-0009",
+      "nilai": 425426383,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan Plosorejo - Tanggungharjo R. 212",
+      "agency_id": "ag-0009",
+      "nilai": 383600559,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 2 SELO (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 342430661,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN RUANG LAB TIK SD NEGERI 3 SELO KEC. TAWANGHARJO (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 183581792,
+      "tahun": 2022
+    }
+  ]
+}

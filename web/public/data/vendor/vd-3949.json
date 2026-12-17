@@ -1,0 +1,58 @@
+{
+  "id": "vd-3949",
+  "nama": "CV. WIGUNA ARYA",
+  "n_kontrak": 7,
+  "total_nilai": 6023592821,
+  "rasio_rata_rata": 0.9553,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 6023592821
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas JENENGAN - WONOSOCO",
+      "agency_id": "ag-0009",
+      "nilai": 3191648041,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Dadabong - Karanganyar R. 228",
+      "agency_id": "ag-0009",
+      "nilai": 962826806,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jembatan Ruas Danyang   Pengkol",
+      "agency_id": "ag-0009",
+      "nilai": 420700432,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Bologarang",
+      "agency_id": "ag-0009",
+      "nilai": 406461583,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Wijaya Kusuma R. 137",
+      "agency_id": "ag-0009",
+      "nilai": 387179942,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Menduran - Lemahputih R.2",
+      "agency_id": "ag-0009",
+      "nilai": 380775700,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Pasangan Talud Kali Sambak Kec. Purwodadi",
+      "agency_id": "ag-0009",
+      "nilai": 274000317,
+      "tahun": 2019
+    }
+  ]
+}

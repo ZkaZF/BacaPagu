@@ -1,22 +1,57 @@
 {
   "id": "vd-0854",
-  "nama": "CV. Pangudi Mulya",
-  "n_kontrak": 1,
-  "total_nilai": 1372567825,
-  "rasio_rata_rata": 0.9557,
+  "nama": "CV Berkah Restu Ibu",
+  "n_kontrak": 6,
+  "total_nilai": 2735916515,
+  "rasio_rata_rata": 0.7935,
   "instansi": [
     {
-      "agency_id": "ag-0023",
-      "n": 1,
-      "nilai": 1372567825
+      "agency_id": "ag-0011",
+      "n": 4,
+      "nilai": 1495824515
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 1240092000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "REHAB GEDUNG B KANTOR BUPATI SEMARANG",
-      "agency_id": "ag-0023",
-      "nilai": 1372567825,
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Gambiranom Kecamatan Kismantoro (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 648684000,
       "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang  Peningkatan SPAM Desa Jatipurno Kecamatan Jatipurno (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 591408000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Waru",
+      "agency_id": "ag-0011",
+      "nilai": 448853970,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Wonorejo Kecamatan Jatiyoso",
+      "agency_id": "ag-0011",
+      "nilai": 416947609,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Tengklik",
+      "agency_id": "ag-0011",
+      "nilai": 319049122,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Tawangmangu",
+      "agency_id": "ag-0011",
+      "nilai": 310973814,
+      "tahun": 2022
     }
   ]
 }

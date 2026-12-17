@@ -1,0 +1,45 @@
+{
+  "id": "vd-3571",
+  "nama": "CV SUMBER UTOMO",
+  "n_kontrak": 4,
+  "total_nilai": 1118839674,
+  "rasio_rata_rata": 0.9741,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 824010906
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 294828768
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sumur Bor Dalam dan Pembuatan Tower Air untuk Pokmas Kecamatan Purwojati Kabupaten Banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 294828768,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB Ds Lopait Kec. Tuntang",
+      "agency_id": "ag-0023",
+      "nilai": 275996906,
+      "tahun": 2021
+    },
+    {
+      "nama": "PSAB. Dsn. Kedesen II Ds. Kradenan Kec. Kaliwungu",
+      "agency_id": "ag-0023",
+      "nilai": 274349000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB. Dsn. Poncol Ds. Popongan Kec. Bringin",
+      "agency_id": "ag-0023",
+      "nilai": 273665000,
+      "tahun": 2019
+    }
+  ]
+}

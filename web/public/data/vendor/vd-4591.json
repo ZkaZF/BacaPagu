@@ -1,0 +1,22 @@
+{
+  "id": "vd-4591",
+  "nama": "PT. BANGUN CIPTA PRIMA MANDIRI",
+  "n_kontrak": 1,
+  "total_nilai": 12782052068,
+  "rasio_rata_rata": 0.8847,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 12782052068
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Rawat Jalan dan Penunjang Tahap 1",
+      "agency_id": "ag-0026",
+      "nilai": 12782052068,
+      "tahun": 2019
+    }
+  ]
+}

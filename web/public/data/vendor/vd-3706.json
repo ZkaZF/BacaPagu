@@ -1,0 +1,40 @@
+{
+  "id": "vd-3706",
+  "nama": "CV TIGA PILAR",
+  "n_kontrak": 4,
+  "total_nilai": 5898740684,
+  "rasio_rata_rata": 0.9907,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 5898740684
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Halte Portable BRT Trans Jateng",
+      "agency_id": "ag-0036",
+      "nilai": 1990029628,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Halte Portable BRT Trans Jateng Koridor I Purwomanggung (pembangunan gedung)",
+      "agency_id": "ag-0036",
+      "nilai": 1848363290,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Bangunan Stasiun Bus (Pengadaan Halte Portable BRT Trans Jateng Koridor Magelang-Purworejo)",
+      "agency_id": "ag-0036",
+      "nilai": 1317061601,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Stasiun Bus (Pengadaan Halte Portable BRT Trans Jateng Koridor Semarang-Gubug)",
+      "agency_id": "ag-0036",
+      "nilai": 743286165,
+      "tahun": 2021
+    }
+  ]
+}

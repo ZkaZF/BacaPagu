@@ -1,0 +1,44 @@
+{
+  "id": "vd-2835",
+  "nama": "CV Pratama Abadi Sejahtera",
+  "n_kontrak": 3,
+  "total_nilai": 1252478500,
+  "rasio_rata_rata": 0.7632,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 493592000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 433066500
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 325820000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan Sarana dan Prasarana dan Alat Kefarmasian",
+      "agency_id": "ag-0005",
+      "nilai": 493592000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Alat Laboratorium Pertanian - Pengadaan Alat Laboratorium Puskeswan (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 433066500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Peralatan Pencetakan (ADM)",
+      "agency_id": "ag-0021",
+      "nilai": 325820000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "vd-0768",
+  "nama": "CV. BANYU URIP",
+  "n_kontrak": 15,
+  "total_nilai": 20591746644,
+  "rasio_rata_rata": 0.9221,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 4,
+      "nilai": 8146152113
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 6,
+      "nilai": 7456299018
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 4989295513
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Kandangan - Tegong",
+      "agency_id": "ag-0027",
+      "nilai": 4015758001,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Long Segment Kertek - Selomerto (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 2511117600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Aspal, Talud Jalan, dan Drainase Ruas Jalan 60 (Ruas Wringinanom - Damarkasihan)",
+      "agency_id": "ag-0029",
+      "nilai": 2417098996,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konstruksi / Pembelian Gedung Kantor",
+      "agency_id": "ag-0027",
+      "nilai": 2292929293,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Saluran dan DPT Ruas Jalan Purworejo - Sibolong/ bts. Prov. DIY Ruas. 170",
+      "agency_id": "ag-0036",
+      "nilai": 1621749673,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Magelang-Ngablak/ Bts. Kab. Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 1274597950,
+      "tahun": 2022
+    },
+    {
+      "nama": "Renovasi / Penambahan Ruang Puskesmas Selomerto 1",
+      "agency_id": "ag-0029",
+      "nilai": 1143315000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan CAP Kab. Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 1049012250,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Rowo Seneng - Sirandu (Batas Kabupaten) (M)",
+      "agency_id": "ag-0027",
+      "nilai": 964466000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jalan Tlogomulyo - Delok (M)",
+      "agency_id": "ag-0027",
+      "nilai": 872998819,
+      "tahun": 2022
+    }
+  ]
+}

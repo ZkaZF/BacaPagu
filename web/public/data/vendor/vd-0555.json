@@ -1,22 +1,40 @@
 {
   "id": "vd-0555",
-  "nama": "CV. IRFAN PUTRA",
-  "n_kontrak": 1,
-  "total_nilai": 1399781544,
-  "rasio_rata_rata": 0.9755,
+  "nama": "CV. ARIFINDO PURWITA DARMA",
+  "n_kontrak": 4,
+  "total_nilai": 4176755538,
+  "rasio_rata_rata": 0.9497,
   "instansi": [
     {
-      "agency_id": "ag-0005",
-      "n": 1,
-      "nilai": 1399781544
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 4176755538
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan/Relokasi Pasar Purworejo Di Jeron Tahap VIII",
-      "agency_id": "ag-0005",
-      "nilai": 1399781544,
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Posong Ds/ Kel. Selorejo Kec. Girimarto (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 1870546000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PAKET 12 - REHABILITASI RUANG KEPALA SEKOLAH, RUANG TATA USAHA, DAN JAMBAN PADA SMPN 3 WONOGIRI DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 905023000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 4 DAK - Rehabilitasi Ruang Kelas - Pembangunan Ruang UKS SDN 1 Kerjo Kidul Kec. Ngadirojo,  Rehabilitasi Ruang Kelas SDN 1 Gedong Kec. Ngadirojo, dan Pembangunan Ruang UKS SDN 2 Jendi Kec. Girimarto Keg. DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 709725538,
       "tahun": 2023
+    },
+    {
+      "nama": "PAKET 5 - REHABILITASI RUANG KELAS DAN JAMBAN PADA SMPN 1 PRACIMANTORO DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 691461000,
+      "tahun": 2021
     }
   ]
 }

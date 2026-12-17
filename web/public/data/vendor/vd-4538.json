@@ -1,0 +1,73 @@
+{
+  "id": "vd-4538",
+  "nama": "PT.ARIES",
+  "n_kontrak": 7,
+  "total_nilai": 71552321747,
+  "rasio_rata_rata": 0.8959,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 31631708967
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 23999811000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 11696798410
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 4224003370
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Sugihan - Paluhombo",
+      "agency_id": "ag-0025",
+      "nilai": 23999811000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Kesehatan ( Pembangunan Gedung IGD )",
+      "agency_id": "ag-0024",
+      "nilai": 14364924041,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tegalmulyo - Surowono ( no ruas 42 ) ( Bankeu Provinsi )",
+      "agency_id": "ag-0014",
+      "nilai": 11696798410,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Dadapan - Suwatu, Kec. Tanon, Kab. Sragen (APBDP Provinsi/Bankeu)",
+      "agency_id": "ag-0024",
+      "nilai": 9517620338,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Pringkuku Cs (Embung Pringkuku, Embung Sambirejo) Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 4224003370,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Kedung Jeruk, Kec. Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 3893582398,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Kedawung 1",
+      "agency_id": "ag-0024",
+      "nilai": 3855582190,
+      "tahun": 2021
+    }
+  ]
+}

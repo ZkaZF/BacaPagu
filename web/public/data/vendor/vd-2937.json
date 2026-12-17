@@ -1,0 +1,81 @@
+{
+  "id": "vd-2937",
+  "nama": "CV. PUTRA GRAHA PERMAI",
+  "n_kontrak": 11,
+  "total_nilai": 13764287320,
+  "rasio_rata_rata": 0.9227,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 8710599000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 10,
+      "nilai": 5053688320
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Regional Keburejo (DAK) Paket 5",
+      "agency_id": "ag-0036",
+      "nilai": 8710599000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi ( DI) Cabean Kecamatan Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 908670639,
+      "tahun": 2019
+    },
+    {
+      "nama": "PERLUASAN SPAM JARINGAN PERPIPAAN DESA KARANGBOYO KEC. CEPU",
+      "agency_id": "ag-0004",
+      "nilai": 702792223,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan Jaringan Perpipaan Desa Kamolan Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 536089200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pagar, Jalan dan Drainase Rumah Sakit",
+      "agency_id": "ag-0004",
+      "nilai": 519616492,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Kalen Kec. Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 458157314,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bogorejo - Singonegoro Kec. Bogorejo/Jiken",
+      "agency_id": "ag-0004",
+      "nilai": 431497459,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Balong - Bangkerep - Kedungwaru",
+      "agency_id": "ag-0004",
+      "nilai": 430852542,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan dengan paving Kelurahan Balun Lorong II Barat Kecamatan Cepu KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 386989527,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan dan Tempat Parkir",
+      "agency_id": "ag-0004",
+      "nilai": 361159162,
+      "tahun": 2019
+    }
+  ]
+}

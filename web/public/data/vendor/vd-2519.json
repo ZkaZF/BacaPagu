@@ -1,0 +1,34 @@
+{
+  "id": "vd-2519",
+  "nama": "Cv. Mustika Delima",
+  "n_kontrak": 3,
+  "total_nilai": 1451806076,
+  "rasio_rata_rata": 0.8683,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 1451806076
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bibit Kec. Limpung",
+      "agency_id": "ag-0003",
+      "nilai": 743189217,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sikeris Desa Candirejo Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 415261171,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Trenggiling Kecamatan Limpung",
+      "agency_id": "ag-0003",
+      "nilai": 293355688,
+      "tahun": 2021
+    }
+  ]
+}

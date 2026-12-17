@@ -1,0 +1,94 @@
+{
+  "id": "vd-2197",
+  "nama": "CV. LUMBUNG BERKAT",
+  "n_kontrak": 8,
+  "total_nilai": 3729557152,
+  "rasio_rata_rata": 0.8674,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 1556775000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 486145000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 434588000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 369008640
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 351221200
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 317790000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 214029312
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan PMT Pemulihan untuk  Ibu Hamil KEK/Anemia, Bayi/Baduta Stunting",
+      "agency_id": "ag-0035",
+      "nilai": 1556775000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Cetakan jamban",
+      "agency_id": "ag-0014",
+      "nilai": 434588000,
+      "tahun": 2019
+    },
+    {
+      "nama": "pengadaan PMT balita kurang gizi / kurus",
+      "agency_id": "ag-0031",
+      "nilai": 369008640,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN SANITARIAN KIT",
+      "agency_id": "ag-0004",
+      "nilai": 351221200,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Pengadaan Meubelair - Meja Rapat Komisi",
+      "agency_id": "ag-0036",
+      "nilai": 317790000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan makanan",
+      "agency_id": "ag-0027",
+      "nilai": 258874000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Makanan",
+      "agency_id": "ag-0027",
+      "nilai": 227271000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Suplemen Gizi  Ibu Hamil dan Balita KEK",
+      "agency_id": "ag-0001",
+      "nilai": 214029312,
+      "tahun": 2022
+    }
+  ]
+}

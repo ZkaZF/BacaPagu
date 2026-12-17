@@ -1,22 +1,57 @@
 {
   "id": "vd-0513",
-  "nama": "CV HAKASA",
-  "n_kontrak": 1,
-  "total_nilai": 2989594623,
-  "rasio_rata_rata": 0.997,
+  "nama": "CV.ANUGRAH KARYA",
+  "n_kontrak": 6,
+  "total_nilai": 2887344778,
+  "rasio_rata_rata": 0.8605,
   "instansi": [
     {
-      "agency_id": "ag-0029",
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 2403171515
+    },
+    {
+      "agency_id": "ag-0013",
       "n": 1,
-      "nilai": 2989594623
+      "nilai": 484173263
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Taman Kuliner dan Creative Center",
-      "agency_id": "ag-0029",
-      "nilai": 2989594623,
-      "tahun": 2023
+      "nama": "Hibah JITUT Paket-05 (Kec. Kebumen = Poktan Sri Rejeki Ds. Mengkowo, Gapoktan Adi Jaya Ds. Adikarso; Kec. Klirong = Gapoktan Manungal Tani Ds. Klegenwonosari, Gapoktan Wiji Pinilih Ds. Kedungwinangun)",
+      "agency_id": "ag-0012",
+      "nilai": 608271893,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jembatan Kalipacor Karangsari pada Ruas Jalan Wonoyoso-Karangtanjung",
+      "agency_id": "ag-0012",
+      "nilai": 517160471,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Sidodadi - Manggung",
+      "agency_id": "ag-0013",
+      "nilai": 484173263,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Karang Tengah Ds. Karangtengah Kec. Poncowarno (115 Ha)",
+      "agency_id": "ag-0012",
+      "nilai": 483972642,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Rumah Potong Hewan Unggas (RPH-U)",
+      "agency_id": "ag-0012",
+      "nilai": 468532874,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Donorojo Desa Donorojo Kecamatan Sempor (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 325233635,
+      "tahun": 2022
     }
   ]
 }

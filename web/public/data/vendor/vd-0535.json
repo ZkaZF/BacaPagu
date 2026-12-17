@@ -1,0 +1,51 @@
+{
+  "id": "vd-0535",
+  "nama": "CV. ARDETAMA",
+  "n_kontrak": 5,
+  "total_nilai": 4620241051,
+  "rasio_rata_rata": 0.9027,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2455905713
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 2164335338
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Sekolah SMP Negeri 1 Nguter",
+      "agency_id": "ag-0025",
+      "nilai": 1582820338,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Panti Pelayanan Sosial Disabilitas Grahita Raharjo Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 940005487,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PAKET 4 KABUPATEN SRAGEN ( SLB NEGERI SRAGEN) DAN KOTA SURAKARTA SLB NEGERI SURAKARTA DAN SLB D1 YPAC SURAKARTA KOTA SURAKARTA) DANA ALOKASI KHUSUS (DAK) FISIK BIDANG PEMBINAAN PENDIDIKAN KHUSUS TAHUN ANGGARAN 2021",
+      "agency_id": "ag-0036",
+      "nilai": 840000178,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 675900048,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Tapang Kec. Bulu",
+      "agency_id": "ag-0025",
+      "nilai": 581515000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "vd-3909",
+  "nama": "CV WALET KEMBAR",
+  "n_kontrak": 7,
+  "total_nilai": 8145220219,
+  "rasio_rata_rata": 0.9675,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 7,
+      "nilai": 8145220219
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gudang Farmasi Kabupaten",
+      "agency_id": "ag-0001",
+      "nilai": 2442799980,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Puskesmas Batur 2",
+      "agency_id": "ag-0001",
+      "nilai": 2337096726,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Getas   Lawen  Kec. Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 967973215,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peralatan Tera (APBD)",
+      "agency_id": "ag-0001",
+      "nilai": 786215567,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung SMPN 2 Rakit (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 664030654,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan ruas jalan Pandanarum Sinduaji ( lanjutan )",
+      "agency_id": "ag-0001",
+      "nilai": 474955792,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Sirongge   Lengsar  Kec. Pandanarum ( Lanjutan )",
+      "agency_id": "ag-0001",
+      "nilai": 472148285,
+      "tahun": 2019
+    }
+  ]
+}

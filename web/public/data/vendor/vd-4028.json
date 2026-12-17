@@ -1,0 +1,64 @@
+{
+  "id": "vd-4028",
+  "nama": "CV. ZULFA",
+  "n_kontrak": 8,
+  "total_nilai": 5101561381,
+  "rasio_rata_rata": 0.9957,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 8,
+      "nilai": 5101561381
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja pembangunan penambahan ruang Puskesmas Karanganyar II (DBHCHT)",
+      "agency_id": "ag-0008",
+      "nilai": 1913900797,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jl Desa Gemulak",
+      "agency_id": "ag-0008",
+      "nilai": 983750389,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 4 Demak",
+      "agency_id": "ag-0008",
+      "nilai": 747532759,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI MUTIHWETAN KEC. WEDUNG",
+      "agency_id": "ag-0008",
+      "nilai": 405555662,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan tangki septik skala individual Desa GEMULAK Kecamatan SAYUNG (APBD)",
+      "agency_id": "ag-0008",
+      "nilai": 306083698,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan tangki septik skala individual Desa KEDUNGKARANG Kecamatan Wedung (APBD)",
+      "agency_id": "ag-0008",
+      "nilai": 278792826,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung SDN Undaan Kidul 3 (3 Lokal) Kec. Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 234459385,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan RKB Lanjutan SDN BERAHAN WETAN 1 Desa Berahan Wetan Kec Wedung",
+      "agency_id": "ag-0008",
+      "nilai": 231485865,
+      "tahun": 2021
+    }
+  ]
+}

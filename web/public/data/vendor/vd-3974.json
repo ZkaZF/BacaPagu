@@ -1,0 +1,96 @@
+{
+  "id": "vd-3974",
+  "nama": "CV. WISANGGENI KONSULTAN",
+  "n_kontrak": 11,
+  "total_nilai": 2422625330,
+  "rasio_rata_rata": 0.9211,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 782469180
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 4,
+      "nilai": 595117600
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 584785300
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 306443250
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 153810000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": ",Belanja Jasa Konsultansi Penyusunan RTBL Kawasan Sriwedari",
+      "agency_id": "ag-0034",
+      "nilai": 436827180,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Penyusunan RTR Kawasan Strategis Lingkungan Hidup Kawasan Jurug",
+      "agency_id": "ag-0034",
+      "nilai": 345642000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Kajian Legalisasi Kebijakan Bidang PKP",
+      "agency_id": "ag-0016",
+      "nilai": 306443250,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan RDTR Kawasan Kecamatan Garung",
+      "agency_id": "ag-0029",
+      "nilai": 207900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan RDTR Kawasan Kecamatan Leksono",
+      "agency_id": "ag-0029",
+      "nilai": 206800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan RDTR Kawasan Perkotaan Sapuran",
+      "agency_id": "ag-0029",
+      "nilai": 170085300,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Kegiatan Penyusunan Masterplan Kawasan Sidotopo",
+      "agency_id": "ag-0030",
+      "nilai": 163988000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyusunan Materi Teknis dan Draft Ranperbup RRTR Kecamatan Ampel",
+      "agency_id": "ag-0005",
+      "nilai": 153810000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Rencana Tata Bangunan dan Lingkungan Kawasan Aloon-Aloon dan sekitarnya",
+      "agency_id": "ag-0030",
+      "nilai": 149325000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penataan Ruang-Jasa Perencanaan Wilayah",
+      "agency_id": "ag-0030",
+      "nilai": 148473600,
+      "tahun": 2022
+    }
+  ]
+}

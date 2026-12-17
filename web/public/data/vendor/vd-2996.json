@@ -1,0 +1,50 @@
+{
+  "id": "vd-2996",
+  "nama": "cv.putra semerang",
+  "n_kontrak": 4,
+  "total_nilai": 1871807002,
+  "rasio_rata_rata": 0.9454,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 759887853
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 734979000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 376940149
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pagar Keliling Kawasan Olahraga Jatidiri",
+      "agency_id": "ag-0036",
+      "nilai": 759887853,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Karang Desa Tegaron - Dusun Jrakah Desa Kebondowo (BBR 012)",
+      "agency_id": "ag-0023",
+      "nilai": 459992000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Barang untuk Dijual/Diserahkan kepada Masyarakat - Pembangunan Gedung MWCNU Kecamatan Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 376940149,
+      "tahun": 2022
+    },
+    {
+      "nama": "PSAB. Dsn. Diwak Ds. Batur  Kec. Getasan",
+      "agency_id": "ag-0023",
+      "nilai": 274987000,
+      "tahun": 2019
+    }
+  ]
+}

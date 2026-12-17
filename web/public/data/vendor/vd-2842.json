@@ -1,0 +1,39 @@
+{
+  "id": "vd-2842",
+  "nama": "CV PRATAMA M ZEN",
+  "n_kontrak": 3,
+  "total_nilai": 2469755831,
+  "rasio_rata_rata": 0.9896,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 1578132831
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 891623000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembuatan Taman Alun-alun Sisi Utara - Fisik (Pengelolaan Ruang Terbuka Hijau (RTH))",
+      "agency_id": "ag-0031",
+      "nilai": 1264043866,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan urugan tanah untuk lahan relokasi",
+      "agency_id": "ag-0018",
+      "nilai": 891623000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengurugan Tanah Urban Skeleton",
+      "agency_id": "ag-0031",
+      "nilai": 314088965,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "vd-1790",
+  "nama": "CV Jasem Makmur Abadi",
+  "n_kontrak": 10,
+  "total_nilai": 23066817189,
+  "rasio_rata_rata": 0.8214,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 9199635887
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 4985385666
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 3150434634
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 2882550000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 2848811002
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Telukan - Cuplik",
+      "agency_id": "ag-0025",
+      "nilai": 4985385666,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Ruas MLOWO - RANDUREJO",
+      "agency_id": "ag-0009",
+      "nilai": 3615431898,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas TUKO - MLOWO",
+      "agency_id": "ag-0009",
+      "nilai": 3577860135,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Tempelrejo - Mondokan",
+      "agency_id": "ag-0024",
+      "nilai": 2882550000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Puntukrejo - Ngranten ( No. Ruas 221 ) Kab. Karanganyar",
+      "agency_id": "ag-0011",
+      "nilai": 2848811002,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XII",
+      "agency_id": "ag-0034",
+      "nilai": 1086564736,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket IX",
+      "agency_id": "ag-0034",
+      "nilai": 1077596275,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pulokulon - Tuko",
+      "agency_id": "ag-0009",
+      "nilai": 1050027610,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket VIII",
+      "agency_id": "ag-0034",
+      "nilai": 986273623,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Boloh - Jambon",
+      "agency_id": "ag-0009",
+      "nilai": 956316244,
+      "tahun": 2022
+    }
+  ]
+}

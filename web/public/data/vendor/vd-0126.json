@@ -1,0 +1,34 @@
+{
+  "id": "vd-0126",
+  "nama": "BAROKAH SERAYU GILAR SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 1851306218,
+  "rasio_rata_rata": 0.8308,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 1851306218
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jaringan Irigasi D.I. Bombong II",
+      "agency_id": "ag-0001",
+      "nilai": 704401970,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi D.I. Kuang",
+      "agency_id": "ag-0001",
+      "nilai": 657468248,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembuatan Drainase dan Talud Ruas Duren - Kebondalem",
+      "agency_id": "ag-0001",
+      "nilai": 489436000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-4740",
+  "nama": "Daya Prima Mandiri Jaya PT",
+  "n_kontrak": 4,
+  "total_nilai": 1980875134,
+  "rasio_rata_rata": 0.897,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 4,
+      "nilai": 1980875134
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bahan Habis Pakai Puskesmas dan Klinik Paru Masyarakat Tender",
+      "agency_id": "ag-0035",
+      "nilai": 664986934,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bahan Medis Habis Pakai dan Reagensia Puskesmas dan Klinik Paru Masyarakat",
+      "agency_id": "ag-0035",
+      "nilai": 651118050,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja BMHP  Klinik Paru Masyarakat",
+      "agency_id": "ag-0035",
+      "nilai": 385458150,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Reagensia dan Bahan Medis Habis Pakai BP4 (DBHCHT)",
+      "agency_id": "ag-0035",
+      "nilai": 279312000,
+      "tahun": 2019
+    }
+  ]
+}

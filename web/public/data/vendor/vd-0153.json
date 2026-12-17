@@ -1,0 +1,57 @@
+{
+  "id": "vd-0153",
+  "nama": "BINTANG SAHABAT",
+  "n_kontrak": 6,
+  "total_nilai": 3697229142,
+  "rasio_rata_rata": 0.9019,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 1993795019
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1703434123
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Sugiono Slawi Wetan",
+      "agency_id": "ag-0026",
+      "nilai": 1172905374,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jbt. Rambut II (Randudongkal - Jatinegara / Bts. Kab. Tegal)",
+      "agency_id": "ag-0036",
+      "nilai": 940021435,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SD Negeri Pagerwangi - DAK, Rehabilitasi Ruang Guru SD Negeri Pagerwangi - DAK, Rehabilitasi Toilet/Jamban SD Negeri Pagerwangi - DAK",
+      "agency_id": "ag-0026",
+      "nilai": 465202355,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bahan/Material Jalan Kabupaten Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 397801411,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan / Material  Jalan  Kabupaten Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 365611277,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA MODAL BERUPA PEMBANGUNAN GEDUNG ALSIN",
+      "agency_id": "ag-0026",
+      "nilai": 355687290,
+      "tahun": 2019
+    }
+  ]
+}

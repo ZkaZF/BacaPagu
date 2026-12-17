@@ -1,0 +1,81 @@
+{
+  "id": "vd-5876",
+  "nama": "Wijaya Kusuma",
+  "n_kontrak": 19,
+  "total_nilai": 17581860336,
+  "rasio_rata_rata": 0.8466,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 11,
+      "nilai": 11559552847
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 8,
+      "nilai": 6022307489
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar",
+      "agency_id": "ag-0024",
+      "nilai": 2378640000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jatitengah - Prayunan",
+      "agency_id": "ag-0024",
+      "nilai": 1968248000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket Konsolidasi Bahan Material Jalan dan Jembatan Kab Sukoharjo & Kab Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 1937467652,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Aula Serba Guna DPRD Kabupaten Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 1736508000,
+      "tahun": 2022
+    },
+    {
+      "nama": "CAP Untuk Jalan ( Kab. Klaten, Kab. Boyolali, Kab. Karanganyar, Kota Surakarta )",
+      "agency_id": "ag-0036",
+      "nilai": 1178709400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar",
+      "agency_id": "ag-0024",
+      "nilai": 1130400000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar - Belanja Hibah Barang",
+      "agency_id": "ag-0024",
+      "nilai": 919240000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Brambang - Wonorejo, Kec. Kedawung (DBHCHT)",
+      "agency_id": "ag-0024",
+      "nilai": 908245016,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket Konsolidasi Belanja Bahan/Material Jalan dan Jembatan di BPJ Wilayah Purwodadi 2",
+      "agency_id": "ag-0036",
+      "nilai": 686603913,
+      "tahun": 2021
+    },
+    {
+      "nama": "Paket Konsolidasi Belanja Bahan/Material Jalan dan Jembatan di BPJ Wilayah Purwodadi 1",
+      "agency_id": "ag-0036",
+      "nilai": 650244623,
+      "tahun": 2021
+    }
+  ]
+}

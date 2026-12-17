@@ -1,51 +1,40 @@
 {
   "id": "vd-0606",
-  "nama": "CV. KARYA MANDIRI",
-  "n_kontrak": 5,
-  "total_nilai": 2487983898,
-  "rasio_rata_rata": 0.8958,
+  "nama": "CV. ARTIKA KARYA CIPTA",
+  "n_kontrak": 4,
+  "total_nilai": 2221644146,
+  "rasio_rata_rata": 0.9366,
   "instansi": [
     {
       "agency_id": "ag-0007",
-      "n": 3,
-      "nilai": 1740462128
-    },
-    {
-      "agency_id": "ag-0022",
-      "n": 2,
-      "nilai": 747521770
+      "n": 4,
+      "nilai": 2221644146
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehab Kantor UPTD Pemeliharaan Jalan Sidareja DPUPR",
+      "nama": "Peningkatan Jalan Jambusari - Karangkemiri (Jeruklegi)",
       "agency_id": "ag-0007",
-      "nilai": 732103185,
+      "nilai": 844087882,
       "tahun": 2023
     },
     {
-      "nama": "Revitalisasi SMP IT Buah Hati Boarding School Jeruklegi (DAK)",
+      "nama": "Peningkatan Jalan Sepatnunggal - Sadahayu(71)(Majenang)",
       "agency_id": "ag-0007",
-      "nilai": 647502433,
-      "tahun": 2023
+      "nilai": 494383811,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Babagan Kec. Lasem (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 373892823,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 2 Kragan Kec. Kragan (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 373628947,
-      "tahun": 2023
-    },
-    {
-      "nama": "Revitalisasi SDN Hanum 02 Kec. Dayeuhluhur (DAK)",
+      "nama": "Peningkatan Jalan Ciruyung - Sidamulya (Karangpucung)",
       "agency_id": "ag-0007",
-      "nilai": 360856510,
-      "tahun": 2023
+      "nilai": 475827285,
+      "tahun": 2020
+    },
+    {
+      "nama": "( 228 ) Rehabilitasi D.I. Cikuya Hilir 42 Ha Desa Ciruyung Kec. Karangpucung (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 407345168,
+      "tahun": 2019
     }
   ]
 }

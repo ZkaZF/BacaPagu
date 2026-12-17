@@ -1,33 +1,63 @@
 {
   "id": "vd-0537",
-  "nama": "CV ILHAM",
-  "n_kontrak": 3,
-  "total_nilai": 5609951518,
-  "rasio_rata_rata": 0.9947,
+  "nama": "CV ARDHANA BANGUN JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 5400569716,
+  "rasio_rata_rata": 0.988,
   "instansi": [
     {
-      "agency_id": "ag-0013",
-      "n": 3,
-      "nilai": 5609951518
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 5400569716
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Kesehatan",
-      "agency_id": "ag-0013",
-      "nilai": 2140000000,
+      "nama": "Peningkatan Jalan Kadengan - Tanggel Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 1848482299,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tawangrejo - Karangtalun",
+      "agency_id": "ag-0004",
+      "nilai": 895934110,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi DI Gruyung Desa Pucakwangi Kecamatan Pageruyung (DAK Bidang Irigasi)",
-      "agency_id": "ag-0013",
-      "nilai": 1977001518,
+      "nama": "Peningkatan Jalan Soko - Karang",
+      "agency_id": "ag-0004",
+      "nilai": 639861598,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi DI SIlangen Desa Kedungsuren Kecamatan Kaliwungu Selatan",
-      "agency_id": "ag-0013",
-      "nilai": 1492950000,
+      "nama": "Peningkatan Jalan Mojowetan - Kedungnongo Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 453216964,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sumengko - Sumberagung",
+      "agency_id": "ag-0004",
+      "nilai": 446105622,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kadengan - Tanggel",
+      "agency_id": "ag-0004",
+      "nilai": 445781990,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Banjarejo - Mojowetan",
+      "agency_id": "ag-0004",
+      "nilai": 442791745,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pagar, Toilet (Jamban) dan Pemasangan Paving SDN 1 Tanggel Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 228395388,
       "tahun": 2023
     }
   ]

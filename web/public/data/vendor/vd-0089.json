@@ -1,0 +1,46 @@
+{
+  "id": "vd-0089",
+  "nama": "ARTA SARANA TEKNIK",
+  "n_kontrak": 5,
+  "total_nilai": 14530060279,
+  "rasio_rata_rata": 0.9777,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 14530060279
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Gunungsari - Selogiri Kabupaten Kebumen (Banprov)",
+      "agency_id": "ag-0012",
+      "nilai": 4446335000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Karanggayam - Kebakalan",
+      "agency_id": "ag-0012",
+      "nilai": 2973232087,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Kemujan - Karangsari (DAU)",
+      "agency_id": "ag-0012",
+      "nilai": 2961465177,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Demangsari - Bulurejo (DBH)",
+      "agency_id": "ag-0012",
+      "nilai": 2167348256,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Geblug - Candirenggo",
+      "agency_id": "ag-0012",
+      "nilai": 1981679759,
+      "tahun": 2022
+    }
+  ]
+}

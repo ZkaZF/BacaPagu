@@ -1,0 +1,91 @@
+{
+  "id": "vd-5195",
+  "nama": "PT. NISAJANA HASNA RIZQY",
+  "n_kontrak": 12,
+  "total_nilai": 84266322897,
+  "rasio_rata_rata": 0.8255,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 66386764318
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 8011489294
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 6516035389
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 3352033896
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Bandungsari - Salem - Bts. Kab. Brebes (Relokasi)",
+      "agency_id": "ag-0036",
+      "nilai": 19280166288,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Bandungsari -Salem Bts.Kab.Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 18469898194,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN BUMIAYU - SALEM - Bts.Kab. BREBES",
+      "agency_id": "ag-0036",
+      "nilai": 13197398182,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Batang - Wonotunggal - Surjo (Kab. Batang)",
+      "agency_id": "ag-0036",
+      "nilai": 6837756148,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bumiayu - Sirampok (Kab. Tegal )",
+      "agency_id": "ag-0036",
+      "nilai": 4197270187,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Bawal Cs.",
+      "agency_id": "ag-0035",
+      "nilai": 4020102178,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Struktur Jalan Layang",
+      "agency_id": "ag-0035",
+      "nilai": 3991387116,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Larangan - Kemantran Kec. Kramat (No. Ruas 25)",
+      "agency_id": "ag-0026",
+      "nilai": 3951209410,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Silempet - Pratin",
+      "agency_id": "ag-0019",
+      "nilai": 3352033896,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Shandsheet Produk AMP",
+      "agency_id": "ag-0026",
+      "nilai": 2564825979,
+      "tahun": 2019
+    }
+  ]
+}

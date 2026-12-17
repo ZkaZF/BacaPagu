@@ -1,0 +1,81 @@
+{
+  "id": "vd-2291",
+  "nama": "CV. Manunggal Jaya",
+  "n_kontrak": 12,
+  "total_nilai": 9493861768,
+  "rasio_rata_rata": 0.9876,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 5,
+      "nilai": 6134680465
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 7,
+      "nilai": 3359181303
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Walen - Batas Semarang",
+      "agency_id": "ag-0005",
+      "nilai": 1972442581,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Karanggede - Juwangi",
+      "agency_id": "ag-0005",
+      "nilai": 1691754211,
+      "tahun": 2020
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Hewan Purworejo di Jeron Tahap IV",
+      "agency_id": "ag-0005",
+      "nilai": 1139082618,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jrebeng-Cukilan",
+      "agency_id": "ag-0005",
+      "nilai": 968536143,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam  Terlindungi Tematik Kematian Ibu dan  Stunting Desa Sambiroto Kec. Gajah (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 571095813,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam  Terlindungi Tematik Kematian Ibu dan  Stunting Desa Donorejo Kec. Demak  (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 570369246,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi Desa Kedondong Kec. Demak (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 496689507,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan Sumur Dalam Terlindungi  / Broncaptering Desa Poncoharjo Kec.  Bonang (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 496570912,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Surodadi Kecamatan Sayung (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 492998269,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Kapasitas 2 liter/detik Desa Wedung Kec. Wedung Kab. Demak",
+      "agency_id": "ag-0008",
+      "nilai": 483157999,
+      "tahun": 2019
+    }
+  ]
+}

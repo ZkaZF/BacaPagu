@@ -1,0 +1,50 @@
+{
+  "id": "vd-5574",
+  "nama": "PT UTAMA SUMBER MAS",
+  "n_kontrak": 4,
+  "total_nilai": 14932878995,
+  "rasio_rata_rata": 0.9535,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 9272562000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 3030303000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 2630013995
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan UPTD Puskesmas Baturetno 2",
+      "agency_id": "ag-0028",
+      "nilai": 4822563000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan (UPTD Puskesmas Girimarto) subkeg Pembangunan Puskesmas",
+      "agency_id": "ag-0028",
+      "nilai": 4449999000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Puskesmas Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 3030303000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Trotoar/Drainase Jl. Sumodarsono Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 2630013995,
+      "tahun": 2019
+    }
+  ]
+}

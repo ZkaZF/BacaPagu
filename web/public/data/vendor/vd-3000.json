@@ -1,0 +1,40 @@
+{
+  "id": "vd-3000",
+  "nama": "CV. PUTRA TIDAR",
+  "n_kontrak": 4,
+  "total_nilai": 1248201106,
+  "rasio_rata_rata": 0.8629,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 4,
+      "nilai": 1248201106
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Limbah Domestik Terpusat Dusun Jlegong Desa Klegen Kec. Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 396083992,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Limbah Domestik Terpusat Dusun Giriwetan Desa Giriwetan Kec. Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 372297173,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bangunan Penampung dan Saluran Irigasi M.A. Sedali/ Kedung Klumprit",
+      "agency_id": "ag-0016",
+      "nilai": 240025034,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jar.jalan-bangunan pelengkap kawasan permukiman kumuh Secang",
+      "agency_id": "ag-0016",
+      "nilai": 239794907,
+      "tahun": 2019
+    }
+  ]
+}

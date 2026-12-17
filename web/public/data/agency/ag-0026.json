@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Tegal",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 108,
-  "total_nilai": 96331251731,
+  "n_paket": 492,
+  "total_nilai": 605930113378,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1588",
-      "nilai": 11758372137,
-      "porsi": 0.1221,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1650",
-      "nilai": 7004756000,
-      "porsi": 0.0727,
-      "n": 2
-    },
-    {
-      "vendor_id": "vd-0792",
-      "nilai": 5992549200,
-      "porsi": 0.0622,
-      "n": 5
-    },
-    {
-      "vendor_id": "vd-1622",
-      "nilai": 5777779620,
-      "porsi": 0.06,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1575",
-      "nilai": 4263000000,
+      "vendor_id": "vd-4070",
+      "nilai": 26822465493,
       "porsi": 0.0443,
+      "n": 10
+    },
+    {
+      "vendor_id": "vd-4894",
+      "nilai": 23190815694,
+      "porsi": 0.0383,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-4741",
+      "nilai": 22104594609,
+      "porsi": 0.0365,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-1545",
+      "nilai": 17289467489,
+      "porsi": 0.0285,
+      "n": 6
+    },
+    {
+      "vendor_id": "vd-5326",
+      "nilai": 17020000000,
+      "porsi": 0.0281,
       "n": 1
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 103,
+      "nilai": 177715625373
+    },
+    {
+      "tahun": 2020,
+      "n": 22,
+      "nilai": 35839672195
+    },
+    {
+      "tahun": 2021,
+      "n": 101,
+      "nilai": 140571107654
+    },
+    {
+      "tahun": 2022,
+      "n": 158,
+      "nilai": 155472456425
+    },
     {
       "tahun": 2023,
       "n": 108,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pengembangan Gedung ICU, PICU, NICU",
+      "vendor_id": "vd-4894",
+      "nilai": 23190815694,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pasar Margasari",
+      "vendor_id": "vd-4741",
+      "nilai": 22104594609,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Mall Pelayanan Publik",
+      "vendor_id": "vd-5326",
+      "nilai": 17020000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Penunjang Medik Tahap 1 (Radiologi dan Ruang Operasi)",
+      "vendor_id": "vd-5242",
+      "nilai": 16335857475,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Pengembangan Layanan Geriatri, Rehab Medik, Anak dan Tumbuh Kembang Terpadu",
+      "vendor_id": "vd-5075",
+      "nilai": 14910493500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Rawat Jalan dan Penunjang Tahap 1",
+      "vendor_id": "vd-4591",
+      "nilai": 12782052068,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Pengembangan Layanan Geriatri, Rehab Medik, Anak dan Tumbuh Kembang Terpadu Tahap 2",
+      "vendor_id": "vd-5437",
+      "nilai": 12300000244,
+      "tahun": 2022
+    },
+    {
       "nama": "Pembangunan RS IGD/PONEK",
-      "vendor_id": "vd-1588",
+      "vendor_id": "vd-5530",
       "nilai": 11758372137,
       "tahun": 2023
     },
     {
       "nama": "Pembangunan/Peningkatan/Rehabilitasi IPLT",
-      "vendor_id": "vd-1622",
+      "vendor_id": "vd-5688",
       "nilai": 5777779620,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan SkyBridge",
-      "vendor_id": "vd-1575",
-      "nilai": 4263000000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung Puskesmas Kramat",
-      "vendor_id": "vd-1650",
-      "nilai": 4148757000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung LABKESDA",
-      "vendor_id": "vd-0258",
-      "nilai": 3759112000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penataan Koridor I Jalan Gajah Mada",
-      "vendor_id": "vd-1217",
-      "nilai": 3307305255,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan TPST Jalingkos (Kagok)",
-      "vendor_id": "vd-0329",
-      "nilai": 3246089057,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Pemutakhiran Basis Data Objek Pajak PBB",
-      "vendor_id": "vd-1494",
-      "nilai": 3184678800,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Bangunan Gedung Kantor Exterior",
-      "vendor_id": "vd-0792",
-      "nilai": 2905891200,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung Kantor Kecamatan Kramat",
-      "vendor_id": "vd-1650",
-      "nilai": 2855999000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Sumbaga - Cawitali Kec. Bumijawa (No. Ruas 42)",
+      "vendor_id": "vd-3530",
+      "nilai": 5519350313,
+      "tahun": 2019
     }
   ]
 }

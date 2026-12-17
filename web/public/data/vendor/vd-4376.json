@@ -1,0 +1,40 @@
+{
+  "id": "vd-4376",
+  "nama": "MURIA INDAH",
+  "n_kontrak": 4,
+  "total_nilai": 3952295105,
+  "rasio_rata_rata": 0.8066,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 3952295105
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Karanggayam (DAK)",
+      "agency_id": "ag-0015",
+      "nilai": 1937085842,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Bonalas - Besito",
+      "agency_id": "ag-0015",
+      "nilai": 1178245764,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Papringan - Batas Jepara",
+      "agency_id": "ag-0015",
+      "nilai": 559019752,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 3 Wergu Wetan",
+      "agency_id": "ag-0015",
+      "nilai": 277943747,
+      "tahun": 2021
+    }
+  ]
+}

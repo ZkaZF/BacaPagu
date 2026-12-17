@@ -1,0 +1,46 @@
+{
+  "id": "vd-3592",
+  "nama": "CV. SURYA DINAMIKA CORPORATION",
+  "n_kontrak": 5,
+  "total_nilai": 3071592259,
+  "rasio_rata_rata": 0.9163,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 3071592259
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dayeuhluhur - Tenjolaut (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 915000941,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Cimindi Kecamatan Cimanggu",
+      "agency_id": "ag-0007",
+      "nilai": 781597183,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Depok (108) (Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 703124976,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Baru Gunungtelu - Cidadap",
+      "agency_id": "ag-0007",
+      "nilai": 454292420,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan toilet (jamban) beserta sanitasinya SMPN 2 Wanareja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 217576739,
+      "tahun": 2022
+    }
+  ]
+}

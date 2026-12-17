@@ -1,0 +1,40 @@
+{
+  "id": "vd-5187",
+  "nama": "PT. NAYAKA AGUNG",
+  "n_kontrak": 4,
+  "total_nilai": 14267597265,
+  "rasio_rata_rata": 0.923,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 14267597265
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Lahan Rencana Kantor Dinas PU Terpadu",
+      "agency_id": "ag-0007",
+      "nilai": 4722849605,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Majenang - Pitulasi (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 4691513339,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Majenang - Pitulasi (575) Kec. Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 3913381191,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sidaurip - Cisumur(15)(Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 939853130,
+      "tahun": 2022
+    }
+  ]
+}

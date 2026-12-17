@@ -1,0 +1,40 @@
+{
+  "id": "vd-1663",
+  "nama": "CV HIDAYAH MULIA",
+  "n_kontrak": 4,
+  "total_nilai": 3196861720,
+  "rasio_rata_rata": 0.9968,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 3196861720
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Banteran - Limpakuwus Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 1396800124,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Bahu Jalan, Talud dan Drainase  Jalan Kedungmalang - Datar",
+      "agency_id": "ag-0002",
+      "nilai": 748315358,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Kalibagor Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 696390883,
+      "tahun": 2019
+    },
+    {
+      "nama": ",Rehabilitasi Ruang Kelas SDN 2 Paningkaban",
+      "agency_id": "ag-0002",
+      "nilai": 355355355,
+      "tahun": 2022
+    }
+  ]
+}

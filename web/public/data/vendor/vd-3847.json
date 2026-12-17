@@ -1,0 +1,52 @@
+{
+  "id": "vd-3847",
+  "nama": "CV. UTAMA SEJAHTERA",
+  "n_kontrak": 6,
+  "total_nilai": 2834710959,
+  "rasio_rata_rata": 0.9665,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 6,
+      "nilai": 2834710959
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Sukomangli - Kalilumpang (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 956864421,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Tanjungmojo - Kalirejo",
+      "agency_id": "ag-0013",
+      "nilai": 496504809,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jl. Lengkong - Wonorejo",
+      "agency_id": "ag-0013",
+      "nilai": 463151108,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Kalirejo - Sidomulyo",
+      "agency_id": "ag-0013",
+      "nilai": 397239285,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Perpustakaan SDN 1 Purwosari Kecamatan Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 260475668,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Perpustakaan SDN 1 Wirosari Kecamatan Patean",
+      "agency_id": "ag-0013",
+      "nilai": 260475668,
+      "tahun": 2021
+    }
+  ]
+}

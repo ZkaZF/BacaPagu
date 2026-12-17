@@ -1,0 +1,72 @@
+{
+  "id": "vd-2054",
+  "nama": "CV. KHAYA PANCUR MANDIRI",
+  "n_kontrak": 6,
+  "total_nilai": 2171035873,
+  "rasio_rata_rata": 0.9168,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 854126184
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 509466337
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 319041118
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 253364045
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 235038189
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sumur Dalam Banjarsari Kampung Clolo Rt.03/ Rw 05",
+      "agency_id": "ag-0034",
+      "nilai": 509466337,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi kepada LKM TIRTO MULYO Desa Papringan Kecamatan Kaliwungu Kabupaten Kudus. Sumur  1.5 liter/detik, Pompa 1 Unit, reservoir 20 meter kubik, Jaringan Perpipaan 941 meter, Sambungan Rumah 100 unit SR",
+      "agency_id": "ag-0015",
+      "nilai": 431716372,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi kepada LKM JAYA ABADI Desa Gamong Kecamatan Kaliwungu Kabupaten Kudus. Sumur  1.5 liter/detik, Pompa 1 unit, reservoir 20 meter kubik, Jaringan Perpipaan 768 meter, Sambungan Rumah 93 unit SR",
+      "agency_id": "ag-0015",
+      "nilai": 422409812,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarpras Air Bersih Desa Jeruksari Kec.Tirto",
+      "agency_id": "ag-0018",
+      "nilai": 319041118,
+      "tahun": 2021
+    },
+    {
+      "nama": "PSAB RW. 02 Kel. Karangjati Kec. Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 253364045,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sarana Air Bersih RT 01 RW 08 Kelurahan Pudak Payung Kecamatan Banyumanik Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 235038189,
+      "tahun": 2022
+    }
+  ]
+}

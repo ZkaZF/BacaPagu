@@ -1,0 +1,56 @@
+{
+  "id": "vd-4293",
+  "nama": "LANGGENG MULYO",
+  "n_kontrak": 5,
+  "total_nilai": 7488594784,
+  "rasio_rata_rata": 0.9474,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 5890738015
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 907695581
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 690161188
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Hydrant dan IPAL Pasar Rejosari",
+      "agency_id": "ag-0032",
+      "nilai": 2849270696,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sarana dan Prasarana Perpustakaan Penataan Lingkungan Taman dan Talud Dinas Perpustakaan dan Kearsipan Kota Salatiga Tahun 2023",
+      "agency_id": "ag-0032",
+      "nilai": 2257442319,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Papan Reklame",
+      "agency_id": "ag-0021",
+      "nilai": 907695581,
+      "tahun": 2022
+    },
+    {
+      "nama": "penataan sungai benoyo lanjutan",
+      "agency_id": "ag-0032",
+      "nilai": 784025000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bangunan Gedung Tempat Kerja Lainnya Pembangunan Rumah Kompos",
+      "agency_id": "ag-0016",
+      "nilai": 690161188,
+      "tahun": 2021
+    }
+  ]
+}

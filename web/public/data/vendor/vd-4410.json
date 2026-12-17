@@ -1,0 +1,34 @@
+{
+  "id": "vd-4410",
+  "nama": "PELITA CITRA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 1829016200,
+  "rasio_rata_rata": 0.8001,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 1829016200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jlegong - Damarwulan",
+      "agency_id": "ag-0010",
+      "nilai": 800081603,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan Pakis - Guyangan ( menuju Buper )",
+      "agency_id": "ag-0010",
+      "nilai": 792214597,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN JALAN PRODUKSI DESA UJUNGWATU",
+      "agency_id": "ag-0010",
+      "nilai": 236720000,
+      "tahun": 2022
+    }
+  ]
+}

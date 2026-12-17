@@ -1,0 +1,34 @@
+{
+  "id": "vd-2473",
+  "nama": "cv.mukti bangun",
+  "n_kontrak": 3,
+  "total_nilai": 2029553395,
+  "rasio_rata_rata": 0.8664,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 2029553395
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung RPS",
+      "agency_id": "ag-0027",
+      "nilai": 1335682741,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Code (MA)",
+      "agency_id": "ag-0027",
+      "nilai": 400698043,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tanurejo - Purborejo Desa Tanurejo/Talud",
+      "agency_id": "ag-0027",
+      "nilai": 293172611,
+      "tahun": 2019
+    }
+  ]
+}

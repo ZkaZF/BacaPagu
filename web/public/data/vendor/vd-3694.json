@@ -1,0 +1,40 @@
+{
+  "id": "vd-3694",
+  "nama": "CV. TIARA KENCANA",
+  "n_kontrak": 4,
+  "total_nilai": 1208313468,
+  "rasio_rata_rata": 0.8575,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 1208313468
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi TK Dharma Wanita II Banjardowo Kec. Kradenan (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 409512265,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Ragem Kecamatan Wirosari (DAK Bidang Irigasi 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 316607981,
+      "tahun": 2020
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 1 PENGANTEN KEC. KLAMBU,REHABILITASI RUANG JAMBAN/TOILET SDN 1 PENGANTEN KEC. KLAMBU",
+      "agency_id": "ag-0009",
+      "nilai": 248080057,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Jlono Kecamatan Ngaringan (DAK Bidang Irigasi 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 234113165,
+      "tahun": 2020
+    }
+  ]
+}

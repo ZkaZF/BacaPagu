@@ -1,0 +1,34 @@
+{
+  "id": "vd-4648",
+  "nama": "PT. Bitri Energi Pembaharu",
+  "n_kontrak": 3,
+  "total_nilai": 1387988800,
+  "rasio_rata_rata": 0.893,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1387988800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan Pemasangan Pompa Air Tenaga Surya Di kabupaten Purworejo",
+      "agency_id": "ag-0036",
+      "nilai": 584481763,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pompa Air Tenaga Surya di Luweng Paseban, Desa Sumberagung, Kecamatan Pracimantoro, Kabupaten Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 487917753,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan PLTS Rooftop di Kabupaten Semarang 1 (Ponpes Sabilul Khoirot Tengaran)",
+      "agency_id": "ag-0036",
+      "nilai": 315589284,
+      "tahun": 2022
+    }
+  ]
+}

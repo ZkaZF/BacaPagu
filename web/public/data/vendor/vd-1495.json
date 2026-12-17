@@ -1,0 +1,58 @@
+{
+  "id": "vd-1495",
+  "nama": "CV. GEMA CANDI",
+  "n_kontrak": 7,
+  "total_nilai": 8745186709,
+  "rasio_rata_rata": 0.9389,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 7,
+      "nilai": 8745186709
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngadisono Gambaran Kaliwiro 188",
+      "agency_id": "ag-0029",
+      "nilai": 2909999900,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan jalan Wadaslintang - lancar 209",
+      "agency_id": "ag-0029",
+      "nilai": 2900000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Lingkar Selatan Kertek-Kecamatan Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 878547583,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Betonisasi Jalan Lipursari Kaliwiro Ruas jalan Cumbring Kaliwiro No 254",
+      "agency_id": "ag-0029",
+      "nilai": 877265369,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Kedung Mayong",
+      "agency_id": "ag-0029",
+      "nilai": 474695200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ruas 63 Ngadikusuman - Tlogodalem",
+      "agency_id": "ag-0029",
+      "nilai": 445812216,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Pustu Pagerejo Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 258866441,
+      "tahun": 2019
+    }
+  ]
+}

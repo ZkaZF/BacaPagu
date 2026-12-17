@@ -1,22 +1,76 @@
 {
   "id": "vd-0941",
-  "nama": "CV. PUTRA JIMBUNG",
-  "n_kontrak": 1,
-  "total_nilai": 5497409000,
-  "rasio_rata_rata": 0.9577,
+  "nama": "CV. BINTANG SURYA KENCANA",
+  "n_kontrak": 10,
+  "total_nilai": 5292180648,
+  "rasio_rata_rata": 0.89,
   "instansi": [
     {
-      "agency_id": "ag-0014",
-      "n": 1,
-      "nilai": 5497409000
+      "agency_id": "ag-0007",
+      "n": 10,
+      "nilai": 5292180648
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penyiapan Lahan Sport Center Rowo Jombor",
-      "agency_id": "ag-0014",
-      "nilai": 5497409000,
+      "nama": "Peningkatan Jalan  Jambusari - Prapagan (Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 941978163,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan D.I. Jambu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 567176962,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Kolam atau bak Pemijahan/induk/ calon induk/ larva/tandon dan Rehabilitasi Saluran Air Pasok dan / Atau Buang (DAK 2023)",
+      "agency_id": "ag-0007",
+      "nilai": 558616000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Buaya RW.14, RW.15 Mertasinga",
+      "agency_id": "ag-0007",
+      "nilai": 545565082,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cimanggu - Karangtengah(7)(Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 493285066,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kesugihan - Pesanggrahan(30)(Kesugihan)",
+      "agency_id": "ag-0007",
+      "nilai": 479266876,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kubangkangkung - Ujungmanik (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 479004887,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sidaurip - Cisumur (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 442736487,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan jalan kawunganten lor - sarwadadi desa kawunganten lor Kec. kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 400840900,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Saluran Pembuang Kali Jaran (882) (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 383710225,
+      "tahun": 2022
     }
   ]
 }

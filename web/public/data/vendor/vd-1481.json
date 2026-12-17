@@ -1,0 +1,76 @@
+{
+  "id": "vd-1481",
+  "nama": "CV. GARUDA KARYA",
+  "n_kontrak": 20,
+  "total_nilai": 15921414440,
+  "rasio_rata_rata": 0.9966,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 20,
+      "nilai": 15921414440
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pembangunan Pasar Gablok Ds. Tlogorejo Kec. Karangawen (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 1484810563,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pasar Brambang Kec. Karangawen (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 1330452621,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Desa Batursari-Kangkung ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 998942114,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN POROS DESA SUMENGKO - KURIPAN ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997900480,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Kauman, Kab. Demak, Mranggen, Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 997802242,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN TALUD PENAHAN JALAN CANDISARI - WARU ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997800763,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN SARIMULYO - PRIGI RUAS (214) DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 997009766,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN MRANGGEN - BULUSARI RUAS (02) (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 996988628,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bengkah - Wonosekar",
+      "agency_id": "ag-0008",
+      "nilai": 968000094,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan desa Karangasem Kab. Demak, Sayung, Karangasem",
+      "agency_id": "ag-0008",
+      "nilai": 798301406,
+      "tahun": 2022
+    }
+  ]
+}

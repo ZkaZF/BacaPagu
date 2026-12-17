@@ -1,0 +1,56 @@
+{
+  "id": "vd-0414",
+  "nama": "CV AMANAH",
+  "n_kontrak": 5,
+  "total_nilai": 3266590058,
+  "rasio_rata_rata": 0.9086,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 1700473500
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 817346274
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 748770284
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Laboratorium IPA Interaktif",
+      "agency_id": "ag-0029",
+      "nilai": 850723500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Model dan Peralatan Biologi Interaktif",
+      "agency_id": "ag-0029",
+      "nilai": 849750000,
+      "tahun": 2020
+    },
+    {
+      "nama": "REHABILITASI PSU PERUMAHAN MURIA INDAH",
+      "agency_id": "ag-0015",
+      "nilai": 817346274,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Fasilitas TPI Karangduwur (Lanjutan)",
+      "agency_id": "ag-0012",
+      "nilai": 498555550,
+      "tahun": 2019
+    },
+    {
+      "nama": "pengembangan SPAM Desa Rogodadi",
+      "agency_id": "ag-0012",
+      "nilai": 250214734,
+      "tahun": 2019
+    }
+  ]
+}

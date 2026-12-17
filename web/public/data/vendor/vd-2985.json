@@ -1,0 +1,81 @@
+{
+  "id": "vd-2985",
+  "nama": "CV Putra Persada",
+  "n_kontrak": 12,
+  "total_nilai": 5008589565,
+  "rasio_rata_rata": 0.9187,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 11,
+      "nilai": 4444026654
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 564562911
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Silumut",
+      "agency_id": "ag-0023",
+      "nilai": 726881345,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Geblok Desa Sidomukti - Dusun Clapar Desa Duren (BDN 010)",
+      "agency_id": "ag-0023",
+      "nilai": 718868000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rabat Beton Jalan Sicantik - Talunombo",
+      "agency_id": "ag-0029",
+      "nilai": 564562911,
+      "tahun": 2019
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur DalamTerlindungi/Brocaptering Desa Kebonagung Kec. Sumowono",
+      "agency_id": "ag-0023",
+      "nilai": 560454193,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Jimbaran Kec. Bandungan",
+      "agency_id": "ag-0023",
+      "nilai": 460191998,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Pancuran Kecamatan Bringin (No. DI 219)",
+      "agency_id": "ag-0023",
+      "nilai": 379031927,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Bergas Kidul Kec. Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 367464682,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DI Tapen Kec. Bawen",
+      "agency_id": "ag-0023",
+      "nilai": 276757632,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih Ds. Branjang Kec. Ungaran Barat (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 252654000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB Ds Karanggondang Kec. Pabelan",
+      "agency_id": "ag-0023",
+      "nilai": 246361250,
+      "tahun": 2021
+    }
+  ]
+}

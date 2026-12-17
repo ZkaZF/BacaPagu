@@ -1,0 +1,64 @@
+{
+  "id": "vd-4256",
+  "nama": "KARYA TUNGGAL",
+  "n_kontrak": 8,
+  "total_nilai": 4942261206,
+  "rasio_rata_rata": 0.988,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 8,
+      "nilai": 4942261206
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Poros Desa Paket 3",
+      "agency_id": "ag-0021",
+      "nilai": 1630227763,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Pasar Rakyat yang dikelola oleh Koperasi",
+      "agency_id": "ag-0021",
+      "nilai": 855585977,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Somongari Kecamatan Kaligesing",
+      "agency_id": "ag-0021",
+      "nilai": 710404475,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri Dudukulon",
+      "agency_id": "ag-0021",
+      "nilai": 502489843,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Tridadi (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 400941064,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jalan  Njoso - Tunjungan Lanjutan dan Jalan Menuju Makam Ky. RB. Singowijoyo",
+      "agency_id": "ag-0021",
+      "nilai": 316212117,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material Jalan Kelurahan Sindurjan",
+      "agency_id": "ag-0021",
+      "nilai": 271873800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SDN Sedayu",
+      "agency_id": "ag-0021",
+      "nilai": 254526167,
+      "tahun": 2022
+    }
+  ]
+}

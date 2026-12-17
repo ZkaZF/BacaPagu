@@ -1,28 +1,34 @@
 {
   "id": "vd-1650",
-  "nama": "SUMBER MITRA JAYA",
-  "n_kontrak": 2,
-  "total_nilai": 7004756000,
-  "rasio_rata_rata": 0.8,
+  "nama": "CV. Hayat Abadi",
+  "n_kontrak": 3,
+  "total_nilai": 895419688,
+  "rasio_rata_rata": 0.8292,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 2,
-      "nilai": 7004756000
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 895419688
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Puskesmas Kramat",
-      "agency_id": "ag-0026",
-      "nilai": 4148757000,
-      "tahun": 2023
+      "nama": "Pembangunan SPAM Desa Depokrejo Kecamatan Kebumen (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 409976822,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Gedung Kantor Kecamatan Kramat",
-      "agency_id": "ag-0026",
-      "nilai": 2855999000,
-      "tahun": 2023
+      "nama": "Pembangunan SPAM Desa Selogiri Kecamatan Karanggayam (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 313976370,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Geblug Kecamatan Buayan",
+      "agency_id": "ag-0012",
+      "nilai": 171466496,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "id": "vd-5549",
+  "nama": "PT. TRI MITRA HENOVIC",
+  "n_kontrak": 5,
+  "total_nilai": 1427338108,
+  "rasio_rata_rata": 0.8181,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 1427338108
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Rumah Dinas Medis/Paramedis UPTD Puskesmas Kampunglaut",
+      "agency_id": "ag-0007",
+      "nilai": 378766580,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Wanareja - Candipura (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 355795000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Penggalang - Karangsari (Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 261483622,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SDN Citepus 02, SDN Mandala Kec. Jeruklegi",
+      "agency_id": "ag-0007",
+      "nilai": 260320762,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase Binangun - Jepara(37)(Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 170972144,
+      "tahun": 2022
+    }
+  ]
+}

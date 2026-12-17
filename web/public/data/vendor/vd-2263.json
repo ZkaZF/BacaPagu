@@ -1,0 +1,40 @@
+{
+  "id": "vd-2263",
+  "nama": "CV. MAKMUR BAROKAH ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 1110589865,
+  "rasio_rata_rata": 0.9424,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 1110589865
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 4 KRAPYAK (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 357038102,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SD Negeri 3 Kaliombo",
+      "agency_id": "ag-0010",
+      "nilai": 275500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Demangan (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 260267123,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Jaring Ikan",
+      "agency_id": "ag-0010",
+      "nilai": 217784640,
+      "tahun": 2022
+    }
+  ]
+}

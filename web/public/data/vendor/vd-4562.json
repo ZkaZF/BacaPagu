@@ -1,0 +1,61 @@
+{
+  "id": "vd-4562",
+  "nama": "PT. ASTHA SAKA",
+  "n_kontrak": 5,
+  "total_nilai": 31676893720,
+  "rasio_rata_rata": 0.8636,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 17601254924
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 5532634191
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 4844300923
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 3698703682
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Ki Narto Sabdo Tahap II",
+      "agency_id": "ag-0033",
+      "nilai": 17601254924,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Cathlab Tahap I",
+      "agency_id": "ag-0026",
+      "nilai": 4844300923,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Kaligangsa",
+      "agency_id": "ag-0035",
+      "nilai": 3698703682,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fasilitasi pelayanan dasar (DAK) - Rehabilitasi Gedung Puskesmas Jenggot",
+      "agency_id": "ag-0031",
+      "nilai": 3050244042,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Konstruksi Bangunan Gedung Kecamatan",
+      "agency_id": "ag-0031",
+      "nilai": 2482390149,
+      "tahun": 2021
+    }
+  ]
+}

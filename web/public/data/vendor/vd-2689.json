@@ -1,0 +1,81 @@
+{
+  "id": "vd-2689",
+  "nama": "CV. PANCAJAYA MULYASARI",
+  "n_kontrak": 10,
+  "total_nilai": 5427858989,
+  "rasio_rata_rata": 0.8836,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 9,
+      "nilai": 4632444575
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 795414414
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Warung Pedagang dan Fasilitas Sarpras Obwis Pantai Petanahan",
+      "agency_id": "ag-0012",
+      "nilai": 1376846909,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS NU Gebang Kab. Purworejo DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 795414414,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bantuan Sosial Yang Direncanakan Kepada Keluarga - Bantuan Jambanisasi Desa Wonosari Kec. Sadang, Desa Kedunggong Kec. Sadang, Desa Sadangkulon Kec. Sadang, Desa Sadangwetan Kec. Sadang, Desa Karangrejo Kec. Karanggayam, Desa Ginandong Kec. Karanggayam, Desa Glontor Kec. Karanggayam, Desa Selogiri Kec. Karanggayam",
+      "agency_id": "ag-0012",
+      "nilai": 733355001,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bantuan Sosial Yang Direncanakan Kepada Keluarga - Bantuan Jambanisasi Desa Jatijajar Kec. Ayah, Desa Argosari Kec. Ayah, Desa Watukelir Kec. Ayah, Desa Demangsari Kec. Ayah, Desa Mangunweni Kec.Ayah, Desa Jladri Kec. Buayan, Desa Karangbolong Kec.Buayan, Desa Rangkah Kec. Buayan, Desa Tanggulangin Kec. Klirong",
+      "agency_id": "ag-0012",
+      "nilai": 697257237,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Fasilitas TPA Kaligending",
+      "agency_id": "ag-0012",
+      "nilai": 591909406,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Muara Kali Bayamati Desa Weton Wetan Kecamatan Puring",
+      "agency_id": "ag-0012",
+      "nilai": 319906861,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kaligending Kecamatan Karangsambung (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 286581630,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Korowelang Kecamatan Kutowinangun (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 236046433,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pemeliharaan Jalan-jalan di Kelurahan Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 211317982,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Jatimulyo Kecamatan Petanahan",
+      "agency_id": "ag-0012",
+      "nilai": 179223116,
+      "tahun": 2022
+    }
+  ]
+}

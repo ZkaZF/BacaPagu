@@ -1,0 +1,34 @@
+{
+  "id": "vd-5607",
+  "nama": "PT. WIJAYA TAMA PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 25363516690,
+  "rasio_rata_rata": 0.979,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 25363516690
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan dan pelebaran jalan se Kecamatan Banjarmangu",
+      "agency_id": "ag-0001",
+      "nilai": 13767341319,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Banjarmangu   Linggamerta",
+      "agency_id": "ag-0001",
+      "nilai": 7296996572,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Sigaluh",
+      "agency_id": "ag-0001",
+      "nilai": 4299178799,
+      "tahun": 2021
+    }
+  ]
+}

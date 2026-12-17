@@ -1,0 +1,34 @@
+{
+  "id": "vd-1837",
+  "nama": "CV. JAYA SINERGI KONTRAKTOR",
+  "n_kontrak": 3,
+  "total_nilai": 4950960537,
+  "rasio_rata_rata": 0.8919,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 4950960537
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja modal Pembangunan Penambahan Gedung Pusk. Tlogomulyo",
+      "agency_id": "ag-0027",
+      "nilai": 4354868627,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konstruksi Jembatan Penyebrangan Diatas Air - Rehabilitasi Jembatan Cunthel",
+      "agency_id": "ag-0027",
+      "nilai": 315086701,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Konstruksi/Pembelian Gedung Kantor",
+      "agency_id": "ag-0027",
+      "nilai": 281005209,
+      "tahun": 2019
+    }
+  ]
+}

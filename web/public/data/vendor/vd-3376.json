@@ -1,0 +1,76 @@
+{
+  "id": "vd-3376",
+  "nama": "CV.SENA MUKTI",
+  "n_kontrak": 10,
+  "total_nilai": 21199023511,
+  "rasio_rata_rata": 0.9801,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 21199023511
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Mangu-Ngemplak (BANKEU)",
+      "agency_id": "ag-0005",
+      "nilai": 4880707228,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngaren - Guwo (BANKEU)",
+      "agency_id": "ag-0005",
+      "nilai": 3697500761,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sambi-Tanjungsari",
+      "agency_id": "ag-0005",
+      "nilai": 2936442672,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Lingkungan Kantor Kecamatan Tamansari",
+      "agency_id": "ag-0005",
+      "nilai": 1918893935,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Randu - Penggung",
+      "agency_id": "ag-0005",
+      "nilai": 1763383477,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Oprit dan Pengaman Jembatan Kridanggo",
+      "agency_id": "ag-0005",
+      "nilai": 1487714613,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna Desa Metuk",
+      "agency_id": "ag-0005",
+      "nilai": 1392435899,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Ampel Selo (Lanjutan)",
+      "agency_id": "ag-0005",
+      "nilai": 1378775042,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Garat II (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 1010569805,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Akses New Selo",
+      "agency_id": "ag-0005",
+      "nilai": 732600079,
+      "tahun": 2022
+    }
+  ]
+}

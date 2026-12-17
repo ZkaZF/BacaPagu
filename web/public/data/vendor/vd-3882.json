@@ -1,0 +1,34 @@
+{
+  "id": "vd-3882",
+  "nama": "CV. WAHYU ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 1464974208,
+  "rasio_rata_rata": 0.9959,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 1464974208
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Talud Jalan Penghubung Antara Desa Serangan Sampai Desa Betahwalang Kecamatan Bonang Kabupaten Demak",
+      "agency_id": "ag-0008",
+      "nilai": 596075532,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan - Rehab Rumdin PN (2 Unit)",
+      "agency_id": "ag-0008",
+      "nilai": 571579196,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan jalan Pondok Majapahit I Kecamatan Mranggen Demak",
+      "agency_id": "ag-0008",
+      "nilai": 297319480,
+      "tahun": 2021
+    }
+  ]
+}

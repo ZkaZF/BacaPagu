@@ -1,0 +1,40 @@
+{
+  "id": "vd-3676",
+  "nama": "CV TEHNIK JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 3870761774,
+  "rasio_rata_rata": 0.9988,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 3870761774
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Purwokerto Utara Tahap I",
+      "agency_id": "ag-0002",
+      "nilai": 1858410143,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kecamatan Kembaran Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 998897060,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kios Pasar Seni Kompleks Taman Budaya Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 513720036,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangdadap - Kaliori",
+      "agency_id": "ag-0002",
+      "nilai": 499734535,
+      "tahun": 2019
+    }
+  ]
+}

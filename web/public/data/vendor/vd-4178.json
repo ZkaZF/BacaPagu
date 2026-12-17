@@ -1,0 +1,101 @@
+{
+  "id": "vd-4178",
+  "nama": "inti sarana wijaya",
+  "n_kontrak": 32,
+  "total_nilai": 25316026011,
+  "rasio_rata_rata": 0.9818,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 21,
+      "nilai": 13608197556
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 3226708910
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 3106001017
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 3015001227
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2132399508
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 227717793
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Tenaga Kebersihan",
+      "agency_id": "ag-0018",
+      "nilai": 2486822932,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Cleaning Service Rumah Sakit",
+      "agency_id": "ag-0029",
+      "nilai": 1632913616,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Keamanan",
+      "agency_id": "ag-0034",
+      "nilai": 1593348647,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Jasa Kebersihan dan Keamanan Kantor Januari - Desember 2021",
+      "agency_id": "ag-0029",
+      "nilai": 1590419816,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Pengamanan/Security",
+      "agency_id": "ag-0029",
+      "nilai": 1512702000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Pengamanan/ Security Rumah Sakit",
+      "agency_id": "ag-0029",
+      "nilai": 1458912225,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Keamanan",
+      "agency_id": "ag-0034",
+      "nilai": 1421652580,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Outsourcing Jasa Kebersihan RSUD Muntilan",
+      "agency_id": "ag-0016",
+      "nilai": 1266696647,
+      "tahun": 2021
+    },
+    {
+      "nama": "Tender Konsolidasi Pekerjaan Belanja Jasa Tenaga Kebersihan / Cleaning Service Bapenda Provinsi Jawa Tengah Paket 6 (Koordinator Wilayah Banyumas)",
+      "agency_id": "ag-0036",
+      "nilai": 1134244270,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Pihak Ketiga (Outsourching)  Jasa Cleaning Service",
+      "agency_id": "ag-0016",
+      "nilai": 1130843098,
+      "tahun": 2021
+    }
+  ]
+}

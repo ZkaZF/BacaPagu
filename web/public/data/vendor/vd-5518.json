@@ -1,0 +1,64 @@
+{
+  "id": "vd-5518",
+  "nama": "PT. THORIQ ONE ROAD",
+  "n_kontrak": 8,
+  "total_nilai": 24210535802,
+  "rasio_rata_rata": 0.9091,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 8,
+      "nilai": 24210535802
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Rigid Pancangan - Timbangair (536) Kec. Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 4786734441,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan UPT PKM Gandrungmangu I",
+      "agency_id": "ag-0007",
+      "nilai": 4688866994,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Caruy - Kutasari (Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 4417623372,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan UPT Puskesmas JERUKLEGI II",
+      "agency_id": "ag-0007",
+      "nilai": 3850637759,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Lintas Cinyawang - Bulupayung Kec. Patimuan ( Ruas No. 534 )",
+      "agency_id": "ag-0007",
+      "nilai": 3317891531,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Lanjutan UPTD Puskesmas Jeruklegi II",
+      "agency_id": "ag-0007",
+      "nilai": 1970145715,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMPN 2 Patimuan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 735510700,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Cinyawang 04 Kec. Patimuan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 443125290,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "vd-5384",
+  "nama": "PT.SATWIKA MITRA PRATAMA",
+  "n_kontrak": 6,
+  "total_nilai": 44888470424,
+  "rasio_rata_rata": 0.9884,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 4,
+      "nilai": 31161854645
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 13726615779
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan se Kecamatan Pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 12635144571,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan  Binangun Sumberwulan Kec, Kertek Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 7798364259,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Rakitan   Pakelen ( 1.11 )  ( III  011 ) Rakitan   Pakelen",
+      "agency_id": "ag-0001",
+      "nilai": 7450553897,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 7242623193,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Wonokerto-Sempol Kec. Sukoharjo Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 5928251520,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan jembatan kali bojong ruas jalan singomerto  Pagentan Kec. Pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 3833532984,
+      "tahun": 2021
+    }
+  ]
+}

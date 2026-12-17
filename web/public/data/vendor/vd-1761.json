@@ -1,0 +1,39 @@
+{
+  "id": "vd-1761",
+  "nama": "CV Iswara Danadyaksa",
+  "n_kontrak": 3,
+  "total_nilai": 3967005500,
+  "rasio_rata_rata": 0.914,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 2948405500
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1018600000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Peralatan Pendidikan IPA",
+      "agency_id": "ag-0020",
+      "nilai": 1899605500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Peralatan Pendidikan Matematika",
+      "agency_id": "ag-0020",
+      "nilai": 1048800000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat/Sistem Pemantauan Kualitas Air Secara Kontinyu, Otomatis, dan Online (Onlimo)",
+      "agency_id": "ag-0004",
+      "nilai": 1018600000,
+      "tahun": 2021
+    }
+  ]
+}

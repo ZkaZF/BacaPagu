@@ -1,0 +1,45 @@
+{
+  "id": "vd-0874",
+  "nama": "CV. BHAKTI JOYO",
+  "n_kontrak": 4,
+  "total_nilai": 3028881821,
+  "rasio_rata_rata": 0.9695,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1880000014
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1148881807
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Sarana dan Prasarana SMPN 1 Ngaringan (DAK FISIK) SMP",
+      "agency_id": "ag-0009",
+      "nilai": 1880000014,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Longsoran Jembatan Gaplokan - Banat",
+      "agency_id": "ag-0004",
+      "nilai": 433169879,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Dalangan - Bedingin",
+      "agency_id": "ag-0004",
+      "nilai": 421271173,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Ledok Kecamatan Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 294440755,
+      "tahun": 2019
+    }
+  ]
+}

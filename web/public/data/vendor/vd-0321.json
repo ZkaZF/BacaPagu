@@ -1,0 +1,46 @@
+{
+  "id": "vd-0321",
+  "nama": "CV. AGKYA PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 3800790326,
+  "rasio_rata_rata": 0.965,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 5,
+      "nilai": 3800790326
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi dan Penataan Lingkungan Wisma Pemkab Kendal (eks Gedung Pariwisata)",
+      "agency_id": "ag-0013",
+      "nilai": 1861415037,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pucangrejo - Kaliyoso",
+      "agency_id": "ag-0013",
+      "nilai": 699780916,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Puskesmas Weleri II",
+      "agency_id": "ag-0013",
+      "nilai": 574971142,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Pembantu Margosari Limbangan",
+      "agency_id": "ag-0013",
+      "nilai": 456439090,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab gedung Balai Penyuluhan  Kecamatan Boja",
+      "agency_id": "ag-0013",
+      "nilai": 208184141,
+      "tahun": 2019
+    }
+  ]
+}

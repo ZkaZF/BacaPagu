@@ -1,33 +1,33 @@
 {
   "id": "vd-0864",
-  "nama": "CV. PELAWANGAN",
+  "nama": "CV.BERLIAN KARYA",
   "n_kontrak": 3,
-  "total_nilai": 1378273406,
-  "rasio_rata_rata": 0.9028,
+  "total_nilai": 1140826883,
+  "rasio_rata_rata": 0.8125,
   "instansi": [
     {
-      "agency_id": "ag-0003",
+      "agency_id": "ag-0022",
       "n": 3,
-      "nilai": 1378273406
+      "nilai": 1140826883
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Trotoar ,Taman Kota lampu penerangan,Tugu bundaran dan Penataan Lingkungan Kecamatan Reban ( Pagar ,Musohola dan Tempat parkir )",
-      "agency_id": "ag-0003",
-      "nilai": 791421481,
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 3 SATU ATAP SARANG (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 457610400,
       "tahun": 2023
     },
     {
-      "nama": "Pemeliharaan Trotoar Jalan Kabupaten, Ruas Jalan Gapuro - Pandansari, Desa Gapuro s/d Desa Warungasem Kecamatan Warungasem",
-      "agency_id": "ag-0003",
-      "nilai": 379975769,
+      "nama": "Pembangunan toilet (jamban) beserta sanitasinya SMP NEGERI 1 KRAGAN (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 444732000,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi Jamban Desa Sukorejo Kec. Limpung",
-      "agency_id": "ag-0003",
-      "nilai": 206876156,
+      "nama": "Renovasi Puskeswan Pamotan (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 238484483,
       "tahun": 2023
     }
   ]

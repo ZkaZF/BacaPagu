@@ -1,0 +1,34 @@
+{
+  "id": "vd-4006",
+  "nama": "CV.YUDHA TAMA",
+  "n_kontrak": 3,
+  "total_nilai": 3672770615,
+  "rasio_rata_rata": 0.95,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 3672770615
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan jembatan ruas jalan Susukan Dermasari Kec. Susukan",
+      "agency_id": "ag-0001",
+      "nilai": 1396017334,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan jembatan kali kepuh ruas jalan Brengkok Kemranggon Kec. Susukan",
+      "agency_id": "ag-0001",
+      "nilai": 1392854183,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas jalan Watubelah   Pesangkalan   Sadang Kec. Pagedongan",
+      "agency_id": "ag-0001",
+      "nilai": 883899098,
+      "tahun": 2019
+    }
+  ]
+}

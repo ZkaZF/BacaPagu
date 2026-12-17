@@ -1,0 +1,34 @@
+{
+  "id": "vd-4056",
+  "nama": "Diva Wijaya",
+  "n_kontrak": 3,
+  "total_nilai": 2244253198,
+  "rasio_rata_rata": 0.9593,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 2244253198
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bahan Baku Material BSRS Paket 1",
+      "agency_id": "ag-0032",
+      "nilai": 991782770,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bahan Baku Material BSRS Paket 2",
+      "agency_id": "ag-0032",
+      "nilai": 985843078,
+      "tahun": 2019
+    },
+    {
+      "nama": "bahan baku material BSRS paket 2 (20 unit)",
+      "agency_id": "ag-0032",
+      "nilai": 266627350,
+      "tahun": 2020
+    }
+  ]
+}

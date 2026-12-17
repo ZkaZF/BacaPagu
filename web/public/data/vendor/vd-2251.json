@@ -1,0 +1,40 @@
+{
+  "id": "vd-2251",
+  "nama": "CV.MAJU BAHAGIA SENTOSA",
+  "n_kontrak": 4,
+  "total_nilai": 3852420305,
+  "rasio_rata_rata": 0.9731,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 3852420305
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Krocok - Srigading",
+      "agency_id": "ag-0004",
+      "nilai": 1784956091,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Temulus",
+      "agency_id": "ag-0004",
+      "nilai": 895839414,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Pengkolrejo - Ngrambitan",
+      "agency_id": "ag-0004",
+      "nilai": 861622619,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Fisik Kios Beran",
+      "agency_id": "ag-0004",
+      "nilai": 310002181,
+      "tahun": 2020
+    }
+  ]
+}

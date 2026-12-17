@@ -1,0 +1,91 @@
+{
+  "id": "vd-4744",
+  "nama": "PT. Derap Inaya Solo Raya",
+  "n_kontrak": 16,
+  "total_nilai": 5857194212,
+  "rasio_rata_rata": 0.9185,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 2450606910
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 2225706073
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 719254714
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 461626515
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Biaya Security (Satpam) RSJD Dr. RM. Soedjarwadi Provinsi Jawa Tengah Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 666225700,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Pengamanan Obyek / Tempat Vital",
+      "agency_id": "ag-0033",
+      "nilai": 595000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Biaya Cleaning Service",
+      "agency_id": "ag-0036",
+      "nilai": 568381210,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Pengemudi Kendaraan Operasional Dinas",
+      "agency_id": "ag-0033",
+      "nilai": 564559380,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Operasional (Pengemudi, Pramusaji dan Tenaga Teknisi Listrik)",
+      "agency_id": "ag-0033",
+      "nilai": 480000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "JASA OUTSOURCHING CLEANING SERVISE",
+      "agency_id": "ag-0015",
+      "nilai": 461626515,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Pengemudi Kendaraan  Operasional Dinas",
+      "agency_id": "ag-0033",
+      "nilai": 402536640,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Tenaga Outsourcing Keamanan UPPD Kabupaten Blora",
+      "agency_id": "ag-0036",
+      "nilai": 322000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Tenaga Outsourcing Keamanan UPPD Kabupaten Purworejo",
+      "agency_id": "ag-0036",
+      "nilai": 296000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Keamanan/Security (outsourcing)",
+      "agency_id": "ag-0004",
+      "nilai": 293029338,
+      "tahun": 2020
+    }
+  ]
+}

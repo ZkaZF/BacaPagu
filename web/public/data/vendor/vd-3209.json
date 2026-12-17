@@ -1,0 +1,46 @@
+{
+  "id": "vd-3209",
+  "nama": "CV. SAE JAYA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 2513407178,
+  "rasio_rata_rata": 0.9329,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 2513407178
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang ICU Lama (RSUD Dr. R. Soedjati S)",
+      "agency_id": "ag-0009",
+      "nilai": 1025952431,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Gabah Cadangan Pangan",
+      "agency_id": "ag-0009",
+      "nilai": 586040000,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE DIMORO - KATONG",
+      "agency_id": "ag-0009",
+      "nilai": 395305002,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pertanian Gapoktan Sari Tentrem Desa Banjarejo Kecamatan Gabus",
+      "agency_id": "ag-0009",
+      "nilai": 290117131,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jalan Usaha Tani Gapoktan Kabul Lestari Desa Panunggalan Kecamatan Pulokulon",
+      "agency_id": "ag-0009",
+      "nilai": 215992614,
+      "tahun": 2022
+    }
+  ]
+}

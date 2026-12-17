@@ -1,0 +1,91 @@
+{
+  "id": "vd-1366",
+  "nama": "CV DWI PUTRA",
+  "n_kontrak": 15,
+  "total_nilai": 8795909950,
+  "rasio_rata_rata": 0.9154,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 9,
+      "nilai": 6699028868
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 1271717000
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 568344633
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 256819449
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Getas - Tlogotuwung Kec.Kradenan/Jati",
+      "agency_id": "ag-0004",
+      "nilai": 2247843698,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan wulung - Klatak Kec. Randublatung/Jati",
+      "agency_id": "ag-0004",
+      "nilai": 1088593475,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Nglobo - Blungun Kec. Jiken/Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 955240210,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngroto - Giyanti Kec. Cepu/Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 897448545,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Dan Jembatan Paket 19",
+      "agency_id": "ag-0014",
+      "nilai": 596272000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kadilanggon",
+      "agency_id": "ag-0014",
+      "nilai": 512492000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Rehab Jalan Paving RW 01 dan RW 05 Kel. Karangboyo",
+      "agency_id": "ag-0004",
+      "nilai": 433216739,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengaspalan Hotmix Jalan Dumai Kel. Balun",
+      "agency_id": "ag-0004",
+      "nilai": 360826662,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Konstruksi IPAL",
+      "agency_id": "ag-0029",
+      "nilai": 340794397,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Kentong - Cabean Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 265262944,
+      "tahun": 2022
+    }
+  ]
+}

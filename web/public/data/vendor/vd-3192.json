@@ -1,0 +1,52 @@
+{
+  "id": "vd-3192",
+  "nama": "cv. rowo makmur",
+  "n_kontrak": 6,
+  "total_nilai": 9772405767,
+  "rasio_rata_rata": 0.9899,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 6,
+      "nilai": 9772405767
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab /Pemeliharaan Berkala Jalan Kapulogo - Batas Kabupaten (MGL) (168)",
+      "agency_id": "ag-0029",
+      "nilai": 4427795056,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Long Segment Jl. Soekarno - Hatta (Pekerjaan Non-Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 2113163647,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pringapus - Bowongso Kec. Kalikajar Kab. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 1950769738,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Kapasitas 2 L/dtk Desa Sumbersari Kecamatan Wadaslintang Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 579235090,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 3 L/dtk Desa Pulosaren Kecamatan Kepil Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 415210424,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jaringan Irigasi Ampo Desa Kagungan Kec. Kepil",
+      "agency_id": "ag-0029",
+      "nilai": 286231812,
+      "tahun": 2019
+    }
+  ]
+}

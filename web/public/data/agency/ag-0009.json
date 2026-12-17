@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Grobogan",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 157,
-  "total_nilai": 169487943195,
+  "n_paket": 933,
+  "total_nilai": 1040281526710,
   "skor": 4,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-0680",
-      "nilai": 12809349765,
-      "porsi": 0.0756,
-      "n": 1
+      "vendor_id": "vd-5326",
+      "nilai": 45060058062,
+      "porsi": 0.0433,
+      "n": 4
     },
     {
-      "vendor_id": "vd-0579",
-      "nilai": 10261478597,
-      "porsi": 0.0605,
-      "n": 2
-    },
-    {
-      "vendor_id": "vd-1162",
-      "nilai": 9955715409,
-      "porsi": 0.0587,
+      "vendor_id": "vd-5199",
+      "nilai": 31885327177,
+      "porsi": 0.0307,
       "n": 3
     },
     {
-      "vendor_id": "vd-0092",
-      "nilai": 8109508033,
-      "porsi": 0.0478,
-      "n": 2
+      "vendor_id": "vd-4791",
+      "nilai": 31690909648,
+      "porsi": 0.0305,
+      "n": 5
     },
     {
-      "vendor_id": "vd-0675",
-      "nilai": 5342067088,
-      "porsi": 0.0315,
-      "n": 4
+      "vendor_id": "vd-1835",
+      "nilai": 23491492687,
+      "porsi": 0.0226,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-5472",
+      "nilai": 23381857148,
+      "porsi": 0.0225,
+      "n": 1
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 247,
+      "nilai": 263664705116
+    },
+    {
+      "tahun": 2020,
+      "n": 91,
+      "nilai": 142123081722
+    },
+    {
+      "tahun": 2021,
+      "n": 200,
+      "nilai": 189322640471
+    },
+    {
+      "tahun": 2022,
+      "n": 238,
+      "nilai": 275683156206
+    },
     {
       "tahun": 2023,
       "n": 157,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pembangunan Ruang Operasi,Pembangunan Ruang ICU",
+      "vendor_id": "vd-5472",
+      "nilai": 23381857148,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN RUAS JALAN KEYONGAN - BATAS KAB. SRAGEN R. 205 (Banprov TA 2022)",
+      "vendor_id": "vd-5480",
+      "nilai": 16963457719,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kenteng-Bangsri R.200 (Bantuan Provinsi Tahun Anggaran 2020)",
+      "vendor_id": "vd-5199",
+      "nilai": 16170921920,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Baru Gedung Serbaguna",
+      "vendor_id": "vd-5326",
+      "nilai": 15108554914,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Konstruksi Pembangunan gedung MPP",
+      "vendor_id": "vd-5326",
+      "nilai": 13836567183,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Rumah Sakit Kecamatan Wirosari",
+      "vendor_id": "vd-4791",
+      "nilai": 13759999588,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Baru GOR Type B",
+      "vendor_id": "vd-5326",
+      "nilai": 13237000686,
+      "tahun": 2019
+    },
+    {
       "nama": "Pembangunan Gedung Rawat Inap Kelas Standar (RSUD Dr. R. Soedjati S)",
-      "vendor_id": "vd-0680",
+      "vendor_id": "vd-2169",
       "nilai": 12809349765,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Ruas Jalan Pulokulon - Tuko R.55 Kecamatan Pulokulon Kabupaten Grobogan",
-      "vendor_id": "vd-1162",
-      "nilai": 8606528112,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Monggot-Bangsri R.72 (Bantuan Provinsi Tahun Anggaran 2020)",
+      "vendor_id": "vd-5199",
+      "nilai": 9886157488,
+      "tahun": 2020
     },
     {
-      "nama": "Peningkatan Jalan Ruas Jalan Diponegoro R.310 Kecamatan Purwodadi Kabupaten Grobogan",
-      "vendor_id": "vd-0579",
-      "nilai": 6192111440,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung Kantor Kecamatan Geyer",
-      "vendor_id": "vd-0092",
-      "nilai": 4713323451,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung Kantor Kecamatan Tegowanu",
-      "vendor_id": "vd-0690",
-      "nilai": 4338050357,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Ruas Jalan R. Suprapto Kec. Purwodadi",
-      "vendor_id": "vd-0579",
-      "nilai": 4069367157,
-      "tahun": 2023
-    },
-    {
-      "nama": "PEMBANGUNAN KAMAR RAWAT INAP STANDAR (KRIS) RSUD KI AGENG SELO WIROSARI",
-      "vendor_id": "vd-1109",
-      "nilai": 3663033641,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pengadaan Sapi Peranakan Limousine",
-      "vendor_id": "vd-0381",
-      "nilai": 3423800000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Gedung dan Bangunan",
-      "vendor_id": "vd-0092",
-      "nilai": 3396184582,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Ruas Jalan Temon - Tanggungharjo R.213 Kecamatan Grobogan Kabupaten Grobogan",
-      "vendor_id": "vd-0790",
-      "nilai": 3096536409,
-      "tahun": 2023
+      "nama": "Peningkatan Fungsi Puskesmas Gubug 1 menjadi Rumah Sakit",
+      "vendor_id": "vd-4289",
+      "nilai": 9169999759,
+      "tahun": 2019
     }
   ]
 }

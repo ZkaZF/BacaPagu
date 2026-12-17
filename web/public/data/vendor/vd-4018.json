@@ -1,0 +1,81 @@
+{
+  "id": "vd-4018",
+  "nama": "Zein Perwira Mandiri (CV)",
+  "n_kontrak": 16,
+  "total_nilai": 11304077020,
+  "rasio_rata_rata": 0.7738,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 15,
+      "nilai": 10389077000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 915000020
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan  Karangbawang - Limus",
+      "agency_id": "ag-0020",
+      "nilai": 1435990000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tobong - Kajen",
+      "agency_id": "ag-0020",
+      "nilai": 1287000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Kali Cideng Ruas Jalan Tangkisan - Sindang",
+      "agency_id": "ag-0020",
+      "nilai": 1249019000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Makamdawa Kec. Karanganyar",
+      "agency_id": "ag-0020",
+      "nilai": 1029755000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Purwareja Klampok",
+      "agency_id": "ag-0001",
+      "nilai": 915000020,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Perpustakaan",
+      "agency_id": "ag-0020",
+      "nilai": 785972000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Rumah Dinas Sekda",
+      "agency_id": "ag-0020",
+      "nilai": 649985000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi jaringan irigasi dan rawa DI Pagerandong (DAK) Kec. Kaligondang",
+      "agency_id": "ag-0020",
+      "nilai": 567767000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pepedan - Kedungula Kec. Karangmoncol",
+      "agency_id": "ag-0020",
+      "nilai": 501389000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Canas (DAK) Kec. Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 483003000,
+      "tahun": 2020
+    }
+  ]
+}

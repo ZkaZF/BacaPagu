@@ -1,0 +1,40 @@
+{
+  "id": "vd-3697",
+  "nama": "CV. TIAS JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 3142291798,
+  "rasio_rata_rata": 0.9124,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 4,
+      "nilai": 3142291798
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Saluran Drainase Kramatsari (Jl. Angkatan 66, Jl. AMD Kramatsari, Jl. TeukuUmar)",
+      "agency_id": "ag-0031",
+      "nilai": 1759037579,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan IPAL & Pavingisasi di kawasan technopark Perikanan",
+      "agency_id": "ag-0031",
+      "nilai": 563641708,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Saluran Drainase Pasirsari",
+      "agency_id": "ag-0031",
+      "nilai": 439833157,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab/Pemeliharaan Saluran Pematus Jalan Jl. Barito",
+      "agency_id": "ag-0031",
+      "nilai": 379779354,
+      "tahun": 2019
+    }
+  ]
+}

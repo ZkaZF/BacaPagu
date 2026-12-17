@@ -1,0 +1,50 @@
+{
+  "id": "vd-2957",
+  "nama": "CV. Putra Kencana",
+  "n_kontrak": 4,
+  "total_nilai": 2059159073,
+  "rasio_rata_rata": 0.9441,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 1154857351
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 677041927
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 227259795
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Ki Gede Sebayu Kompleks Balaikota",
+      "agency_id": "ag-0035",
+      "nilai": 801228908,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Pemeliharaan Berkala Jalan (pengaspalan jalan tonggara - margajaya kec.kedungbanteng); Penataan Lingkungan Ruas Jalan Kedungbanteng - Kedungbanteng; Pengaspalan Jalan Karangmalang - Karangmalang, Kab. Tegal, Kedungbanteng, Karangmalang; dan Pengaspalan jalan Ruas jalan Tonggara - Kebandingan",
+      "agency_id": "ag-0026",
+      "nilai": 677041927,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jl. arjuna rt03 rw03, Kota Tegal, Tegal Timur, Slerok",
+      "agency_id": "ag-0035",
+      "nilai": 353628443,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Latasir Kelas A (Hotmix) Jalan di Balai Pengelolaan Jalan Wilayah Tegal 1",
+      "agency_id": "ag-0036",
+      "nilai": 227259795,
+      "tahun": 2021
+    }
+  ]
+}

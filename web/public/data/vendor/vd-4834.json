@@ -1,0 +1,131 @@
+{
+  "id": "vd-4834",
+  "nama": "PT. GELORA NUSANTARA ABADI",
+  "n_kontrak": 23,
+  "total_nilai": 30796919195,
+  "rasio_rata_rata": 0.9411,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 8822738101
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 4582891750
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 3634555353
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 3456498501
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 2281737025
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 2008244513
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 1806111584
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1261566280
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 1149288850
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 1055242849
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 501670730
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 236373659
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Kebersihan (Cleaning Service)",
+      "agency_id": "ag-0024",
+      "nilai": 3605721000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan ( Cleaning Srvice )",
+      "agency_id": "ag-0024",
+      "nilai": 2628880101,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Belanja Jasa Kebersihan (Cleaning Service)",
+      "agency_id": "ag-0024",
+      "nilai": 2588137000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Kebersihan Rumah Sakit",
+      "agency_id": "ag-0026",
+      "nilai": 1919288347,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENGADAAN JASA CLEANING SERVICE",
+      "agency_id": "ag-0029",
+      "nilai": 1806111584,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Kebersihan",
+      "agency_id": "ag-0026",
+      "nilai": 1715267006,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Jasa Kebersihan (Cleaning Service Zona C)",
+      "agency_id": "ag-0036",
+      "nilai": 1690006395,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Kebersihan (Cleaning Service Zona B)",
+      "agency_id": "ag-0036",
+      "nilai": 1683406395,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Keamanan",
+      "agency_id": "ag-0015",
+      "nilai": 1261566280,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Pengelolaan Kebersihan dan Ketertiban Pasar Bintoro",
+      "agency_id": "ag-0008",
+      "nilai": 1188359931,
+      "tahun": 2020
+    }
+  ]
+}

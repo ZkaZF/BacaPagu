@@ -1,0 +1,57 @@
+{
+  "id": "vd-1351",
+  "nama": "CV.DWI HUSADA JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 6692764382,
+  "rasio_rata_rata": 0.989,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 3555795704
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 3136968678
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan gedung Kejaksaan Negeri dan penyediaan sarana prasarana",
+      "agency_id": "ag-0008",
+      "nilai": 2119513060,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Puskesmas Pageruyung",
+      "agency_id": "ag-0013",
+      "nilai": 1799359389,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas Patean",
+      "agency_id": "ag-0013",
+      "nilai": 1337609289,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN LINGKUNGAN KARANGAWEN KEC. KARANGAWEN DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 498750361,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pusat Kesehatan Hewan (PUSKESWAN)",
+      "agency_id": "ag-0008",
+      "nilai": 472132966,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Serba Guna Kec. Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 465399317,
+      "tahun": 2019
+    }
+  ]
+}

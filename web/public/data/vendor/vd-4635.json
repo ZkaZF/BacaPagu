@@ -1,0 +1,34 @@
+{
+  "id": "vd-4635",
+  "nama": "PT. BINA KELUARGA MAKMUR SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 13803567811,
+  "rasio_rata_rata": 0.8559,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 13803567811
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngaran - Telukan",
+      "agency_id": "ag-0014",
+      "nilai": 6165678000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Padangan-Jelobo",
+      "agency_id": "ag-0014",
+      "nilai": 4501364811,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jodipati",
+      "agency_id": "ag-0014",
+      "nilai": 3136525000,
+      "tahun": 2020
+    }
+  ]
+}

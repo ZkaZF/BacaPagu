@@ -1,0 +1,34 @@
+{
+  "id": "vd-1209",
+  "nama": "CV. DEDY BARAKA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 944134099,
+  "rasio_rata_rata": 0.9709,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 944134099
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sarana Penunjang Kegiatan Penangkapan Ikan",
+      "agency_id": "ag-0018",
+      "nilai": 352044000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Genset",
+      "agency_id": "ag-0018",
+      "nilai": 337240000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan Praktek Pelatihan Tenaga Kerja Berbasis Kompetensi",
+      "agency_id": "ag-0018",
+      "nilai": 254850099,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,38 +1,74 @@
 {
   "id": "vd-1364",
-  "nama": "KELAPA GADING",
-  "n_kontrak": 3,
-  "total_nilai": 2534449460,
-  "rasio_rata_rata": 0.944,
+  "nama": "CV.Dwi Perkasa",
+  "n_kontrak": 9,
+  "total_nilai": 9736258662,
+  "rasio_rata_rata": 0.8979,
   "instansi": [
     {
-      "agency_id": "ag-0034",
-      "n": 1,
-      "nilai": 1789716460
+      "agency_id": "ag-0009",
+      "n": 8,
+      "nilai": 8936258662
     },
     {
-      "agency_id": "ag-0014",
-      "n": 2,
-      "nilai": 744733000
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 800000000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Pasar Darurat Pasar Jongke",
-      "agency_id": "ag-0034",
-      "nilai": 1789716460,
+      "nama": "Peningkatan Ruas JAMBON - KARANGANYAR",
+      "agency_id": "ag-0009",
+      "nilai": 1981797673,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Markas Sebelah Timur",
+      "agency_id": "ag-0009",
+      "nilai": 1784753130,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Kantor Kecamatan Bayat",
-      "agency_id": "ag-0014",
-      "nilai": 485000000,
+      "nama": "Peningkatan Jaringan Irigasi DI Pasiraman Kec. Brati (DAK Bidang Irigasi Tahun 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1392619179,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi DI. Kemujan",
-      "agency_id": "ag-0014",
-      "nilai": 259733000,
+      "nama": "Penataan Lingkungan Jalan Menuju ke Pusat Kuliner Jalan Paramedis",
+      "agency_id": "ag-0009",
+      "nilai": 1378956528,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Karangrowo - Bts Boyolali Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 867058607,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Pesayangan Kab. Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 800000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Monggot - Bangsri R.72",
+      "agency_id": "ag-0009",
+      "nilai": 689983583,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Talang DI Simo Kec. Kradenan",
+      "agency_id": "ag-0009",
+      "nilai": 496537382,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Gedung Arsip (lanjutan)",
+      "agency_id": "ag-0009",
+      "nilai": 344552580,
       "tahun": 2023
     }
   ]

@@ -1,0 +1,58 @@
+{
+  "id": "vd-2896",
+  "nama": "CV. PURNA WIJAYA",
+  "n_kontrak": 7,
+  "total_nilai": 5080254481,
+  "rasio_rata_rata": 0.9972,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 7,
+      "nilai": 5080254481
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Mranggen-Bulusari (Ruas No.02) Kab. Demak, DESA MRANGGEN, KECAMATAN MRANGGEN ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 2496973789,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Desa Bedono RW 01 (Lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 725522145,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sumur Dalam Terlindungi Desa Mulyorejo Kec. Demak (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 498465868,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Wonokerto - Tambakbulusan (Ruas no. 24)",
+      "agency_id": "ag-0008",
+      "nilai": 483973652,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Saluran Tersier (JITUT) Dukuh Gendok Desa Balerejo Kecamatan Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 338592786,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngaluran - Bandungrejo Kec. Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 289936087,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Blok Lurahan Desa Gedangalas Kec. Gajah",
+      "agency_id": "ag-0008",
+      "nilai": 246790154,
+      "tahun": 2019
+    }
+  ]
+}

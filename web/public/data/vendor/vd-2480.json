@@ -1,0 +1,50 @@
+{
+  "id": "vd-2480",
+  "nama": "CV. MULIA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 3146960111,
+  "rasio_rata_rata": 0.7924,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1860616234
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 888685477
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 397658400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perkuatan Tebing Sungai Kemiri (Kota Tegal)",
+      "agency_id": "ag-0036",
+      "nilai": 1860616234,
+      "tahun": 2023
+    },
+    {
+      "nama": "Normalisasi Saluran Tegalsari, Kelurahan Tegalsari, Tegal Barat (RT 02 / RW 10)",
+      "agency_id": "ag-0035",
+      "nilai": 579359254,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Cikawin Kec. Banjarharjo (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 397658400,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Perum Sumbodro Asri 1 Panjang 65 m, Sumbodro Asri 2 Panjang 300 m, Sumbodro Asri 3 Panjang 300 m RT 06 RW 04 Kel. Slerok",
+      "agency_id": "ag-0035",
+      "nilai": 309326223,
+      "tahun": 2022
+    }
+  ]
+}

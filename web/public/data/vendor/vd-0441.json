@@ -1,0 +1,57 @@
+{
+  "id": "vd-0441",
+  "nama": "CV. ANDALAN KONSTRUKSI",
+  "n_kontrak": 6,
+  "total_nilai": 3942782566,
+  "rasio_rata_rata": 0.9553,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 2789431603
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1153350963
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan/Peningkatan/Pemeliharaan Sarana/Prasarana Fasilitas Kesehatan : Pembangunan Baru Gedung Kabtor Balabkes dan PAK (DBHCHT)",
+      "agency_id": "ag-0036",
+      "nilai": 1153350963,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bupati Sunarto R.123",
+      "agency_id": "ag-0009",
+      "nilai": 983859920,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. MT. Haryono R. 311",
+      "agency_id": "ag-0009",
+      "nilai": 582506209,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Welahan - Bts Boyolali R. 324",
+      "agency_id": "ag-0009",
+      "nilai": 482477870,
+      "tahun": 2020
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Geyer Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 454553020,
+      "tahun": 2023
+    },
+    {
+      "nama": "Normalisasi Sungai Tundungan Ds Lemahputih Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 286034584,
+      "tahun": 2019
+    }
+  ]
+}

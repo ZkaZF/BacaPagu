@@ -1,0 +1,44 @@
+{
+  "id": "vd-0200",
+  "nama": "cipta jaya teknologi",
+  "n_kontrak": 3,
+  "total_nilai": 9147632190,
+  "rasio_rata_rata": 0.84,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 6511215000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2315047190
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 321370000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Kawasan Alun-alun Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 6511215000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Morongso - Tuwel - Sirampog (142)",
+      "agency_id": "ag-0036",
+      "nilai": 2315047190,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN KUWASEN - BULUNGAN (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 321370000,
+      "tahun": 2022
+    }
+  ]
+}

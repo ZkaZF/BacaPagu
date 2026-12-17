@@ -1,0 +1,76 @@
+{
+  "id": "vd-4977",
+  "nama": "PT. KANA LESTARI MAKMUR",
+  "n_kontrak": 11,
+  "total_nilai": 66690385092,
+  "rasio_rata_rata": 0.9809,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 11,
+      "nilai": 66690385092
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Instalasi Gedung Rawat Jalan Terpadu (DAK Fisik)",
+      "agency_id": "ag-0005",
+      "nilai": 20693797077,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Embung Cabean kunti",
+      "agency_id": "ag-0005",
+      "nilai": 6373736055,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Pasar Ampel",
+      "agency_id": "ag-0005",
+      "nilai": 6242563433,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Penunjang Tahap 2",
+      "agency_id": "ag-0005",
+      "nilai": 5882725420,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Dragan - Lampar",
+      "agency_id": "ag-0005",
+      "nilai": 5167500949,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Bangak-Simo",
+      "agency_id": "ag-0005",
+      "nilai": 4398000628,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan/Revitalisasi Gedung Produksi Di dalam Sentra IKM Kayu Industri Kayu/Meubeler - Desa Manggung Kec. Ngemplak",
+      "agency_id": "ag-0005",
+      "nilai": 4050517835,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Embung Besalen, Desa Jelok, Kecamatan Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 3965250441,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Fisik Lapangan Stadion Disporapar",
+      "agency_id": "ag-0005",
+      "nilai": 3904481704,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Simo-Papringan",
+      "agency_id": "ag-0005",
+      "nilai": 3388748064,
+      "tahun": 2020
+    }
+  ]
+}

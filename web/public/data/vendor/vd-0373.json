@@ -1,0 +1,34 @@
+{
+  "id": "vd-0373",
+  "nama": "cv.alba mas",
+  "n_kontrak": 3,
+  "total_nilai": 6935112988,
+  "rasio_rata_rata": 0.9975,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 6935112988
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENGADAAN PEMBANGUNAN VENUE GOR WONOLELO TAHAP II",
+      "agency_id": "ag-0029",
+      "nilai": 4449625227,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Rake Sanjaya",
+      "agency_id": "ag-0029",
+      "nilai": 1987937694,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan Wilayu - Sumberwulan  Kecamatan selomerto Kabupaten  Wonosobo (  Ruas 83)",
+      "agency_id": "ag-0029",
+      "nilai": 497550067,
+      "tahun": 2019
+    }
+  ]
+}

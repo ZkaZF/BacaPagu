@@ -1,0 +1,64 @@
+{
+  "id": "vd-4867",
+  "nama": "PT. GUMILAR ARTHA SEJAHTERA",
+  "n_kontrak": 8,
+  "total_nilai": 54987707281,
+  "rasio_rata_rata": 0.9839,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 8,
+      "nilai": 54987707281
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Bersalin",
+      "agency_id": "ag-0005",
+      "nilai": 19395394510,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Fisik Kantor Kecamatan Gladagsari",
+      "agency_id": "ag-0005",
+      "nilai": 7652790869,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Guwo-Kalimati (ruas jalan Karanggede-Juwangi)",
+      "agency_id": "ag-0005",
+      "nilai": 5485000305,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Bela Negara",
+      "agency_id": "ag-0005",
+      "nilai": 5317000523,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Rawat Inap tahap 2 dan Fasilitas Umum (DBHCHT)",
+      "agency_id": "ag-0005",
+      "nilai": 4600500516,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Brimob-Tawangsari Kecamatan Teras",
+      "agency_id": "ag-0005",
+      "nilai": 4390000537,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Bangunsari Desa Klakah - Desa Jrakah",
+      "agency_id": "ag-0005",
+      "nilai": 4153000530,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Pasar Nogosari",
+      "agency_id": "ag-0005",
+      "nilai": 3994019491,
+      "tahun": 2019
+    }
+  ]
+}

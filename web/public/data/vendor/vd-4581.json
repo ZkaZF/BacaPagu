@@ -1,0 +1,22 @@
+{
+  "id": "vd-4581",
+  "nama": "PT. BAKRI KARYA SERVISUTAMA",
+  "n_kontrak": 1,
+  "total_nilai": 6471843877,
+  "rasio_rata_rata": 0.9914,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 6471843877
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Jasa Tenaga Outsourcing",
+      "agency_id": "ag-0018",
+      "nilai": 6471843877,
+      "tahun": 2020
+    }
+  ]
+}

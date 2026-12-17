@@ -1,0 +1,62 @@
+{
+  "id": "vd-4556",
+  "nama": "PT. ARUNG SAMUDRA NARESWARA",
+  "n_kontrak": 6,
+  "total_nilai": 17313044980,
+  "rasio_rata_rata": 0.9418,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 13418623006
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3147270500
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 747151474
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REKONSTRUKSI JALAN SENTULAN-TUGU/NGRINGIN",
+      "agency_id": "ag-0024",
+      "nilai": 6050669000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Godegan/Warung Ayu - Kragilan/Grogol",
+      "agency_id": "ag-0024",
+      "nilai": 3658345000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas KUWU - DUMPIL",
+      "agency_id": "ag-0009",
+      "nilai": 3147270500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jambanan - Sembukan",
+      "agency_id": "ag-0024",
+      "nilai": 2081657000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Dadapan - Suwatu (Lanjutan)",
+      "agency_id": "ag-0024",
+      "nilai": 1627952006,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan lapangan Sport tourisme randudongkal",
+      "agency_id": "ag-0019",
+      "nilai": 747151474,
+      "tahun": 2021
+    }
+  ]
+}

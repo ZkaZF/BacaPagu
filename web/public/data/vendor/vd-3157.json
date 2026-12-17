@@ -1,0 +1,76 @@
+{
+  "id": "vd-3157",
+  "nama": "CV RISMA LARASATI",
+  "n_kontrak": 14,
+  "total_nilai": 17430665742,
+  "rasio_rata_rata": 0.8999,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 14,
+      "nilai": 17430665742
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Kolonel Sugiono",
+      "agency_id": "ag-0034",
+      "nilai": 3616317967,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Kontruksi Penataan Koridor KH Dewantoro Sisi Utara",
+      "agency_id": "ag-0034",
+      "nilai": 3062047545,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Konstruksi Pembangunan Taman Anak Cerdas",
+      "agency_id": "ag-0034",
+      "nilai": 2239588242,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan landscape, rain water harvesting & recycle water system dan pekerjaan lain-lain sentra IKM Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 2098574095,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket V",
+      "agency_id": "ag-0034",
+      "nilai": 1452644469,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XII",
+      "agency_id": "ag-0034",
+      "nilai": 908674573,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Lanjutan Lantai 3 Dinas Pendidikan",
+      "agency_id": "ag-0034",
+      "nilai": 842512997,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pos Linmas, Gedung Tempat Gamelan dan Pagar Samping Kecamatan",
+      "agency_id": "ag-0034",
+      "nilai": 841908922,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Rutin / Berkala Citywalk dan Pedestrian",
+      "agency_id": "ag-0034",
+      "nilai": 682034500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Rumah Gamelan",
+      "agency_id": "ag-0034",
+      "nilai": 462939565,
+      "tahun": 2022
+    }
+  ]
+}

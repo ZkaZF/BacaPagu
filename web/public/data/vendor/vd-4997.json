@@ -1,0 +1,39 @@
+{
+  "id": "vd-4997",
+  "nama": "PT. KARUNIA SEJAHTERA KONSULTAN",
+  "n_kontrak": 3,
+  "total_nilai": 630672500,
+  "rasio_rata_rata": 0.8709,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 429752000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 200920500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyesuaian materi teknis, draf raperda, dan peta RDTR Delanggu, Prambanan, Ceper, Jatinom, Tulung, Wedi",
+      "agency_id": "ag-0014",
+      "nilai": 299882000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Indeks Kinerja Sistem Irigasi (IKSI) pada Bidang SDA Wilayah I",
+      "agency_id": "ag-0004",
+      "nilai": 200920500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Buku Laporan",
+      "agency_id": "ag-0014",
+      "nilai": 129870000,
+      "tahun": 2022
+    }
+  ]
+}

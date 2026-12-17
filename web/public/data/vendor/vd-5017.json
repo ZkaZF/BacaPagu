@@ -1,0 +1,77 @@
+{
+  "id": "vd-5017",
+  "nama": "PT. Karya Zirang Utama",
+  "n_kontrak": 6,
+  "total_nilai": 4119539003,
+  "rasio_rata_rata": 0.9748,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 1553254002
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 1079700000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 482900000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 482000001
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 302685000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 219000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Dump Truck",
+      "agency_id": "ag-0006",
+      "nilai": 1553254002,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA MODAL KENDARAAN ANGKUTAN BARANG (TRUCK RODA 6)",
+      "agency_id": "ag-0017",
+      "nilai": 1079700000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan alat-alat angkutan darat bermotor tangki ( air, minyak, tinja )",
+      "agency_id": "ag-0004",
+      "nilai": 482900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Kendaraan Dinas Bermotor Perorangan (Mobil PMKS)",
+      "agency_id": "ag-0026",
+      "nilai": 482000001,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Operasional Mobil Truk",
+      "agency_id": "ag-0035",
+      "nilai": 302685000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Boks",
+      "agency_id": "ag-0007",
+      "nilai": 219000000,
+      "tahun": 2019
+    }
+  ]
+}

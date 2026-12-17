@@ -1,0 +1,57 @@
+{
+  "id": "vd-2273",
+  "nama": "CV.MANDIRI",
+  "n_kontrak": 6,
+  "total_nilai": 4981643272,
+  "rasio_rata_rata": 0.9521,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 3550904722
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 1430738550
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Kalikatir - Jaten Kecamatan Selogiri (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 1761731672,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN KEDUNGGUPIT - SIDOHARJO KECAMATAN SIDOHARJO",
+      "agency_id": "ag-0028",
+      "nilai": 1055725709,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pilang - Kliwonan, Kec. Masaran",
+      "agency_id": "ag-0024",
+      "nilai": 925731479,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rekonstruksi Jalan Cemara",
+      "agency_id": "ag-0024",
+      "nilai": 505007071,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Talud Jembatan Babadan, Desa Banaran, Kecamatan Pracimantoro Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 498466577,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jl. Menur RT 03 RW 04  Joho Lor Kelurahan Giriwono",
+      "agency_id": "ag-0028",
+      "nilai": 234980764,
+      "tahun": 2021
+    }
+  ]
+}

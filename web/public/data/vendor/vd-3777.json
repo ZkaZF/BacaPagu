@@ -1,0 +1,74 @@
+{
+  "id": "vd-3777",
+  "nama": "CV. TRIMITRA MANDIRI",
+  "n_kontrak": 8,
+  "total_nilai": 8644746131,
+  "rasio_rata_rata": 0.9345,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 6,
+      "nilai": 5702006421
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1758450649
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 1184289061
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Plalangan - Ngareanak Kabupaten Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 1919562551,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Kelurahan Plombokan",
+      "agency_id": "ag-0033",
+      "nilai": 1758450649,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Timor Timur",
+      "agency_id": "ag-0035",
+      "nilai": 1184289061,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Pendopo Kab. Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 1149995536,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Lingkungan Pasar Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 970842388,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Rowosari - Gempolsewu",
+      "agency_id": "ag-0013",
+      "nilai": 679004165,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jl. Nolokerto - Protomulyo",
+      "agency_id": "ag-0013",
+      "nilai": 497809106,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Kalisuren - Pakeman",
+      "agency_id": "ag-0013",
+      "nilai": 484792675,
+      "tahun": 2020
+    }
+  ]
+}

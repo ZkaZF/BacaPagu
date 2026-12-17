@@ -1,0 +1,40 @@
+{
+  "id": "vd-2006",
+  "nama": "cv. karya yovara",
+  "n_kontrak": 4,
+  "total_nilai": 2650910795,
+  "rasio_rata_rata": 0.9518,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 2650910795
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN SURUH - SEMAGU",
+      "agency_id": "ag-0023",
+      "nilai": 1729106000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Bawangan, Desa Truko",
+      "agency_id": "ag-0023",
+      "nilai": 434959661,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Tawang II Desa Tawang - Dusun Sarimulyo Desa Ketapang (SSK 006)",
+      "agency_id": "ag-0023",
+      "nilai": 262172084,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan saluran Drainase Jalan Suruh - Semagu",
+      "agency_id": "ag-0023",
+      "nilai": 224673050,
+      "tahun": 2022
+    }
+  ]
+}

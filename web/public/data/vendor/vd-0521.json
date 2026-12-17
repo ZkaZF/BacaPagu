@@ -1,0 +1,52 @@
+{
+  "id": "vd-0521",
+  "nama": "CV ANUGRAH SENTOSA",
+  "n_kontrak": 6,
+  "total_nilai": 5872519195,
+  "rasio_rata_rata": 0.7875,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 6,
+      "nilai": 5872519195
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan gedung Apotik Mardiwaras",
+      "agency_id": "ag-0017",
+      "nilai": 1597285939,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi D.I BERTEK Ds. Dadirejo Kec. Margorejo - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 1376137716,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Tempat Kerja Lainnya Workshop Pelatihan Las Dinas Tenaga Kerja",
+      "agency_id": "ag-0017",
+      "nilai": 858000631,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perkuatan Tanggul Sungai GUNGWEDI Desa Wedarijaksa Kec. Wedarijaksa (Banprov Sarpras)",
+      "agency_id": "ag-0017",
+      "nilai": 735419102,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Brati Desa Brati Kec. Kayen (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 734096767,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Cikal Desa Semerak Kec. Margoyoso (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 571579040,
+      "tahun": 2022
+    }
+  ]
+}

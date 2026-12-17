@@ -1,0 +1,40 @@
+{
+  "id": "vd-1793",
+  "nama": "CV. JATAYU KARYA GEMILANG",
+  "n_kontrak": 4,
+  "total_nilai": 3870397795,
+  "rasio_rata_rata": 0.9028,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 3870397795
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "BELANJA MODAL BANGUNAN GEDUNG KANTOR PENGEMBANGAN GEDUNG UPTD PUSKESMAS PUH PELEM DINAS KESEHATAN KABUPATEN WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 1166497000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 6 - Rehabilitasi Ruang Kelas, Pembangunan Ruang Laboratorium Komputer SMP Negeri 4 Karangtengah dan Rehabilitasi Ruang Kelas SMP Negeri 2 Karangtengah, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 1075197000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 4 - Rehabilitasi Ruang Kelas, Ruang Guru, dan Pembangunan Ruang Laboratorium Komputer SMP Negeri 4 Pracimantoro, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 974186000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Jalan Kabupaten Sub Kegiatan Pengembangan Sarana dan Prasarana Terminal Dishub Kab. Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 654517795,
+      "tahun": 2023
+    }
+  ]
+}

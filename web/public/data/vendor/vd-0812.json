@@ -1,0 +1,67 @@
+{
+  "id": "vd-0812",
+  "nama": "CV.BELLA",
+  "n_kontrak": 6,
+  "total_nilai": 18002430010,
+  "rasio_rata_rata": 0.9365,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 14336000557
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 1767828650
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1317716696
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 580884107
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Simpang Lima",
+      "agency_id": "ag-0009",
+      "nilai": 5937000958,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Trotoar Jl. R suprapto",
+      "agency_id": "ag-0009",
+      "nilai": 4819999976,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Taman  Ir Soekarno",
+      "agency_id": "ag-0009",
+      "nilai": 3578999623,
+      "tahun": 2019
+    },
+    {
+      "nama": "Biaya konstruksi pembangunan ruang rawat inap untuk paru,jantung dan penyakit akibat dampak asap rokok ( tahap 4 )",
+      "agency_id": "ag-0013",
+      "nilai": 1767828650,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Puskesmas Rendeng",
+      "agency_id": "ag-0015",
+      "nilai": 1317716696,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Paving SCJ",
+      "agency_id": "ag-0010",
+      "nilai": 580884107,
+      "tahun": 2020
+    }
+  ]
+}

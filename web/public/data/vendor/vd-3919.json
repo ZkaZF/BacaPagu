@@ -1,0 +1,40 @@
+{
+  "id": "vd-3919",
+  "nama": "CV. WARA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 1025597588,
+  "rasio_rata_rata": 0.9925,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 1025597588
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Drainase Ruas Jalan Temon-Tanggungharjo Kec. Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 293548685,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan drainase ruas jalan Bendoharjo - Kesongo (Bts. Kab Blora) Kec. Gabus",
+      "agency_id": "ag-0009",
+      "nilai": 244040138,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Kandangrejo Kec. Klambu",
+      "agency_id": "ag-0009",
+      "nilai": 244035971,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan talud ruas jalan Sulur - Karangrejo Kec. Gabus",
+      "agency_id": "ag-0009",
+      "nilai": 243972794,
+      "tahun": 2022
+    }
+  ]
+}

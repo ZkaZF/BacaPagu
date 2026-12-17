@@ -1,0 +1,62 @@
+{
+  "id": "vd-0822",
+  "nama": "CV. BERINGIN JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 21245372065,
+  "rasio_rata_rata": 0.8598,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 16272255435
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 4754426630
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 218690000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Rumah Sakit Tipe D Tahap IV (DAU)",
+      "agency_id": "ag-0033",
+      "nilai": 6835680548,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rumah Sakit Type D Tahap III",
+      "agency_id": "ag-0033",
+      "nilai": 6557728000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan ruang rawat inap untuk paru, jantung Dan penyakit akibat dampak asap rokok (tahap 5)",
+      "agency_id": "ag-0013",
+      "nilai": 4309439820,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan pustu kaligawe menjadi puskesmas",
+      "agency_id": "ag-0033",
+      "nilai": 2878846887,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pustu Sojomerto Puskesmas Gemuh I",
+      "agency_id": "ag-0013",
+      "nilai": 444986810,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMPN 1 Kejobong (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 218690000,
+      "tahun": 2023
+    }
+  ]
+}

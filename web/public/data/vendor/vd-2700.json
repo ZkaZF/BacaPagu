@@ -1,0 +1,76 @@
+{
+  "id": "vd-2700",
+  "nama": "CV.PANCURANMAS JAYA",
+  "n_kontrak": 10,
+  "total_nilai": 6770827428,
+  "rasio_rata_rata": 0.8699,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 10,
+      "nilai": 6770827428
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Lamat di Ruas Jalan Dukun-Ngargomulyo",
+      "agency_id": "ag-0016",
+      "nilai": 2233077031,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jaringan Drainase dan Trotoar Lingkungan IKK Kec. Kajoran",
+      "agency_id": "ag-0016",
+      "nilai": 948426481,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan dan Peningkatan Pelengkap Jalan Desa Losari",
+      "agency_id": "ag-0016",
+      "nilai": 622822779,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Irigasi D.I.Siiwil Iwil Ds.Beseran Kec.Kaliangkrik",
+      "agency_id": "ag-0016",
+      "nilai": 488403658,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Selokan Jalan Kabupaten : Drainase Jalan Jambewangi - Muneng",
+      "agency_id": "ag-0016",
+      "nilai": 482588199,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan dan Peningkatan Pelengkap Jalan : Talud Senderan Ruas Jalan Tegalrejo - Pirikan",
+      "agency_id": "ag-0016",
+      "nilai": 481812669,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Saluran Irigasi D.I. Gemawang",
+      "agency_id": "ag-0016",
+      "nilai": 436442211,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan dan Peningkatan Pelengkap Jalan Desa Pogalan",
+      "agency_id": "ag-0016",
+      "nilai": 395251700,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Gayur Desa Kaponan",
+      "agency_id": "ag-0016",
+      "nilai": 392330888,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan BPP Kecamatan Secang",
+      "agency_id": "ag-0016",
+      "nilai": 289671812,
+      "tahun": 2022
+    }
+  ]
+}

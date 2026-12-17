@@ -1,0 +1,88 @@
+{
+  "id": "vd-4961",
+  "nama": "PT. JOGLO MULTI AYU",
+  "n_kontrak": 7,
+  "total_nilai": 150487043862,
+  "rasio_rata_rata": 0.9058,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 51160000000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 28888969488
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 27750000000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 17596941156
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 10740174192
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 9942119026
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 4408840000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan GOR Type B Kabupaten Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 51160000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen Pembangunan Gedung DPRD Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 28888969488,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung (Rumah Sakit Khusus Mata  Provinsi Jawa Tengah)",
+      "agency_id": "ag-0036",
+      "nilai": 27750000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi Pasar Pasar Mebel di Kelurahan Jebres Kecamatan Jebres Kota Surakarta (Bankeu Prov)",
+      "agency_id": "ag-0034",
+      "nilai": 17596941156,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan GOR Tertutup",
+      "agency_id": "ag-0020",
+      "nilai": 10740174192,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Pembangunan Kolam Renang (Tahap 6)",
+      "agency_id": "ag-0030",
+      "nilai": 9942119026,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan (UPTD Puskesmas Tirtomoyo I) subkeg Pembangunan Puskesmas",
+      "agency_id": "ag-0028",
+      "nilai": 4408840000,
+      "tahun": 2021
+    }
+  ]
+}

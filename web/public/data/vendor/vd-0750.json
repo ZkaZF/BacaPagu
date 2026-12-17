@@ -1,0 +1,58 @@
+{
+  "id": "vd-0750",
+  "nama": "CV. BANGUN PERSADA",
+  "n_kontrak": 7,
+  "total_nilai": 7581061474,
+  "rasio_rata_rata": 0.9511,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 7581061474
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ciporos - Cidadap (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 1926597930,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan JL. Bojongsari(283)(Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 1920701797,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Madura - Langensari (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 959713283,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Dayeuluhur - Hanum (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 949887412,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cimencok - Pesahangan(309)(Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 940593239,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sadabumi - Jambu(306)(Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 489812879,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Majingklak - Seukeut (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 393754934,
+      "tahun": 2020
+    }
+  ]
+}

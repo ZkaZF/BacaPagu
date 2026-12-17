@@ -1,0 +1,34 @@
+{
+  "id": "vd-1317",
+  "nama": "CV. DUNIA MULTI KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1557216722,
+  "rasio_rata_rata": 0.9735,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 1557216722
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Rigid Pavement Selatan SD Taruban",
+      "agency_id": "ag-0005",
+      "nilai": 586606712,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Saluran irigasi D.I. Penggung Desa Karangjati Kec. Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 495955248,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Tanjungsari - Sawahan",
+      "agency_id": "ag-0005",
+      "nilai": 474654762,
+      "tahun": 2020
+    }
+  ]
+}

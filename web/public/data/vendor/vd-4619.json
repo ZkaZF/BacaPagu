@@ -1,0 +1,39 @@
+{
+  "id": "vd-4619",
+  "nama": "PT. BETTINDO BINTANG PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 16237797688,
+  "rasio_rata_rata": 0.9499,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 9420320542
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 6817477146
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Theater.",
+      "agency_id": "ag-0011",
+      "nilai": 6817477146,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN BITING - PAGERUKIR  KECAMATAN PURWANTORO",
+      "agency_id": "ag-0028",
+      "nilai": 5535631421,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN CAKARAN - JAJAR DESA SENDANG KECAMATAN WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 3884689121,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-2830",
+  "nama": "CV. PRASASTI",
+  "n_kontrak": 3,
+  "total_nilai": 3554737423,
+  "rasio_rata_rata": 0.9435,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 2620146343
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 934591080
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 23 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 1543257803,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konstruksi Gedung Ruang Ganti dan/ atau Toilet",
+      "agency_id": "ag-0021",
+      "nilai": 1076888540,
+      "tahun": 2020
+    },
+    {
+      "nama": "Normalisasi dan Pembangunan Bangunan Pendukung Sub Sistem Drainase Sigeleng Kec. Brebes Cs",
+      "agency_id": "ag-0006",
+      "nilai": 934591080,
+      "tahun": 2019
+    }
+  ]
+}

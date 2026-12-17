@@ -1,0 +1,45 @@
+{
+  "id": "vd-4895",
+  "nama": "PT. HIBAT DIZA SEMPURNA",
+  "n_kontrak": 4,
+  "total_nilai": 26797278173,
+  "rasio_rata_rata": 0.9664,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 24356772320
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 2440505853
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kamolan - Klopoduwur - Ngliron Kec. Blora/Banjarejo/Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 15458523280,
+      "tahun": 2022
+    },
+    {
+      "nama": "peningkatan jalan galuk - blungun kecamatan kedungtuban/jepon",
+      "agency_id": "ag-0004",
+      "nilai": 4659317445,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ngraho - Ketuan",
+      "agency_id": "ag-0004",
+      "nilai": 4238931595,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ngombak - Prigi R.217 (Bantuan Provinsi Tahun Anggaran 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 2440505853,
+      "tahun": 2020
+    }
+  ]
+}

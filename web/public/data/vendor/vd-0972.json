@@ -1,34 +1,67 @@
 {
   "id": "vd-0972",
-  "nama": "CV. RAFI JAYA BERKARYA",
-  "n_kontrak": 3,
-  "total_nilai": 7282417953,
-  "rasio_rata_rata": 0.9913,
+  "nama": "CV.BRILLIANT PUTRA JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 12045213305,
+  "rasio_rata_rata": 0.869,
   "instansi": [
     {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3599663777
+    },
+    {
       "agency_id": "ag-0004",
-      "n": 3,
-      "nilai": 7282417953
+      "n": 1,
+      "nilai": 3490000000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 2480549640
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 2474999888
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pekerjaan Lanjutan Gedung IBS",
+      "nama": "Belanja Modal Bangunan Gedung Pemotong Hewan - RPH Unggas",
       "agency_id": "ag-0004",
-      "nilai": 5915934146,
-      "tahun": 2023
+      "nilai": 3490000000,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Todanan - Karanganyar Kec. Todanan",
-      "agency_id": "ag-0004",
-      "nilai": 920454921,
-      "tahun": 2023
+      "nama": "Paket Bankeu Penataan Sarana Prasarana Lingkungan Permukiman Kelurahan Bulu Lor",
+      "agency_id": "ag-0033",
+      "nilai": 2474999888,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Ngumbul - Sambeng",
-      "agency_id": "ag-0004",
-      "nilai": 446028886,
-      "tahun": 2023
+      "nama": "Pembangunan Penahan Gelombang PPP Klidanglor (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 2104527729,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN WRINGINPUTIH - KALONGAN (NO. RUAS 10)",
+      "agency_id": "ag-0023",
+      "nilai": 1838240040,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Dermaga Tambat Labuh Pelabuhan Perikanan Mangunharjo",
+      "agency_id": "ag-0036",
+      "nilai": 1495136048,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN DELIK-PABELAN (No. Ruas 48)",
+      "agency_id": "ag-0023",
+      "nilai": 642309600,
+      "tahun": 2021
     }
   ]
 }

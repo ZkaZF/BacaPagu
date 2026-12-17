@@ -1,0 +1,81 @@
+{
+  "id": "vd-2287",
+  "nama": "CV.MANUNGGAL",
+  "n_kontrak": 14,
+  "total_nilai": 7255804361,
+  "rasio_rata_rata": 0.944,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 9,
+      "nilai": 4113815361
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 5,
+      "nilai": 3141989000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan TMP - Karangpule",
+      "agency_id": "ag-0020",
+      "nilai": 1107500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Struktur Jalan Cipaku - Bumisari",
+      "agency_id": "ag-0020",
+      "nilai": 879000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Poros Desa  Paket 1",
+      "agency_id": "ag-0021",
+      "nilai": 697657693,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Poros Desa Jatirejo Kecamatan Kaligesing, Kab. Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 665118941,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 6 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 608886926,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Tridadi  - Sumowono (175)",
+      "agency_id": "ag-0021",
+      "nilai": 577791426,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan  Binangun - Jumbleng",
+      "agency_id": "ag-0020",
+      "nilai": 535500000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Lugosobo Kecamatan Gebang",
+      "agency_id": "ag-0021",
+      "nilai": 458345416,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi jaringan irigasi dan rawa DI Pulus (DAK) Kec. Padamara",
+      "agency_id": "ag-0020",
+      "nilai": 348800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Ngampel Kecamatan Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 322750044,
+      "tahun": 2022
+    }
+  ]
+}

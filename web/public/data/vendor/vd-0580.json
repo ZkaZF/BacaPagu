@@ -1,0 +1,40 @@
+{
+  "id": "vd-0580",
+  "nama": "CV. ARSA MAKMUR",
+  "n_kontrak": 4,
+  "total_nilai": 2300450000,
+  "rasio_rata_rata": 0.8383,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 2300450000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Suwatu",
+      "agency_id": "ag-0024",
+      "nilai": 1410000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya  Rehabilitasi ruang kelas SDN Banyurip 3 Kecamatan Jenar",
+      "agency_id": "ag-0024",
+      "nilai": 381250000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang besertaperabotnya SDN KANDANGSAPI 3 DAK SD 2021",
+      "agency_id": "ag-0024",
+      "nilai": 302250000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang besertaperabotnya SDN GESI 1 DAK SD 2021",
+      "agency_id": "ag-0024",
+      "nilai": 206950000,
+      "tahun": 2021
+    }
+  ]
+}

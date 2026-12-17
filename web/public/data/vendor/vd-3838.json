@@ -1,0 +1,34 @@
+{
+  "id": "vd-3838",
+  "nama": "CV. URIP URUP",
+  "n_kontrak": 3,
+  "total_nilai": 1782515607,
+  "rasio_rata_rata": 0.9795,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 1782515607
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Bank Sampah Induk (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 1169011745,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan  IPAL Biogas",
+      "agency_id": "ag-0005",
+      "nilai": 317099528,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Penjalinan-Tanjungsari",
+      "agency_id": "ag-0005",
+      "nilai": 296404334,
+      "tahun": 2021
+    }
+  ]
+}

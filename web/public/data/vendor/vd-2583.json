@@ -1,0 +1,57 @@
+{
+  "id": "vd-2583",
+  "nama": "CV. NASYA KARYA PERDANA",
+  "n_kontrak": 6,
+  "total_nilai": 10865419966,
+  "rasio_rata_rata": 0.9362,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 7013869659
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 3851550307
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Loram Wetan - Tanjungkarang",
+      "agency_id": "ag-0015",
+      "nilai": 6282619763,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN TUMUT - BUNGU",
+      "agency_id": "ag-0010",
+      "nilai": 1458659992,
+      "tahun": 2019
+    },
+    {
+      "nama": "OVERLAY JL. BRIGJEN KATAMSO",
+      "agency_id": "ag-0010",
+      "nilai": 1424924451,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi PSU Perumahan Muria Indah",
+      "agency_id": "ag-0015",
+      "nilai": 731249896,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN KH YASSIN (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 493405765,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Tempur",
+      "agency_id": "ag-0010",
+      "nilai": 474560099,
+      "tahun": 2022
+    }
+  ]
+}

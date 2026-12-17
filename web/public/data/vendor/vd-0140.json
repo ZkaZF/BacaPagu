@@ -1,0 +1,76 @@
+{
+  "id": "vd-0140",
+  "nama": "BILQIS BERLIANA CONSTRUCTION",
+  "n_kontrak": 12,
+  "total_nilai": 24287602646,
+  "rasio_rata_rata": 0.9748,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 12,
+      "nilai": 24287602646
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Muntung - Jumo (Bankeu)",
+      "agency_id": "ag-0027",
+      "nilai": 4849991505,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan MT. Haryono dan Gatot Subroto (Bankeu)",
+      "agency_id": "ag-0027",
+      "nilai": 4316493931,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan Tleter-Kwarakan (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 3631676349,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Renovasi Gedung Labkesda",
+      "agency_id": "ag-0027",
+      "nilai": 2677753958,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan (Rehabilitasi Puskesmas Kaloran)",
+      "agency_id": "ag-0027",
+      "nilai": 1975248895,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Greges - Banaran (M+)",
+      "agency_id": "ag-0027",
+      "nilai": 1579376000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Jaksa",
+      "agency_id": "ag-0027",
+      "nilai": 1190000008,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Sunggingsari - Glapansari (M)",
+      "agency_id": "ag-0027",
+      "nilai": 1021739000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Aspal Hot Mix AC-WC",
+      "agency_id": "ag-0027",
+      "nilai": 980100000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jangleng - Porot (M)",
+      "agency_id": "ag-0027",
+      "nilai": 891569000,
+      "tahun": 2021
+    }
+  ]
+}

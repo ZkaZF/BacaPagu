@@ -1,0 +1,40 @@
+{
+  "id": "vd-0387",
+  "nama": "CV. ALFREDO PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 3963560131,
+  "rasio_rata_rata": 0.9966,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 3963560131
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bendanpete - Buaran (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1497944294,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Plajan - Lebak (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 997930899,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Karanggondang - Mpurancak",
+      "agency_id": "ag-0010",
+      "nilai": 995186767,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan  Talud Jalan Bawu - Mindahan",
+      "agency_id": "ag-0010",
+      "nilai": 472498171,
+      "tahun": 2020
+    }
+  ]
+}

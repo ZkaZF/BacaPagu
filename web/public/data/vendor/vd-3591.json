@@ -1,0 +1,34 @@
+{
+  "id": "vd-3591",
+  "nama": "CV. SURYA BUNGSU",
+  "n_kontrak": 3,
+  "total_nilai": 2949181704,
+  "rasio_rata_rata": 0.899,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 2949181704
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Jl. Grugu - Ajibarang (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 1845905032,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungreja - Jatisari (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 716433163,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Bojong Kecamatan Kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 386843509,
+      "tahun": 2019
+    }
+  ]
+}

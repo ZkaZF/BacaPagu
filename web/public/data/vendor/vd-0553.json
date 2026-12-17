@@ -1,0 +1,52 @@
+{
+  "id": "vd-0553",
+  "nama": "CV ARIANI BARU",
+  "n_kontrak": 6,
+  "total_nilai": 2218073296,
+  "rasio_rata_rata": 0.853,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 2218073296
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Islam Citepus Jeruklegi (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 646128699,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Tambaksari Kecamatan Kedungreja",
+      "agency_id": "ag-0007",
+      "nilai": 395333400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Pegadingan 02 dan SDN Pegadingan 07 Kec. Cipari (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 359817500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi Jaringan  Irigasi Usaha Tani Desa  Nusajati Kecamatan Sampang",
+      "agency_id": "ag-0007",
+      "nilai": 293116697,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Menganti - Kuripan (Kesugihan)",
+      "agency_id": "ag-0007",
+      "nilai": 286803000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dadap RW. 08 Kelurahan Gumilir",
+      "agency_id": "ag-0007",
+      "nilai": 236874000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-1052",
+  "nama": "cv.cahaya perkasa",
+  "n_kontrak": 3,
+  "total_nilai": 932484297,
+  "rasio_rata_rata": 0.947,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 540000387
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 392483910
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Garasi Mobil Kodim Batang",
+      "agency_id": "ag-0003",
+      "nilai": 392483910,
+      "tahun": 2020
+    },
+    {
+      "nama": ",Pembangunan Masjid Ar-Rahman Gedung Kebudayaan",
+      "agency_id": "ag-0011",
+      "nilai": 300999848,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan sarana dan prasarana gedung kantor atau bangunan lainnya",
+      "agency_id": "ag-0011",
+      "nilai": 239000539,
+      "tahun": 2023
+    }
+  ]
+}

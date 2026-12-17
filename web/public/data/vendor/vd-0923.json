@@ -1,0 +1,39 @@
+{
+  "id": "vd-0923",
+  "nama": "CV.BIN BA'UDIN",
+  "n_kontrak": 3,
+  "total_nilai": 4032635000,
+  "rasio_rata_rata": 0.9643,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2648880000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 1383755000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Ternak Kambing dan Domba",
+      "agency_id": "ag-0036",
+      "nilai": 2648880000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan konstruksi revitalisasi Pasar Wates",
+      "agency_id": "ag-0023",
+      "nilai": 853525000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran dan Trotoar Jl, Kartini Bawen",
+      "agency_id": "ag-0023",
+      "nilai": 530230000,
+      "tahun": 2019
+    }
+  ]
+}

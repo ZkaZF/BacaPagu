@@ -1,0 +1,34 @@
+{
+  "id": "vd-3857",
+  "nama": "CV. VIDIA ANUGERAH ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 875002478,
+  "rasio_rata_rata": 0.926,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 875002478
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Unit Gedung Baru TKN Jepon Kecamatan Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 429394019,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Laboratorium Komputer SMPN",
+      "agency_id": "ag-0004",
+      "nilai": 222841288,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Laboratorium Komputer SMPN",
+      "agency_id": "ag-0004",
+      "nilai": 222767171,
+      "tahun": 2019
+    }
+  ]
+}

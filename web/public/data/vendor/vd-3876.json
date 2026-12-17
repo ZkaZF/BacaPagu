@@ -1,0 +1,40 @@
+{
+  "id": "vd-3876",
+  "nama": "cv. wahana multi wiguna",
+  "n_kontrak": 4,
+  "total_nilai": 3346417706,
+  "rasio_rata_rata": 0.9078,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 3346417706
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Geblug - Candirenggo Kabupaten Kebumen (Banprov)",
+      "agency_id": "ag-0012",
+      "nilai": 2348437890,
+      "tahun": 2022
+    },
+    {
+      "nama": "Hibah JITUT Paket-06 (Kec. Petanahan = Gapoktan Enggal Makmur Ds. Grogolpenatus, Gapoktan Sri Rejeki Ds. Petanahan; Kec. Puring = Gapoktan Dadi Makmur Ds. Arjowinangun)",
+      "agency_id": "ag-0012",
+      "nilai": 484726374,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Perpustakaan, dan Rehabilitasi Ruang Guru Rusak Sedang/Berat Beserta Perabotnya untuk SDN 2 Surorejan Kec. Puring  (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 274962601,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Gedung Puskeswan Kecamatan Alian dan Kecamatan Buayan",
+      "agency_id": "ag-0012",
+      "nilai": 238290841,
+      "tahun": 2021
+    }
+  ]
+}

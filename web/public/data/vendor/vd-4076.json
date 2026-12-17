@@ -1,0 +1,44 @@
+{
+  "id": "vd-4076",
+  "nama": "DZARRIN PUTRA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 11864378253,
+  "rasio_rata_rata": 0.8178,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 9872791053
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1439517600
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 552069600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bedono - Lanjan (Ruas 41) - DAK",
+      "agency_id": "ag-0023",
+      "nilai": 9872791053,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Karanganyar -  Batujamus / Bts. Kab. Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 1439517600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Perluasan SPAM Desa Trukan Kecamatan Pracimantoro",
+      "agency_id": "ag-0028",
+      "nilai": 552069600,
+      "tahun": 2022
+    }
+  ]
+}

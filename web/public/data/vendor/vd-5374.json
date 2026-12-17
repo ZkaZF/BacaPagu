@@ -1,0 +1,22 @@
+{
+  "id": "vd-5374",
+  "nama": "PT SASMITO",
+  "n_kontrak": 1,
+  "total_nilai": 34376041044,
+  "rasio_rata_rata": 0.8792,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 34376041044
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Penataan Kawasan Stadion Mochtar",
+      "agency_id": "ag-0019",
+      "nilai": 34376041044,
+      "tahun": 2019
+    }
+  ]
+}

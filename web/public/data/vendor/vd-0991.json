@@ -1,0 +1,80 @@
+{
+  "id": "vd-0991",
+  "nama": "CV. BUDI MULYO TEHNIK",
+  "n_kontrak": 9,
+  "total_nilai": 22406067148,
+  "rasio_rata_rata": 0.9635,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 6,
+      "nilai": 13162113000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 6552046400
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 2691907748
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Gor Gelarsena",
+      "agency_id": "ag-0014",
+      "nilai": 8520022000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Genset 1000KVA & Automatisasi",
+      "agency_id": "ag-0025",
+      "nilai": 6552046400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pelebaran Jalan Pucangmiliran - Wunut",
+      "agency_id": "ag-0014",
+      "nilai": 1747681000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Stasiun Pompa Panjang Baru",
+      "agency_id": "ag-0031",
+      "nilai": 1352537808,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Stasiun Pompa Klego",
+      "agency_id": "ag-0031",
+      "nilai": 1339369940,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Plaza Kuliner Umbul Jolotundo dan Penataan Lansekap Umbul Jolotundo",
+      "agency_id": "ag-0014",
+      "nilai": 1150000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja barang yang diserahkan kepada masyarakat (Pembangunan lumbung pangan masyarakat, rumah RMU dan lantai jemur)",
+      "agency_id": "ag-0014",
+      "nilai": 790529000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 27",
+      "agency_id": "ag-0014",
+      "nilai": 619631000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 12",
+      "agency_id": "ag-0014",
+      "nilai": 334250000,
+      "tahun": 2023
+    }
+  ]
+}

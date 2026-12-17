@@ -1,0 +1,58 @@
+{
+  "id": "vd-5684",
+  "nama": "RORIN BERDIKARI",
+  "n_kontrak": 7,
+  "total_nilai": 2688236000,
+  "rasio_rata_rata": 0.8307,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 7,
+      "nilai": 2688236000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Dalam Kota Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 672999000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Dalam Kota Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 504000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Pundungrejo - Sambiroto, Kec. Bulu",
+      "agency_id": "ag-0025",
+      "nilai": 361019000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kunden - Ngasinan",
+      "agency_id": "ag-0025",
+      "nilai": 329333000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang perpustakaan rusak sedang beserta perabotnya SMP Negeri 5 Sukoharjo (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 284732000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jatimalang - Palur Kulon, Kec. Mojolaban",
+      "agency_id": "ag-0025",
+      "nilai": 277153000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SMP Negeri 2 Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 259000000,
+      "tahun": 2021
+    }
+  ]
+}

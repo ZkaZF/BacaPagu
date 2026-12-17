@@ -1,0 +1,58 @@
+{
+  "id": "vd-3514",
+  "nama": "CV.Sri Kedaton",
+  "n_kontrak": 7,
+  "total_nilai": 8018042054,
+  "rasio_rata_rata": 0.8494,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 7,
+      "nilai": 8018042054
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pembangunan Gedung Kantor Kecamatan Jaten",
+      "agency_id": "ag-0011",
+      "nilai": 3301340811,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Rest Area Candi Sukuh",
+      "agency_id": "ag-0011",
+      "nilai": 2024462797,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Broadwalk, Plaza Kuliner, Tempat Parkir dan Toilet",
+      "agency_id": "ag-0011",
+      "nilai": 1044504328,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jembatan Denok - Kaliboto",
+      "agency_id": "ag-0011",
+      "nilai": 846677170,
+      "tahun": 2019
+    },
+    {
+      "nama": "pengadaan rehab kolam atau bak induk/calon induk dan rehabilitasi kolam atau bak pemijahan",
+      "agency_id": "ag-0011",
+      "nilai": 313938683,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Kolam dan Bak Pemijahan/Induk/Calon Induk/Larva/Tandon",
+      "agency_id": "ag-0011",
+      "nilai": 270511651,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Desa Lempong Kecamatan Jenawi",
+      "agency_id": "ag-0011",
+      "nilai": 216606614,
+      "tahun": 2020
+    }
+  ]
+}

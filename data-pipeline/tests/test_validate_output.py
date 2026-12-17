@@ -1,6 +1,6 @@
 import json
 
-from validate_output import check_vendor, level, main
+from validate_output import INDIKATOR, check_detail, check_vendor, level, main
 
 
 def test_batas_tingkat():
@@ -52,3 +52,24 @@ def test_vendor_isi_salah_dicatat():
     masalah = []
     check_vendor(vendor, "vendor/vd-1", masalah)
     assert len(masalah) == 4
+
+
+def test_per_tahun_harus_sama_dengan_total(tmp_path):
+    agency = {
+        "id": "ag-1",
+        "nama": "Pemda",
+        "skor": None,
+        "tingkat": None,
+        "n_paket": 5,
+        "total_nilai": 500,
+        "indikator": {
+            nama: {"nilai": None, "skor": None, "n": 0, "status": "data_tidak_tersedia"}
+            for nama in INDIKATOR
+        },
+        "top_vendor": [],
+        "paket_terbesar": [],
+        "per_tahun": [{"tahun": 2022, "n": 2, "nilai": 200}, {"tahun": 2023, "n": 2, "nilai": 200}],
+    }
+    masalah = []
+    check_detail(agency, "agency/ag-1", masalah)
+    assert masalah == ["agency/ag-1: jumlah per_tahun tidak sama dengan n_paket/total_nilai"]

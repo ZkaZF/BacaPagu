@@ -1,0 +1,76 @@
+{
+  "id": "vd-2017",
+  "nama": "cv.kedung jaya",
+  "n_kontrak": 13,
+  "total_nilai": 6491439865,
+  "rasio_rata_rata": 0.9787,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 13,
+      "nilai": 6491439865
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngampon - Gohito Kec. Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 1072433533,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN SPAM DESA TAWANGREJO KEC.KUNDURAN",
+      "agency_id": "ag-0004",
+      "nilai": 965365650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Nglawiyan  Balong  Kec. Blora Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 589763407,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN SPAM DESA NGLANDEYAN KEC. KEDUNGTUBAN",
+      "agency_id": "ag-0004",
+      "nilai": 489673570,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Semambit",
+      "agency_id": "ag-0004",
+      "nilai": 487590448,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan Jaringan Perpipaan Desa Gedongsari Kecamatan Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 456933574,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik pembangunan gedung kantor Kec. Bogorejo (lanjutan)",
+      "agency_id": "ag-0004",
+      "nilai": 451211970,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bradak - Krocok",
+      "agency_id": "ag-0004",
+      "nilai": 439939787,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Aula/Ruang Pertemuan Balai Penyuluhan KB Kec. Kedungtuban  (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 380262982,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Palon Kecamatan Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 293208089,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-1123",
+  "nama": "CV. Cipta karya Dimyati",
+  "n_kontrak": 5,
+  "total_nilai": 3726092975,
+  "rasio_rata_rata": 0.896,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 3726092975
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sidomulyo - Gondoharum (lanjutan)",
+      "agency_id": "ag-0015",
+      "nilai": 1495600847,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Pembuang Greng Kecamatan Mejobo",
+      "agency_id": "ag-0015",
+      "nilai": 869656780,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarpras Pelengkap Makam Mlati Norowito",
+      "agency_id": "ag-0015",
+      "nilai": 655919014,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Balai Penyuluh Pertanian (BPP) Kecamatan Dawe (DAK)",
+      "agency_id": "ag-0015",
+      "nilai": 398430000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Balai Penyuluh KB Kecamatan Bae",
+      "agency_id": "ag-0015",
+      "nilai": 306486334,
+      "tahun": 2020
+    }
+  ]
+}

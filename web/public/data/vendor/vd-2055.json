@@ -1,0 +1,40 @@
+{
+  "id": "vd-2055",
+  "nama": "cvkia",
+  "n_kontrak": 4,
+  "total_nilai": 5049260924,
+  "rasio_rata_rata": 0.9812,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 4,
+      "nilai": 5049260924
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Walen - Batas Semarang",
+      "agency_id": "ag-0005",
+      "nilai": 2155847253,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Teras - Krasak",
+      "agency_id": "ag-0005",
+      "nilai": 1422210196,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tompak-Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 975803442,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Nepen - Tempurrejo",
+      "agency_id": "ag-0005",
+      "nilai": 495400033,
+      "tahun": 2020
+    }
+  ]
+}

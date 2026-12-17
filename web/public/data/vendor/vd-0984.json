@@ -1,0 +1,34 @@
+{
+  "id": "vd-0984",
+  "nama": "CV. BUANA TIRTA",
+  "n_kontrak": 3,
+  "total_nilai": 2393884290,
+  "rasio_rata_rata": 0.8575,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 2393884290
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Sendangagung - Grawan",
+      "agency_id": "ag-0022",
+      "nilai": 1804736257,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 3 KRAGAN (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 295644966,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rumah Singgah",
+      "agency_id": "ag-0022",
+      "nilai": 293503067,
+      "tahun": 2022
+    }
+  ]
+}

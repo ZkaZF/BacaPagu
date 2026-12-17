@@ -1,0 +1,39 @@
+{
+  "id": "vd-4882",
+  "nama": "PT. HARYA DEWA",
+  "n_kontrak": 3,
+  "total_nilai": 42963969572,
+  "rasio_rata_rata": 0.9387,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 33577468246
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 9386501326
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Apung Mas Kumambang",
+      "agency_id": "ag-0002",
+      "nilai": 27958700000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Pagentan   Larangan Kec. Pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 9386501326,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Akses Jembatan Linggamas Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 5618768246,
+      "tahun": 2019
+    }
+  ]
+}

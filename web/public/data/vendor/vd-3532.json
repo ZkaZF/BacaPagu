@@ -1,0 +1,34 @@
+{
+  "id": "vd-3532",
+  "nama": "CV. SUKA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 2687355077,
+  "rasio_rata_rata": 0.9891,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 2687355077
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bahan/Material Pabrikasi",
+      "agency_id": "ag-0029",
+      "nilai": 1216061000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Prasarana Sanitasi - Pengadaan Bahan/Material Pabrikasi",
+      "agency_id": "ag-0029",
+      "nilai": 868615000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan  Material",
+      "agency_id": "ag-0029",
+      "nilai": 602679077,
+      "tahun": 2020
+    }
+  ]
+}

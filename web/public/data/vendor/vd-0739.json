@@ -1,0 +1,56 @@
+{
+  "id": "vd-0739",
+  "nama": "CV. BANGUN JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 7289489975,
+  "rasio_rata_rata": 0.9386,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 5461251972
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1363876782
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 464361221
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Dokoro   Karangasem R. 180",
+      "agency_id": "ag-0009",
+      "nilai": 1877161040,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Jambon   Karanganyar R. 62",
+      "agency_id": "ag-0009",
+      "nilai": 1831969513,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Karangasem   Sumberagung R. 3",
+      "agency_id": "ag-0009",
+      "nilai": 1752121419,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pilang - Menden Kec. Randublatung/Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 1363876782,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Geblok",
+      "agency_id": "ag-0029",
+      "nilai": 464361221,
+      "tahun": 2019
+    }
+  ]
+}

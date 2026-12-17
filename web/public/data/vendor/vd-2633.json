@@ -1,0 +1,52 @@
+{
+  "id": "vd-2633",
+  "nama": "CV. NUR",
+  "n_kontrak": 6,
+  "total_nilai": 8008059000,
+  "rasio_rata_rata": 0.7842,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 6,
+      "nilai": 8008059000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan  Puskesmas Kejobong Tahun 2019",
+      "agency_id": "ag-0020",
+      "nilai": 3799999000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kawasan PFC Tahap 3",
+      "agency_id": "ag-0020",
+      "nilai": 1200000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penggantian Jembatan Kali Kuning Ruas Jalan Kaliori - Margasana",
+      "agency_id": "ag-0020",
+      "nilai": 1100020000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi jaringan irigasi dan rawa D.I. Canas",
+      "agency_id": "ag-0020",
+      "nilai": 830000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Kali Caban Ruas Jalan Panusupan - Bojongsana",
+      "agency_id": "ag-0020",
+      "nilai": 753600000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Hibah Jasa Konstruksi ke BATALIYON",
+      "agency_id": "ag-0020",
+      "nilai": 324440000,
+      "tahun": 2021
+    }
+  ]
+}

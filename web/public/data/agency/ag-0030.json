@@ -3,8 +3,8 @@
   "nama": "Pemda Kota Magelang",
   "tipe": "kota",
   "wilayah": "Jawa Tengah",
-  "n_paket": 53,
-  "total_nilai": 49405590347,
+  "n_paket": 222,
+  "total_nilai": 356334636396,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-0410",
-      "nilai": 5659752012,
-      "porsi": 0.1146,
-      "n": 2
+      "vendor_id": "vd-0014",
+      "nilai": 46505118471,
+      "porsi": 0.1305,
+      "n": 6
     },
     {
-      "vendor_id": "vd-0818",
-      "nilai": 5331670562,
-      "porsi": 0.1079,
+      "vendor_id": "vd-1288",
+      "nilai": 18633765798,
+      "porsi": 0.0523,
+      "n": 6
+    },
+    {
+      "vendor_id": "vd-3401",
+      "nilai": 17749773660,
+      "porsi": 0.0498,
+      "n": 6
+    },
+    {
+      "vendor_id": "vd-4764",
+      "nilai": 16726695016,
+      "porsi": 0.0469,
       "n": 1
     },
     {
-      "vendor_id": "vd-1130",
-      "nilai": 4686872523,
-      "porsi": 0.0949,
-      "n": 2
-    },
-    {
-      "vendor_id": "vd-0073",
-      "nilai": 2913913947,
-      "porsi": 0.059,
-      "n": 2
-    },
-    {
-      "vendor_id": "vd-0576",
-      "nilai": 2470052533,
-      "porsi": 0.05,
+      "vendor_id": "vd-4600",
+      "nilai": 13989146658,
+      "porsi": 0.0393,
       "n": 2
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 75,
+      "nilai": 116067224949
+    },
+    {
+      "tahun": 2020,
+      "n": 23,
+      "nilai": 45708088001
+    },
+    {
+      "tahun": 2021,
+      "n": 45,
+      "nilai": 90096344954
+    },
+    {
+      "tahun": 2022,
+      "n": 26,
+      "nilai": 55057388145
+    },
     {
       "tahun": 2023,
       "n": 53,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
-      "nama": "Fisik Pembangunan Shelter Ngesengan",
-      "vendor_id": "vd-0818",
-      "nilai": 5331670562,
-      "tahun": 2023
+      "nama": "Bangunan Gedung Sederhana - Fisik Pengadaan Bangunan Gedung Kantor DPUPR",
+      "vendor_id": "vd-4764",
+      "nilai": 16726695016,
+      "tahun": 2020
     },
     {
-      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 1- Jl. Beringin II, Jl. Beringin IV, Jl. Apel Timur, Jl. Sunan Kalijaga dan Jl. Ciliwung I",
-      "vendor_id": "vd-0410",
-      "nilai": 4124015175,
-      "tahun": 2023
+      "nama": "Belanja Modal Gedung dan Bangunan BLUD - Bangunan Rumah Sakit Umum - Bangunan Gedung Anggrek (Lt 5,Lt6,Lt 8) - Fisik (BLUD)",
+      "vendor_id": "vd-0014",
+      "nilai": 14081740817,
+      "tahun": 2021
     },
     {
-      "nama": "Fisik Rehabilitasi/Peningkatan Saluran Drainase - Jl. Ngentak Murni, Jl. Sumbing, Jl. Perum Citra Mandiri, Jl. Perum Depkes dan Kelurahan Kedungsari",
-      "vendor_id": "vd-1130",
-      "nilai": 3113550589,
-      "tahun": 2023
+      "nama": "Fisik Pembangunan Gedung Kantor DP4KB Kota Magelang",
+      "vendor_id": "vd-4639",
+      "nilai": 13736144806,
+      "tahun": 2021
     },
     {
-      "nama": "Fisik Pembangunan/Pengembangan Saluran Drainase RW.14 Kampung Malanggaten",
-      "vendor_id": "vd-0073",
-      "nilai": 2465539970,
-      "tahun": 2023
+      "nama": "Fisik Pembangunan Gedung Wanita",
+      "vendor_id": "vd-5236",
+      "nilai": 11661345074,
+      "tahun": 2019
     },
     {
-      "nama": "Fisik Rehabilitasi/Peningkatan Talud Gandekan",
-      "vendor_id": "vd-0576",
-      "nilai": 1947124599,
-      "tahun": 2023
+      "nama": "Fisik Pembangunan Kolam Renang (Tahap 6)",
+      "vendor_id": "vd-4961",
+      "nilai": 9942119026,
+      "tahun": 2019
     },
     {
-      "nama": "Fisik Peningkatan Jalan - Jl. Cempaka",
-      "vendor_id": "vd-0489",
-      "nilai": 1813466920,
-      "tahun": 2023
+      "nama": "fisik penyiapan lahan jalan menuju TPST",
+      "vendor_id": "vd-0014",
+      "nilai": 9572729184,
+      "tahun": 2019
     },
     {
-      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Gelangan (6 Lokasi)",
-      "vendor_id": "vd-1045",
-      "nilai": 1625127595,
-      "tahun": 2023
+      "nama": "Fisik pembangunan gedung kantor Dinas Lingkungan Hidup Kota Magelang",
+      "vendor_id": "vd-4643",
+      "nilai": 8629990523,
+      "tahun": 2020
     },
     {
-      "nama": "Fisik Rehabilitasi/Peningkatan Trotoar dan Saluran Drainase Kota - Kawasan Jl. Suprapto",
-      "vendor_id": "vd-1130",
-      "nilai": 1573321934,
-      "tahun": 2023
+      "nama": "Konstruksi DAK Fisik Gedung IKM Center",
+      "vendor_id": "vd-3401",
+      "nilai": 8107784766,
+      "tahun": 2022
     },
     {
-      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 2- Jl. Serayu Timur, Jl. Sepur, Jl. Lokomotif, Jl. Mahakam, Jl. Kali Manggis, Jl. Sutoyo, Jl. Potrobangsan I s/d IV dan Jl. Aloon-Aloon Selatan",
-      "vendor_id": "vd-0410",
-      "nilai": 1535736837,
-      "tahun": 2023
+      "nama": "Fisik Peningkatan Jalan Paket 1 (DAK)",
+      "vendor_id": "vd-4600",
+      "nilai": 7453422944,
+      "tahun": 2019
     },
     {
-      "nama": "Fisik Pembangunan Rehabilitasi Rumah Singgah Sosial Jalan Jendral Sudirman, Kelurahan Magersari, Kecamatan Magelang Selatan, Kota Magelang",
-      "vendor_id": "vd-1086",
-      "nilai": 1470061081,
-      "tahun": 2023
+      "nama": "Fisik Pembangunan Gedung Inspektorat Kota Magelang",
+      "vendor_id": "vd-5604",
+      "nilai": 6893395576,
+      "tahun": 2019
     }
   ]
 }

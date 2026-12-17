@@ -1,40 +1,96 @@
 {
   "id": "vd-1354",
-  "nama": "karya jaya",
-  "n_kontrak": 4,
-  "total_nilai": 3583182863,
-  "rasio_rata_rata": 0.9147,
+  "nama": "CV. DWI KARYA",
+  "n_kontrak": 16,
+  "total_nilai": 18213418246,
+  "rasio_rata_rata": 0.9765,
   "instansi": [
     {
-      "agency_id": "ag-0028",
-      "n": 4,
-      "nilai": 3583182863
+      "agency_id": "ag-0008",
+      "n": 10,
+      "nilai": 15862826963
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 931249538
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 703000000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 398878772
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 317462973
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Paket 7 - Rehabilitasi Ruang Kelas, Ruang Perpustakaan, Pembangunan PSB Pendidikan Inklusif, Pembangunan Ruang Laboratorium Komputer SMP Negeri 4 Purwantoro dan Pembangunan Toilet (Jamban) SMP Negeri 2 Purwantoro, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
-      "agency_id": "ag-0028",
-      "nilai": 1400000000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Pasir - Turirejo Kabupaten Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 2496560718,
+      "tahun": 2020
     },
     {
-      "nama": "Paket 1 - Rehabilitasi Ruang Kelas, Ruang TU, Ruang UKS dan Pembangunan Toilet (Jamban) SMP Negeri 2 Selogiri, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
-      "agency_id": "ag-0028",
-      "nilai": 1050000000,
-      "tahun": 2023
+      "nama": "PENINGKATAN JALAN PASIR-TURIREJO KABUPATEN DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1997922371,
+      "tahun": 2021
     },
     {
-      "nama": "Paket 8 - Pembangunan Toilet (Jamban) SMP Negeri 2 Ngadirojo, dan Rehabilitasi Ruang Kelas, Pembangunan Toilet (Jamban), Pembangunan Ruang UKS SMP Negeri 1 Slogohimo, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
-      "agency_id": "ag-0028",
-      "nilai": 769515975,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Ngegot - Rejosari Kab. Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1997677049,
+      "tahun": 2020
     },
     {
-      "nama": "PAKET 7 DAK - Rehabilitasi Ruang Kelas SDN 1 Ronggojati Kec. Batuwarno Keg. DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2023",
-      "agency_id": "ag-0028",
-      "nilai": 363666888,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Bungo - Tempel Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1996484806,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bengkal - Pasir Kabupaten Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1496794637,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngegot - Rejosari Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1446969372,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruwit - Gojoyo (Ruas No. 117)",
+      "agency_id": "ag-0008",
+      "nilai": 1436997040,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jungsemi - Rejosari Kab. Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 997870876,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kenduren - Tempel Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997787147,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Buko - Kenduren Kabupaten Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997762947,
+      "tahun": 2019
     }
   ]
 }

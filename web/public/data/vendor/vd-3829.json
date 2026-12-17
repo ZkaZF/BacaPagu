@@ -1,0 +1,76 @@
+{
+  "id": "vd-3829",
+  "nama": "CV. UNGARAN MAS",
+  "n_kontrak": 10,
+  "total_nilai": 3680810256,
+  "rasio_rata_rata": 0.9239,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 10,
+      "nilai": 3680810256
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi DI. Sigatot Kec. Bawen",
+      "agency_id": "ag-0023",
+      "nilai": 551407000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kenteng T",
+      "agency_id": "ag-0023",
+      "nilai": 512718680,
+      "tahun": 2023
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur DalamTerlindungi/Broncaptering Desa Bergas Kidul Kec. Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 471419409,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Bergas Lor Kec. Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 368118284,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Gebugan Kec. Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 364989552,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Tegalrejo Kec. Tengaran",
+      "agency_id": "ag-0023",
+      "nilai": 334073380,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI. Siklampok",
+      "agency_id": "ag-0023",
+      "nilai": 295644321,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan broncaptering Desa Keji Ungaran Barat",
+      "agency_id": "ag-0023",
+      "nilai": 283276756,
+      "tahun": 2021
+    },
+    {
+      "nama": "PSAB. Ds. Penawangan Kec. Pringapus",
+      "agency_id": "ag-0023",
+      "nilai": 259726000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Petet Kecamatan Pringapus Kabupaten Semarang (No. DI 233)",
+      "agency_id": "ag-0023",
+      "nilai": 239436874,
+      "tahun": 2020
+    }
+  ]
+}

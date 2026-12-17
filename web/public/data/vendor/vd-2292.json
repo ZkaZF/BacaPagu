@@ -1,0 +1,46 @@
+{
+  "id": "vd-2292",
+  "nama": "CV. MANUNGGAL JAYA SATU",
+  "n_kontrak": 5,
+  "total_nilai": 4602840192,
+  "rasio_rata_rata": 0.9956,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 5,
+      "nilai": 4602840192
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Kali Tuntang Lama (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1996694962,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Kali Menyong Kec. Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 965231004,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Karangsono-Candisari Mranggen Demak",
+      "agency_id": "ag-0008",
+      "nilai": 669338541,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Stasiun Pompa Pengendali Banjir Desa Sayung Kecamatan Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 487862817,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Kali Dolog",
+      "agency_id": "ag-0008",
+      "nilai": 483712868,
+      "tahun": 2020
+    }
+  ]
+}

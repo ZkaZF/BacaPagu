@@ -1,0 +1,34 @@
+{
+  "id": "vd-3730",
+  "nama": "CV. TIRTA MAKMUR SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 3706696000,
+  "rasio_rata_rata": 0.9572,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 3706696000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN KAIBON - KALIWUNGU",
+      "agency_id": "ag-0023",
+      "nilai": 1778254000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Getasan (Makam Candimulyo) Desa Getasan - Dusun Gedad, Dusun Curug Desa Wates - Dusun Madu, Dusun Kaliduren Desa Batur (GTS 004)",
+      "agency_id": "ag-0023",
+      "nilai": 980559000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan konstruksi revitalisasi Pasar Padaan",
+      "agency_id": "ag-0023",
+      "nilai": 947883000,
+      "tahun": 2019
+    }
+  ]
+}

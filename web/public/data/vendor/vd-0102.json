@@ -1,0 +1,64 @@
+{
+  "id": "vd-0102",
+  "nama": "azcoindo prima",
+  "n_kontrak": 8,
+  "total_nilai": 7495059767,
+  "rasio_rata_rata": 0.9671,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 7495059767
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Longsoran Sungai Dk.Taman Etan Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 2120779944,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jetak - Karanggeneng Kec. Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 1401281982,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Bendung Gerak Gumeng Desa Tanggel Kec. Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 1385385809,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor TK",
+      "agency_id": "ag-0004",
+      "nilai": 918507678,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Pengkolrejo Kec. Japah (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 504940470,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Lego Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 461461732,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Bor Kapasitas 1,5 L/dtk Desa Tamanrejo Kec. Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 365365043,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Kapasitas 1,5 L/dtk Desa Kembang Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 337337109,
+      "tahun": 2019
+    }
+  ]
+}

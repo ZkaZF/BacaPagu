@@ -1,0 +1,39 @@
+{
+  "id": "vd-5390",
+  "nama": "PT. SELO PROGO SAKTI",
+  "n_kontrak": 3,
+  "total_nilai": 19234403954,
+  "rasio_rata_rata": 0.8881,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 16257799954
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 2976604000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN   JALAN NGADIROYO - NGELO KECAMATAN NGUNTORONADI / JATIROTO",
+      "agency_id": "ag-0028",
+      "nilai": 8489828732,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN KARANGLOR - BERO (LANJUTAN) KEC. MANYARAN",
+      "agency_id": "ag-0028",
+      "nilai": 7767971222,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Songgorunggi - Malangsari",
+      "agency_id": "ag-0025",
+      "nilai": 2976604000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-5485",
+  "nama": "PT SURYA MEDIKA MULIA SARI",
+  "n_kontrak": 4,
+  "total_nilai": 11684410090,
+  "rasio_rata_rata": 0.9633,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 10708749200
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 975660890
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Tender Cepat Gas Medis RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 3983892000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Gas Medis RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2020",
+      "agency_id": "ag-0036",
+      "nilai": 3584137200,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Gas Medis RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 3140720000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Gas Medis Ruang OK",
+      "agency_id": "ag-0005",
+      "nilai": 975660890,
+      "tahun": 2020
+    }
+  ]
+}

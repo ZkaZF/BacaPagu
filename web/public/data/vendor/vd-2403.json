@@ -1,0 +1,46 @@
+{
+  "id": "vd-2403",
+  "nama": "CV. MITRA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 4880620350,
+  "rasio_rata_rata": 0.9356,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 4880620350
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 4 Satu Atap Gubug,Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkatkerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 4 Satu Atap Gubug,Rehabilitasi ruang laboratorium komputer dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 4 Satu Atap Gubug,Rehabilitasi ruang perpustakaan dengan tingkat kerusakan minimal sedang besertaperabotnya (DAK FISIK) SMPN 4 Satu Atap Gubug,Rehabilitasi ruang tata usaha dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 4 Satu Atap Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 1827919512,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dan Ruang Guru dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMP SMPN 1 Tanggungharjo",
+      "agency_id": "ag-0009",
+      "nilai": 1431784364,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Avour Ploso Desa Trisari Kecamatan Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 826848362,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruas Jalan Tambakan   Baturagung Kecamatan Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 484602685,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS SDN KLITIKAN KEC. KEDUNGJATI (DAU)",
+      "agency_id": "ag-0009",
+      "nilai": 309465427,
+      "tahun": 2022
+    }
+  ]
+}

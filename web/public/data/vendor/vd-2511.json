@@ -1,0 +1,34 @@
+{
+  "id": "vd-2511",
+  "nama": "CV. MUNZAROH INDAH",
+  "n_kontrak": 3,
+  "total_nilai": 1156291391,
+  "rasio_rata_rata": 0.997,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 1156291391
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 2 Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 538300837,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Guru SMP Negeri 2 Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 319000723,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Guru SMP Negeri 2 Karangawen",
+      "agency_id": "ag-0008",
+      "nilai": 298989831,
+      "tahun": 2021
+    }
+  ]
+}

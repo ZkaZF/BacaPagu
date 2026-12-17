@@ -1,0 +1,57 @@
+{
+  "id": "vd-3933",
+  "nama": "CV.WEGANDA SRI CAHYA",
+  "n_kontrak": 6,
+  "total_nilai": 1425865976,
+  "rasio_rata_rata": 0.929,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 1152820435
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 273045541
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan Ruang Operasi dan ICU",
+      "agency_id": "ag-0009",
+      "nilai": 437305000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Pembangunan Gedung Rawat Inap Kelas Standar (RSUD Dr. R. Soedjati S)",
+      "agency_id": "ag-0009",
+      "nilai": 381201750,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Pengawasan Rehabilitasi RSUD Ki Ageng Gatas Pendowo DAK Fisik Peningkatan Sistem Kesehatan TA. 2022",
+      "agency_id": "ag-0009",
+      "nilai": 186313500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perencanaan Pembangunan Rumah Sakit Bhayangkara",
+      "agency_id": "ag-0015",
+      "nilai": 179629141,
+      "tahun": 2022
+    },
+    {
+      "nama": "BELANJA MODAL JASA PENGAWAS III (SDN 2 KARANGREJO KEC. GABUS, SDN 2 TUNGGULREJO KEC. GABUS, SDN 3 KEYONGAN KEC. GABUS, SDN 4 BENDOHARJO KEC. GABUS, SDN 4 PANDANHARUM KEC. GABUS, SDN 2 KALANGDOSARI KEC. NGARINGAN)",
+      "agency_id": "ag-0009",
+      "nilai": 148000185,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Pengawasan Teknis Pembangunan Gedung",
+      "agency_id": "ag-0015",
+      "nilai": 93416400,
+      "tahun": 2021
+    }
+  ]
+}

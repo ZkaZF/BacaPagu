@@ -1,0 +1,40 @@
+{
+  "id": "vd-5219",
+  "nama": "PT. PANJI PUTRA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 11821794712,
+  "rasio_rata_rata": 0.9096,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 11821794712
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Belanja Jasa Tenaga Teknis / Pramu Kantor Setda Kegiatan Penyediaan Jasa Peralatan dan Perlengkapan Kantor Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 3780933200,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan (Cleaning Service)",
+      "agency_id": "ag-0036",
+      "nilai": 3175488632,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan 10 Bulan",
+      "agency_id": "ag-0036",
+      "nilai": 2496560680,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pekerjaan Belanja Jasa Kebersihan / Cleaning Service Kebersihan Kantor Setda Kegiatan Penyediaan Jasa Kebersihan Kantor Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 2368812200,
+      "tahun": 2020
+    }
+  ]
+}

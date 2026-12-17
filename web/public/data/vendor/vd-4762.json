@@ -1,0 +1,55 @@
+{
+  "id": "vd-4762",
+  "nama": "PT Duta Cemerlang Motors",
+  "n_kontrak": 4,
+  "total_nilai": 3000627001,
+  "rasio_rata_rata": 0.9667,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1188000000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 748827000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 688800001
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 375000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Kendaraan Bermotor Khusus Mobil Tangki Air",
+      "agency_id": "ag-0019",
+      "nilai": 1188000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Dump Truck",
+      "agency_id": "ag-0001",
+      "nilai": 748827000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Jabatan- Belanja kendaraan dinas roda empat ( Truk tanki dan truk tinja )",
+      "agency_id": "ag-0009",
+      "nilai": 688800001,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Dump Truck",
+      "agency_id": "ag-0004",
+      "nilai": 375000000,
+      "tahun": 2019
+    }
+  ]
+}

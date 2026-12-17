@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Magelang",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 57,
-  "total_nilai": 144871306266,
+  "n_paket": 403,
+  "total_nilai": 616543350528,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1450",
-      "nilai": 30202652596,
-      "porsi": 0.2085,
+      "vendor_id": "vd-3574",
+      "nilai": 48624575017,
+      "porsi": 0.0789,
+      "n": 14
+    },
+    {
+      "vendor_id": "vd-4838",
+      "nilai": 37536467369,
+      "porsi": 0.0609,
       "n": 1
     },
     {
-      "vendor_id": "vd-0040",
-      "nilai": 17246974440,
-      "porsi": 0.1191,
-      "n": 3
-    },
-    {
-      "vendor_id": "vd-1134",
-      "nilai": 16957858132,
-      "porsi": 0.1171,
-      "n": 3
-    },
-    {
-      "vendor_id": "vd-0263",
-      "nilai": 14967732567,
-      "porsi": 0.1033,
-      "n": 3
-    },
-    {
-      "vendor_id": "vd-1140",
-      "nilai": 10437968277,
-      "porsi": 0.072,
+      "vendor_id": "vd-5465",
+      "nilai": 33740683552,
+      "porsi": 0.0547,
       "n": 4
+    },
+    {
+      "vendor_id": "vd-3558",
+      "nilai": 32650434644,
+      "porsi": 0.053,
+      "n": 11
+    },
+    {
+      "vendor_id": "vd-0133",
+      "nilai": 31555907374,
+      "porsi": 0.0512,
+      "n": 14
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 147,
+      "nilai": 177843994932
+    },
+    {
+      "tahun": 2020,
+      "n": 44,
+      "nilai": 49906565833
+    },
+    {
+      "tahun": 2021,
+      "n": 75,
+      "nilai": 135871397269
+    },
+    {
+      "tahun": 2022,
+      "n": 80,
+      "nilai": 108050086228
+    },
     {
       "tahun": 2023,
       "n": 57,
@@ -74,63 +94,63 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pembangunan RSU Merah Putih",
+      "vendor_id": "vd-4838",
+      "nilai": 37536467369,
+      "tahun": 2021
+    },
+    {
       "nama": "Belanja Modal Bangunan Gedung Tempat Olahraga Pembangunan GOR Keg Sarana Prasarana Olahraga",
-      "vendor_id": "vd-1450",
+      "vendor_id": "vd-4573",
       "nilai": 30202652596,
       "tahun": 2023
     },
     {
+      "nama": "Renovasi dan Penataan Gedung Rawat Jalan RSUD Muntilan",
+      "vendor_id": "vd-4605",
+      "nilai": 26170085000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyempurnaan Pembangunan RSUD Tipe B",
+      "vendor_id": "vd-4958",
+      "nilai": 15968619054,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Salam-Kaligesik (Bangub)",
+      "vendor_id": "vd-5465",
+      "nilai": 15664850680,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Kali Putih di Ruas Jalan Srumbung - Jurangjero",
+      "vendor_id": "vd-5481",
+      "nilai": 12156482440,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Biru di Ruas Jalan Bandongan-Salamkanci",
+      "vendor_id": "vd-3574",
+      "nilai": 11578053320,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN JEMBATAN KEDUNGINGAS DI RUAS JALAN PAKELAN - SALAMKANCI",
+      "vendor_id": "vd-5465",
+      "nilai": 11040533193,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja pembangunan labkes dan Pembangunan gedung IFK",
+      "vendor_id": "vd-4930",
+      "nilai": 10168756652,
+      "tahun": 2021
+    },
+    {
       "nama": "Penataan Sarana Prasarana Daya Tarik Wisata Taman Wisata Air Kalibening",
-      "vendor_id": "vd-0040",
+      "vendor_id": "vd-0133",
       "nilai": 9953936336,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung Kantor Kecamatan Sawangan",
-      "vendor_id": "vd-1134",
-      "nilai": 7617000000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Tegalrejo",
-      "vendor_id": "vd-1134",
-      "nilai": 6931073507,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Gedung Kantor Kecamatan Srumbung",
-      "vendor_id": "vd-0263",
-      "nilai": 6681780827,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Daleman - Sumurarum",
-      "vendor_id": "vd-0410",
-      "nilai": 6674873603,
-      "tahun": 2023
-    },
-    {
-      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Secang",
-      "vendor_id": "vd-0040",
-      "nilai": 6419538104,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Jembatan Desa Paten, Kec. Dukun",
-      "vendor_id": "vd-0735",
-      "nilai": 5714438000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Jambu - Krambetan, Dsn Demesan, Girirejo, Tempuran",
-      "vendor_id": "vd-0263",
-      "nilai": 5460675800,
-      "tahun": 2023
-    },
-    {
-      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Bandongan",
-      "vendor_id": "vd-1102",
-      "nilai": 5441587880,
       "tahun": 2023
     }
   ]

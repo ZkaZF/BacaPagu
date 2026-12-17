@@ -1,0 +1,44 @@
+{
+  "id": "vd-1184",
+  "nama": "CV. DANADYAKSA PUTRA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 3212000000,
+  "rasio_rata_rata": 0.8628,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1735000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 997000000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 480000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Gejos - Tlagasana",
+      "agency_id": "ag-0019",
+      "nilai": 1735000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Latasir Kelas A (Hotmix) Jalan di Balai Pengelolaan Jalan Wilayah Tegal 1",
+      "agency_id": "ag-0036",
+      "nilai": 997000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor, Gedung Kesehatan, Gedung Pendidikan, Gedung Olahraga, Gudang, Tempat Parkir, dll (Balai KB Kec. Pecalungan)",
+      "agency_id": "ag-0003",
+      "nilai": 480000000,
+      "tahun": 2023
+    }
+  ]
+}

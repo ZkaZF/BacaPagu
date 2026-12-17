@@ -1,0 +1,69 @@
+{
+  "id": "vd-4261",
+  "nama": "KATA JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 8910255950,
+  "rasio_rata_rata": 0.8658,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 6,
+      "nilai": 5172244728
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3738011222
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan GARUNG LOR GETASSRABI KAB. KUDUS",
+      "agency_id": "ag-0015",
+      "nilai": 2958000315,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 6 Di Kabupaten Kudus (SMAN 1 Bae dan SMAN 2 Bae) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 2205775984,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Al Falah Winong Dan SMK Bani Muslim Kab. Pati DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1532235238,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jalan SMA 1 Bae - Megawon",
+      "agency_id": "ag-0015",
+      "nilai": 617133642,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Gorong-Gorong Jalan Bulung Kulon - Dukuh Karangrowo",
+      "agency_id": "ag-0015",
+      "nilai": 528882277,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas, Rehabilitasi Sedang/Berat Perpustakaan dan Rehabilitasi Sedang/ Berat Laboratorium SD 3 DEMAAN",
+      "agency_id": "ag-0015",
+      "nilai": 439684526,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Lingkar Tenggara - Jepang Pendem (Lanjutan)",
+      "agency_id": "ag-0015",
+      "nilai": 353716600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 2 Getas Pejaten",
+      "agency_id": "ag-0015",
+      "nilai": 274827368,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2758",
+  "nama": "CV. PERFECTA NUSA",
+  "n_kontrak": 3,
+  "total_nilai": 6143844078,
+  "rasio_rata_rata": 0.8963,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 6143844078
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan / Rehabilitasi Gedung / bangunan Puskesmas Pagiyanten",
+      "agency_id": "ag-0026",
+      "nilai": 4194339831,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cilongok Tembongwah Ruas Jalan Cilongok - Diwung Kec. Balapulang",
+      "agency_id": "ag-0026",
+      "nilai": 1455205836,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Gambrik",
+      "agency_id": "ag-0026",
+      "nilai": 494298411,
+      "tahun": 2019
+    }
+  ]
+}

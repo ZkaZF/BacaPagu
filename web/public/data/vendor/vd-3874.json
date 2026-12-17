@@ -1,0 +1,52 @@
+{
+  "id": "vd-3874",
+  "nama": "CV. WAHANA KRIYA",
+  "n_kontrak": 6,
+  "total_nilai": 5745315050,
+  "rasio_rata_rata": 0.9811,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 5745315050
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pakan Itik Taman Ternak Banyubiru",
+      "agency_id": "ag-0036",
+      "nilai": 1768450000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Pakan Itik Taman Ternak Banyubiru",
+      "agency_id": "ag-0036",
+      "nilai": 1723815550,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pakan Jadi Itik Dewasa",
+      "agency_id": "ag-0036",
+      "nilai": 688864500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pakan kelinci Taman Ternak Balekambang, Bandungan dan Kopeng",
+      "agency_id": "ag-0036",
+      "nilai": 675750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pakan Selfmix Itik Banyubiru",
+      "agency_id": "ag-0036",
+      "nilai": 668085000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Pakan Ternak Kelinci",
+      "agency_id": "ag-0036",
+      "nilai": 220350000,
+      "tahun": 2022
+    }
+  ]
+}

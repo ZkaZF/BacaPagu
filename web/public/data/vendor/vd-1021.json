@@ -1,0 +1,39 @@
+{
+  "id": "vd-1021",
+  "nama": "CV. CAHAYA ADHI SURYA",
+  "n_kontrak": 3,
+  "total_nilai": 1812268954,
+  "rasio_rata_rata": 0.8652,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 1128801600
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 683467354
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Trotoar dan Drainase Jl. A.Yani Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 696820000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Datar - Sumpinghayu (Dayeuhluhur), Peningkatan Jalan Sumpinghayu - Jambu (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 683467354,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan dan Pelebaran Jalan, Ruas Jalan Gondang-Kemiri (Dk. Gunungpring - Dk. Kemlaka) Kec. Subah",
+      "agency_id": "ag-0003",
+      "nilai": 431981600,
+      "tahun": 2022
+    }
+  ]
+}

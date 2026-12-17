@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Demak",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 11,
-  "total_nilai": 11864818447,
+  "n_paket": 743,
+  "total_nilai": 932240908369,
   "skor": 73,
   "tingkat": "tinggi",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1358",
-      "nilai": 5168888168,
-      "porsi": 0.4356,
-      "n": 1
+      "vendor_id": "vd-5395",
+      "nilai": 142170394268,
+      "porsi": 0.1525,
+      "n": 8
     },
     {
-      "vendor_id": "vd-1263",
-      "nilai": 2275454782,
-      "porsi": 0.1918,
-      "n": 1
+      "vendor_id": "vd-4960",
+      "nilai": 58528134876,
+      "porsi": 0.0628,
+      "n": 6
     },
     {
-      "vendor_id": "vd-1092",
-      "nilai": 1463651103,
-      "porsi": 0.1234,
-      "n": 2
+      "vendor_id": "vd-5563",
+      "nilai": 56485481011,
+      "porsi": 0.0606,
+      "n": 9
     },
     {
-      "vendor_id": "vd-0632",
-      "nilai": 638095151,
-      "porsi": 0.0538,
-      "n": 2
+      "vendor_id": "vd-5284",
+      "nilai": 32262527879,
+      "porsi": 0.0346,
+      "n": 5
     },
     {
-      "vendor_id": "vd-0474",
-      "nilai": 593291075,
-      "porsi": 0.05,
-      "n": 1
+      "vendor_id": "vd-1555",
+      "nilai": 29843993689,
+      "porsi": 0.032,
+      "n": 8
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 197,
+      "nilai": 317864890018
+    },
+    {
+      "tahun": 2020,
+      "n": 153,
+      "nilai": 181686389965
+    },
+    {
+      "tahun": 2021,
+      "n": 180,
+      "nilai": 173501040303
+    },
+    {
+      "tahun": 2022,
+      "n": 202,
+      "nilai": 247323769636
+    },
     {
       "tahun": 2023,
       "n": 11,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
-      "nama": "PENATAAN HALAMAN SPORT CENTER DEMAK",
-      "vendor_id": "vd-1358",
-      "nilai": 5168888168,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Rawat Inap RSUD Karangawen",
+      "vendor_id": "vd-5395",
+      "nilai": 42586780017,
+      "tahun": 2019
     },
     {
-      "nama": "PEMBANGUNAN GEDUNG KONI LANJUTAN",
-      "vendor_id": "vd-1263",
-      "nilai": 2275454782,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Laborat dan ICU RSUD Karangawen",
+      "vendor_id": "vd-4960",
+      "nilai": 34616466260,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Onggorawe - Mranggen",
-      "vendor_id": "vd-1092",
-      "nilai": 970000663,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Poliklinik Tahap I",
+      "vendor_id": "vd-5395",
+      "nilai": 29075999804,
+      "tahun": 2022
     },
     {
-      "nama": "Lanjutan Betonisasi Jalan Penghubung Desa jamus dan desa Menur Kecamatan Mranggen",
-      "vendor_id": "vd-0474",
-      "nilai": 593291075,
-      "tahun": 2023
+      "nama": "Pembangunan Lapangan Olahraga Stadion Pancasila",
+      "vendor_id": "vd-5395",
+      "nilai": 17818999124,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Desa Dombo - Bulusari",
-      "vendor_id": "vd-0249",
-      "nilai": 493904380,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Ruang Gizi, Dapur IPRS, Ruang Jenazah RSUD Karangawen",
+      "vendor_id": "vd-5395",
+      "nilai": 15849999564,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Talud Jalan Desa Margohayu - Desa Teluk",
-      "vendor_id": "vd-1092",
-      "nilai": 493650440,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Penyakit dalam (Kelas III)",
+      "vendor_id": "vd-5284",
+      "nilai": 13896999519,
+      "tahun": 2019
     },
     {
-      "nama": "Belanja Barang untuk Dijual/Diserahkan kepada Masyarakat - Pekerjaan lanjutan Pembangunan Gedung Mes Dalmas dan Sat Reskrim Polres Demak",
-      "vendor_id": "vd-0910",
-      "nilai": 468245154,
-      "tahun": 2023
+      "nama": "PEMBANGUNAN GEDUNG KONI",
+      "vendor_id": "vd-3371",
+      "nilai": 12996999366,
+      "tahun": 2022
     },
     {
-      "nama": "Belanja Modal Bangunan Fasilitas Umum - Penataan Lingkungan Kawasan WisataTembiring",
-      "vendor_id": "vd-0093",
-      "nilai": 467770753,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Mapolres Demak (Lanjutan)",
+      "vendor_id": "vd-5395",
+      "nilai": 11196999018,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Desa Tuwang-Desa Mlekang Kab Demak",
-      "vendor_id": "vd-0632",
-      "nilai": 343844756,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung NICU Rumah Sakit",
+      "vendor_id": "vd-5395",
+      "nilai": 10889999862,
+      "tahun": 2021
     },
     {
-      "nama": "pembangunan jalan utama Dusun Siklenting Desa Wedung Kec Wedung",
-      "vendor_id": "vd-1108",
-      "nilai": 295517881,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Mranggen - Bulusari (Ruas No. 02) (DAK)",
+      "vendor_id": "vd-5563",
+      "nilai": 9909547641,
+      "tahun": 2019
     }
   ]
 }

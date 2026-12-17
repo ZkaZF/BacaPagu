@@ -1,0 +1,46 @@
+{
+  "id": "vd-5666",
+  "nama": "RAJAWALI BANGUN PERSADA",
+  "n_kontrak": 5,
+  "total_nilai": 2487253252,
+  "rasio_rata_rata": 0.9955,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 5,
+      "nilai": 2487253252
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Persediaan untuk Dijual/Diserahkan-Persediaan untuk Dijual/Diserahkan kepada Masyarakat - Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa JRAGUNG (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 897018031,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi - Pembangunan pasar sementara Pasar Brambang",
+      "agency_id": "ag-0008",
+      "nilai": 496963877,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Penataan Lingkungan MPP",
+      "agency_id": "ag-0008",
+      "nilai": 376950931,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor-Belanja Modal Bangunan Gedung Tempat Kerja ; Revitalisasi Los Buah dan Pembangunan Sarana Prasarana Pasar Sayung Kec. Sayung Demak",
+      "agency_id": "ag-0008",
+      "nilai": 371712233,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang Kepada Badan dan Lembaga Yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan - Rehabilitasi Sarana Prasarana Pengolahan Hasil Perikanan Kabupate/Kota (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 344608180,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "vd-4338",
+  "nama": "MEGAH PRATAMA MULIA",
+  "n_kontrak": 10,
+  "total_nilai": 13741266183,
+  "rasio_rata_rata": 0.9822,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 13741266183
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Stadion Paras",
+      "agency_id": "ag-0005",
+      "nilai": 2938580765,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penggantian Jembatan Dukuh Ds. Repaking Kec. Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 2442047934,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Hewan Sunggingan di Jelok Tahap VII",
+      "agency_id": "ag-0005",
+      "nilai": 2246311979,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Fasilitas Pendukung Kawasan Pondok Wisata ( DAK )",
+      "agency_id": "ag-0005",
+      "nilai": 1317224186,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Gagak Rimang I (Box Culvert)",
+      "agency_id": "ag-0005",
+      "nilai": 1169373131,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan gedung radiologi (MRI)",
+      "agency_id": "ag-0005",
+      "nilai": 971973097,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ampel - Mrican",
+      "agency_id": "ag-0005",
+      "nilai": 939714122,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Ngadirojo II",
+      "agency_id": "ag-0005",
+      "nilai": 827641490,
+      "tahun": 2022
+    },
+    {
+      "nama": "pembangunan taman tematik buah lokal",
+      "agency_id": "ag-0005",
+      "nilai": 495770044,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Kuwaron (Ruas Teras-Sudimoro)",
+      "agency_id": "ag-0005",
+      "nilai": 392629435,
+      "tahun": 2022
+    }
+  ]
+}

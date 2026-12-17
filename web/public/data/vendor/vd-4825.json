@@ -1,0 +1,34 @@
+{
+  "id": "vd-4825",
+  "nama": "PT GAP INOVASI MANDIRI",
+  "n_kontrak": 3,
+  "total_nilai": 3274166500,
+  "rasio_rata_rata": 0.9061,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 3274166500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Optimalisasi IPAL RS",
+      "agency_id": "ag-0016",
+      "nilai": 2387258500,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGADAAN ALAT PENGOLAHAN AIR KOTOR ( IPAL )",
+      "agency_id": "ag-0016",
+      "nilai": 445368000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGADAAN ALAT PENGOLAH AIR KOTOR ( IPAL )",
+      "agency_id": "ag-0016",
+      "nilai": 441540000,
+      "tahun": 2021
+    }
+  ]
+}

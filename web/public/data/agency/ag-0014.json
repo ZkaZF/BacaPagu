@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Klaten",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 143,
-  "total_nilai": 249042621622,
+  "n_paket": 681,
+  "total_nilai": 977723488826,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1532",
+      "vendor_id": "vd-5059",
       "nilai": 54973890000,
-      "porsi": 0.2207,
+      "porsi": 0.0562,
       "n": 1
     },
     {
-      "vendor_id": "vd-1170",
-      "nilai": 23550000000,
-      "porsi": 0.0946,
-      "n": 4
+      "vendor_id": "vd-4992",
+      "nilai": 47344583000,
+      "porsi": 0.0484,
+      "n": 7
     },
     {
-      "vendor_id": "vd-0303",
-      "nilai": 11392482000,
-      "porsi": 0.0457,
-      "n": 4
+      "vendor_id": "vd-3669",
+      "nilai": 44760691568,
+      "porsi": 0.0458,
+      "n": 17
     },
     {
-      "vendor_id": "vd-1454",
-      "nilai": 10654266000,
-      "porsi": 0.0428,
-      "n": 4
+      "vendor_id": "vd-4695",
+      "nilai": 39845043000,
+      "porsi": 0.0408,
+      "n": 1
     },
     {
-      "vendor_id": "vd-1276",
-      "nilai": 8459832000,
-      "porsi": 0.034,
-      "n": 2
+      "vendor_id": "vd-4000",
+      "nilai": 26837334000,
+      "porsi": 0.0274,
+      "n": 7
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 188,
+      "nilai": 240537586526
+    },
+    {
+      "tahun": 2020,
+      "n": 110,
+      "nilai": 160373910427
+    },
+    {
+      "tahun": 2021,
+      "n": 132,
+      "nilai": 135575351246
+    },
+    {
+      "tahun": 2022,
+      "n": 108,
+      "nilai": 192194019005
+    },
     {
       "tahun": 2023,
       "n": 143,
@@ -75,62 +95,62 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Poli RSUD",
-      "vendor_id": "vd-1532",
+      "vendor_id": "vd-5059",
       "nilai": 54973890000,
       "tahun": 2023
     },
     {
+      "nama": "Pembangunan Gedung Pertemuan (Tahap II)",
+      "vendor_id": "vd-4695",
+      "nilai": 39845043000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Penerangan Jalan Umum Tenaga Surya Kabupaten Klaten",
+      "vendor_id": "vd-4743",
+      "nilai": 17640459000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan (Tahap IV)",
+      "vendor_id": "vd-5423",
+      "nilai": 16367337000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan",
+      "vendor_id": "vd-5283",
+      "nilai": 15474823000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Cawas - Kalisogo",
+      "vendor_id": "vd-4992",
+      "nilai": 15023110000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Basin - Mipitan",
+      "vendor_id": "vd-4686",
+      "nilai": 14671990000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tegalmulyo - Surowono ( no ruas 42 ) ( Bankeu Provinsi )",
+      "vendor_id": "vd-4538",
+      "nilai": 11696798410,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ngimbar-Kayumas",
+      "vendor_id": "vd-5210",
+      "nilai": 11530913000,
+      "tahun": 2020
+    },
+    {
       "nama": "Pembangunan Gedung Pertemuan (Tahap V)",
-      "vendor_id": "vd-1170",
+      "vendor_id": "vd-3669",
       "nilai": 11040000000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rekonstruksi Jalan Kaliwuluh - Deles",
-      "vendor_id": "vd-1170",
-      "nilai": 9242000000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi Gor Gelarsena",
-      "vendor_id": "vd-0303",
-      "nilai": 8520022000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Surowono - Jatirajeg Kec. Karangnongko-Kemalang KAB. KLATEN",
-      "vendor_id": "vd-0986",
-      "nilai": 7599338000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rekonstruksi Jalan Ngemplakseneng - Panggang",
-      "vendor_id": "vd-0246",
-      "nilai": 6688097000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pelebaran Jalan Trasan - Bulan",
-      "vendor_id": "vd-1276",
-      "nilai": 6052844000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Mojayan (lantas)",
-      "vendor_id": "vd-1454",
-      "nilai": 5880062000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penyiapan Lahan Sport Center Rowo Jombor",
-      "vendor_id": "vd-0941",
-      "nilai": 5497409000,
-      "tahun": 2023
-    },
-    {
-      "nama": "PEMBANGUNAN AMENITAS DAN ATRAKSI KAWASAN WISATA BAHARI DAN PERAIRAN OMAC (DAK FISIK 2023)",
-      "vendor_id": "vd-1040",
-      "nilai": 5190500000,
       "tahun": 2023
     }
   ]

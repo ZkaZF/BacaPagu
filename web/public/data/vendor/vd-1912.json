@@ -1,0 +1,34 @@
+{
+  "id": "vd-1912",
+  "nama": "CV KARYA AGUNG UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 8703684604,
+  "rasio_rata_rata": 0.7419,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 8703684604
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Kyai Mojo (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 3937500000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jalan Kota - Penataan Koridor Jl. Juanda Tahap 3",
+      "agency_id": "ag-0034",
+      "nilai": 3682457264,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan di Kec. Serengan (khusus Ulas)",
+      "agency_id": "ag-0034",
+      "nilai": 1083727340,
+      "tahun": 2022
+    }
+  ]
+}

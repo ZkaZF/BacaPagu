@@ -1,0 +1,63 @@
+{
+  "id": "vd-2603",
+  "nama": "CV. NGUPADI JAYA",
+  "n_kontrak": 7,
+  "total_nilai": 9248608894,
+  "rasio_rata_rata": 0.9245,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 5191415000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 6,
+      "nilai": 4057193894
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Timbangsari - Songgodadi Kecamatan Lebakbarang KAB. PEKALONGAN",
+      "agency_id": "ag-0018",
+      "nilai": 5191415000,
+      "tahun": 2023
+    },
+    {
+      "nama": "1.01.02.2.02.12 Pembangunan Ruang Kelas SMPN 6 Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 1475451803,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Rumah Jabatan Walikota",
+      "agency_id": "ag-0031",
+      "nilai": 849999787,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab/Pemeliharaan Tanggul Pengaman Pantai Bandengan - Kandang Panjang",
+      "agency_id": "ag-0031",
+      "nilai": 469900639,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Klego - Slamaran (RUSUNAWA)",
+      "agency_id": "ag-0031",
+      "nilai": 436658281,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja pengadaan beras bantuan sosial untuk panti asuhan, pondok pesantren, yayasan dan lembaga sosial lainnya di Kota Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 421950000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Jl. WR. Supratman dan Jl. YOS Sudarso Kel. Panjang Wetan",
+      "agency_id": "ag-0031",
+      "nilai": 403233384,
+      "tahun": 2019
+    }
+  ]
+}

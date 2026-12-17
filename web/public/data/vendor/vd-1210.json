@@ -1,39 +1,74 @@
 {
   "id": "vd-1210",
-  "nama": "CV. TULUS KARYA",
-  "n_kontrak": 3,
-  "total_nilai": 2584473609,
-  "rasio_rata_rata": 0.8323,
+  "nama": "CV.DEFA CANTARES",
+  "n_kontrak": 8,
+  "total_nilai": 3817740650,
+  "rasio_rata_rata": 0.9187,
   "instansi": [
     {
-      "agency_id": "ag-0019",
-      "n": 2,
-      "nilai": 2038085609
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 2013417250
     },
     {
-      "agency_id": "ag-0025",
-      "n": 1,
-      "nilai": 546388000
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 915600400
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 888723000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Ruang Laboratorium Komputer SMPN 3 AMPELGADING (DAK 2023),Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 3 AMPELGADING (DAK 2023)",
-      "agency_id": "ag-0019",
-      "nilai": 1635720000,
-      "tahun": 2023
+      "nama": "Pekerjaan Pengadaan Bahan Makan dan Makanan Harian Pegawai",
+      "agency_id": "ag-0012",
+      "nilai": 769991000,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Gedung Sekolah Rusak Berat SMP Negeri 1 Grogol",
-      "agency_id": "ag-0025",
-      "nilai": 546388000,
-      "tahun": 2023
+      "nama": "Pengadaan Perahu dan Alat Tangkap Ikan untuk Nelayan (DID)",
+      "agency_id": "ag-0012",
+      "nilai": 720302000,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Ruang Guru/Kepala Sekolah, Ruang Area Bermain dan Pembangunan Pagar dan Penataan Lingkungan TKN Pembina Ulujami",
-      "agency_id": "ag-0019",
-      "nilai": 402365609,
-      "tahun": 2023
+      "nama": "Pengadaan Perahu Penangkapan Ikan Bermesin",
+      "agency_id": "ag-0028",
+      "nilai": 549153000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mesin Motor Tempel Perahu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 493240000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat Penangkapan Ikan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 422360400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jaring Gillnet",
+      "agency_id": "ag-0028",
+      "nilai": 339570000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kapal Lengkap Uk. < 5 GT (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 280203000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi Sarpras UPR bagi Pokdakan Nilam Cahya  Desa Sitiadi Kec. Puring",
+      "agency_id": "ag-0012",
+      "nilai": 242921250,
+      "tahun": 2021
     }
   ]
 }

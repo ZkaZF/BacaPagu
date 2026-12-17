@@ -1,0 +1,75 @@
+{
+  "id": "vd-0223",
+  "nama": "CV. ABDI RAKYAT",
+  "n_kontrak": 9,
+  "total_nilai": 8237213000,
+  "rasio_rata_rata": 0.9397,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 7,
+      "nilai": 6780886000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 1456327000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Pertokoan/Koperasi/Pasar (Pembangunan Pasar Cuplik)",
+      "agency_id": "ag-0025",
+      "nilai": 2469980000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Jalan Slamet Riyadi",
+      "agency_id": "ag-0025",
+      "nilai": 2354200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Air Irigasi Lainnya (Pembangunan Drainase Tangen, Kecamatan Tangen)",
+      "agency_id": "ag-0024",
+      "nilai": 908540000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium IPA SMP Negeri 1 Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 636250000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor (Pembangunan Rumah Singgah Sosial)",
+      "agency_id": "ag-0024",
+      "nilai": 547787000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas rusak berat SMP Negeri 1 Baki",
+      "agency_id": "ag-0025",
+      "nilai": 388345000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Embung Sedang di P3A Lestari Mulyo, Desa Pranan, Kecamatan Polokarto",
+      "agency_id": "ag-0025",
+      "nilai": 335265000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas rusak sedang beserta perabotnya SMP Negeri 7 Sukoharjo (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 316368000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DI Jatimalang",
+      "agency_id": "ag-0025",
+      "nilai": 280478000,
+      "tahun": 2020
+    }
+  ]
+}

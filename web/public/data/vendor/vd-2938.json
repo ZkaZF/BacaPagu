@@ -1,0 +1,76 @@
+{
+  "id": "vd-2938",
+  "nama": "CV PUTRA HARAPAN",
+  "n_kontrak": 11,
+  "total_nilai": 12612016558,
+  "rasio_rata_rata": 0.8661,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 11,
+      "nilai": 12612016558
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Trucuk 1",
+      "agency_id": "ag-0014",
+      "nilai": 2741500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Bangunan Gedung Puskesmas Majegan",
+      "agency_id": "ag-0014",
+      "nilai": 1784000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Gedung Puskesmas Pedan",
+      "agency_id": "ag-0014",
+      "nilai": 1739701000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konstruksi Bangunan Sederhana",
+      "agency_id": "ag-0014",
+      "nilai": 1611400000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja modal revitalisasi pasar Jatinom",
+      "agency_id": "ag-0014",
+      "nilai": 1008400000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kalikebo",
+      "agency_id": "ag-0014",
+      "nilai": 915635000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan -  Belanja Modal Bangunan Gedung Tidak Bertingkat Tempat Pendidikan (DAK) - Pembangunan Laboratorium Paket 1",
+      "agency_id": "ag-0014",
+      "nilai": 891380000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung Tempat Kerja",
+      "agency_id": "ag-0014",
+      "nilai": 629000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan (DAK)",
+      "agency_id": "ag-0014",
+      "nilai": 543000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 440000000,
+      "tahun": 2023
+    }
+  ]
+}

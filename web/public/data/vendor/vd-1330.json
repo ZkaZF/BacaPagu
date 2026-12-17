@@ -1,0 +1,81 @@
+{
+  "id": "vd-1330",
+  "nama": "CV.DUTA KENCANA",
+  "n_kontrak": 13,
+  "total_nilai": 8368280985,
+  "rasio_rata_rata": 0.9851,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 4844687918
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 8,
+      "nilai": 3523593067
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Garung Boralan",
+      "agency_id": "ag-0029",
+      "nilai": 2523368545,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sriwulan - Bedono",
+      "agency_id": "ag-0008",
+      "nilai": 972519532,
+      "tahun": 2021
+    },
+    {
+      "nama": "Aspal Jalan Mergolangu Depok Desa Mergolangu Kec. Kalibawang (225)",
+      "agency_id": "ag-0029",
+      "nilai": 966996075,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Grogak",
+      "agency_id": "ag-0029",
+      "nilai": 495920545,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Ampo",
+      "agency_id": "ag-0029",
+      "nilai": 494746317,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tembok Penahan Jalan ( Sheetpile ) Gajah - Dempet ( Ruas No. 09 )",
+      "agency_id": "ag-0008",
+      "nilai": 455281571,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan dukuh daleman RT. 01 RW 01 Desa Gemulak Kec. Sayung (Lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 425373574,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Cangkring - Werdoyo",
+      "agency_id": "ag-0008",
+      "nilai": 388503830,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Pemeliharaan Gedung, Rumah Negara, Pagar-Halaman Gedung/ Bangunan Kantor ; Pemeliharaan Gedung, Rumah Negara, Pagar-Halaman Gedung/ Bangunan Kantor (Rehabilitasi Gedung)",
+      "agency_id": "ag-0008",
+      "nilai": 388476062,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 2 Mijen",
+      "agency_id": "ag-0008",
+      "nilai": 373013644,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "vd-2274",
+  "nama": "CV. MANDIRI ABADI",
+  "n_kontrak": 6,
+  "total_nilai": 2728633358,
+  "rasio_rata_rata": 0.7231,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 2190260358
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 538373000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bahan/Material Jalan di BPJ Wilayah Purwodadi 1",
+      "agency_id": "ag-0036",
+      "nilai": 1037551878,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan / Material Untuk Pekerjaan Pemeliharaan Jalan Wilayah BPJ Pati 1",
+      "agency_id": "ag-0036",
+      "nilai": 632738480,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Agregat untuk Pemeliharaan Rutin Jalan Wilayah Pati Tengah",
+      "agency_id": "ag-0017",
+      "nilai": 364683000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan / Material Pekerjaan Pemeliharaan Rutin Jembatan BPJ Pati 1",
+      "agency_id": "ag-0036",
+      "nilai": 305217000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan / Material Pekerjaan Pemeliharaan Jembatan Wilayah BPJ Pati 1",
+      "agency_id": "ag-0036",
+      "nilai": 214753000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Rutin Jalan Pengadaan Agregat Untuk Jalan Wilayah Pati Tengah",
+      "agency_id": "ag-0017",
+      "nilai": 173690000,
+      "tahun": 2019
+    }
+  ]
+}

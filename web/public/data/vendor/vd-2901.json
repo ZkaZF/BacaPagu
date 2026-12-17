@@ -1,0 +1,33 @@
+{
+  "id": "vd-2901",
+  "nama": "CV.PURWOAGUNG",
+  "n_kontrak": 2,
+  "total_nilai": 11617397002,
+  "rasio_rata_rata": 0.9495,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 10926057444
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 691339558
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pahlawan Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 10926057444,
+      "tahun": 2022
+    },
+    {
+      "nama": "42_08_01 Belanja Renovasi / Penyediaan Sub Laboratorium dan Sarana Pengairan Wilayah Banyumas (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 691339558,
+      "tahun": 2023
+    }
+  ]
+}

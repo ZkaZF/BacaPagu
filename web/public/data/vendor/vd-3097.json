@@ -1,0 +1,81 @@
+{
+  "id": "vd-3097",
+  "nama": "CV REBORN PUTRA MANDIRI",
+  "n_kontrak": 10,
+  "total_nilai": 5527571297,
+  "rasio_rata_rata": 0.8067,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 8,
+      "nilai": 4633974297
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 893597000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan TK Negeri Gunungpati",
+      "agency_id": "ag-0033",
+      "nilai": 1329449640,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 19",
+      "agency_id": "ag-0033",
+      "nilai": 670468206,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi SDN Manyaran 01",
+      "agency_id": "ag-0033",
+      "nilai": 594172451,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharan Jaringan Irigasi D.I Kedung Bangkong (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 482770411,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Perpustakaan SDN Lerep 05 Ungaran Barat, SDN Wujil 02 Bergas, SDN Pringsari 02 Pringapus",
+      "agency_id": "ag-0023",
+      "nilai": 456761000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Baja Tulangan",
+      "agency_id": "ag-0033",
+      "nilai": 448165410,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Tlogomayong Kelurahan Gondoriyo - Dusun Kaliwinong Desa Banyukuning (JMB 003)",
+      "agency_id": "ag-0023",
+      "nilai": 436836000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Unit Sekolah Baru (USB) Lanjutan SDN Jabungan",
+      "agency_id": "ag-0033",
+      "nilai": 382503559,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Pudak Payung 02 (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 375793000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Kolam dan Saluran Minapolitan di Kecamatan Gunungpati (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 350651620,
+      "tahun": 2020
+    }
+  ]
+}

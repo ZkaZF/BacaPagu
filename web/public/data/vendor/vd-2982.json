@@ -1,0 +1,64 @@
+{
+  "id": "vd-2982",
+  "nama": "CV. PUTRA PERDANA KONSTRUKSI",
+  "n_kontrak": 8,
+  "total_nilai": 4716599641,
+  "rasio_rata_rata": 0.9444,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 8,
+      "nilai": 4716599641
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Menuju Standar Ruas Muntung - Jumprit (M)",
+      "agency_id": "ag-0027",
+      "nilai": 940294997,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Plimbungan-Bansari (M)",
+      "agency_id": "ag-0027",
+      "nilai": 878260295,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Medono - Pingit",
+      "agency_id": "ag-0027",
+      "nilai": 728194741,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tegowanuh - Tepusen",
+      "agency_id": "ag-0027",
+      "nilai": 678805119,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Jaringan Irigasi D.I. Sidalem",
+      "agency_id": "ag-0027",
+      "nilai": 514258942,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja bahan baku bangunan dan Konstruksi untuk Kegiatan SARPRAS",
+      "agency_id": "ag-0027",
+      "nilai": 400850138,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Candiroto - Wonoboyo (M)",
+      "agency_id": "ag-0027",
+      "nilai": 372200724,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja bahan baku bangunan dan kontruksi",
+      "agency_id": "ag-0027",
+      "nilai": 203734685,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "vd-4202",
+  "nama": "Jaya Mandiri",
+  "n_kontrak": 8,
+  "total_nilai": 4765166474,
+  "rasio_rata_rata": 0.894,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 3888256924
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 876909550
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja modal alat-alat peternakan",
+      "agency_id": "ag-0004",
+      "nilai": 876909550,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peralatan Mesin dan Pengadaan Alat Laboratorium Mineral (XRF)",
+      "agency_id": "ag-0036",
+      "nilai": 873413200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Cooltop",
+      "agency_id": "ag-0036",
+      "nilai": 819150030,
+      "tahun": 2022
+    },
+    {
+      "nama": "alat filling dan sealing ministraw (mpp quatro) (dak)",
+      "agency_id": "ag-0036",
+      "nilai": 788400030,
+      "tahun": 2019
+    },
+    {
+      "nama": "Dummy Cow (DAK).43.05",
+      "agency_id": "ag-0036",
+      "nilai": 553365414,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Bahan Kemasan Semen Beku (Ministraw)",
+      "agency_id": "ag-0036",
+      "nilai": 356109600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Alat Pendukung Laboratorium",
+      "agency_id": "ag-0036",
+      "nilai": 308818950,
+      "tahun": 2020
+    },
+    {
+      "nama": "Spektofotometer",
+      "agency_id": "ag-0036",
+      "nilai": 188999700,
+      "tahun": 2022
+    }
+  ]
+}

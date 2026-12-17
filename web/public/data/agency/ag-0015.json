@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Kudus",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 49,
-  "total_nilai": 74472919108,
+  "n_paket": 496,
+  "total_nilai": 536875009300,
   "skor": 5,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1572",
+      "vendor_id": "vd-4764",
+      "nilai": 56629099799,
+      "porsi": 0.1055,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-5395",
       "nilai": 20799999491,
-      "porsi": 0.2793,
+      "porsi": 0.0387,
       "n": 1
     },
     {
-      "vendor_id": "vd-0088",
-      "nilai": 10909343439,
-      "porsi": 0.1465,
-      "n": 2
+      "vendor_id": "vd-2279",
+      "nilai": 18253447960,
+      "porsi": 0.034,
+      "n": 8
     },
     {
-      "vendor_id": "vd-0809",
-      "nilai": 6282619763,
-      "porsi": 0.0844,
+      "vendor_id": "vd-0305",
+      "nilai": 17805013033,
+      "porsi": 0.0332,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-5293",
+      "nilai": 14323706613,
+      "porsi": 0.0267,
       "n": 1
-    },
-    {
-      "vendor_id": "vd-0804",
-      "nilai": 5116384135,
-      "porsi": 0.0687,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1363",
-      "nilai": 3575133957,
-      "porsi": 0.048,
-      "n": 2
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 219,
+      "nilai": 177091303662
+    },
+    {
+      "tahun": 2020,
+      "n": 85,
+      "nilai": 84598374112
+    },
+    {
+      "tahun": 2021,
+      "n": 81,
+      "nilai": 64740167326
+    },
+    {
+      "tahun": 2022,
+      "n": 62,
+      "nilai": 135972245092
+    },
     {
       "tahun": 2023,
       "n": 49,
@@ -74,63 +94,63 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pembangunan Gedung Instalasi Bedah Sentral (IBS)",
+      "vendor_id": "vd-4764",
+      "nilai": 56629099799,
+      "tahun": 2022
+    },
+    {
       "nama": "Pembangunan Ruang Intensive Care Unit (ICU) & Kamar Operasi beserta kelengkapannya",
-      "vendor_id": "vd-1572",
+      "vendor_id": "vd-5395",
       "nilai": 20799999491,
       "tahun": 2023
     },
     {
+      "nama": "Pembangunan City Walk Jalan Sunan Kudus",
+      "vendor_id": "vd-5293",
+      "nilai": 14323706613,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Tribun Stadion Wergu Wetan Kudus",
+      "vendor_id": "vd-5326",
+      "nilai": 9293028875,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tanjungrejo-Kandangmas",
+      "vendor_id": "vd-1392",
+      "nilai": 8354109638,
+      "tahun": 2019
+    },
+    {
       "nama": "Peningkatan Jalan Bulungcangkring - Batas Pati KAB. KUDUS",
-      "vendor_id": "vd-0088",
+      "vendor_id": "vd-0305",
       "nilai": 7817008459,
       "tahun": 2023
     },
     {
+      "nama": "Penggantian Jembatan Sidorekso - Kedungdowo",
+      "vendor_id": "vd-0305",
+      "nilai": 6358413032,
+      "tahun": 2022
+    },
+    {
       "nama": "Peningkatan Jalan Loram Wetan - Tanjungkarang",
-      "vendor_id": "vd-0809",
+      "vendor_id": "vd-2583",
       "nilai": 6282619763,
       "tahun": 2023
     },
     {
+      "nama": "Pembangunan Gedung Perijinan",
+      "vendor_id": "vd-2166",
+      "nilai": 6204166090,
+      "tahun": 2021
+    },
+    {
       "nama": "Peningkatan Jalan Ngetuk - Ngelo",
-      "vendor_id": "vd-0804",
+      "vendor_id": "vd-2566",
       "nilai": 5116384135,
-      "tahun": 2023
-    },
-    {
-      "nama": "Renovasi Puskesmas Rendeng",
-      "vendor_id": "vd-0088",
-      "nilai": 3092334980,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi Jalan GARUNG LOR GETASSRABI KAB. KUDUS",
-      "vendor_id": "vd-1363",
-      "nilai": 2958000315,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Saluran Drainase dan Trotoar Jalan Sunan Kudus (Sisi Sebelah Selatan)",
-      "vendor_id": "vd-0719",
-      "nilai": 2621467536,
-      "tahun": 2023
-    },
-    {
-      "nama": "Renovasi Puskesmas Jati",
-      "vendor_id": "vd-0717",
-      "nilai": 2335374586,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Bangunan Gedung Tempat Ibadah- Pembangunan Tempat Ibadah-Gedung Tidak Sederhana",
-      "vendor_id": "vd-0399",
-      "nilai": 1994371293,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penataan dan Pembangunan Kios Bakalan Krapyak",
-      "vendor_id": "vd-0751",
-      "nilai": 1960464730,
       "tahun": 2023
     }
   ]

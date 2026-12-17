@@ -1,0 +1,34 @@
+{
+  "id": "vd-0531",
+  "nama": "CV ARCHALENDRA KONSTRUKSI",
+  "n_kontrak": 3,
+  "total_nilai": 1337217814,
+  "rasio_rata_rata": 0.8633,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 1337217814
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Lingkungan Rehab Apotek, Ruang IT dan Selasar RSUD Muntilan",
+      "agency_id": "ag-0016",
+      "nilai": 770944162,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Aspal (Ruas Jalan Plikon-Sidorejo)",
+      "agency_id": "ag-0016",
+      "nilai": 328416107,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Ruang Laboratorium IPA SMPN 1 Kaliangkrik",
+      "agency_id": "ag-0016",
+      "nilai": 237857545,
+      "tahun": 2021
+    }
+  ]
+}

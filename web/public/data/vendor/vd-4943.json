@@ -1,0 +1,84 @@
+{
+  "id": "vd-4943",
+  "nama": "PT JASUINDO TIGA PERKASA TBK",
+  "n_kontrak": 8,
+  "total_nilai": 5415793682,
+  "rasio_rata_rata": 0.9649,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 3038375000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 941359980
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 778900002
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 374018700
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 283140000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Cetak",
+      "agency_id": "ag-0007",
+      "nilai": 1926000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Cetak",
+      "agency_id": "ag-0007",
+      "nilai": 1112375000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Blangko KIA",
+      "agency_id": "ag-0023",
+      "nilai": 522947480,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Cetak Blangko Kartu Identitas Anak (KIA)",
+      "agency_id": "ag-0017",
+      "nilai": 497500000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Blangko Kartu Identitas Anak (KIA)",
+      "agency_id": "ag-0023",
+      "nilai": 418412500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Cetak Blanko KIA",
+      "agency_id": "ag-0009",
+      "nilai": 374018700,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Cetak Blangko Kartu Identitas Anak (KIA)",
+      "agency_id": "ag-0014",
+      "nilai": 283140000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Cetak Blangko dan Formulir Permohonan KIA",
+      "agency_id": "ag-0017",
+      "nilai": 281400002,
+      "tahun": 2019
+    }
+  ]
+}

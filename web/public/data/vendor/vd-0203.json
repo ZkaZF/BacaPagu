@@ -1,22 +1,63 @@
 {
   "id": "vd-0203",
-  "nama": "CV. AZTRA",
-  "n_kontrak": 1,
-  "total_nilai": 4380988064,
-  "rasio_rata_rata": 0.7966,
+  "nama": "CIPTA USAHA",
+  "n_kontrak": 7,
+  "total_nilai": 20131276093,
+  "rasio_rata_rata": 0.7902,
   "instansi": [
     {
+      "agency_id": "ag-0022",
+      "n": 4,
+      "nilai": 12271681624
+    },
+    {
       "agency_id": "ag-0001",
-      "n": 1,
-      "nilai": 4380988064
+      "n": 3,
+      "nilai": 7859594469
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Puskesmas Wanadadi 1",
+      "nama": "Pelebaran Jalan Sulang - Banyuurip",
+      "agency_id": "ag-0022",
+      "nilai": 6095291090,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Getas-Mlaya",
       "agency_id": "ag-0001",
-      "nilai": 4380988064,
-      "tahun": 2023
+      "nilai": 4611359363,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tireman - Ngotet",
+      "agency_id": "ag-0022",
+      "nilai": 3905586998,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Banjarmangu - Rakit",
+      "agency_id": "ag-0001",
+      "nilai": 1683294327,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Madukara - Pakelen",
+      "agency_id": "ag-0001",
+      "nilai": 1564940779,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sekar Arum - Sumber (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 1467448858,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliombo - Sudo (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 803354678,
+      "tahun": 2021
     }
   ]
 }

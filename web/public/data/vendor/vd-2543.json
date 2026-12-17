@@ -1,0 +1,58 @@
+{
+  "id": "vd-2543",
+  "nama": "CV NAAFI ALAM SENTOSA",
+  "n_kontrak": 7,
+  "total_nilai": 6718227062,
+  "rasio_rata_rata": 0.855,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 7,
+      "nilai": 6718227062
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gupit - Serut",
+      "agency_id": "ag-0025",
+      "nilai": 2294316000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Sanggung - Blimbing",
+      "agency_id": "ag-0025",
+      "nilai": 1087000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Blimbing - Sanggung",
+      "agency_id": "ag-0025",
+      "nilai": 970761062,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tegalan - Mangkuyudan",
+      "agency_id": "ag-0025",
+      "nilai": 890720000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Wirakarta",
+      "agency_id": "ag-0025",
+      "nilai": 799500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bendosari - Paluhombo, Kec. Bendosari",
+      "agency_id": "ag-0025",
+      "nilai": 354000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Jalan,Irigasi dan Jaringan-Pengadaan Jalan Desa  Rehabilitasi jl kampung Carikan RT 3 dan 4 RW 4 Kelurahan Sukoharjo  Rehabilitasi jl kampung  Krendetan RT 1 RW 8 Kelurahan Sukoharjo  Rehabilitasi jl kampung  Klurahan RT 1 RW 12 Kelurahan Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 321930000,
+      "tahun": 2019
+    }
+  ]
+}

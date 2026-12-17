@@ -1,61 +1,46 @@
 {
   "id": "vd-0067",
-  "nama": "CV ADHI BAYU MUSTIKA",
+  "nama": "ANUGRAH BANGUNUSA",
   "n_kontrak": 5,
-  "total_nilai": 1981562698,
-  "rasio_rata_rata": 0.8239,
+  "total_nilai": 14423922509,
+  "rasio_rata_rata": 0.7789,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 2,
-      "nilai": 848912425
-    },
-    {
-      "agency_id": "ag-0028",
-      "n": 1,
-      "nilai": 457530000
-    },
-    {
-      "agency_id": "ag-0004",
-      "n": 1,
-      "nilai": 451120273
-    },
-    {
-      "agency_id": "ag-0034",
-      "n": 1,
-      "nilai": 224000000
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 14423922509
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Punduhsari Kecamatan Manyaran (DAK)",
-      "agency_id": "ag-0028",
-      "nilai": 457530000,
-      "tahun": 2023
+      "nama": "Belanja Material Non Aspal",
+      "agency_id": "ag-0033",
+      "nilai": 4436180980,
+      "tahun": 2020
     },
     {
-      "nama": "PERLUASAN SPAM JARINGAN PERPIPAAN DESA SITIREJO KEC.TUNJUNGAN",
-      "agency_id": "ag-0004",
-      "nilai": 451120273,
-      "tahun": 2023
+      "nama": "Pengadaan Material Beton Readymix (terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 4386632470,
+      "tahun": 2021
     },
     {
-      "nama": "Uprating Instalasi Pengolahan Air Desa Mayahan Kecamatan Tawangharjo (DAK)",
-      "agency_id": "ag-0009",
-      "nilai": 434760659,
-      "tahun": 2023
+      "nama": "Pengadaan Material Batu Belah, Pasir dan Portland Cement",
+      "agency_id": "ag-0033",
+      "nilai": 3072375350,
+      "tahun": 2019
     },
     {
-      "nama": "Uprating Instalasi Pengolahan Air Desa Dimoro Kecamatan Toroh (DAK)",
-      "agency_id": "ag-0009",
-      "nilai": 414151766,
-      "tahun": 2023
+      "nama": "Pengadaan U Ditch & Tutup U Ditch Sriwijaya (terkirim lokasi pekerjaan)",
+      "agency_id": "ag-0033",
+      "nilai": 2168243000,
+      "tahun": 2021
     },
     {
-      "nama": "Konstruksi Pengembangan Jaringan Air Minum Kelurahan Mojosongo Kota Surakarta (DAK Stunting)",
-      "agency_id": "ag-0034",
-      "nilai": 224000000,
-      "tahun": 2023
+      "nama": "Peningkatan dan penanganan sarpras lingkungan permukiman Kel Tandang Kec Tembalang Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 360490709,
+      "tahun": 2020
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "id": "vd-0114",
+  "nama": "BANGKIT MAHA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 4613863144,
+  "rasio_rata_rata": 0.8586,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 3044800000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1569063144
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jlamprang",
+      "agency_id": "ag-0031",
+      "nilai": 1724800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pramuka",
+      "agency_id": "ag-0031",
+      "nilai": 1320000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 2 Dukuhwaru 7 Ruang (DAK), Rehabilitasi Ruang Tata Usaha SMP Negeri 2 Dukuhwaru 1 Ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 914563144,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 1 Pagerbarang 6 Ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 654500000,
+      "tahun": 2021
+    }
+  ]
+}

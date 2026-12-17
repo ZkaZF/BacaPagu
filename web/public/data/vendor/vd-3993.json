@@ -1,0 +1,46 @@
+{
+  "id": "vd-3993",
+  "nama": "CV.YASA HUTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 4381196738,
+  "rasio_rata_rata": 0.9641,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 5,
+      "nilai": 4381196738
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi dan Pemeliharaan Fasilitas Kesehatan Lainnya (Rehab UPTD Klinik Bersalin Paten) Kota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 1893775436,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Rehabilitasi Puskesmas_Pembantu Kramat Selatan Kota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 971266664,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi dan Pemeliharaan Puskesmas_Pustu Wates_Fisik",
+      "agency_id": "ag-0030",
+      "nilai": 671645508,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Magersari (2 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 428218654,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Kelurahan Jurangombo Selatan",
+      "agency_id": "ag-0030",
+      "nilai": 416290476,
+      "tahun": 2019
+    }
+  ]
+}

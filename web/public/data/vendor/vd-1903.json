@@ -1,0 +1,34 @@
+{
+  "id": "vd-1903",
+  "nama": "CV. KARUNIA ALAM RAYYA",
+  "n_kontrak": 3,
+  "total_nilai": 607379600,
+  "rasio_rata_rata": 0.7776,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 607379600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Stimulan Bibit Tanaman dan Sarana Pertanian Untuk Optimalisasi Pemanfaatan Pekarangan",
+      "agency_id": "ag-0036",
+      "nilai": 272600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Benih/ Bibit Tanaman untuk Kegiatan Optimalisasi Pemanfaatan Pekarangan",
+      "agency_id": "ag-0036",
+      "nilai": 184779600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Bibit Kelengkeng",
+      "agency_id": "ag-0036",
+      "nilai": 150000000,
+      "tahun": 2019
+    }
+  ]
+}

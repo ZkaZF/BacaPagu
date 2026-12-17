@@ -1,0 +1,64 @@
+{
+  "id": "vd-1729",
+  "nama": "CV. INDRAJADI",
+  "n_kontrak": 8,
+  "total_nilai": 12610076232,
+  "rasio_rata_rata": 0.9787,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 8,
+      "nilai": 12610076232
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Sempu Kecamatan Andong",
+      "agency_id": "ag-0005",
+      "nilai": 3054267941,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Temon-Kacangan",
+      "agency_id": "ag-0005",
+      "nilai": 1980438779,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Relokasi Pasar Kacangan Tahap VI",
+      "agency_id": "ag-0005",
+      "nilai": 1951037665,
+      "tahun": 2023
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Revitalisasi Pasar Tambak Tahap IV",
+      "agency_id": "ag-0005",
+      "nilai": 1867181145,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Bandung Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 1463834924,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Penggantian Jembatan Karangkendal",
+      "agency_id": "ag-0005",
+      "nilai": 1163647830,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jembatan Sempulur (Sempulur-Tretes)",
+      "agency_id": "ag-0005",
+      "nilai": 565198446,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pengaman Jembatan Dukuh, Desa Repaking",
+      "agency_id": "ag-0005",
+      "nilai": 564469502,
+      "tahun": 2021
+    }
+  ]
+}

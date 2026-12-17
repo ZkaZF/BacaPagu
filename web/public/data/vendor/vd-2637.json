@@ -1,0 +1,79 @@
+{
+  "id": "vd-2637",
+  "nama": "CV. Nur Arrbris",
+  "n_kontrak": 8,
+  "total_nilai": 14697351017,
+  "rasio_rata_rata": 0.7884,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 5613561838
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 4668559774
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 2664030547
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 1751198858
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Dinas Perdagangan, Perindustrian, dan Tenaga Kerja",
+      "agency_id": "ag-0011",
+      "nilai": 4668559774,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Gedung Persalinan Puskesmas Candiroto",
+      "agency_id": "ag-0027",
+      "nilai": 1751198858,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 18 Di Kabupaten Kendal (SMAN 2 Kendal, SMAN 1 Gemuh , SMAN 2 Sukorejo, SMAN 1 Patean)   dan Di Kabupaten Temanggung (SMAN 1 Temanggung) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1724648696,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 1 RANDUDONGKAL KABUPATEN PEMALANG",
+      "agency_id": "ag-0036",
+      "nilai": 1468314483,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 1 TULUNG KABUPATEN KLATEN",
+      "agency_id": "ag-0036",
+      "nilai": 1456109777,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMPN 18",
+      "agency_id": "ag-0033",
+      "nilai": 1448180624,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor PSC 119",
+      "agency_id": "ag-0033",
+      "nilai": 1215849923,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Belanja Pemeliharan Gedung dan Bangunan Kantor Dinas Kominfo",
+      "agency_id": "ag-0036",
+      "nilai": 964488882,
+      "tahun": 2021
+    }
+  ]
+}

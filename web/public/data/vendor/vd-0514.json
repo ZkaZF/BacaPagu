@@ -1,0 +1,50 @@
+{
+  "id": "vd-0514",
+  "nama": "CV. ANUGRAH KARYA SENTOSA",
+  "n_kontrak": 4,
+  "total_nilai": 2160493800,
+  "rasio_rata_rata": 0.8335,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 992158400
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 691266400
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 477069000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembuatan Talud Jalan Inspeksi Pasirkratonkramat",
+      "agency_id": "ag-0031",
+      "nilai": 780000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jl. Petamanan - Sidomulyo Kec. Limpung",
+      "agency_id": "ag-0003",
+      "nilai": 691266400,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Ilmu Pengetahuan Alam (IPA) beserta Perabotnya SMPN 1 Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 477069000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Saluran Pematus Jalan Untung Suropati",
+      "agency_id": "ag-0031",
+      "nilai": 212158400,
+      "tahun": 2021
+    }
+  ]
+}

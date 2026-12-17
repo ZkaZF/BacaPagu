@@ -1,0 +1,52 @@
+{
+  "id": "vd-3293",
+  "nama": "cv. sari mandiri",
+  "n_kontrak": 6,
+  "total_nilai": 3707135938,
+  "rasio_rata_rata": 0.9779,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 6,
+      "nilai": 3707135938
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tribun Lapangan Futsal GBK",
+      "agency_id": "ag-0010",
+      "nilai": 818068674,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Raguklampitan Kec. Batealit Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 646165535,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan jaringan irigasi Kasturi - Srikandang Kec. Bangsri Kab. Jepara ( BANPROV )",
+      "agency_id": "ag-0010",
+      "nilai": 598511000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Banjaran Kec. Bangsri Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 587982080,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Fasilitas Olahraga di Kawasan Obyek Wisata Pantai Bandengan",
+      "agency_id": "ag-0010",
+      "nilai": 583531953,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sarpras Air Bersih Desa Kepuk Kecamatan Bangsri Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 472876696,
+      "tahun": 2022
+    }
+  ]
+}

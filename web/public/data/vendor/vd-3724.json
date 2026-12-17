@@ -1,0 +1,101 @@
+{
+  "id": "vd-3724",
+  "nama": "CV. TIRTA AISH ABADI",
+  "n_kontrak": 11,
+  "total_nilai": 5098983913,
+  "rasio_rata_rata": 0.8989,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 1513906573
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 1361648284
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 1021508514
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 512695893
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 506578635
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 182646014
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jetis Kecamatan Jaten",
+      "agency_id": "ag-0011",
+      "nilai": 543392096,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Sampih",
+      "agency_id": "ag-0018",
+      "nilai": 540051000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Ujungnegoro Kec. Kandeman Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 519618868,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Alastuwo Kecamatan Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 514915938,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tema Penanggulangan Kemiskinan Pelaksana Desa Kreman Kec. Warureja",
+      "agency_id": "ag-0026",
+      "nilai": 512695893,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan tambahan sumur dalam KKM/POKMAS TIRTA AJI Desa Jrakah Kec. Taman",
+      "agency_id": "ag-0019",
+      "nilai": 506578635,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan  Desa Rowocacing Kec.Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 481457514,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Kalijirak",
+      "agency_id": "ag-0011",
+      "nilai": 455598539,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karanggeneng Kecamatan Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 431570363,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Kapasitas dan Pembangunan SPAM Desa Timbang Kec. Banyuputih",
+      "agency_id": "ag-0003",
+      "nilai": 410459053,
+      "tahun": 2021
+    }
+  ]
+}

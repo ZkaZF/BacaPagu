@@ -1,40 +1,61 @@
 {
   "id": "vd-1407",
-  "nama": "NURAGA REKADAYA ASA",
-  "n_kontrak": 4,
-  "total_nilai": 1938478648,
-  "rasio_rata_rata": 0.9598,
+  "nama": "CV. ESA YOGYAKARTA",
+  "n_kontrak": 5,
+  "total_nilai": 1686079200,
+  "rasio_rata_rata": 0.7894,
   "instansi": [
     {
-      "agency_id": "ag-0003",
-      "n": 4,
-      "nilai": 1938478648
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 786157000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 328730000
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 307694700
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 263497500
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pemeliharaan Jalan Blado - Kambangan",
-      "agency_id": "ag-0003",
-      "nilai": 988452518,
-      "tahun": 2023
+      "nama": "Pengadaan Pupuk Organik untuk Kegiatan Intensifikasi Tanaman Kelapa",
+      "agency_id": "ag-0036",
+      "nilai": 550000000,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Jalan Bawang-Purbo Kecamatan Bawang",
-      "agency_id": "ag-0003",
-      "nilai": 474556318,
-      "tahun": 2023
+      "nama": "Pengadaan Benih Ikan Lele, Pakan Ikan dan Sarana Prasarana Perikanan Kegiatan Intensifikasi dan Ekstensifikasi Budidaya Perikanan (DBHCHT)",
+      "agency_id": "ag-0016",
+      "nilai": 328730000,
+      "tahun": 2020
     },
     {
-      "nama": "Pengaspalan Jalan Kabupaten Ruas Ds. Kaliboyo  Ds. Kebumen Kecamatan Tulis",
-      "agency_id": "ag-0003",
-      "nilai": 238138134,
-      "tahun": 2023
+      "nama": "Pengadaan Sarana Budidaya Ikan Lele",
+      "agency_id": "ag-0021",
+      "nilai": 307694700,
+      "tahun": 2022
     },
     {
-      "nama": "Pengaspalan Jalan Kabupaten Ruas Ds. Kebumen  Ds Siberuk Kecamatan Tulis",
-      "agency_id": "ag-0003",
-      "nilai": 237331678,
-      "tahun": 2023
+      "nama": "Pengadaan Pakan Ikan / Pelet Benih",
+      "agency_id": "ag-0027",
+      "nilai": 263497500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bantuan Pupuk Organik",
+      "agency_id": "ag-0036",
+      "nilai": 236157000,
+      "tahun": 2019
     }
   ]
 }

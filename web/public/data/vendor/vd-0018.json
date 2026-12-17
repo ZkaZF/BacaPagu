@@ -1,34 +1,22 @@
 {
   "id": "vd-0018",
-  "nama": "ALIN KARYA SAPTA",
-  "n_kontrak": 3,
-  "total_nilai": 3215333000,
-  "rasio_rata_rata": 0.9842,
+  "nama": "ADIKARYA PUTRA CISADANE",
+  "n_kontrak": 1,
+  "total_nilai": 66516633722,
+  "rasio_rata_rata": 0.9198,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 3,
-      "nilai": 3215333000
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 66516633722
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Muneng - Tanggulrejo",
-      "agency_id": "ag-0024",
-      "nilai": 2753769000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Kedawung, Kecamatan Mondokan",
-      "agency_id": "ag-0024",
-      "nilai": 244381000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Karangudi, Kecamatan Ngrampal",
-      "agency_id": "ag-0024",
-      "nilai": 217183000,
-      "tahun": 2023
+      "nama": "Pembangunan Rumah Sakit Kelas C tahap II",
+      "agency_id": "ag-0021",
+      "nilai": 66516633722,
+      "tahun": 2019
     }
   ]
 }

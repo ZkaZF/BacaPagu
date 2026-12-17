@@ -1,34 +1,75 @@
 {
   "id": "vd-0273",
-  "nama": "CV. BIMA BAYU SUTA",
-  "n_kontrak": 3,
-  "total_nilai": 1408566039,
-  "rasio_rata_rata": 0.8408,
+  "nama": "cv.adi karya perkasa",
+  "n_kontrak": 9,
+  "total_nilai": 4904048978,
+  "rasio_rata_rata": 0.8513,
   "instansi": [
     {
-      "agency_id": "ag-0001",
-      "n": 3,
-      "nilai": 1408566039
+      "agency_id": "ag-0010",
+      "n": 7,
+      "nilai": 3326836000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1577212978
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Pustu Pucungbedug Kecamatan Purwanegara",
-      "agency_id": "ag-0001",
-      "nilai": 666666667,
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Negeri 2 Songgom Kab. Brebes DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1127492925,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Kawasan Kumuh Bulu",
+      "agency_id": "ag-0010",
+      "nilai": 1045034000,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Puskesmas Kalibening",
-      "agency_id": "ag-0001",
-      "nilai": 461924558,
-      "tahun": 2023
+      "nama": "Pelebaran Jalan Guyangan - Lebak (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 776290000,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Puskesmas Rakit 1",
-      "agency_id": "ag-0001",
-      "nilai": 279974814,
-      "tahun": 2023
+      "nama": "Pengadaan Rehabilitasi  sedang/berat ruang kelas  SMPN 1 Bangsri (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 498796000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Instalasi: Pembangunan Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 449720053,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI MOROREJO (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 319000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi ruang perpustakaan SMPN 1 Bangsri (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 263216000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 4 KEDUNGCINO (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 213500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 1 TENGGULI (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 211000000,
+      "tahun": 2021
     }
   ]
 }

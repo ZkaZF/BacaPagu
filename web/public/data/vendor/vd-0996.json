@@ -1,0 +1,40 @@
+{
+  "id": "vd-0996",
+  "nama": "CV BUKIT KEMUNING",
+  "n_kontrak": 4,
+  "total_nilai": 2240530178,
+  "rasio_rata_rata": 0.9418,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 4,
+      "nilai": 2240530178
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SDN Karangasem 11 Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 745049922,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Kalisalak Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 535159332,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Cepokokuning Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 518066054,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Satriyan 01 Kec. Tersono",
+      "agency_id": "ag-0003",
+      "nilai": 442254870,
+      "tahun": 2021
+    }
+  ]
+}

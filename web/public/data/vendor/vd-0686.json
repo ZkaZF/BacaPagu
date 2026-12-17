@@ -1,0 +1,50 @@
+{
+  "id": "vd-0686",
+  "nama": "cvazmijaya",
+  "n_kontrak": 4,
+  "total_nilai": 1157562400,
+  "rasio_rata_rata": 0.6759,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 646896800
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 304290200
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 206375400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan mebeluer SD (Distrik Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 646896800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mebelair Sekolah Dasar",
+      "agency_id": "ag-0029",
+      "nilai": 206375400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Tas sekolah",
+      "agency_id": "ag-0014",
+      "nilai": 164670000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Meubelair",
+      "agency_id": "ag-0014",
+      "nilai": 139620200,
+      "tahun": 2019
+    }
+  ]
+}

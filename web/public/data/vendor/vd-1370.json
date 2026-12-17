@@ -1,22 +1,55 @@
 {
   "id": "vd-1370",
-  "nama": "KURSI MAS",
-  "n_kontrak": 1,
-  "total_nilai": 892862429,
-  "rasio_rata_rata": 0.9601,
+  "nama": "CV. Dwi Tunggal Perkasa",
+  "n_kontrak": 4,
+  "total_nilai": 2011999000,
+  "rasio_rata_rata": 0.96,
   "instansi": [
     {
-      "agency_id": "ag-0010",
+      "agency_id": "ag-0002",
       "n": 1,
-      "nilai": 892862429
+      "nilai": 599500000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 599412000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 524799000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 288288000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penataan Plaza Pengunjung Destinasi Wisata Pantai Kartini",
-      "agency_id": "ag-0010",
-      "nilai": 892862429,
-      "tahun": 2023
+      "nama": "Belanja BKB KIT, BKL KIT dan GENRE KIT",
+      "agency_id": "ag-0002",
+      "nilai": 599500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Barang Yang Akan Diserahkan Kepada Masyarakat , Pengadaan alat Peraga/Pelatihan/Praktek/ Pameran Belanja BKB KIT",
+      "agency_id": "ag-0024",
+      "nilai": 599412000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan bahan-bahan/alat teknis KIE",
+      "agency_id": "ag-0017",
+      "nilai": 524799000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Sarana Kerja PKB/ PLKB",
+      "agency_id": "ag-0009",
+      "nilai": 288288000,
+      "tahun": 2020
     }
   ]
 }

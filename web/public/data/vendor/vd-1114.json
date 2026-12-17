@@ -1,0 +1,52 @@
+{
+  "id": "vd-1114",
+  "nama": "CV CIPTADANA",
+  "n_kontrak": 6,
+  "total_nilai": 3978921694,
+  "rasio_rata_rata": 0.801,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 6,
+      "nilai": 3978921694
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Lumingser 01, 8 ruang, Rehabilitasi Ruang Kelas SD Negeri Ujungrusi 01, 5 ruang, Rehabilitasi Ruang Kelas SD Negeri Tembokluwung 02, 3 ruang, Rehabilitasi Ruang Kelas SD Negeri Tembokluwung 01, 4 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 1860978594,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas dengan tingkat Kerusakan minimal sedang beserta perabotnya (DAK) - SDN Gumayun 01 Kec. Dukuhwaru, 7 Ruang ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah - Pembangunan Sarana, Prasarana dan Utilitas Sekolah SD Negeri Gumayun 01 (DAK) ; Rehabilitasi Perpustakaan Sekolah ; Rehabilitasi Sedang/Berat Perpustakaan SD Negeri Gumayun 01 (DAK) ; Rehabilitasi Ruang Guru ; Rehabilitasi Sedang/Berat Ruang Guru SD Negeri Gumayun 01 Kec. Dukuhwaru (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 807476700,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SDN 02 Bukateja, Kab. Tegal, Balapulang; Penataan Lingkungan SDN 1 Kaliwungu, Balapulang; Penataan Lingkungan SDN 4 Balapulang Wetan, Balapulang; Rehabilitasi Ruang Kelas SDN Balapulang Kulon 06, Balapulang; Rehabilitasi Ruang Kelas SDN Cibunar,Balapulang",
+      "agency_id": "ag-0026",
+      "nilai": 455056800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Penataan Lingkungan Sarana dan Prasarana SDN 04 Bojong; Penataan Lingkungan Sarana dan Prasarana SDN 03 Rembul, Bojong; Penataan Lingkungan Sarana dan Prasarana SDN 01 Tuwel, Bojong; Penataan Lingkungan Sarana dan Prasarana SDN 1 Bumijawa; Rehabilitasi Ruang Kelas SDN 01 Bumijawa",
+      "agency_id": "ag-0026",
+      "nilai": 378857600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Penataan Lingkungan Sarana dan Prasarana SDN 02 Karangjambu, Balapulang; Rehabilitasi Ruang Kelas SD N 02 Danareja, Kab. Tegal, Balapulang, Balapulang; Rehabilitasi Ruang Kelas SDN Cilongok, Kab. Tegal, Balapulang",
+      "agency_id": "ag-0026",
+      "nilai": 258196800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Perpustakaan Sekolah SMP Negeri 2 Lebaksiu",
+      "agency_id": "ag-0026",
+      "nilai": 218355200,
+      "tahun": 2023
+    }
+  ]
+}

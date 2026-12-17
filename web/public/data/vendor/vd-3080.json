@@ -1,0 +1,61 @@
+{
+  "id": "vd-3080",
+  "nama": "cv.rama cipta karya",
+  "n_kontrak": 5,
+  "total_nilai": 3172816445,
+  "rasio_rata_rata": 0.8611,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2176856945
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 481680000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 320239500
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 194040000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Tender Makan Minuman Pasien Bahan Makanan Kering Paket I RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1592295580,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Makanan dan Minuman Pasien (Kering)",
+      "agency_id": "ag-0036",
+      "nilai": 584561365,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Benih Melati",
+      "agency_id": "ag-0003",
+      "nilai": 481680000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Natura dan Pakan - Natura",
+      "agency_id": "ag-0025",
+      "nilai": 320239500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja pengadaan gabah untuk gudang cadangan pangan pemerintah Kabupaten Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 194040000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vd-1717",
+  "nama": "CV. INDO KARYA JAYA MANDIRI",
+  "n_kontrak": 5,
+  "total_nilai": 4866346682,
+  "rasio_rata_rata": 0.9554,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 4396204156
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 470142526
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pagar dan Penataan Lingkungan Puskesmas Pecangaan",
+      "agency_id": "ag-0010",
+      "nilai": 1463274104,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN JEMBATAN JALAN POROS NGETUK - KARANGNONGKO KEC. NALUMSARI KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1243753000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Pembangunan Jalan Nalumsari - Papringan Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1194373849,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran / Drainase Jalan poros Ngasem - Ngabul Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 494803203,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan saluran air/drainase jalan kirig-temulus",
+      "agency_id": "ag-0015",
+      "nilai": 470142526,
+      "tahun": 2019
+    }
+  ]
+}

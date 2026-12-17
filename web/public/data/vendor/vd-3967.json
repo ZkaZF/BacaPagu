@@ -1,0 +1,58 @@
+{
+  "id": "vd-3967",
+  "nama": "CV. WIRA NADI SUACCHA",
+  "n_kontrak": 7,
+  "total_nilai": 12417541510,
+  "rasio_rata_rata": 0.7875,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 7,
+      "nilai": 12417541510
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Surya (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 4699092143,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konstruksi Penataan Koridor Jalan Jaya Wijaya",
+      "agency_id": "ag-0034",
+      "nilai": 2451203378,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Kontruksi Peningkatan Jalan Setiabudi",
+      "agency_id": "ag-0034",
+      "nilai": 1285827187,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan di Kec. Jebres (khusus Ulas)",
+      "agency_id": "ag-0034",
+      "nilai": 1096566596,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan di Kec. Banjarsari (khusus Ulas)",
+      "agency_id": "ag-0034",
+      "nilai": 1082566953,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket VIII",
+      "agency_id": "ag-0034",
+      "nilai": 1052530159,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket 3",
+      "agency_id": "ag-0034",
+      "nilai": 749755094,
+      "tahun": 2021
+    }
+  ]
+}

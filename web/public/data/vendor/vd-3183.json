@@ -1,0 +1,40 @@
+{
+  "id": "vd-3183",
+  "nama": "CV. ROLAZ",
+  "n_kontrak": 4,
+  "total_nilai": 1870784067,
+  "rasio_rata_rata": 0.9867,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 1870784067
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Guru/Kepala Sekolah/TU dan Ruang Perpustakaan SD NEGERI 02 KESESI",
+      "agency_id": "ag-0018",
+      "nilai": 698242000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 1 Lebakbarang",
+      "agency_id": "ag-0018",
+      "nilai": 477671740,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI 03 BONDANSARI",
+      "agency_id": "ag-0018",
+      "nilai": 397565000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI 03 WINDUROJO",
+      "agency_id": "ag-0018",
+      "nilai": 297305327,
+      "tahun": 2023
+    }
+  ]
+}

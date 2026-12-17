@@ -1,0 +1,73 @@
+{
+  "id": "vd-0380",
+  "nama": "CV. ALFA",
+  "n_kontrak": 7,
+  "total_nilai": 5987270155,
+  "rasio_rata_rata": 0.8921,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3377334059
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1805437348
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 492766668
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 311732080
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Nahdlatul Ulama Gembong Kab. Pati dan SMK NU Maarif 2 Kudus Kab. Kudus",
+      "agency_id": "ag-0036",
+      "nilai": 1887914649,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 17 Kabupaten Blora (SMAN 1 Ngawen Kab. Blora, SMAN 2 Blora Kab. Blora dan SMAS NU Kradenan Kab. Blora) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1489419410,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan Longsoran Sungai Wulung Dk. Jati  Ds Sumber Kec. Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 884675393,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 1 SUMBER (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 492766668,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Bangkleyan Kec. Jati (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 486454234,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Gempol - Kepoh Kec. Jati",
+      "agency_id": "ag-0004",
+      "nilai": 434307721,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jembatan Jeruksari",
+      "agency_id": "ag-0018",
+      "nilai": 311732080,
+      "tahun": 2022
+    }
+  ]
+}

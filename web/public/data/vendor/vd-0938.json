@@ -1,40 +1,58 @@
 {
   "id": "vd-0938",
-  "nama": "CV PUTRA HARAPAN",
-  "n_kontrak": 4,
-  "total_nilai": 4988515000,
-  "rasio_rata_rata": 0.9492,
+  "nama": "CV. Bintang Radithya",
+  "n_kontrak": 7,
+  "total_nilai": 4757558000,
+  "rasio_rata_rata": 0.9518,
   "instansi": [
     {
-      "agency_id": "ag-0014",
-      "n": 4,
-      "nilai": 4988515000
+      "agency_id": "ag-0020",
+      "n": 7,
+      "nilai": 4757558000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Puskesmas Trucuk 1",
-      "agency_id": "ag-0014",
-      "nilai": 2741500000,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Danasari - Sirau",
+      "agency_id": "ag-0020",
+      "nilai": 1429411000,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Jaringan Irigasi DI. Kalikebo",
-      "agency_id": "ag-0014",
-      "nilai": 915635000,
-      "tahun": 2023
+      "nama": "Pembangunan  Penataan Lingk.Puskesmas Kutasari Tahun Anggaran 2019",
+      "agency_id": "ag-0020",
+      "nilai": 927764000,
+      "tahun": 2019
     },
     {
-      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan -  Belanja Modal Bangunan Gedung Tidak Bertingkat Tempat Pendidikan (DAK) - Pembangunan Laboratorium Paket 1",
-      "agency_id": "ag-0014",
-      "nilai": 891380000,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Gambarsari - Jompo",
+      "agency_id": "ag-0020",
+      "nilai": 749747000,
+      "tahun": 2021
     },
     {
-      "nama": "Pemeliharaan Rutin Jalan Paket 2",
-      "agency_id": "ag-0014",
-      "nilai": 440000000,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Pekuncen - Tlagayasa Kec. Bobotsari (drainase)",
+      "agency_id": "ag-0020",
+      "nilai": 599065000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Pengurut Ruas Jalan Kaliori - Margasana",
+      "agency_id": "ag-0020",
+      "nilai": 379638000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Jingkang-Danasari",
+      "agency_id": "ag-0020",
+      "nilai": 376964000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bobotsari - Serayularangan",
+      "agency_id": "ag-0020",
+      "nilai": 294969000,
+      "tahun": 2020
     }
   ]
 }

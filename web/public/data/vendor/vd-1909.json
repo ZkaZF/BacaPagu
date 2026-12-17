@@ -1,0 +1,70 @@
+{
+  "id": "vd-1909",
+  "nama": "CV. KARYA ADI MAS",
+  "n_kontrak": 9,
+  "total_nilai": 8276683469,
+  "rasio_rata_rata": 0.9952,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 9,
+      "nilai": 8276683469
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sriwulan - Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 2924907250,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tugu - Surodadi",
+      "agency_id": "ag-0008",
+      "nilai": 1456038671,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kebongading Kebonbatur Kec. Mranggen Demak",
+      "agency_id": "ag-0008",
+      "nilai": 824887800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Candisari-Waru Mranggen Demak",
+      "agency_id": "ag-0008",
+      "nilai": 765023104,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Kuripan-Wonosekar Karangawen Demak",
+      "agency_id": "ag-0008",
+      "nilai": 717327702,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Drainase Lingkungan Desa Sumberejo, Kab. Demak, Mranggen, Sumberejo",
+      "agency_id": "ag-0008",
+      "nilai": 497381789,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Kebongading Desa Kebonbatur Kec. Mranggen Kab. Demak",
+      "agency_id": "ag-0008",
+      "nilai": 496165930,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan jalan Kebonggading Kebonbatur, Kab. Demak, Mranggen, Kebonbatur",
+      "agency_id": "ag-0008",
+      "nilai": 297872915,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Sebelah Masjid Dukuh Ngingas Kalitengah, Kab. Demak, Mranggen, Kalitengah",
+      "agency_id": "ag-0008",
+      "nilai": 297078308,
+      "tahun": 2022
+    }
+  ]
+}

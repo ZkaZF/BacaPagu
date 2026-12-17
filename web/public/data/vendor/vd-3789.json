@@ -1,0 +1,58 @@
+{
+  "id": "vd-3789",
+  "nama": "CV.TRISWARNA KARYA",
+  "n_kontrak": 7,
+  "total_nilai": 7988939317,
+  "rasio_rata_rata": 0.9383,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 7,
+      "nilai": 7988939317
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Garasi Truk Sampah",
+      "agency_id": "ag-0023",
+      "nilai": 2110323000,
+      "tahun": 2019
+    },
+    {
+      "nama": "RELOKASI KELURAHAN NGEMPON",
+      "agency_id": "ag-0023",
+      "nilai": 1718153142,
+      "tahun": 2021
+    },
+    {
+      "nama": "Relokasi Kantor Kelurahan Kranggan",
+      "agency_id": "ag-0023",
+      "nilai": 1315571000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP N 2 Tuntang (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 1127092169,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI RUMAH DINAS WAKIL BUPATI",
+      "agency_id": "ag-0023",
+      "nilai": 743800006,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Kupang 01 Ambarawa (Banggar APBD II)",
+      "agency_id": "ag-0023",
+      "nilai": 548000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Bandarjo 02 Ungaran Barat (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 426000000,
+      "tahun": 2023
+    }
+  ]
+}

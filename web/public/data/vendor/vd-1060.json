@@ -1,0 +1,76 @@
+{
+  "id": "vd-1060",
+  "nama": "cv cahya harmony",
+  "n_kontrak": 12,
+  "total_nilai": 8525351376,
+  "rasio_rata_rata": 0.8948,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 12,
+      "nilai": 8525351376
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Klapagading - Gerduren Banyumas, Wangon, Klapagading",
+      "agency_id": "ag-0002",
+      "nilai": 1980000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Durensiton",
+      "agency_id": "ag-0002",
+      "nilai": 1658258208,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Berem",
+      "agency_id": "ag-0002",
+      "nilai": 1538440386,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pustu Kaliwedi Kebasen",
+      "agency_id": "ag-0002",
+      "nilai": 503494471,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Madkarijan",
+      "agency_id": "ag-0002",
+      "nilai": 498232000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Kecepak II",
+      "agency_id": "ag-0002",
+      "nilai": 481286673,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Irigasi dan Jaringan Air Bersih",
+      "agency_id": "ag-0002",
+      "nilai": 417838389,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Ketenger Kec. Baturraden",
+      "agency_id": "ag-0002",
+      "nilai": 391277778,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Brajageni",
+      "agency_id": "ag-0002",
+      "nilai": 330771000,
+      "tahun": 2019
+    },
+    {
+      "nama": "[#] Pembangunan Drainase Jalan Lingkungan Wilayah Kel Kedungwuluh Kec. Purwokerto Barat",
+      "agency_id": "ag-0002",
+      "nilai": 288000000,
+      "tahun": 2023
+    }
+  ]
+}

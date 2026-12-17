@@ -1,0 +1,86 @@
+{
+  "id": "vd-1638",
+  "nama": "CV HARUMABUS",
+  "n_kontrak": 20,
+  "total_nilai": 16806717150,
+  "rasio_rata_rata": 0.9603,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 15,
+      "nilai": 9364904160
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 6822270990
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 619542000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan ternak sapi dan obat hewan",
+      "agency_id": "ag-0021",
+      "nilai": 3248946090,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan ternak kambing jawa randu dan obat hewan",
+      "agency_id": "ag-0021",
+      "nilai": 2317207320,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pengadaan Sapi",
+      "agency_id": "ag-0012",
+      "nilai": 1713060000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Kambing dan Domba",
+      "agency_id": "ag-0012",
+      "nilai": 1437900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pengadaan Kambing",
+      "agency_id": "ag-0012",
+      "nilai": 1270170000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan ternak domba dan obat hewan",
+      "agency_id": "ag-0021",
+      "nilai": 852709680,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Kambing",
+      "agency_id": "ag-0012",
+      "nilai": 820971000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bibit Unggul Sapi PO",
+      "agency_id": "ag-0012",
+      "nilai": 814200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Natura dan Pakan Natura (Pasien Mar-Des)",
+      "agency_id": "ag-0012",
+      "nilai": 787381920,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fasilitasi Bantuan Sarana Produksi Cabai Besar dan Cabai Rawit Kabupaten Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 619542000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,50 +1,86 @@
 {
   "id": "vd-0766",
-  "nama": "CV. Mitra Muda Rekayasa",
-  "n_kontrak": 4,
-  "total_nilai": 1776256537,
-  "rasio_rata_rata": 0.9472,
+  "nama": "CV. BANYU BIRU",
+  "n_kontrak": 11,
+  "total_nilai": 4462305204,
+  "rasio_rata_rata": 0.9234,
   "instansi": [
     {
-      "agency_id": "ag-0033",
-      "n": 2,
-      "nilai": 1254870112
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 2373815202
     },
     {
-      "agency_id": "ag-0025",
-      "n": 1,
-      "nilai": 401265000
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1751090002
     },
     {
-      "agency_id": "ag-0035",
+      "agency_id": "ag-0028",
       "n": 1,
-      "nilai": 120121425
+      "nilai": 337400000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Masterplan Sumber Daya Air",
-      "agency_id": "ag-0033",
-      "nilai": 881643712,
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 3 Lesmana, Kec. Ajibarang",
+      "agency_id": "ag-0002",
+      "nilai": 1159657088,
       "tahun": 2023
     },
     {
-      "nama": "Belanja Jasa Konsultansi Perencanaan Penataan Ruang-Jasa Perencanaan Wilayah - DED SPAM Wosusokas",
-      "agency_id": "ag-0025",
-      "nilai": 401265000,
+      "nama": "Peningkatan Jl Datar - Sumpinghayu Desa Sumpinghayu Kec. Dayeuhluhur (307)",
+      "agency_id": "ag-0007",
+      "nilai": 581327304,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kambing di Kecamatan Karangpucung",
+      "agency_id": "ag-0007",
+      "nilai": 379648000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan TPS di Kelurahan Gumilir",
+      "agency_id": "ag-0007",
+      "nilai": 372386158,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket B - Belanja Modal Bangunan Gedung Tempat Pendidikan untuk Rehabilitasi Ruang Kelas (APBD Kab. Wonogiri) SMPN 1 Purwantoro dan SMPN 1 Kismantoro",
+      "agency_id": "ag-0028",
+      "nilai": 337400000,
       "tahun": 2023
     },
     {
-      "nama": "DED Rechanneling The City",
-      "agency_id": "ag-0033",
-      "nilai": 373226400,
-      "tahun": 2023
+      "nama": "Pengadaan Kambing di Kecamatan Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 335186000,
+      "tahun": 2019
     },
     {
-      "nama": "Penyusunan D3TLH",
-      "agency_id": "ag-0035",
-      "nilai": 120121425,
-      "tahun": 2023
+      "nama": "Rehabilitasi Ruang Kelas SD N 1 Limpakuwus",
+      "agency_id": "ag-0002",
+      "nilai": 321291961,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Barang Yang Akan Diserahkan Kepada Masyarakat",
+      "agency_id": "ag-0007",
+      "nilai": 276323740,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Perpustakaan SD Negeri 1 Piasa",
+      "agency_id": "ag-0002",
+      "nilai": 270140953,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Itik di Kecamatan Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 219764000,
+      "tahun": 2019
     }
   ]
 }

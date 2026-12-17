@@ -1,0 +1,51 @@
+{
+  "id": "vd-3534",
+  "nama": "CV. SUKET IJO PERDANA",
+  "n_kontrak": 5,
+  "total_nilai": 11818554114,
+  "rasio_rata_rata": 0.9186,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 10753289704
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1065264410
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kedungtuban - Galuk Kec. Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 9633370553,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Embung Precet Kec.Gunem ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 1065264410,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan Wulung - kedungjambu Kec.Randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 415470797,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Longsoran Ruas Jalan Sidomulyo - Klopoduwur",
+      "agency_id": "ag-0004",
+      "nilai": 389461959,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ngraho - Kedinding",
+      "agency_id": "ag-0004",
+      "nilai": 314986395,
+      "tahun": 2023
+    }
+  ]
+}

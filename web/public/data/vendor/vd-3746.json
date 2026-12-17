@@ -1,0 +1,40 @@
+{
+  "id": "vd-3746",
+  "nama": "CV TLATAR JAYA BARU",
+  "n_kontrak": 4,
+  "total_nilai": 11665571800,
+  "rasio_rata_rata": 0.9933,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 11665571800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Kali Tuntang (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 4960396662,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Kali Branjangan (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 2973252262,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sheetpile Afvour C.72 Desa Gajah Kec. Gajah Kab. Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 2240201214,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN MERAPI KELURAHAN BINTORO (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1491721662,
+      "tahun": 2020
+    }
+  ]
+}

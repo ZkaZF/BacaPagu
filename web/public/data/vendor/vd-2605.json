@@ -1,0 +1,70 @@
+{
+  "id": "vd-2605",
+  "nama": "CV. NIKINDO",
+  "n_kontrak": 9,
+  "total_nilai": 2947622340,
+  "rasio_rata_rata": 0.8508,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 2947622340
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cinangsi - Rungkang(63)(Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 484072797,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ciwalen - Pamujaan (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 395850400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Bulaksari Kecamatan Bantarsari",
+      "agency_id": "ag-0007",
+      "nilai": 354267843,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SMPN 1 Binangun (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 342219916,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dayeuhluhur - Wanasuka Kec. Dayeuhluhur",
+      "agency_id": "ag-0007",
+      "nilai": 340800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi DI. Sudagar",
+      "agency_id": "ag-0007",
+      "nilai": 268800000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Nusajati - Karangjati (Sampang)",
+      "agency_id": "ag-0007",
+      "nilai": 261961596,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Perpustakaan SMP Muhammadiyah Maos (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 254841279,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Lingkungan RW 01 Tegalreja Kecamatan Cilacap selatan",
+      "agency_id": "ag-0007",
+      "nilai": 244808509,
+      "tahun": 2019
+    }
+  ]
+}

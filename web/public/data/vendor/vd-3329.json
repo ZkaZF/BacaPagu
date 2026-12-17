@@ -1,0 +1,57 @@
+{
+  "id": "vd-3329",
+  "nama": "CV. SEANDRIA",
+  "n_kontrak": 6,
+  "total_nilai": 2432054544,
+  "rasio_rata_rata": 0.8301,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 1932531098
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 499523446
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pengembangan SPAM Desa Kaligending",
+      "agency_id": "ag-0012",
+      "nilai": 499523446,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengaspalan Halaman Kantor Pengujian Kendaraan Bermotor Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 477501480,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cinangsi - Kertajaya (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 467800074,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan Gandrungmanis-Bulusari Kec. Gandrungmangu (414)",
+      "agency_id": "ag-0007",
+      "nilai": 402595369,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gentasari - Mujur (113) Kec. Kroya",
+      "agency_id": "ag-0007",
+      "nilai": 397377429,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Turap Saluran pembuang Maos Kidul Kec. Maos (883)",
+      "agency_id": "ag-0007",
+      "nilai": 187256746,
+      "tahun": 2019
+    }
+  ]
+}

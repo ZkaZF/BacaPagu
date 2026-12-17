@@ -1,0 +1,76 @@
+{
+  "id": "vd-4092",
+  "nama": "ERMA",
+  "n_kontrak": 16,
+  "total_nilai": 12098121654,
+  "rasio_rata_rata": 0.9376,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 16,
+      "nilai": 12098121654
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kontruksi Pembangunan Jembatan Jonasan",
+      "agency_id": "ag-0034",
+      "nilai": 2432472854,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pemeliharaan Rutin/Berkala Jalan Kota",
+      "agency_id": "ag-0034",
+      "nilai": 1655010000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket II",
+      "agency_id": "ag-0034",
+      "nilai": 1169406556,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konstruksi Pembangunan (Tersedianya Prasling Jalan Lingkungan dan Tapak Batas di Kawasan Sains dan Teknologi)",
+      "agency_id": "ag-0034",
+      "nilai": 952335779,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pemeliharaan Jembatan Kota",
+      "agency_id": "ag-0034",
+      "nilai": 779220000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Taruma Negara III",
+      "agency_id": "ag-0034",
+      "nilai": 719657062,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin / Berkala Jembatan Kota",
+      "agency_id": "ag-0034",
+      "nilai": 692836571,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konstruksi Penataan Koridor Tugu Batas Kota Jl Mayor Achmadi",
+      "agency_id": "ag-0034",
+      "nilai": 648362878,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konstruksi Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang SMPN 11, SMPN 16 dan Rehabilitasi Ruang Laboratorium Ilmu Pengetahuan Alam (IPA) dengan Tingkat Kerusakan Minimal Sedang SMPN 15 (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 525206512,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Jembatan",
+      "agency_id": "ag-0034",
+      "nilai": 492305000,
+      "tahun": 2021
+    }
+  ]
+}

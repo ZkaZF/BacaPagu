@@ -1,0 +1,52 @@
+{
+  "id": "vd-0036",
+  "nama": "Aji Soko",
+  "n_kontrak": 6,
+  "total_nilai": 4383935390,
+  "rasio_rata_rata": 0.9533,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 6,
+      "nilai": 4383935390
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Unit Kesehatan Sekolah, Perpustakaan, Laboratorium, Rehabilitasi Ruang Kelas, Ruang Guru/Kepala Sekolah/TU dan Toilet SD Negeri Pucung (DAK Fisik)",
+      "agency_id": "ag-0018",
+      "nilai": 1496373653,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Laboratorium Komputer dan Ruang Guru beserta perabotnya serta Rehabilitasi Toilet (Jamban) dengan Tingkat Kerusakan Minimal Sedang Beserta Sanitasinya SMP Negeri  3 Sragi",
+      "agency_id": "ag-0018",
+      "nilai": 1070530946,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Laboratorium Komputer dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SMP Negeri 1 Wonopringgo",
+      "agency_id": "ag-0018",
+      "nilai": 680580780,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi jinggan desa tanjung kulon kec. Kajen (DAK Fisik Irigasi)",
+      "agency_id": "ag-0018",
+      "nilai": 535840822,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peninggian Halaman SMPN 1 Wonokerto",
+      "agency_id": "ag-0018",
+      "nilai": 323241561,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lapangan Olah Raga SMP NEGERI 1 WIRADESA",
+      "agency_id": "ag-0018",
+      "nilai": 277367628,
+      "tahun": 2023
+    }
+  ]
+}

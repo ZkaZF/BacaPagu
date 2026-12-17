@@ -1,0 +1,58 @@
+{
+  "id": "vd-0524",
+  "nama": "CV. ANUR MANDIRI",
+  "n_kontrak": 7,
+  "total_nilai": 3403564310,
+  "rasio_rata_rata": 0.9466,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 7,
+      "nilai": 3403564310
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab./Pemel. Bantaran dan Tanggul Sungai  Gobag",
+      "agency_id": "ag-0023",
+      "nilai": 1217313000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP N 2 Bergas (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 644586726,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Blondo Kelurahan Bawen - Dusun Deres Desa Kandangan (BWN 018)",
+      "agency_id": "ag-0023",
+      "nilai": 445707000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Coblong Desa Pakopen - Dusun Tegalsari Desa Sidomukti (BDN 001)",
+      "agency_id": "ag-0023",
+      "nilai": 339024844,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Perpustakaan SDN Tlompakan 01 Tuntang (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 288730244,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase kawasan Kalongan - Leyangan",
+      "agency_id": "ag-0023",
+      "nilai": 243338628,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Kawasan Karangduren, tengaran",
+      "agency_id": "ag-0023",
+      "nilai": 224863868,
+      "tahun": 2022
+    }
+  ]
+}

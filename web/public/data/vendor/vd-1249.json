@@ -1,0 +1,39 @@
+{
+  "id": "vd-1249",
+  "nama": "CV.DIAFRAGMA EL NUSA",
+  "n_kontrak": 3,
+  "total_nilai": 4015365680,
+  "rasio_rata_rata": 0.9818,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 2020994387
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1994371293
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Ibadah- Pembangunan Tempat Ibadah-Gedung Tidak Sederhana",
+      "agency_id": "ag-0015",
+      "nilai": 1994371293,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 1 PUTATSARI KEC. GROBOGAN (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1124717508,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 3 TANJUNGREJO KEC. WIROSARI (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 896276879,
+      "tahun": 2023
+    }
+  ]
+}

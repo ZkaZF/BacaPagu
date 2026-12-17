@@ -1,0 +1,76 @@
+{
+  "id": "vd-3189",
+  "nama": "cv.rosida",
+  "n_kontrak": 10,
+  "total_nilai": 6299759633,
+  "rasio_rata_rata": 0.8959,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 10,
+      "nilai": 6299759633
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Suruh - Bonomerto ( No.Ruas 80 ) Desa Bonomerto Kecamatan Suruh Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 1250831187,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitas / Pemeliharaan Ruas Jalan Klero - Barukan Kec. Tengaran",
+      "agency_id": "ag-0023",
+      "nilai": 939142000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN BUTUH-GETASAN (No. Ruas 76)",
+      "agency_id": "ag-0023",
+      "nilai": 722794028,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN JETIS - PAPRINGAN (No. Ruas 97)",
+      "agency_id": "ag-0023",
+      "nilai": 658428271,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN SURUH - SEMAGU (No. Ruas 84)",
+      "agency_id": "ag-0023",
+      "nilai": 650177837,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Desa Dusun Wedilelo, Desa Karangduren - Dusun Patemon, Desa Patemon",
+      "agency_id": "ag-0023",
+      "nilai": 584690878,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan Desa Bergas Kidul - Dusun Kalikembar Desa Pakopen Kec. Bandungan (BGS 009)",
+      "agency_id": "ag-0023",
+      "nilai": 518413651,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Ngasinan Desa Ngasinan - Dusun Muncar Desa Muncar - Dusun Ngaglik Desa Bonomerto Kec. Suruh (SSK 012)",
+      "agency_id": "ag-0023",
+      "nilai": 449500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Jetak, Dusun Kendal Desa Jetak - Kel. Randuacir Kec. Argomulyo Kota Salatiga (GTS 033)",
+      "agency_id": "ag-0023",
+      "nilai": 334492791,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Setugur, Dusun Kendal, Dusun Legok Desa Jetak - Kel. Kumpulrejo Kec. Argomulyo Kota Salatiga (GTS 034)",
+      "agency_id": "ag-0023",
+      "nilai": 191288990,
+      "tahun": 2021
+    }
+  ]
+}

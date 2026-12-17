@@ -1,0 +1,81 @@
+{
+  "id": "vd-4474",
+  "nama": "PT AHZA PUTRA MAILANIK",
+  "n_kontrak": 12,
+  "total_nilai": 62099562484,
+  "rasio_rata_rata": 0.8601,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 8,
+      "nilai": 39870886153
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 22228676331
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Preservasi Jalan Magelang - Kaliangkrik - Sapuran",
+      "agency_id": "ag-0036",
+      "nilai": 14888884775,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan (Perbaikan Alinyemen) Cangkiran - Boja - Sukorejo",
+      "agency_id": "ag-0036",
+      "nilai": 9238005755,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Krendetan - Somorejo (26)",
+      "agency_id": "ag-0021",
+      "nilai": 6534668146,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Dindikpora",
+      "agency_id": "ag-0021",
+      "nilai": 6436851616,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Krasak - Tegalduren",
+      "agency_id": "ag-0021",
+      "nilai": 6382403451,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan Sunan Gripit (banjarnegara) dan Jalan Banjarnegara -Wanayasa",
+      "agency_id": "ag-0036",
+      "nilai": 3835998628,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi DPT Dan Saluran Ruas Kesesi / Bts.Kab.Pekalongan - Bantarbolang",
+      "agency_id": "ag-0036",
+      "nilai": 3376218928,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Durensari - Batas DIY (165) Lanjutan Kecamatan Bagelen, Kabupaten Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 2874753118,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Bakal Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 2263117946,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kutoarjo - Bruno/Bts. Kab. Wonosobo Ruas. 162",
+      "agency_id": "ag-0036",
+      "nilai": 2160840929,
+      "tahun": 2019
+    }
+  ]
+}

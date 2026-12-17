@@ -1,0 +1,52 @@
+{
+  "id": "vd-3066",
+  "nama": "CV. Raja Jaya",
+  "n_kontrak": 6,
+  "total_nilai": 4036384907,
+  "rasio_rata_rata": 0.986,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 6,
+      "nilai": 4036384907
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Lift Gedung Pelayanan Stroke Terpadu",
+      "agency_id": "ag-0022",
+      "nilai": 1447694522,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 2 Gambiran Kec. Pamotan (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 781809292,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Baturno Kec. Sarang",
+      "agency_id": "ag-0022",
+      "nilai": 522278601,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Weton Kec. Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 520670189,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan tingkat kerusakan minimal sedang SMP N 1 Sale",
+      "agency_id": "ag-0022",
+      "nilai": 384404457,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 2 SARANG (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 379527846,
+      "tahun": 2023
+    }
+  ]
+}

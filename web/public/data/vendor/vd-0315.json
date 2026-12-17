@@ -1,0 +1,40 @@
+{
+  "id": "vd-0315",
+  "nama": "CV.AERISTA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 6737637265,
+  "rasio_rata_rata": 0.8817,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 6737637265
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHABILITASI BANGUNAN SEKOLAH DAN SARANA PRASARANANYA (DAU PENDIDIKAN)",
+      "agency_id": "ag-0034",
+      "nilai": 2268312845,
+      "tahun": 2023
+    },
+    {
+      "nama": "KONSTRUKSI REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG PAKET 4 (SD N PURWOTOMO, SD N TOTOSARI DAN SD N TEGALAYU) - DAK",
+      "agency_id": "ag-0034",
+      "nilai": 1769816285,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Teraphy Park (Taman Bermain Khusus ABK) PLDPI",
+      "agency_id": "ag-0034",
+      "nilai": 1360545447,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) dan Fasilitas Pendukung PAUD Negeri (Paud Negeri Merah Putih, PAUD Negeri Garuda dan PAUD Negeri Pembina Bhineka) Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 1338962688,
+      "tahun": 2019
+    }
+  ]
+}

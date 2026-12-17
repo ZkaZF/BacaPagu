@@ -1,0 +1,68 @@
+{
+  "id": "vd-4386",
+  "nama": "NAYOTTAMA J K",
+  "n_kontrak": 7,
+  "total_nilai": 7503347060,
+  "rasio_rata_rata": 0.791,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 4107468824
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 2533341436
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 862536800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung SMPN 1 Ampelgading (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 2533341436,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Muktiharjo",
+      "agency_id": "ag-0033",
+      "nilai": 1576957079,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 11",
+      "agency_id": "ag-0033",
+      "nilai": 1036444444,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang besertaperabotnya SMP N 3 Colomadu",
+      "agency_id": "ag-0011",
+      "nilai": 862536800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 44",
+      "agency_id": "ag-0033",
+      "nilai": 707617301,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan RKB TK Negeri Bangetayu Wetan",
+      "agency_id": "ag-0033",
+      "nilai": 499993388,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Toilet (jamban) Beserta Sanitasinya SMPN 30",
+      "agency_id": "ag-0033",
+      "nilai": 286456612,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-3955",
+  "nama": "CV. WIJAYA MULYA",
+  "n_kontrak": 4,
+  "total_nilai": 2175394142,
+  "rasio_rata_rata": 0.932,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 4,
+      "nilai": 2175394142
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang SMP (DAK) Locus SMPN 7 Pekalongan:  REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG GURU DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG IBADAH DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG   REHABILITASI RUANG UKS DENGAN KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI TOILET [JAMBAN] DENGAN KERUSAKAN MINIMAL SEDANG BESERTA SANITASINYA  ",
+      "agency_id": "ag-0031",
+      "nilai": 798792938,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab  Ruang Kelas dan KM/WC SDN Kradenan 01",
+      "agency_id": "ag-0031",
+      "nilai": 702409716,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Randujajar Lanjutan",
+      "agency_id": "ag-0031",
+      "nilai": 391377166,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab/Pemeliharaan Tanggul Pengaman Pantai Jl. Samudra",
+      "agency_id": "ag-0031",
+      "nilai": 282814322,
+      "tahun": 2019
+    }
+  ]
+}

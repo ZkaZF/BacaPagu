@@ -1,0 +1,67 @@
+{
+  "id": "vd-3207",
+  "nama": "CV SADIYA PESONA MANDIRI",
+  "n_kontrak": 6,
+  "total_nilai": 4093839998,
+  "rasio_rata_rata": 0.7894,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1657669772
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1415587485
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 648482175
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 372100566
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Lanjutan Peningkatan Terminal Tipe B Penggaron",
+      "agency_id": "ag-0036",
+      "nilai": 1415587485,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/rehabilitasi SMP Negeri 34",
+      "agency_id": "ag-0033",
+      "nilai": 983432148,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Mapolsek Bojong",
+      "agency_id": "ag-0018",
+      "nilai": 648482175,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi Pasar Kliwon",
+      "agency_id": "ag-0015",
+      "nilai": 372100566,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Toilet (Jamban) beserta Sanitasinya SMPN 5 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 353349025,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SDN Bojong Salaman 02",
+      "agency_id": "ag-0033",
+      "nilai": 320888599,
+      "tahun": 2023
+    }
+  ]
+}

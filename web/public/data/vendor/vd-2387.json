@@ -1,0 +1,46 @@
+{
+  "id": "vd-2387",
+  "nama": "CV MERPATI KARYA",
+  "n_kontrak": 5,
+  "total_nilai": 1336125702,
+  "rasio_rata_rata": 0.9456,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 1336125702
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pasangan Talud Avour Pingkuk",
+      "agency_id": "ag-0009",
+      "nilai": 309025824,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Sogo Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 300013719,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Drainase Ruas Jalan Godong - Kemantren Kec. Godong",
+      "agency_id": "ag-0009",
+      "nilai": 244265653,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan talud Ruas Jalan Manggarmas - Pahesan Kec. Godong",
+      "agency_id": "ag-0009",
+      "nilai": 243674188,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembuatan Talud Ruas Jalan Ketitang - Sambung Kec. Godong",
+      "agency_id": "ag-0009",
+      "nilai": 239146318,
+      "tahun": 2021
+    }
+  ]
+}

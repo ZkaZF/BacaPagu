@@ -1,0 +1,40 @@
+{
+  "id": "vd-5743",
+  "nama": "Shaka Aji Perkasa",
+  "n_kontrak": 4,
+  "total_nilai": 8117484759,
+  "rasio_rata_rata": 0.8314,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 8117484759
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Fasilitas Layanan Perpustakaan Kabupaten/Kota",
+      "agency_id": "ag-0006",
+      "nilai": 7098712132,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 1 BREBES",
+      "agency_id": "ag-0006",
+      "nilai": 478319041,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Rehabilitasi Ruang Kelas dan Rehabilitasi Toilet (jamban) Guru beserta sanitasinya DAK Fisik Bidang Pendidikan SPNF-SKB Kersana",
+      "agency_id": "ag-0006",
+      "nilai": 300927720,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Pembangunan Taman Baca Masyarakat (TBM) DAK Fisik Bidang Pendidikan SPNF-SKB KERSANA",
+      "agency_id": "ag-0006",
+      "nilai": 239525866,
+      "tahun": 2021
+    }
+  ]
+}

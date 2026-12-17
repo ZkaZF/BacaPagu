@@ -1,0 +1,34 @@
+{
+  "id": "vd-2735",
+  "nama": "CV. PATANG PULUH LIMO",
+  "n_kontrak": 3,
+  "total_nilai": 871380133,
+  "rasio_rata_rata": 0.9822,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 871380133
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jatipohon - Lebengjumuk R.164 Kec. Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 291418941,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud  Ruas Jalan Grobogan - Putatsari (lanjutan) Kec. Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 290894475,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Jatipohon-Lebengjumuk Kec. Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 289066717,
+      "tahun": 2023
+    }
+  ]
+}

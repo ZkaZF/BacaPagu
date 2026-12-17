@@ -1,0 +1,46 @@
+{
+  "id": "vd-0670",
+  "nama": "CV. ATRINDO",
+  "n_kontrak": 5,
+  "total_nilai": 3412541219,
+  "rasio_rata_rata": 0.9485,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 5,
+      "nilai": 3412541219
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Kasinoman - Rawapakis",
+      "agency_id": "ag-0001",
+      "nilai": 1851061048,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kesenet Desa Kesenet Kec. Banjarmangu Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 487204032,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Situwangi - Pingit",
+      "agency_id": "ag-0001",
+      "nilai": 481000865,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Loning II Desa Pesangkalan Kec. Pagedongan",
+      "agency_id": "ag-0001",
+      "nilai": 386086740,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembanguna talud dusun Siwaru ruas jalan Tanjung Tirta",
+      "agency_id": "ag-0001",
+      "nilai": 207188534,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "vd-1705",
+  "nama": "CV. INDAH HARUM CONST",
+  "n_kontrak": 14,
+  "total_nilai": 30381998057,
+  "rasio_rata_rata": 0.8503,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 9,
+      "nilai": 16732749176
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 7184030561
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 6465218320
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Peningkatan Jalan Duwet Ruas 127 (Bantuan Keuangan Propinsi)",
+      "agency_id": "ag-0034",
+      "nilai": 5652117076,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Pasar Rakyat Krisak (Banprov)-Kegiatan Pembangunan dan Pengelolaan Sarana Distribusi Perdagangan Sub Kegiatan Penyediaan Sarana Distribusi Perdagangan Dinas KUKM dan Perindag Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 4631672162,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala/ Rehabilitasi Jalan Gempolan - Ngargoyoso ( DAK Reguler )",
+      "agency_id": "ag-0011",
+      "nilai": 3490442024,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konstruksi Penataan Koridor Pasar Gede Ketandan",
+      "agency_id": "ag-0034",
+      "nilai": 3127851106,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala/ Rehabilitasi Jalan Ngemplak - Tunggulrejo ( DAK Reguler )",
+      "agency_id": "ag-0011",
+      "nilai": 2974776296,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Area Relokasi Hunian Tetap Desa Kepuhsari Kecamatan Manyaran dan PSU nya Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2200691121,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Kutai I",
+      "agency_id": "ag-0034",
+      "nilai": 1589997693,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan I",
+      "agency_id": "ag-0034",
+      "nilai": 1177209212,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XIII",
+      "agency_id": "ag-0034",
+      "nilai": 1108745600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket V",
+      "agency_id": "ag-0034",
+      "nilai": 1053882289,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2786",
+  "nama": "CV. PIJAR BUMI",
+  "n_kontrak": 3,
+  "total_nilai": 2910475905,
+  "rasio_rata_rata": 0.9157,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 2910475905
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Lanjutan RSUD Ir. Soekarno",
+      "agency_id": "ag-0006",
+      "nilai": 1026026235,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan jalan Jawa Cs.",
+      "agency_id": "ag-0006",
+      "nilai": 956457956,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Jalan Sigambir  Kalikamal",
+      "agency_id": "ag-0006",
+      "nilai": 927991714,
+      "tahun": 2021
+    }
+  ]
+}

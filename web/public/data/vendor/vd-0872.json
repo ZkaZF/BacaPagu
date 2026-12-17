@@ -1,0 +1,46 @@
+{
+  "id": "vd-0872",
+  "nama": "CV. BHADRA BASWARA",
+  "n_kontrak": 5,
+  "total_nilai": 2266935029,
+  "rasio_rata_rata": 0.9076,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 2266935029
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kopeng - Kuningan (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 724003412,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan  Ujungmanik - Brebeg (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 490000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Gandrungmanis - Layansari(381)(Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 483000828,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Saluran Pembuang Sampang - Karangtengah",
+      "agency_id": "ag-0007",
+      "nilai": 383671500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase RW. 1 Kelurahan Karangtalun",
+      "agency_id": "ag-0007",
+      "nilai": 186259289,
+      "tahun": 2021
+    }
+  ]
+}

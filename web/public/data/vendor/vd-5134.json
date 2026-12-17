@@ -1,0 +1,52 @@
+{
+  "id": "vd-5134",
+  "nama": "PT. MITRA MUKTI SENT",
+  "n_kontrak": 6,
+  "total_nilai": 28694834634,
+  "rasio_rata_rata": 0.9849,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 28694834634
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Perpustakaan (DAK Fisik)",
+      "agency_id": "ag-0005",
+      "nilai": 9657899760,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Kantor Kecamatan Kemusu",
+      "agency_id": "ag-0005",
+      "nilai": 7251824060,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Gagak Rimang",
+      "agency_id": "ag-0005",
+      "nilai": 3755121939,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gudang, Koridor, dan Jalan Rumah Sakit",
+      "agency_id": "ag-0005",
+      "nilai": 2875000441,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Akses Jalan Pasar Kacangan",
+      "agency_id": "ag-0005",
+      "nilai": 2615000522,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyempurnaan bangunan fitur lukisan dan kolam",
+      "agency_id": "ag-0005",
+      "nilai": 2539987912,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2649",
+  "nama": "CV. NUSA KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1232018455,
+  "rasio_rata_rata": 0.8025,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 1232018455
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Ds Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 462431726,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kronggen II Kec. Brati (DAK Bidang Irigasi Tahun 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 392920063,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Blimbing Kecamatan Wirosari (DAK Bidang Irigasi 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 376666666,
+      "tahun": 2020
+    }
+  ]
+}

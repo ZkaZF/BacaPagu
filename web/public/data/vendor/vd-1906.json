@@ -1,0 +1,75 @@
+{
+  "id": "vd-1906",
+  "nama": "CV.KARYA ABADI",
+  "n_kontrak": 9,
+  "total_nilai": 3522094780,
+  "rasio_rata_rata": 0.9789,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 2923908658
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 598186122
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Bade-Batangan",
+      "agency_id": "ag-0005",
+      "nilai": 973293139,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengaman tanggul sungai Braholo",
+      "agency_id": "ag-0005",
+      "nilai": 520385615,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Pasar Kunti",
+      "agency_id": "ag-0005",
+      "nilai": 502277071,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tempat Parkir dan Pagar",
+      "agency_id": "ag-0005",
+      "nilai": 354512560,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan sistem drainase jalan utara jembatan putat (Ruas Nogosari-Mangu)",
+      "agency_id": "ag-0005",
+      "nilai": 292311825,
+      "tahun": 2022
+    },
+    {
+      "nama": "Betonisasi Jalan Desa Bendo - Jagoan Kecamatan Nogosari",
+      "agency_id": "ag-0005",
+      "nilai": 281128448,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air 1,5 L/dtk Desa Plorengan Kecamatan Kalibening (BP-SPAMS Tirta Lestari)",
+      "agency_id": "ag-0001",
+      "nilai": 203825345,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur dangkal 1,5 L/dtk Desa Pagelak Kecamatan Madukara (BP-SPAMS Ringin Sari)",
+      "agency_id": "ag-0001",
+      "nilai": 198871484,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur dalam 1,5 L/dtk Desa Bandingan Kecamatan Rakit (BP-SPAMS Tirta Rahayu)",
+      "agency_id": "ag-0001",
+      "nilai": 195489293,
+      "tahun": 2019
+    }
+  ]
+}

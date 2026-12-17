@@ -1,0 +1,44 @@
+{
+  "id": "vd-1813",
+  "nama": "CV Jaya Dewi",
+  "n_kontrak": 3,
+  "total_nilai": 1778363500,
+  "rasio_rata_rata": 0.6677,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 1414126000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 314737500
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 49500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin- Pengadaan Alat Rumah Tangga Lainnya (Home Use)(Pengadaan Korden Gedung Kantor Terpadu)",
+      "agency_id": "ag-0025",
+      "nilai": 1414126000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan pakaian dinas dan atributnya",
+      "agency_id": "ag-0030",
+      "nilai": 314737500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pakaian Sipil Lengkap (PSL) (Bahan)",
+      "agency_id": "ag-0017",
+      "nilai": 49500000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-5799",
+  "nama": "Teguh Karya",
+  "n_kontrak": 4,
+  "total_nilai": 4570187847,
+  "rasio_rata_rata": 0.8565,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 2998693134
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1571494713
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Rest Area Wisata Dieng Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 2998693134,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungwringin - Tinggarjaya (Sidareja), Peningkatan Jalan Lingkar Cisagu - Kunci (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 613517770,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Panawareng - Nusawangkal Kec. Nusawungu",
+      "agency_id": "ag-0007",
+      "nilai": 597147410,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Adiraja Kecamatan Adipala",
+      "agency_id": "ag-0007",
+      "nilai": 360829533,
+      "tahun": 2019
+    }
+  ]
+}

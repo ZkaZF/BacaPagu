@@ -1,0 +1,57 @@
+{
+  "id": "vd-3498",
+  "nama": "CV. SOKOGI REKSACIPTA",
+  "n_kontrak": 6,
+  "total_nilai": 3585930120,
+  "rasio_rata_rata": 0.9992,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 3336505120
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 249425000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Konsultan DED Pasar Jongke",
+      "agency_id": "ag-0034",
+      "nilai": 799304000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultan Pengawas Pembangunan Sentra IKM (DAK FISIK)",
+      "agency_id": "ag-0034",
+      "nilai": 749361000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsultan DED Pasar Harjodaksino",
+      "agency_id": "ag-0034",
+      "nilai": 740735190,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultan Pengawas Pembangunan Sentra IKM Mebel Gilingan Lanjutan",
+      "agency_id": "ag-0034",
+      "nilai": 549104790,
+      "tahun": 2023
+    },
+    {
+      "nama": "KONSULTAN PENGAWAS PEMBANGUNAN GEDUNG INDOOR LANJUTAN",
+      "agency_id": "ag-0034",
+      "nilai": 498000140,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Konsultansi Pengawasan ( Pembangunan Rumah Sakit Tangen )",
+      "agency_id": "ag-0024",
+      "nilai": 249425000,
+      "tahun": 2021
+    }
+  ]
+}

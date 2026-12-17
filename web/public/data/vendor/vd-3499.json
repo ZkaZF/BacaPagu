@@ -1,0 +1,40 @@
+{
+  "id": "vd-3499",
+  "nama": "CV SOLO BERKARYA",
+  "n_kontrak": 4,
+  "total_nilai": 4112171000,
+  "rasio_rata_rata": 0.9523,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 4112171000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Jambean - Batas Jatim",
+      "agency_id": "ag-0024",
+      "nilai": 2447447000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Brigjen Katamso",
+      "agency_id": "ag-0024",
+      "nilai": 940000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ngebuk - Miri",
+      "agency_id": "ag-0024",
+      "nilai": 480480000,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Rehabilitasi Jalan Kapten Tendean",
+      "agency_id": "ag-0024",
+      "nilai": 244244000,
+      "tahun": 2022
+    }
+  ]
+}

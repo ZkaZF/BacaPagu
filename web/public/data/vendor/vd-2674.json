@@ -1,0 +1,39 @@
+{
+  "id": "vd-2674",
+  "nama": "CV.PADI KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 1025678170,
+  "rasio_rata_rata": 0.8987,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 721670569
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 304007601
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan saluran drainase/gorong-gorong jalan padurenan - dukuh lau",
+      "agency_id": "ag-0015",
+      "nilai": 446591507,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Keluar Masuk Kendaraan Pengangkut Ternak PLLT Tanjung",
+      "agency_id": "ag-0036",
+      "nilai": 304007601,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan saluran air jalan dersalam - conge",
+      "agency_id": "ag-0015",
+      "nilai": 275079062,
+      "tahun": 2019
+    }
+  ]
+}

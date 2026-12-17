@@ -1,0 +1,80 @@
+{
+  "id": "vd-4593",
+  "nama": "PT. BANGUN GUMELAR JAYA",
+  "n_kontrak": 9,
+  "total_nilai": 67744361058,
+  "rasio_rata_rata": 0.9099,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 26782350690
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 25400334723
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 15561675645
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kutoarjo - Ketawang ( DAK )",
+      "agency_id": "ag-0036",
+      "nilai": 21611586505,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kamolan - Banjarejo Kecamatan Blora/Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 13804197957,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Butuh (Bangunan Bawah), Kec. Masaran/Plupuh, Kab. Sragen (APBD Provinsi/Bankeu)",
+      "agency_id": "ag-0024",
+      "nilai": 7181384679,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Bejingan",
+      "agency_id": "ag-0024",
+      "nilai": 5481884746,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Purwodadi - Wirosari ( Kab. Grobogan )",
+      "agency_id": "ag-0036",
+      "nilai": 5170764185,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN NGUMBUL - PELEMSENGIR KEC.TODANAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 4648098593,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Tempuran Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 4156712444,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Baok - Karangudi (Lanjutan), Kec. Ngrampal",
+      "agency_id": "ag-0024",
+      "nilai": 2898406220,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN SAMBENG - PRIGI KEC.TODANAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 2791325729,
+      "tahun": 2019
+    }
+  ]
+}

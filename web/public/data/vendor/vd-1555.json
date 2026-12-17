@@ -1,0 +1,96 @@
+{
+  "id": "vd-1555",
+  "nama": "CV. GRAHA SENTOSA",
+  "n_kontrak": 13,
+  "total_nilai": 43481572421,
+  "rasio_rata_rata": 0.957,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 8,
+      "nilai": 29843993689
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 4787325439
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 4568470983
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 3493052501
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 788729809
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN JEMBATAN KALI KENCENG DESA PASIR KECAMATAN MIJEN KABUPATEN DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 7992409524,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Kali Penceng Pengendali Banjir Sayung (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 7989714488,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Badong Ruas Jalan Kamolan - Klopoduwur Kec. Blora/Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 4787325439,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan KKO Harun Desa Klidang Wetan Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 4568470983,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN JEMBATAN TEMPEL - KENDUREN Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 3955527492,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Bangunan Parafet Beton Perkuatan Tanggul Sungai Jajar Kecamatan Karang Rayung dan Godong",
+      "agency_id": "ag-0009",
+      "nilai": 2566838612,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN BUKO - KENDUREN KEC. WEDUNG (RUAS NO. 276) KABUPATEN DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1995608123,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN TEMPURAN - TURIREJO (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1992950542,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Kali Tuntang Lama (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1991719144,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN MANGUNJIWAN - PONCOHARJO (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1979048239,
+      "tahun": 2019
+    }
+  ]
+}

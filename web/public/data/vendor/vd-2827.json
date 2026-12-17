@@ -1,0 +1,57 @@
+{
+  "id": "vd-2827",
+  "nama": "PRANAN JAYA, CV",
+  "n_kontrak": 6,
+  "total_nilai": 3647280504,
+  "rasio_rata_rata": 0.8436,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 2761948442
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 3,
+      "nilai": 885332062
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Jembatan Kaliputih Bumijawa",
+      "agency_id": "ag-0026",
+      "nilai": 1763423701,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Pagerbarang (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 623955951,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SDN 01 Dukuhdamu ; Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SDN 01 Dukuhdamu",
+      "agency_id": "ag-0026",
+      "nilai": 374568790,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI TPI PELABUHAN TAHAP II",
+      "agency_id": "ag-0035",
+      "nilai": 343867507,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Saluran Jl. Sindoro RT II/II Kel. Panggung",
+      "agency_id": "ag-0035",
+      "nilai": 277026874,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan toilet (jamban) SMPN 18 (DAK Fisik Reguler 2023)",
+      "agency_id": "ag-0035",
+      "nilai": 264437681,
+      "tahun": 2023
+    }
+  ]
+}

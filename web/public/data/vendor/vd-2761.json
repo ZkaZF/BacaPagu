@@ -1,0 +1,58 @@
+{
+  "id": "vd-2761",
+  "nama": "PERISAI BANGSA. CV",
+  "n_kontrak": 7,
+  "total_nilai": 13610827434,
+  "rasio_rata_rata": 0.7976,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 7,
+      "nilai": 13610827434
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Dinas Pariwisata Pemuda dan Olahraga",
+      "agency_id": "ag-0011",
+      "nilai": 4601698252,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Stadion 45",
+      "agency_id": "ag-0011",
+      "nilai": 4485643331,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Long Segment (Pemeliharaan Rutin, Pemeliharaan Berkala, Peningkatan / Rekonstruksi) Ruas Jalan Ngargoyoso - Jenawi",
+      "agency_id": "ag-0011",
+      "nilai": 1523977535,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I JLAMPRANG",
+      "agency_id": "ag-0011",
+      "nilai": 993415836,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Kantor Kelurahan Gedong",
+      "agency_id": "ag-0011",
+      "nilai": 813387099,
+      "tahun": 2019
+    },
+    {
+      "nama": "pemeliharaan rutin/berkala jalan tasikmadu-wonolopo",
+      "agency_id": "ag-0011",
+      "nilai": 716038199,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Gentan",
+      "agency_id": "ag-0011",
+      "nilai": 476667182,
+      "tahun": 2022
+    }
+  ]
+}

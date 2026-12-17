@@ -1,0 +1,40 @@
+{
+  "id": "vd-3384",
+  "nama": "cv. senopati jabbar",
+  "n_kontrak": 4,
+  "total_nilai": 2010970999,
+  "rasio_rata_rata": 0.9835,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 2010970999
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Lau Kecamatan Dawe",
+      "agency_id": "ag-0015",
+      "nilai": 550204045,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Rejosari Kecamatan Dawe",
+      "agency_id": "ag-0015",
+      "nilai": 541126472,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Ngembalrejo Kecamatan Bae",
+      "agency_id": "ag-0015",
+      "nilai": 475077325,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Hadiwarno Kecamatan Mejobo",
+      "agency_id": "ag-0015",
+      "nilai": 444563157,
+      "tahun": 2022
+    }
+  ]
+}

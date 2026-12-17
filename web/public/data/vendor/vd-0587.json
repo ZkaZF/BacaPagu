@@ -1,0 +1,39 @@
+{
+  "id": "vd-0587",
+  "nama": "CV. ARTA BINA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1102784279,
+  "rasio_rata_rata": 0.8734,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 667203644
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 435580635
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 435580635,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Aula SMPN 1 Maos",
+      "agency_id": "ag-0007",
+      "nilai": 435350135,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium komputer SMPN 3 Binangun (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 231853509,
+      "tahun": 2022
+    }
+  ]
+}

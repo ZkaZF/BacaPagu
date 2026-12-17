@@ -1,0 +1,40 @@
+{
+  "id": "vd-2944",
+  "nama": "CV. PUTRA JAYA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 2179911639,
+  "rasio_rata_rata": 0.9799,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 2179911639
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Sijeruk - Jotang",
+      "agency_id": "ag-0013",
+      "nilai": 776500043,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Sumur - Penjalin",
+      "agency_id": "ag-0013",
+      "nilai": 494413132,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Rejosari - Turunrejo (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 485000714,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan TMMD Reguler",
+      "agency_id": "ag-0013",
+      "nilai": 423997750,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "vd-2595",
+  "nama": "CV. NAWA KARTIKA",
+  "n_kontrak": 8,
+  "total_nilai": 3796583291,
+  "rasio_rata_rata": 0.8342,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 1495432741
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1312662500
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 988488050
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fasilitasi Bantuan Sarana Produksi Buah Durian #BEKERJA",
+      "agency_id": "ag-0036",
+      "nilai": 1312662500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi D.I SEPADU Ds. Kedalingan, Ds. Kuryokalangan Kec. Tambakromo - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 586260254,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan ( Puskesmas Tlogowungu )",
+      "agency_id": "ag-0017",
+      "nilai": 440336407,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Perabot dan Mebel Rehabilitasi Ruang Kelas Kec. Purwodadi, Toroh, Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 372900000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Perabot dan Mebel Rehabilitasi Ruang Kelas Kec.  Gabus, Ngaringan, Kradenan, Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 372900000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Renovasi BPP Kayen (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 281895974,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Alat Tulis Kantor",
+      "agency_id": "ag-0009",
+      "nilai": 242688050,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi BPP Winong (DAK Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 186940106,
+      "tahun": 2020
+    }
+  ]
+}

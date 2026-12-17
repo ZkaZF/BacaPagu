@@ -1,0 +1,72 @@
+{
+  "id": "vd-5287",
+  "nama": "PT.PUTRA KALIMANTAN MANDIRI",
+  "n_kontrak": 6,
+  "total_nilai": 48122408460,
+  "rasio_rata_rata": 0.8833,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 14662841310
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 11449744302
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 8570106309
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 8079673332
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 5360043207
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Kalikeruh Desa Luragung Kec. Kandangserang",
+      "agency_id": "ag-0018",
+      "nilai": 14662841310,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Tembus Dr. Sutomo - Komodor Adi Sucipto (Frontage Road) Tahap II",
+      "agency_id": "ag-0031",
+      "nilai": 11449744302,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGGANTIAN JEMBATAN SIBAYA dan PEMBUATAN JALUR PENYELAMAT (Ruas Jalan Bobotsari - Belik)",
+      "agency_id": "ag-0036",
+      "nilai": 8079673332,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Penghubung Limpung - Tersono Kec. Limpung",
+      "agency_id": "ag-0003",
+      "nilai": 5910263541,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Wanarata (Lanjutan)",
+      "agency_id": "ag-0019",
+      "nilai": 5360043207,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kalimanggis - Kedawung Pos",
+      "agency_id": "ag-0003",
+      "nilai": 2659842768,
+      "tahun": 2019
+    }
+  ]
+}

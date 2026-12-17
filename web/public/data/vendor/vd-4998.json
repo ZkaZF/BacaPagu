@@ -1,0 +1,51 @@
+{
+  "id": "vd-4998",
+  "nama": "PT. KARYA ADI KENCANA",
+  "n_kontrak": 5,
+  "total_nilai": 71376000996,
+  "rasio_rata_rata": 0.9274,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 41460000159
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 29916000837
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN WADASLINTANG - SELOKROMO",
+      "agency_id": "ag-0036",
+      "nilai": 29205000059,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Struktur Ruas Jalan Purwodeso - Petanahan (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 15473000303,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Progo Tempuran (Lanjutan)",
+      "agency_id": "ag-0036",
+      "nilai": 12255000100,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Kaligending - Karangrejo Tahap II",
+      "agency_id": "ag-0012",
+      "nilai": 9645000529,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Pasar burung dan klitikan Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 4798000005,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "vd-4783",
+  "nama": "PT. ELCENTRO ENGINEERING CONSULTANT",
+  "n_kontrak": 17,
+  "total_nilai": 4671438922,
+  "rasio_rata_rata": 0.8338,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 1055982300
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 815651100
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 671968300
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 434177610
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 397253505
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 355195560
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 280518533
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 198627035
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 177709395
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 146300000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 138055584
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Manajemen Konstruksi Renovasi dan Penataan Gedung Rawat Jalan pada RSUD Muntilan",
+      "agency_id": "ag-0016",
+      "nilai": 815651100,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Teknis Pembangunan Pasar Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 516615000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsultan Manajemen Konstruksi (MK) Pembangunan Gedung DPRD Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 434177610,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pengawasan - Revitalisasi Pasar Nglangon",
+      "agency_id": "ag-0024",
+      "nilai": 373558300,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan",
+      "agency_id": "ag-0026",
+      "nilai": 355195560,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan Sentra Mebel",
+      "agency_id": "ag-0024",
+      "nilai": 298410000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja jasa konsultansi DED gedung blok jiwa (BLUD)",
+      "agency_id": "ag-0036",
+      "nilai": 280518533,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsultansi Manajemen Konstruksi Pembangunan Kantor BPBD",
+      "agency_id": "ag-0014",
+      "nilai": 198781000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan DED MPP (Mall Pelayanan Publik)",
+      "agency_id": "ag-0035",
+      "nilai": 198627035,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsultansi Manajemen Konstruksi Pembangunan Gedung Kecamatan Ceper",
+      "agency_id": "ag-0014",
+      "nilai": 198472505,
+      "tahun": 2022
+    }
+  ]
+}

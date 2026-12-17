@@ -1,0 +1,44 @@
+{
+  "id": "vd-4611",
+  "nama": "PT BERKAT ANUGERAH RAYA",
+  "n_kontrak": 3,
+  "total_nilai": 4041058000,
+  "rasio_rata_rata": 0.9833,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 1576498000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1428460000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 1036100000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Kendaraan Bermotor Khusus - Belanja Modal Mobil Crane",
+      "agency_id": "ag-0008",
+      "nilai": 1576498000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Crane",
+      "agency_id": "ag-0011",
+      "nilai": 1428460000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Hidrolis (Mobil Tangga)",
+      "agency_id": "ag-0025",
+      "nilai": 1036100000,
+      "tahun": 2019
+    }
+  ]
+}

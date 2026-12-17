@@ -1,0 +1,45 @@
+{
+  "id": "vd-0849",
+  "nama": "CV BERKAH MULYA",
+  "n_kontrak": 4,
+  "total_nilai": 1316399126,
+  "rasio_rata_rata": 0.9521,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 1075212446
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 241186680
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMPN 1 Selopampang",
+      "agency_id": "ag-0027",
+      "nilai": 505201466,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja bahan baku bangunan",
+      "agency_id": "ag-0027",
+      "nilai": 299431000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan bahan baku bangunan",
+      "agency_id": "ag-0027",
+      "nilai": 270579980,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Gorong-gorong Jl. Gemuh - Sedayu",
+      "agency_id": "ag-0013",
+      "nilai": 241186680,
+      "tahun": 2019
+    }
+  ]
+}

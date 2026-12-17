@@ -1,0 +1,68 @@
+{
+  "id": "vd-5464",
+  "nama": "PT. SUMBER REJO",
+  "n_kontrak": 7,
+  "total_nilai": 22557382813,
+  "rasio_rata_rata": 0.9228,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 11104918370
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 5754284421
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 5698180022
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN  JATISARI - SUMBEREJO- JATIREJO KEC. JATISRONO/ JATIROTO",
+      "agency_id": "ag-0028",
+      "nilai": 4670880000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan TPA - Kerjo Kidul Kecamatan Ngadirojo",
+      "agency_id": "ag-0028",
+      "nilai": 3520000037,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tasikmadu - Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 3101900097,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung SDN Dadapsari Tahap II",
+      "agency_id": "ag-0034",
+      "nilai": 2967681994,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN  MLOKOMANIS KULON  KECAMATAN NGADIROJO",
+      "agency_id": "ag-0028",
+      "nilai": 2914038333,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Samudra Pasai (DAK Reguler)",
+      "agency_id": "ag-0034",
+      "nilai": 2786602427,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung Kantor Tahap II",
+      "agency_id": "ag-0011",
+      "nilai": 2596279925,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-2807",
+  "nama": "CV PODO SLAMET",
+  "n_kontrak": 5,
+  "total_nilai": 8249481599,
+  "rasio_rata_rata": 0.978,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 5,
+      "nilai": 8249481599
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan IPAL",
+      "agency_id": "ag-0005",
+      "nilai": 3318565350,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sambi - Mangu",
+      "agency_id": "ag-0005",
+      "nilai": 1425668596,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Gondangrawe - Kacangan",
+      "agency_id": "ag-0005",
+      "nilai": 1421339931,
+      "tahun": 2022
+    },
+    {
+      "nama": "BM Pembangunan Hanggar/ garasi untuk kendaraan operasional sampah",
+      "agency_id": "ag-0005",
+      "nilai": 1144280331,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pinggir - Manyaran",
+      "agency_id": "ag-0005",
+      "nilai": 939627391,
+      "tahun": 2022
+    }
+  ]
+}

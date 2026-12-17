@@ -1,0 +1,46 @@
+{
+  "id": "vd-4557",
+  "nama": "PT. ARWANI INSAN MANDIRI",
+  "n_kontrak": 5,
+  "total_nilai": 1998190326,
+  "rasio_rata_rata": 0.9229,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 1998190326
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Meterisasi LPJU Jalan Jambusari - Citepus ; Meterisasi LPJU Jalan Sumingkir - Mandala ; Meterisasi LPJU Kec. Jeruklegi, Ds. Sumingkir ; Meterisasi LPJU Kec. Jeruklegi, Ds. Tritih Lor, Jl. Sawo",
+      "agency_id": "ag-0007",
+      "nilai": 547927520,
+      "tahun": 2022
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap, di Kecamatan Cilacap Tengah; Meterisasi LPJU Jalan Desa On Jaringan PLN di Kec. Cilacap Tengah, Kel. Gunungsimping; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Cilacap Tengah; Meterisasi LPJU Kec. Cilacap Tengah, Kel. Sidanegara, RT 05 RW 19",
+      "agency_id": "ag-0007",
+      "nilai": 425328824,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Konstruksi Meterisasi LPJU Abonemen di Kec. Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 414207845,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Abonemen di Kecamatan Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 338166083,
+      "tahun": 2019
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Sidareja (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Sidareja Kec. Gandrungmangu; Meterisasi LPJU Kec. Gandrungmangu, Ds. Gandrungmanis; Meterisasi LPJU Kec. Gandrungmangu, Ds. Sidaurip; Meterisasi LPJU Kec. Gandrungmangu, Ds. Karanggintung, traos RW.03)",
+      "agency_id": "ag-0007",
+      "nilai": 272560054,
+      "tahun": 2020
+    }
+  ]
+}

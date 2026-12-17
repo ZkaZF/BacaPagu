@@ -1,0 +1,121 @@
+{
+  "id": "vd-2248",
+  "nama": "CV.Mahottama",
+  "n_kontrak": 22,
+  "total_nilai": 7142530436,
+  "rasio_rata_rata": 0.9384,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 2222299906
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 897353375
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 807469850
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 738439375
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 529255645
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 483754500
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 456179475
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 346192000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 339506310
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 322080000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Survei Jalan (Updating IRMS dan Struktur Jalan)",
+      "agency_id": "ag-0036",
+      "nilai": 807469850,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsultan Survey Kondisi Jembatan Kabupaten Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 475690500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Dokumen Survey Kondisi Jalan",
+      "agency_id": "ag-0012",
+      "nilai": 456179475,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsultan Survey Kondisi Jalan Kabupaten Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 435600630,
+      "tahun": 2022
+    },
+    {
+      "nama": "Survey Kondisi Jalan Kabupaten",
+      "agency_id": "ag-0009",
+      "nilai": 435538026,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Survey Kondisi Jalan (DAK Infrastruktur Jalan - Reguler)",
+      "agency_id": "ag-0013",
+      "nilai": 365205500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultan Survey Kondisi Jalan",
+      "agency_id": "ag-0014",
+      "nilai": 346192000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Survey Jalan IRMS",
+      "agency_id": "ag-0034",
+      "nilai": 339506310,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa konsultansi Penyusunan Peta Jaringan Jalan",
+      "agency_id": "ag-0013",
+      "nilai": 332500500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Pembuatan Sistem Informasi Data kondisi Jalan dan Jembatan Berbasis GIS",
+      "agency_id": "ag-0018",
+      "nilai": 322080000,
+      "tahun": 2019
+    }
+  ]
+}

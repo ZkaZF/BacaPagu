@@ -1,0 +1,46 @@
+{
+  "id": "vd-1838",
+  "nama": "CV. JAYA TEKNIK",
+  "n_kontrak": 5,
+  "total_nilai": 4702197464,
+  "rasio_rata_rata": 0.8883,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 4702197464
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Pembangunan Gudang",
+      "agency_id": "ag-0034",
+      "nilai": 1752476651,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Lingkungan dan Drainase Lingkungan Eks. HP 10 Kel. Tipes Kec. Serengan (DAK Reguler)",
+      "agency_id": "ag-0034",
+      "nilai": 1514194820,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin/Berkala Jembatan",
+      "agency_id": "ag-0034",
+      "nilai": 544000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Permukiman Kumuh",
+      "agency_id": "ag-0034",
+      "nilai": 485918188,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Talud Makam Bergolo",
+      "agency_id": "ag-0034",
+      "nilai": 405607805,
+      "tahun": 2023
+    }
+  ]
+}

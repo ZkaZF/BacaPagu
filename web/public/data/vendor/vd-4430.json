@@ -1,0 +1,106 @@
+{
+  "id": "vd-4430",
+  "nama": "PRAMULYATAMA",
+  "n_kontrak": 26,
+  "total_nilai": 17312478064,
+  "rasio_rata_rata": 0.9477,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 9,
+      "nilai": 6741243548
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 5,
+      "nilai": 5446493652
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 1866604367
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 1446738198
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 4,
+      "nilai": 1268099096
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 288515150
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 254784053
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin -Pengadaan Alat Bantu Keamanan (Pengadaan dan Pemasangan Tiang LPJU beserta Lampu LED Ruas Sukowati)",
+      "agency_id": "ag-0024",
+      "nilai": 1793529350,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin -Pengadaan Alat Bantu Keamanan (Pengadaan dan Pemasangan Tiang LPJU besera Lampu LED Ruas Mondokan-Sukodono-Gesi-Tangen-Jenar)",
+      "agency_id": "ag-0024",
+      "nilai": 1695504938,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Gedangan - Karanganyar (Lanjutan)",
+      "agency_id": "ag-0024",
+      "nilai": 1397087468,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan LPJU Listrik (1 Lengan) di Ruas Jalan Karanganyar - Tawangmangu - Kalisoro - Cemorosewu/Bts. Jatim",
+      "agency_id": "ag-0036",
+      "nilai": 1260108011,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Pasar Gede",
+      "agency_id": "ag-0034",
+      "nilai": 1182193167,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan LPJU Listrik (1 Lengan) Ruas Jl. Ngadirojo - Biting bts Jatim, Ruas Jl. Ngadirojo - Jatipuro/bts Kab. Wonogiri, Ruas Jl. Wuryantoro - Eromoko - Pacimantoro, Ruas Jl. Wonogiri - Manyaran",
+      "agency_id": "ag-0036",
+      "nilai": 1109496373,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Fasilitas Keselamatan Jalan di Perlintasan sebidang Kereta Api di Jawa Tengah 1 paket",
+      "agency_id": "ag-0036",
+      "nilai": 1048360802,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Fasilitas Keselamatan Jalan di Perlintasan sebidang Kereta Api di Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 1048319145,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan EWS Perlintasan Sebidang Kereta Api di Wilayah DAOP 4 Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 869008899,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Pengadaan dan Pemasangan LPJU Listrik (1 Lengan) di Ruas Jalan Karanganyar-Tawangmangu-Kalisoro-Cemorosewu/Batas Jatim",
+      "agency_id": "ag-0036",
+      "nilai": 718711672,
+      "tahun": 2021
+    }
+  ]
+}

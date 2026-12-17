@@ -1,0 +1,34 @@
+{
+  "id": "vd-5263",
+  "nama": "PT. PRIMADANI",
+  "n_kontrak": 3,
+  "total_nilai": 9366324910,
+  "rasio_rata_rata": 0.9337,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 9366324910
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perkuatan Tebing Sungai Loji/Kupang Hulu Kota Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 3390312486,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengamanan Pantai Pasir Kencana Kota Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 3352512424,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Loji Kota Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 2623500000,
+      "tahun": 2021
+    }
+  ]
+}

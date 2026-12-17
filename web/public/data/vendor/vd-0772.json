@@ -1,33 +1,39 @@
 {
   "id": "vd-0772",
-  "nama": "CV.M.MANDIRI",
-  "n_kontrak": 3,
-  "total_nilai": 10731830000,
-  "rasio_rata_rata": 0.9243,
+  "nama": "CV. BARATAMA KONSTRUKSI",
+  "n_kontrak": 4,
+  "total_nilai": 1585064363,
+  "rasio_rata_rata": 0.9826,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 3,
-      "nilai": 10731830000
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 1585064363
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penanganan Long Segment Jalan Lingkar Menara Pandang",
-      "agency_id": "ag-0024",
-      "nilai": 7484428000,
+      "nama": "Peningkatan Jalan Ngampel - Plantungan Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 442400590,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Gedung Kantor Lurah Kroyo",
-      "agency_id": "ag-0024",
-      "nilai": 2952210000,
+      "nama": "Peningkatan Jalan Temuwoh - Kedungsatriyan Kec. Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 439723988,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas Sekolah SMP N 1 Miri",
-      "agency_id": "ag-0024",
-      "nilai": 295192000,
+      "nama": "Peningkatan Jalan Wulung - Kedungjambu",
+      "agency_id": "ag-0004",
+      "nilai": 437886810,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jati - Karangmojo",
+      "agency_id": "ag-0004",
+      "nilai": 265052975,
       "tahun": 2023
     }
   ]

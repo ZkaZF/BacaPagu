@@ -1,0 +1,40 @@
+{
+  "id": "vd-3950",
+  "nama": "CV WIGUNA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 4603682000,
+  "rasio_rata_rata": 0.9588,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 4603682000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Infrastruktur Pengendali Banjir Perkuatan Tebing Sungai Sengkarang Kab. Pekalongan (Bankeu)",
+      "agency_id": "ag-0018",
+      "nilai": 3287650000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Pembangunan Perpustakaan SD Negeri Watupayung",
+      "agency_id": "ag-0018",
+      "nilai": 521483000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Halaman dan Rehabilitasi Ruang Kelas SD NEGERI KRANDING",
+      "agency_id": "ag-0018",
+      "nilai": 447775000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SMP SATU ATAP KALIOMBO",
+      "agency_id": "ag-0018",
+      "nilai": 346774000,
+      "tahun": 2023
+    }
+  ]
+}

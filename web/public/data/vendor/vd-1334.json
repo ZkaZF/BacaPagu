@@ -1,0 +1,56 @@
+{
+  "id": "vd-1334",
+  "nama": "CV. DUTA MITRA",
+  "n_kontrak": 5,
+  "total_nilai": 3206002536,
+  "rasio_rata_rata": 0.8633,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1405097936
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 907687000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 893217600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaaan Peralatan Pendidikan IPA Kimia dan Biologi Dana Alokasi Khusus (DAK) Fisik Reguler Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 904878436,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Sarana Pendidikan Jasmani Olahraga dan Kesehatan (PJOK)",
+      "agency_id": "ag-0006",
+      "nilai": 893217600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Peralatan Seni Budaya",
+      "agency_id": "ag-0002",
+      "nilai": 597806000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat Korsik Satuan Polisi Pamong Praja Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 500219500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Peralatan Seni Budaya",
+      "agency_id": "ag-0002",
+      "nilai": 309881000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "vd-3803",
+  "nama": "CV. TUNAS",
+  "n_kontrak": 17,
+  "total_nilai": 6664736824,
+  "rasio_rata_rata": 0.9594,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 4628502814
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 323842000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 276003750
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 251790000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 235125000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 233788200
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 188244900
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 146355000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 129140000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 127601160
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 124344000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sambi - Wonogiri",
+      "agency_id": "ag-0005",
+      "nilai": 1421533053,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi  jaringan irigasi DI Penjalinan",
+      "agency_id": "ag-0005",
+      "nilai": 1088740081,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Cepogo-Jelok-Bontimun",
+      "agency_id": "ag-0005",
+      "nilai": 598462044,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jaringan SPAM desa Catur Sambi",
+      "agency_id": "ag-0005",
+      "nilai": 548662467,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sigereng",
+      "agency_id": "ag-0005",
+      "nilai": 517817486,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Jetak Desa Gombang Kec Sawit (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 453287683,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa konsultasi penyusunan database jaringan irigasi tersier dan sumber-sumber air",
+      "agency_id": "ag-0013",
+      "nilai": 276003750,
+      "tahun": 2019
+    },
+    {
+      "nama": "Masterplan dan Kajian PKL",
+      "agency_id": "ag-0032",
+      "nilai": 251790000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Rencana Tata Bangunan dan Lingkungan Kecamatan Tempuran",
+      "agency_id": "ag-0016",
+      "nilai": 235125000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Kajian FS Pembangunan Pelabuhan",
+      "agency_id": "ag-0019",
+      "nilai": 233788200,
+      "tahun": 2022
+    }
+  ]
+}

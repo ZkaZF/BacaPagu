@@ -1,0 +1,44 @@
+{
+  "id": "vd-2539",
+  "nama": "cv. mutiara pratama",
+  "n_kontrak": 3,
+  "total_nilai": 1822103468,
+  "rasio_rata_rata": 0.8659,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 784981998
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 576318270
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 460803200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pengadaan sapi potong",
+      "agency_id": "ag-0020",
+      "nilai": 784981998,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sarana Olahraga",
+      "agency_id": "ag-0009",
+      "nilai": 576318270,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Peralatan Pendidikan Jasmani, Olahraga dan Kesehatan (PJOK)",
+      "agency_id": "ag-0036",
+      "nilai": 460803200,
+      "tahun": 2020
+    }
+  ]
+}

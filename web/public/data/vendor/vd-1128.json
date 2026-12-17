@@ -1,0 +1,40 @@
+{
+  "id": "vd-1128",
+  "nama": "CV. CIPTA MANDIRI TEKINDO",
+  "n_kontrak": 4,
+  "total_nilai": 2783316116,
+  "rasio_rata_rata": 0.9153,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 2783316116
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan Kerusakan Talud Di Mojosongo, Jebres, Dan Sekitarnya",
+      "agency_id": "ag-0034",
+      "nilai": 1046475827,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket I",
+      "agency_id": "ag-0034",
+      "nilai": 863058607,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Saluran Penuntasan Genangan di Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 484625795,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Saluran Primer Perkotaan",
+      "agency_id": "ag-0034",
+      "nilai": 389155887,
+      "tahun": 2021
+    }
+  ]
+}

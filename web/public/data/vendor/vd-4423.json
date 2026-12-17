@@ -1,0 +1,33 @@
+{
+  "id": "vd-4423",
+  "nama": "PITULAS MOYA MANDIRI",
+  "n_kontrak": 2,
+  "total_nilai": 13717083838,
+  "rasio_rata_rata": 0.8643,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 8327755529
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 5389328309
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konstruksi Pemindahan Jaringan Pipa Transmisi Air Bersih Purwosari",
+      "agency_id": "ag-0034",
+      "nilai": 8327755529,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Dan Pemasangan Pipa Jaringan Distribusi Bagi (JDB) Pendukung SPAM REG PETANGLONG",
+      "agency_id": "ag-0031",
+      "nilai": 5389328309,
+      "tahun": 2019
+    }
+  ]
+}

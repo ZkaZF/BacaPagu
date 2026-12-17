@@ -1,0 +1,52 @@
+{
+  "id": "vd-2886",
+  "nama": "CV. PURA KENCANA",
+  "n_kontrak": 6,
+  "total_nilai": 9659148544,
+  "rasio_rata_rata": 0.9744,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 9659148544
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngemplak-Kliwonan",
+      "agency_id": "ag-0005",
+      "nilai": 2477580781,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Ex Belanda Cepogo",
+      "agency_id": "ag-0005",
+      "nilai": 2437777557,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Kapasitas Struktur Jalan Kembang - Kaligentong (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 2208905492,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah agar Tetap Berjalan melalui Pekerjaan Pembangunan Pusat Kuliner Boyolali di Mojosongo",
+      "agency_id": "ag-0005",
+      "nilai": 1391453491,
+      "tahun": 2020
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan Talud Jalan Pelemrejo - Watugede",
+      "agency_id": "ag-0005",
+      "nilai": 844331223,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Budidaya Lele di Kolam Terpal",
+      "agency_id": "ag-0005",
+      "nilai": 299100000,
+      "tahun": 2020
+    }
+  ]
+}

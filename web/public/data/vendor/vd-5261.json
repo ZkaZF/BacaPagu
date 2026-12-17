@@ -1,0 +1,39 @@
+{
+  "id": "vd-5261",
+  "nama": "PT. Prima Cipta Karsa Sabbapathamam",
+  "n_kontrak": 3,
+  "total_nilai": 2638042000,
+  "rasio_rata_rata": 0.9367,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2440614000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 197428000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perencanaan DAK dan Perencanaan PHJD",
+      "agency_id": "ag-0036",
+      "nilai": 1349700000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 1090914000,
+      "tahun": 2020
+    },
+    {
+      "nama": "DED Jembatan Kalibabon 2",
+      "agency_id": "ag-0033",
+      "nilai": 197428000,
+      "tahun": 2019
+    }
+  ]
+}

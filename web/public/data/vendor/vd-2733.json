@@ -1,0 +1,34 @@
+{
+  "id": "vd-2733",
+  "nama": "CV. PASIR MAS",
+  "n_kontrak": 3,
+  "total_nilai": 3068004000,
+  "rasio_rata_rata": 0.9236,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 3068004000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Ruang Terbuka Hijau Jalan Irian (Konstruksi)",
+      "agency_id": "ag-0014",
+      "nilai": 1392334000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pematangan Lahan Belakang BPN",
+      "agency_id": "ag-0014",
+      "nilai": 994770000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Taman Kecamatan Karangnongko",
+      "agency_id": "ag-0014",
+      "nilai": 680900000,
+      "tahun": 2019
+    }
+  ]
+}

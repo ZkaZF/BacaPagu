@@ -1,22 +1,86 @@
 {
   "id": "vd-0246",
-  "nama": "BEJO LUMINTU, CV",
-  "n_kontrak": 1,
-  "total_nilai": 6688097000,
-  "rasio_rata_rata": 0.9639,
+  "nama": "CV.ADHI HUTOMO",
+  "n_kontrak": 15,
+  "total_nilai": 5534262884,
+  "rasio_rata_rata": 0.9001,
   "instansi": [
     {
-      "agency_id": "ag-0014",
+      "agency_id": "ag-0011",
+      "n": 12,
+      "nilai": 4486122512
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 770625372
+    },
+    {
+      "agency_id": "ag-0009",
       "n": 1,
-      "nilai": 6688097000
+      "nilai": 277515000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Ngemplakseneng - Panggang",
-      "agency_id": "ag-0014",
-      "nilai": 6688097000,
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Nangsri Kecamatan Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 512658220,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Dayu Kecamatan Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 480488057,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Baleharjo, Kecamatan Sukodono",
+      "agency_id": "ag-0024",
+      "nilai": 389062470,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Jekani, Kecamatan Mondokan",
+      "agency_id": "ag-0024",
+      "nilai": 381562902,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Gebyog Kecamatan Mojogedang",
+      "agency_id": "ag-0011",
+      "nilai": 375268744,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK ) Desa Pulosari Kec Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 370637086,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jatipuro Kecamatan Jatipuro",
+      "agency_id": "ag-0011",
+      "nilai": 370207264,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK ) Desa Alastuwo Kec Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 363897376,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Pojok",
+      "agency_id": "ag-0011",
+      "nilai": 347649517,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Desa Pandeyan Kec Tasikmadu",
+      "agency_id": "ag-0011",
+      "nilai": 336600316,
+      "tahun": 2020
     }
   ]
 }

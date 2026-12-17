@@ -1,0 +1,34 @@
+{
+  "id": "vd-2041",
+  "nama": "CV. Khalifah",
+  "n_kontrak": 3,
+  "total_nilai": 1644881629,
+  "rasio_rata_rata": 0.9697,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1644881629
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Desa Bentarsari Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 626965545,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM di Desa Manggis Kec. Sirampog Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 615512644,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 PAGUYANGAN",
+      "agency_id": "ag-0006",
+      "nilai": 402403440,
+      "tahun": 2023
+    }
+  ]
+}

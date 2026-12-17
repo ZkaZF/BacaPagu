@@ -1,0 +1,40 @@
+{
+  "id": "vd-3299",
+  "nama": "CV. SARI WIBISONO & CO",
+  "n_kontrak": 4,
+  "total_nilai": 1152023470,
+  "rasio_rata_rata": 0.8079,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1152023470
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Saluran Pembuang Siwaja (739) ",
+      "agency_id": "ag-0007",
+      "nilai": 383696289,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi sedang / berat gedung kantor",
+      "agency_id": "ag-0007",
+      "nilai": 278586946,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tingkat Usaha Tani Desa Sidanegara Kecamatan Kedungreja",
+      "agency_id": "ag-0007",
+      "nilai": 259978106,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Pembuang Blender Desa Sumingkir Kec. Jeruklegi (521)",
+      "agency_id": "ag-0007",
+      "nilai": 229762129,
+      "tahun": 2019
+    }
+  ]
+}

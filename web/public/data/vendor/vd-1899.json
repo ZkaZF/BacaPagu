@@ -1,0 +1,46 @@
+{
+  "id": "vd-1899",
+  "nama": "CV. KARTINA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 1238551232,
+  "rasio_rata_rata": 0.8932,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 1238551232
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Ds Depok, Ds Tambirejo",
+      "agency_id": "ag-0009",
+      "nilai": 350680020,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan sumur bor kapasitas 1,5 lt/detik Desa Karangrejo Kecamatan Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 303700269,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam kapasitas 1 lt/dtk Desa Tarub Kecamatan Tawangharjo",
+      "agency_id": "ag-0009",
+      "nilai": 199590324,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam kapasitas 1 lt/dtk DesaTanjungrejo Kecamatan Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 195920165,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam kapasitas 1 lt/dtk DesaKaranggeneng Kecamatan Godong",
+      "agency_id": "ag-0009",
+      "nilai": 188660454,
+      "tahun": 2019
+    }
+  ]
+}

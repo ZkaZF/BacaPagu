@@ -1,0 +1,58 @@
+{
+  "id": "vd-5483",
+  "nama": "PT. SURYA KUSUMA SERVICES",
+  "n_kontrak": 7,
+  "total_nilai": 2477453081,
+  "rasio_rata_rata": 0.9243,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 2477453081
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Outsourcing Keamanan Sekretariat",
+      "agency_id": "ag-0036",
+      "nilai": 540759160,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Biaya Security (Satpam)",
+      "agency_id": "ag-0036",
+      "nilai": 499609818,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Outsourching Jasa Cleaning Servis (Juli-Desember)",
+      "agency_id": "ag-0036",
+      "nilai": 391551600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Outsourching Jasa Keamanan (Juli-Desember)",
+      "agency_id": "ag-0036",
+      "nilai": 318631280,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Keamanan",
+      "agency_id": "ag-0036",
+      "nilai": 305164015,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Keamanan UPPD Kabupaten Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 244875000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Tenaga Outsourcing Keamanan UPPD Kabupaten Rembang",
+      "agency_id": "ag-0036",
+      "nilai": 176862208,
+      "tahun": 2019
+    }
+  ]
+}

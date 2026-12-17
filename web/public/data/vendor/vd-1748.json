@@ -1,0 +1,39 @@
+{
+  "id": "vd-1748",
+  "nama": "CV. INTAN PRIMADANI",
+  "n_kontrak": 3,
+  "total_nilai": 10914828281,
+  "rasio_rata_rata": 0.9002,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 5727017078
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 5187811203
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Stasiun Gawok - Sraten",
+      "agency_id": "ag-0025",
+      "nilai": 5187811203,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Waleng  Kebonturi Kecamatan Girimarto Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3732326841,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Pendem - Blego Desa Nguneng Kecamatan Puhplem (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 1994690237,
+      "tahun": 2021
+    }
+  ]
+}

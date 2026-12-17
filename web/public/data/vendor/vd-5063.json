@@ -1,0 +1,33 @@
+{
+  "id": "vd-5063",
+  "nama": "PT. LINGGARJATI PERKASA",
+  "n_kontrak": 2,
+  "total_nilai": 17228438872,
+  "rasio_rata_rata": 0.9565,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 8730746118
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 8497692754
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Rumah Sakit (Gedung Rawat Inap RSUD Cilacap)",
+      "agency_id": "ag-0007",
+      "nilai": 8730746118,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Pengembangan IBS",
+      "agency_id": "ag-0027",
+      "nilai": 8497692754,
+      "tahun": 2021
+    }
+  ]
+}

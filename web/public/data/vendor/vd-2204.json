@@ -1,0 +1,76 @@
+{
+  "id": "vd-2204",
+  "nama": "CV. LUWES",
+  "n_kontrak": 10,
+  "total_nilai": 5166295373,
+  "rasio_rata_rata": 0.9208,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 10,
+      "nilai": 5166295373
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN KOMPLEK KANTOR CAMAT AMBARAWA",
+      "agency_id": "ag-0023",
+      "nilai": 1146999363,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi DI. Belon Kec. Pabelan",
+      "agency_id": "ag-0023",
+      "nilai": 721202000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Weru Desa Jetak - Dusun Surodadi, Dusun Patemon Desa Patemon (GTS 032)",
+      "agency_id": "ag-0023",
+      "nilai": 610707000,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHAB RUMAH DINAS CAMAT DAN HALAMAN KECAMATAN BANCAK",
+      "agency_id": "ag-0023",
+      "nilai": 606113242,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan Desa Doplang - Dusun Prampelan Desa Mlilir Kec. Bandungan (BWN 005)",
+      "agency_id": "ag-0023",
+      "nilai": 542805554,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Kolam atau Bak Pemijahan/Induk/Calon Induk/Larva/Tandon",
+      "agency_id": "ag-0023",
+      "nilai": 375966565,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Amenitas Kawasan Pariwisata di DTW Gedong Songo (Pembangunan TIC)",
+      "agency_id": "ag-0023",
+      "nilai": 374426597,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Kemitir Desa Kemitir - Dusun Sekeper Desa Duren (SMW 015)",
+      "agency_id": "ag-0023",
+      "nilai": 293458316,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Bagongan, Dusun Kejalan, Dusun Kebonan Desa Tolokan - Dusun Banaran Desa Wates (GTS 017)",
+      "agency_id": "ag-0023",
+      "nilai": 277442427,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Ngoho Desa Kemitir - Desa Kaloran Kec. Kaloran Kab. Temanggung (SMW 016)",
+      "agency_id": "ag-0023",
+      "nilai": 217174309,
+      "tahun": 2021
+    }
+  ]
+}

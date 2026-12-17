@@ -1,0 +1,55 @@
+{
+  "id": "vd-5442",
+  "nama": "PT. SRIGADING PUSPA WANGI",
+  "n_kontrak": 4,
+  "total_nilai": 22690286695,
+  "rasio_rata_rata": 0.9518,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 7591424000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 5573903695
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 5565000000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 3959959000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor BPBD",
+      "agency_id": "ag-0014",
+      "nilai": 7591424000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Mertoyudan - Tampir",
+      "agency_id": "ag-0016",
+      "nilai": 5573903695,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Aset Pariwisata Milik Pemerintah Daerah Provinsi Jawa Tengah pengembangan atraksi ( daya tarik Rowo Jombor )",
+      "agency_id": "ag-0036",
+      "nilai": 5565000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pelebaran Jalan Bantir - Wonoboyo (Bankeu)",
+      "agency_id": "ag-0027",
+      "nilai": 3959959000,
+      "tahun": 2021
+    }
+  ]
+}

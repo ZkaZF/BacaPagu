@@ -1,0 +1,46 @@
+{
+  "id": "vd-3761",
+  "nama": "CV. TRI DAYA UTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 2801008584,
+  "rasio_rata_rata": 0.9773,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 5,
+      "nilai": 2801008584
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan jalan ruas jalan Wanaraja   Kebodudu Kec. Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 979277465,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan jalan ruas jalan Sumberejo   Simbar kec. Batur",
+      "agency_id": "ag-0001",
+      "nilai": 734643739,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Aribaya - Kayuares",
+      "agency_id": "ag-0001",
+      "nilai": 482937012,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan jalan ruas jalan Kasimpar   Penanggungan Kec. Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 389795712,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan sab desa plumbungan kecamatan pagentan",
+      "agency_id": "ag-0001",
+      "nilai": 214354656,
+      "tahun": 2022
+    }
+  ]
+}

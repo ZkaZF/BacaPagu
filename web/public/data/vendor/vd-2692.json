@@ -1,0 +1,69 @@
+{
+  "id": "vd-2692",
+  "nama": "CV. PANCA MARGA JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 8108377402,
+  "rasio_rata_rata": 0.9319,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 5,
+      "nilai": 6123238422
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 1985138980
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Rumah Dinas Bupati",
+      "agency_id": "ag-0013",
+      "nilai": 2754183341,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Pageruyung  Sidomukti (Tahap 7)",
+      "agency_id": "ag-0013",
+      "nilai": 1452736261,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Sojomerto - Kalibareng (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 979519182,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rekonstruksi Jalan Bawang - Candigugur - Jlamprang Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 928044427,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Garasi Mobil Kodim Batang (Lanjutan)",
+      "agency_id": "ag-0003",
+      "nilai": 698458951,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Gebanganom Kecamatan Rowosari",
+      "agency_id": "ag-0013",
+      "nilai": 652575653,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Blewah penghubung Desa Batiombo - Wonosegoro Kecamatan Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 358635602,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruan Laboratorium Komputer SDN 1 Sukorejo Kecamatan Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 284223985,
+      "tahun": 2021
+    }
+  ]
+}

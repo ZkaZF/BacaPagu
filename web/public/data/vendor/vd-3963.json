@@ -1,0 +1,40 @@
+{
+  "id": "vd-3963",
+  "nama": "CV WIRABUMI",
+  "n_kontrak": 4,
+  "total_nilai": 2292414000,
+  "rasio_rata_rata": 0.901,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 2292414000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Srayon",
+      "agency_id": "ag-0014",
+      "nilai": 1184292000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Untuk Desa Sedayu Kec. Tulung Kabupaten Klaten",
+      "agency_id": "ag-0014",
+      "nilai": 655620000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Untuk Desa Malangjiwan Kec. Kebonarum Kabupaten Klaten",
+      "agency_id": "ag-0014",
+      "nilai": 251457000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Tempel, Kec. Wedi",
+      "agency_id": "ag-0014",
+      "nilai": 201045000,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-4369",
+  "nama": "MULTIJAYA DWIUTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 1991026126,
+  "rasio_rata_rata": 0.9596,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 1991026126
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Ngabean - Pekutan (DAU)",
+      "agency_id": "ag-0012",
+      "nilai": 1500000082,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pandansari - Watulawang (Ds. Condongcampur Kec. Sruweng)",
+      "agency_id": "ag-0012",
+      "nilai": 280125637,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Peniron - Karanggayam (Ds. Watulawang Kec. Pejagoan)",
+      "agency_id": "ag-0012",
+      "nilai": 210900407,
+      "tahun": 2021
+    }
+  ]
+}

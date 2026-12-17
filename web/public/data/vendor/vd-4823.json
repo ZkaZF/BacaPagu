@@ -1,0 +1,50 @@
+{
+  "id": "vd-4823",
+  "nama": "PT. GAMATECHNO INDONESIA",
+  "n_kontrak": 4,
+  "total_nilai": 1637241000,
+  "rasio_rata_rata": 0.9569,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 1276100000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 221430000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 139711000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultan Pengembangan Aplikasi Terintegrasi Solo Destination, E-SIK",
+      "agency_id": "ag-0034",
+      "nilai": 728200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultasi lainnya- Belanja jasa konsultan pelaksana pengembangan aplikasi terintegrasi",
+      "agency_id": "ag-0034",
+      "nilai": 547900000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Software Command Center",
+      "agency_id": "ag-0030",
+      "nilai": 221430000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Portal dan Dashboard Sistem Informasi Mobile City",
+      "agency_id": "ag-0027",
+      "nilai": 139711000,
+      "tahun": 2019
+    }
+  ]
+}

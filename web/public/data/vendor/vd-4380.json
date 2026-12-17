@@ -1,0 +1,52 @@
+{
+  "id": "vd-4380",
+  "nama": "NABILA ABADI JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 2063895886,
+  "rasio_rata_rata": 0.789,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 2063895886
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Material Jalan Wilayah 2 (Kabupaten Banyumas dan Kabupaten Purbalingga)",
+      "agency_id": "ag-0036",
+      "nilai": 616105050,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan / Material Jalan untuk Pekerjaan Beton K-250,  dan Baja Tulangan Lokasi Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 402931195,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Material Jembatan Wilayah 2 (Kabupaten Banyumas dan Kabupaten Purbalingga)",
+      "agency_id": "ag-0036",
+      "nilai": 305787573,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan / Material Jalan untuk Pekerjaan Pasangan Batu, Urugan, Bronjong dan Pengecatan Lokasi Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 288879250,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan / Material Jembatan  Lokasi Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 249439696,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan / Material Jalan untuk Pekerjaan Campuran Aspal Panas (Hotmix), Sand Sheet, dan Lapen Lokasi Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 200753122,
+      "tahun": 2019
+    }
+  ]
+}

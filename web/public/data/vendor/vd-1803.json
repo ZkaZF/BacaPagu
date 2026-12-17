@@ -1,0 +1,50 @@
+{
+  "id": "vd-1803",
+  "nama": "CV. JAVA ADHI PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 1215922000,
+  "rasio_rata_rata": 0.8909,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 725949000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 256575000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 233398000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Alat Besar Darat Lainnya - Pengadaan Asphal Cutter dan Jack Hammer",
+      "agency_id": "ag-0036",
+      "nilai": 470529000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Perangkat Genset  Data Center",
+      "agency_id": "ag-0016",
+      "nilai": 256575000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Unit Pemeliharaan Lapangan",
+      "agency_id": "ag-0036",
+      "nilai": 255420000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Alat Musik dan Sound System di Obyek Wisata Waduk Gajah Mungkur",
+      "agency_id": "ag-0028",
+      "nilai": 233398000,
+      "tahun": 2019
+    }
+  ]
+}

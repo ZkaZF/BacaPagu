@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Pekalongan",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 128,
-  "total_nilai": 150842396408,
+  "n_paket": 695,
+  "total_nilai": 756129753822,
   "skor": 49,
   "tingkat": "sedang",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1517",
+      "vendor_id": "vd-4980",
       "nilai": 44296008711,
-      "porsi": 0.2937,
+      "porsi": 0.0586,
       "n": 1
     },
     {
-      "vendor_id": "vd-0646",
-      "nilai": 8185786003,
-      "porsi": 0.0543,
-      "n": 2
+      "vendor_id": "vd-4695",
+      "nilai": 28842259749,
+      "porsi": 0.0381,
+      "n": 1
     },
     {
-      "vendor_id": "vd-1054",
-      "nilai": 7369138836,
-      "porsi": 0.0489,
-      "n": 5
+      "vendor_id": "vd-3317",
+      "nilai": 21780849836,
+      "porsi": 0.0288,
+      "n": 14
     },
     {
-      "vendor_id": "vd-0824",
-      "nilai": 5411730000,
-      "porsi": 0.0359,
-      "n": 2
+      "vendor_id": "vd-2077",
+      "nilai": 17486248056,
+      "porsi": 0.0231,
+      "n": 8
     },
     {
-      "vendor_id": "vd-0814",
-      "nilai": 5191415000,
-      "porsi": 0.0344,
+      "vendor_id": "vd-5287",
+      "nilai": 14662841310,
+      "porsi": 0.0194,
       "n": 1
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 176,
+      "nilai": 215039742507
+    },
+    {
+      "tahun": 2020,
+      "n": 121,
+      "nilai": 121699292270
+    },
+    {
+      "tahun": 2021,
+      "n": 156,
+      "nilai": 123163156374
+    },
+    {
+      "tahun": 2022,
+      "n": 114,
+      "nilai": 145385166263
+    },
     {
       "tahun": 2023,
       "n": 128,
@@ -75,63 +95,63 @@
   "paket_terbesar": [
     {
       "nama": "Belanja Gedung Poliklinik dan Rawat Inap Terpadu",
-      "vendor_id": "vd-1517",
+      "vendor_id": "vd-4980",
       "nilai": 44296008711,
       "tahun": 2023
     },
     {
+      "nama": "Renovasi Pasar Kedungwuni",
+      "vendor_id": "vd-4695",
+      "nilai": 28842259749,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Kalikeruh Desa Luragung Kec. Kandangserang",
+      "vendor_id": "vd-5287",
+      "nilai": 14662841310,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan WONOKERTO - TPI",
+      "vendor_id": "vd-3239",
+      "nilai": 11454718000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung Rumah Sakit Kesesi",
+      "vendor_id": "vd-0677",
+      "nilai": 8999000005,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung RSUD Kesesi Tahap II",
+      "vendor_id": "vd-4785",
+      "nilai": 8478000005,
+      "tahun": 2020
+    },
+    {
       "nama": "Peningkatan Jalan Gembong-Klasem-Lengsar KAB. PEKALONGAN",
-      "vendor_id": "vd-0646",
+      "vendor_id": "vd-2077",
       "nilai": 7488306003,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Wonosari - Tegalontar Kecamatan Siwalan KAB. PEKALONGAN",
-      "vendor_id": "vd-0824",
-      "nilai": 5192186000,
-      "tahun": 2023
+      "nama": "Rekonstruksi Jalan Kaibahan - Watupayung - Krandon",
+      "vendor_id": "vd-4583",
+      "nilai": 6639114290,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Timbangsari - Songgodadi Kecamatan Lebakbarang KAB. PEKALONGAN",
-      "vendor_id": "vd-0814",
-      "nilai": 5191415000,
-      "tahun": 2023
+      "nama": "Penataan Kawasan Alun-alun Kajen",
+      "vendor_id": "vd-0200",
+      "nilai": 6511215000,
+      "tahun": 2022
     },
     {
-      "nama": "Penataan Alun alun Kajen (Tahap 2)",
-      "vendor_id": "vd-1107",
-      "nilai": 4762227477,
-      "tahun": 2023
-    },
-    {
-      "nama": "Perluasan Gedung Layanan Perpustakaan Umum Kabupaten/ Kota",
-      "vendor_id": "vd-0862",
-      "nilai": 4335000000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penyempurnaan Blok C Pasar Wiradesa",
-      "vendor_id": "vd-1054",
-      "nilai": 3978371000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Stasiun Pompa Banjir Desa Tegaldowo",
-      "vendor_id": "vd-0769",
-      "nilai": 2614295970,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Bener - TPI Jambean Kecamatan Wonokerto KAB. PEKALONGAN",
-      "vendor_id": "vd-0710",
-      "nilai": 2594014000,
-      "tahun": 2023
-    },
-    {
-      "nama": "JEMBATAN MIRAH 1",
-      "vendor_id": "vd-1054",
-      "nilai": 1919919609,
-      "tahun": 2023
+      "nama": "Pengadaan Jasa Tenaga Outsourcing",
+      "vendor_id": "vd-4581",
+      "nilai": 6471843877,
+      "tahun": 2020
     }
   ]
 }

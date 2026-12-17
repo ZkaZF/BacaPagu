@@ -1,46 +1,86 @@
 {
   "id": "vd-0312",
-  "nama": "CV. BUMI RANCANG",
-  "n_kontrak": 5,
-  "total_nilai": 10706575341,
-  "rasio_rata_rata": 0.838,
+  "nama": "CV. ADYATMA",
+  "n_kontrak": 11,
+  "total_nilai": 27958817006,
+  "rasio_rata_rata": 0.8702,
   "instansi": [
     {
-      "agency_id": "ag-0019",
-      "n": 5,
-      "nilai": 10706575341
+      "agency_id": "ag-0033",
+      "n": 9,
+      "nilai": 24417731166
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 2377895861
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1163189979
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Jalan Ruas Jalan Petarukan - Klareyan",
-      "agency_id": "ag-0019",
-      "nilai": 5948085799,
+      "nama": "Pembangunan Kampung Nelayan Tambakrejo",
+      "agency_id": "ag-0033",
+      "nilai": 8328990098,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi Pasar Rakyat Banjardowo",
+      "agency_id": "ag-0033",
+      "nilai": 5421858560,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Pedestrian RSWN Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 4228348333,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penambahan Pompa dan Bangunan Pelengkap Lainnya Polder Jati Wetan, Pembangunan Rumah Jaga, Pembangunan Toilet",
+      "agency_id": "ag-0015",
+      "nilai": 2377895861,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Kantor dan Balai Kelurahan Gemah",
+      "agency_id": "ag-0033",
+      "nilai": 2025120000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Ternak Sapi PO kereman",
+      "agency_id": "ag-0033",
+      "nilai": 1756678000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Pompa Perumda Air Minum Purwa Tirta Dharma Kabupaten Grobogan Tahun Anggaran 2023",
+      "agency_id": "ag-0009",
+      "nilai": 1163189979,
       "tahun": 2023
     },
     {
-      "nama": "Pelebaran Ruas Jalan DI Panjaitan",
-      "agency_id": "ag-0019",
-      "nilai": 3199984000,
-      "tahun": 2023
+      "nama": "Belanja Kontruksi Pembangunan Galeri Sentra Batik di Kampung Malon",
+      "agency_id": "ag-0033",
+      "nilai": 816986246,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Ruang Laboratorium Komputer dan Toilet (Jamban) SMPN 5 COMAL (DAK 2023),Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 5 COMAL (DAK 2023)",
-      "agency_id": "ag-0019",
-      "nilai": 1123766400,
-      "tahun": 2023
+      "nama": "Pembangunan Gudang Reklame",
+      "agency_id": "ag-0033",
+      "nilai": 802500286,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Ruang Kelas Baru SMPN 8 PEMALANG (DAU 2023)",
-      "agency_id": "ag-0019",
-      "nilai": 220493120,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehab Ruang Kelas SDN 07 Jebed ( DAU 2023 )",
-      "agency_id": "ag-0019",
-      "nilai": 214246022,
-      "tahun": 2023
+      "nama": "Pembangunan Sarana Prasarana KPP Pratama Jatingaleh",
+      "agency_id": "ag-0033",
+      "nilai": 607544194,
+      "tahun": 2021
     }
   ]
 }

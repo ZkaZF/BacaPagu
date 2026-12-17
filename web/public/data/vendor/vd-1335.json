@@ -1,45 +1,33 @@
 {
   "id": "vd-1335",
-  "nama": "JAYA ABADI KONTRUKSI",
-  "n_kontrak": 5,
-  "total_nilai": 2312472542,
-  "rasio_rata_rata": 0.9863,
+  "nama": "CV. DUTA MUKTI",
+  "n_kontrak": 3,
+  "total_nilai": 2551701649,
+  "rasio_rata_rata": 0.9715,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 5,
-      "nilai": 2312472542
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 2551701649
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Drainase Ngareng Kelurahan Cepu",
-      "agency_id": "ag-0004",
-      "nilai": 713731676,
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,0 liter/detik di Desa WIndusakti Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1011678832,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik di Desa Winduasri Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 960738967,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Keser  Nglangitan",
-      "agency_id": "ag-0004",
-      "nilai": 450087048,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Karangjati  Temurejo",
-      "agency_id": "ag-0004",
-      "nilai": 444949857,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi  Pemeliharaan Rutin Jalan Dan Jembatan UPT Wilayah IV",
-      "agency_id": "ag-0004",
-      "nilai": 353353373,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi  Pemeliharaan Rutin Jalan Dan Jembatan UPT Wilayah III",
-      "agency_id": "ag-0004",
-      "nilai": 350350588,
+      "nama": "Pengembangan Jaringan Perpipaan SPAM di Desa Banjaran Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 579283850,
       "tahun": 2023
     }
   ]

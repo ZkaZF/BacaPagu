@@ -1,0 +1,40 @@
+{
+  "id": "vd-3604",
+  "nama": "CV .SURYA MELATI PUTRA",
+  "n_kontrak": 4,
+  "total_nilai": 2909389529,
+  "rasio_rata_rata": 0.9521,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 2909389529
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan gedung kantor PT BPR BKK Purwokerto Cabang Karanglewas",
+      "agency_id": "ag-0002",
+      "nilai": 998936617,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan Gedung Mal Pelayanan Publik Kabupaten Banyumas Tahap I",
+      "agency_id": "ag-0002",
+      "nilai": 781187000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan dan Gedung - Pengadaan Bangunan dan Gedung BLUD",
+      "agency_id": "ag-0002",
+      "nilai": 645447331,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Gedung MPP Kab. Banyumas Tahap 2",
+      "agency_id": "ag-0002",
+      "nilai": 483818581,
+      "tahun": 2020
+    }
+  ]
+}

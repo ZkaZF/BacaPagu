@@ -1,0 +1,106 @@
+{
+  "id": "vd-4798",
+  "nama": "PT. ETOS NASIONAL",
+  "n_kontrak": 25,
+  "total_nilai": 25527503879,
+  "rasio_rata_rata": 0.9392,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 8811180360
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 8,
+      "nilai": 5888245010
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 3587019233
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 2362072451
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 2090406296
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 1645834469
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1142746060
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Kebersihan Tahap 2",
+      "agency_id": "ag-0015",
+      "nilai": 2639826716,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Tender Jasa Kebersihan RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 2569993811,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Jasa Kebersihan RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2020",
+      "agency_id": "ag-0036",
+      "nilai": 1732818810,
+      "tahun": 2020
+    },
+    {
+      "nama": "Biaya Jasa Kebersihan",
+      "agency_id": "ag-0032",
+      "nilai": 1511215693,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Kebersihan ( Cleaning Service ) Zona A",
+      "agency_id": "ag-0036",
+      "nilai": 1333428008,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Kebersihan ( Cleaning Service ) Zona C",
+      "agency_id": "ag-0036",
+      "nilai": 1319975754,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Kebersihan ( Cleaning Service ) Zona B",
+      "agency_id": "ag-0036",
+      "nilai": 1314083977,
+      "tahun": 2020
+    },
+    {
+      "nama": "Biaya Jasa Kebersihan (Juni sd Desember)",
+      "agency_id": "ag-0003",
+      "nilai": 1191962090,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Kerja Non Pegawai (Pasar Bintoro)",
+      "agency_id": "ag-0008",
+      "nilai": 1179980021,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA JASA KEBERSIHAN KANTOR DPRD, SEKRETARIAT DPRD  DAN    RUMAH DINAS PIMPINAN DPRD KOTA SURAKARTA TAHUN 2020",
+      "agency_id": "ag-0034",
+      "nilai": 1142746060,
+      "tahun": 2020
+    }
+  ]
+}

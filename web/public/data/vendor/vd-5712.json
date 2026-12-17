@@ -1,0 +1,46 @@
+{
+  "id": "vd-5712",
+  "nama": "SARI DELING",
+  "n_kontrak": 5,
+  "total_nilai": 2078960935,
+  "rasio_rata_rata": 0.9823,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 2078960935
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan  Desa Somogede",
+      "agency_id": "ag-0021",
+      "nilai": 535178258,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Perdesaan (DAK) Paket 6",
+      "agency_id": "ag-0021",
+      "nilai": 498416022,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan PerkotaanDesa Tunggorono, Kec. Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 480266203,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Perdesaan (DAK) Paket 5",
+      "agency_id": "ag-0021",
+      "nilai": 342134813,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Semampir, Kec. Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 222965639,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "vd-3567",
+  "nama": "CV.SUMBER RIZKI",
+  "n_kontrak": 9,
+  "total_nilai": 6414648939,
+  "rasio_rata_rata": 0.9329,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 6255654939
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 158994000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi ( DI) Mursapa Kecamatan Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 1541460333,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Galuk - Nglangkrang - Temengeng",
+      "agency_id": "ag-0004",
+      "nilai": 1102682031,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Nglobo - Blungun Kec. Jiken/Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 893498804,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungtuban - Galuk Kecamatan Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 889454785,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Nglobo - Blungun",
+      "agency_id": "ag-0004",
+      "nilai": 858454119,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Wado - Tanduran - Kemantren Kec. Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 436576411,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Sambong Kec. Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 271183775,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi (DI) Giyanti Kecamatan Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 262344681,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal - Pengadaan Rak Arsip",
+      "agency_id": "ag-0009",
+      "nilai": 158994000,
+      "tahun": 2021
+    }
+  ]
+}

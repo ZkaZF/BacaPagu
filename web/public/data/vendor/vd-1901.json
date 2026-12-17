@@ -1,0 +1,50 @@
+{
+  "id": "vd-1901",
+  "nama": "CV. KARTINI INDAH",
+  "n_kontrak": 4,
+  "total_nilai": 7698368799,
+  "rasio_rata_rata": 0.8136,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 4998708799
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 1500001000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1199659000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Tembok Kidul Kecamatan Adiwerna (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 3952812799,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan Air Minum di Kel. Tegalsari Kec. Tegal Barat",
+      "agency_id": "ag-0035",
+      "nilai": 1500001000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa di Desa Bangbayang Kecamatan Bantarkawung, Desa Negla Kecamatan Losari,dan Desa Pangebatan Kecamatan Bantarkawung Kabupaten Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 1199659000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Tuwel Kecamatan Bojong (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1045896000,
+      "tahun": 2023
+    }
+  ]
+}

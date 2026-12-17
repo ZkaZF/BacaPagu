@@ -1,0 +1,44 @@
+{
+  "id": "vd-5222",
+  "nama": "PT. PAULI PERSADA",
+  "n_kontrak": 3,
+  "total_nilai": 1534566080,
+  "rasio_rata_rata": 0.8965,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 577686560
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 517677501
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 439202019
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Alat Ukur",
+      "agency_id": "ag-0017",
+      "nilai": 577686560,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Electric Generator Set",
+      "agency_id": "ag-0009",
+      "nilai": 517677501,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Perangkat Elektronik  Telekonferensi Pengadilan Negeri  Batang",
+      "agency_id": "ag-0003",
+      "nilai": 439202019,
+      "tahun": 2021
+    }
+  ]
+}

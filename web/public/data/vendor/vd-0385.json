@@ -1,0 +1,57 @@
+{
+  "id": "vd-0385",
+  "nama": "CV. ALFINDO GLORY",
+  "n_kontrak": 6,
+  "total_nilai": 10875597440,
+  "rasio_rata_rata": 0.844,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 10375597440
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 500000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Fasilitas Penunjang Kantor Dinas Pertanian",
+      "agency_id": "ag-0033",
+      "nilai": 3396728000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Rehab Gedung Paripurna",
+      "agency_id": "ag-0033",
+      "nilai": 2839081600,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN SALURAN KEDUNGMUNDU (LANJUTAN)",
+      "agency_id": "ag-0033",
+      "nilai": 2682098400,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Peralatan Komputer Lainya (Pendukung Sarana dan Prasarana Museum)",
+      "agency_id": "ag-0033",
+      "nilai": 756800000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Rumah Kompos (DAK Fisik Penugasan Bidang Lingkungan Hidup dan Kehutanan)",
+      "agency_id": "ag-0033",
+      "nilai": 700889440,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gudang Logistik dan Peralatan",
+      "agency_id": "ag-0026",
+      "nilai": 500000000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "vd-2977",
+  "nama": "CV. PUTRA PAHLAWAN",
+  "n_kontrak": 7,
+  "total_nilai": 7868542581,
+  "rasio_rata_rata": 0.9817,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 4267076000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1389033000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 1266601875
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 945831706
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Mobil Crane Tangga Listrik",
+      "agency_id": "ag-0035",
+      "nilai": 2298450000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mini Exavator",
+      "agency_id": "ag-0035",
+      "nilai": 1968626000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal",
+      "agency_id": "ag-0032",
+      "nilai": 1266601875,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sarana/Prasarana dukungan operasional Rumah Sakit Lapangan (Truk dan karoseri)",
+      "agency_id": "ag-0036",
+      "nilai": 694900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan kendaraan bermotor angkutan barang",
+      "agency_id": "ag-0036",
+      "nilai": 694133000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Vibrator Tandem Roller",
+      "agency_id": "ag-0029",
+      "nilai": 506000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan  Aspal Buton",
+      "agency_id": "ag-0029",
+      "nilai": 439831706,
+      "tahun": 2019
+    }
+  ]
+}

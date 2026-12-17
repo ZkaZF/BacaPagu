@@ -1,0 +1,76 @@
+{
+  "id": "vd-4185",
+  "nama": "JAGAD TEKNIKA",
+  "n_kontrak": 11,
+  "total_nilai": 7979248290,
+  "rasio_rata_rata": 0.9702,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 11,
+      "nilai": 7979248290
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Doglik - Goa Terawang Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 1015015728,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN KUNDEN -TAMANREJO KEC.BLORA/TUNJUNGAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 975884648,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN WUNI - GENENG - KEMLOKO KEC.JEPON KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 967170135,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngawen - Gotputuk - Tengger Kec. Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 920290784,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Japah - Bradak Kec. Japah/ngawen Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 916330325,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Padaan - Ngiyono Kecamatan Japah",
+      "agency_id": "ag-0004",
+      "nilai": 871715861,
+      "tahun": 2020
+    },
+    {
+      "nama": "peningkatan jalan sidorejo - kenongogong  kecamatan kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 835615087,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bradak - Krocok Kec. Ngawen/Japah Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 609091892,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cabak - Nglobo - Payaman Kec. Jiken",
+      "agency_id": "ag-0004",
+      "nilai": 353535304,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja  Fisik Pembangunan Drainase Lingkungan Kel Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 268272543,
+      "tahun": 2022
+    }
+  ]
+}

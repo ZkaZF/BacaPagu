@@ -1,0 +1,34 @@
+{
+  "id": "vd-1395",
+  "nama": "cv. empat pilar",
+  "n_kontrak": 3,
+  "total_nilai": 1537123454,
+  "rasio_rata_rata": 0.9544,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 1537123454
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Adiluhur - Kalipurwo",
+      "agency_id": "ag-0012",
+      "nilai": 974030359,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi D.I Banioro, Kaligending II Desa Banioro, Kaligending Kec. Karangsambung",
+      "agency_id": "ag-0012",
+      "nilai": 367563456,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Karangtanjung Kecamatan Alian",
+      "agency_id": "ag-0012",
+      "nilai": 195529639,
+      "tahun": 2022
+    }
+  ]
+}

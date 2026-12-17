@@ -1,0 +1,76 @@
+{
+  "id": "vd-3090",
+  "nama": "CV. RATNA JAYA",
+  "n_kontrak": 10,
+  "total_nilai": 8686744979,
+  "rasio_rata_rata": 0.995,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 10,
+      "nilai": 8686744979
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Tribun, Pembangunan Pagar dan Saluran",
+      "agency_id": "ag-0008",
+      "nilai": 5573333276,
+      "tahun": 2022
+    },
+    {
+      "nama": "Betonisasi Jalan RW 5 Kelurahan Mangunjiwan (Lanjutan)",
+      "agency_id": "ag-0008",
+      "nilai": 593807940,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pasir - Tempuran",
+      "agency_id": "ag-0008",
+      "nilai": 478433828,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dk. Duari RW. 05 Ds. Balerejo Kec. Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 346399552,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN TALUD DESA MLEKANG KECAMATAN GAJAH",
+      "agency_id": "ag-0008",
+      "nilai": 297252195,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Afvour Ds. Balerejo Kec. Dempet Kab. Demak",
+      "agency_id": "ag-0008",
+      "nilai": 296874012,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan talud jalan Majen (Dukuh Klitih) Desa Dukun Kec Karang Tengah",
+      "agency_id": "ag-0008",
+      "nilai": 296331720,
+      "tahun": 2019
+    },
+    {
+      "nama": "Betonisasi Jalan DK.Tanggungharjo Desa Baleromo Kec.Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 295919078,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Karangmlati-Weding",
+      "agency_id": "ag-0008",
+      "nilai": 286175530,
+      "tahun": 2021
+    },
+    {
+      "nama": "Betonisasi Jalan Dukuh karangsambung RT 01/01 Desa Kendaldoyong Wonosalam Demak",
+      "agency_id": "ag-0008",
+      "nilai": 222217848,
+      "tahun": 2021
+    }
+  ]
+}

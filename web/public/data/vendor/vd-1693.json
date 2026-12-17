@@ -1,0 +1,34 @@
+{
+  "id": "vd-1693",
+  "nama": "CV.ILHAM ANDIKA",
+  "n_kontrak": 3,
+  "total_nilai": 1235407558,
+  "rasio_rata_rata": 0.9079,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 1235407558
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan Pasangan Afour Kedung Desa Sumberejo Kecamatan Kaliwungu",
+      "agency_id": "ag-0013",
+      "nilai": 564175327,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Rowosari - Tanjunganom",
+      "agency_id": "ag-0013",
+      "nilai": 383656640,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Afvour Gemuh Blanten Desa Gemuh Blanten Kecamatan Gemuh",
+      "agency_id": "ag-0013",
+      "nilai": 287575591,
+      "tahun": 2019
+    }
+  ]
+}

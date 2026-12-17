@@ -1,0 +1,34 @@
+{
+  "id": "vd-1378",
+  "nama": "CV. EGA PRATAMA",
+  "n_kontrak": 3,
+  "total_nilai": 1934891094,
+  "rasio_rata_rata": 0.9145,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 1934891094
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pembangunan Sarana Air Bersih Desa Trukan dan Desa Sedayu Kecamatan Pracimantoro",
+      "agency_id": "ag-0028",
+      "nilai": 872549348,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Bulurejo Kecamatan Nguntoronadi (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 583664008,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Sarana Air Bersih Desa Tawangharjo Kecamatan Giriwoyo",
+      "agency_id": "ag-0028",
+      "nilai": 478677738,
+      "tahun": 2021
+    }
+  ]
+}

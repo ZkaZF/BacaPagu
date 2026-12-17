@@ -1,22 +1,68 @@
 {
   "id": "vd-1487",
-  "nama": "PT. GADING MAS SOLUSINDO",
-  "n_kontrak": 1,
-  "total_nilai": 9058426982,
-  "rasio_rata_rata": 0.7549,
+  "nama": "CV.GATRA PERKASA",
+  "n_kontrak": 7,
+  "total_nilai": 3730469683,
+  "rasio_rata_rata": 0.8971,
   "instansi": [
     {
+      "agency_id": "ag-0030",
+      "n": 4,
+      "nilai": 2796430000
+    },
+    {
       "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 636879530
+    },
+    {
+      "agency_id": "ag-0016",
       "n": 1,
-      "nilai": 9058426982
+      "nilai": 297160153
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan SPAM Regional Keburejo (DAK) Paket 3",
-      "agency_id": "ag-0036",
-      "nilai": 9058426982,
+      "nama": "Fisik Peningkatan Saluran Drainase Jl. Medang",
+      "agency_id": "ag-0030",
+      "nilai": 897200270,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Railling System",
+      "agency_id": "ag-0030",
+      "nilai": 792275692,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Jalan Khusus- Paket Pekerjaan Pembuatan Rabat Beton Jalan TPA",
+      "agency_id": "ag-0030",
+      "nilai": 662331853,
       "tahun": 2023
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Kemirirejo (2 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 444622185,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Bahan/ Material Jalan Kab. Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 368883350,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Paket 2 Rehabilitasi Ruang Kelas Sekolah SMPN 2 Tegalrejo",
+      "agency_id": "ag-0016",
+      "nilai": 297160153,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material / Bahan Jembatan di Balai Pengelolaan Jalan Wilayah Tegal 1",
+      "agency_id": "ag-0036",
+      "nilai": 267996180,
+      "tahun": 2022
     }
   ]
 }

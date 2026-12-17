@@ -1,0 +1,116 @@
+{
+  "id": "vd-5154",
+  "nama": "PT. MUNTINDO JAYA TEKNIKA",
+  "n_kontrak": 17,
+  "total_nilai": 10988481527,
+  "rasio_rata_rata": 0.831,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 3506043418
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 4,
+      "nilai": 1736724000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 1582666443
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 1273224390
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 903524632
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 609196054
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 567217057
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 482925511
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 326960022
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemasangan kontruksi pju (balamoa - larangan)",
+      "agency_id": "ag-0026",
+      "nilai": 1350700564,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemasangan Baru LPJU Jalan Gerilya - Jend. Sudirman",
+      "agency_id": "ag-0002",
+      "nilai": 1273224390,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemasangan kontruksi pju (banjaran - balamoa)",
+      "agency_id": "ag-0026",
+      "nilai": 1164616916,
+      "tahun": 2021
+    },
+    {
+      "nama": "Lampu Penerangan Jalan Umum",
+      "agency_id": "ag-0022",
+      "nilai": 1049657349,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Penggantian LPJU Margasari - Jembayat Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 990725938,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan dan Pemasangan LPJU-Pengadaan dan Pemasangan LPJU di Wilayah Kec. Kemangkon",
+      "agency_id": "ag-0020",
+      "nilai": 840625000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan LPJU Paket VII",
+      "agency_id": "ag-0018",
+      "nilai": 609196054,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan LPJU (Pengadaan dan Pemasangan Lampu Penerangan Jalan Umum (LPJU) di Lingkar Soklin-Pentungan Kabupaten Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 533009094,
+      "tahun": 2022
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang, di Kecamatan Karangpucung; Meterisasi LPJU Jalan Cidadap - Penyarang (Karangpucung); Meterisasi LPJU Jalan Desa On Jaringan PLN di Kec.Karangpucung, Desa Sidamulya, Desa Pamulihan dan Desa Babakan; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Karangpucung ruas Pangawaren - Cidadap; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Karangpucung ruas Sidamulya - Ciruyung - Pamulihan; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Karangpucung ruas Surusunda - Babakan",
+      "agency_id": "ag-0007",
+      "nilai": 482925511,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga kurang mampu Di Kabupaten Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 454400970,
+      "tahun": 2022
+    }
+  ]
+}

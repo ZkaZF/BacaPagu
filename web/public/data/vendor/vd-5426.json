@@ -1,0 +1,34 @@
+{
+  "id": "vd-5426",
+  "nama": "PT. SINAR TRI JAYA ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 963434106,
+  "rasio_rata_rata": 0.9129,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 963434106
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Konstruksi Meterisasi LPJU Abonemen di Kec. Kesugihan )",
+      "agency_id": "ag-0007",
+      "nilai": 450302616,
+      "tahun": 2019
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang Kec. Wanareja; Meterisasi LPJU Kec. Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 288986722,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Jalan Lebeng - Ciwuni (No. Ruas 314), Jalan Kuripan - Lebeng (No. Ruas 517), alan Pesanggrahan - Ciwuni (No. Ruas 316) di Kecamatan Kesugihan )",
+      "agency_id": "ag-0007",
+      "nilai": 224144768,
+      "tahun": 2019
+    }
+  ]
+}

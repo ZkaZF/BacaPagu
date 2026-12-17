@@ -1,22 +1,68 @@
 {
   "id": "vd-0809",
-  "nama": "CV. NASYA KARYA PERDANA",
-  "n_kontrak": 1,
-  "total_nilai": 6282619763,
-  "rasio_rata_rata": 0.9498,
+  "nama": "cv. bejo selamet",
+  "n_kontrak": 7,
+  "total_nilai": 5556455954,
+  "rasio_rata_rata": 0.9661,
   "instansi": [
     {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 4601164673
+    },
+    {
       "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 661402103
+    },
+    {
+      "agency_id": "ag-0036",
       "n": 1,
-      "nilai": 6282619763
+      "nilai": 293889178
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Loram Wetan - Tanjungkarang",
+      "nama": "Pembangunan Saluran Drainase Jalan Poros Jebol - Pelang (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1982972740,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN JALAN KEMOJAN - MRICAN KEC. KARIMUNJAWA KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 997408000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jalan Bakalan - Pendosawalan - Pancur (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 997262113,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Desa Batealit Kec. Batealit Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 623521820,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jalan Dersalam - UMK",
       "agency_id": "ag-0015",
-      "nilai": 6282619763,
+      "nilai": 429621105,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung SMK Negeri 1 Karimunjawa Kab. Jepara Kegiatan Pemenuhan Sarana Prasarana SMK Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 293889178,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan saluran drainase/gorong-gorong jalan besito - jurang",
+      "agency_id": "ag-0015",
+      "nilai": 231780998,
+      "tahun": 2019
     }
   ]
 }

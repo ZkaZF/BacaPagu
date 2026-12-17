@@ -1,0 +1,91 @@
+{
+  "id": "vd-1984",
+  "nama": "KARYA SAKTI. CV",
+  "n_kontrak": 10,
+  "total_nilai": 19362413451,
+  "rasio_rata_rata": 0.8652,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 3,
+      "nilai": 10286637993
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 6623036041
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 1498694539
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 954044878
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Normalisasi Saluran Siwatu Kelurahan Tegalsari Kecamatan Tegal Barat (Bantuan Keuangan Propinsi Jawa Tengah TA. 2022)",
+      "agency_id": "ag-0035",
+      "nilai": 6660000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan + Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Ngebung - Manyarejo",
+      "agency_id": "ag-0024",
+      "nilai": 2568868807,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Sambiduwur - Nganti",
+      "agency_id": "ag-0024",
+      "nilai": 2075075790,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Jalan Pancasila (Lanjutan)",
+      "agency_id": "ag-0035",
+      "nilai": 2039870724,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Jaringan Irigasi DI. Kedung Kancil",
+      "agency_id": "ag-0024",
+      "nilai": 1750049814,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Drainase Lingkungan Kelurahan Sumurpanggang",
+      "agency_id": "ag-0035",
+      "nilai": 1586767269,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,5 liter/detik di Desa Indrajaya Kec. Salem Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1238434009,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Integritas Inspektorat Daerah Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 954044878,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Kantor BPP Bulakamba",
+      "agency_id": "ag-0006",
+      "nilai": 260260530,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Pagar",
+      "agency_id": "ag-0024",
+      "nilai": 229041630,
+      "tahun": 2021
+    }
+  ]
+}

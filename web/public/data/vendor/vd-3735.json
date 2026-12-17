@@ -1,0 +1,34 @@
+{
+  "id": "vd-3735",
+  "nama": "CV.TIRTA SAKTI",
+  "n_kontrak": 3,
+  "total_nilai": 1149923340,
+  "rasio_rata_rata": 0.9892,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 1149923340
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK ) Desa Bulurejo Kec Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 450206160,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Desa  Pulorejo, Desa Plosorejo, Kecamatan  Matesih.",
+      "agency_id": "ag-0011",
+      "nilai": 363856205,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Dusun Mundu Desa Selokaton Kecamatan Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 335860975,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "vd-1500",
+  "nama": "Cv Gemilang",
+  "n_kontrak": 15,
+  "total_nilai": 26845465974,
+  "rasio_rata_rata": 0.8527,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 9,
+      "nilai": 21624259164
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 2713622142
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 1518323716
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 763450952
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 225810000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Ruas Jalan Pagergunung-Dalangan",
+      "agency_id": "ag-0016",
+      "nilai": 5623361663,
+      "tahun": 2022
+    },
+    {
+      "nama": "Ruas Jalan Pucang, Candiretno-Madusari",
+      "agency_id": "ag-0016",
+      "nilai": 4829073564,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Sarana dan Prasarana DTW TWA Kalibening",
+      "agency_id": "ag-0016",
+      "nilai": 2750987086,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penggantian Jembatan Clapar di Ruas Jalan Payaman-Windusari",
+      "agency_id": "ag-0016",
+      "nilai": 2333529392,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Makan dan Minum Karyawan di Lingkungan UPT RSUD RAA Soewondo Pati",
+      "agency_id": "ag-0017",
+      "nilai": 2282500462,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Bolong di Jalan Ds. Banaran - Sumurarum Kec. Grabag",
+      "agency_id": "ag-0016",
+      "nilai": 1982001891,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Jl. Argotunggal (Getuk Kethek) Kel. Ledok (051)",
+      "agency_id": "ag-0032",
+      "nilai": 1518323716,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkungan Akmil (Detasemen Demonlat)",
+      "agency_id": "ag-0016",
+      "nilai": 1391307005,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pagonan - Losari",
+      "agency_id": "ag-0016",
+      "nilai": 1153012755,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengaman Jalan Elojetis - Pucang, Kec. Secang",
+      "agency_id": "ag-0016",
+      "nilai": 796985766,
+      "tahun": 2019
+    }
+  ]
+}

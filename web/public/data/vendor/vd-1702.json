@@ -1,0 +1,68 @@
+{
+  "id": "vd-1702",
+  "nama": "CV. INDAH",
+  "n_kontrak": 7,
+  "total_nilai": 6011583639,
+  "rasio_rata_rata": 0.947,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 4184252600
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1583095169
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 244235870
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Seragam SD/MI Negeri/Swasta Kegiatan Penyediaan Biaya Personil Peserta Didik Sekolah Dasar Tahun Anggaran 2021",
+      "agency_id": "ag-0028",
+      "nilai": 3030974100,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Seragam SD Swasta, MI Negeri/Swasta kelas I dan bahan seragam SMP Swasta, MTs Negeri/Swasta kelas VII",
+      "agency_id": "ag-0028",
+      "nilai": 1153278500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sumur dan Penampungan Air di DTW Candi Gedongsongo",
+      "agency_id": "ag-0023",
+      "nilai": 679759169,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan RTH Simpang Lemah Abang",
+      "agency_id": "ag-0023",
+      "nilai": 348213000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih Ds. Candirejo Kec. Pringapus (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 286128000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB. Dsn. Krajan Ds. Patemon Kec. Tengaran",
+      "agency_id": "ag-0023",
+      "nilai": 268995000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Makan Minum Pasien",
+      "agency_id": "ag-0034",
+      "nilai": 244235870,
+      "tahun": 2021
+    }
+  ]
+}

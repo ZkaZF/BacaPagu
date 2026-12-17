@@ -1,0 +1,46 @@
+{
+  "id": "vd-1304",
+  "nama": "CV DUA DAYA PRATAMA",
+  "n_kontrak": 5,
+  "total_nilai": 13648912849,
+  "rasio_rata_rata": 0.995,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 13648912849
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Amenitas dan Atraksi Taman Rekreasi Kalianget",
+      "agency_id": "ag-0029",
+      "nilai": 8045798792,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan di Ruas No. 110 KH. Abdul Aziz Kecamatan Mojotengah",
+      "agency_id": "ag-0029",
+      "nilai": 1970063398,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tahap II Waterpark Kalianget",
+      "agency_id": "ag-0029",
+      "nilai": 1819177910,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 2 Besuki Kec. Wadaslintang",
+      "agency_id": "ag-0029",
+      "nilai": 979289600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Siwuran",
+      "agency_id": "ag-0029",
+      "nilai": 834583149,
+      "tahun": 2022
+    }
+  ]
+}

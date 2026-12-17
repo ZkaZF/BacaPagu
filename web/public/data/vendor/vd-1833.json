@@ -1,0 +1,39 @@
+{
+  "id": "vd-1833",
+  "nama": "CV.JAYA SAKTI",
+  "n_kontrak": 3,
+  "total_nilai": 734209590,
+  "rasio_rata_rata": 0.931,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 526187607
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 208021983
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja modal Pembangunan Shelter PKL Kestalan",
+      "agency_id": "ag-0034",
+      "nilai": 300000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkerasan paving ( DAU Tambahan Dana Kelurahan )-peningkatan jalan di Kelurahan Karangasem",
+      "agency_id": "ag-0034",
+      "nilai": 226187607,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Guru Beserta Perabotnya SD Negeri Bumiroso - Kecamatan Watumalang",
+      "agency_id": "ag-0029",
+      "nilai": 208021983,
+      "tahun": 2021
+    }
+  ]
+}

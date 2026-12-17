@@ -1,0 +1,69 @@
+{
+  "id": "vd-3513",
+  "nama": "CV. SRIKARYA AGUNG",
+  "n_kontrak": 8,
+  "total_nilai": 3208849000,
+  "rasio_rata_rata": 0.9726,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 5,
+      "nilai": 2218349000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 990500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemasangan Jaringan Sambungan Rumah Air Bersih Program Hibah Air Minum Perkotaan di Unit Toroh PDAM Purwa Tirta Dharma Kabupaten Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 495000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Kalangan, Kecamatan Gemolong)",
+      "agency_id": "ag-0024",
+      "nilai": 491272000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Bukuran, Kecamatan Kalijambe)",
+      "agency_id": "ag-0024",
+      "nilai": 490547000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Donoyudan, Kecamatan Kalijambe)",
+      "agency_id": "ag-0024",
+      "nilai": 487936000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Wonotolo, Kecamatan Gondang)",
+      "agency_id": "ag-0024",
+      "nilai": 447581000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jaringan Air Minum Lainnya (Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Manyarejo, Kecamatan Plupuh)",
+      "agency_id": "ag-0024",
+      "nilai": 301013000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Curut Kec. Penawangan (DAK 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 288000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam kapasitas 1 lt/dtk Desa Guyangan Kecamatan Godong",
+      "agency_id": "ag-0009",
+      "nilai": 207500000,
+      "tahun": 2019
+    }
+  ]
+}

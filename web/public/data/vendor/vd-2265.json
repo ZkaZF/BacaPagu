@@ -1,0 +1,40 @@
+{
+  "id": "vd-2265",
+  "nama": "CV MAKMUR JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 1524993706,
+  "rasio_rata_rata": 0.8745,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 1524993706
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Rekonstruksi Jembatan Desa Ayamputih Kec. Buluspesantren",
+      "agency_id": "ag-0012",
+      "nilai": 687296882,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jembatan Kalitapen 1 dan 2 pada Ruas Jalan Gumenter-Kabuaran",
+      "agency_id": "ag-0012",
+      "nilai": 313199086,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kedungwaru Kecamatan Karangsambung (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 283517738,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Jembangan Kecamatan Poncowarno (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 240980000,
+      "tahun": 2021
+    }
+  ]
+}

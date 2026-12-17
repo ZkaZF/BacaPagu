@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Pemalang",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 65,
-  "total_nilai": 89663254560,
+  "n_paket": 279,
+  "total_nilai": 600204467716,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1522",
-      "nilai": 15904188354,
-      "porsi": 0.1774,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0312",
-      "nilai": 10706575341,
-      "porsi": 0.1194,
-      "n": 5
-    },
-    {
-      "vendor_id": "vd-1296",
-      "nilai": 9285356204,
-      "porsi": 0.1036,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0556",
-      "nilai": 8775817200,
-      "porsi": 0.0979,
+      "vendor_id": "vd-4509",
+      "nilai": 51464934079,
+      "porsi": 0.0857,
       "n": 2
     },
     {
-      "vendor_id": "vd-0831",
-      "nilai": 4750000000,
-      "porsi": 0.053,
+      "vendor_id": "vd-4983",
+      "nilai": 44637850000,
+      "porsi": 0.0744,
       "n": 1
+    },
+    {
+      "vendor_id": "vd-5352",
+      "nilai": 39721875696,
+      "porsi": 0.0662,
+      "n": 6
+    },
+    {
+      "vendor_id": "vd-5374",
+      "nilai": 34376041044,
+      "porsi": 0.0573,
+      "n": 1
+    },
+    {
+      "vendor_id": "vd-5001",
+      "nilai": 33322018818,
+      "porsi": 0.0555,
+      "n": 4
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 86,
+      "nilai": 306840062003
+    },
+    {
+      "tahun": 2020,
+      "n": 31,
+      "nilai": 42854213131
+    },
+    {
+      "tahun": 2021,
+      "n": 62,
+      "nilai": 90329662118
+    },
+    {
+      "tahun": 2022,
+      "n": 35,
+      "nilai": 70517275904
+    },
     {
       "tahun": 2023,
       "n": 65,
@@ -74,63 +94,63 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Lanjutan Rehab Pasar Randudongkal (multiyears) Tahun 2019 dan 2020",
+      "vendor_id": "vd-4983",
+      "nilai": 44637850000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Masjid Agung Pemalang",
+      "vendor_id": "vd-4509",
+      "nilai": 39579634079,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Penataan Kawasan Stadion Mochtar",
+      "vendor_id": "vd-5374",
+      "nilai": 34376041044,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Destinasi Pariwisata Daerah Moga",
+      "vendor_id": "vd-5104",
+      "nilai": 20850000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Penghubung Kab. Pemalang - Kab. Tegal (Kali Rambut)",
+      "vendor_id": "vd-4897",
+      "nilai": 15904533233,
+      "tahun": 2019
+    },
+    {
       "nama": "Peningkatan Kapasitas Ruas Jalan Ujunggede - Blimbing",
-      "vendor_id": "vd-1522",
+      "vendor_id": "vd-5001",
       "nilai": 15904188354,
       "tahun": 2023
     },
     {
+      "nama": "Pembangunan gardu Pandang Gunung Slamet",
+      "vendor_id": "vd-4477",
+      "nilai": 15827153296,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan dan Drainase Kel. Widuri (DAK Terintegrasi)",
+      "vendor_id": "vd-5352",
+      "nilai": 13981000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Rumah Sakit Tipe D Randudongkal",
+      "vendor_id": "vd-4509",
+      "nilai": 11885300000,
+      "tahun": 2019
+    },
+    {
       "nama": "Pelebaran Ruas Jalan Moga - Pulosari",
-      "vendor_id": "vd-1296",
+      "vendor_id": "vd-4070",
       "nilai": 9285356204,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Gombong - Belik KAB. PEMALANG",
-      "vendor_id": "vd-0556",
-      "nilai": 7999819200,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi Jalan Ruas Jalan Petarukan - Klareyan",
-      "vendor_id": "vd-0312",
-      "nilai": 5948085799,
-      "tahun": 2023
-    },
-    {
-      "nama": "pembangunan museum bangunan gedung negara (bangunan gedung tidak sederhana)",
-      "vendor_id": "vd-0831",
-      "nilai": 4750000000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pelebaran Ruas Jalan DI Panjaitan",
-      "vendor_id": "vd-0312",
-      "nilai": 3199984000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pemasangan Jaringan Pipa Jl. Brigjen Katamso Pemalang",
-      "vendor_id": "vd-0124",
-      "nilai": 2300082598,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rekonstruksi Jalan Jebed - Kendalsari",
-      "vendor_id": "vd-1458",
-      "nilai": 2239989504,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pengadaan Tempat Pendaratan Ikan (TPI) Perairan Darat (DAK)",
-      "vendor_id": "vd-0610",
-      "nilai": 2109156488,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rekonstuksi Jalan Kalirandu - Temuireng",
-      "vendor_id": "vd-1278",
-      "nilai": 1855165436,
       "tahun": 2023
     }
   ]

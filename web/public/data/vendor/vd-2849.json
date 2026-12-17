@@ -1,0 +1,46 @@
+{
+  "id": "vd-2849",
+  "nama": "CV.PRIBADI JAYA HUTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 5782196938,
+  "rasio_rata_rata": 0.8277,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 5,
+      "nilai": 5782196938
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelaksanaan Pembangunan IGD Tahap III",
+      "agency_id": "ag-0019",
+      "nilai": 3588838056,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Dermaga Wisata",
+      "agency_id": "ag-0019",
+      "nilai": 916239894,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sarana, Prasarana, dan Utilitas SMPN 5 TAMAN (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 507567999,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi DI. Lanjiladang - DAK TA.2021",
+      "agency_id": "ag-0019",
+      "nilai": 389558163,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Area Bermain TKN Pembina Pemalang,Pembangunan Pagar dan Penataan Lingkungan TKN Pembina Pemalang,Rehabilitasi gedung TKN Pembina Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 379992826,
+      "tahun": 2023
+    }
+  ]
+}

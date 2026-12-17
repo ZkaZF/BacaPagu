@@ -1,0 +1,76 @@
+{
+  "id": "vd-4354",
+  "nama": "mitra jaya",
+  "n_kontrak": 12,
+  "total_nilai": 20016885381,
+  "rasio_rata_rata": 0.9908,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 12,
+      "nilai": 20016885381
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN SARANA PRASARANA SPORT CENTER DEMAK",
+      "agency_id": "ag-0008",
+      "nilai": 7780000265,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Rehabilitasi Puskesmas Guntur I (DID) - Perawataan Gedung Negara Tidak Sederhana (Rusak Sedang)",
+      "agency_id": "ag-0008",
+      "nilai": 2317257483,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja penambahan gedung/ruang baru Puskesmas Guntur II (DAK Fisik Reguler)",
+      "agency_id": "ag-0008",
+      "nilai": 2262695392,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Gedung IFK (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 1934654588,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan ruang Puskesmas Mranggen 2 (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 1782000239,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Kursus, Pelatihan, Workshop, Bintek, Seminar & Sosialisasi",
+      "agency_id": "ag-0008",
+      "nilai": 1418280300,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 2 Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 747170368,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Guntur - Bogosari",
+      "agency_id": "ag-0008",
+      "nilai": 478379314,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 1 Guntur",
+      "agency_id": "ag-0008",
+      "nilai": 418200608,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 2 Karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 343945892,
+      "tahun": 2021
+    }
+  ]
+}

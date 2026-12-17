@@ -1,0 +1,34 @@
+{
+  "id": "vd-1388",
+  "nama": "CV. ELANG SAMUDRA",
+  "n_kontrak": 3,
+  "total_nilai": 945268500,
+  "rasio_rata_rata": 0.8699,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 945268500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bantuan Sosial Barang Individu (Peralatan Pengolahan dan Pemasaran Hasil Ternak) Tahun 2021",
+      "agency_id": "ag-0036",
+      "nilai": 474028500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bibit Alpukat",
+      "agency_id": "ag-0036",
+      "nilai": 256737500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bibit Jeruk",
+      "agency_id": "ag-0036",
+      "nilai": 214502500,
+      "tahun": 2019
+    }
+  ]
+}

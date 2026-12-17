@@ -1,0 +1,34 @@
+{
+  "id": "vd-1857",
+  "nama": "CV. KAIA TANAKA",
+  "n_kontrak": 3,
+  "total_nilai": 1125147966,
+  "rasio_rata_rata": 0.8765,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 1125147966
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Fasilitas TPA Semali",
+      "agency_id": "ag-0012",
+      "nilai": 477177094,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi D.I Kaligending, Jlegong Desa Wonoharjo, Kretek Kec. Rowokele",
+      "agency_id": "ag-0012",
+      "nilai": 358889991,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jaringan Irigasi Air Tanah Desa Gondanglegi Kecamatan Ambal (P)",
+      "agency_id": "ag-0012",
+      "nilai": 289080881,
+      "tahun": 2022
+    }
+  ]
+}

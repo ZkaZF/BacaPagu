@@ -1,0 +1,46 @@
+{
+  "id": "vd-2620",
+  "nama": "CV. NUANSA BENING",
+  "n_kontrak": 5,
+  "total_nilai": 4409561095,
+  "rasio_rata_rata": 0.9862,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 4409561095
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SD Negeri Semayu Kec. Selomerto",
+      "agency_id": "ag-0029",
+      "nilai": 1595429869,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung SMP N 3 Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 1142151988,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 3 Jangkrikan",
+      "agency_id": "ag-0029",
+      "nilai": 688668201,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung UPTD Sukoharjo",
+      "agency_id": "ag-0029",
+      "nilai": 522944369,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 2 Suroyudan",
+      "agency_id": "ag-0029",
+      "nilai": 460366668,
+      "tahun": 2022
+    }
+  ]
+}

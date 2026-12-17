@@ -1,0 +1,55 @@
+{
+  "id": "vd-5887",
+  "nama": "ZONA MULTI KREASINDO",
+  "n_kontrak": 4,
+  "total_nilai": 6536633779,
+  "rasio_rata_rata": 0.9781,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 3836608329
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1714766043
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 595000000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 390259407
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penambahan Kapasitas dan Pemeliharaan PLTS Pulau Parang",
+      "agency_id": "ag-0010",
+      "nilai": 3836608329,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan & Pemasangan APILL",
+      "agency_id": "ag-0033",
+      "nilai": 1714766043,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan APILL",
+      "agency_id": "ag-0034",
+      "nilai": 595000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan APILL ATCS",
+      "agency_id": "ag-0031",
+      "nilai": 390259407,
+      "tahun": 2022
+    }
+  ]
+}

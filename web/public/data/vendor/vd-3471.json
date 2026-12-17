@@ -1,0 +1,46 @@
+{
+  "id": "vd-3471",
+  "nama": "CV. SINDORO CONSTRUCTION",
+  "n_kontrak": 5,
+  "total_nilai": 3951277831,
+  "rasio_rata_rata": 0.9446,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 3951277831
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas REJOSARI - TEGUHAN",
+      "agency_id": "ag-0009",
+      "nilai": 2526495588,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pintu Klep dan Pasangan Talud Kali Grobogan Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 634944167,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perkuatan Tebing Kali Sulursari Kec. Gabus",
+      "agency_id": "ag-0009",
+      "nilai": 284663899,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gapura Tugu Adipura - Putat",
+      "agency_id": "ag-0009",
+      "nilai": 264334537,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perkuatan Sungai Sulursari Kec. Gabus",
+      "agency_id": "ag-0009",
+      "nilai": 240839640,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-4849",
+  "nama": "PT.GLOBAL SENTRAL NIAGA",
+  "n_kontrak": 3,
+  "total_nilai": 2844999930,
+  "rasio_rata_rata": 0.7904,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 2460387150
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 384612780
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Persediaan untuk Dijual/Diserahkan-Persediaan untuk Dijual/Diserahkan kepada Masyarakat",
+      "agency_id": "ag-0024",
+      "nilai": 2057026470,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Persediaan untuk Dijual/Diserahkan-Persediaan untuk Dijual/Diserahkan kepada Masyarakat (Perubahan)",
+      "agency_id": "ag-0024",
+      "nilai": 403360680,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sarana Prasarana Peralatan Agribisnis Pusat Layanan Usaha Terpadu (PLUT)",
+      "agency_id": "ag-0021",
+      "nilai": 384612780,
+      "tahun": 2022
+    }
+  ]
+}

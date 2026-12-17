@@ -1,0 +1,40 @@
+{
+  "id": "vd-2936",
+  "nama": "CV. PUTRA GEDONG SONGO",
+  "n_kontrak": 4,
+  "total_nilai": 1164596876,
+  "rasio_rata_rata": 0.8695,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1164596876
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dusun Wonogaten Desa Glawan - Dusun Ngerangan, Dusun Tegalsale, Dusun Tegalsari Desa Jembrak - Dusun Susukan Desa Sukoharjo (PBL 001) Kec. Pabelan - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 398819872,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN SALURAN / DRAINASE JALAN KLEPU - KEMASAN",
+      "agency_id": "ag-0023",
+      "nilai": 277974000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Ngaglik Desa Pledokan - Dusun Keseneng Desa Keseneng (SMW 022)",
+      "agency_id": "ag-0023",
+      "nilai": 271217504,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jembatan Kali Kebon agung Kec. Sumowono ( No. Ruas 42 )",
+      "agency_id": "ag-0023",
+      "nilai": 216585500,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "vd-1560",
+  "nama": "CV. GREMA JAYA USAHA",
+  "n_kontrak": 13,
+  "total_nilai": 11217681003,
+  "rasio_rata_rata": 0.9684,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 13,
+      "nilai": 11217681003
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jati - Singget",
+      "agency_id": "ag-0004",
+      "nilai": 1944923582,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Embung jati kecamatan jati",
+      "agency_id": "ag-0004",
+      "nilai": 1838674700,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Bajo - Bangsan - Sugihwaras Kec. Kedungtuban/Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 930908198,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Doplang - Kemadoh Kec. Jati",
+      "agency_id": "ag-0004",
+      "nilai": 924600418,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Gabusan - Perbatasan Kab. Grobogan",
+      "agency_id": "ag-0004",
+      "nilai": 918583681,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Gondel - Wado",
+      "agency_id": "ag-0004",
+      "nilai": 858511891,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Jati - Singget",
+      "agency_id": "ag-0004",
+      "nilai": 703935436,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sambonganyar - Mulyorejo",
+      "agency_id": "ag-0004",
+      "nilai": 675506308,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Doplang Kec. Jati (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 623508832,
+      "tahun": 2021
+    },
+    {
+      "nama": "pembangunan drainase jalan pilang - menden kec. Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 527958615,
+      "tahun": 2022
+    }
+  ]
+}

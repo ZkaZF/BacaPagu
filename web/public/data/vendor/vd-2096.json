@@ -1,0 +1,52 @@
+{
+  "id": "vd-2096",
+  "nama": "CV KURNIA ILLAHI",
+  "n_kontrak": 6,
+  "total_nilai": 3524360490,
+  "rasio_rata_rata": 0.9542,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 6,
+      "nilai": 3524360490
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Krikil Kec. Susukan",
+      "agency_id": "ag-0001",
+      "nilai": 1502850309,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Kencen Desa Gununglangit Kec. Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 683000140,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Watubelah Desa Pagedongan Kec. Pagedongan Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 484529179,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi jaringan Irigasi Banjaran Desa Cendana Kec. Banjarnegara Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 388388707,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Drainase dan Talud Ruas Tribuana - Kecepit",
+      "agency_id": "ag-0001",
+      "nilai": 266666668,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Rejasari, Banjarmangu",
+      "agency_id": "ag-0001",
+      "nilai": 198925487,
+      "tahun": 2021
+    }
+  ]
+}

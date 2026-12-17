@@ -1,0 +1,46 @@
+{
+  "id": "vd-1569",
+  "nama": "CV. GRIYATAMA BANGUN NUSANTARA",
+  "n_kontrak": 5,
+  "total_nilai": 2306088502,
+  "rasio_rata_rata": 0.8699,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 2306088502
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pagar Lanjutan",
+      "agency_id": "ag-0034",
+      "nilai": 721642173,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konstruksi Pembangunan Prasling STP",
+      "agency_id": "ag-0034",
+      "nilai": 684096867,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan Saluran Sekunder Perkotaan",
+      "agency_id": "ag-0034",
+      "nilai": 393512437,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konstruksi Pembangunan Sarana Air Bersih dan Sanitary SMP",
+      "agency_id": "ag-0034",
+      "nilai": 285985964,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan (DAU Tambahan Dana Kelurahan)",
+      "agency_id": "ag-0034",
+      "nilai": 220851061,
+      "tahun": 2020
+    }
+  ]
+}

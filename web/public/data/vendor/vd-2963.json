@@ -1,0 +1,46 @@
+{
+  "id": "vd-2963",
+  "nama": "CV. PUTRA MAJAPAHIT",
+  "n_kontrak": 5,
+  "total_nilai": 4437526300,
+  "rasio_rata_rata": 0.9113,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 5,
+      "nilai": 4437526300
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENGADAAN BANGUNAN KESEHATAN LANJUTAN PEMBANGUNAN GEDUNG RAWAT INAP",
+      "agency_id": "ag-0003",
+      "nilai": 1221854216,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SDN Karanganyar Kec. Reban (DAK 2023)",
+      "agency_id": "ag-0003",
+      "nilai": 1097086911,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Tegalsari 03 Kec. Kandeman (DAK 2023)",
+      "agency_id": "ag-0003",
+      "nilai": 1057458886,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Polsek Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 608765000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN BANGUNAN KESEHATAN BELANJA REVITALISASI POLIKLINIK",
+      "agency_id": "ag-0003",
+      "nilai": 452361287,
+      "tahun": 2019
+    }
+  ]
+}

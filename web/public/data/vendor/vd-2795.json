@@ -1,0 +1,91 @@
+{
+  "id": "vd-2795",
+  "nama": "CV.PILAR SAKTI UTAMA",
+  "n_kontrak": 10,
+  "total_nilai": 24408007562,
+  "rasio_rata_rata": 0.8594,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 5,
+      "nilai": 11145330000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 5810653000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 5581273656
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1870750906
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi dan Rekonstruksi Jl. Bawang - Tersono Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 5670000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kapasitas Jalan Moga - Pulosari Kabupaten Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 5454000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Pencongan-TPI Jambean",
+      "agency_id": "ag-0018",
+      "nilai": 4743658841,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Peturen Ruas Jalan Basuki Rahmat Kecamatan Warungasem",
+      "agency_id": "ag-0003",
+      "nilai": 2828000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Terminal",
+      "agency_id": "ag-0031",
+      "nilai": 1870750906,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruas Jl. Patimura dan Jl. RE Martadinata Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 1122330000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jl. Pajang Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 950000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dororejo - Lemahabang",
+      "agency_id": "ag-0018",
+      "nilai": 837614815,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jl. Tentara Pelajar Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 575000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jembatan Kali Waluh Ruas Jalan Kalimas - Kejene",
+      "agency_id": "ag-0019",
+      "nilai": 356653000,
+      "tahun": 2023
+    }
+  ]
+}

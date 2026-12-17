@@ -1,22 +1,45 @@
 {
   "id": "vd-1667",
-  "nama": "Tunggal Dara Putera Sejahtera",
-  "n_kontrak": 1,
-  "total_nilai": 6565440987,
-  "rasio_rata_rata": 0.9996,
+  "nama": "CV. HIDEAS SATRIA PERWIRA",
+  "n_kontrak": 4,
+  "total_nilai": 1846190532,
+  "rasio_rata_rata": 0.848,
   "instansi": [
     {
-      "agency_id": "ag-0036",
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1645748532
+    },
+    {
+      "agency_id": "ag-0020",
       "n": 1,
-      "nilai": 6565440987
+      "nilai": 200442000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Biaya Operasional Kendaraan BRT Trans Jateng Solo - Wonogiri",
-      "agency_id": "ag-0036",
-      "nilai": 6565440987,
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Guru, Ruang Kepala Sekolah dan Ruang Tata Usaha SMPN 1 Kembaran",
+      "agency_id": "ag-0002",
+      "nilai": 692152705,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 3 Kedungbanteng",
+      "agency_id": "ag-0002",
+      "nilai": 601658827,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 4 Teluk",
+      "agency_id": "ag-0002",
+      "nilai": 351937000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Pekalongan Kecamatan Bojongsari",
+      "agency_id": "ag-0020",
+      "nilai": 200442000,
+      "tahun": 2022
     }
   ]
 }

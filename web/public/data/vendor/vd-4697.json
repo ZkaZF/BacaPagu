@@ -1,0 +1,95 @@
+{
+  "id": "vd-4697",
+  "nama": "PT. CINTA SELARAS",
+  "n_kontrak": 9,
+  "total_nilai": 8010559165,
+  "rasio_rata_rata": 0.9029,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 2584201087
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1719825470
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1033124400
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 1025408208
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 919000000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 729000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Dental Unit",
+      "agency_id": "ag-0034",
+      "nilai": 1499124000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Hepafilter (DID 2)",
+      "agency_id": "ag-0004",
+      "nilai": 1033124400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Obat Non E-Katalog",
+      "agency_id": "ag-0025",
+      "nilai": 1025408208,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Alat Kesehatan Umum Lainnya",
+      "agency_id": "ag-0006",
+      "nilai": 919000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Obat-obatan",
+      "agency_id": "ag-0026",
+      "nilai": 880702900,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Obat-obatan",
+      "agency_id": "ag-0026",
+      "nilai": 839122570,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaaan Peralatan Laboratorium Lingkungan untuk Pemantauan Air (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 729000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan obat Pelayanan Dasar (PKD)",
+      "agency_id": "ag-0034",
+      "nilai": 630553176,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan obat non e-katalog",
+      "agency_id": "ag-0034",
+      "nilai": 454523911,
+      "tahun": 2019
+    }
+  ]
+}

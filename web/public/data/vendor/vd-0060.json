@@ -1,0 +1,91 @@
+{
+  "id": "vd-0060",
+  "nama": "ANGGREK MAJU JAYA",
+  "n_kontrak": 14,
+  "total_nilai": 11293719121,
+  "rasio_rata_rata": 0.8678,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 7,
+      "nilai": 7487231957
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 4,
+      "nilai": 2517527000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 864175234
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 424784930
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Islam Bojong dan SMK Islamiyah Sapugarut Kab. Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 1905161255,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Pembangunan Kantin RSUD Prof. Dr. Margono Soekarjo Purwokerto",
+      "agency_id": "ag-0036",
+      "nilai": 1547814028,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Struktur Jalan Argosari Raya (Segmen Traffic Light JLS-Kelurahan Randuacir)",
+      "agency_id": "ag-0032",
+      "nilai": 1361328000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Negeri 1 Tonjong Kab. Brebes DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1112086021,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD -  Paket II Ruang Tunggu Farmasi",
+      "agency_id": "ag-0036",
+      "nilai": 926816383,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Paket III Renovasi Lantai Selasar",
+      "agency_id": "ag-0036",
+      "nilai": 894686405,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Bhakti Nusantara Kab. Demak",
+      "agency_id": "ag-0036",
+      "nilai": 825627788,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemb. Sarpras Jalan Beringin Raya RT.1,2,3,4,5 RW.04 Lingk. Junggul Kel. Bandungan Kec. Bandungan",
+      "agency_id": "ag-0023",
+      "nilai": 507642417,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan/rehabilitasi SMP Negeri 23",
+      "agency_id": "ag-0033",
+      "nilai": 424784930,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan TWR",
+      "agency_id": "ag-0032",
+      "nilai": 417960000,
+      "tahun": 2023
+    }
+  ]
+}

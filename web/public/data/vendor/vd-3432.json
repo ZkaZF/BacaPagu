@@ -1,0 +1,58 @@
+{
+  "id": "vd-3432",
+  "nama": "CV. SIDO MAKMUR",
+  "n_kontrak": 7,
+  "total_nilai": 2786189463,
+  "rasio_rata_rata": 0.9877,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 7,
+      "nilai": 2786189463
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 3 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 835494138,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Gowong",
+      "agency_id": "ag-0021",
+      "nilai": 541832971,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Cepedak Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 474431639,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri 2 Kedungpomahan",
+      "agency_id": "ag-0021",
+      "nilai": 252882931,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Plipiran Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 236860340,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Bruno Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 236716782,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Onggowangsan (Rehabilitasi Bangunan Bendung)",
+      "agency_id": "ag-0021",
+      "nilai": 207970662,
+      "tahun": 2019
+    }
+  ]
+}

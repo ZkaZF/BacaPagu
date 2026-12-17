@@ -1,0 +1,76 @@
+{
+  "id": "vd-1932",
+  "nama": "CV. KARYA DHARMA PUTRA",
+  "n_kontrak": 14,
+  "total_nilai": 6649405010,
+  "rasio_rata_rata": 0.9064,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 14,
+      "nilai": 6649405010
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Susukan - Semagu ( Nomor Ruas 93 ) Desa Koripan Kecamatan Susukan Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 1393589021,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Truneng Desa Rejosari - Dusun Krajan Desa Truko (BNC 002)",
+      "agency_id": "ag-0023",
+      "nilai": 719476000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Karangduren 03 Tengaran (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 666820138,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan, Dusun Pojok, Dusun Bulu Desa Dadapayam - Desa Gilirejo Kec. Wonosamudro Kab. Boyolali (SUR 021) Kec. Suruh - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 578915031,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekontruksi Jalan Dusun Blondo Kelurahan Bawen - Dusun Deres Desa Kandangan (BWN 018) Kecamatan Bawen Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 472041622,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan Desa Kalijambe - Dusun Klego Desa Rembes (BRN 015)",
+      "agency_id": "ag-0023",
+      "nilai": 427083000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab dan Rekonstruksi Jalan Dusun Belo Desa Rembes Dusun Krajan Desa Kalijambe Kec. Bringin ( No. Ruas BRN 002 )",
+      "agency_id": "ag-0023",
+      "nilai": 408616660,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Ngasinan Desa Sumberejo - Dusun Segiri Desa Segiri (PBL 004)",
+      "agency_id": "ag-0023",
+      "nilai": 372533325,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Bronjong Desa Rembes, Talud Bronjong Dusun Belo RT 01 RW 03 Desa Rembes, Talud Bronjong Dusun Klego Desa Rembes, Kecamatan Bringin Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 342323374,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Metes, Dusun Sodong Desa Polobogo - Kel. Kecandran Kec. Sidomukti Kota Salatiga (GTS 031)",
+      "agency_id": "ag-0023",
+      "nilai": 315369278,
+      "tahun": 2021
+    }
+  ]
+}

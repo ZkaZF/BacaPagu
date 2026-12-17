@@ -1,0 +1,22 @@
+{
+  "id": "vd-4511",
+  "nama": "PT. ANINDYAGUNA",
+  "n_kontrak": 1,
+  "total_nilai": 27771571617,
+  "rasio_rata_rata": 0.9484,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 27771571617
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Rawat Jalan, Gedung Pelayanan Penunjang dan Bisnis Center (Gedung A) RSUD Kabupaten Karanganyar",
+      "agency_id": "ag-0011",
+      "nilai": 27771571617,
+      "tahun": 2023
+    }
+  ]
+}

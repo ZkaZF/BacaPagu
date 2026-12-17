@@ -1,34 +1,151 @@
 {
   "id": "vd-1678",
-  "nama": "WAHYU KARSA MANUNGGAL",
-  "n_kontrak": 3,
-  "total_nilai": 1126381800,
-  "rasio_rata_rata": 0.8347,
+  "nama": "CV. HRV PLANNER CONSULTANT",
+  "n_kontrak": 41,
+  "total_nilai": 11476330597,
+  "rasio_rata_rata": 0.9497,
   "instansi": [
     {
+      "agency_id": "ag-0036",
+      "n": 9,
+      "nilai": 2440150410
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 2438691875
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 8,
+      "nilai": 2326110962
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 1293789250
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 475750000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 422501750
+    },
+    {
       "agency_id": "ag-0025",
-      "n": 3,
-      "nilai": 1126381800
+      "n": 1,
+      "nilai": 294989750
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 282700000
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 229575500
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 199512500
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 196588700
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 189640000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 175935000
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 172810000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 171594900
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 165990000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Ruang Kelas Baru SMP Negeri 1 Tawangsari",
-      "agency_id": "ag-0025",
-      "nilai": 500000000,
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penyusunan Masterplan Air Minum Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 645849615,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pemetaan Ruang Terbuka Hijau (RTH) Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 546920000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsultan Penyusunan Data Base Gedung Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 475750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Masterplan Pengelolaan Sampah",
+      "agency_id": "ag-0033",
+      "nilai": 458129190,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jejaring Titik Kontrol Horisontal (1 kegiatan)",
+      "agency_id": "ag-0033",
+      "nilai": 413022500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultasi Pengawasan (Supervisi Pembangunan JDU SPAM Regional Keburejo)",
+      "agency_id": "ag-0036",
+      "nilai": 393855000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sensus Pemetaan Bidang Berbasis NOP Kec. Tembalang (1 paket)",
+      "agency_id": "ag-0033",
+      "nilai": 390115000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultan Perencana Penyusunan Skenario Perwujudan Kota Tangguh Terhadap Perubahan Iklim",
+      "agency_id": "ag-0034",
+      "nilai": 384781500,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Kedungjambal 04 Kecamatan Tawangsari",
-      "agency_id": "ag-0025",
-      "nilai": 425233000,
-      "tahun": 2023
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penyusunan Dokumen Pemutakhiran Strategi Sanitasi Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 383522760,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Ruang UKS dan Pembangunan Area Bermain Beserta APE Luar Ruang TK IT Fatahillah Sukoharjo (DAK)",
-      "agency_id": "ag-0025",
-      "nilai": 201148800,
-      "tahun": 2023
+      "nama": "Updating Database Jembatan",
+      "agency_id": "ag-0015",
+      "nilai": 335599000,
+      "tahun": 2022
     }
   ]
 }

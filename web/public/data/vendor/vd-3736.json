@@ -1,0 +1,76 @@
+{
+  "id": "vd-3736",
+  "nama": "CV. TIRTA WENING",
+  "n_kontrak": 11,
+  "total_nilai": 6333362968,
+  "rasio_rata_rata": 0.9774,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 11,
+      "nilai": 6333362968
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHABILITASI EMBUNG CUNGKUP KEC.KUNDURAN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 992330553,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Todanan - Ketileng",
+      "agency_id": "ag-0004",
+      "nilai": 978541453,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Buloh Kec. Kunduran (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 740264258,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi (DI) Wali Sonokulon Kec. Todanan Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 735064646,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Wotbakah Kec. Japah (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 503643508,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Bruk Kecamatan Japah",
+      "agency_id": "ag-0004",
+      "nilai": 457973105,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngumbul - Watuondo - Karanganyar",
+      "agency_id": "ag-0004",
+      "nilai": 452031289,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kalinanas - Kedungbacin Kec. Japah/Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 451957253,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Greneng Kecamatan Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 390513084,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Kalinanas Kec. Japah (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 377814404,
+      "tahun": 2021
+    }
+  ]
+}

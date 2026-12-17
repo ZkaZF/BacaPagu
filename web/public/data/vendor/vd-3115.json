@@ -1,0 +1,34 @@
+{
+  "id": "vd-3115",
+  "nama": "cv.reksa usaha",
+  "n_kontrak": 3,
+  "total_nilai": 2141496676,
+  "rasio_rata_rata": 0.9511,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 2141496676
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Senderan Kali Buangan LC Gejlig Desa Gejlig Kec. Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 1225959481,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI ciasem desa ujungnegoro kec. Kesesi (DAK Fisik Irigasi)",
+      "agency_id": "ag-0018",
+      "nilai": 540347600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban) SD Negeri 02 Kalijambe",
+      "agency_id": "ag-0018",
+      "nilai": 375189595,
+      "tahun": 2021
+    }
+  ]
+}

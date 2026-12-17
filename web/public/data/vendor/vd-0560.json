@@ -1,0 +1,91 @@
+{
+  "id": "vd-0560",
+  "nama": "CV. ARIS JAYA",
+  "n_kontrak": 10,
+  "total_nilai": 7963846653,
+  "rasio_rata_rata": 0.8843,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 4605801377
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1800847329
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 1089196302
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 468001645
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 14 Di Kabupaten Brebes (SMAN 1 Salem dan SMAN 1 Sirampog) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1800847329,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Klampok - Dumeling Kecamatan Wanasari Kabupaten Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1462011473,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Terlangu - Pemaron Kec. Brebes Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1442634798,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sawojajar - Dukuh Bugel",
+      "agency_id": "ag-0006",
+      "nilai": 1409538106,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rebalitasi Ruang Kelas SDN Batuagung 02 ;  Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SDN Batuagung 02 Kec. Balapulang",
+      "agency_id": "ag-0026",
+      "nilai": 478347210,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rebalitasi Ruang Kelas SDN Bulakwaru 03",
+      "agency_id": "ag-0026",
+      "nilai": 307090106,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) KB Al Athfal Dukuh Bangsa; Pembangunan Ruang Kelas Baru (RKB) KB Harapan Bunda Wot Galih",
+      "agency_id": "ag-0026",
+      "nilai": 303758986,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 3 PAGUYANGAN",
+      "agency_id": "ag-0006",
+      "nilai": 291617000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Binangun - Pesawahan (94) (Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 253000885,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Karangkemiri - Karangrena (Maos)",
+      "agency_id": "ag-0007",
+      "nilai": 215000760,
+      "tahun": 2023
+    }
+  ]
+}

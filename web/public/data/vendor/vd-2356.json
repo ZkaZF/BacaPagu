@@ -1,0 +1,111 @@
+{
+  "id": "vd-2356",
+  "nama": "CV.MEKAR",
+  "n_kontrak": 21,
+  "total_nilai": 10112911063,
+  "rasio_rata_rata": 0.9319,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 9,
+      "nilai": 5200372270
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 2505762218
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 690523460
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 572668800
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 405313725
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 346577000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 211365090
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 180328500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kejen - Sikampuh (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 1315139888,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cimanggu - Karangtengah (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 1190622330,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Studi Kelayakan Bendung Karet Sungai Bodri di Kabupaten Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 882257200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Supervisi Konstruksi Pembangunan dan Rehabilitasi Prasarana dan Sarana Sungai dan Pantai",
+      "agency_id": "ag-0036",
+      "nilai": 827675200,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Pembangunan Jalan Bandungsari - salem - Bts. Kab. Brebes (Relokasi)",
+      "agency_id": "ag-0036",
+      "nilai": 811107000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Konstruksi APBD",
+      "agency_id": "ag-0036",
+      "nilai": 786879500,
+      "tahun": 2019
+    },
+    {
+      "nama": "LHR Jalan Provinsi",
+      "agency_id": "ag-0036",
+      "nilai": 584999970,
+      "tahun": 2023
+    },
+    {
+      "nama": "Supervisi Pembangunan Jalan Akses Jangli - Undip",
+      "agency_id": "ag-0033",
+      "nilai": 492990960,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Studi Penanganan Banjir dan Rob di Kab. Kendal dan Kab. Batang",
+      "agency_id": "ag-0036",
+      "nilai": 465188900,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Konstruksi Irigasi  DAK Paket 2",
+      "agency_id": "ag-0036",
+      "nilai": 368005000,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-0276",
+  "nama": "CV ADI KARYA SEJAHTERA",
+  "n_kontrak": 6,
+  "total_nilai": 5076730185,
+  "rasio_rata_rata": 0.8727,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 6,
+      "nilai": 5076730185
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Muntilan",
+      "agency_id": "ag-0016",
+      "nilai": 2826021698,
+      "tahun": 2023
+    },
+    {
+      "nama": "Ruas Jalan Gondowangi - Krogowanan",
+      "agency_id": "ag-0016",
+      "nilai": 965224354,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 1 Rehabilitasi Sedang/Berat Ruang Kelas SDN Gondosuli 2 Muntilan",
+      "agency_id": "ag-0016",
+      "nilai": 450829583,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket 4 Pembangunan Perpustakaan Sekolah SDN Wiropati Pakis",
+      "agency_id": "ag-0016",
+      "nilai": 289631301,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Wonolelo 1 Sawangan (Paket 8)",
+      "agency_id": "ag-0016",
+      "nilai": 285350769,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Kalirejo 1 Salaman (Paket 26)",
+      "agency_id": "ag-0016",
+      "nilai": 259672480,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "vd-0367",
+  "nama": "CV ALAM RAYA",
+  "n_kontrak": 10,
+  "total_nilai": 8861556476,
+  "rasio_rata_rata": 0.9492,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 5,
+      "nilai": 5380513676
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 3210500000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 270542800
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMPN 4 Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 1639080580,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN KALICES - SOJOMERTO KEC. PATEAN KAB. KENDAL",
+      "agency_id": "ag-0013",
+      "nilai": 1455000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tegowanuh - Termas",
+      "agency_id": "ag-0027",
+      "nilai": 1454403070,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Biting - Cening ( Tahap 3 )",
+      "agency_id": "ag-0013",
+      "nilai": 1351000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Bonjor Kecamatan Tretep",
+      "agency_id": "ag-0027",
+      "nilai": 941589493,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Rowoseneng - Kedawung",
+      "agency_id": "ag-0027",
+      "nilai": 889889319,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sidukun",
+      "agency_id": "ag-0027",
+      "nilai": 455551214,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan/Material Untuk Pekerjaan Lapis Sand Sheet",
+      "agency_id": "ag-0036",
+      "nilai": 270542800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Pugat Desa Ngabean Kecamatan Boja",
+      "agency_id": "ag-0013",
+      "nilai": 204000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Srampongan Desa Leban Kecamatan Boja",
+      "agency_id": "ag-0013",
+      "nilai": 200500000,
+      "tahun": 2019
+    }
+  ]
+}

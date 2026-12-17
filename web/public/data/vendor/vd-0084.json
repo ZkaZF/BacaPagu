@@ -1,0 +1,70 @@
+{
+  "id": "vd-0084",
+  "nama": "ARI JAYA",
+  "n_kontrak": 9,
+  "total_nilai": 7367385201,
+  "rasio_rata_rata": 0.9956,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 9,
+      "nilai": 7367385201
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Drainase Bategede - Ngetuk (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 999621934,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kalipucang - Paren (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 999111716,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Beton Jalan Poros Desa Telukwetan - Kendengsidialit Kec. Welahan Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 997527989,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi Bulus Welahan Kab. jepara ( BANPROV )",
+      "agency_id": "ag-0010",
+      "nilai": 994053754,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN GUWOSOBOKERTO - WELAHAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 990562884,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN PAREN - WELAHAN KEC. WELAHAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 695821294,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN KALIPUCANG - PAREN KEC. WELAHAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 693464367,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN NALUMSARI - DAREN (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 498674652,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jalan Datar - Pancur (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 498546611,
+      "tahun": 2021
+    }
+  ]
+}

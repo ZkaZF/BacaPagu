@@ -1,0 +1,81 @@
+{
+  "id": "vd-4550",
+  "nama": "PT. ARTA ABADI MANDIRI",
+  "n_kontrak": 10,
+  "total_nilai": 4726441550,
+  "rasio_rata_rata": 0.9484,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 6,
+      "nilai": 2993693679
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 1732747871
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Jasa Outsourcing Keamanan Kantor dan Pramusaji Balai Penyuluh KB Kecamatan",
+      "agency_id": "ag-0018",
+      "nilai": 797038859,
+      "tahun": 2019
+    },
+    {
+      "nama": "JASA OUTSOURCHING Paket 2",
+      "agency_id": "ag-0018",
+      "nilai": 785881932,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Pekerjaan Cleaning Service Komplek Gedung Sumbing Dan Gedung Muria Badan Pengembangan Sumber Daya Manusia Daerah Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 709897106,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Jasa Tenaga Kebersihan dan Jasa Tenaga Lainnya",
+      "agency_id": "ag-0018",
+      "nilai": 542816819,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Pengadaan Jasa Pemeliharaan Tanaman dan Taman Komplek Gedung SWP, Gedung Merapi, Gedung Merbabu, Mess Dosen, Gedung Sindoro, Lapangan Volly, Gedung Perpustakaan, Lapangan Tennis, Area Outbond BPSDMD Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 502843783,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Pihak Ketiga Tenaga Kebersihan dan Jasa Lainnya",
+      "agency_id": "ag-0018",
+      "nilai": 409211427,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Pekerjaan Cleaning Service Gedung Graha Widya Praja Dan Gedung Sasana Widya Praja Badan Pengembangan Sumber Daya Manusia Daerah Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 267651812,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Tenaga Outsourcing Kantor Kecamatan Kedungwuni dan Kawasan Gemek",
+      "agency_id": "ag-0018",
+      "nilai": 262496678,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Jasa kebersihan dan Pelayanan Perangkat Daerah",
+      "agency_id": "ag-0036",
+      "nilai": 252355170,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Tenaga Outsourching 11 Bulan",
+      "agency_id": "ag-0018",
+      "nilai": 196247964,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-1969",
+  "nama": "CV. KARYA PERSADA",
+  "n_kontrak": 5,
+  "total_nilai": 6050488639,
+  "rasio_rata_rata": 0.971,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 5,
+      "nilai": 6050488639
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Perkotaan - Saluran Drainase Primer Kp Dalangan - Sungai Progo",
+      "agency_id": "ag-0030",
+      "nilai": 2390268573,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Jl. Tobong",
+      "agency_id": "ag-0030",
+      "nilai": 1440060337,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Irigasi Kali Andu - Kp Gumuk Sepiring",
+      "agency_id": "ag-0030",
+      "nilai": 1404888200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Rehab/ Peningkatan Saluran drainase/ gorong-gorong Kelurahan RW IV Kelurahan Jurangombo Selatan",
+      "agency_id": "ag-0030",
+      "nilai": 476503729,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Peningkatan Jembatan Paket III (DAK)",
+      "agency_id": "ag-0030",
+      "nilai": 338767800,
+      "tahun": 2019
+    }
+  ]
+}

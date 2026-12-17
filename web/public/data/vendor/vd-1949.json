@@ -1,0 +1,81 @@
+{
+  "id": "vd-1949",
+  "nama": "CV. KARYA LESTARI",
+  "n_kontrak": 17,
+  "total_nilai": 14864138160,
+  "rasio_rata_rata": 0.9763,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 12,
+      "nilai": 10799304953
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 4064833207
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D I Lawungan",
+      "agency_id": "ag-0004",
+      "nilai": 2372334173,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Unit Tranfusi Darah",
+      "agency_id": "ag-0009",
+      "nilai": 2339814536,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung UTD",
+      "agency_id": "ag-0009",
+      "nilai": 1427388057,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Butak Kec. Kradenan (DAK Bidang Irigasi 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 1146834833,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Kedungjati - Bts. Boyolali R.36",
+      "agency_id": "ag-0009",
+      "nilai": 945205636,
+      "tahun": 2020
+    },
+    {
+      "nama": "REVITALISASI SDN 4 KETRO KEC. KARANGRAYUNG (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 845384264,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN TENTARA PELAJAR; PENINGKATAN RUAS JALAN KOLONEL SUGIYONO;PENINGKATAN RUAS JALAN MT HARYONO; PENINGKATAN JALAN BRIGJEND SUDIARTO R. 51",
+      "agency_id": "ag-0009",
+      "nilai": 747056807,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN BANYUONO I R. 103, PENINGKATAN JALAN BANYUONO II R.148, PENINGKATAN  JALAN KAPT. TENDEAN R.112, PENINGKATAN RUAS JALAN WIJAYA KUSUMA KEC. PURWODADI",
+      "agency_id": "ag-0009",
+      "nilai": 747030111,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SDN 2 NGROTO KEC. GUBUG (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 745455023,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Geyer - Jambangan R.193",
+      "agency_id": "ag-0009",
+      "nilai": 708318402,
+      "tahun": 2020
+    }
+  ]
+}

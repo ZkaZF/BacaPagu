@@ -1,0 +1,52 @@
+{
+  "id": "vd-3197",
+  "nama": "CV. RUKUN JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 3874729282,
+  "rasio_rata_rata": 0.8696,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 6,
+      "nilai": 3874729282
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengelolaan Pendidikan Sekolah Menengah Pertama (DAK Fisik SMP N 2 Subah)",
+      "agency_id": "ag-0003",
+      "nilai": 1013458987,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pegelolaan Pendidikan Menengah Pertama (SMP 2 BANDAR)",
+      "agency_id": "ag-0003",
+      "nilai": 967414232,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Adinuso 03 Kec. Reban (DAK 2023)",
+      "agency_id": "ag-0003",
+      "nilai": 667816130,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Aji I Desa Donorejo Kec. Limpung",
+      "agency_id": "ag-0003",
+      "nilai": 536631189,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung (depan) SMP Negeri 1 Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 422922187,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Belajar Lainnya - UPT Sanggar Kegiatan Belajar (SKB) Subah",
+      "agency_id": "ag-0003",
+      "nilai": 266486557,
+      "tahun": 2019
+    }
+  ]
+}

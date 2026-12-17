@@ -1,0 +1,136 @@
+{
+  "id": "vd-4466",
+  "nama": "PT. AGRASINAR PURIPRATAMA",
+  "n_kontrak": 29,
+  "total_nilai": 9392660401,
+  "rasio_rata_rata": 0.9328,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 8,
+      "nilai": 4284041685
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 983142050
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 834255400
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 598250640
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 2,
+      "nilai": 523731296
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 457138000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 403480000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 363141460
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 226514370
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 196696500
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 187000000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 186120000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 149149000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 896933400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Purwodadi",
+      "agency_id": "ag-0036",
+      "nilai": 735735000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 704704000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Survei Jembatan Provinsi",
+      "agency_id": "ag-0036",
+      "nilai": 602646825,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Survei Kondisi Jembatan Provinsi",
+      "agency_id": "ag-0036",
+      "nilai": 585352460,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perencanaan Jalan/Jembatan Provinsi",
+      "agency_id": "ag-0036",
+      "nilai": 535535000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Review DED SORR Mangkang - Mijen",
+      "agency_id": "ag-0033",
+      "nilai": 393430400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Survey Kondisi Jembatan",
+      "agency_id": "ag-0013",
+      "nilai": 363141460,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perencanaan pembangunan jembatan Medalem",
+      "agency_id": "ag-0004",
+      "nilai": 343200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perencanaan DED Peningkatan Jalan Randublatung - Getas - Perbatasan Kab. Ngawi",
+      "agency_id": "ag-0004",
+      "nilai": 303711650,
+      "tahun": 2021
+    }
+  ]
+}

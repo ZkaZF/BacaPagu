@@ -1,0 +1,81 @@
+{
+  "id": "vd-3869",
+  "nama": "cv. wahana cipta mukti",
+  "n_kontrak": 13,
+  "total_nilai": 12114996989,
+  "rasio_rata_rata": 0.969,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 12,
+      "nilai": 11316657512
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 798339477
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Simpang Pengging",
+      "agency_id": "ag-0005",
+      "nilai": 1982428341,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Agar Tetap Berjalan Melalui Pekerjaan Pembangunan Pagar dan Trotoar Stadion",
+      "agency_id": "ag-0005",
+      "nilai": 1742719597,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi gedung dinas kesehatan",
+      "agency_id": "ag-0005",
+      "nilai": 1688710361,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Dali - Tamansari",
+      "agency_id": "ag-0005",
+      "nilai": 1058647074,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Lapangan Volley",
+      "agency_id": "ag-0005",
+      "nilai": 930280909,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyempurnaan Taman Simpang Kragilan dan Asrikanto",
+      "agency_id": "ag-0005",
+      "nilai": 921206914,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Gogodalem - Kalikurmo (Ruas 38) Kec. Bringin - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 798339477,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Lahan Gedung PMI",
+      "agency_id": "ag-0005",
+      "nilai": 596874630,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Ruas Jalan Nogosari-Mangu (sekitar PUSKESMAS)",
+      "agency_id": "ag-0005",
+      "nilai": 583372288,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur dalam kapasitas 1,2 Liter/detik Desa Wates Kec. Simo (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 536200691,
+      "tahun": 2019
+    }
+  ]
+}

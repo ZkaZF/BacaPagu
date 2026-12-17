@@ -1,0 +1,68 @@
+{
+  "id": "vd-4347",
+  "nama": "MERAK TUNGGAL JAYA",
+  "n_kontrak": 7,
+  "total_nilai": 3594233210,
+  "rasio_rata_rata": 0.9485,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1661994649
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 1497629723
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 434608838
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Jaringan SPAM Kelurahan Randuacir (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 1130130000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Kebondalem Kec. Jambu",
+      "agency_id": "ag-0023",
+      "nilai": 503503503,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan broncaptering Desa Gondoriyo Kecamatan Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 480001540,
+      "tahun": 2021
+    },
+    {
+      "nama": "BELANJA HIBAH BARANG KEPADA BADAN DAN LEMBAGA NIRLABA, SUKARELA DAN SOSIAL YANG TELAH MEMILIKI SURAT KETERANGAN TERDAFTAR DAK AIR MINUM PANDEMULYO",
+      "agency_id": "ag-0027",
+      "nilai": 434608838,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan SPAM Kel. Noborejo (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 367499723,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Ngadikerso Kec. Sumowono",
+      "agency_id": "ag-0023",
+      "nilai": 350745515,
+      "tahun": 2022
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur DalamTerlindungi/Brocaptering Kelurahan Tambakboyo Kec. Ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 327744091,
+      "tahun": 2023
+    }
+  ]
+}

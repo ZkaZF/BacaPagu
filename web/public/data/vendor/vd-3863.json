@@ -1,0 +1,40 @@
+{
+  "id": "vd-3863",
+  "nama": "cv.visi dewa surya",
+  "n_kontrak": 4,
+  "total_nilai": 1185635495,
+  "rasio_rata_rata": 0.8546,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 4,
+      "nilai": 1185635495
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 3 Kebutuhduwur, Pagedongan",
+      "agency_id": "ag-0001",
+      "nilai": 362910823,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 3 Kalibombong, Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 284738384,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 3 Sirkandi, Purwareja Klampok",
+      "agency_id": "ag-0001",
+      "nilai": 280450288,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan Drainase dan Talud Ruas Getas - Lawen",
+      "agency_id": "ag-0001",
+      "nilai": 257536000,
+      "tahun": 2022
+    }
+  ]
+}

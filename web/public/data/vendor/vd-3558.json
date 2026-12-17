@@ -1,0 +1,101 @@
+{
+  "id": "vd-3558",
+  "nama": "CV. SUMBER JAYA",
+  "n_kontrak": 36,
+  "total_nilai": 51157684976,
+  "rasio_rata_rata": 0.9349,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 11,
+      "nilai": 32650434644
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 10,
+      "nilai": 10050807949
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 7,
+      "nilai": 3915934039
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 6,
+      "nilai": 3484513903
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 748219975
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 307774466
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Sawangan",
+      "agency_id": "ag-0016",
+      "nilai": 7617000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Tegalrejo",
+      "agency_id": "ag-0016",
+      "nilai": 6931073507,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Mata Air Kaligojek untuk Jaringan SPAM Randuacir",
+      "agency_id": "ag-0032",
+      "nilai": 5995240709,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Kantor Kecamatan Borobudur",
+      "agency_id": "ag-0016",
+      "nilai": 5321461237,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Grabag I",
+      "agency_id": "ag-0016",
+      "nilai": 3548022132,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Semawang Ruas Jalan Jangkungan - Petungkarang",
+      "agency_id": "ag-0016",
+      "nilai": 2409784625,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Rapat Paripurna DPRD",
+      "agency_id": "ag-0016",
+      "nilai": 1858403696,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung RMU dan Gudang Paket II (Bandongan)",
+      "agency_id": "ag-0016",
+      "nilai": 1469994120,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Depan Garuda",
+      "agency_id": "ag-0008",
+      "nilai": 1431999125,
+      "tahun": 2020
+    },
+    {
+      "nama": "Bangunan PDU Hanggar",
+      "agency_id": "ag-0016",
+      "nilai": 1263410463,
+      "tahun": 2022
+    }
+  ]
+}

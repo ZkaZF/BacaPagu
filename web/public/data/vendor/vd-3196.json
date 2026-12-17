@@ -1,0 +1,67 @@
+{
+  "id": "vd-3196",
+  "nama": "CV RUBY MAS",
+  "n_kontrak": 6,
+  "total_nilai": 11238225100,
+  "rasio_rata_rata": 0.7877,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 5031000000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 3818324100
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1693901000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 695000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Regional Bregas",
+      "agency_id": "ag-0036",
+      "nilai": 5031000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung SMPN 3 Bodeh (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 1693901000,
+      "tahun": 2021
+    },
+    {
+      "nama": " Rehabilitasi Ruang Kelas SMP Negeri 1 Slawi, 14 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1497367627,
+      "tahun": 2022
+    },
+    {
+      "nama": " Pembanguna Ruang Kelas Baru SMP N 2 Talang, 3 ruang (DAK);  Rehabilitasi Ruang Kelas SMP N 2 Talang, 5 ruang (DAK);   Rehabilitasi Ruang Laboratorium IPA SMP N 2 Talang, 1 ruang (DAK); 1 Rehabilitasi toilet (jamban) SMP Negeri 2 Talang, 3 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 1448956473,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Sokasari Kecamatan Bumijawa (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 872000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan Air Minum",
+      "agency_id": "ag-0035",
+      "nilai": 695000000,
+      "tahun": 2020
+    }
+  ]
+}

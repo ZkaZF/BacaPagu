@@ -1,0 +1,46 @@
+{
+  "id": "vd-2153",
+  "nama": "CV. LEMBAH ASRI",
+  "n_kontrak": 5,
+  "total_nilai": 4531437769,
+  "rasio_rata_rata": 0.9677,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 5,
+      "nilai": 4531437769
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan/Pemeliharaan Berkala Jalan - Jl. Telaga Warna dan Jl. Kawasan Terminal Tidar (Terminal Lama)",
+      "agency_id": "ag-0030",
+      "nilai": 2078284045,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Peningkatan Jalan Lingkungan Kelurahan Tidar Utara (5 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 894898692,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pembangunan sarana dan prasarana kampung tematik Jalan lingkungan kel panjang",
+      "agency_id": "ag-0030",
+      "nilai": 542523534,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Rehab/Pemeliharaan/Peningkatan Jalan Perum Depkes",
+      "agency_id": "ag-0030",
+      "nilai": 536432853,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi Ruang Laboratorium-Sub Kegiatan Rehabilitasi Sedang/Berat Laboratorium SMP Negeri 3",
+      "agency_id": "ag-0030",
+      "nilai": 479298645,
+      "tahun": 2023
+    }
+  ]
+}

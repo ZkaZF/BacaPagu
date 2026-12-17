@@ -1,0 +1,46 @@
+{
+  "id": "vd-0281",
+  "nama": "CV. ADIL PRIBUMI",
+  "n_kontrak": 5,
+  "total_nilai": 1600969100,
+  "rasio_rata_rata": 0.9857,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 1600969100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Beras untuk Cadangan Pangan Pemerintah Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 469422000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Beras untuk Cadangan Pangan Pemerintah Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 374760000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan bantuan pangan untuk Kemisikinan, antisipasi paceklik nelayan dan gagal panen di kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 287500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kacang Hijau untuk Bantuan Bahan Pangan Non Beras",
+      "agency_id": "ag-0007",
+      "nilai": 244399600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Beras Untuk Bantuan Rawan Pangan semester 1 dan 2",
+      "agency_id": "ag-0007",
+      "nilai": 224887500,
+      "tahun": 2020
+    }
+  ]
+}

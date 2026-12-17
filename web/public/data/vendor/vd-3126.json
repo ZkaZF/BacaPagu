@@ -1,0 +1,40 @@
+{
+  "id": "vd-3126",
+  "nama": "CV RESTU DIFA UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 3225583300,
+  "rasio_rata_rata": 0.7879,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 3225583300
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Lingkungan Kawasan Trangkil",
+      "agency_id": "ag-0033",
+      "nilai": 1600000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu Pengetahuan Alam (IPA) Sekolah SMP NEGERI 21 SEMARANG (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 635007000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas Sekolah SMP NEGERI 20 SEMARANG (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 532799300,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Mangkang Wetan 02",
+      "agency_id": "ag-0033",
+      "nilai": 457777000,
+      "tahun": 2021
+    }
+  ]
+}

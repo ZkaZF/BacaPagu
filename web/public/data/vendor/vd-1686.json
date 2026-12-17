@@ -1,0 +1,81 @@
+{
+  "id": "vd-1686",
+  "nama": "CV. IDEA MITRA KOMUNIKA",
+  "n_kontrak": 12,
+  "total_nilai": 12769917895,
+  "rasio_rata_rata": 0.9125,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 11,
+      "nilai": 12530118775
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 239799120
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan Konsumsi Atlet PPLP Jawa Tengah Kegiatan Pengelolaan Pembinaan Sentra dan Sekolah Khusus Olahraga Tahun 2019",
+      "agency_id": "ag-0036",
+      "nilai": 2146953600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Konsumsi Pengelolaan SMK Boarding di Pati Periode Januari s.d Desember Tahun Anggaran 2022 Cabang Dinas Pendidikan Wilayah III",
+      "agency_id": "ag-0036",
+      "nilai": 2098002000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Konsumsi Pengelolaan SMK Boarding Di Pati Periode Januari s.d. Desember Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1943084880,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pekerjaan Penyediaaan Konsumsi Pengelolaan SMK Boarding di Pati Periode Maret s.d Desember Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 1542533760,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENYEDIAAN KONSUMSI PENGELOLAAN SMK BOARDING DI PATI PERIODE MARET S.D. DESEMBER TAHUN ANGGARAN 2020",
+      "agency_id": "ag-0036",
+      "nilai": 1530532800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsumsi harian peserta, widyaiswara dan panitia LATSAR APBD PROV dan BIP di BPSDMD Tahap 2",
+      "agency_id": "ag-0036",
+      "nilai": 864969840,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsumsi harian peserta, widyaiswara dan panitia LATSAR APBD PROV dan BIP di BPSDMD Tahap 3",
+      "agency_id": "ag-0036",
+      "nilai": 768862080,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsumsi harian peserta, widyaiswara dan panitia LATSAR APBD PROV dan BIP di BPSDMD Tahap 4",
+      "agency_id": "ag-0036",
+      "nilai": 672754320,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Atlet melalui PPLM Belanja Makan dan Minum Peserta Kegiatan",
+      "agency_id": "ag-0036",
+      "nilai": 371401600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsumsi harian peserta, widyaiswara dan panitia PRAJAB TENAGA HONORER K2",
+      "agency_id": "ag-0036",
+      "nilai": 342383895,
+      "tahun": 2019
+    }
+  ]
+}

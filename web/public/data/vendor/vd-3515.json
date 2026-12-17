@@ -1,0 +1,34 @@
+{
+  "id": "vd-3515",
+  "nama": "CV. SRIMAHIJA MITRA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 1298288540,
+  "rasio_rata_rata": 0.9776,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 1298288540
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung BPP Kec Gladagsari",
+      "agency_id": "ag-0005",
+      "nilai": 528246581,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SMP N 1 Juwangi  ",
+      "agency_id": "ag-0005",
+      "nilai": 397289741,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Pasar Hewan Karanggede",
+      "agency_id": "ag-0005",
+      "nilai": 372752218,
+      "tahun": 2022
+    }
+  ]
+}

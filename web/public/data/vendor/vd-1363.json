@@ -1,28 +1,34 @@
 {
   "id": "vd-1363",
-  "nama": "KATA JAYA",
-  "n_kontrak": 2,
-  "total_nilai": 3575133957,
-  "rasio_rata_rata": 0.9894,
+  "nama": "CV. DWI PARTNER",
+  "n_kontrak": 3,
+  "total_nilai": 1734740962,
+  "rasio_rata_rata": 0.886,
   "instansi": [
     {
-      "agency_id": "ag-0015",
-      "n": 2,
-      "nilai": 3575133957
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 1734740962
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Jalan GARUNG LOR GETASSRABI KAB. KUDUS",
-      "agency_id": "ag-0015",
-      "nilai": 2958000315,
+      "nama": "Pembangunan Gedung Mal Pelayanan Publik (MPP) Tahap II",
+      "agency_id": "ag-0031",
+      "nilai": 1171800879,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Saluran Drainase Jalan SMA 1 Bae - Megawon",
-      "agency_id": "ag-0015",
-      "nilai": 617133642,
-      "tahun": 2023
+      "nama": "Rehab Kantor PSPJ",
+      "agency_id": "ag-0031",
+      "nilai": 300300242,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan Jalan Mahoni Rw.09 Kelurahan Krapyak",
+      "agency_id": "ag-0031",
+      "nilai": 262639841,
+      "tahun": 2021
     }
   ]
 }

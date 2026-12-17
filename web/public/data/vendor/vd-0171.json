@@ -1,0 +1,66 @@
+{
+  "id": "vd-0171",
+  "nama": "BUMI SARANA MAKMUR",
+  "n_kontrak": 5,
+  "total_nilai": 30114909657,
+  "rasio_rata_rata": 0.8661,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 9355963372
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 6528021542
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 5616936657
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 5367437643
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 3246550443
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Tembus Dr. Sutomo - Komodor Adisucipto (Frontage Road) Tahap III",
+      "agency_id": "ag-0031",
+      "nilai": 9355963372,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Bendungan - Mojo R.21 (DAK Bidang Jalan 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 6528021542,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Weleri - Patean Bts. Kab. Temanggung ( Kab. Kendal )",
+      "agency_id": "ag-0036",
+      "nilai": 5616936657,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN  GIRIWARNO - SELOREJO KEC. GIRIMARTO",
+      "agency_id": "ag-0028",
+      "nilai": 5367437643,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kios Koplakan Kelurahan Mlangsen Kecamatan Blora Kabupaten Blora",
+      "agency_id": "ag-0004",
+      "nilai": 3246550443,
+      "tahun": 2019
+    }
+  ]
+}

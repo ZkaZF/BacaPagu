@@ -1,22 +1,50 @@
 {
   "id": "vd-0515",
-  "nama": "CV HANAN JAYA",
-  "n_kontrak": 1,
-  "total_nilai": 921017085,
-  "rasio_rata_rata": 0.8503,
+  "nama": "CV. ANUGRAH KARYA UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 3518053289,
+  "rasio_rata_rata": 0.8295,
   "instansi": [
     {
-      "agency_id": "ag-0035",
+      "agency_id": "ag-0021",
       "n": 1,
-      "nilai": 921017085
+      "nilai": 1688800000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 993598745
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 835654544
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penyempurnaan Rumah Pompa Gebang 2",
-      "agency_id": "ag-0035",
-      "nilai": 921017085,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Kantor Kelurahan Kedungsari",
+      "agency_id": "ag-0021",
+      "nilai": 1688800000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Lampu Stadion Joyokusumo",
+      "agency_id": "ag-0017",
+      "nilai": 993598745,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Silebong",
+      "agency_id": "ag-0027",
+      "nilai": 516372172,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Sekenting",
+      "agency_id": "ag-0027",
+      "nilai": 319282372,
+      "tahun": 2019
     }
   ]
 }

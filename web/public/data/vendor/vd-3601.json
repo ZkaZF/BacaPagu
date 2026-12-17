@@ -1,0 +1,51 @@
+{
+  "id": "vd-3601",
+  "nama": "CV.Surya Kusuma",
+  "n_kontrak": 5,
+  "total_nilai": 4148092306,
+  "rasio_rata_rata": 0.8367,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 2641092306
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1507000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Ready Mix Poros Kenthong - Bancang Sale",
+      "agency_id": "ag-0022",
+      "nilai": 1507000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar jekulo",
+      "agency_id": "ag-0015",
+      "nilai": 981755464,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kesambi - Jelak",
+      "agency_id": "ag-0015",
+      "nilai": 765000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Bangunan Gedung Arsip Dinas PMD",
+      "agency_id": "ag-0015",
+      "nilai": 576836842,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pasangan Talud Kali Mrisen Desa Golantepus",
+      "agency_id": "ag-0015",
+      "nilai": 317500000,
+      "tahun": 2020
+    }
+  ]
+}

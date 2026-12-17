@@ -1,0 +1,40 @@
+{
+  "id": "vd-3205",
+  "nama": "CV SADEWA JAYA MUKTI",
+  "n_kontrak": 4,
+  "total_nilai": 1874342876,
+  "rasio_rata_rata": 0.8713,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 1874342876
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Warukaranganyar I Kec. Purwodadi (DAK Bidang Irigasi Tahun 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 1056917194,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehbilitasi AUla SKB Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 326738663,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkat kerusakan minimal sedang beserta perabotnya  SMPN 3 Kradenan",
+      "agency_id": "ag-0009",
+      "nilai": 260246421,
+      "tahun": 2022
+    },
+    {
+      "nama": "REHABILITASI BERAT/SEDANG RUANG KELAS SD NEGERI 3 KEDUNGREJO (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 230440598,
+      "tahun": 2022
+    }
+  ]
+}

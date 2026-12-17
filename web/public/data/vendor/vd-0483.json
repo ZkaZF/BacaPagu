@@ -1,40 +1,76 @@
 {
   "id": "vd-0483",
-  "nama": "CV. GENAH",
-  "n_kontrak": 4,
-  "total_nilai": 3742702772,
-  "rasio_rata_rata": 0.9895,
+  "nama": "CV. ANISA RAYA",
+  "n_kontrak": 12,
+  "total_nilai": 11820020142,
+  "rasio_rata_rata": 0.9812,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 4,
-      "nilai": 3742702772
+      "agency_id": "ag-0005",
+      "n": 12,
+      "nilai": 11820020142
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jembatan Panolan",
-      "agency_id": "ag-0004",
-      "nilai": 1854123905,
-      "tahun": 2023
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah agar Tetap Berjalan melalui Pekerjaan Pembangunan/Relokasi Pasar Hewan Sunggingan di Jelok Tahap IV",
+      "agency_id": "ag-0005",
+      "nilai": 2424100055,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan Jembatan Desa Prantaan",
-      "agency_id": "ag-0004",
-      "nilai": 874129557,
-      "tahun": 2023
+      "nama": "Pembangunan/ Revitalisasi Pasar Karanggede Tahap III",
+      "agency_id": "ag-0005",
+      "nilai": 1951237504,
+      "tahun": 2021
     },
     {
-      "nama": "Penanganan Longsoran Sungai Kidangan Kecamatan Jepon",
-      "agency_id": "ag-0004",
-      "nilai": 556422062,
-      "tahun": 2023
+      "nama": "Pembangunan Groundsil Pengaman Jembatan Mojo Dukuh Mojowetan Desa Tegalrejo Kec Sawit",
+      "agency_id": "ag-0005",
+      "nilai": 988215039,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Turirejo - Genjahan",
-      "agency_id": "ag-0004",
-      "nilai": 458027248,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Tretes-Banyusri (Lanjutan)",
+      "agency_id": "ag-0005",
+      "nilai": 940117567,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sonolayu-Ngangkruk",
+      "agency_id": "ag-0005",
+      "nilai": 927017280,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tanjung - Klego",
+      "agency_id": "ag-0005",
+      "nilai": 920042905,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Trotoar Jalan Pisang",
+      "agency_id": "ag-0005",
+      "nilai": 895000826,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas, ruang perpustakaan dan toilet (jamban) SMP NEGERI 2 AMPEL",
+      "agency_id": "ag-0005",
+      "nilai": 671621783,
+      "tahun": 2022
+    },
+    {
+      "nama": "Drainase dan Trotoar sekitar Perempatan Surowedanan - SMP 4",
+      "agency_id": "ag-0005",
+      "nilai": 643465986,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan SPAMJP Desa Tegalgiri, Kecamatan Nogosari",
+      "agency_id": "ag-0005",
+      "nilai": 590661128,
+      "tahun": 2021
     }
   ]
 }

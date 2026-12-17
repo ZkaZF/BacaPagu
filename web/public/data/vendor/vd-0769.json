@@ -1,21 +1,39 @@
 {
   "id": "vd-0769",
-  "nama": "CV. MITRA TEKNIK",
-  "n_kontrak": 1,
-  "total_nilai": 2614295970,
-  "rasio_rata_rata": 0.9495,
+  "nama": "CV. BARA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 4563224809,
+  "rasio_rata_rata": 0.9753,
   "instansi": [
     {
-      "agency_id": "ag-0018",
-      "n": 1,
-      "nilai": 2614295970
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 4563224809
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Stasiun Pompa Banjir Desa Tegaldowo",
-      "agency_id": "ag-0018",
-      "nilai": 2614295970,
+      "nama": "Peningkatan Jalan (Rigid) Jambusari - Karangkemiri (Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 1892000265,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Madura - Tambaksari (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 1434222801,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kawunganten Lor - Sarwadadi(549)(Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 947000981,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sadabumi - Jambu (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 290000762,
       "tahun": 2023
     }
   ]

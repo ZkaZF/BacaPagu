@@ -1,44 +1,39 @@
 {
   "id": "vd-1269",
-  "nama": "CV. WISANGGENI KONSULTAN",
+  "nama": "CV. Dihyan Baswara",
   "n_kontrak": 3,
-  "total_nilai": 913355730,
-  "rasio_rata_rata": 0.9627,
+  "total_nilai": 1135750000,
+  "rasio_rata_rata": 0.857,
   "instansi": [
     {
-      "agency_id": "ag-0034",
+      "agency_id": "ag-0012",
       "n": 1,
-      "nilai": 436827180
+      "nilai": 673805000
     },
     {
-      "agency_id": "ag-0016",
-      "n": 1,
-      "nilai": 306443250
-    },
-    {
-      "agency_id": "ag-0029",
-      "n": 1,
-      "nilai": 170085300
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 461945000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": ",Belanja Jasa Konsultansi Penyusunan RTBL Kawasan Sriwedari",
-      "agency_id": "ag-0034",
-      "nilai": 436827180,
-      "tahun": 2023
+      "nama": "Pengadaan Obat-Obatan Tanaman Pangan",
+      "agency_id": "ag-0012",
+      "nilai": 673805000,
+      "tahun": 2019
     },
     {
-      "nama": "Kajian Legalisasi Kebijakan Bidang PKP",
-      "agency_id": "ag-0016",
-      "nilai": 306443250,
-      "tahun": 2023
+      "nama": "Fasilitasi sarana produksi buah pisang 30 Ha",
+      "agency_id": "ag-0036",
+      "nilai": 250470000,
+      "tahun": 2019
     },
     {
-      "nama": "Penyusunan RDTR Kawasan Perkotaan Sapuran",
-      "agency_id": "ag-0029",
-      "nilai": 170085300,
-      "tahun": 2023
+      "nama": "Fasilitasi sarana produksi bawang putih",
+      "agency_id": "ag-0036",
+      "nilai": 211475000,
+      "tahun": 2019
     }
   ]
 }

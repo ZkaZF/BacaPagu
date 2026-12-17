@@ -1,0 +1,40 @@
+{
+  "id": "vd-4624",
+  "nama": "PT. BHINA HASTA",
+  "n_kontrak": 4,
+  "total_nilai": 13006466550,
+  "rasio_rata_rata": 0.8037,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 13006466550
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perkuatan Tebing Sungai/Anak Sungai Pemali I Kabupaten Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 4619663793,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Infrastruktur Pengendali Banjir DAS Pemali Sungai Prupuk Kab. Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 3441312296,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Kalisapi Kab. Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 2742257696,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Menggok Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 2203232765,
+      "tahun": 2021
+    }
+  ]
+}

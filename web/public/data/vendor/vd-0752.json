@@ -1,21 +1,33 @@
 {
   "id": "vd-0752",
-  "nama": "CV. MELIWIS PUTIH",
-  "n_kontrak": 1,
-  "total_nilai": 7697856933,
-  "rasio_rata_rata": 0.9746,
+  "nama": "cv.bangun putra",
+  "n_kontrak": 3,
+  "total_nilai": 1944664462,
+  "rasio_rata_rata": 0.9665,
   "instansi": [
     {
-      "agency_id": "ag-0028",
-      "n": 1,
-      "nilai": 7697856933
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 1944664462
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jalan Hargosari - Purwoharjo (Dana DAK) Kecamatan Tirtomoyo/Karangtengah Kabupaten Wonogiri",
-      "agency_id": "ag-0028",
-      "nilai": 7697856933,
+      "nama": "Rekonstruksi Jl. Jatinem - Kediten",
+      "agency_id": "ag-0013",
+      "nilai": 989820280,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Kedungsari - Getas",
+      "agency_id": "ag-0013",
+      "nilai": 489953982,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jl. Ngerjo - Kedungasri",
+      "agency_id": "ag-0013",
+      "nilai": 464890200,
       "tahun": 2023
     }
   ]

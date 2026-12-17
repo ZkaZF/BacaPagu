@@ -1,0 +1,39 @@
+{
+  "id": "vd-0643",
+  "nama": "CV. ASSA ENGINEERING",
+  "n_kontrak": 3,
+  "total_nilai": 7288014281,
+  "rasio_rata_rata": 0.9074,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 4009745431
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 3278268850
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kedu - Tegong",
+      "agency_id": "ag-0027",
+      "nilai": 4009745431,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Giritirto Desa Giritirto Kecamatan Karanggayam (Lanjutan)",
+      "agency_id": "ag-0012",
+      "nilai": 2424732886,
+      "tahun": 2021
+    },
+    {
+      "nama": "Normalisasi Drainase Ambal",
+      "agency_id": "ag-0012",
+      "nilai": 853535964,
+      "tahun": 2021
+    }
+  ]
+}

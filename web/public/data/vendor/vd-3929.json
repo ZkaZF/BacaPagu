@@ -1,0 +1,77 @@
+{
+  "id": "vd-3929",
+  "nama": "CV. WAROS INTERNUSA",
+  "n_kontrak": 6,
+  "total_nilai": 1489677600,
+  "rasio_rata_rata": 0.8608,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 294016800
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 259182000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 245250000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 237258800
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 227700000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 226270000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bina Keluarga Balita (BKB KIT)",
+      "agency_id": "ag-0029",
+      "nilai": 294016800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja modal peralatan dan mesin - Pengadaan meubeler (Karpet)",
+      "agency_id": "ag-0034",
+      "nilai": 259182000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kontainer Sampah",
+      "agency_id": "ag-0020",
+      "nilai": 245250000,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA BAHAN PASAR MURAH IDUL FITRI TK. KECAMATAN DAN KABUPATEN-BANTUAN BAHAN MAKANAN",
+      "agency_id": "ag-0008",
+      "nilai": 237258800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peralatan pengolahan bahan tambang untuk ikatan penambang batu alam Giritirta Kec. Pejawaran Kab. Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 227700000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan Dan Mesin - Pengadaan Perkakas Bengkel Kayu",
+      "agency_id": "ag-0014",
+      "nilai": 226270000,
+      "tahun": 2020
+    }
+  ]
+}

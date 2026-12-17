@@ -1,0 +1,96 @@
+{
+  "id": "vd-3417",
+  "nama": "cvsetyamukti",
+  "n_kontrak": 11,
+  "total_nilai": 8551188938,
+  "rasio_rata_rata": 0.8032,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 3044960342
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 1718001834
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 1694633116
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 1567997646
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 525596000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Kelurahan Wates (DAU)",
+      "agency_id": "ag-0033",
+      "nilai": 1434001808,
+      "tahun": 2023
+    },
+    {
+      "nama": ",Belanja Modal Gedung dan Bangunan Puskemas Pucakwangi II",
+      "agency_id": "ag-0017",
+      "nilai": 1337840000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Ruang PONED dan IGD Puskesmas Kalinyamatan",
+      "agency_id": "ag-0010",
+      "nilai": 1139997646,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung Kantor (Instalasi Industri Logam Semarang)",
+      "agency_id": "ag-0036",
+      "nilai": 986395973,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab lantai jemur, saluran irigasi, gudang benih, kantor di Kebun Benih TPH Tegalgondo",
+      "agency_id": "ag-0036",
+      "nilai": 827174725,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Gedung DKP Prov Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 799995777,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Karangharjo Kec. Sulang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 525596000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung Kantor (Rehab Rumah Dinas Muradi)",
+      "agency_id": "ag-0036",
+      "nilai": 431393867,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pembangunan ruang laboratorium komputer beserta perabotnya SMPN 2 Pakisaji  (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 428000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Puskesmas Jaken",
+      "agency_id": "ag-0017",
+      "nilai": 356793116,
+      "tahun": 2022
+    }
+  ]
+}

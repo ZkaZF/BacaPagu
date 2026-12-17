@@ -1,0 +1,45 @@
+{
+  "id": "vd-4897",
+  "nama": "PT. HIKMAH KURNIA",
+  "n_kontrak": 4,
+  "total_nilai": 45774664176,
+  "rasio_rata_rata": 0.9616,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 29870130943
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 15904533233
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Penghubung Kab. Pemalang - Kab. Tegal (Kali Rambut)",
+      "agency_id": "ag-0019",
+      "nilai": 15904533233,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan  Kalibening   Getas ( IV.14 ) ( 0IV   014 ) Kalibening   Getas",
+      "agency_id": "ag-0001",
+      "nilai": 11371074551,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Batur",
+      "agency_id": "ag-0001",
+      "nilai": 11219079151,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 7279977241,
+      "tahun": 2021
+    }
+  ]
+}

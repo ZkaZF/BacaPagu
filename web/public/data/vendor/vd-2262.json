@@ -1,0 +1,39 @@
+{
+  "id": "vd-2262",
+  "nama": "CV. MAKMUR ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 2013409821,
+  "rasio_rata_rata": 0.7951,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 1961187376
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 52222445
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Lingkungan Kelurahan se-Kecamatan Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 1686943469,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang perpustakaan SMPN 5 Jepara (DAK SMP 2021)",
+      "agency_id": "ag-0010",
+      "nilai": 274243907,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Pakaian Sipil Lengkap (PSL) (Bahan)",
+      "agency_id": "ag-0017",
+      "nilai": 52222445,
+      "tahun": 2019
+    }
+  ]
+}

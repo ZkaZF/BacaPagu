@@ -1,0 +1,40 @@
+{
+  "id": "vd-4375",
+  "nama": "MULYO JOYO ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 2462345383,
+  "rasio_rata_rata": 0.7897,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 2462345383
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Ruang Wijaya Kusuma 2",
+      "agency_id": "ag-0017",
+      "nilai": 769185091,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Kantor Badan Kesatuan Bangsa dan Politik",
+      "agency_id": "ag-0017",
+      "nilai": 758956644,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Gedung Bangunan dan Rehabilitasi Puskemas Batangan",
+      "agency_id": "ag-0017",
+      "nilai": 483030048,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan Puskesmas Winong II",
+      "agency_id": "ag-0017",
+      "nilai": 451173600,
+      "tahun": 2023
+    }
+  ]
+}

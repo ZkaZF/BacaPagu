@@ -1,0 +1,62 @@
+{
+  "id": "vd-3807",
+  "nama": "CV. TUNAS KARYA",
+  "n_kontrak": 6,
+  "total_nilai": 4864488827,
+  "rasio_rata_rata": 0.9644,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1985954894
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1947652664
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 930881269
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ledug Perumahan - Pliken Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 1166415167,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Drainase Pembuangan Akhir Perumnas Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 998969652,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Pengaspalan Jalan Ruas jalan Dukuhsembung - Bedug; Pengaspalan Jalan Ruas Jalan Grobog wetan - curug; Pengaspalan Jalan Ruas Jalan Kendalserut - Pangkah; Pengaspalan Jalan Ruas Pangkah - Paketiban; Peningkatan jalan grobog kulon - bedug kec.pangkah; dan perbaikan jalan ruas jalan jatirawa - grobog wetan",
+      "agency_id": "ag-0026",
+      "nilai": 930881269,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Pasukan Pelajar Imam",
+      "agency_id": "ag-0002",
+      "nilai": 781237497,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Paving Jalan RW 6 Kelurahan Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 538538312,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pembangunan Talud jalan makam Rt 01 Rw 04",
+      "agency_id": "ag-0004",
+      "nilai": 448446930,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,38 +1,51 @@
 {
   "id": "vd-1448",
-  "nama": "PT. ASURANSI SINAR MAS",
-  "n_kontrak": 3,
-  "total_nilai": 1530953309,
-  "rasio_rata_rata": 0.8612,
+  "nama": "CV.FITRI",
+  "n_kontrak": 6,
+  "total_nilai": 2426759458,
+  "rasio_rata_rata": 0.7937,
   "instansi": [
     {
-      "agency_id": "ag-0034",
-      "n": 2,
-      "nilai": 1261234433
-    },
-    {
-      "agency_id": "ag-0024",
-      "n": 1,
-      "nilai": 269718876
+      "agency_id": "ag-0026",
+      "n": 6,
+      "nilai": 2426759458
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Asuransi Barang Milik Daerah - Asuransi Gedung dan Bangunan",
-      "agency_id": "ag-0034",
-      "nilai": 901493680,
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Kepala Sekolah dan MCK - TK Negeri Pembina Tarub - DAU Terikat",
+      "agency_id": "ag-0026",
+      "nilai": 573611200,
       "tahun": 2023
     },
     {
-      "nama": "Belanja Asuransi Barang Milik Daerah - Asuransi Kendaraan Dinas",
-      "agency_id": "ag-0034",
-      "nilai": 359740753,
+      "nama": "Penambahan Ruang Kelas Baru SD Negeri Kedungbanteng 01 Kec. Kedungbanteng, 2 ruang ; Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SDN 01 Kedungbanteng Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 491759686,
       "tahun": 2023
     },
     {
-      "nama": "Belanja premi asuransi kendaraan dinas/operasional",
-      "agency_id": "ag-0024",
-      "nilai": 269718876,
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kesamiran 02",
+      "agency_id": "ag-0026",
+      "nilai": 451897500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Pangkah 01",
+      "agency_id": "ag-0026",
+      "nilai": 364271276,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Pembangunan Ruang Kelas Baru SDN Kepandean 03, Dukuhturi; Rehabilitasi Ruang Kelas SDN Kepandean 01, Kab. Tegal, Dukuhturi,; Rehabilitasi Ruang Kelas SDN 02 Lawatan, Kec. Dukuhturi, Tegal,; Rehabilitasi Ruang Kelas SDN Bandasari, Dukuhturi; Pembangunan MCK/Sanitasi SDN Pagongan 02.",
+      "agency_id": "ag-0026",
+      "nilai": 323601162,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rebalitasi Ruang Kelas SDN Dinuk ; Rehabilitasi Sedang/Berat Sarana, Prasarana dan Utilitas Sekolah - SDN 01 Dinuk Kec. Kramat Kab. Tegal",
+      "agency_id": "ag-0026",
+      "nilai": 221618634,
       "tahun": 2023
     }
   ]

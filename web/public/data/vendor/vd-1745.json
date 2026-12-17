@@ -1,0 +1,45 @@
+{
+  "id": "vd-1745",
+  "nama": "cv.intan cahya",
+  "n_kontrak": 4,
+  "total_nilai": 2660058371,
+  "rasio_rata_rata": 0.76,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1518410732
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 3,
+      "nilai": 1141647639
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 22 Di Kabupaten Sragen (SMAN 3 Sragen dan SMAN 1 Sragen) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1518410732,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tempat Parkir Syeh Jangkung Kec. Kayen",
+      "agency_id": "ag-0017",
+      "nilai": 728008174,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SD Negeri Klayusiwalan 02",
+      "agency_id": "ag-0017",
+      "nilai": 244402092,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SD Negeri Gendolo Kec. Jaken",
+      "agency_id": "ag-0017",
+      "nilai": 169237373,
+      "tahun": 2021
+    }
+  ]
+}

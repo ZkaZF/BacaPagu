@@ -1,0 +1,45 @@
+{
+  "id": "vd-1715",
+  "nama": "CV. INDIKA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 5970606240,
+  "rasio_rata_rata": 0.7857,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 3,
+      "nilai": 5239278000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 731328240
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Karangreja-Kutabawa ( DAK Reguler )",
+      "agency_id": "ag-0020",
+      "nilai": 2616608000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi / Peningkatan Kapasitas Struktur Jalan Pepedan - Tegalpingen (DAK Penugasan)",
+      "agency_id": "ag-0020",
+      "nilai": 2359000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Gembongan Desa Ketanggung Kecamatan Sampang",
+      "agency_id": "ag-0007",
+      "nilai": 731328240,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 3 Karangreja",
+      "agency_id": "ag-0020",
+      "nilai": 263670000,
+      "tahun": 2021
+    }
+  ]
+}

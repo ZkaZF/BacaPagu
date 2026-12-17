@@ -3,8 +3,8 @@
   "nama": "Pemda Kota Tegal",
   "tipe": "kota",
   "wilayah": "Jawa Tengah",
-  "n_paket": 24,
-  "total_nilai": 40406994253,
+  "n_paket": 305,
+  "total_nilai": 368873922912,
   "skor": 40,
   "tingkat": "sedang",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1442",
+      "vendor_id": "vd-4551",
       "nilai": 19777777777,
-      "porsi": 0.4895,
+      "porsi": 0.0536,
       "n": 1
     },
     {
-      "vendor_id": "vd-0325",
-      "nilai": 3726092346,
-      "porsi": 0.0922,
+      "vendor_id": "vd-4695",
+      "nilai": 17545369455,
+      "porsi": 0.0476,
       "n": 1
     },
     {
-      "vendor_id": "vd-1281",
-      "nilai": 3565867631,
-      "porsi": 0.0882,
-      "n": 3
+      "vendor_id": "vd-2514",
+      "nilai": 11016125215,
+      "porsi": 0.0299,
+      "n": 7
     },
     {
-      "vendor_id": "vd-0559",
-      "nilai": 3559780044,
-      "porsi": 0.0881,
+      "vendor_id": "vd-4805",
+      "nilai": 10730515295,
+      "porsi": 0.0291,
       "n": 2
     },
     {
-      "vendor_id": "vd-1642",
-      "nilai": 2029592138,
-      "porsi": 0.0502,
-      "n": 1
+      "vendor_id": "vd-1984",
+      "nilai": 10286637993,
+      "porsi": 0.0279,
+      "n": 3
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 98,
+      "nilai": 92880332490
+    },
+    {
+      "tahun": 2020,
+      "n": 61,
+      "nilai": 86790371122
+    },
+    {
+      "tahun": 2021,
+      "n": 69,
+      "nilai": 63437396243
+    },
+    {
+      "tahun": 2022,
+      "n": 53,
+      "nilai": 85358828804
+    },
     {
       "tahun": 2023,
       "n": 24,
@@ -75,63 +95,63 @@
   "paket_terbesar": [
     {
       "nama": "Pembangunan Gedung MPP",
-      "vendor_id": "vd-1442",
+      "vendor_id": "vd-4551",
       "nilai": 19777777777,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Mintaragen 2 dan 6",
-      "vendor_id": "vd-0325",
-      "nilai": 3726092346,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Paviliun VIP dan VVIP RSUD Kardinah",
+      "vendor_id": "vd-4695",
+      "nilai": 17545369455,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Kalinyamat Kulon 3",
-      "vendor_id": "vd-0559",
-      "nilai": 2066356369,
-      "tahun": 2023
+      "nama": "Penataan Jalan A. Yani",
+      "vendor_id": "vd-4059",
+      "nilai": 9730107200,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan ruang laboratorium IPA SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang laboratorium komputer SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang tata usaha SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang perpustakaan SMPN 17 (DAK Fisik Reguler 2023),Pembangunan ruang UKS SMPN 17 (DAK Fisik Reguler 2023),Pembangunan toilet (jamban) SMPN 17 (DAK Fisik Reguler 2023)",
-      "vendor_id": "vd-1642",
-      "nilai": 2029592138,
-      "tahun": 2023
+      "nama": "Revitalisasi Alun-alun Kota Tegal",
+      "vendor_id": "vd-5547",
+      "nilai": 9494006406,
+      "tahun": 2020
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Tegalsari 13",
-      "vendor_id": "vd-1281",
-      "nilai": 1676442297,
-      "tahun": 2023
+      "nama": "Pengadaan Lampu Peningkatan LPJU Jalan Protokol Kota Tegal",
+      "vendor_id": "vd-4812",
+      "nilai": 9428498697,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan Sarana dan Prasarana Drainase Lingkungan Kelurahan Sumurpanggang",
-      "vendor_id": "vd-0618",
-      "nilai": 1586767269,
-      "tahun": 2023
+      "nama": "Pembangunan Kolam Retensi Tegalsari - Pengadaan dan Pemasangan Mekanikal",
+      "vendor_id": "vd-4194",
+      "nilai": 8881662240,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN Tegalsari 8",
-      "vendor_id": "vd-0559",
-      "nilai": 1493423675,
-      "tahun": 2023
+      "nama": "Penataan Jl. Pancasila",
+      "vendor_id": "vd-4805",
+      "nilai": 7756189100,
+      "tahun": 2020
     },
     {
-      "nama": "Pengendalian Banjir Kel. Pesurungan Kidul, Kel. Keturen, dan Sumurpanggang",
-      "vendor_id": "vd-1281",
-      "nilai": 1038590822,
-      "tahun": 2023
+      "nama": "Pemasangan Jaringan Perpipaan Air Minum (DAK Reguler 2022)",
+      "vendor_id": "vd-0423",
+      "nilai": 6661991052,
+      "tahun": 2022
     },
     {
-      "nama": "Penyempurnaan Rumah Pompa Gebang 2",
-      "vendor_id": "vd-0515",
-      "nilai": 921017085,
-      "tahun": 2023
+      "nama": "Normalisasi Saluran Siwatu Kelurahan Tegalsari Kecamatan Tegal Barat (Bantuan Keuangan Propinsi Jawa Tengah TA. 2022)",
+      "vendor_id": "vd-1984",
+      "nilai": 6660000000,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Ruang Kelas TK Quran Al Haromain Tegal",
-      "vendor_id": "vd-1281",
-      "nilai": 850834512,
-      "tahun": 2023
+      "nama": "Pembuatan Akses Jalan dan Pembangunan Sel TPA Bokong Semar",
+      "vendor_id": "vd-1945",
+      "nilai": 5450869287,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "id": "vd-5221",
+  "nama": "PT.PATRA PADMA",
+  "n_kontrak": 4,
+  "total_nilai": 774719000,
+  "rasio_rata_rata": 0.9492,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 581691000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 193028000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Studi Potensi Pemenuhan RTH Perkotaan Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 275880000,
+      "tahun": 2019
+    },
+    {
+      "nama": "DED Alun Alun Timur",
+      "agency_id": "ag-0017",
+      "nilai": 193028000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan",
+      "agency_id": "ag-0036",
+      "nilai": 153780000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultasi Perencanaan",
+      "agency_id": "ag-0036",
+      "nilai": 152031000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "vd-3589",
+  "nama": "CV. SURYA BHAKTI",
+  "n_kontrak": 8,
+  "total_nilai": 7468699893,
+  "rasio_rata_rata": 0.9235,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 8,
+      "nilai": 7468699893
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Bangkong Mangunsari",
+      "agency_id": "ag-0027",
+      "nilai": 2239400000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Renovasi Ruang Puskesmas Ngadirejo",
+      "agency_id": "ag-0027",
+      "nilai": 1187886345,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Renovasi Ruang Puskesmas Gemawang",
+      "agency_id": "ag-0027",
+      "nilai": 1173577729,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Pengilon-Wonosari dan Jalan Bulu-Wanutengah (M)",
+      "agency_id": "ag-0027",
+      "nilai": 1173059934,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jalan Tlogo - Plososari",
+      "agency_id": "ag-0027",
+      "nilai": 506463997,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kranggan - Klepu",
+      "agency_id": "ag-0027",
+      "nilai": 487019860,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Petirejo - Katekan",
+      "agency_id": "ag-0027",
+      "nilai": 387795271,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Sidali",
+      "agency_id": "ag-0027",
+      "nilai": 313496757,
+      "tahun": 2019
+    }
+  ]
+}

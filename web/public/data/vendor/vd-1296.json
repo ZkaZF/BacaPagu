@@ -1,22 +1,58 @@
 {
   "id": "vd-1296",
-  "nama": "DWIKARSA MANDIRI",
-  "n_kontrak": 1,
-  "total_nilai": 9285356204,
-  "rasio_rata_rata": 0.9285,
+  "nama": "CV. DJOGLO",
+  "n_kontrak": 7,
+  "total_nilai": 3736302750,
+  "rasio_rata_rata": 0.9552,
   "instansi": [
     {
-      "agency_id": "ag-0019",
-      "n": 1,
-      "nilai": 9285356204
+      "agency_id": "ag-0004",
+      "n": 7,
+      "nilai": 3736302750
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pelebaran Ruas Jalan Moga - Pulosari",
-      "agency_id": "ag-0019",
-      "nilai": 9285356204,
-      "tahun": 2023
+      "nama": "Belanja Makanan dan Minuman Aktivitas Lapangan Penyediaan Kebutuhan Rumah Tangga Kepala Daerah",
+      "agency_id": "ag-0004",
+      "nilai": 731610000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman Aktivitas Lapangan Penyediaan Kebutuhan Rumah Tangga Wakil Kepala Daerah",
+      "agency_id": "ag-0004",
+      "nilai": 630231250,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Makanan dan Minuman Kegiatan Diklat Prajabatan / Pelatihan Dasar CPNS Kabupaten Blora Tahun 2019",
+      "agency_id": "ag-0004",
+      "nilai": 586763500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman Aktivitas Lapangan Kepala Daerah dan pegawai rumah jabatan",
+      "agency_id": "ag-0004",
+      "nilai": 550192500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman Aktivitas Lapangan Wakil Kepala Daerah dan Pegawai rumah jabatan",
+      "agency_id": "ag-0004",
+      "nilai": 521317500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Makan Minum Pelatihan Prajabatan",
+      "agency_id": "ag-0004",
+      "nilai": 415030000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja penyediaan makanan dan minuman serta kebutuhan rumah tangga dinas Kepala Daerah/Wakil Kepala Daerah",
+      "agency_id": "ag-0004",
+      "nilai": 301158000,
+      "tahun": 2020
     }
   ]
 }

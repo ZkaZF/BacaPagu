@@ -1,0 +1,46 @@
+{
+  "id": "vd-3343",
+  "nama": "CV.SEKAR ARUM",
+  "n_kontrak": 5,
+  "total_nilai": 4361461496,
+  "rasio_rata_rata": 0.9893,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 4361461496
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Berkala Jalan Rake Garung (Garung - Kejajar (89) (Non Aspal)",
+      "agency_id": "ag-0029",
+      "nilai": 1880343602,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rehabilitasi lapangan Sepakbola Kel. Kejiwan Kec. Wonosobo Kab. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 934951155,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Plobangan Kecamatan Selomerto",
+      "agency_id": "ag-0029",
+      "nilai": 762844486,
+      "tahun": 2021
+    },
+    {
+      "nama": "Betonisasi ruas jalan menjer - gandoran (100)",
+      "agency_id": "ag-0029",
+      "nilai": 579242859,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi Saluran Drainase Kampung Sruni RT 13 RW 05 Kelurahan Jaraksari Kecamatan Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 204079394,
+      "tahun": 2023
+    }
+  ]
+}

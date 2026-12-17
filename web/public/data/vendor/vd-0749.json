@@ -1,34 +1,40 @@
 {
   "id": "vd-0749",
-  "nama": "CV. MEKAR JAYA SANTOSA",
-  "n_kontrak": 3,
-  "total_nilai": 4033639256,
-  "rasio_rata_rata": 0.9151,
+  "nama": "CV.BANGUN PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 1645376000,
+  "rasio_rata_rata": 0.9648,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 3,
-      "nilai": 4033639256
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 1645376000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Majenang - Bener (Majenang)",
-      "agency_id": "ag-0007",
-      "nilai": 1384184463,
-      "tahun": 2023
+      "nama": "Konstruksi Bangunan Sederhana Penataan Lingkungan Sekolah",
+      "agency_id": "ag-0014",
+      "nilai": 759508000,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Kawunganten - Kalijeruk (Kawunganten)",
-      "agency_id": "ag-0007",
-      "nilai": 1325252465,
-      "tahun": 2023
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah SPAM di Desa Sapen, Kec. Manisrenggo",
+      "agency_id": "ag-0014",
+      "nilai": 343101000,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Jalan Patimuan - Purwodadi (Patimuan)",
-      "agency_id": "ag-0007",
-      "nilai": 1324202328,
-      "tahun": 2023
+      "nama": "Pembangunan SPAM di Desa Pasungan Kec. Ceper",
+      "agency_id": "ag-0014",
+      "nilai": 295438000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah SPAM di Desa Sukorini, Kec. Manisrenggo",
+      "agency_id": "ag-0014",
+      "nilai": 247329000,
+      "tahun": 2021
     }
   ]
 }

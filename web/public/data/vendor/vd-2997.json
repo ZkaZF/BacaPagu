@@ -1,0 +1,45 @@
+{
+  "id": "vd-2997",
+  "nama": "CV. PUTRA SERBA ADA",
+  "n_kontrak": 4,
+  "total_nilai": 2141806771,
+  "rasio_rata_rata": 0.924,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1645473771
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 496333000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Ls. Kaliayer Kab. Purbalingga",
+      "agency_id": "ag-0036",
+      "nilai": 960977955,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karanggedang - Nusadadi",
+      "agency_id": "ag-0002",
+      "nilai": 496333000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Hadiah Barang Bagi Pemenang Lomba Hari Habitat (hadiah lomba peringatan hari habitat Juara 3)",
+      "agency_id": "ag-0036",
+      "nilai": 474840816,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gorong-gorong Pabuaran IV KM.BMS. 20+470 (Ruas Purwokerto - Baturaden)",
+      "agency_id": "ag-0036",
+      "nilai": 209655000,
+      "tahun": 2019
+    }
+  ]
+}

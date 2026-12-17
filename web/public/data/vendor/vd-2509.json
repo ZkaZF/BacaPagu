@@ -1,0 +1,69 @@
+{
+  "id": "vd-2509",
+  "nama": "CV. Mulyo Sari",
+  "n_kontrak": 8,
+  "total_nilai": 4563944434,
+  "rasio_rata_rata": 0.9244,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 5,
+      "nilai": 2476249304
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 2087695130
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": ",Belanja Modal Bangunan Gedung Tempat Pendidikan PENAMBAHAN RUANG KELAS BARU DAU SG",
+      "agency_id": "ag-0014",
+      "nilai": 1185020000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Pembanguan BPP Klaten Selatan",
+      "agency_id": "ag-0014",
+      "nilai": 692315000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket 4-Rehabilitasi Ruang Kelas SMP Negeri 2 Jatipurno",
+      "agency_id": "ag-0028",
+      "nilai": 652203000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PAKET 1 DAU - Rehabilitasi Ruang Kelas SDN 2 Kedungombo Kec. Baturetno, SDN 3 Belikurip Kec. Baturetno dan SDN Boto Kec. Baturetno Kegiatan DAU Fisik Bidang Pendidikan SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 587562704,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Beserta Perabotnya PAUD/TK Negeri Pembina Kecamatan Paranggupito, Giritontro dan Giriwoyo-(Dinas P&K)",
+      "agency_id": "ag-0028",
+      "nilai": 543174000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Paket 21 Pembangunan Toilet (Jamban) untuk SDN 1 Puhpelem Kec. Puhpelem, SDN 1 Bugelan Kec. Kismantoro, SDN 1 Sempukerep Kec. Sidoharjo dan SDN 2 Manyaran Kec. Manyaran - Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2021",
+      "agency_id": "ag-0028",
+      "nilai": 489367600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Cumpikan",
+      "agency_id": "ag-0014",
+      "nilai": 210360130,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Toilet (Jamban) Beserta Sanitasinya PAUD/TK Negeri Pembina Kecamatan Tirtomoyo dan Nguntoronadi-(Dinas P&K)",
+      "agency_id": "ag-0028",
+      "nilai": 203942000,
+      "tahun": 2021
+    }
+  ]
+}

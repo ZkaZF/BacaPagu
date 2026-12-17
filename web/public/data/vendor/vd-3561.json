@@ -1,0 +1,81 @@
+{
+  "id": "vd-3561",
+  "nama": "CV. SUMBER LANCAR",
+  "n_kontrak": 11,
+  "total_nilai": 4545831838,
+  "rasio_rata_rata": 0.9642,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 8,
+      "nilai": 2628169299
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 1917662539
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Kedungsuren - Plalangan (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 969245388,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Rowosari - Jatipurwo (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 711666194,
+      "tahun": 2019
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur DalamTerlindungi/Brocaptering Desa Kaliwungu Kec. Kaliwungu",
+      "agency_id": "ag-0023",
+      "nilai": 629488804,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan sumur dalam terlindung Desa Watuagung Kecamatan Tuntang",
+      "agency_id": "ag-0023",
+      "nilai": 335459986,
+      "tahun": 2021
+    },
+    {
+      "nama": "PSAB Dsn. Sogo Ds. Nyatnyono Kec. Ungaran Barat",
+      "agency_id": "ag-0023",
+      "nilai": 300584713,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih Ds. Ringinputih Kec. Bergas (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 291038000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB. Dsn. Sodong Ds. Genting Kec. Jambu",
+      "agency_id": "ag-0023",
+      "nilai": 273039000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB. Dsn. Borangan Ds. Candirejo Kec. Pringapus",
+      "agency_id": "ag-0023",
+      "nilai": 272161000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB. Ds. Lerep Kec. Ungaran Barat",
+      "agency_id": "ag-0023",
+      "nilai": 272008000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB Dsn. Krajan RW 3 Ds. Randugunting Kec. Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 254389796,
+      "tahun": 2021
+    }
+  ]
+}

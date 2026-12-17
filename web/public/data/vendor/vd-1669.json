@@ -1,44 +1,34 @@
 {
   "id": "vd-1669",
-  "nama": "UMBUL SITI",
+  "nama": "CV. HIKMAH BERSAUDARA",
   "n_kontrak": 3,
-  "total_nilai": 2080897208,
-  "rasio_rata_rata": 0.8542,
+  "total_nilai": 1128857722,
+  "rasio_rata_rata": 0.8533,
   "instansi": [
     {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 1139506355
-    },
-    {
-      "agency_id": "ag-0003",
-      "n": 1,
-      "nilai": 511298236
-    },
-    {
-      "agency_id": "ag-0022",
-      "n": 1,
-      "nilai": 430092617
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1128857722
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Konsolidasi Pembangunan SPAM Desa Cawet Kecamatan Watukumpul, Desa Gendoang Kecamatan Moga, Desa Panjunan Kecamatan Petarukan Kabupaten Pemalang",
-      "agency_id": "ag-0036",
-      "nilai": 1139506355,
+      "nama": "Peningkatan Jalan Jl. Penyu (Cilacap Selatan)",
+      "agency_id": "ag-0007",
+      "nilai": 578669379,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Pagubugan Kulon 03,  SDN Pesawahan 01,  SDN Widarapayung Kulon 01 Kec. Binangun",
+      "agency_id": "ag-0007",
+      "nilai": 342205787,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karanganyar Kec. Reban",
-      "agency_id": "ag-0003",
-      "nilai": 511298236,
-      "tahun": 2023
-    },
-    {
-      "nama": "Penambahan sumur dalam terlindungi/broncaptering Desa Labuhan Kidul Kecamatan Sluke Kab.Rembang (DAK)",
-      "agency_id": "ag-0022",
-      "nilai": 430092617,
-      "tahun": 2023
+      "nama": "Pembangunan Drainase Jl. Stasiun Maos(112)(Maos)",
+      "agency_id": "ag-0007",
+      "nilai": 207982556,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "vd-0261",
+  "nama": "CV. ADHITAMA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 2007216140,
+  "rasio_rata_rata": 0.977,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 2007216140
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REVITALISASI SDN 2 KATONG KEC. TOROH (DAU MANDATORY TAHUN 2023)",
+      "agency_id": "ag-0009",
+      "nilai": 922012128,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan jalan Toroh Ngebok Krai R. 64 / R. 194",
+      "agency_id": "ag-0009",
+      "nilai": 479346913,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Kradenan   Banjardowo R. 177",
+      "agency_id": "ag-0009",
+      "nilai": 325700305,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Tirto Kec. Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 280156794,
+      "tahun": 2019
+    }
+  ]
+}

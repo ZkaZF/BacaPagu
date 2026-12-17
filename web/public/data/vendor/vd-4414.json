@@ -1,0 +1,56 @@
+{
+  "id": "vd-4414",
+  "nama": "PERDANA SUKSES, PB",
+  "n_kontrak": 5,
+  "total_nilai": 2499179348,
+  "rasio_rata_rata": 0.8491,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 1601901450
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 600530898
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 296747000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Alat Kedokteran Umum",
+      "agency_id": "ag-0016",
+      "nilai": 934670000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Penghargaan untuk Desa Lunas PBB Tercepat ( APBD Perubahan)",
+      "agency_id": "ag-0007",
+      "nilai": 600530898,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat kedokteran lainnya - Posyandu Kit",
+      "agency_id": "ag-0016",
+      "nilai": 360731450,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Meubelair RS Tipe B",
+      "agency_id": "ag-0016",
+      "nilai": 306500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Personal Komputer, Peralatan Personal Komputer, Komputer Server dan LCD Projector pada Dinas Kearsipan dan Perpustakaan Kabupaten Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 296747000,
+      "tahun": 2021
+    }
+  ]
+}

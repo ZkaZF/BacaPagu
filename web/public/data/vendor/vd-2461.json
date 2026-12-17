@@ -1,0 +1,70 @@
+{
+  "id": "vd-2461",
+  "nama": "CV. MUDA JAYA ABADI",
+  "n_kontrak": 9,
+  "total_nilai": 3555063463,
+  "rasio_rata_rata": 0.91,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 9,
+      "nilai": 3555063463
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Talud Sungai RW 10 Sidorejo Lor",
+      "agency_id": "ag-0032",
+      "nilai": 703703000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Kecamatan Argomulyo (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 617225000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Pasangan Batu Type Terbuka ukuran 40 x 60",
+      "agency_id": "ag-0032",
+      "nilai": 579055000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pertemuan",
+      "agency_id": "ag-0032",
+      "nilai": 413000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pusat Kesehatan Hewan",
+      "agency_id": "ag-0032",
+      "nilai": 368368463,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Sungai  RT 01 RW 02 Pasar Anyar Kauman Kidul",
+      "agency_id": "ag-0032",
+      "nilai": 236998000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RT 03 RW 02 Kelurahan Sidorejo Kidul",
+      "agency_id": "ag-0032",
+      "nilai": 224115000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Jayengrono RW 5 Kelurahan Kauman Kidul",
+      "agency_id": "ag-0032",
+      "nilai": 206599000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud RT 4 RW 12 Ngaglik Kelurahan Ledok",
+      "agency_id": "ag-0032",
+      "nilai": 206000000,
+      "tahun": 2023
+    }
+  ]
+}

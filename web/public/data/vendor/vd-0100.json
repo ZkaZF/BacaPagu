@@ -1,0 +1,34 @@
+{
+  "id": "vd-0100",
+  "nama": "AURYN PUTRI",
+  "n_kontrak": 3,
+  "total_nilai": 1395861193,
+  "rasio_rata_rata": 0.997,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1395861193
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Selandaka - Karanggedang",
+      "agency_id": "ag-0002",
+      "nilai": 498750023,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Adisana - Pageralang",
+      "agency_id": "ag-0002",
+      "nilai": 498555834,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Wlahar Kulon - Kalikidang",
+      "agency_id": "ag-0002",
+      "nilai": 398555336,
+      "tahun": 2019
+    }
+  ]
+}

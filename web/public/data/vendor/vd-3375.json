@@ -1,0 +1,57 @@
+{
+  "id": "vd-3375",
+  "nama": "cv sempulur",
+  "n_kontrak": 6,
+  "total_nilai": 2006590320,
+  "rasio_rata_rata": 0.8442,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1322752851
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 683837469
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Makam Kumpulrejo Lanjutan",
+      "agency_id": "ag-0032",
+      "nilai": 425282000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Ngemplak Desa Ketanggi - Dusun Ngasinan Desa Ngasinan Kec. Susukan (SUR 024) Kec. Suruh - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 421476740,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Tanjung Kecamatan Bringin Kabupaten Semarang (No. DI 444)",
+      "agency_id": "ag-0023",
+      "nilai": 398959452,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab. Gedung Kantor Kec. Ungaran Timur",
+      "agency_id": "ag-0023",
+      "nilai": 262848000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Tengah (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 258555469,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi jaringan irigasi DI Watugajah Kecamatan Pringapus Kabupaten Semarang (No. DI 469)",
+      "agency_id": "ag-0023",
+      "nilai": 239468659,
+      "tahun": 2020
+    }
+  ]
+}

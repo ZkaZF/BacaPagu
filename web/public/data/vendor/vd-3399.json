@@ -1,0 +1,69 @@
+{
+  "id": "vd-3399",
+  "nama": "CV.SETIA KAWAN",
+  "n_kontrak": 8,
+  "total_nilai": 8146830950,
+  "rasio_rata_rata": 0.8474,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 7,
+      "nilai": 7853711000
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 293119950
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tanjunganom - Daleman",
+      "agency_id": "ag-0025",
+      "nilai": 2380316000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Calen - Sonorejo",
+      "agency_id": "ag-0025",
+      "nilai": 2188396000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Sugihan - Paluhombo",
+      "agency_id": "ag-0025",
+      "nilai": 1577000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Alasombo - Sanggang",
+      "agency_id": "ag-0025",
+      "nilai": 601800000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Waru - Purbayan",
+      "agency_id": "ag-0025",
+      "nilai": 379500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Sidomukti, Kec. Grogol",
+      "agency_id": "ag-0025",
+      "nilai": 367399000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Wirun - Ngombakan",
+      "agency_id": "ag-0025",
+      "nilai": 359300000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Saprodi Budidaya Lele di Kolam",
+      "agency_id": "ag-0010",
+      "nilai": 293119950,
+      "tahun": 2020
+    }
+  ]
+}

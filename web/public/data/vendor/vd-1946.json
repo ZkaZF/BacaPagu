@@ -1,0 +1,40 @@
+{
+  "id": "vd-1946",
+  "nama": "CV.KARYA JIESUM",
+  "n_kontrak": 4,
+  "total_nilai": 4839371000,
+  "rasio_rata_rata": 0.7498,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 4,
+      "nilai": 4839371000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemenuhan Prasarana SMP N 2 Purbalingga",
+      "agency_id": "ag-0020",
+      "nilai": 1955336000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Kawasan PKL Selatan Stadion Goentoer Darjono",
+      "agency_id": "ag-0020",
+      "nilai": 1566982000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana Pendukung (Mushola, Food Court, Galeri ATM, Tralis dan Pemavingan)",
+      "agency_id": "ag-0020",
+      "nilai": 859551000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan/Gedung - Rehab IGD",
+      "agency_id": "ag-0020",
+      "nilai": 457502000,
+      "tahun": 2019
+    }
+  ]
+}

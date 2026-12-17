@@ -1,0 +1,121 @@
+{
+  "id": "vd-4695",
+  "nama": "PT. CHIMARDER 777",
+  "n_kontrak": 12,
+  "total_nilai": 315157547409,
+  "rasio_rata_rata": 0.9313,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 69090993492
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 58557390572
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 44622060000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 39845043000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 28842259749
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 23946211217
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 17545369455
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 17119814135
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 9343932742
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 6244473047
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bangunan Gedung Kantor - Bangunan Gedung Kantor Permanen (Pembangunan RSU Ketanggungan)",
+      "agency_id": "ag-0006",
+      "nilai": 58557390572,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Pasar Weleri 1",
+      "agency_id": "ag-0013",
+      "nilai": 50490012528,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan",
+      "agency_id": "ag-0025",
+      "nilai": 44622060000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan (Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 39845043000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Renovasi Pasar Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 28842259749,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Pembangunan Pasar Bangsri",
+      "agency_id": "ag-0010",
+      "nilai": 23946211217,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Paviliun VIP dan VVIP RSUD Kardinah",
+      "agency_id": "ag-0035",
+      "nilai": 17545369455,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung RSUD Kayen Tahap 2",
+      "agency_id": "ag-0017",
+      "nilai": 17119814135,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pembangunan Gedung Layanan Perpustakaan Kabupaten Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 9352386152,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan gedung kantor/UPT (Fisik bangunan Gedung Kedokteran Nuklir dan Radioterapi Tahap II)",
+      "agency_id": "ag-0036",
+      "nilai": 9343932742,
+      "tahun": 2019
+    }
+  ]
+}

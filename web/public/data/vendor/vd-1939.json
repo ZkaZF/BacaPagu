@@ -1,0 +1,46 @@
+{
+  "id": "vd-1939",
+  "nama": "CV. KARYA HUTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 2097075950,
+  "rasio_rata_rata": 0.8514,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 2097075950
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SDN Lomanis 01 Kec. Cilacap Tengah (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 763397054,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Diponegoro Sampang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 471512526,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kroya 02 dan SDN Kroya 05 Kec. Kroya (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 325037355,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Jeruklegi Kulon 05 dan Jeruklegi Kulon 06 Kec.Jeruklegi (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 304985240,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkar SMPN 2 Gandrungmangu (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 232143775,
+      "tahun": 2023
+    }
+  ]
+}

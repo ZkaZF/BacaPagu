@@ -1,0 +1,45 @@
+{
+  "id": "vd-2438",
+  "nama": "MITRA SELARAS UTAMA, CV",
+  "n_kontrak": 4,
+  "total_nilai": 4599204824,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 2774356232
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 1824848592
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor Polsek Pangkah",
+      "agency_id": "ag-0026",
+      "nilai": 1735200000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan Ruangan Puskesmas Bandung",
+      "agency_id": "ag-0035",
+      "nilai": 1196581991,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Kecamatan Tarub",
+      "agency_id": "ag-0026",
+      "nilai": 1039156232,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Baru Beserta Perabotnya",
+      "agency_id": "ag-0035",
+      "nilai": 628266601,
+      "tahun": 2021
+    }
+  ]
+}

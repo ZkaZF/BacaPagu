@@ -1,0 +1,79 @@
+{
+  "id": "vd-4649",
+  "nama": "PT. BOKAMA REKA JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 36449222773,
+  "rasio_rata_rata": 0.9126,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 15555521407
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 14776705227
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 3295851310
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 2821144829
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jepara - Keling",
+      "agency_id": "ag-0036",
+      "nilai": 8792223501,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN KENTENG - BONARUM  KECAMATAN NGADIROJO",
+      "agency_id": "ag-0028",
+      "nilai": 5194890227,
+      "tahun": 2019
+    },
+    {
+      "nama": "BANTUAN KEUANGAN PROVINSI JAWA TENGAH REVITALISASI PASAR EROMOKO",
+      "agency_id": "ag-0028",
+      "nilai": 4929508000,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN PLOSO - PUHPELEM KECAMATAN PURWANTORO / PUHPELEM",
+      "agency_id": "ag-0028",
+      "nilai": 4652307000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Pesayangan Kab. Tegal (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 3811681478,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMPN 1 Kedungjati,Rehabilitasi ruang laboratorium komputer dengan tingkat kerusakan minimalsedang beserta perabotnya (DAK FISIK) SMPN 1 Kedungjati,Rehabilitasi toilet (jamban) dengan tingkat kerusakan minimal sedang beserta sanitasinya (DAK FISIK) SMPN 1 Kedungjati",
+      "agency_id": "ag-0009",
+      "nilai": 3295851310,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Godong Purwodadi ( Pancang Beton )",
+      "agency_id": "ag-0036",
+      "nilai": 2951616428,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan Lapangan Parkir Pelabuhan Penyeberangan Karimunjawa (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 2821144829,
+      "tahun": 2020
+    }
+  ]
+}

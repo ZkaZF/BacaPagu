@@ -1,0 +1,40 @@
+{
+  "id": "vd-4880",
+  "nama": "PT. HARMONI DAMAI KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 2334119634,
+  "rasio_rata_rata": 0.8175,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2334119634
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 2 Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 758325138,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri Satap 6 Majenang (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 639966367,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Ciporos 05 Kec. Karangpucung (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 617492772,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Bantarmangu 03 dan Bantarmangu 04 Kec. Cimanggu (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 318335357,
+      "tahun": 2023
+    }
+  ]
+}

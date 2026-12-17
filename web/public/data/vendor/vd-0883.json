@@ -1,46 +1,40 @@
 {
   "id": "vd-0883",
-  "nama": "CV.PILAR UTAMA",
-  "n_kontrak": 5,
-  "total_nilai": 1861337869,
-  "rasio_rata_rata": 0.9959,
+  "nama": "CV. BHATARA KARYA",
+  "n_kontrak": 4,
+  "total_nilai": 3339792847,
+  "rasio_rata_rata": 0.9912,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 5,
-      "nilai": 1861337869
+      "agency_id": "ag-0029",
+      "n": 4,
+      "nilai": 3339792847
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Muraharjo - Jetak",
-      "agency_id": "ag-0004",
-      "nilai": 628367339,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi Panongan",
+      "agency_id": "ag-0029",
+      "nilai": 1440440052,
+      "tahun": 2019
     },
     {
-      "nama": "PEMBANGUNAN SPAM DESA GENENG KECAMATAN JEPON",
-      "agency_id": "ag-0004",
-      "nilai": 491877357,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan dan Senderan Mungkung - Karanganyar (ruas 133)",
+      "agency_id": "ag-0029",
+      "nilai": 959885481,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan di Lingkungan RW 01 Kelurahan Jetis Kecamatan Blora KAB. BLORA",
-      "agency_id": "ag-0004",
-      "nilai": 247907788,
-      "tahun": 2023
+      "nama": "Pembangunan Saluran Drainase Ruas Jalan Kepil - Kalibawang Kab. Wonosobo ( No Ruas 171)",
+      "agency_id": "ag-0029",
+      "nilai": 494224959,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Paving RT.003 /001 KelurahanTambahrejo Kecamatan Blora KAB. BLORA",
-      "agency_id": "ag-0004",
-      "nilai": 246646778,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Jalan Paving RT.003/003 Kelurahan Tambahrejo Kecamatan Blora KAB. BLORA",
-      "agency_id": "ag-0004",
-      "nilai": 246538607,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Wisata Edukasi dan Showroom Klaster UMKM",
+      "agency_id": "ag-0029",
+      "nilai": 445242355,
+      "tahun": 2019
     }
   ]
 }

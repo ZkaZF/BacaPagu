@@ -1,0 +1,100 @@
+{
+  "id": "vd-4713",
+  "nama": "PT CITRA BINTANG MATARAM",
+  "n_kontrak": 9,
+  "total_nilai": 2937721629,
+  "rasio_rata_rata": 0.8617,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 1143381030
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 462670195
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 349601404
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 316544250
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 237578000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 216150000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 211796750
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Rowosari",
+      "agency_id": "ag-0013",
+      "nilai": 599361705,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Limbangan",
+      "agency_id": "ag-0013",
+      "nilai": 544019325,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Materi Teknis, Naskah Akademis dan Raperbup RDTR Perkotaan Kecamatan Tengaran",
+      "agency_id": "ag-0023",
+      "nilai": 349601404,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Rencana Pembangunan dan pengembangan Perumahan dan Kawasan Permukiman (RP3KP)",
+      "agency_id": "ag-0026",
+      "nilai": 318010000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penataan Ruang-Jasa Perencanaan dan Perancangan Perkotaan",
+      "agency_id": "ag-0012",
+      "nilai": 316544250,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultasi Pengembangan",
+      "agency_id": "ag-0014",
+      "nilai": 237578000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultan Penyusunan Review  Dokumen  RPI2JM di Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 216150000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Pengadaan Peta RDTR",
+      "agency_id": "ag-0035",
+      "nilai": 211796750,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Layanan-Jasa Konsultansi Manajemen",
+      "agency_id": "ag-0026",
+      "nilai": 144660195,
+      "tahun": 2023
+    }
+  ]
+}

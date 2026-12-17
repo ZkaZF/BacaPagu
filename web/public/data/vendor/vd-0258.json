@@ -1,22 +1,40 @@
 {
   "id": "vd-0258",
-  "nama": "CV. BERKAH LANCAR JAYA",
-  "n_kontrak": 1,
-  "total_nilai": 3759112000,
-  "rasio_rata_rata": 0.8,
+  "nama": "CV. ADHIRAJASA TRAKINDO",
+  "n_kontrak": 4,
+  "total_nilai": 1671470063,
+  "rasio_rata_rata": 0.8897,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 1,
-      "nilai": 3759112000
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 1671470063
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung LABKESDA",
-      "agency_id": "ag-0026",
-      "nilai": 3759112000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jembatan Curug Buntu ( Ruas Wonosobo -Kejajar ) Pelebaran",
+      "agency_id": "ag-0036",
+      "nilai": 841793789,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gorong-Gorong Km. 50+500 ( Ruas Kemiri-Kepil)",
+      "agency_id": "ag-0036",
+      "nilai": 293550858,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gorong-Gorong km. 86+700 ( Ruas Wadaslintang-Selokromo)",
+      "agency_id": "ag-0036",
+      "nilai": 282647948,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gorong-Gorong km. 90+200 ( Ruas Bruno-Kepil)",
+      "agency_id": "ag-0036",
+      "nilai": 253477468,
+      "tahun": 2019
     }
   ]
 }

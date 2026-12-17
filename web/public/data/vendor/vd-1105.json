@@ -1,34 +1,52 @@
 {
   "id": "vd-1105",
-  "nama": "CV. SINAR NUSANTARA",
-  "n_kontrak": 3,
-  "total_nilai": 1603427552,
-  "rasio_rata_rata": 0.9476,
+  "nama": "CV CHARISMA PADMA",
+  "n_kontrak": 6,
+  "total_nilai": 5221769860,
+  "rasio_rata_rata": 0.9776,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 3,
-      "nilai": 1603427552
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 5221769860
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "REVITALISASI SDN 1 ASEMRUDUNG KEC. GEYER (DAU MANDATORY TAHUN 2023)",
-      "agency_id": "ag-0009",
-      "nilai": 849279890,
-      "tahun": 2023
+      "nama": "Penataan Lingkungan eks Pasar Cepogo Tahap 3",
+      "agency_id": "ag-0005",
+      "nilai": 2389756259,
+      "tahun": 2022
     },
     {
-      "nama": "Hibah Air Limbah Setempat Desa Latak dan Desa Sambung Kecamatan Godong",
-      "agency_id": "ag-0009",
-      "nilai": 384904293,
-      "tahun": 2023
+      "nama": "Pelebaran Jalan Brambang",
+      "agency_id": "ag-0005",
+      "nilai": 934834978,
+      "tahun": 2022
     },
     {
-      "nama": "Hibah Air Limbah Setempat Desa Tambahrejo Kecamatan Wirosari",
-      "agency_id": "ag-0009",
-      "nilai": 369243369,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Kates",
+      "agency_id": "ag-0005",
+      "nilai": 696858885,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Fasilitas Parkir KRIB",
+      "agency_id": "ag-0005",
+      "nilai": 488625128,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Rambu",
+      "agency_id": "ag-0005",
+      "nilai": 486428933,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyemiran Jalan Desa Singosari Dukuh Nganggrung",
+      "agency_id": "ag-0005",
+      "nilai": 225265677,
+      "tahun": 2019
     }
   ]
 }

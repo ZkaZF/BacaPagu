@@ -1,0 +1,46 @@
+{
+  "id": "vd-1964",
+  "nama": "CV. KARYA NUGRATAMA",
+  "n_kontrak": 5,
+  "total_nilai": 3208147297,
+  "rasio_rata_rata": 0.8293,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 3208147297
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Jl. Tegal Bombak (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 947743005,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan berkala/Rehabilitasi Jalan Sarwadadi - Binangun (Kawunganten)(Penugasan)(DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 640354407,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl Kertajaya - Kedungwadas Kec. Gandrungmangu (506)",
+      "agency_id": "ag-0007",
+      "nilai": 611050647,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Cibulakan I 69 Ha (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 546998292,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan DI. Curug Goong",
+      "agency_id": "ag-0007",
+      "nilai": 462000946,
+      "tahun": 2020
+    }
+  ]
+}

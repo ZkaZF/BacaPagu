@@ -1,0 +1,85 @@
+{
+  "id": "vd-5576",
+  "nama": "PT. VALENTARA SARANA RAYA",
+  "n_kontrak": 9,
+  "total_nilai": 81093995928,
+  "rasio_rata_rata": 0.9221,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 42393919906
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 26192435681
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 3,
+      "nilai": 8623953800
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 3883686541
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN KESESI/Bts.Kab PEKALONGAN - BANTARBOLANG",
+      "agency_id": "ag-0036",
+      "nilai": 18961605308,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab /Pemeliharaan Berkala Jalan Sapuran - Kaliwiro (129)",
+      "agency_id": "ag-0029",
+      "nilai": 15994375068,
+      "tahun": 2022
+    },
+    {
+      "nama": "Preservasi dan Pelebaran Jalan Kertek - Kepil/Bts. Kab. Wonosobo-Bts. Kab. Purworejo-Bts. Kab. Magelang (PHJD)",
+      "agency_id": "ag-0036",
+      "nilai": 13619933639,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan di Ruas No. 89 Jl. Rake Garung (Garung - Kejajar) Kecamatan Kejajar, Peningkatan Jalan di Ruas No. 90 JL. Rake Panangkaran (PLN - Dieng Wetan) Kecamatan Kejajar, Peningkatan jalan di ruas No. 103 JL. Rake Sanjaya Kec. Kejajar",
+      "agency_id": "ag-0029",
+      "nilai": 10198060613,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Parakan - Patean Bts. Kab. Temanggung",
+      "agency_id": "ag-0036",
+      "nilai": 9812380959,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Basuki Rahmat",
+      "agency_id": "ag-0003",
+      "nilai": 3883686541,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Badak - Tambi",
+      "agency_id": "ag-0019",
+      "nilai": 3720158780,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Menuju Standar Pada Ruas Jalan Belik - Watukumpul",
+      "agency_id": "ag-0019",
+      "nilai": 2566707324,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sidorejo - Gedeg",
+      "agency_id": "ag-0019",
+      "nilai": 2337087696,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-3151",
+  "nama": "CV. RIMBA RAYA",
+  "n_kontrak": 3,
+  "total_nilai": 4523042080,
+  "rasio_rata_rata": 0.8491,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 4523042080
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan DI.Embung Glebeg Desa Glebeg Kec.Sulang",
+      "agency_id": "ag-0022",
+      "nilai": 3756006477,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 6 REMBANG (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 504783507,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium komputer dengan tingkat kerusakan minimal sedang beserta perabotnya SMP AL YAQIN SLUKE (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 262252096,
+      "tahun": 2023
+    }
+  ]
+}

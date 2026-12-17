@@ -1,0 +1,63 @@
+{
+  "id": "vd-2116",
+  "nama": "cv.kwadrat",
+  "n_kontrak": 7,
+  "total_nilai": 3592186245,
+  "rasio_rata_rata": 0.8624,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 2676521092
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 915665153
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi D.I SUMEDANG Ds. Pagendisan Kec. Winong - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 2053275979,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium komputer SMP NEGERI 2 SEDAN (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 427601217,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium komputer dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 1 SUMBER (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 253642868,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang perpustakaan dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 6 REMBANG (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 234421068,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Laboratorium komputer dengan tingkat kerusakan minimal sedang - SMPN 1 GABUS",
+      "agency_id": "ag-0017",
+      "nilai": 216475253,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang - SMPN 2 KAYEN",
+      "agency_id": "ag-0017",
+      "nilai": 211903444,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SD Negeri Dadirejo 01 Kec. Margorejo",
+      "agency_id": "ag-0017",
+      "nilai": 194866416,
+      "tahun": 2021
+    }
+  ]
+}

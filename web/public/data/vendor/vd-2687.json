@@ -1,0 +1,34 @@
+{
+  "id": "vd-2687",
+  "nama": "CV PANCA DHARMA",
+  "n_kontrak": 3,
+  "total_nilai": 871837470,
+  "rasio_rata_rata": 0.8773,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 871837470
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHABILITASI RUNG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG  SD NEGERI 1 BADRAN",
+      "agency_id": "ag-0027",
+      "nilai": 344192210,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja bahan baku bangunan pembangunan jalan lingkungan",
+      "agency_id": "ag-0027",
+      "nilai": 336219400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Silayar",
+      "agency_id": "ag-0027",
+      "nilai": 191425860,
+      "tahun": 2019
+    }
+  ]
+}

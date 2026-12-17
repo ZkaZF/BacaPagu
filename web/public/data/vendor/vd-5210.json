@@ -1,0 +1,33 @@
+{
+  "id": "vd-5210",
+  "nama": "PT. PADAT SARI PERKASA",
+  "n_kontrak": 2,
+  "total_nilai": 20719878286,
+  "rasio_rata_rata": 0.8853,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 11530913000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 9188965286
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngimbar-Kayumas",
+      "agency_id": "ag-0014",
+      "nilai": 11530913000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Kampus UNDIP",
+      "agency_id": "ag-0022",
+      "nilai": 9188965286,
+      "tahun": 2019
+    }
+  ]
+}

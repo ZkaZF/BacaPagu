@@ -1,0 +1,50 @@
+{
+  "id": "vd-2965",
+  "nama": "CV. PUTRA MANDIRI SEJAHTERA",
+  "n_kontrak": 4,
+  "total_nilai": 6032154218,
+  "rasio_rata_rata": 0.8595,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 2629406694
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2502394382
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 900353142
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung Kantor (Rehabilitasi VIP Room Borobudur Bandara Ahmad Yani Tahap 2)",
+      "agency_id": "ag-0036",
+      "nilai": 2502394382,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Lift Kantor Dinas Pendidikan dan Instalasinya Beserta Sarana prasarana pendukungnya",
+      "agency_id": "ag-0034",
+      "nilai": 1574332317,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konstruksi Pembangunan Gedung SDN Rejosari Tahap II",
+      "agency_id": "ag-0034",
+      "nilai": 1055074377,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Organik Center Kabupaten Magelang",
+      "agency_id": "ag-0016",
+      "nilai": 900353142,
+      "tahun": 2022
+    }
+  ]
+}

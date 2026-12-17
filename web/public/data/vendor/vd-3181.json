@@ -1,0 +1,34 @@
+{
+  "id": "vd-3181",
+  "nama": "CV. RIZQY BAROKAH",
+  "n_kontrak": 3,
+  "total_nilai": 2101491815,
+  "rasio_rata_rata": 0.8466,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 2101491815
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Wisata Sendangcoyo - Criwik - Warugunung",
+      "agency_id": "ag-0022",
+      "nilai": 1358645168,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N 5 Pamotan Kec. Pamotan",
+      "agency_id": "ag-0022",
+      "nilai": 469783069,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Pondokrejo Kec. Bulu",
+      "agency_id": "ag-0022",
+      "nilai": 273063578,
+      "tahun": 2021
+    }
+  ]
+}

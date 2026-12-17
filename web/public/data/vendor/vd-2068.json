@@ -1,0 +1,40 @@
+{
+  "id": "vd-2068",
+  "nama": "CV. KIYOTAMA AJI",
+  "n_kontrak": 4,
+  "total_nilai": 1335888763,
+  "rasio_rata_rata": 0.8795,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 1335888763
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Dk. Gili Kidul Desa Sirahan Kec. Cluwak (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 442985384,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Dk. Jati Desa Mojo Kec. Cluwak (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 306974695,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Grogolan Kec. Dukuhseti (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 300218684,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Bendokaton Kidul Kec. Tayu (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 285710000,
+      "tahun": 2022
+    }
+  ]
+}

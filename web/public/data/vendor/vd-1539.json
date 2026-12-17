@@ -1,0 +1,44 @@
+{
+  "id": "vd-1539",
+  "nama": "CV. GLOBAL TERBIT SUKSES",
+  "n_kontrak": 3,
+  "total_nilai": 999597335,
+  "rasio_rata_rata": 0.4105,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 459871335
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 417758000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 121968000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Alat/Bahan untuk Kegiatan Kantor-Bahan Cetak Kampung Sehat",
+      "agency_id": "ag-0007",
+      "nilai": 459871335,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan BKL Kit",
+      "agency_id": "ag-0016",
+      "nilai": 417758000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Cetak Stiker Warna",
+      "agency_id": "ag-0014",
+      "nilai": 121968000,
+      "tahun": 2019
+    }
+  ]
+}

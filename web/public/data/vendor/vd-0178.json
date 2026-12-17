@@ -1,0 +1,74 @@
+{
+  "id": "vd-0178",
+  "nama": "CAHAYA MAS",
+  "n_kontrak": 8,
+  "total_nilai": 4027558214,
+  "rasio_rata_rata": 0.85,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 6,
+      "nilai": 2061371000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 1174187141
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 792000073
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Sesepan 02, 6 ruang, Rehabilitasi Ruang Kelas SD Negeri Balapulangwetan 04, 3 ruang, Rehabilitasi Ruang Kelas SD Negeri Batuagung 01, 4 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 1174187141,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Ruang Kelas, Ruang Perpustakaan dan Pembangunan KM/WC SDN Panjang Wetan 04",
+      "agency_id": "ag-0031",
+      "nilai": 792000073,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 1 Karangreja",
+      "agency_id": "ag-0020",
+      "nilai": 495401000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Maarif NU Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 446068000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 3 Bobotsari",
+      "agency_id": "ag-0020",
+      "nilai": 303539000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sidakangen - Blater",
+      "agency_id": "ag-0020",
+      "nilai": 295500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 4 Kutasari",
+      "agency_id": "ag-0020",
+      "nilai": 293780000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 3 Kemangkon",
+      "agency_id": "ag-0020",
+      "nilai": 227083000,
+      "tahun": 2021
+    }
+  ]
+}

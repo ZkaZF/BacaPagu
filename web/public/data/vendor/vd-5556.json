@@ -1,0 +1,34 @@
+{
+  "id": "vd-5556",
+  "nama": "PT.TRISUKSES PERMATA",
+  "n_kontrak": 3,
+  "total_nilai": 712539806,
+  "rasio_rata_rata": 0.9416,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 712539806
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Perabot Pembangunan ruang laboratorium komputer SMP Swasta (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 281047524,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Perabot Pembangunan Ruang Laboratorium Komputer SD Wilayah Timur (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 225126408,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Perabot Pembangunan Ruang Laboratorium Komputer SD Wilayah Barat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 206365874,
+      "tahun": 2023
+    }
+  ]
+}

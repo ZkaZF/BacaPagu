@@ -1,51 +1,75 @@
 {
   "id": "vd-0288",
-  "nama": "CV. BINTANG SAMUDRA",
-  "n_kontrak": 5,
-  "total_nilai": 15181673864,
-  "rasio_rata_rata": 0.9109,
+  "nama": "cv.adi perkasa",
+  "n_kontrak": 9,
+  "total_nilai": 3165061024,
+  "rasio_rata_rata": 0.8245,
   "instansi": [
     {
-      "agency_id": "ag-0036",
-      "n": 3,
-      "nilai": 14324886864
+      "agency_id": "ag-0014",
+      "n": 8,
+      "nilai": 2766434802
     },
     {
-      "agency_id": "ag-0018",
-      "n": 2,
-      "nilai": 856787000
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 398626222
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jembatan Ganepo Sragen (Galeh-Ngrampal) dan Bangunan Pelengkap (Lanjutan) (10.03)",
-      "agency_id": "ag-0036",
-      "nilai": 11101107984,
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Pembanguan BPP Cawas",
+      "agency_id": "ag-0014",
+      "nilai": 644000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 22",
+      "agency_id": "ag-0014",
+      "nilai": 515379000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 13",
+      "agency_id": "ag-0014",
+      "nilai": 427504000,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Dinding Turap Beton Ruas Gubug - Kapung - Kedungjati (10.13.1)",
-      "agency_id": "ag-0036",
-      "nilai": 2375534568,
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 9",
+      "agency_id": "ag-0014",
+      "nilai": 412320000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi 4 Ruang Kelas SD Negeri Pakuncen - Kecamatan Selomerto",
+      "agency_id": "ag-0029",
+      "nilai": 398626222,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Batang",
+      "agency_id": "ag-0014",
+      "nilai": 228048000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ir. Soekarno (Penataan Trotoar)",
+      "agency_id": "ag-0014",
+      "nilai": 205800000,
       "tahun": 2023
     },
     {
-      "nama": "Konsolidasi Pembangunan SPAM Desa di Desa Sidowarno Kecamatan Wonosari ,dan Desa Kadilajo Kecamatan Karangnongko Kabupaten Klaten",
-      "agency_id": "ag-0036",
-      "nilai": 848244312,
-      "tahun": 2023
+      "nama": "Belanja Jaringan Irigasi Tersier Paket 2",
+      "agency_id": "ag-0014",
+      "nilai": 172256000,
+      "tahun": 2020
     },
     {
-      "nama": "Peningkatan SPAM JP Desa Kalirejo",
-      "agency_id": "ag-0018",
-      "nilai": 540287000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan SPAM JP Desa Kutorojo",
-      "agency_id": "ag-0018",
-      "nilai": 316500000,
-      "tahun": 2023
+      "nama": "Belanja Jaringan Irigasi Paket V",
+      "agency_id": "ag-0014",
+      "nilai": 161127802,
+      "tahun": 2019
     }
   ]
 }

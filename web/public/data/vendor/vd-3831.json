@@ -1,0 +1,79 @@
+{
+  "id": "vd-3831",
+  "nama": "CV. UNGGUL KARYA",
+  "n_kontrak": 8,
+  "total_nilai": 7471421393,
+  "rasio_rata_rata": 0.9354,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 3309676648
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 4,
+      "nilai": 2006706483
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1458075186
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 696963076
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Trotoar Koridor Weleri",
+      "agency_id": "ag-0013",
+      "nilai": 2427698999,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Musholla dan Penataan Bangunan dilingkungan Kantor Bupati Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 1458075186,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Jalan Jl. Rake Watuhumalang (Mutisari - Sikunang) (269) Kecamatan Watumalang/Kejajar KAB. WONOSOBO",
+      "agency_id": "ag-0029",
+      "nilai": 991911892,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan gedung dan bangunan kecamatan kendal",
+      "agency_id": "ag-0013",
+      "nilai": 881977649,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Los Pasar Ikan Lasem",
+      "agency_id": "ag-0022",
+      "nilai": 696963076,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP N 1 Selomerto",
+      "agency_id": "ag-0029",
+      "nilai": 394158566,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan Ruas Jalan Larangan-Lamuk Desa Pucungkerep",
+      "agency_id": "ag-0029",
+      "nilai": 348661000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan ruang Puskesmas Kepil 1",
+      "agency_id": "ag-0029",
+      "nilai": 271975025,
+      "tahun": 2022
+    }
+  ]
+}

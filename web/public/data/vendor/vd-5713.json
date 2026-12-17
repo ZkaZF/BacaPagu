@@ -1,0 +1,34 @@
+{
+  "id": "vd-5713",
+  "nama": "SARI INDAH PUTRI",
+  "n_kontrak": 3,
+  "total_nilai": 1201605720,
+  "rasio_rata_rata": 0.9507,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1201605720
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Makanan dan Minuman Diklat Prajabatan Gelombang VII dan VIII",
+      "agency_id": "ag-0007",
+      "nilai": 433441200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman Diklat Prajabatan Gelombang V dan VI",
+      "agency_id": "ag-0007",
+      "nilai": 433150500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Makanan dan Minuman Peserta dan Panitia Pembelajaran Klasikal serta Makanan dan Minuman Mentor Seminar Aktualisasi Pelatihan Dasar CPNS (8 angkatan)",
+      "agency_id": "ag-0007",
+      "nilai": 335014020,
+      "tahun": 2022
+    }
+  ]
+}

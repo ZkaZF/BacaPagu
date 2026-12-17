@@ -1,0 +1,39 @@
+{
+  "id": "vd-1731",
+  "nama": "CV. INDRAKILA",
+  "n_kontrak": 3,
+  "total_nilai": 852009385,
+  "rasio_rata_rata": 0.816,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 437408695
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 2,
+      "nilai": 414600690
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kemiri Kecamatan Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 437408695,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi/pemeliharaan saluran drainase/gorong-gorong Desa Krakal Kecamatan Alian ( dekat obyek wisata)",
+      "agency_id": "ag-0012",
+      "nilai": 232061275,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SMPN 1 Karanggayam 2 ruang (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 182539415,
+      "tahun": 2022
+    }
+  ]
+}

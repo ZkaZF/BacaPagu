@@ -1,0 +1,33 @@
+{
+  "id": "vd-4666",
+  "nama": "PT. BUMI MAS PERDANA",
+  "n_kontrak": 2,
+  "total_nilai": 10980978650,
+  "rasio_rata_rata": 0.8989,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 6971246000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 4009732650
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Zona Sanitary Landfill Baru TPA Ngronggo",
+      "agency_id": "ag-0032",
+      "nilai": 6971246000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja modal pembangunan Puskesmas Gondangrejo",
+      "agency_id": "ag-0011",
+      "nilai": 4009732650,
+      "tahun": 2020
+    }
+  ]
+}

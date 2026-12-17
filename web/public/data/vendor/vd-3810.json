@@ -1,0 +1,34 @@
+{
+  "id": "vd-3810",
+  "nama": "CV. TUNAS UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 2640038901,
+  "rasio_rata_rata": 0.9947,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 2640038901
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Tambak Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1398333330,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Balai Penyuluh Pertanian Kecamatan Sokaraja",
+      "agency_id": "ag-0002",
+      "nilai": 747000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Polsek Purwokerto Selatan Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 494705571,
+      "tahun": 2020
+    }
+  ]
+}

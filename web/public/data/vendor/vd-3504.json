@@ -1,0 +1,34 @@
+{
+  "id": "vd-3504",
+  "nama": "CV SOPO NYONO",
+  "n_kontrak": 3,
+  "total_nilai": 4064999433,
+  "rasio_rata_rata": 0.9306,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 4064999433
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Lingkungan SMA Taruna Nusantara",
+      "agency_id": "ag-0016",
+      "nilai": 1611222127,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Ngadirejo di Jalan Ds. Ngadirejo - Sidomulyo, Kec. Salaman (Bangunan atas)",
+      "agency_id": "ag-0016",
+      "nilai": 1516214477,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jembatan Salak di Ruas Jalan Borobudur-Bigaran",
+      "agency_id": "ag-0016",
+      "nilai": 937562829,
+      "tahun": 2019
+    }
+  ]
+}

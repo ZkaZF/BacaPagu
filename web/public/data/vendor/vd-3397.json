@@ -1,0 +1,58 @@
+{
+  "id": "vd-3397",
+  "nama": "CV. SETIA DUTA",
+  "n_kontrak": 7,
+  "total_nilai": 23672056514,
+  "rasio_rata_rata": 0.9856,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 7,
+      "nilai": 23672056514
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET 2 INDRAPRANA",
+      "agency_id": "ag-0002",
+      "nilai": 10965850862,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas II Sumpiuh",
+      "agency_id": "ag-0002",
+      "nilai": 4997500835,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan gedung perkantoran Puskesmas  Sumpiuh I (DBHCHT)",
+      "agency_id": "ag-0002",
+      "nilai": 3255000062,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Kemranjen Tahap I",
+      "agency_id": "ag-0002",
+      "nilai": 1859000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Pandak Raden",
+      "agency_id": "ag-0002",
+      "nilai": 999900755,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan karangmangu - Tipar",
+      "agency_id": "ag-0002",
+      "nilai": 998800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangbenda - Cikembulan",
+      "agency_id": "ag-0002",
+      "nilai": 596004000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-5885",
+  "nama": "zigma",
+  "n_kontrak": 3,
+  "total_nilai": 1429238046,
+  "rasio_rata_rata": 0.9863,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 1429238046
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pagar Rumah Singgah",
+      "agency_id": "ag-0005",
+      "nilai": 933475944,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Watutelenan",
+      "agency_id": "ag-0005",
+      "nilai": 292024244,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Gading Desa Jipangan kecamatan Banyudono (DBHCHT)",
+      "agency_id": "ag-0005",
+      "nilai": 203737858,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "vd-5367",
+  "nama": "PT. SARANABUDI PRAKARSARIPTA",
+  "n_kontrak": 9,
+  "total_nilai": 9162752450,
+  "rasio_rata_rata": 0.9389,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 5136234950
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 2329890920
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1696626580
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Manajemen Konstruksi (MK) Renovasi Stadion Jatidiri",
+      "agency_id": "ag-0036",
+      "nilai": 2531870000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Konsultan Perencanaan Kegiatan Pembangunan Masjid Agung Karanganyar",
+      "agency_id": "ag-0011",
+      "nilai": 1696626580,
+      "tahun": 2019
+    },
+    {
+      "nama": "Manajemen Konstruksi Pekerjaan Pembangunan Gedung 12 Lantai Tahap 1",
+      "agency_id": "ag-0033",
+      "nilai": 1475255490,
+      "tahun": 2023
+    },
+    {
+      "nama": "Manajemen Konstruksi (MK) Renovasi Stadion Jatidiri Tahap VI",
+      "agency_id": "ag-0036",
+      "nilai": 1425940450,
+      "tahun": 2022
+    },
+    {
+      "nama": "Manajemen Konstruksi (MK) Renovasi Stadion Jatidiri Tahap V",
+      "agency_id": "ag-0036",
+      "nilai": 1178424500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Dokumen Business Plan Kawasan Kota Lama",
+      "agency_id": "ag-0033",
+      "nilai": 301394500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Pembuatan Data Kebijakan Pengelolaan Bangunan Cagar Budaya",
+      "agency_id": "ag-0033",
+      "nilai": 207339000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Dokumen Rencana Pencegahan dan Peningkatan Kualitas Permukiman Kumuh Perkotaan Kumuh (RP2KPKPK) dan Draft Perwal Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 197027930,
+      "tahun": 2021
+    },
+    {
+      "nama": "Materi & Pendampingan Sosialisasi Perda RTBL Kota Lama",
+      "agency_id": "ag-0033",
+      "nilai": 148874000,
+      "tahun": 2019
+    }
+  ]
+}

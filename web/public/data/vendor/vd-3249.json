@@ -1,0 +1,34 @@
+{
+  "id": "vd-3249",
+  "nama": "CV SANDI BUANA",
+  "n_kontrak": 3,
+  "total_nilai": 2596401100,
+  "rasio_rata_rata": 0.9692,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 2596401100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "(Belanja Natura dan Pakan - Natura) Pengadaan Cadangan Pangan Pemerintah Kabupaten/Kota (Tender Ulang).",
+      "agency_id": "ag-0033",
+      "nilai": 1061902250,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Natura dan Pakan-Natura(Pengadaan beras ATM dan Beras Cadangan Pangan)",
+      "agency_id": "ag-0033",
+      "nilai": 932698850,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan Pangan",
+      "agency_id": "ag-0033",
+      "nilai": 601800000,
+      "tahun": 2020
+    }
+  ]
+}

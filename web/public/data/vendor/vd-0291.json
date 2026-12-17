@@ -1,0 +1,81 @@
+{
+  "id": "vd-0291",
+  "nama": "CV. ADI PURA",
+  "n_kontrak": 10,
+  "total_nilai": 5165477662,
+  "rasio_rata_rata": 0.8833,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 9,
+      "nilai": 4704062420
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 461415242
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang kelas Tingkat Kerusakan Minimal Sedang Paket 1 (SMP Negeri 2,SMP Negeri 10 dan SMP Negeri 24 Surakarta)- DAK",
+      "agency_id": "ag-0034",
+      "nilai": 1072966916,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Rehab Korwil Kecamatan Banjarsari dan Kecamatan Laweyan",
+      "agency_id": "ag-0034",
+      "nilai": 767933569,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Konstruksi Penataan Taman Cerdas",
+      "agency_id": "ag-0034",
+      "nilai": 747777920,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Rusun Mangkubumen",
+      "agency_id": "ag-0034",
+      "nilai": 550497826,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan dan Perawatan Rutin Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 461415242,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja jasa servis dan suku cadang road sweeper dan alat berat",
+      "agency_id": "ag-0034",
+      "nilai": 439982455,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Pavingisasi Jalan (Mulwo Selatan dan Mulwo Tengah I,II,III,IV dan Gang Buntu)",
+      "agency_id": "ag-0034",
+      "nilai": 331921981,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Cor Beton Jalan Desa, Pavingisasi Blok RT 01/RW 04, Perbaikan Saluran Dan MCK",
+      "agency_id": "ag-0034",
+      "nilai": 324744251,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan tutup saluran,Pavingisasi jalan RW 10 (2 RT), RW 03, RW 04 dan RW 05,Perbaikan jalan rabat beton RW 05",
+      "agency_id": "ag-0034",
+      "nilai": 235323874,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG SDN CENGKLIK TAHAP III",
+      "agency_id": "ag-0034",
+      "nilai": 232913628,
+      "tahun": 2020
+    }
+  ]
+}

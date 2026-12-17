@@ -1,0 +1,40 @@
+{
+  "id": "vd-4249",
+  "nama": "karya muda",
+  "n_kontrak": 4,
+  "total_nilai": 916823923,
+  "rasio_rata_rata": 0.7638,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 4,
+      "nilai": 916823923
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I BRANGKAL",
+      "agency_id": "ag-0011",
+      "nilai": 303733660,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung kantor (Balai Penyuluh KB Kec Karangpandan)",
+      "agency_id": "ag-0011",
+      "nilai": 272590329,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I MINDI",
+      "agency_id": "ag-0011",
+      "nilai": 178250498,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I DUYUNG",
+      "agency_id": "ag-0011",
+      "nilai": 162249436,
+      "tahun": 2019
+    }
+  ]
+}

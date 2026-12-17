@@ -1,40 +1,40 @@
 {
   "id": "vd-0170",
-  "nama": "CV. ARSHANDY BERKAH MAKMUR",
+  "nama": "BUMI PERKASA NUSANTARA",
   "n_kontrak": 4,
-  "total_nilai": 2399351000,
-  "rasio_rata_rata": 0.7592,
+  "total_nilai": 4182646487,
+  "rasio_rata_rata": 0.9225,
   "instansi": [
     {
-      "agency_id": "ag-0020",
+      "agency_id": "ag-0012",
       "n": 4,
-      "nilai": 2399351000
+      "nilai": 4182646487
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karangjengkol Kecamatan Kutasari",
-      "agency_id": "ag-0020",
-      "nilai": 752288000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Saluran Drainase Koridor Jalan Mayjend Sutoyo",
+      "agency_id": "ag-0012",
+      "nilai": 2879630901,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Binangun Kecamatan Mrebet",
-      "agency_id": "ag-0020",
-      "nilai": 715802000,
-      "tahun": 2023
+      "nama": "Pembangunan Pusat Kesehatan Hewan Gombong",
+      "agency_id": "ag-0012",
+      "nilai": 525726526,
+      "tahun": 2022
     },
     {
-      "nama": "Perluasan SPAM Perpipaan Perdesaan Desa Kradenan Kecamatan Mrebet",
-      "agency_id": "ag-0020",
-      "nilai": 599947000,
-      "tahun": 2023
+      "nama": "Belanja sarpras budidaya ikan bagi Pokdakan di Kec. Puring",
+      "agency_id": "ag-0012",
+      "nilai": 400665483,
+      "tahun": 2022
     },
     {
-      "nama": "Perluasan SPAM Perpipaan Perdesaan Desa Lamuk Kecamatan Kejobong",
-      "agency_id": "ag-0020",
-      "nilai": 331314000,
-      "tahun": 2023
+      "nama": "Rehabilitasi Ruang Kelas SMPN 1 Kuwarasan (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 376623577,
+      "tahun": 2021
     }
   ]
 }

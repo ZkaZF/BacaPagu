@@ -1,0 +1,51 @@
+{
+  "id": "vd-0440",
+  "nama": "CV.ANDALAN BANGUN KARYA",
+  "n_kontrak": 5,
+  "total_nilai": 5881069519,
+  "rasio_rata_rata": 0.9385,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 4079174519
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 1801895000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Serayularangan - Sangkanayu",
+      "agency_id": "ag-0020",
+      "nilai": 1801895000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kelurahan Karangwangkal Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1234567901,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat Kesenian Tradisional",
+      "agency_id": "ag-0002",
+      "nilai": 1183559931,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pejogol - Sudimara Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 898193201,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sokawera - Karangnanas",
+      "agency_id": "ag-0002",
+      "nilai": 762853486,
+      "tahun": 2019
+    }
+  ]
+}

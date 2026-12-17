@@ -1,0 +1,34 @@
+{
+  "id": "vd-3530",
+  "nama": "SUGRIWO SUBALI, CV",
+  "n_kontrak": 3,
+  "total_nilai": 12301949619,
+  "rasio_rata_rata": 0.8149,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 12301949619
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sumbaga - Cawitali Kec. Bumijawa (No. Ruas 42)",
+      "agency_id": "ag-0026",
+      "nilai": 5519350313,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sumbaga - Sokatengah Kec. Bumijawa (Lanjutan)",
+      "agency_id": "ag-0026",
+      "nilai": 3714575738,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Capar - Padasari Kec. Jatinegara (No. Ruas 133)",
+      "agency_id": "ag-0026",
+      "nilai": 3068023568,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0930",
+  "nama": "CV. BINTANG MAHARDIKA",
+  "n_kontrak": 3,
+  "total_nilai": 1860161942,
+  "rasio_rata_rata": 0.9024,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 1860161942
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Maarif Tlogomulyo",
+      "agency_id": "ag-0027",
+      "nilai": 952982706,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP Jamiyytut Tholibin Kandangan",
+      "agency_id": "ag-0027",
+      "nilai": 630976732,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN KERUSAKAN SEDANG/BERAT  SD NEGERI LUNGGE (APBD)",
+      "agency_id": "ag-0027",
+      "nilai": 276202504,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "vd-3843",
+  "nama": "CV USTRAINDO",
+  "n_kontrak": 9,
+  "total_nilai": 14028903228,
+  "rasio_rata_rata": 0.9798,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 9,
+      "nilai": 14028903228
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Embung Poktan Marsudi Tani Desa Kalibareng Kec. Patean Kab. Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 3479131735,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Kios dan Los Pasar Limbangan",
+      "agency_id": "ag-0013",
+      "nilai": 2735000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jalan Lainnya Pembangunan Jalan Lingkungan dan Drainase Lingkungan (DAK Integrasi)",
+      "agency_id": "ag-0013",
+      "nilai": 2617580029,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Wonorejo Desa Kedungsuren Kecamatan Kaliwungu Selatan",
+      "agency_id": "ag-0013",
+      "nilai": 2358750000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Donomerto - Gentinggunung (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 1266953969,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Mulyosari  Kecamatan Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 551200508,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Pagersari - Selo - Curugsewu (DBHCHT)",
+      "agency_id": "ag-0013",
+      "nilai": 489589040,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SDN 1 Tirtomulyo Kecamatan Plantungan",
+      "agency_id": "ag-0013",
+      "nilai": 285600967,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Saluran Guci DI Guci Desa Pesaren Kecamatan Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 245096980,
+      "tahun": 2019
+    }
+  ]
+}

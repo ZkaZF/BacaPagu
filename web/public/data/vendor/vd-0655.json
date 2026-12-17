@@ -1,0 +1,64 @@
+{
+  "id": "vd-0655",
+  "nama": "CV. AS TIGA PUTRA",
+  "n_kontrak": 8,
+  "total_nilai": 21686438120,
+  "rasio_rata_rata": 0.9831,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 8,
+      "nilai": 21686438120
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Sumbang - Wanawisata",
+      "agency_id": "ag-0002",
+      "nilai": 8645000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Sungai Serayu Pegalongan - Mandirancan Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 4500000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan berkala/Rehabilitasi Jalan Patikraja - Kebasen",
+      "agency_id": "ag-0002",
+      "nilai": 4170000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungwuluh Lor - Panusupan Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 1054155835,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Cerukan Kapal",
+      "agency_id": "ag-0002",
+      "nilai": 981335448,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Karanggedang - Nusadadi",
+      "agency_id": "ag-0002",
+      "nilai": 897919899,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sirau - Nusamangir",
+      "agency_id": "ag-0002",
+      "nilai": 795817821,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kalibagor - Pekaja Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 642209117,
+      "tahun": 2019
+    }
+  ]
+}

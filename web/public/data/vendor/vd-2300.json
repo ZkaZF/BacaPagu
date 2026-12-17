@@ -1,0 +1,76 @@
+{
+  "id": "vd-2300",
+  "nama": "CV.MARGA JAYA",
+  "n_kontrak": 10,
+  "total_nilai": 21517900758,
+  "rasio_rata_rata": 0.9738,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 21517900758
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Rehabilitasi Medik",
+      "agency_id": "ag-0005",
+      "nilai": 3906529149,
+      "tahun": 2021
+    },
+    {
+      "nama": "Renovasi Gedung Labkes",
+      "agency_id": "ag-0005",
+      "nilai": 3550000178,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Puskesmas Wonosegoro - Pembangunan Puskesmas",
+      "agency_id": "ag-0005",
+      "nilai": 3154405659,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi Gedung untuk Mall Pelayanan Publik",
+      "agency_id": "ag-0005",
+      "nilai": 2900073447,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kacangan-Kedungrejo (Lanjutan)",
+      "agency_id": "ag-0005",
+      "nilai": 2097000310,
+      "tahun": 2021
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Musuk - Keposong",
+      "agency_id": "ag-0005",
+      "nilai": 1959269223,
+      "tahun": 2020
+    },
+    {
+      "nama": "Relokasi Pasar Nogosari Tahap III - DID",
+      "agency_id": "ag-0005",
+      "nilai": 1497771349,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Cepresan-Kemusu",
+      "agency_id": "ag-0005",
+      "nilai": 1438495295,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Wakil Bupati",
+      "agency_id": "ag-0005",
+      "nilai": 654075148,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Ngudi Cukup Desa Teter Kecamatan Simo (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 360281000,
+      "tahun": 2019
+    }
+  ]
+}

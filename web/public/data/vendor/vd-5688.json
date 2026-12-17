@@ -1,0 +1,101 @@
+{
+  "id": "vd-5688",
+  "nama": "sahabat berkarya bersama",
+  "n_kontrak": 16,
+  "total_nilai": 77610828508,
+  "rasio_rata_rata": 0.8914,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 4,
+      "nilai": 32722717948
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 17293766183
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 9015985145
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 8880579612
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 5777779620
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 3920000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Islamic Center Kab. Batang (Lanjutan)",
+      "agency_id": "ag-0003",
+      "nilai": 12272397300,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Bandar - Tulis Kecamatan Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 10222222222,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Doplang-Mlilir (No. Ruas 26) -DAK",
+      "agency_id": "ag-0023",
+      "nilai": 6222222222,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JL. KARANGASEM - SUMBERAGUNG R. 3 ( BANPROV 2019 )",
+      "agency_id": "ag-0009",
+      "nilai": 6184577773,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Peningkatan/Rehabilitasi IPLT",
+      "agency_id": "ag-0026",
+      "nilai": 5777779620,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Gedung Radiologi dan Laboratorium (Lanjutan) (Fisik) (Silpa DAK)",
+      "agency_id": "ag-0003",
+      "nilai": 5450320649,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jl. Argoboga Kec. Argomulyo Kota Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 4972688000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi dan Rekonstruksi Jalan Timbang - Tersono",
+      "agency_id": "ag-0003",
+      "nilai": 4777777777,
+      "tahun": 2022
+    },
+    {
+      "nama": "Dekontaminasi udara ruang operasi (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 3920000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung PLUT",
+      "agency_id": "ag-0023",
+      "nilai": 3424320000,
+      "tahun": 2022
+    }
+  ]
+}

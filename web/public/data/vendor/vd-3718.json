@@ -1,0 +1,39 @@
+{
+  "id": "vd-3718",
+  "nama": "CV. TIMBUL JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 7891475744,
+  "rasio_rata_rata": 0.9371,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 6891145457
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1000330287
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Doplang - Kunduran Kec. Jati/Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 5573700000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sukorejo - Kalangan",
+      "agency_id": "ag-0004",
+      "nilai": 1317445457,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ds. Dadapmulyo - Ds. Babaktulung - Ds. Baturno Kec. Sarang",
+      "agency_id": "ag-0022",
+      "nilai": 1000330287,
+      "tahun": 2020
+    }
+  ]
+}

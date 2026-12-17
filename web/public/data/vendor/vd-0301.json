@@ -1,0 +1,91 @@
+{
+  "id": "vd-0301",
+  "nama": "CV. ADITYA",
+  "n_kontrak": 14,
+  "total_nilai": 17616074210,
+  "rasio_rata_rata": 0.853,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 13542616257
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 6,
+      "nilai": 2733074351
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 892790115
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 447593487
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cikerang - Panikel (Nomor Ruas 558) Kec. Kampung Laut (BANKEU)",
+      "agency_id": "ag-0007",
+      "nilai": 7250672938,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Sadabumi - Jambu (Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 2488724537,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kubangkangkung - Ujungmanik (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 1906500059,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi GOR Pesantenan Kab. Pati.",
+      "agency_id": "ag-0017",
+      "nilai": 1048877033,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan (Rigid)  Kesugihan - Pesanggrahan (Kesugihan)",
+      "agency_id": "ag-0007",
+      "nilai": 948477615,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Pesanggrahan - Bulupayung(77)(Kesugihan)",
+      "agency_id": "ag-0007",
+      "nilai": 948241108,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Jogoboyo Kecamatan Purwodadi",
+      "agency_id": "ag-0021",
+      "nilai": 655825519,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang - SMPN 1 PUCAKWANGI",
+      "agency_id": "ag-0017",
+      "nilai": 473413206,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Jaringan Irigasi D.I. Siwesi",
+      "agency_id": "ag-0027",
+      "nilai": 447593487,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Kedungwinong 01 (rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang dan rehabilitasi toilet (jamban) dengan tingkat kerusakan minimal sedang beserta sanitasinya)",
+      "agency_id": "ag-0017",
+      "nilai": 372879280,
+      "tahun": 2021
+    }
+  ]
+}

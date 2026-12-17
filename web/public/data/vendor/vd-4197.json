@@ -1,0 +1,46 @@
+{
+  "id": "vd-4197",
+  "nama": "JAYA AGUNG",
+  "n_kontrak": 5,
+  "total_nilai": 2385874484,
+  "rasio_rata_rata": 0.8814,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 5,
+      "nilai": 2385874484
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang Yang Akan Diserahkan Kepada Masyarakat (Paket budidaya lele dikolam terpal)",
+      "agency_id": "ag-0014",
+      "nilai": 885000202,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Stadion Trikoyo",
+      "agency_id": "ag-0014",
+      "nilai": 543000140,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 8",
+      "agency_id": "ag-0014",
+      "nilai": 426682844,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Lapangan Tenis Dodiklatpur",
+      "agency_id": "ag-0014",
+      "nilai": 276000298,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Dan Jembatan Paket 27",
+      "agency_id": "ag-0014",
+      "nilai": 255191000,
+      "tahun": 2020
+    }
+  ]
+}

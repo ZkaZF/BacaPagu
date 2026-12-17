@@ -1,0 +1,40 @@
+{
+  "id": "vd-1562",
+  "nama": "CV GRIYA ARTHA CONSTRUCTION",
+  "n_kontrak": 4,
+  "total_nilai": 2114790692,
+  "rasio_rata_rata": 0.968,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 2114790692
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 867610997,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Lumbir",
+      "agency_id": "ag-0002",
+      "nilai": 586827169,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan IPAL/TS Komunal Desa Wiradadi Kec. Sokaraja",
+      "agency_id": "ag-0002",
+      "nilai": 456956665,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Individual Kec. Baturraden",
+      "agency_id": "ag-0002",
+      "nilai": 203395861,
+      "tahun": 2020
+    }
+  ]
+}

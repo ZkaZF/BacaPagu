@@ -1,0 +1,151 @@
+{
+  "id": "vd-3344",
+  "nama": "cv sekar bangun mandiri",
+  "n_kontrak": 28,
+  "total_nilai": 13251831994,
+  "rasio_rata_rata": 0.8713,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 4203727144
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 1518630850
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 1069067120
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 1058487901
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 845309874
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 732784805
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 609820200
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 577135100
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 527793640
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 465258780
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 382800000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 334950000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 321667500
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 216480000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 199774080
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 188145000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Cadangan Pangan (Gabah) Pemerintah Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 1941069000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGADAAN BAHAN MAKAN PASIEN ( BAHAN MAKAN KERING )",
+      "agency_id": "ag-0006",
+      "nilai": 732784805,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Tender Belanja  Bahan Pembersih  RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 723582500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Makanan dan Minuman Pasien ( Kering )",
+      "agency_id": "ag-0036",
+      "nilai": 689169708,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sarana Budidaya Ikan Gurami, Nila dan Lele",
+      "agency_id": "ag-0002",
+      "nilai": 577135100,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pakaian Dinas dan Atributnya",
+      "agency_id": "ag-0015",
+      "nilai": 570586500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Snack, Makanan dan Minum Pegawai",
+      "agency_id": "ag-0019",
+      "nilai": 559182501,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Ambulans Puskesmas Mungkid",
+      "agency_id": "ag-0016",
+      "nilai": 551500000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja barang/material untuk TMMD Desa Kedungsari Kecamatan Gebog",
+      "agency_id": "ag-0015",
+      "nilai": 524878750,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Paket Budidaya Lele",
+      "agency_id": "ag-0035",
+      "nilai": 513192000,
+      "tahun": 2019
+    }
+  ]
+}

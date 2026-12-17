@@ -1,0 +1,46 @@
+{
+  "id": "vd-2578",
+  "nama": "CV. NARESWARA",
+  "n_kontrak": 5,
+  "total_nilai": 912335111,
+  "rasio_rata_rata": 0.9872,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 5,
+      "nilai": 912335111
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Pengawasan DAK Fisik Gedung IKM Center",
+      "agency_id": "ag-0030",
+      "nilai": 194148350,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi - Konsultansi Pengawasan Fisik Pembangunan Shelter Ngesengan",
+      "agency_id": "ag-0030",
+      "nilai": 193200761,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan Kolam Renang",
+      "agency_id": "ag-0030",
+      "nilai": 192819000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultasi Pengawasan Pembangunan Gedung Inspektorat Kota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 174207000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Rehab Puskesmas Magelang Utara",
+      "agency_id": "ag-0030",
+      "nilai": 157960000,
+      "tahun": 2021
+    }
+  ]
+}

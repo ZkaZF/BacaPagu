@@ -1,0 +1,40 @@
+{
+  "id": "vd-4523",
+  "nama": "PT. ANUGRAH KARYA INDONESIA",
+  "n_kontrak": 4,
+  "total_nilai": 3089872620,
+  "rasio_rata_rata": 0.9691,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 3089872620
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Karoseri Mobil Puskesmas Keliling (DAK TA. 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 899750420,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Karoseri Kendaraan Bermotor Khusus Mobil Ambulance dan Pengadaan Karoseri Mobil Jenazah Puskesmas (DID TA. 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 802900000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Karoseri Mobil Ambulans Emergency (118) dan Ambulans Transport",
+      "agency_id": "ag-0009",
+      "nilai": 716322200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Karoseri Mobil Ambulance Rumah Sakit dan Pengadaan Karoseri Mobil Puskesmas Keliling (DBHCHT TA 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 670900000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-0935",
+  "nama": "CV. BINTANG PERDANA JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 9514337000,
+  "rasio_rata_rata": 0.8389,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 6,
+      "nilai": 9514337000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Mulur-Cabeyan",
+      "agency_id": "ag-0025",
+      "nilai": 2465143000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Baki - Pajang",
+      "agency_id": "ag-0025",
+      "nilai": 1864881000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Mulur - Cabeyan",
+      "agency_id": "ag-0025",
+      "nilai": 1555912000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ambil-ambil - Tanjung",
+      "agency_id": "ag-0025",
+      "nilai": 1490805000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngreco - Karangwuni",
+      "agency_id": "ag-0025",
+      "nilai": 1444135000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ngemplak - Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 693461000,
+      "tahun": 2021
+    }
+  ]
+}

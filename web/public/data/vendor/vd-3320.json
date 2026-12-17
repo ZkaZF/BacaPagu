@@ -1,0 +1,40 @@
+{
+  "id": "vd-3320",
+  "nama": "CV SATYA",
+  "n_kontrak": 4,
+  "total_nilai": 2248897585,
+  "rasio_rata_rata": 0.8462,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2248897585
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jetis - Tambangan (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 840000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SMP Islam Caruy Cipari (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 638195179,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Kesugihan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 414194000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan PSU Relokasi Bencana di Desa Cibeunying Kec. Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 356508406,
+      "tahun": 2021
+    }
+  ]
+}

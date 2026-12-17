@@ -1,0 +1,40 @@
+{
+  "id": "vd-4224",
+  "nama": "KARSA KARYA UTAMA",
+  "n_kontrak": 4,
+  "total_nilai": 3247806258,
+  "rasio_rata_rata": 0.9789,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 3247806258
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Mr. Iskandar Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1360053976,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jalan Agil Kusumodiyo",
+      "agency_id": "ag-0004",
+      "nilai": 844484838,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Pakis - Bangsri Kec. Blora/Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 775400258,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Laboratorium Komputer SMPN 1 Cepu (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 267867186,
+      "tahun": 2021
+    }
+  ]
+}

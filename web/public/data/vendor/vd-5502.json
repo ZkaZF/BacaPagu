@@ -1,0 +1,64 @@
+{
+  "id": "vd-5502",
+  "nama": "PT TAWAKAL TSANI MAKMUR",
+  "n_kontrak": 8,
+  "total_nilai": 33908650823,
+  "rasio_rata_rata": 0.988,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 8,
+      "nilai": 33908650823
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Kalijambe - Cacaban Lor (109)",
+      "agency_id": "ag-0021",
+      "nilai": 8930401535,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan ruas Bubutan - Watukuro (38) Kecamatan Purwodadi, Kabupaten Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 3960096747,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Material Campuran Aspal Panas (CAP) Paket 1",
+      "agency_id": "ag-0021",
+      "nilai": 3876482085,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karangduwur - Winong (13) Lanjutan Kecamatan Kemiri, Kabupaten Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 3733239809,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tamansari - Sidomulyo",
+      "agency_id": "ag-0021",
+      "nilai": 3596780494,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Material Campuran Aspal Panas (CAP) Paket 1",
+      "agency_id": "ag-0021",
+      "nilai": 3467345566,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tentara Pelajar (60)",
+      "agency_id": "ag-0021",
+      "nilai": 3369584608,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material Campuran Aspal Panas (CAP)",
+      "agency_id": "ag-0021",
+      "nilai": 2974719979,
+      "tahun": 2019
+    }
+  ]
+}

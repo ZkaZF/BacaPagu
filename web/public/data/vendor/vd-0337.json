@@ -1,27 +1,38 @@
 {
   "id": "vd-0337",
-  "nama": "CV. CENDANA",
-  "n_kontrak": 2,
-  "total_nilai": 10251393748,
-  "rasio_rata_rata": 0.988,
+  "nama": "CV. Agung Wijaya Putra",
+  "n_kontrak": 3,
+  "total_nilai": 1100534447,
+  "rasio_rata_rata": 0.8281,
   "instansi": [
     {
-      "agency_id": "ag-0021",
+      "agency_id": "ag-0016",
       "n": 2,
-      "nilai": 10251393748
+      "nilai": 772635251
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 327899196
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan/Revitalisasi Pasar Pituruh",
-      "agency_id": "ag-0021",
-      "nilai": 9685779642,
-      "tahun": 2023
+      "nama": "Belanja Modal Rehabilitasi Sedang/Berat Ruang Kelas Sekolah (SMPN 2 Grabag)",
+      "agency_id": "ag-0016",
+      "nilai": 415314681,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirto Mulyo)",
-      "agency_id": "ag-0021",
-      "nilai": 565614106,
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Ngadirojo Secang (Paket 7)",
+      "agency_id": "ag-0016",
+      "nilai": 357320570,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Terminal Tipe B Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 327899196,
       "tahun": 2023
     }
   ]

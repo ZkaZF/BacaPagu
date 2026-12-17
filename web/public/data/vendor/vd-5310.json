@@ -1,0 +1,34 @@
+{
+  "id": "vd-5310",
+  "nama": "PT. RAJA LEMBU PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 9206074050,
+  "rasio_rata_rata": 0.9721,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 9206074050
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar",
+      "agency_id": "ag-0024",
+      "nilai": 5179951000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar - Belanja Hibah Barang",
+      "agency_id": "ag-0024",
+      "nilai": 3502540250,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar (Ternak Sapi Potong)",
+      "agency_id": "ag-0024",
+      "nilai": 523582800,
+      "tahun": 2022
+    }
+  ]
+}

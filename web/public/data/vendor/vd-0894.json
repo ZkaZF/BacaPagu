@@ -1,0 +1,96 @@
+{
+  "id": "vd-0894",
+  "nama": "CV. BIMA JAYA",
+  "n_kontrak": 12,
+  "total_nilai": 5061470729,
+  "rasio_rata_rata": 0.9593,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 6,
+      "nilai": 3228945578
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 696025834
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 543640000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 312870345
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 279988972
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan  Desa Srinahan Kec.Kesesi",
+      "agency_id": "ag-0018",
+      "nilai": 884385702,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Melalui Penambahan Kapasitas dan atau Volume dari Sarpras SPAM Terbangun Desa Bulaksari",
+      "agency_id": "ag-0018",
+      "nilai": 541143097,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Tunjungsari",
+      "agency_id": "ag-0018",
+      "nilai": 490020034,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sumur Bor Desa Sokoyoso Kec.Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 489918966,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Bor Desa Bondansari Kec.Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 455671208,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarpras Air Bersih Ponpes Fathkul Ulum Kel.Simbang Kulon Kec.Buaran",
+      "agency_id": "ag-0018",
+      "nilai": 367806571,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan SPAM Desa MERAK Kecamatan Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 348229174,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa HARJOWINANGUN Kecamatan Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 347796660,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sumur Bor dan Tower Air untuk Kelompok Masyarakat KSM tirta berkah, Wonolopo, Mijen, Kota Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 312870345,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sarana Prasarana Air Minum Kelurahan Wonolopo Kec Mijen Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 279988972,
+      "tahun": 2021
+    }
+  ]
+}

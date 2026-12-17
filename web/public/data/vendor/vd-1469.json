@@ -1,0 +1,63 @@
+{
+  "id": "vd-1469",
+  "nama": "CV GAMA CITRA MANDIRI",
+  "n_kontrak": 7,
+  "total_nilai": 5137022189,
+  "rasio_rata_rata": 0.966,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 6,
+      "nilai": 4658831765
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 478190424
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN PRAMUKA KEC.CEPU KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 2407796736,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab pukesmas Kapuan (DBHCHT)",
+      "agency_id": "ag-0004",
+      "nilai": 480000212,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Kontruksi Jalan Penataan Permukiman Kumuh (Kelurahan Bandengan)",
+      "agency_id": "ag-0013",
+      "nilai": 478190424,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Getas Kecamatan Cepu (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 475036445,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Kapuan Kecamatan Cepu (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 473559540,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan Desa Cabeyan Kecamatan Cepu (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 472438291,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Kelurahan Ngroto Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 350000541,
+      "tahun": 2022
+    }
+  ]
+}

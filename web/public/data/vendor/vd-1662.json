@@ -1,45 +1,58 @@
 {
   "id": "vd-1662",
-  "nama": "TININDO JAYA",
-  "n_kontrak": 4,
-  "total_nilai": 3184538987,
-  "rasio_rata_rata": 0.8836,
+  "nama": "cv. hidayah baru",
+  "n_kontrak": 7,
+  "total_nilai": 8114253615,
+  "rasio_rata_rata": 0.996,
   "instansi": [
     {
-      "agency_id": "ag-0014",
-      "n": 2,
-      "nilai": 2054885000
-    },
-    {
-      "agency_id": "ag-0036",
-      "n": 2,
-      "nilai": 1129653987
+      "agency_id": "ag-0008",
+      "n": 7,
+      "nilai": 8114253615
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan  Gedung Tempat Kerja-Bangunan Gedung Kantor - Pemeliharaan Gedung Tidak Bertingkat - Rehabilitasi Sedang/Berat Ruang Kelas Sekolah (DAU Spesifik Grand) Paket 1",
-      "agency_id": "ag-0014",
-      "nilai": 1574028000,
-      "tahun": 2023
+      "nama": "pembangunan gudang garam nasional",
+      "agency_id": "ag-0008",
+      "nilai": 2492256217,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi kolam atau bak pemijahan/induk/pakan alami/tandon di Loka Janti (DAK)",
-      "agency_id": "ag-0036",
-      "nilai": 670829389,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Sasak Mutihkulon - Jepara ( Lanjutan )",
+      "agency_id": "ag-0008",
+      "nilai": 1450645891,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Kantor Kecamatan Delanggu",
-      "agency_id": "ag-0014",
-      "nilai": 480857000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Raji - Turirejo Kec. Demak Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 998069553,
+      "tahun": 2019
     },
     {
-      "nama": "Hibah Penanganan Kawasan Permukiman Kumuh (BKM Kismoyoso Makmur)",
-      "agency_id": "ag-0036",
-      "nilai": 458824598,
-      "tahun": 2023
+      "nama": "Betonisasi Jalan Antar Desa Mutih Kulon - Kendalasem Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 996551221,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehhabilitasi Afvour Kec. Gajah (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 992298213,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Megonten - Babad Kab. Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 797888866,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Pelayaran Buyaran",
+      "agency_id": "ag-0008",
+      "nilai": 386543654,
+      "tahun": 2020
     }
   ]
 }

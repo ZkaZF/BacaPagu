@@ -1,0 +1,34 @@
+{
+  "id": "vd-3787",
+  "nama": "CV. TRISULA PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 1975349433,
+  "rasio_rata_rata": 0.981,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 1975349433
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Masjid Jami",
+      "agency_id": "ag-0029",
+      "nilai": 858125049,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi  Aspal Ruas Jalan No.173 (Beran - Rimpak)",
+      "agency_id": "ag-0029",
+      "nilai": 625109990,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Manggis -Tlogogudang (255)",
+      "agency_id": "ag-0029",
+      "nilai": 492114394,
+      "tahun": 2022
+    }
+  ]
+}

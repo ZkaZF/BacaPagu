@@ -1,0 +1,40 @@
+{
+  "id": "vd-4109",
+  "nama": "GANESAPUTRA",
+  "n_kontrak": 4,
+  "total_nilai": 2092016087,
+  "rasio_rata_rata": 0.974,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 2092016087
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Jambearum - Wonosari",
+      "agency_id": "ag-0013",
+      "nilai": 872863305,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian suku cadang alat berat beserta jasa pemasangannya",
+      "agency_id": "ag-0013",
+      "nilai": 494351200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Puguh - Pekuncen (DBHCHT)",
+      "agency_id": "ag-0013",
+      "nilai": 484800886,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Bendung  Kepil Desa Damarjati Kecamatan Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 240000696,
+      "tahun": 2019
+    }
+  ]
+}

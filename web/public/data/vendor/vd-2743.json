@@ -1,0 +1,39 @@
+{
+  "id": "vd-2743",
+  "nama": "CV. PELANGI KONSTRUKSI",
+  "n_kontrak": 3,
+  "total_nilai": 773454623,
+  "rasio_rata_rata": 0.8514,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 507532623
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 265922000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 2 KALIORI (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 275214622,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan toilet (jamban) beserta sanitasinya SMP N 1 Kalijambe DAK SMP 2023",
+      "agency_id": "ag-0024",
+      "nilai": 265922000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang perpustakaan dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 3 KRAGAN (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 232318001,
+      "tahun": 2023
+    }
+  ]
+}

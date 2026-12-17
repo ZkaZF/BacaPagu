@@ -1,0 +1,74 @@
+{
+  "id": "vd-4066",
+  "nama": "Duta Rejosari1",
+  "n_kontrak": 8,
+  "total_nilai": 4802215713,
+  "rasio_rata_rata": 0.8536,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 2806847668
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1735918758
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 259449287
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Puskesmas Jati",
+      "agency_id": "ag-0015",
+      "nilai": 1825073640,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Negeri 1 Jepon Kab. Blora",
+      "agency_id": "ag-0036",
+      "nilai": 787765217,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung Kantor BILK",
+      "agency_id": "ag-0036",
+      "nilai": 531579850,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung Kantor BILK",
+      "agency_id": "ag-0036",
+      "nilai": 416573691,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Balai Penyuluh Pertanian (BPP) Kecamatan Gebog (DAK)",
+      "agency_id": "ag-0015",
+      "nilai": 356173608,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor dan Belanja Bangunan Gedung Industri",
+      "agency_id": "ag-0015",
+      "nilai": 337854061,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembuatan Kandang Ternak Kambing",
+      "agency_id": "ag-0015",
+      "nilai": 287746359,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Batang 3",
+      "agency_id": "ag-0003",
+      "nilai": 259449287,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-3889",
+  "nama": "CV. WAHYU DANA",
+  "n_kontrak": 3,
+  "total_nilai": 1946342772,
+  "rasio_rata_rata": 0.9932,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 1946342772
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan desa Srobyong Kec. Mlonggo Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 692997030,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Desa Bumiharjo Kec. Keling Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 654977486,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Kematian Ibu dan Stunting Desa Bulakbaru Kec. Kedung Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 598368256,
+      "tahun": 2021
+    }
+  ]
+}

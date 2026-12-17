@@ -1,0 +1,101 @@
+{
+  "id": "vd-1288",
+  "nama": "CV. DIPOMAN",
+  "n_kontrak": 15,
+  "total_nilai": 40326174377,
+  "rasio_rata_rata": 0.9499,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 6,
+      "nilai": 18633765798
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 9998517371
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 4881218869
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 3339402574
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1745482765
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 1727787000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Daleman - Sumurarum",
+      "agency_id": "ag-0016",
+      "nilai": 6674873603,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Perkotaan - Kawasan Jl. Diponegoro",
+      "agency_id": "ag-0030",
+      "nilai": 6321672567,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Wringinputih - Penawangan (No Ruas 11) Kecamatan Bergas Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 4881218869,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 1- Jl. Beringin II, Jl. Beringin IV, Jl. Apel Timur, Jl. Sunan Kalijaga dan Jl. Ciliwung I",
+      "agency_id": "ag-0030",
+      "nilai": 4124015175,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Berkala Jalan - Jl. Arwana, Jl. Perum Tidar Sari, Jl. Wisnu, Jl. Njaten, Jl. Jend. Sudirman, Jl. Perintis K., Jl. Seram, Jl. Serayu Timur I, Jl. Bogeman Wetan (Bong), Jl. Mahakam, Jl. Ade Irma, Jl. Mataram",
+      "agency_id": "ag-0030",
+      "nilai": 3386055035,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Selokerto - Buayan",
+      "agency_id": "ag-0012",
+      "nilai": 3339402574,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Grabag - Bleder",
+      "agency_id": "ag-0016",
+      "nilai": 1900788247,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pembangunan Jalan Penghubung Jl. Tentara Genie Pelajar - Jl. Perintis Kemerdekaan",
+      "agency_id": "ag-0030",
+      "nilai": 1877404188,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Latasir",
+      "agency_id": "ag-0032",
+      "nilai": 1727787000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Pemeliharaan Berkala Jalan Paket 2- Jl. Serayu Timur, Jl. Sepur, Jl. Lokomotif, Jl. Mahakam, Jl. Kali Manggis, Jl. Sutoyo, Jl. Potrobangsan I s/d IV dan Jl. Aloon-Aloon Selatan",
+      "agency_id": "ag-0030",
+      "nilai": 1535736837,
+      "tahun": 2023
+    }
+  ]
+}

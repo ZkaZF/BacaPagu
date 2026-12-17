@@ -1,0 +1,39 @@
+{
+  "id": "vd-2708",
+  "nama": "CV. Pandowo Jaya",
+  "n_kontrak": 3,
+  "total_nilai": 1317212130,
+  "rasio_rata_rata": 0.7717,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 839330328
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 477881802
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "-     Rekonsiliasi/Integrasi Pegaraman Desa Dresi Kulon",
+      "agency_id": "ag-0022",
+      "nilai": 586135694,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Medani Kab. Pati (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 477881802,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi D.I Bd.Pule Kec.Kragan",
+      "agency_id": "ag-0022",
+      "nilai": 253194634,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "vd-4463",
+  "nama": "PT.ADRIAN MARGA KARYA",
+  "n_kontrak": 5,
+  "total_nilai": 32920101053,
+  "rasio_rata_rata": 0.7769,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 12167446908
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 10511619163
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 10241034982
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Margoyoso - Tayu Kec. Margoyoso/Tayu (DAK)",
+      "agency_id": "ag-0017",
+      "nilai": 10241034982,
+      "tahun": 2019
+    },
+    {
+      "nama": "peningkatan jalan dresi - sekararum kec. kaliori kec. sumber",
+      "agency_id": "ag-0022",
+      "nilai": 8389059747,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Banyuputih - Plantungan Bts. Kab. Kendal ( Kab. Batang )",
+      "agency_id": "ag-0036",
+      "nilai": 5790317355,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Weleri - Patean Pelebaran Overlay 1 Lapis",
+      "agency_id": "ag-0036",
+      "nilai": 4721301808,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ds. Sale - Ds. Tahunan Kec. Sale",
+      "agency_id": "ag-0022",
+      "nilai": 3778387161,
+      "tahun": 2020
+    }
+  ]
+}

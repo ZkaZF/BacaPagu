@@ -1,0 +1,39 @@
+{
+  "id": "vd-2661",
+  "nama": "CV. OKTA SELARAS",
+  "n_kontrak": 3,
+  "total_nilai": 2895388680,
+  "rasio_rata_rata": 0.8678,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 1918064857
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 977323823
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor (Penyiapan dan Pematangan Lahan Kantor Pemda Terpadu Kabupaten Sragen)",
+      "agency_id": "ag-0024",
+      "nilai": 1918064857,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Halaman Kantor Kecamatan Banyumanik",
+      "agency_id": "ag-0033",
+      "nilai": 601760083,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembuatan Los Ikan Hias, Pemeliharaan Gedung A, Pemeliharaan Gedung B",
+      "agency_id": "ag-0033",
+      "nilai": 375563740,
+      "tahun": 2021
+    }
+  ]
+}

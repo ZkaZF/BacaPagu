@@ -1,0 +1,57 @@
+{
+  "id": "vd-3303",
+  "nama": "cvsastrawijaya",
+  "n_kontrak": 6,
+  "total_nilai": 2270466462,
+  "rasio_rata_rata": 0.9517,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 5,
+      "nilai": 1876466462
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 394000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Trenggulunan Kec. Pancur",
+      "agency_id": "ag-0022",
+      "nilai": 521772020,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Rehabilitasi Ruang Tata Usaha dengan tingkat kerusakan minimal sedang SMP N 2 Gunem",
+      "agency_id": "ag-0022",
+      "nilai": 493620798,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 2 Japan",
+      "agency_id": "ag-0015",
+      "nilai": 394000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Jeruk Kec. Pancur",
+      "agency_id": "ag-0022",
+      "nilai": 386275802,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Joho Kec. Pamotan",
+      "agency_id": "ag-0022",
+      "nilai": 255397152,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan tingkat kerusakan minimal sedang SMP N 4 Satap Sale",
+      "agency_id": "ag-0022",
+      "nilai": 219400690,
+      "tahun": 2021
+    }
+  ]
+}

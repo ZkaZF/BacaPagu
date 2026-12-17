@@ -1,0 +1,96 @@
+{
+  "id": "vd-2474",
+  "nama": "CV. MUKTI JAYA",
+  "n_kontrak": 15,
+  "total_nilai": 32910899409,
+  "rasio_rata_rata": 0.9091,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 12226936795
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 9245257551
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 5,
+      "nilai": 5625497496
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 3054655772
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2758551795
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pasar pentungan - Sendangagung - Ngotet",
+      "agency_id": "ag-0022",
+      "nilai": 9245257551,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Seso - Jatirejo",
+      "agency_id": "ag-0004",
+      "nilai": 3434987524,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bangkle - Pakis",
+      "agency_id": "ag-0004",
+      "nilai": 3017100445,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Doplang - Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 2565334735,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kunduran - Bakah",
+      "agency_id": "ag-0004",
+      "nilai": 2120833298,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Gebog-Menawan",
+      "agency_id": "ag-0015",
+      "nilai": 2080622741,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sukopuluhan - Winong, Kec. Pucakwangi/ Winong ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 1757148016,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bts. Lingkar Pati  Pati",
+      "agency_id": "ag-0036",
+      "nilai": 1599762246,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jembangan - Tompomulyo Kec. Batangan (DID)",
+      "agency_id": "ag-0017",
+      "nilai": 1474625777,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan dan Saluran Jalan Jepara - Keling/bts. Kab. Pati (205)",
+      "agency_id": "ag-0036",
+      "nilai": 1158789549,
+      "tahun": 2019
+    }
+  ]
+}

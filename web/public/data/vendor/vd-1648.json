@@ -1,33 +1,34 @@
 {
   "id": "vd-1648",
-  "nama": "Subur Makmur",
-  "n_kontrak": 2,
-  "total_nilai": 10149573667,
-  "rasio_rata_rata": 0.9578,
+  "nama": "CV. HASYIM DHARMA PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 1076110207,
+  "rasio_rata_rata": 0.7407,
   "instansi": [
     {
-      "agency_id": "ag-0023",
-      "n": 1,
-      "nilai": 5271795890
-    },
-    {
-      "agency_id": "ag-0003",
-      "n": 1,
-      "nilai": 4877777777
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1076110207
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Rumah Kemasan",
-      "agency_id": "ag-0023",
-      "nilai": 5271795890,
-      "tahun": 2023
+      "nama": "Rehabilitasi sedang/berat Ruang kelas SDN Pudak Payung 01",
+      "agency_id": "ag-0033",
+      "nilai": 457797978,
+      "tahun": 2021
     },
     {
-      "nama": "Belanja Modal Bangunan Gedung Praktek Balai Latihan Kerja Dinas Ketenagakerjaan Kabupaten Batang",
-      "agency_id": "ag-0003",
-      "nilai": 4877777777,
-      "tahun": 2023
+      "nama": "Peningkatan dan penanganan sarpras lingkungan permukiman Kel Rowosari Kec Tembalang Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 336491208,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabiltasi Saluran Sekunder D.I Ndangwungu Kec. Gunungpati",
+      "agency_id": "ag-0033",
+      "nilai": 281821021,
+      "tahun": 2020
     }
   ]
 }

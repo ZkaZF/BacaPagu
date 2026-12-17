@@ -1,0 +1,45 @@
+{
+  "id": "vd-5204",
+  "nama": "PT. NUSA MENTARI INDONESIA",
+  "n_kontrak": 4,
+  "total_nilai": 2102901035,
+  "rasio_rata_rata": 0.9995,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1320541035
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 782360000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemeliharaan PJU Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 1320541035,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan rumah untuk keluarga kurang mampu kelompok masyarakat Kecamatan Purwantoro & Kecamatan Kismantoro Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 312944000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan rumah listrik murah dan hemat untuk keluarga kurang mampu di Kecamatan Purwantoro Kabupaten Wonogiri Tahap 2",
+      "agency_id": "ag-0036",
+      "nilai": 234708000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan rumah listrik murah  dan hemat untuk keluarga kurang mampu di Kecamatan Kismantoro Kabupaten Wonogiri Tahap 2",
+      "agency_id": "ag-0036",
+      "nilai": 234708000,
+      "tahun": 2019
+    }
+  ]
+}

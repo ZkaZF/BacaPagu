@@ -1,0 +1,34 @@
+{
+  "id": "vd-1117",
+  "nama": "CV. CIPTA GRAHA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 871885438,
+  "rasio_rata_rata": 0.9696,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 871885438
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan dan Saluran Kel. Tunggulrejo",
+      "agency_id": "ag-0013",
+      "nilai": 336000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Tok Bolodewo Desa Wonosari Kec. Pegandon",
+      "agency_id": "ag-0013",
+      "nilai": 293391347,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan dan Saluran RT. 4 RW. 1 Kel. Langenharjo",
+      "agency_id": "ag-0013",
+      "nilai": 242494091,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,22 +1,64 @@
 {
   "id": "vd-1564",
-  "nama": "PT.REKA ESTI UTAMA",
-  "n_kontrak": 1,
-  "total_nilai": 27486851023,
-  "rasio_rata_rata": 0.9375,
+  "nama": "CV. GRIYA LARAS",
+  "n_kontrak": 8,
+  "total_nilai": 4604591687,
+  "rasio_rata_rata": 0.9598,
   "instansi": [
     {
-      "agency_id": "ag-0034",
-      "n": 1,
-      "nilai": 27486851023
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 4604591687
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Sentra IKM Mebel Gilingan Lanjutan",
-      "agency_id": "ag-0034",
-      "nilai": 27486851023,
+      "nama": "Rehabilitasi Jaringan Irigasi D I  Lego",
+      "agency_id": "ag-0004",
+      "nilai": 1354165798,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan Longsoran Sungai Glagahan",
+      "agency_id": "ag-0004",
+      "nilai": 901897714,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan balai latihan kerja",
+      "agency_id": "ag-0004",
+      "nilai": 580226774,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Watulumbung Kecamatan Jiken",
+      "agency_id": "ag-0004",
+      "nilai": 461269739,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Rehab Gedung Samin/ Command Center",
+      "agency_id": "ag-0004",
+      "nilai": 385385474,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Aula/Ruang Pertemuan Balai Penyuluhan KB Kec. Jepon (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 372054104,
       "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gorong - Gorong Jalan Jepon - Karang -Bogorejo - Jambetelu Kec. Jepon/Bogorejo Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 331371953,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab/pengembangan Gedung Balai Penyuluhan KB Kecamatan Japah",
+      "agency_id": "ag-0004",
+      "nilai": 218220131,
+      "tahun": 2022
     }
   ]
 }

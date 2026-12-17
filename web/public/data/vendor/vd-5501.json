@@ -1,0 +1,89 @@
+{
+  "id": "vd-5501",
+  "nama": "PT. Tata Nusa Consultant",
+  "n_kontrak": 8,
+  "total_nilai": 3719572485,
+  "rasio_rata_rata": 0.9111,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 1577215735
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 835890000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 461454750
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 346335000
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 251702000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 246975000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan BLUD (MK)",
+      "agency_id": "ag-0033",
+      "nilai": 994617250,
+      "tahun": 2022
+    },
+    {
+      "nama": "Dokumen Evaluasi Lingkungan Hidup Kawasan Pecinan",
+      "agency_id": "ag-0033",
+      "nilai": 582598485,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Penyusunan Amdal",
+      "agency_id": "ag-0018",
+      "nilai": 461454750,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Manajemen Konstruksi (MK)",
+      "agency_id": "ag-0026",
+      "nilai": 438350000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Manajemen Konstruksi Pembangunan Gedung Mall Pelayanan Publik",
+      "agency_id": "ag-0026",
+      "nilai": 397540000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Manajemen Konstruksi Pembangunan Taman Apung Mas Kumambang",
+      "agency_id": "ag-0002",
+      "nilai": 346335000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Manajemen Kosntruksi Pemeliharaan Berkala Jalan Pahlawan Kebumen",
+      "agency_id": "ag-0012",
+      "nilai": 251702000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Studi Kelayakan Pembangunan SIHT Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 246975000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-2322",
+  "nama": "CV. MATAHARI KEMBAR",
+  "n_kontrak": 6,
+  "total_nilai": 2646653859,
+  "rasio_rata_rata": 0.8342,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 2646653859
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Kedungjati-Bts Boyolali R.36",
+      "agency_id": "ag-0009",
+      "nilai": 693639413,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Longsoran Ruas Jalan Sedadi - Karangrowo",
+      "agency_id": "ag-0009",
+      "nilai": 543626717,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan  / Rehabilitasi Gedung Kantor dan Bangunan Lainnya",
+      "agency_id": "ag-0009",
+      "nilai": 540657065,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM dan Jaringan Perpipaan Desa Deras Kecamatan Kedungjati",
+      "agency_id": "ag-0009",
+      "nilai": 325271585,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jaringan Irigasi Gapoktan Langgeng Sejahtera Desa Kunjeng Kecamatan Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 314831272,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jaringan Irigasi Gapoktan Wijaya Kusuma Desa Padang Kec. Tanggungharjo",
+      "agency_id": "ag-0009",
+      "nilai": 228627807,
+      "tahun": 2021
+    }
+  ]
+}

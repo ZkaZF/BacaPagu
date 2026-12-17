@@ -1,0 +1,51 @@
+{
+  "id": "vd-1725",
+  "nama": "CV. INDOTAMA SUKSES MANDIRI",
+  "n_kontrak": 5,
+  "total_nilai": 4556843921,
+  "rasio_rata_rata": 0.8093,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 4308491090
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 248352831
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Shelter Hebat",
+      "agency_id": "ag-0033",
+      "nilai": 2003137194,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Talud Pengaman Bendan Nduwur",
+      "agency_id": "ag-0033",
+      "nilai": 1375725003,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMPN 44 Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 712968893,
+      "tahun": 2023
+    },
+    {
+      "nama": "Hadiah Barang Bagi Pemenang Lomba Hari Habitat (Juara 3) (Perbaikan dan Pembangunan Prasarana dan Sarana)",
+      "agency_id": "ag-0036",
+      "nilai": 248352831,
+      "tahun": 2023
+    },
+    {
+      "nama": "REHABILITASI SALURAN KAWASAN SIMPANG LIMA KOTA SEMARANG",
+      "agency_id": "ag-0033",
+      "nilai": 216660000,
+      "tahun": 2022
+    }
+  ]
+}

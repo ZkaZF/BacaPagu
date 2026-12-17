@@ -94,6 +94,19 @@ def pagu_per_tender(main: pd.DataFrame, relasi: pd.DataFrame) -> pd.Series:
     return gabung.set_index("main_ocid")["planning_budget_amount_amount"]
 
 
+def pilih_nama_tampilan(kontrak: pd.DataFrame) -> tuple[dict[str, str], dict[str, list[str]]]:
+    """Nama tampilan = penulisan yang paling sering (seri: urutan abjad)."""
+    nama_tampilan, digabung = {}, {}
+    for kunci, kelompok in kontrak.groupby("vendor_kunci"):
+        hitung = kelompok["nama_asli"].value_counts()
+        # Penulisan huruf kecil semua hanya dipakai bila tidak ada pilihan lain
+        terpilih = sorted(hitung.index, key=lambda nama: (nama.islower(), -hitung[nama], nama))[0]
+        nama_tampilan[kunci] = " ".join(terpilih.split())
+        if len(hitung) > 1:
+            digabung[nama_tampilan[kunci]] = sorted(hitung.index)
+    return nama_tampilan, digabung
+
+
 def bersihkan(
     main: pd.DataFrame,
     awards: pd.DataFrame,
@@ -164,15 +177,7 @@ def bersihkan(
     tender = pd.DataFrame(baris_tender)
     kontrak = pd.DataFrame(baris_kontrak)
 
-    # Nama tampilan = penulisan yang paling sering (seri: urutan abjad)
-    nama_tampilan, digabung = {}, {}
-    for kunci, kelompok in kontrak.groupby("vendor_kunci"):
-        hitung = kelompok["nama_asli"].value_counts()
-        # Penulisan huruf kecil semua hanya dipakai bila tidak ada pilihan lain
-        terpilih = sorted(hitung.index, key=lambda nama: (nama.islower(), -hitung[nama], nama))[0]
-        nama_tampilan[kunci] = " ".join(terpilih.split())
-        if len(hitung) > 1:
-            digabung[nama_tampilan[kunci]] = sorted(hitung.index)
+    nama_tampilan, digabung = pilih_nama_tampilan(kontrak)
     kontrak["vendor_nama"] = kontrak["vendor_kunci"].map(nama_tampilan)
 
     return DataBersih(
@@ -184,11 +189,106 @@ def bersihkan(
     )
 
 
+# Kolom yang wajib ada di setiap berkas tahunan (nama asli di CSV Opentender)
+KOLOM_WAJIB = {
+    "main.csv": ["ocid", "tender_status", "buyer_name", "tender_title", "tender_minValue_amount"],
+    "awards.csv": ["main_ocid", "value_amount"],
+    "awards_suppliers.csv": ["main_ocid", "name"],
+}
+# Pagu RUP hanya untuk pengecekan "HPS di atas pagu"; tahun 2019 tidak memilikinya
+KOLOM_PAGU = "planning_budget_amount_amount"
+KOLOM_RELASI = ["main_ocid", "identifier", "relationship"]
+
+
+def periksa_berkas(folder: Path) -> list[str]:
+    """Pastikan berkas dan kolom wajib ada. Kembalikan peringatan untuk data opsional."""
+    masalah = []
+    for nama_berkas, kolom_wajib in KOLOM_WAJIB.items():
+        jalur = folder / nama_berkas
+        if not jalur.is_file():
+            masalah.append(f"{nama_berkas}: berkas tidak ada")
+            continue
+        kolom_ada = set(pd.read_csv(jalur, nrows=0).columns)
+        hilang = [kolom for kolom in kolom_wajib if kolom not in kolom_ada]
+        if hilang:
+            masalah.append(f"{nama_berkas}: kolom tidak ada: {', '.join(hilang)}")
+    if masalah:
+        rincian = "; ".join(masalah)
+        raise ValueError(f"Berkas {folder} belum sesuai: {rincian}. Jalankan audit_kolom.py dulu.")
+
+    peringatan = []
+    if KOLOM_PAGU not in set(pd.read_csv(folder / "main.csv", nrows=0).columns):
+        peringatan.append("kolom pagu RUP tidak ada")
+    if not (folder / "relatedProcesses.csv").is_file():
+        peringatan.append("relatedProcesses.csv tidak ada")
+    return peringatan
+
+
 def baca_folder(folder: Path, tahun: int) -> DataBersih:
+    peringatan = periksa_berkas(folder)
+    if peringatan:
+        print(f"  Peringatan {tahun}: {'; '.join(peringatan)}. Pengecekan HPS vs pagu dilewati.")
+    main = pd.read_csv(folder / "main.csv", low_memory=False)
+    if KOLOM_PAGU not in main.columns:
+        main[KOLOM_PAGU] = float("nan")
+    jalur_relasi = folder / "relatedProcesses.csv"
+    if jalur_relasi.is_file():
+        relasi = pd.read_csv(jalur_relasi)
+    else:
+        relasi = pd.DataFrame(columns=KOLOM_RELASI)
     return bersihkan(
-        main=pd.read_csv(folder / "main.csv", low_memory=False),
+        main=main,
         awards=pd.read_csv(folder / "awards.csv"),
         pemasok=pd.read_csv(folder / "awards_suppliers.csv"),
-        relasi=pd.read_csv(folder / "relatedProcesses.csv"),
+        relasi=relasi,
         tahun=tahun,
     )
+
+
+def gabung_tahun(daftar: list[DataBersih]) -> DataBersih:
+    """Gabungkan hasil per tahun. Tender dengan ocid yang sama hanya dipakai sekali.
+
+    Urutan `daftar` menentukan pemenangnya: yang dipertahankan adalah ocid dari berkas yang
+    dibaca lebih dulu. `export.TAHUN_DATA` membaca 2019, 2020, ..., 2023, jadi bila ocid yang sama
+    muncul di dua berkas, tahun yang lebih awal dipakai. Irisan 2023 sudah diverifikasi utuh
+    (3.154 paket, Rp4.685.945.684.584), jadi urutan tidak perlu dibalik (docs/DATA_NOTES.md §8).
+    """
+    daftar_tender, daftar_kontrak, daftar_dibuang = [], [], []
+    sudah_ada: set[str] = set()
+    for data in daftar:
+        ganda = data.tender["ocid"].isin(sudah_ada)
+        daftar_dibuang.append(data.dibuang)
+        daftar_dibuang.append(
+            pd.DataFrame(
+                {
+                    "ocid": data.tender.loc[ganda, "ocid"],
+                    "buyer_name": data.tender.loc[ganda, "pemda"],
+                    "alasan": "ocid sama muncul di berkas tahun lain",
+                }
+            )
+        )
+        daftar_tender.append(data.tender[~ganda])
+        daftar_kontrak.append(data.kontrak[~data.kontrak["ocid"].isin(sudah_ada)])
+        sudah_ada.update(data.tender["ocid"])
+
+    tender = pd.concat(daftar_tender, ignore_index=True)
+    kontrak = pd.concat(daftar_kontrak, ignore_index=True)
+    # Nama vendor disatukan lagi di seluruh tahun agar satu penyedia = satu ID
+    nama_tampilan, digabung = pilih_nama_tampilan(kontrak)
+    kontrak["vendor_nama"] = kontrak["vendor_kunci"].map(nama_tampilan)
+    return DataBersih(
+        tender=tender,
+        kontrak=kontrak,
+        dibuang=pd.concat(daftar_dibuang, ignore_index=True),
+        digabung=digabung,
+        mirip=cari_nama_mirip(list(nama_tampilan.values())),
+    )
+
+
+def baca_banyak_tahun(folder_dasar: Path, daftar_tahun: tuple[int, ...]) -> DataBersih:
+    """Baca folder raw/<tahun> untuk setiap tahun, lalu gabungkan."""
+    hasil = []
+    for tahun in daftar_tahun:
+        print(f"Membaca tahun {tahun} ...")
+        hasil.append(baca_folder(folder_dasar / str(tahun), tahun))
+    return gabung_tahun(hasil)

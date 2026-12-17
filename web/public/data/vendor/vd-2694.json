@@ -1,0 +1,81 @@
+{
+  "id": "vd-2694",
+  "nama": "PANCANG JAYA, CV",
+  "n_kontrak": 12,
+  "total_nilai": 14454255358,
+  "rasio_rata_rata": 0.8482,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 7428912275
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 7,
+      "nilai": 7025343083
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Bangunan Kesehatan Ruang TB Paru (RSUD dr. Soedirman)",
+      "agency_id": "ag-0012",
+      "nilai": 4109219647,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK NU Hasyim Asyari Tarub dan SMK Muhammadiyah Kramat Kab. Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 2389278454,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 26 Kabupaten Purworejo dan Kabupaten Kebumen (SMAN 6 Purworejo Kab. Purworejo, SMAN 1 Mirit Kab. Kebumen, SMAN 1 Pejagoan Kab. Kebumen, SMAN 1 Rowokele Kab. Kebumen dan SMAN 1 Karangsambung Kab. Kebumen) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 2053476480,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG ASRAMA SEMI BOARDING SMK NEGERI 1 PUNGGELAN KABUPATEN BANJARNEGARA",
+      "agency_id": "ag-0036",
+      "nilai": 1525570145,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perluasan Area dan Pembangunan TPI",
+      "agency_id": "ag-0012",
+      "nilai": 1153077945,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jbt. Pucung Cs (Ruas Jalan Kutoarjo - Bruno/ bts. Kab. Wonosobo)",
+      "agency_id": "ag-0036",
+      "nilai": 960581096,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi GOR Gombong",
+      "agency_id": "ag-0012",
+      "nilai": 692800407,
+      "tahun": 2019
+    },
+    {
+      "nama": "Material Jalan Kab. Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 500006100,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Perbaikan Tanggul Kali Loreng Desa Klopogodo Kecamatan Gombong",
+      "agency_id": "ag-0012",
+      "nilai": 379789787,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi D.I Era Gombong, Desa Plumbon, Kec. Karangsambung",
+      "agency_id": "ag-0012",
+      "nilai": 315799118,
+      "tahun": 2021
+    }
+  ]
+}

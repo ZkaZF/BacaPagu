@@ -1,0 +1,39 @@
+{
+  "id": "vd-5433",
+  "nama": "PT. Solindo Duta Praga",
+  "n_kontrak": 3,
+  "total_nilai": 2807304000,
+  "rasio_rata_rata": 0.8436,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2178984000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 628320000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyelenggaraan Olimpiade Olahraga Siswa Nasional (O2SN) Jenjang SD/MI, SMP/MTs, dan SLB Tingkat Nasional Tahun 2019",
+      "agency_id": "ag-0036",
+      "nilai": 1833934000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Mebel-Pengadaan Tenda Rodder beserta kelengkapannya",
+      "agency_id": "ag-0020",
+      "nilai": 628320000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Penyelenggaraan Borobudur Travel dan Expo (BTMX)",
+      "agency_id": "ag-0036",
+      "nilai": 345050000,
+      "tahun": 2019
+    }
+  ]
+}

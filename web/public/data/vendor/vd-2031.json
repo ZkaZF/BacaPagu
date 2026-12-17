@@ -1,0 +1,34 @@
+{
+  "id": "vd-2031",
+  "nama": "CV. KENCANA SEWU",
+  "n_kontrak": 3,
+  "total_nilai": 1606851606,
+  "rasio_rata_rata": 0.9192,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 1606851606
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan, Dusun Pojok Dusun Bulu Desa Dadapayam Kec. Suruh Kab. Semarang - Desa Gilirejo Kec. Wonosamudro Kab. Boyolali (Sur 021)",
+      "agency_id": "ag-0023",
+      "nilai": 878343328,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Galangan Desa Gentan - Dusun Muncar Desa Muncar (SSK 014)",
+      "agency_id": "ag-0023",
+      "nilai": 491654227,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI Kalongan SS",
+      "agency_id": "ag-0023",
+      "nilai": 236854051,
+      "tahun": 2022
+    }
+  ]
+}

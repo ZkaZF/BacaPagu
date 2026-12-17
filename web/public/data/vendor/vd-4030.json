@@ -1,0 +1,40 @@
+{
+  "id": "vd-4030",
+  "nama": "DADI JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 2307700000,
+  "rasio_rata_rata": 0.9678,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 2307700000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bringinsari - Purwosari Kabupaten Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 961200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Caruban - Tejorejo (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 485000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja barang yang akan diserahkan kepada masyarakat",
+      "agency_id": "ag-0013",
+      "nilai": 483500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Anyar Desa Peron Kec. Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 378000000,
+      "tahun": 2020
+    }
+  ]
+}

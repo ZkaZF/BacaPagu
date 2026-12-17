@@ -1,0 +1,45 @@
+{
+  "id": "vd-2888",
+  "nama": "CV. Purikatama",
+  "n_kontrak": 4,
+  "total_nilai": 1814495034,
+  "rasio_rata_rata": 0.9503,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 1354603503
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 459891531
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Bandungharjo, Desa Sindurejo Kec. Toroh",
+      "agency_id": "ag-0009",
+      "nilai": 607000268,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perluasan Jaringan Perpipaan Desa Temurejo Kecamatan Blora",
+      "agency_id": "ag-0004",
+      "nilai": 459891531,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sanitasi Air Limbah Setempat (Individual) Desa Kronggen Kec. Brati",
+      "agency_id": "ag-0009",
+      "nilai": 382602891,
+      "tahun": 2022
+    },
+    {
+      "nama": "Hibah Air Limbah Setempat Desa Karangharjo Kecamatan Pulokulon",
+      "agency_id": "ag-0009",
+      "nilai": 365000344,
+      "tahun": 2023
+    }
+  ]
+}

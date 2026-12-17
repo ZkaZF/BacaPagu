@@ -1,0 +1,40 @@
+{
+  "id": "vd-2932",
+  "nama": "CV PUTRA CANGRING",
+  "n_kontrak": 4,
+  "total_nilai": 2830846922,
+  "rasio_rata_rata": 0.9811,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 4,
+      "nilai": 2830846922
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Sambeng Kec. Juwangi (Lanjutan)",
+      "agency_id": "ag-0005",
+      "nilai": 1620450542,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Tanah Longsor Jurang Mundu (Lanjutan)",
+      "agency_id": "ag-0005",
+      "nilai": 445621627,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jalan Lingkungan di Kec Kemusu",
+      "agency_id": "ag-0005",
+      "nilai": 440046961,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Balai Penyuluh KB Kecamatan Wonosamodro",
+      "agency_id": "ag-0005",
+      "nilai": 324727792,
+      "tahun": 2021
+    }
+  ]
+}

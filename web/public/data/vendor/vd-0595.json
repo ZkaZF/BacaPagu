@@ -1,28 +1,81 @@
 {
   "id": "vd-0595",
-  "nama": "CV. KARYA BERSAMA SEJAHTERA",
-  "n_kontrak": 2,
-  "total_nilai": 6219240000,
-  "rasio_rata_rata": 0.9746,
+  "nama": "CV. ARTHA HUDA ABADI",
+  "n_kontrak": 14,
+  "total_nilai": 25951463532,
+  "rasio_rata_rata": 0.8781,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 2,
-      "nilai": 6219240000
+      "agency_id": "ag-0010",
+      "n": 13,
+      "nilai": 19150925128
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 6800538404
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Pondok - Jenar",
-      "agency_id": "ag-0024",
-      "nilai": 5875897000,
-      "tahun": 2023
+      "nama": "Rehab Mall Pelayanan Publik",
+      "agency_id": "ag-0033",
+      "nilai": 6800538404,
+      "tahun": 2021
     },
     {
-      "nama": "Rehabilitasi Jalan Brangkal - Kragilan",
-      "agency_id": "ag-0024",
-      "nilai": 343343000,
-      "tahun": 2023
+      "nama": "Lanjutan Pembangunan Pasar Bangsri",
+      "agency_id": "ag-0010",
+      "nilai": 6348719000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Perkantoran dan Aula Puskesmas Mlonggo (DBHCHT)",
+      "agency_id": "ag-0010",
+      "nilai": 2139394805,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan kios kuliner dan cinderamata kawasan obyek wisata bandengan (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 1928154423,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Daren",
+      "agency_id": "ag-0010",
+      "nilai": 1594979000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan dan Pengembangan Sarana Prasarana Obyek Wisata Pantai Bandengan (DAK Penugasan)",
+      "agency_id": "ag-0010",
+      "nilai": 1362860000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Desa Krasak - Banyuputih Kecamatan Pecangaan Jepara (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1137300000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Gagel ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 1134600000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Rawat Inap Puskesmas Pecangaan",
+      "agency_id": "ag-0010",
+      "nilai": 923673049,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Waru ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 683600000,
+      "tahun": 2021
     }
   ]
 }

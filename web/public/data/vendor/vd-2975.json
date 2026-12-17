@@ -1,0 +1,76 @@
+{
+  "id": "vd-2975",
+  "nama": "CV. PUTRA PACIFIK",
+  "n_kontrak": 12,
+  "total_nilai": 14968570624,
+  "rasio_rata_rata": 0.9752,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 12,
+      "nilai": 14968570624
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan ruas jalan Mongkrong-Gilirejo (BANKEU)",
+      "agency_id": "ag-0005",
+      "nilai": 2915000216,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jalan Temon - Kacangan",
+      "agency_id": "ag-0005",
+      "nilai": 1881642589,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Karangjati - Gebang",
+      "agency_id": "ag-0005",
+      "nilai": 1828124386,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Lampu Stadion",
+      "agency_id": "ag-0005",
+      "nilai": 1490844290,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Olahraga ( Lap Tenis )",
+      "agency_id": "ag-0005",
+      "nilai": 1396688508,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna Desa Doplang  kec Teras",
+      "agency_id": "ag-0005",
+      "nilai": 1187376994,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna Ds. Bangsalan Kec. Teras",
+      "agency_id": "ag-0005",
+      "nilai": 1125685305,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Kedungbunder Ds. Pentur Kec. Simo",
+      "agency_id": "ag-0005",
+      "nilai": 1116030841,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tempat Olahraga Panjat Dinding",
+      "agency_id": "ag-0005",
+      "nilai": 726656579,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas dan ruang tata usaha SMP MUHAMMADIYAH 7 BANYUDONO.",
+      "agency_id": "ag-0005",
+      "nilai": 506885839,
+      "tahun": 2021
+    }
+  ]
+}

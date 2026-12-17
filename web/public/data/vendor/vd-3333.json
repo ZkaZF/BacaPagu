@@ -1,0 +1,39 @@
+{
+  "id": "vd-3333",
+  "nama": "CV. SEDOSO",
+  "n_kontrak": 3,
+  "total_nilai": 1460240154,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 970548501
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 489691653
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Ruang Laboratorium dan Ruang Multimedia SMPN 14",
+      "agency_id": "ag-0035",
+      "nilai": 970548501,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perbaikan Saluran dan Peninggian Jalan Aspal Noyontaan Gg.7 RT.03 RW.02 Kel. Noyontaansari",
+      "agency_id": "ag-0031",
+      "nilai": 249695101,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan talud dan tanggul Jl Samudra panjang baru",
+      "agency_id": "ag-0031",
+      "nilai": 239996552,
+      "tahun": 2020
+    }
+  ]
+}

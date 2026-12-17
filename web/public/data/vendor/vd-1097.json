@@ -1,0 +1,52 @@
+{
+  "id": "vd-1097",
+  "nama": "CV. CENTRAL JASA ABADI",
+  "n_kontrak": 6,
+  "total_nilai": 3247948780,
+  "rasio_rata_rata": 0.9267,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 3247948780
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Binangun - Grujugan (Bantarsari), Peningkatan Jalan Rawajaya - Cireong (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 1077362000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kamulyan - Cikedondong(560)(Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 917004300,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Jl. Kalijeruk - Mentasan (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 467989500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Lomanis 02 Kec. Cilacap Tengah (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 309468000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Sidaurip - Cisumur (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 273161900,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SDN BRINGKENG 03 KAWUNGANTEN (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 202963080,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,22 +1,44 @@
 {
   "id": "vd-0499",
-  "nama": "CV GREEN GARDEN",
-  "n_kontrak": 1,
-  "total_nilai": 820000000,
-  "rasio_rata_rata": 0.8497,
+  "nama": "CV ANUGERAH KARYA MANDIRI",
+  "n_kontrak": 3,
+  "total_nilai": 951390000,
+  "rasio_rata_rata": 0.9738,
   "instansi": [
     {
-      "agency_id": "ag-0020",
+      "agency_id": "ag-0019",
       "n": 1,
-      "nilai": 820000000
+      "nilai": 355080000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 332310000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 264000000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan RTH Kecamatan Bobotsari",
-      "agency_id": "ag-0020",
-      "nilai": 820000000,
-      "tahun": 2023
+      "nama": "Karoseri Ambulance/Pusling Puskesmas Cikadu, Karangasem, Jatiroyom (Dak Yandas)",
+      "agency_id": "ag-0019",
+      "nilai": 355080000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Karoseri Mobil Ambulance GADAR",
+      "agency_id": "ag-0005",
+      "nilai": 332310000,
+      "tahun": 2021
+    },
+    {
+      "nama": "belanja modal pengadaan kendaraan roda 4 (ambulance) plus karo seri",
+      "agency_id": "ag-0008",
+      "nilai": 264000000,
+      "tahun": 2019
     }
   ]
 }

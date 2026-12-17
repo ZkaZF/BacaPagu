@@ -1,0 +1,75 @@
+{
+  "id": "vd-4890",
+  "nama": "PT. HEKSA MANDIRI BETON",
+  "n_kontrak": 9,
+  "total_nilai": 43897840788,
+  "rasio_rata_rata": 0.9367,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 8,
+      "nilai": 34100699334
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 9797141454
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Menganti - Kesugihan",
+      "agency_id": "ag-0036",
+      "nilai": 9797141454,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan berkala/Rehabilitasi jalan Cikerang - Panikel (Bantarsari)(Reguler)(DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 8315567106,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Kedungbunder 155 Ha (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 5609107001,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Grugu - Binangun Baru (Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 4700384162,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Gandrungmangu - Ciloning (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 4691661064,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pesanggarahan-Ciwuni (rigid) (316) Kec. Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 3082507937,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pesanggrahan - Jatilawang (Ruas No. 76) Kec. Kesugihan Kab Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 2824455783,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan  Kuripan - Jangrana (Kesugihan)",
+      "agency_id": "ag-0007",
+      "nilai": 2464476981,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Karangreja - Cikantot (Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 2412539300,
+      "tahun": 2021
+    }
+  ]
+}

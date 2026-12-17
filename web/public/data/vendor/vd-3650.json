@@ -1,0 +1,76 @@
+{
+  "id": "vd-3650",
+  "nama": "CV.TAPAK LIMAN",
+  "n_kontrak": 11,
+  "total_nilai": 13445473678,
+  "rasio_rata_rata": 0.9601,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 11,
+      "nilai": 13445473678
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Ploro",
+      "agency_id": "ag-0021",
+      "nilai": 2832391001,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG KELURAHAN BANDUNG",
+      "agency_id": "ag-0021",
+      "nilai": 2805588738,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (Pekerjaan Konstruksi Bangunan TIC, termasuk Ruang Serbaguna dan Kantor Pengelola) (Jatimalang) (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 1943970306,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Dekranasda",
+      "agency_id": "ag-0021",
+      "nilai": 1392391180,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konstruksi Gedung Plaza Pusat Jajanan/ Kuliner",
+      "agency_id": "ag-0021",
+      "nilai": 1322369401,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SDN Pekacangan Kecamatan Bener",
+      "agency_id": "ag-0021",
+      "nilai": 764739043,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Kios Pasar Kemiri",
+      "agency_id": "ag-0021",
+      "nilai": 689666264,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 39 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 543658068,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan tempat parkir/rest area (Pembangunan tempat parkir Goa Seplawan)",
+      "agency_id": "ag-0021",
+      "nilai": 540689444,
+      "tahun": 2019
+    },
+    {
+      "nama": "KONSTRUKSI GEDUNG REHAB GUDANG FARMASI",
+      "agency_id": "ag-0021",
+      "nilai": 397169368,
+      "tahun": 2023
+    }
+  ]
+}

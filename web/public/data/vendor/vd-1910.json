@@ -1,0 +1,111 @@
+{
+  "id": "vd-1910",
+  "nama": "CV. KARYA AGUNG",
+  "n_kontrak": 11,
+  "total_nilai": 39270409959,
+  "rasio_rata_rata": 0.9353,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 12550479145
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 11202573407
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 5365445179
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 4333206613
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 3143170000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1593607869
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 600326921
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 481600825
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Suruh - Semagu (Ruas 84) - DAK",
+      "agency_id": "ag-0023",
+      "nilai": 11202573407,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngadirojo-Biting",
+      "agency_id": "ag-0036",
+      "nilai": 7735875616,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan Kambalan - Ambal (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 5365445179,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngadirojo-Giriwoyo",
+      "agency_id": "ag-0036",
+      "nilai": 4814603529,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Pungkruk - Gambiran (s.d. Jembatan Mungkung)",
+      "agency_id": "ag-0024",
+      "nilai": 4333206613,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kranggan - Ngabeyan",
+      "agency_id": "ag-0025",
+      "nilai": 1806850000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Nglebak -Jambangan",
+      "agency_id": "ag-0011",
+      "nilai": 1593607869,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Krajan - Gudang Dolog",
+      "agency_id": "ag-0025",
+      "nilai": 1336320000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Gedung Wanita Kab. Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 481600825,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Perpustakaan Beserta Perabotnya  SD N 2 Tambi Kec. Kejajar",
+      "agency_id": "ag-0029",
+      "nilai": 367985047,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-1000",
+  "nama": "CV. BUMI ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 2859904431,
+  "rasio_rata_rata": 0.9092,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 2589337637
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 270566794
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gondoharum - Batas Pati",
+      "agency_id": "ag-0015",
+      "nilai": 1623834460,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Karangrowo-Larikrejo 01",
+      "agency_id": "ag-0015",
+      "nilai": 965503177,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Talud penahan aliran air (Fisik konstruksi)",
+      "agency_id": "ag-0036",
+      "nilai": 270566794,
+      "tahun": 2019
+    }
+  ]
+}

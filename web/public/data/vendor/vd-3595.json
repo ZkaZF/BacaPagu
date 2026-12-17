@@ -1,0 +1,81 @@
+{
+  "id": "vd-3595",
+  "nama": "CV. SURYA INDAH",
+  "n_kontrak": 10,
+  "total_nilai": 10050566323,
+  "rasio_rata_rata": 0.9337,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 9072491146
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 978075177
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan kedungbacin - Kalinanas Kec. Japah/Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 2196822957,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Menden - Megeri",
+      "agency_id": "ag-0004",
+      "nilai": 1779790575,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bogorejo - Jambetelu Kec. Bogorejo Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1277059406,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sumber - Balong Kec. Kradenan/randublatung",
+      "agency_id": "ag-0004",
+      "nilai": 977504303,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngloram - Sidorejo Kec.cepu/ Kedungtuban",
+      "agency_id": "ag-0004",
+      "nilai": 886442554,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Muhammadiyah Kedungtuban (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 834593619,
+      "tahun": 2021
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Kali Apur Cikaronjo Desa Cigintung Kecamatan Wanareja",
+      "agency_id": "ag-0007",
+      "nilai": 718936537,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Menden - Megeri",
+      "agency_id": "ag-0004",
+      "nilai": 705955041,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kediren - Sumber Kec. randublatung/Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 414322691,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Perpustakaan SMP 10 Nopember Binangun (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 259138640,
+      "tahun": 2022
+    }
+  ]
+}

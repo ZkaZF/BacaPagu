@@ -1,0 +1,34 @@
+{
+  "id": "vd-5126",
+  "nama": "PT. Mitra Elektra Utama",
+  "n_kontrak": 3,
+  "total_nilai": 814066411,
+  "rasio_rata_rata": 0.7807,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 814066411
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi pemasangan kontruksi pju ruas jalan bumijawa  batumirah, pemasangan kontruksi pju desa batumirah kec. bumijawa, pemasangan kontruksi pju jl.gupakan desa bumijawa, pemasangan kontruksi pju ruas jalan batumirah  sigedong, pemasangan kontruksi pju ruas jalan sumbaga  sokasari",
+      "agency_id": "ag-0026",
+      "nilai": 322991631,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi pemasangan kontruksi pju ruas jalan jatimulya, pemasangan kontruksi pju ruas jalan jatimulya  tegalandong, pemasangan kontruksi pju slarang kidul lebaksiu, pemasangan kontruksi pju ruas jalan lebaksiu kidul  timbangreja, pemasangan kontruksi pju ruas jalan tegalkubur  dukuhlo, pemasangan kontruksi pju ruas jalan yamansari  kajen, pemasangan kontruksi pju ruas jalan yamansari  lebakgowa, pemasangan kontruksi pju slarang kidul  kambangan",
+      "agency_id": "ag-0026",
+      "nilai": 285552501,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi pemasangan kontruksi pju ruas jalan capar padasari, pemasangan kontruksi pju ruas jalan dukuhbangsa  wotgalih, pemasangan kontruksi pju ruas jalan jatinegara  lembahsari, pemasangan kontruksi pju ruas jalan penyalahan  mokaha, pemasangan kontruksi pju ruas jalan penyalahan  cikura, pemasangan kontruksi pju ruas sitail  mokaha, pemasangan kontruksi pju ruas jalan tamansari - dukuh tipar",
+      "agency_id": "ag-0026",
+      "nilai": 205522279,
+      "tahun": 2022
+    }
+  ]
+}

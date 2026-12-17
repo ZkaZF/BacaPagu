@@ -1,0 +1,81 @@
+{
+  "id": "vd-2946",
+  "nama": "CV. PUTRA JAYA MANDIRI",
+  "n_kontrak": 16,
+  "total_nilai": 9528858961,
+  "rasio_rata_rata": 0.9824,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 12,
+      "nilai": 7697738812
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 1831120149
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Buloh - Sempu - Cungkup Kec. Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 2758015410,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Badong - Kenduruan Kec. banjarejo Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 910195593,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Kalices - Sojomerto (DBHCHT)",
+      "agency_id": "ag-0013",
+      "nilai": 520377088,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Pasigitan - Gonoharjo",
+      "agency_id": "ag-0013",
+      "nilai": 494601464,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Sojomerto - Kalibareng (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 490240252,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sidomulyo - Klopoduwur Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 457527806,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Pojok - Plosorejo Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 450431621,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kemiri - Sonokidul",
+      "agency_id": "ag-0004",
+      "nilai": 448955210,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sempu - Cungkup",
+      "agency_id": "ag-0004",
+      "nilai": 448086181,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jaling/Drainase Jl. RA Kartini Lr.II dan Lr III Kel. Kunden",
+      "agency_id": "ag-0004",
+      "nilai": 448075086,
+      "tahun": 2019
+    }
+  ]
+}

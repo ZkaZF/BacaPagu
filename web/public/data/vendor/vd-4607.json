@@ -1,0 +1,78 @@
+{
+  "id": "vd-4607",
+  "nama": "PT. Bengawan Manunggal",
+  "n_kontrak": 7,
+  "total_nilai": 9310628420,
+  "rasio_rata_rata": 0.9435,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 3772074980
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 1736136050
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 1728501090
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1517041300
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 556875000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "belanja obat obatan",
+      "agency_id": "ag-0005",
+      "nilai": 1736136050,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Obat Non E Katalog (Tender Cepat)",
+      "agency_id": "ag-0025",
+      "nilai": 1728501090,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Bahan Obat-obatan",
+      "agency_id": "ag-0011",
+      "nilai": 1517041300,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Obat-obatan PKD",
+      "agency_id": "ag-0014",
+      "nilai": 1388972200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bahan obat dan Bahan Medis Habis Pakai",
+      "agency_id": "ag-0014",
+      "nilai": 1299063780,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Bahan Obat-Obatan",
+      "agency_id": "ag-0014",
+      "nilai": 1084039000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Bahan Obat-obatan (Dana DAK non E katalog)",
+      "agency_id": "ag-0024",
+      "nilai": 556875000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "vd-3915",
+  "nama": "CV.Wanatirta",
+  "n_kontrak": 11,
+  "total_nilai": 3983086995,
+  "rasio_rata_rata": 0.8666,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 5,
+      "nilai": 1918564477
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 789487689
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 399006501
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 329003534
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 303179721
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 243845073
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Pedeslohor 02 - DAK",
+      "agency_id": "ag-0026",
+      "nilai": 501067689,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung kantor KODIM Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 455006987,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Hibah Barang atau Jasa Yang Akan Diberikan Kepada Masyarakat   ( Pengadaan Bibit Ternak Sapi Peranakan Ongole (PO))",
+      "agency_id": "ag-0006",
+      "nilai": 455000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Punung Kecamatan Bringin Kabupaten Semarang (No. DI 247)",
+      "agency_id": "ag-0023",
+      "nilai": 399006501,
+      "tahun": 2020
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NURUSSHIBYAN PAGUYANGAN",
+      "agency_id": "ag-0006",
+      "nilai": 398973168,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI JARINGAN IRIGASI DI KAMAL KASIH KEC. KETANGGUNGAN (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 394984322,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Perpustakaan SMP Negeri 11 (DAK Fisik Reguler 2022)",
+      "agency_id": "ag-0035",
+      "nilai": 329003534,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Karanggeneng 02 Kec. Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 303179721,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Pagerbarang 02 - DAK",
+      "agency_id": "ag-0026",
+      "nilai": 288420000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Nusawangkal - Karangpakis (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 243845073,
+      "tahun": 2023
+    }
+  ]
+}

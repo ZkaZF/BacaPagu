@@ -1,0 +1,76 @@
+{
+  "id": "vd-5633",
+  "nama": "puspa jaya",
+  "n_kontrak": 21,
+  "total_nilai": 26954823289,
+  "rasio_rata_rata": 0.9966,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 21,
+      "nilai": 26954823289
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Onggorawe - Surodadi (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 5139832395,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan jaringan perpipaan SPAM Desa Jetak-Jungsemi Kec.Wedung Kab.Demak",
+      "agency_id": "ag-0008",
+      "nilai": 2196829895,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dukun - Boyo Karangsari Kec. Karangtengah Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1996912678,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Rowo Sedo Kec. Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1994864066,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Jabatan Ketua DPRD",
+      "agency_id": "ag-0008",
+      "nilai": 1826308846,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Pamongan Kec. Guntur (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1495396449,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Karangrejo - Bonang ( Ruas No. 107 )",
+      "agency_id": "ag-0008",
+      "nilai": 1452055166,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN SIDOREJO-GEMULAK (RUAS NO.258) KEC SAYUNG KAB DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 998194754,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN LINGKUNGAN KARANGSONO MRANGGEN DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 998141667,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan IPAS Desa Wonoagung Kec. Karangtengah Kab. Demak",
+      "agency_id": "ag-0008",
+      "nilai": 996995935,
+      "tahun": 2019
+    }
+  ]
+}

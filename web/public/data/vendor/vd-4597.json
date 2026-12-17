@@ -1,0 +1,50 @@
+{
+  "id": "vd-4597",
+  "nama": "BARA FUROT NAGATA, PT.",
+  "n_kontrak": 4,
+  "total_nilai": 14620811710,
+  "rasio_rata_rata": 0.9389,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 8102101414
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 3627491527
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 2891218769
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan se Kecamatan  Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 4826826278,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Selogringging I (Ruas Sangkal Putung - Jatinom/Bts. Kab. Boyolali), Km. Ska. 46+570",
+      "agency_id": "ag-0036",
+      "nilai": 3627491527,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Sigaluh 1",
+      "agency_id": "ag-0001",
+      "nilai": 3275275136,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dalam Kota Slogohimo Kecamatan Slogohimo",
+      "agency_id": "ag-0028",
+      "nilai": 2891218769,
+      "tahun": 2020
+    }
+  ]
+}

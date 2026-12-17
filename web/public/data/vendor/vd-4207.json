@@ -1,0 +1,45 @@
+{
+  "id": "vd-4207",
+  "nama": "JAYATAMA LOGAM",
+  "n_kontrak": 4,
+  "total_nilai": 7102113263,
+  "rasio_rata_rata": 0.8352,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 5918911282
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 1183201981
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Ruas Jalan Tonggara - Cacaban",
+      "agency_id": "ag-0026",
+      "nilai": 3337124448,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Jatibogor - Kertasari",
+      "agency_id": "ag-0026",
+      "nilai": 2581786834,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan jalan dalam kawasan / Jalan internal",
+      "agency_id": "ag-0035",
+      "nilai": 810547684,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jl. Rambutan",
+      "agency_id": "ag-0035",
+      "nilai": 372654297,
+      "tahun": 2021
+    }
+  ]
+}

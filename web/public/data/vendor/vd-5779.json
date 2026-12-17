@@ -1,0 +1,101 @@
+{
+  "id": "vd-5779",
+  "nama": "SUMBER REJEKI",
+  "n_kontrak": 22,
+  "total_nilai": 17369209847,
+  "rasio_rata_rata": 0.8782,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 7,
+      "nilai": 7416142912
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 5048659816
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 2067541900
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 1843549919
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 774315300
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 219000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jeruk - Sunggingan, Kec. Miri (DAK APBN)",
+      "agency_id": "ag-0024",
+      "nilai": 1939511728,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 26 Di Kabupaten Karanganyar (SMAN 1 Kebakkramat) dan Di Kabupaten Sragen (SMAN 1 Sumberlawang, SMAN 1 Sambungmacan, SMAN 1 Gemolong) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1376000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan, Rehabilitasi dan Pemeliharaan Prasarana Pertanian Lainnya (Rehab Pasar Hewan Sumberlawang)",
+      "agency_id": "ag-0024",
+      "nilai": 1303402400,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENGADAAN BAHAN BAKU PABRIK PAKAN",
+      "agency_id": "ag-0036",
+      "nilai": 1195253200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengangkutan Sampah Pasar Paket 4",
+      "agency_id": "ag-0033",
+      "nilai": 1147842635,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan-pengadaan bangunan gedung pertokoan/koperasi/pasar(pasar Tunggul)",
+      "agency_id": "ag-0024",
+      "nilai": 1142428784,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 2 Gondang DAK SMP 2023",
+      "agency_id": "ag-0024",
+      "nilai": 1035200000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan ruang laboratorium komputer beserta perabotnya dan Rehabilitasi ruang kelas, ruang guru dengan tingkat kerusakan minimal sedang beserta perabotnya SMP N 2 SUKODONO DAK SMP 2022",
+      "agency_id": "ag-0024",
+      "nilai": 856000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Abdul Syukur (Lanjutan)",
+      "agency_id": "ag-0035",
+      "nilai": 774315300,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN KONSENTRAT PAKAN TERNAK SAPI POTONG",
+      "agency_id": "ag-0036",
+      "nilai": 765225000,
+      "tahun": 2019
+    }
+  ]
+}

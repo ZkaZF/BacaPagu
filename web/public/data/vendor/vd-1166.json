@@ -1,0 +1,61 @@
+{
+  "id": "vd-1166",
+  "nama": "CV. CITRA VASTU VIDYA",
+  "n_kontrak": 5,
+  "total_nilai": 900689000,
+  "rasio_rata_rata": 0.7987,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 411312000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 201190000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 162060000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 126127000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan",
+      "agency_id": "ag-0019",
+      "nilai": 211112000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultan Pengawas Pembangunan Gedung ICU dan Finishing Gedung IGD (BLUD)",
+      "agency_id": "ag-0031",
+      "nilai": 201190000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyusunan amdallalin Pasar Randudongkal",
+      "agency_id": "ag-0019",
+      "nilai": 200200000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultan Pengawasan Penataan Koridor I Jalan Gajah Mada",
+      "agency_id": "ag-0026",
+      "nilai": 162060000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengawasan Teknis Pembangunan Gedung DPRD",
+      "agency_id": "ag-0020",
+      "nilai": 126127000,
+      "tahun": 2019
+    }
+  ]
+}

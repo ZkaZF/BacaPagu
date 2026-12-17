@@ -1,0 +1,52 @@
+{
+  "id": "vd-4555",
+  "nama": "PT. ARTIKA MANUNGGAL JAYA",
+  "n_kontrak": 6,
+  "total_nilai": 32871970998,
+  "rasio_rata_rata": 0.9809,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 32871970998
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan Kacangan - Kedungrejo",
+      "agency_id": "ag-0005",
+      "nilai": 7620000790,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Ampel-Selo",
+      "agency_id": "ag-0005",
+      "nilai": 7129100776,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Karanggede-Juwangi (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 6686780709,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Alun alun Kecamatan musuk",
+      "agency_id": "ag-0005",
+      "nilai": 4899942851,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan dan Rehab Gedung Kantor di Jalan Pandanaran",
+      "agency_id": "ag-0005",
+      "nilai": 3847434746,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/Relokasi Pasar Hewan Sunggingan di Jelok Tahap XI",
+      "agency_id": "ag-0005",
+      "nilai": 2688711126,
+      "tahun": 2021
+    }
+  ]
+}

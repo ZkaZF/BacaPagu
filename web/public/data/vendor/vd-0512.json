@@ -1,0 +1,40 @@
+{
+  "id": "vd-0512",
+  "nama": "CV. ANUGRAH KALIWARU",
+  "n_kontrak": 4,
+  "total_nilai": 1081950160,
+  "rasio_rata_rata": 0.8996,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 1081950160
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Rehabilitasi  sedang/berat ruang kelas  SMPN 3 Welahan (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 343678578,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya, TK Kusuma Harapan Welahan",
+      "agency_id": "ag-0010",
+      "nilai": 302550116,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI. Grenggengan ( DAK )",
+      "agency_id": "ag-0010",
+      "nilai": 241498000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penambahan Ruang Kelas Baru SMPN 1 Tahunan (APBD)",
+      "agency_id": "ag-0010",
+      "nilai": 194223466,
+      "tahun": 2022
+    }
+  ]
+}

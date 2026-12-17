@@ -1,0 +1,62 @@
+{
+  "id": "vd-0896",
+  "nama": "CV BIMA KARYA PERKASA",
+  "n_kontrak": 6,
+  "total_nilai": 15740784219,
+  "rasio_rata_rata": 0.9471,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 9386480283
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 4388424980
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1965878956
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan, Pedestrian dan Saluran Jl. MT. Haryono",
+      "agency_id": "ag-0033",
+      "nilai": 4388424980,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tempuran Mranak ( Ruas No. 316 ) Kec. Demak Kab. Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 3950295183,
+      "tahun": 2019
+    },
+    {
+      "nama": "peningkatan jalan norowito - undaan lor (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1991576892,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pasir - Turirejo ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 1979484681,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Tanggungharjo   Ringinpitu R. 327 (DAK Bidang Jalan 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 1965878956,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN KUWU - MOJODEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 1465123527,
+      "tahun": 2020
+    }
+  ]
+}

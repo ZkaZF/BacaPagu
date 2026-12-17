@@ -1,55 +1,34 @@
 {
   "id": "vd-1594",
-  "nama": "PT. TUMBUH JAYA DESAIN",
-  "n_kontrak": 4,
-  "total_nilai": 936465485,
-  "rasio_rata_rata": 0.894,
+  "nama": "CV. GUSTIRA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 2242224326,
+  "rasio_rata_rata": 0.938,
   "instansi": [
     {
-      "agency_id": "ag-0025",
-      "n": 1,
-      "nilai": 341574000
-    },
-    {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 229013285
-    },
-    {
-      "agency_id": "ag-0002",
-      "n": 1,
-      "nilai": 191641500
-    },
-    {
-      "agency_id": "ag-0015",
-      "n": 1,
-      "nilai": 174236700
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 2242224326
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Jasa Konsultansi Lainnya-Jasa Konsultansi Lingkungan",
-      "agency_id": "ag-0025",
-      "nilai": 341574000,
-      "tahun": 2023
+      "nama": "Pelebaran Jalan Jl. Gabus (Jl. Suryoatmojo) (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 1188000563,
+      "tahun": 2021
     },
     {
-      "nama": "Dokumen Lingkungan dan Andalalin Jembatan (10.02.1)",
-      "agency_id": "ag-0036",
-      "nilai": 229013285,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Surusunda - Babakan (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 689223248,
+      "tahun": 2020
     },
     {
-      "nama": "Penyusunan Dokumen RP3KP",
-      "agency_id": "ag-0002",
-      "nilai": 191641500,
-      "tahun": 2023
-    },
-    {
-      "nama": "PENYUSUNAN DOKUMEN RENCANA PEMBANGUNAN DAN PENGEMBANGANPERUMAHAN DAN KAWASAN PERMUKIMAN (RP3KP)",
-      "agency_id": "ag-0015",
-      "nilai": 174236700,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Udang Bulupayung Kec. Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 365000515,
+      "tahun": 2019
     }
   ]
 }

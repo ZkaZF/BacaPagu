@@ -1,0 +1,55 @@
+{
+  "id": "vd-4853",
+  "nama": "PT. GRAFIKOM MULTI MEDIA",
+  "n_kontrak": 4,
+  "total_nilai": 4547590161,
+  "rasio_rata_rata": 0.8907,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 1585092158
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 1399994444
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 1031226227
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 531277332
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sanitarian Kit",
+      "agency_id": "ag-0031",
+      "nilai": 1585092158,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Jalan, Irigasi dan Jaringan - Pengadaan Instalasi Pengolahan Sampah Non Organik Pengadaan Incinerator Sampah Instalasi Pengolahan Sampah Non Organik",
+      "agency_id": "ag-0016",
+      "nilai": 1399994444,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sanitarian Kit",
+      "agency_id": "ag-0003",
+      "nilai": 1031226227,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Laboratorium Komputer",
+      "agency_id": "ag-0033",
+      "nilai": 531277332,
+      "tahun": 2020
+    }
+  ]
+}

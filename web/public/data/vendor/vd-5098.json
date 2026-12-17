@@ -1,0 +1,33 @@
+{
+  "id": "vd-5098",
+  "nama": "PT.MARGA KARYA",
+  "n_kontrak": 2,
+  "total_nilai": 20304483162,
+  "rasio_rata_rata": 0.8831,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 18101178002
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 2203305160
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Seturi Sungai Sambong Batang",
+      "agency_id": "ag-0003",
+      "nilai": 18101178002,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Ruas Jalan Sirangkang - Karangasem",
+      "agency_id": "ag-0019",
+      "nilai": 2203305160,
+      "tahun": 2021
+    }
+  ]
+}

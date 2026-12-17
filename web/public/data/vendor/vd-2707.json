@@ -1,0 +1,46 @@
+{
+  "id": "vd-2707",
+  "nama": "CV. PANDORA",
+  "n_kontrak": 5,
+  "total_nilai": 2231633738,
+  "rasio_rata_rata": 0.8859,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 2231633738
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Medeng - Binangun (Bantarsari)",
+      "agency_id": "ag-0007",
+      "nilai": 965717487,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Cimrutu - Ciputri (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 431292129,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Sumampir Desa Slarang Kecamatan Kesugihan",
+      "agency_id": "ag-0007",
+      "nilai": 360474322,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemberian Makan B2SA untuk anak SD",
+      "agency_id": "ag-0007",
+      "nilai": 279714600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Suryanom (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 194435200,
+      "tahun": 2023
+    }
+  ]
+}

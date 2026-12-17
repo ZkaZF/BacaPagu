@@ -1,0 +1,56 @@
+{
+  "id": "vd-5269",
+  "nama": "PT.PUJI HARAPAN PRIMA",
+  "n_kontrak": 5,
+  "total_nilai": 1655643520,
+  "rasio_rata_rata": 0.9053,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 896450308
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 482888072
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 276305140
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Tenaga Kebersihan",
+      "agency_id": "ag-0008",
+      "nilai": 482888072,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Kebersihan Rumah Dinas dan wisma,Jasa kebersihan outdoor rumah dinas",
+      "agency_id": "ag-0036",
+      "nilai": 440962404,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Supir - 9 bulan",
+      "agency_id": "ag-0033",
+      "nilai": 276305140,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan (Cleaning Service) Bulan Maret s.d Desember Tahun 2021",
+      "agency_id": "ag-0036",
+      "nilai": 272658166,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Jasa Kebersihan (Cleaning Service)",
+      "agency_id": "ag-0036",
+      "nilai": 182829738,
+      "tahun": 2021
+    }
+  ]
+}

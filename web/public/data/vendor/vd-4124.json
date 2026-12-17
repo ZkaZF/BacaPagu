@@ -1,0 +1,75 @@
+{
+  "id": "vd-4124",
+  "nama": "GOEDANK SATRIA",
+  "n_kontrak": 9,
+  "total_nilai": 5529895947,
+  "rasio_rata_rata": 0.9271,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 8,
+      "nilai": 5045090372
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 484805575
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngadirejo - Tegong",
+      "agency_id": "ag-0027",
+      "nilai": 1759937551,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Laranganluwok - Tretep (M)",
+      "agency_id": "ag-0027",
+      "nilai": 636636502,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI 2 PENDOWO",
+      "agency_id": "ag-0027",
+      "nilai": 575800000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Bengkal-Gambasan (M)",
+      "agency_id": "ag-0027",
+      "nilai": 567125000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ngipik - Karangwuni (M)",
+      "agency_id": "ag-0027",
+      "nilai": 494926091,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kandangan - Dakaran",
+      "agency_id": "ag-0027",
+      "nilai": 494494494,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Dersalam - Conge",
+      "agency_id": "ag-0015",
+      "nilai": 484805575,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Jembatan Kelurahan Jurang",
+      "agency_id": "ag-0027",
+      "nilai": 315970534,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revalitalisasi SMP Negeri 3 Kandangan",
+      "agency_id": "ag-0027",
+      "nilai": 200200200,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "vd-4035",
+  "nama": "DAMISH Kontraktor",
+  "n_kontrak": 7,
+  "total_nilai": 9798967645,
+  "rasio_rata_rata": 0.9913,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 7,
+      "nilai": 9798967645
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Drainase Jalan Sinanggul - Slagi Kab. Jepara (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 2481000010,
+      "tahun": 2019
+    },
+    {
+      "nama": "PELEBARAN JALAN SINANGGUL - SLAGI KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1979000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PELEBARAN JALAN COBAAN - TENGGULI - GUYANGAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1496446945,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Arena Balap Motor di Kabupaten Jepara  (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1368363577,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Poros Slagi (ngendan) - Guyangan (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 990153191,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN KAWAK - GUYANGAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 989981000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Sarana Prasarana Air Minum Desa Srikandang - Papasan Kab. Jepara (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 494022922,
+      "tahun": 2021
+    }
+  ]
+}

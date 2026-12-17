@@ -1,0 +1,76 @@
+{
+  "id": "vd-2341",
+  "nama": "CV. MEDINA",
+  "n_kontrak": 12,
+  "total_nilai": 5935093854,
+  "rasio_rata_rata": 0.9871,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 12,
+      "nilai": 5935093854
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Rutin Jalan Simo - Manyaran",
+      "agency_id": "ag-0005",
+      "nilai": 935541100,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ngangkruk - Brongkos",
+      "agency_id": "ag-0005",
+      "nilai": 779542158,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Sendangrejo",
+      "agency_id": "ag-0005",
+      "nilai": 539930336,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Depan Pasar Tompen",
+      "agency_id": "ag-0005",
+      "nilai": 507609412,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Lingkungan dan Penyempurnaan Bangunan Gedung Kantor",
+      "agency_id": "ag-0005",
+      "nilai": 497650664,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Rumah Sakit",
+      "agency_id": "ag-0005",
+      "nilai": 454995685,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Desa Beji Kecamatan Andong - Desa Kalangan Kecamatan Klego.",
+      "agency_id": "ag-0005",
+      "nilai": 444943387,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAMJP Desa Bojong, Kecamatan Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 407865950,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan gudang Kantor DPU PR",
+      "agency_id": "ag-0005",
+      "nilai": 397951693,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan  Pos Jaga / satpam kebun raya",
+      "agency_id": "ag-0005",
+      "nilai": 372753469,
+      "tahun": 2019
+    }
+  ]
+}

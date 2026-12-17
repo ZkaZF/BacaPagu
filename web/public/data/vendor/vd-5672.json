@@ -1,0 +1,34 @@
+{
+  "id": "vd-5672",
+  "nama": "REDJO TARUNA",
+  "n_kontrak": 3,
+  "total_nilai": 3125128838,
+  "rasio_rata_rata": 0.9814,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 3125128838
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Gedung Puskesmas Sambirejo",
+      "agency_id": "ag-0024",
+      "nilai": 2350417600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Ketro",
+      "agency_id": "ag-0024",
+      "nilai": 390576238,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Gedung BPP Kec. Jenar (DAK Fisik)",
+      "agency_id": "ag-0024",
+      "nilai": 384135000,
+      "tahun": 2022
+    }
+  ]
+}

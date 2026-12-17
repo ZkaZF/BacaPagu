@@ -1,0 +1,34 @@
+{
+  "id": "vd-2401",
+  "nama": "CV.MISFALAH",
+  "n_kontrak": 3,
+  "total_nilai": 946246887,
+  "rasio_rata_rata": 0.9189,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 946246887
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Guru dan Ruang Kepala Sekolah/Pimpinan SD Negeri 02 Sijambe",
+      "agency_id": "ag-0018",
+      "nilai": 393532456,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Senderan kali Buangan Ds. Sidorejo Kec. Tirto",
+      "agency_id": "ag-0018",
+      "nilai": 279279110,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Saluran Irigasi Desa Sastrodirjan Kec. Wonopringgo",
+      "agency_id": "ag-0018",
+      "nilai": 273435321,
+      "tahun": 2020
+    }
+  ]
+}

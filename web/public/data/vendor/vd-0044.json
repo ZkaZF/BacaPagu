@@ -1,34 +1,39 @@
 {
   "id": "vd-0044",
-  "nama": "BINA KARYA GRAHA",
+  "nama": "ALFA KENCANAPURA",
   "n_kontrak": 3,
-  "total_nilai": 3177483669,
-  "rasio_rata_rata": 0.7969,
+  "total_nilai": 16718620200,
+  "rasio_rata_rata": 0.994,
   "instansi": [
     {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 8400502200
+    },
+    {
       "agency_id": "ag-0034",
-      "n": 3,
-      "nilai": 3177483669
+      "n": 2,
+      "nilai": 8318118000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket X",
+      "nama": "Pengadaan Mesin dan Peralatan Sentra Mebel",
+      "agency_id": "ag-0024",
+      "nilai": 8400502200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Mesin Proses Pembangunan Sentra IKM Mebel Gilingan Lanjutan",
       "agency_id": "ag-0034",
-      "nilai": 1095571369,
+      "nilai": 4983345000,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket IV",
+      "nama": "Pengadaan Mesin dan Peralatan Penunjang Sentra IKM",
       "agency_id": "ag-0034",
-      "nilai": 1051903204,
-      "tahun": 2023
-    },
-    {
-      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket III",
-      "agency_id": "ag-0034",
-      "nilai": 1030009096,
-      "tahun": 2023
+      "nilai": 3334773000,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "id": "vd-3480",
+  "nama": "CV. SINERGY",
+  "n_kontrak": 8,
+  "total_nilai": 3814702121,
+  "rasio_rata_rata": 0.8906,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 8,
+      "nilai": 3814702121
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Drainase Jalan Jumo - Ketitang Desa Jumo Kec. Jumo Kab. Temanggung (Bankeu)",
+      "agency_id": "ag-0027",
+      "nilai": 1019703434,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja bahan baku bangunan",
+      "agency_id": "ag-0027",
+      "nilai": 697072475,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jumo - Ketitang (M)",
+      "agency_id": "ag-0027",
+      "nilai": 473380813,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Lokal Kelurahan",
+      "agency_id": "ag-0027",
+      "nilai": 410754949,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI PRANGKOKAN",
+      "agency_id": "ag-0027",
+      "nilai": 393366245,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI KEBONDALEM",
+      "agency_id": "ag-0027",
+      "nilai": 294881212,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bahan baku bangunan pembangunan drainase perkampungan",
+      "agency_id": "ag-0027",
+      "nilai": 285566732,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Bono I",
+      "agency_id": "ag-0027",
+      "nilai": 239976261,
+      "tahun": 2019
+    }
+  ]
+}

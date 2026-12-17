@@ -1,0 +1,77 @@
+{
+  "id": "vd-0030",
+  "nama": "AGUSTA",
+  "n_kontrak": 6,
+  "total_nilai": 4126657220,
+  "rasio_rata_rata": 0.8808,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 1561158000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 791615000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 477700000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 433344000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 431640000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 431200220
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Meja Kursi SMP N 1 dan SMP N 6",
+      "agency_id": "ag-0032",
+      "nilai": 1561158000,
+      "tahun": 2020
+    },
+    {
+      "nama": "pengadaan mesin absensi scan wajah",
+      "agency_id": "ag-0031",
+      "nilai": 791615000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Barang / Jasa yang diserahkan Kepada Kejaksaan Negeri",
+      "agency_id": "ag-0015",
+      "nilai": 477700000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN PERALATAN PENDIDIKAN TIK SKB CILACAP (Pengadaan Sarana Belajar SKB (DAK))",
+      "agency_id": "ag-0007",
+      "nilai": 433344000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan AC Floor",
+      "agency_id": "ag-0033",
+      "nilai": 431640000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Peralatan Kantor Genset (Generator Set) Puskesmas UPTD Puskesmas Tanjung TA 2019",
+      "agency_id": "ag-0006",
+      "nilai": 431200220,
+      "tahun": 2019
+    }
+  ]
+}

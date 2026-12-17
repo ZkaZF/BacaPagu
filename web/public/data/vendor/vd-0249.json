@@ -1,22 +1,76 @@
 {
   "id": "vd-0249",
-  "nama": "CV. BERAMAL",
-  "n_kontrak": 1,
-  "total_nilai": 493904380,
-  "rasio_rata_rata": 0.996,
+  "nama": "CV. ADHI KARYA MANDIRI",
+  "n_kontrak": 17,
+  "total_nilai": 16043751239,
+  "rasio_rata_rata": 0.9472,
   "instansi": [
     {
-      "agency_id": "ag-0008",
-      "n": 1,
-      "nilai": 493904380
+      "agency_id": "ag-0004",
+      "n": 17,
+      "nilai": 16043751239
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Desa Dombo - Bulusari",
-      "agency_id": "ag-0008",
-      "nilai": 493904380,
+      "nama": "penyiapan lahan kantor kejaksaan negeri blora",
+      "agency_id": "ag-0004",
+      "nilai": 2325848707,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngadipurwo - Plantungan Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 2001630472,
+      "tahun": 2022
+    },
+    {
+      "nama": "pengadaan bangunan pendukung rumah dinas,  rumah jabatan  dan gedung kantor",
+      "agency_id": "ag-0004",
+      "nilai": 1913388743,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan bahan Material pemeliharaan rutin jalan dan jembatan UPT Wilayah I",
+      "agency_id": "ag-0004",
+      "nilai": 1537071250,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Trotoar dan Tempat Parkir Kridosono",
+      "agency_id": "ag-0004",
+      "nilai": 1471480231,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi  Pemeliharaan Rutin Jalan Dan Jembatan UPT Wilayah I",
+      "agency_id": "ag-0004",
+      "nilai": 1119750407,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Balong - Kepoh Kec. Randublatung/Jati",
+      "agency_id": "ag-0004",
+      "nilai": 815495040,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pavingisasi Jl Rw 02 Kel. Karangjati",
+      "agency_id": "ag-0004",
+      "nilai": 695756939,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan dan Konstruksi",
+      "agency_id": "ag-0004",
+      "nilai": 656907990,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Embung Kelurahan Karangjati Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 637304167,
+      "tahun": 2019
     }
   ]
 }

@@ -1,28 +1,74 @@
 {
   "id": "vd-0143",
-  "nama": "CV. ANTAR DESIGN",
-  "n_kontrak": 2,
-  "total_nilai": 4998241000,
-  "rasio_rata_rata": 0.9645,
+  "nama": "Bimapatria Pradanaraya",
+  "n_kontrak": 8,
+  "total_nilai": 51059712155,
+  "rasio_rata_rata": 0.923,
   "instansi": [
     {
-      "agency_id": "ag-0014",
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 35129125381
+    },
+    {
+      "agency_id": "ag-0024",
       "n": 2,
-      "nilai": 4998241000
+      "nilai": 9725151003
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 6205435771
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Kecamatan Ceper (Tahap II)",
-      "agency_id": "ag-0014",
-      "nilai": 4404575000,
-      "tahun": 2023
+      "nama": "PEMBANGUNAN SDN KLECO I DAN SDN KLECO II",
+      "agency_id": "ag-0034",
+      "nilai": 12424645081,
+      "tahun": 2020
     },
     {
-      "nama": "Pemeliharaan Rutin Jalan Paket 6",
-      "agency_id": "ag-0014",
-      "nilai": 593666000,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Sekretariat Bersama",
+      "agency_id": "ag-0034",
+      "nilai": 10302798830,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Paranggupito - Nampu Kecamatan Paranggupito",
+      "agency_id": "ag-0028",
+      "nilai": 6205435771,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung SDN Kemasan II (APBD)",
+      "agency_id": "ag-0034",
+      "nilai": 5153109423,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Pucuk - Bejing, Kec. Masaran/Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 5136563011,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Plampang, Kec. Gondang",
+      "agency_id": "ag-0024",
+      "nilai": 4588587992,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Lingkungan dan Drainase Lingkungan (DAK Penugasan)",
+      "agency_id": "ag-0034",
+      "nilai": 4046549450,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SDN Kalangan Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 3202022597,
+      "tahun": 2019
     }
   ]
 }

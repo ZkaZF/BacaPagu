@@ -1,0 +1,81 @@
+{
+  "id": "vd-1271",
+  "nama": "CV. DILLA BANGUN PERKASA",
+  "n_kontrak": 10,
+  "total_nilai": 4296269412,
+  "rasio_rata_rata": 0.905,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 8,
+      "nilai": 3535741983
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 760527429
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kanopi Lapangan Apel Mako Polres Kudus dan Pembangunan Kantor Seksi Propam Polres Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 891052142,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SD Negeri Tlogorejo",
+      "agency_id": "ag-0017",
+      "nilai": 500807604,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Pasar Besito",
+      "agency_id": "ag-0015",
+      "nilai": 485858760,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 2 DAWE",
+      "agency_id": "ag-0015",
+      "nilai": 479114732,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan / Rehab Garasi untuk Omah UMKM",
+      "agency_id": "ag-0015",
+      "nilai": 442730630,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jalan Besito - Jurang",
+      "agency_id": "ag-0015",
+      "nilai": 425452316,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Srabi Lor - Jetis",
+      "agency_id": "ag-0015",
+      "nilai": 277799612,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkar Tenggara - Dukuh Bogol STA. 1+000 s.d 1+863",
+      "agency_id": "ag-0015",
+      "nilai": 271447675,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Megawon - Lingkar Tenggara",
+      "agency_id": "ag-0015",
+      "nilai": 262286116,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SD Negeri Regaloh 02 Kec. Tlogowungu",
+      "agency_id": "ag-0017",
+      "nilai": 259719825,
+      "tahun": 2021
+    }
+  ]
+}

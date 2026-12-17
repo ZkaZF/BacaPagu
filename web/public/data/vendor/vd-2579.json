@@ -1,0 +1,46 @@
+{
+  "id": "vd-2579",
+  "nama": "CV. Naritha Primatama",
+  "n_kontrak": 5,
+  "total_nilai": 12377019000,
+  "rasio_rata_rata": 0.8422,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 12377019000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Belanja Makanan Dan Minuman Aktivitas Lapangan (Atlet Dan Pelatih) Kegiatan Pembinaan Dan Pengembangan Olahraga Prestasi Tingkat Nasional",
+      "agency_id": "ag-0036",
+      "nilai": 5515515000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Konsumsi Siswa SMK Boarding Di Semarang Periode Januari s.d. Desember Tahun Anggaran 2022",
+      "agency_id": "ag-0036",
+      "nilai": 4531176000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsumsi Harian Peserta, Widyaiswara dan Panitia Latsar APBD Prov. Dan BIP Tahap I di BPSDMD Prov. Jateng",
+      "agency_id": "ag-0036",
+      "nilai": 1485120000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Konsumsi Harian Peserta, Widyaiswara dan Panitia Latsar CPNS BIP dan APBD Prov. Tahap VI",
+      "agency_id": "ag-0036",
+      "nilai": 422604000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Konsumsi Harian Peserta, Widyaiswara dan Panitia Latsar CPNS BIP dan APBD Prov. Tahap VII",
+      "agency_id": "ag-0036",
+      "nilai": 422604000,
+      "tahun": 2019
+    }
+  ]
+}

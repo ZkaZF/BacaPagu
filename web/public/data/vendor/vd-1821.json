@@ -1,0 +1,75 @@
+{
+  "id": "vd-1821",
+  "nama": "CV. JAYA KONSTRUKSI.",
+  "n_kontrak": 9,
+  "total_nilai": 12576562623,
+  "rasio_rata_rata": 0.9683,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 6,
+      "nilai": 11595436584
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 981126039
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Brenggolo - Sidorejo (DAU Fiskal) Kecamatan Jatiroto/Tirtomoyo Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 6073949814,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Dalam Kota Purwantoro Kecamatan Purwantoro (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 2566742013,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 2 - REHABILITASI RUANG KELAS PADA SMPN 3 JATISRONO DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 1128000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 8 - Rehabilitasi Ruang Kelas SDN 2 Tanjungsari Kec. Tirtomoyo dan SDN 1 Sumberejo Kec. Jatisrono Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 684214757,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jembatan Jimbar, Kecamatan Pracimantoro Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 660000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jl. Jatinem - Wadas (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 484759330,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN JEMBATAN LOGUNG KECAMATAN NGADIROJO",
+      "agency_id": "ag-0028",
+      "nilai": 482530000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan dan Saluran Gg Tugusari Rt 8. Kelurahan Kebondalem",
+      "agency_id": "ag-0013",
+      "nilai": 250993831,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Gorong-gorong Jl. Gempolsewu - Sendang sikucing",
+      "agency_id": "ag-0013",
+      "nilai": 245372878,
+      "tahun": 2019
+    }
+  ]
+}

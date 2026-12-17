@@ -1,0 +1,81 @@
+{
+  "id": "vd-3270",
+  "nama": "CV. SAPTO ARGO",
+  "n_kontrak": 23,
+  "total_nilai": 18784574874,
+  "rasio_rata_rata": 0.8923,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 19,
+      "nilai": 16662325284
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 2122249590
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Landscape Pasar Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 4602695751,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Lanjutan Perpustakaaan",
+      "agency_id": "ag-0021",
+      "nilai": 3917221749,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pasar PKL dan Buah (Pematangan Lahan)",
+      "agency_id": "ag-0021",
+      "nilai": 1145920996,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI TEMPAT PARKIR (JATIMALANG) (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 1132773510,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Segitiga Bagelen (Lanjutan)",
+      "agency_id": "ag-0021",
+      "nilai": 1060616423,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan/ Material Jalan Kabupaten Purworejo dan Kabupaten Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 1053061350,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Penataan Lansekap (termasuk pemasangan lampu taman dan papan interpretasi wisata) (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 1010687637,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bahan/Material Jalan Kab. Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 599148000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material Pembangunan Jalan Permukiman Kel. Kledung Karangdalem",
+      "agency_id": "ag-0021",
+      "nilai": 440063800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material UPT Pemeliharaan Jalan dan Irigasi Wilayah Loano",
+      "agency_id": "ag-0021",
+      "nilai": 405593177,
+      "tahun": 2021
+    }
+  ]
+}

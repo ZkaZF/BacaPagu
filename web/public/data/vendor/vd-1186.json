@@ -1,0 +1,52 @@
+{
+  "id": "vd-1186",
+  "nama": "CV. DANA REJA",
+  "n_kontrak": 6,
+  "total_nilai": 10464481776,
+  "rasio_rata_rata": 0.7639,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 10464481776
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Veteran - Sriwijaya",
+      "agency_id": "ag-0033",
+      "nilai": 2809202411,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan WR Supratman",
+      "agency_id": "ag-0033",
+      "nilai": 2034000004,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kolam Renang Agro Sodong",
+      "agency_id": "ag-0033",
+      "nilai": 1999913600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tahap 2 TK Negeri Pedurungan",
+      "agency_id": "ag-0033",
+      "nilai": 1650000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi SDN Bulustalan",
+      "agency_id": "ag-0033",
+      "nilai": 1260000061,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan dan Perbaikan Sarana dan Prasarana Lingkungan Permukiman Kumuh Kawasan Wonosari",
+      "agency_id": "ag-0033",
+      "nilai": 711365700,
+      "tahun": 2023
+    }
+  ]
+}

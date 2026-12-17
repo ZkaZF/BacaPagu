@@ -1,0 +1,22 @@
+{
+  "id": "vd-4985",
+  "nama": "PT. KARSA BAYU BANGUN PERKASA",
+  "n_kontrak": 1,
+  "total_nilai": 138444391000,
+  "rasio_rata_rata": 0.923,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 138444391000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Baru RSUD Ibu Fatmawati Soekarno Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 138444391000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-5240",
+  "nama": "PT.PERWITA KONSTRUKSI",
+  "n_kontrak": 4,
+  "total_nilai": 39060370938,
+  "rasio_rata_rata": 0.8167,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 32654680759
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 6405690179
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN PATI - KAYEN - SUKOLILO / BTS.KAB.GROBOGAN (Kab. Pati)",
+      "agency_id": "ag-0036",
+      "nilai": 20200472769,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jepara - Keling/Bts. Kab. Pati ( Kab. Jepara )",
+      "agency_id": "ag-0036",
+      "nilai": 8161670960,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliboyo - Pecalungan Kecamatan Pecalungan",
+      "agency_id": "ag-0003",
+      "nilai": 6405690179,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sukolilo/Bts. Kab. Pati - Grobogan ( Kab. Grobogan )",
+      "agency_id": "ag-0036",
+      "nilai": 4292537030,
+      "tahun": 2019
+    }
+  ]
+}

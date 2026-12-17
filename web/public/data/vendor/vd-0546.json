@@ -1,0 +1,34 @@
+{
+  "id": "vd-0546",
+  "nama": "CV ARGANTA",
+  "n_kontrak": 3,
+  "total_nilai": 1331396226,
+  "rasio_rata_rata": 0.9055,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1331396226
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jaringan Irigasi D.I. Lowuni",
+      "agency_id": "ag-0002",
+      "nilai": 487130781,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru SD Negeri 2 Dermaji",
+      "agency_id": "ag-0002",
+      "nilai": 472867932,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet ( Jamban ) dan Ruang UKS SD Negeri 1 Cihonje",
+      "agency_id": "ag-0002",
+      "nilai": 371397513,
+      "tahun": 2021
+    }
+  ]
+}

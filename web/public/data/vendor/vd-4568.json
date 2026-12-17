@@ -1,0 +1,69 @@
+{
+  "id": "vd-4568",
+  "nama": "PT. ASURANSI UMUM BUMIPUTERA MUDA 1967",
+  "n_kontrak": 8,
+  "total_nilai": 5482880763,
+  "rasio_rata_rata": 0.7539,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 5065472558
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 417408205
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "BELANJA ASURANSI KENDARAAN",
+      "agency_id": "ag-0033",
+      "nilai": 1251229005,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Premi Asuransi Barang Milik Daerah (Premi asuransi gedung 1 tahun)",
+      "agency_id": "ag-0033",
+      "nilai": 1226956784,
+      "tahun": 2019
+    },
+    {
+      "nama": "premi asuransi gedung",
+      "agency_id": "ag-0033",
+      "nilai": 1020426692,
+      "tahun": 2020
+    },
+    {
+      "nama": "[-] Belanja Premi Asuransi Gedung",
+      "agency_id": "ag-0033",
+      "nilai": 648750278,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Premi asuransi Gedung",
+      "agency_id": "ag-0033",
+      "nilai": 562283434,
+      "tahun": 2022
+    },
+    {
+      "nama": "premi asuransi Kendaraan",
+      "agency_id": "ag-0033",
+      "nilai": 355826365,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Premi Asuransi Kendaraan Dinas/Operasional ( Belanja Asuransi Barang Milik Daerah )",
+      "agency_id": "ag-0024",
+      "nilai": 262370471,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Premi Asuransi Kendaraan Dinas/ Operasional ( Anggaran Perubahan )",
+      "agency_id": "ag-0024",
+      "nilai": 155037734,
+      "tahun": 2019
+    }
+  ]
+}

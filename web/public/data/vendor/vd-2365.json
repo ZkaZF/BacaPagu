@@ -1,0 +1,63 @@
+{
+  "id": "vd-2365",
+  "nama": "Cv. Mekarmulyo",
+  "n_kontrak": 7,
+  "total_nilai": 5781352365,
+  "rasio_rata_rata": 0.9547,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 6,
+      "nilai": 5026995365
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 754357000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket Konsolidasi Pembangunan dan Rehabilitasi SD SMP di wilayah Salam",
+      "agency_id": "ag-0016",
+      "nilai": 3102969922,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Lapangan Klumpit",
+      "agency_id": "ag-0032",
+      "nilai": 754357000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Sarana dan Prasarana DTW TWA Kalibening",
+      "agency_id": "ag-0016",
+      "nilai": 490246302,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Stadion Gemilang Kabupaten Magelang",
+      "agency_id": "ag-0016",
+      "nilai": 459702533,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang / Berat Ruang Kelas SDN Pakis 1 (Paket 11)",
+      "agency_id": "ag-0016",
+      "nilai": 399245395,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Dusun Dangkel Kulon Desa Karangtalun Kec Ngluwar",
+      "agency_id": "ag-0016",
+      "nilai": 335658709,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang/Berat Laboratorium SMPN 1 Tempuran",
+      "agency_id": "ag-0016",
+      "nilai": 239172504,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-1802",
+  "nama": "CV.JATI WUNGU",
+  "n_kontrak": 1,
+  "total_nilai": 13217349946,
+  "rasio_rata_rata": 0.8888,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 13217349946
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sarang Bonjor Lodan Wetan",
+      "agency_id": "ag-0022",
+      "nilai": 13217349946,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "vd-4750",
+  "nama": "PT. DIENG AGUNG",
+  "n_kontrak": 11,
+  "total_nilai": 3844986451,
+  "rasio_rata_rata": 0.9063,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 924385000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 877651500
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 844495001
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 310953500
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 309650000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 281311250
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 187220000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 109320200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Manajemen Konsultan Pengawas Pembangunan Gedung Sadewa",
+      "agency_id": "ag-0033",
+      "nilai": 630564000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perencanaan Konservasi DAS Pedes ( Kabupaten Brebes)",
+      "agency_id": "ag-0036",
+      "nilai": 535535000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Manajemen Konstruksi (MK)",
+      "agency_id": "ag-0026",
+      "nilai": 489390000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Manajemen Konstruksi (MK)",
+      "agency_id": "ag-0026",
+      "nilai": 434995000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan Suporting Unit DPRD",
+      "agency_id": "ag-0032",
+      "nilai": 310953500,
+      "tahun": 2020
+    },
+    {
+      "nama": "MK Gardu Pandang Gunung Slamet",
+      "agency_id": "ag-0019",
+      "nilai": 309650000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengawasan (Belanja Jasa Konsultansi Manajemen Konstruksi Pembangunan MAJT di Kab. Magelang)",
+      "agency_id": "ag-0036",
+      "nilai": 308960001,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Masterplan Drainase Perkotaan Kabupaten Klaten",
+      "agency_id": "ag-0014",
+      "nilai": 281311250,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultasi Pengawasan Pembangunan Sarpras Penyandang cacat dan Trauma (1 kegiatan)",
+      "agency_id": "ag-0033",
+      "nilai": 247087500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi MK Pengawasan Pekerjaan Pembangunan GOR Indoor",
+      "agency_id": "ag-0003",
+      "nilai": 187220000,
+      "tahun": 2020
+    }
+  ]
+}

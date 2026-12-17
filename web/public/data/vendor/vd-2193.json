@@ -1,0 +1,58 @@
+{
+  "id": "vd-2193",
+  "nama": "CV. LUHUNG CITRA PERKASA",
+  "n_kontrak": 7,
+  "total_nilai": 5290023882,
+  "rasio_rata_rata": 0.9818,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 7,
+      "nilai": 5290023882
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Lingkungan eks Pasar Cepogo Tahap 2",
+      "agency_id": "ag-0005",
+      "nilai": 1456400188,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Bela Negara",
+      "agency_id": "ag-0005",
+      "nilai": 991446398,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Lahan Eks Pasar Mojosongo",
+      "agency_id": "ag-0005",
+      "nilai": 976504508,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Garasi Mobil",
+      "agency_id": "ag-0005",
+      "nilai": 509276122,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Terbuka Hijau Kecamatan Ngemplak",
+      "agency_id": "ag-0005",
+      "nilai": 480025286,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Simo - Pentur",
+      "agency_id": "ag-0005",
+      "nilai": 457930508,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Untuk Workshop UPT BLK Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 418440872,
+      "tahun": 2019
+    }
+  ]
+}

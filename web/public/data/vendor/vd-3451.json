@@ -1,0 +1,62 @@
+{
+  "id": "vd-3451",
+  "nama": "cv. sinar cipta wahana",
+  "n_kontrak": 6,
+  "total_nilai": 2708421568,
+  "rasio_rata_rata": 0.8255,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 1038793603
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1006007082
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 663620883
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Turap Penahan Tanah (Revetment) PPP Lohgending (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 1006007082,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan Kerusakan Jembatan Kethek Ruas Jalan Karangasem - Sumberagung",
+      "agency_id": "ag-0009",
+      "nilai": 413999540,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Kapten Rusdiyat R. 141",
+      "agency_id": "ag-0009",
+      "nilai": 387272758,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SD Negeri Banjarsari 02",
+      "agency_id": "ag-0017",
+      "nilai": 347494342,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Babalan (pembangunan ruang perpustakaan, rehabilitasi ruang guru dengan tingkat kerusakan sedang, rehabilitasi ruang Kepala Sekolah dengan tingkat kerusakan minimal sedang, dan rehabilitasi ruang UKS dengan kerusakan minimal sedang beserta sanitasinya)",
+      "agency_id": "ag-0017",
+      "nilai": 316126541,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan Pagar SMP Negeri 7 Purwodadi Kecamatan Purwodadi ",
+      "agency_id": "ag-0009",
+      "nilai": 237521305,
+      "tahun": 2020
+    }
+  ]
+}

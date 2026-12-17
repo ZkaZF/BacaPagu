@@ -1,0 +1,81 @@
+{
+  "id": "vd-2386",
+  "nama": "CV. MERPATI",
+  "n_kontrak": 11,
+  "total_nilai": 5686704090,
+  "rasio_rata_rata": 0.9185,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 10,
+      "nilai": 5357955910
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 328748180
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Boja Kec. Tersono",
+      "agency_id": "ag-0003",
+      "nilai": 732128436,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Wanar Kec. Tersono",
+      "agency_id": "ag-0003",
+      "nilai": 671469919,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Margosono Kecamatan Tersono",
+      "agency_id": "ag-0003",
+      "nilai": 605383006,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kalisalak Kecamatan Limpung Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 539917806,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kedawung Kecamatan Banyuputih",
+      "agency_id": "ag-0003",
+      "nilai": 537451731,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Surjo Kecamatan Bawang Kabupaten Batang",
+      "agency_id": "ag-0003",
+      "nilai": 525325373,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik Desa Sukomangli Kec. Reban Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 485699446,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jambangan Kec. Bawang",
+      "agency_id": "ag-0003",
+      "nilai": 481889002,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 1,5 liter/detik Desa Pretek Kec. Pecalungan Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 390823026,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2 liter/detik Desa Kranggan Kec. Tersono Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 387868165,
+      "tahun": 2019
+    }
+  ]
+}

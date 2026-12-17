@@ -1,0 +1,76 @@
+{
+  "id": "vd-3073",
+  "nama": "cv. rajawali raya",
+  "n_kontrak": 15,
+  "total_nilai": 11835603813,
+  "rasio_rata_rata": 0.98,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 15,
+      "nilai": 11835603813
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sistem Pengolah Air Limbah Domestik Karangklesem Kec. Purokerto Selatan",
+      "agency_id": "ag-0002",
+      "nilai": 2105105735,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Jaringan Distribusi Utama Dn. 200 mm Dan Dn. 100 mm Dari Lapangan Pancasan Sampai Dengan Desa Windunegara Kecamatan Wangon",
+      "agency_id": "ag-0002",
+      "nilai": 1622405333,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Jaringan Distribusi Induk Pipa Dn. 100 mm dan Jaringan Distribusi Layanan Dn. 50 mm Untuk SPAM Tambak Wilayah Pelayanan Cabang Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 1395651991,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Individu Kec. Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 885696800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Karanglewas",
+      "agency_id": "ag-0002",
+      "nilai": 828928000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individu Desa Gandatapa, Kotayasa, Banteran, Sikapat Kec. Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 805440717,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Individual Kec. Wangon (HALS)",
+      "agency_id": "ag-0002",
+      "nilai": 657128500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan jaringan perpipaan SPAM Kelurahan Teluk Kecamatan Purwokerto Selatan",
+      "agency_id": "ag-0002",
+      "nilai": 598598124,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan TPST Tanjung",
+      "agency_id": "ag-0002",
+      "nilai": 499000122,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan IPAL Komunal Desa Rempoah Kec. Baturraden",
+      "agency_id": "ag-0002",
+      "nilai": 495983991,
+      "tahun": 2019
+    }
+  ]
+}

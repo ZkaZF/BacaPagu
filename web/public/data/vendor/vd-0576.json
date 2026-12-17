@@ -1,28 +1,40 @@
 {
   "id": "vd-0576",
-  "nama": "cv jaya manunggal",
-  "n_kontrak": 2,
-  "total_nilai": 2470052533,
-  "rasio_rata_rata": 0.9842,
+  "nama": "CV ARON KENCANA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 2305965567,
+  "rasio_rata_rata": 0.9638,
   "instansi": [
     {
-      "agency_id": "ag-0030",
-      "n": 2,
-      "nilai": 2470052533
+      "agency_id": "ag-0001",
+      "n": 4,
+      "nilai": 2305965567
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Fisik Rehabilitasi/Peningkatan Talud Gandekan",
-      "agency_id": "ag-0030",
-      "nilai": 1947124599,
-      "tahun": 2023
+      "nama": "Pembangunan konstruksi Jalan produksi",
+      "agency_id": "ag-0001",
+      "nilai": 883207103,
+      "tahun": 2022
     },
     {
-      "nama": "Pematangan Lahan TPA/TPST/SPA/TPS-3R/TPS Bojong",
-      "agency_id": "ag-0030",
-      "nilai": 522927934,
-      "tahun": 2023
+      "nama": "Peningkatan Jaringan Irigasi DI. Condongcampur Desa Condongcampur Kec. Pejawaran Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 583050039,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Sijenggung Banjarmangu",
+      "agency_id": "ag-0001",
+      "nilai": 451147302,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Banteng II Desa Sirongge Kec. Pandanarum",
+      "agency_id": "ag-0001",
+      "nilai": 388561123,
+      "tahun": 2020
     }
   ]
 }

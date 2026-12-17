@@ -1,0 +1,63 @@
+{
+  "id": "vd-0495",
+  "nama": "CV. ANUGERAH BINA USAHA",
+  "n_kontrak": 7,
+  "total_nilai": 5689643565,
+  "rasio_rata_rata": 0.9101,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 3266306064
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2423337501
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dusun Legarang Desa Jatirunggo - Dusun Watugajah Desa Candirejo (PRP 010)",
+      "agency_id": "ag-0023",
+      "nilai": 1672536000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Muhammadiyah Sumowono Dan SMK Al Ittihad Bringin Kab. Semarang DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1634953751,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Negeri 1 Kendal Kab. Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 788383750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Puskesmas Bancak",
+      "agency_id": "ag-0023",
+      "nilai": 570723000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Klepu 01 Pringapus (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 412167897,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Tempelsari Desa Pringsari - Dusun Sambeng Desa Wonoyoso (PRP 007)",
+      "agency_id": "ag-0023",
+      "nilai": 345436000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Semowo - Sendang (KAB 55)",
+      "agency_id": "ag-0023",
+      "nilai": 265443167,
+      "tahun": 2022
+    }
+  ]
+}

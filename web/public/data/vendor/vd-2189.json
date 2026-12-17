@@ -1,0 +1,70 @@
+{
+  "id": "vd-2189",
+  "nama": "cv lotus",
+  "n_kontrak": 9,
+  "total_nilai": 7931156205,
+  "rasio_rata_rata": 0.9225,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 9,
+      "nilai": 7931156205
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "peningkatan jalan losari-karanglewas (Bantuan Gubernur)",
+      "agency_id": "ag-0002",
+      "nilai": 2919878899,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Alasmalang - Karangsalam",
+      "agency_id": "ag-0002",
+      "nilai": 898000299,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Notog - Karanganyar",
+      "agency_id": "ag-0002",
+      "nilai": 710999462,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kalicupak Lor - Kali Sogra",
+      "agency_id": "ag-0002",
+      "nilai": 666000978,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Kecila - Sibalung Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 648000252,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangturi - Susukan Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 630275628,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan karanglewas - losari",
+      "agency_id": "ag-0002",
+      "nilai": 558000249,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan jalan Kalibagor - Pekaja",
+      "agency_id": "ag-0002",
+      "nilai": 468000539,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kanding - Plana",
+      "agency_id": "ag-0002",
+      "nilai": 431999899,
+      "tahun": 2020
+    }
+  ]
+}

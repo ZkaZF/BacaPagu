@@ -1,0 +1,81 @@
+{
+  "id": "vd-2495",
+  "nama": "CV. MULYA AGUNG",
+  "n_kontrak": 11,
+  "total_nilai": 6216695714,
+  "rasio_rata_rata": 0.9091,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 8,
+      "nilai": 4457441714
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 1759254000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN SARANA DAN PRASARANA  AIR BERSIH (APBD) DESA KEPYAR  KEC. PURWANTORO KAB WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 1140001000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi Obyek Wisata Batu Seribu - BANPROV",
+      "agency_id": "ag-0025",
+      "nilai": 986454000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Sarana Air Bersih Desa Ngandong, Desa Tempurharjo, Kec. Eromoko dan Pengeboran Sumur Uji",
+      "agency_id": "ag-0028",
+      "nilai": 677845596,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Giriwono Kecamatan Wonogiri (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 645000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Perluasan SPAM Desa Tempursari Kecamatan Sidoharjo",
+      "agency_id": "ag-0028",
+      "nilai": 552957600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Gadingan Kecamatan Mojolaban",
+      "agency_id": "ag-0025",
+      "nilai": 472800000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Talesan Purwantoro",
+      "agency_id": "ag-0028",
+      "nilai": 388607468,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN TAMBAHAN MATA AIR KAPASITAS 1 LT/DETIK DESA SENDANGSARI, KECAMATAN BATUWARNO, KABUPATEN WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 381995692,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Sarana Air Bersih Desa Kepyar, Kecamatan Purwantoro",
+      "agency_id": "ag-0028",
+      "nilai": 356305800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Sarana Air Bersih Dusun Tawang Desa Ngandong Kecamatan Eromoko dan Sumur Uji",
+      "agency_id": "ag-0028",
+      "nilai": 314728558,
+      "tahun": 2021
+    }
+  ]
+}

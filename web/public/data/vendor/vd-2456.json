@@ -1,0 +1,76 @@
+{
+  "id": "vd-2456",
+  "nama": "CV. MUARA KENCANA",
+  "n_kontrak": 15,
+  "total_nilai": 20846179529,
+  "rasio_rata_rata": 0.9832,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 15,
+      "nilai": 20846179529
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Hemodialisa Lantai 2",
+      "agency_id": "ag-0005",
+      "nilai": 4094700349,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan/Relokasi Pasar Pengging Tahap IV",
+      "agency_id": "ag-0005",
+      "nilai": 2388150009,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ngrancahkulon-Musuk",
+      "agency_id": "ag-0005",
+      "nilai": 2157405361,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Embung Jatilawang, Desa Jatilawang Kec. Wonosegoro",
+      "agency_id": "ag-0005",
+      "nilai": 1985450267,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Randu - Penggung",
+      "agency_id": "ag-0005",
+      "nilai": 1925448643,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Hewan Purworejo di Jeron Tahap V ( Kios )",
+      "agency_id": "ag-0005",
+      "nilai": 1466124329,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Nogosari-Mangu",
+      "agency_id": "ag-0005",
+      "nilai": 1286439892,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Mojosongo - Pasekan",
+      "agency_id": "ag-0005",
+      "nilai": 1237029539,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan jembatan penghubung Banyuanyar - Candi Gatak",
+      "agency_id": "ag-0005",
+      "nilai": 1172700798,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Sampetan 1",
+      "agency_id": "ag-0005",
+      "nilai": 877467317,
+      "tahun": 2021
+    }
+  ]
+}

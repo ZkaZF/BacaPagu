@@ -1,0 +1,76 @@
+{
+  "id": "vd-2935",
+  "nama": "CV. PUTRA GAZINEX",
+  "n_kontrak": 10,
+  "total_nilai": 5869890471,
+  "rasio_rata_rata": 0.9714,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 10,
+      "nilai": 5869890471
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN JLN. CENDRAWASIH",
+      "agency_id": "ag-0018",
+      "nilai": 1328691000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Laboratorium IPA dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SMP Negeri 1 Wonokerto",
+      "agency_id": "ag-0018",
+      "nilai": 730293000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer beserta perabotnya dan Pembangunan Toilet (Jamban) beserta Sanitasinya SMP NEGERI 3 WONOKERTO (DAK)",
+      "agency_id": "ag-0018",
+      "nilai": 696609021,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 2 Tirto",
+      "agency_id": "ag-0018",
+      "nilai": 623033000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet (Jamban), Ruang Guru dan Ruang Kepala Sekolah/Pimpinan SD Negeri 02 Mayangan",
+      "agency_id": "ag-0018",
+      "nilai": 524373499,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Drainase Sipacar",
+      "agency_id": "ag-0018",
+      "nilai": 493205385,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas dan Pendopo Kecamatan",
+      "agency_id": "ag-0018",
+      "nilai": 479644129,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Senderan Kali Buangan Ds. Sijambe Kec. Wonokerto",
+      "agency_id": "ag-0018",
+      "nilai": 463000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Produksi Usaha Nelayan II",
+      "agency_id": "ag-0018",
+      "nilai": 325385000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja modal bangunan kesehatan (Rehabilitasi Pustu Lolong Puskesmas Karanganyar)",
+      "agency_id": "ag-0018",
+      "nilai": 205656437,
+      "tahun": 2022
+    }
+  ]
+}

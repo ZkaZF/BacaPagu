@@ -1,0 +1,52 @@
+{
+  "id": "vd-2908",
+  "nama": "CV. PUTERA KARTINI",
+  "n_kontrak": 6,
+  "total_nilai": 6176536476,
+  "rasio_rata_rata": 0.9283,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 6,
+      "nilai": 6176536476
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Samudra (Bankeu)",
+      "agency_id": "ag-0031",
+      "nilai": 3909944155,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan KM/WC SD Negeri Bumirejo (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 616282885,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Labuan II",
+      "agency_id": "ag-0031",
+      "nilai": 582433497,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Perum Beringin RT 01 & 02 RW 11 Kelurahan Padukuhan Kraton",
+      "agency_id": "ag-0031",
+      "nilai": 463458908,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Gedung Aula DPMPTSP",
+      "agency_id": "ag-0031",
+      "nilai": 383206348,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBUATAN GAZEBO OBYEK WISATA PANTAI SLAMARAN",
+      "agency_id": "ag-0031",
+      "nilai": 221210683,
+      "tahun": 2019
+    }
+  ]
+}

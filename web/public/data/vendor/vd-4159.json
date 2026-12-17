@@ -1,0 +1,106 @@
+{
+  "id": "vd-4159",
+  "nama": "INDERA CIPTA KONSULTAN",
+  "n_kontrak": 17,
+  "total_nilai": 6019442470,
+  "rasio_rata_rata": 0.897,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 11,
+      "nilai": 4804353950
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 274938120
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 224985750
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 206690000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 196914300
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 165229050
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 146331300
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi (Supervisi Pembangunan JDU SPAM Regional Keburejo)",
+      "agency_id": "ag-0036",
+      "nilai": 725120000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Konstruksi Rehabilitasi Air Baku P.1",
+      "agency_id": "ag-0036",
+      "nilai": 679123500,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENYUSUNAN PERANCANGAN DED TPA/TPST REGIONAL (1301_08_01)",
+      "agency_id": "ag-0036",
+      "nilai": 525277500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Perencanaan Penyusunan RI SPAM Regional Dadimuria",
+      "agency_id": "ag-0036",
+      "nilai": 482198750,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Konstruksi Irigasi DAK Paket 1",
+      "agency_id": "ag-0036",
+      "nilai": 472909950,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi pengawasan SPAM Regional Bregas",
+      "agency_id": "ag-0036",
+      "nilai": 437057500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengawasan Konstruksi Pembangunan Air Baku P.1",
+      "agency_id": "ag-0036",
+      "nilai": 374386100,
+      "tahun": 2022
+    },
+    {
+      "nama": "Supervisi Pembangunan Jaringan Distribusi Utama (JDU) dan Reservoir SPAM Regional Petanglong (Jasa Konsultansi)",
+      "agency_id": "ag-0036",
+      "nilai": 357170000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan SPAM Regional Keburejo (DAK) Paket 4",
+      "agency_id": "ag-0036",
+      "nilai": 337789650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penyusunan Rencana Induk Sistem Penyediaan Air Minum (RISPAM) Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 274938120,
+      "tahun": 2022
+    }
+  ]
+}

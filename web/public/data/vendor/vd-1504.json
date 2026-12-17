@@ -1,0 +1,39 @@
+{
+  "id": "vd-1504",
+  "nama": "CV.GEMILANG PERKASA TEHNIK",
+  "n_kontrak": 3,
+  "total_nilai": 1664686114,
+  "rasio_rata_rata": 0.842,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 1157809150
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 506876964
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Tarub (DAU Terikat)",
+      "agency_id": "ag-0026",
+      "nilai": 734809150,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI LEMBARAWA 02 KEC. BREBES",
+      "agency_id": "ag-0006",
+      "nilai": 506876964,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD Negeri Mulyoharjo 01 - DAK",
+      "agency_id": "ag-0026",
+      "nilai": 423000000,
+      "tahun": 2022
+    }
+  ]
+}

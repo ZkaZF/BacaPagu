@@ -1,40 +1,34 @@
 {
   "id": "vd-1204",
-  "nama": "CV. TRI MULIA",
-  "n_kontrak": 4,
-  "total_nilai": 2150790698,
-  "rasio_rata_rata": 0.99,
+  "nama": "CV. DAYA TALENTA",
+  "n_kontrak": 3,
+  "total_nilai": 4734906845,
+  "rasio_rata_rata": 0.8731,
   "instansi": [
     {
-      "agency_id": "ag-0002",
-      "n": 4,
-      "nilai": 2150790698
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 4734906845
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Tangki Septik Skala Individu Desa Sumbang, Kebanggan, Ciberem Kec. Sumbang",
-      "agency_id": "ag-0002",
-      "nilai": 794256750,
-      "tahun": 2023
+      "nama": "Rehab dan Pembangunan Kantor Koramil 04/Jekulo, Kodim 0722/Kudus dan Sarpras",
+      "agency_id": "ag-0015",
+      "nilai": 1989512630,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SMPN 4 Kalibagor",
-      "agency_id": "ag-0002",
-      "nilai": 545571635,
-      "tahun": 2023
+      "nama": "Renovasi Puskesmas Mejobo",
+      "agency_id": "ag-0015",
+      "nilai": 1490651835,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Tangki Septik Skala Individual Desa Glempang dan Desa Krajan Kec. Pekuncen",
-      "agency_id": "ag-0002",
-      "nilai": 497537810,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Kembaran",
-      "agency_id": "ag-0002",
-      "nilai": 313424503,
-      "tahun": 2023
+      "nama": "Renovasi Puskesmas Ngemplak",
+      "agency_id": "ag-0015",
+      "nilai": 1254742380,
+      "tahun": 2019
     }
   ]
 }

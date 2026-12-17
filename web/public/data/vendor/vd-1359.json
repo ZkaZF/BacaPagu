@@ -1,28 +1,63 @@
 {
   "id": "vd-1359",
-  "nama": "KARYA PUTRA PEMBINA",
-  "n_kontrak": 2,
-  "total_nilai": 6589648081,
-  "rasio_rata_rata": 0.9834,
+  "nama": "DWIPA ABIDAYA, CV",
+  "n_kontrak": 7,
+  "total_nilai": 6828096098,
+  "rasio_rata_rata": 0.7657,
   "instansi": [
     {
-      "agency_id": "ag-0021",
-      "n": 2,
-      "nilai": 6589648081
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 4026601780
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 2801494318
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi  SMP Negeri 10 Purworejo",
-      "agency_id": "ag-0021",
-      "nilai": 3392008945,
-      "tahun": 2023
+      "nama": "Pembangunan gedung kantor kelurahan Tamanwinangun",
+      "agency_id": "ag-0012",
+      "nilai": 1826073523,
+      "tahun": 2019
     },
     {
-      "nama": "REHAB GEDUNG SEKRETARIAT DPRD KABUPATEN PURWOREJO",
-      "agency_id": "ag-0021",
-      "nilai": 3197639136,
-      "tahun": 2023
+      "nama": "REHABILITASI JALAN RUAS WANAYASA-KALIBENING/BTS KAB PEKALONGAN (SALURAN UDITCH)",
+      "agency_id": "ag-0036",
+      "nilai": 1496177393,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI JALAN RUAS BANJARNEGARA-WANAYASA (SALURAN UDITCH)",
+      "agency_id": "ag-0036",
+      "nilai": 1437228327,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan saluran drainase/gorong-gorong prembun-kebekelan (Terusan)",
+      "agency_id": "ag-0012",
+      "nilai": 785159995,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Saluran dan DPT Ruas Jalan Magelang - Ngablak/ Bts. Kab. Semarang Ruas. 180",
+      "agency_id": "ag-0036",
+      "nilai": 780447360,
+      "tahun": 2019
+    },
+    {
+      "nama": "Material Jalan Kab. Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 312748700,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Wonokromo I Desa Wonokromo Kecamatan Alian (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 190260800,
+      "tahun": 2022
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "vd-2242",
+  "nama": "CV. MAHINDRA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 2115810649,
+  "rasio_rata_rata": 0.9247,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 2115810649
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Ruang Terbuka Hijau Jalan Bali",
+      "agency_id": "ag-0014",
+      "nilai": 865500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Taman kecamatan Kemalang",
+      "agency_id": "ag-0014",
+      "nilai": 682765073,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jalur Hijau",
+      "agency_id": "ag-0014",
+      "nilai": 374415030,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pengadaan Pot dan Tanaman",
+      "agency_id": "ag-0014",
+      "nilai": 193130546,
+      "tahun": 2019
+    }
+  ]
+}

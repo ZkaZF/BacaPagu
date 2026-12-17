@@ -1,0 +1,56 @@
+{
+  "id": "vd-5248",
+  "nama": "PT. PONCOREDJO",
+  "n_kontrak": 5,
+  "total_nilai": 54545942734,
+  "rasio_rata_rata": 0.7881,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 37859029943
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 12801112013
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 3885800778
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngadirojo - Giriwoyo (Kab. Wonogiri)",
+      "agency_id": "ag-0036",
+      "nilai": 21169433065,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Jetis-Papringan (No. Ruas 97)-DAK",
+      "agency_id": "ag-0023",
+      "nilai": 12801112013,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Surakarta - Gemolong - Geyer Bts. Kab. Grobogan ( Kab. Sragen )",
+      "agency_id": "ag-0036",
+      "nilai": 11349453520,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Purwantoro - Nawangan/Bts. Prov. Jatim ( Kab. Wonogiri )",
+      "agency_id": "ag-0036",
+      "nilai": 5340143358,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Juanda",
+      "agency_id": "ag-0034",
+      "nilai": 3885800778,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "vd-4190",
+  "nama": "Janur Berkah Sentosa",
+  "n_kontrak": 4,
+  "total_nilai": 4733470805,
+  "rasio_rata_rata": 0.9604,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 3925359600
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 498437000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 309674205
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Sewa Alat Berat",
+      "agency_id": "ag-0026",
+      "nilai": 3925359600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang besertaperabotnya SMP N 3 JUMANTONO",
+      "agency_id": "ag-0011",
+      "nilai": 309674205,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Sewa Alat Besar Darat Lainnya",
+      "agency_id": "ag-0013",
+      "nilai": 295640000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Sewa Alat Besar Darat Lainnya",
+      "agency_id": "ag-0013",
+      "nilai": 202797000,
+      "tahun": 2022
+    }
+  ]
+}

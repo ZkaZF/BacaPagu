@@ -1,0 +1,75 @@
+{
+  "id": "vd-0867",
+  "nama": "CV BERSAMA KITA BISA",
+  "n_kontrak": 9,
+  "total_nilai": 6830466505,
+  "rasio_rata_rata": 0.7943,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 5368588285
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1461878220
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Material Batu Belah - Semen - Pasir (quarry-terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 1226289741,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material Baja Tulangan (Terkirim Lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 1156008204,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material LPA (terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 1113574000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Material Besi Profil, Baja Tulangan & Kawat Beton (terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 842160000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material LPA (quarry terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 757575500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Bahan/Material Jalan Kota Semarang dan Kabupaten Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 626490920,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bahan Matrial Jembatan Kota dan Kab. Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 507196800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan  Bahan /  Material  Jembatan Kota Semarang dan Kabupaten Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 328190500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material LPA (quarry-terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 272980840,
+      "tahun": 2022
+    }
+  ]
+}

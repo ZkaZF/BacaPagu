@@ -1,0 +1,75 @@
+{
+  "id": "vd-3519",
+  "nama": "cv ssalam",
+  "n_kontrak": 9,
+  "total_nilai": 9383483882,
+  "rasio_rata_rata": 0.9379,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 8,
+      "nilai": 6562896915
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 2820586967
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Kali Mrawu Ruas Jalan Kalilunjar - Karekan",
+      "agency_id": "ag-0001",
+      "nilai": 2820586967,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Sungai Logawa Baseh - Sunyalangu (Grumbul Cibun)",
+      "agency_id": "ag-0002",
+      "nilai": 1770959763,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Akses Jembatan Underpass Pekuncen - Glempang Kec. Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 1390984627,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tunjung - Kedungwringin Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 993169108,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliwangi - Kaliurip",
+      "agency_id": "ag-0002",
+      "nilai": 597268505,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dawuhan Wetan - Baseh",
+      "agency_id": "ag-0002",
+      "nilai": 498914980,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliputih - Jingkang",
+      "agency_id": "ag-0002",
+      "nilai": 495707255,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Pertemuan/Aula SMP N 1 Rawalo",
+      "agency_id": "ag-0002",
+      "nilai": 430520790,
+      "tahun": 2020
+    },
+    {
+      "nama": ",Rehabilitasi Ruang Kelas dan Rehabilitasi Toilet SD Negeri 2 Tinggarjaya",
+      "agency_id": "ag-0002",
+      "nilai": 385371887,
+      "tahun": 2022
+    }
+  ]
+}

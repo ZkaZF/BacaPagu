@@ -1,0 +1,46 @@
+{
+  "id": "vd-3294",
+  "nama": "CV.SARIMULIA",
+  "n_kontrak": 5,
+  "total_nilai": 3698046008,
+  "rasio_rata_rata": 0.8137,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 5,
+      "nilai": 3698046008
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Paduraksa",
+      "agency_id": "ag-0019",
+      "nilai": 1132029308,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang UKS, Ruang Laboratorium Komputer dan Ruang Perpustakaan SDN 03 Tegalsari ( DAK 2023 ),Rehabilitasi Ruang Kelas, Toilet (Jamban) dan Ruang Guru SDN 03 Tegalsari ( DAK 2023 )",
+      "agency_id": "ag-0019",
+      "nilai": 1056845000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Cendana di Ruas Jalan Gapura - Wanarata",
+      "agency_id": "ag-0019",
+      "nilai": 713735190,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi DI Wadasminah",
+      "agency_id": "ag-0019",
+      "nilai": 435439859,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi gedung TK Pertiwi Kabupaten Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 359996651,
+      "tahun": 2023
+    }
+  ]
+}

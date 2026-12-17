@@ -1,0 +1,52 @@
+{
+  "id": "vd-2630",
+  "nama": "CV.NUGROHO",
+  "n_kontrak": 6,
+  "total_nilai": 22789022974,
+  "rasio_rata_rata": 0.9797,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 22789022974
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan gedung Rawat Inap, Penunjang, dan Fasilitas Umun",
+      "agency_id": "ag-0005",
+      "nilai": 10197125416,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kapasitas Struktur Jalan Andong - Batangan (DAK)",
+      "agency_id": "ag-0005",
+      "nilai": 6630408507,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Nogosari-Gondangrawe",
+      "agency_id": "ag-0005",
+      "nilai": 2165000489,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Akses Jalan Pasar Kacangan Tahap II",
+      "agency_id": "ag-0005",
+      "nilai": 1651591686,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Embung Sempu",
+      "agency_id": "ag-0005",
+      "nilai": 1168461760,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Tambak (Ruas Jalan Sonolayu - Ngangkruk)",
+      "agency_id": "ag-0005",
+      "nilai": 976435116,
+      "tahun": 2022
+    }
+  ]
+}

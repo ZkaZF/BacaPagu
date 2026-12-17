@@ -1,0 +1,64 @@
+{
+  "id": "vd-1073",
+  "nama": "CV CAKRAWALA BERSINAR",
+  "n_kontrak": 8,
+  "total_nilai": 7641118925,
+  "rasio_rata_rata": 0.9411,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 8,
+      "nilai": 7641118925
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kawasan Taman Syailendra",
+      "agency_id": "ag-0029",
+      "nilai": 2274944770,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Depok -Mergolangu Kec.Kalibawang Kab. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 1687594792,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Pedestrian Jalan HOS Cokroaminoto",
+      "agency_id": "ag-0029",
+      "nilai": 1432589649,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 5 L/dtk Desa Tanjunganom Kecamatan Kepil Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 719995635,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jaringan Irigasi Sinangka Desa Tegalsari",
+      "agency_id": "ag-0029",
+      "nilai": 478684843,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2,50 L/dtk Desa Sendangsari Kecamatan Garung Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 459807008,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Rumah Pilah Sampah",
+      "agency_id": "ag-0029",
+      "nilai": 364290734,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan TPST Desa Sedayu Sapura, TPST Wadaslintang dan TPST Garung",
+      "agency_id": "ag-0029",
+      "nilai": 223211494,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-3160",
+  "nama": "CV. RISQI MULYA",
+  "n_kontrak": 3,
+  "total_nilai": 3694813750,
+  "rasio_rata_rata": 0.9478,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 3694813750
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Poros Bantarkawung - Tambakserang",
+      "agency_id": "ag-0006",
+      "nilai": 2437037747,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Wilayah UPT Banjarharjo",
+      "agency_id": "ag-0006",
+      "nilai": 719999997,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Cipawinihan Kec. Ketanggungan",
+      "agency_id": "ag-0006",
+      "nilai": 537776006,
+      "tahun": 2019
+    }
+  ]
+}

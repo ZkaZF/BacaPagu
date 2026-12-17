@@ -1,0 +1,22 @@
+{
+  "id": "vd-4096",
+  "nama": "FAJAR ABADI UTAMA",
+  "n_kontrak": 1,
+  "total_nilai": 16017143972,
+  "rasio_rata_rata": 0.8799,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 16017143972
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Kaliwungu - Darupono (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 16017143972,
+      "tahun": 2019
+    }
+  ]
+}

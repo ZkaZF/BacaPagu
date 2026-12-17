@@ -1,0 +1,91 @@
+{
+  "id": "vd-1323",
+  "nama": "CV. DUTA FORTUNA",
+  "n_kontrak": 11,
+  "total_nilai": 9511912287,
+  "rasio_rata_rata": 0.768,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 4177179083
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 5,
+      "nilai": 3023277521
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 1357509910
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 953945773
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Brantas",
+      "agency_id": "ag-0034",
+      "nilai": 2103637801,
+      "tahun": 2023
+    },
+    {
+      "nama": "pemeliharaan rutin/berkala jalan piere tendean",
+      "agency_id": "ag-0011",
+      "nilai": 1453501901,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket VII",
+      "agency_id": "ag-0034",
+      "nilai": 1038473600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket I",
+      "agency_id": "ag-0034",
+      "nilai": 1035067682,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Krisak Ds. Jaten Kec. Selogiri, Subkeg Rehabilitasi Jaringan Irigasi Permukaan, Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 953945773,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Karanganyar Desa Karanganyar - Dusun Bapi Desa Kauman Lor Kec. Pabelan (TNT 020) Kec. Tuntang - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 797802593,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Getasan (Makam Candimulyo) Desa Getasan - Dusun Gedad, Dusun Curug Desa Wates - Dusun Madu, Dusun Kaliduren Desa Batur (GTS 004) Kec. Getasan - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 559707317,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I KEDUNGUNUT",
+      "agency_id": "ag-0011",
+      "nilai": 463089183,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cik Ditiro",
+      "agency_id": "ag-0011",
+      "nilai": 383570740,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I TRUGO",
+      "agency_id": "ag-0011",
+      "nilai": 369644064,
+      "tahun": 2021
+    }
+  ]
+}

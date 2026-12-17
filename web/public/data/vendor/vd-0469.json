@@ -1,0 +1,64 @@
+{
+  "id": "vd-0469",
+  "nama": "cv. anggun sejati",
+  "n_kontrak": 8,
+  "total_nilai": 6152886444,
+  "rasio_rata_rata": 0.8532,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 8,
+      "nilai": 6152886444
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Ciloning (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 1491936034,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Kayu Mati Duku",
+      "agency_id": "ag-0007",
+      "nilai": 1250000584,
+      "tahun": 2020
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Tilombok Desa karangasem Kecamatan Sampang",
+      "agency_id": "ag-0007",
+      "nilai": 731419526,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Binangun - Kemojing (Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 628363006,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi DI Babakan 45 Ha (10) Desa Madura Kec Wanareja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 599000279,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SDN Banjarsari 02 Kec. Nusawungu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 539517262,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Tambaksari - Rejamulya(500)(Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 489328126,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Ciputri Kec. Patimuan (192)",
+      "agency_id": "ag-0007",
+      "nilai": 423321627,
+      "tahun": 2019
+    }
+  ]
+}

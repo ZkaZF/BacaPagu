@@ -1,22 +1,39 @@
 {
   "id": "vd-0376",
-  "nama": "CV DANADIPA",
-  "n_kontrak": 1,
-  "total_nilai": 9599211175,
-  "rasio_rata_rata": 0.98,
+  "nama": "CV AL BASITH",
+  "n_kontrak": 3,
+  "total_nilai": 1053216882,
+  "rasio_rata_rata": 0.8754,
   "instansi": [
     {
-      "agency_id": "ag-0006",
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 825107725
+    },
+    {
+      "agency_id": "ag-0018",
       "n": 1,
-      "nilai": 9599211175
+      "nilai": 228109157
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penataan Koridor Jl. P. Diponegoro",
-      "agency_id": "ag-0006",
-      "nilai": 9599211175,
-      "tahun": 2023
+      "nama": "rehab jembatan produksi desa ketapang",
+      "agency_id": "ag-0019",
+      "nilai": 451007960,
+      "tahun": 2019
+    },
+    {
+      "nama": "Ruang Tempat Uji Kompetensi",
+      "agency_id": "ag-0019",
+      "nilai": 374099765,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase kelurahan Pekuncen kec.Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 228109157,
+      "tahun": 2019
     }
   ]
 }

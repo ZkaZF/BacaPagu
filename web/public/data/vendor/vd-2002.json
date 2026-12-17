@@ -1,0 +1,101 @@
+{
+  "id": "vd-2002",
+  "nama": "CV.Karya Utama",
+  "n_kontrak": 22,
+  "total_nilai": 18882652582,
+  "rasio_rata_rata": 0.8337,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 12,
+      "nilai": 12314072000
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 3670510769
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 1622953000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 566541490
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 447881923
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 260693400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Kepanjen - Bulan",
+      "agency_id": "ag-0014",
+      "nilai": 6331474000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Jenawi - Seloromo",
+      "agency_id": "ag-0011",
+      "nilai": 3117323753,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jalan Karangturi - Kaligayam",
+      "agency_id": "ag-0014",
+      "nilai": 2626187000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Saluran Pembuang Begajah",
+      "agency_id": "ag-0025",
+      "nilai": 888163000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ki Ageng Pemanahan",
+      "agency_id": "ag-0014",
+      "nilai": 885035000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket A - Belanja Modal Bangunan Gedung Tempat Pendidikan untuk Rehabilitasi Ruang Kelas (APBD Kab.Wonogiri) SMPN 2 Wuryantoro, SMPN 2 Giritontro dan SMPN 3 Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 447881923,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Saluran Jalan Tiga Negeri Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 377274000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Tegalkenceng",
+      "agency_id": "ag-0014",
+      "nilai": 374893000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Rusak Sedang Beserta Perabotnya SMP Negeri 3 Kartasura (DAK-SMP)",
+      "agency_id": "ag-0025",
+      "nilai": 357516000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I NGABEYAN",
+      "agency_id": "ag-0011",
+      "nilai": 318301879,
+      "tahun": 2020
+    }
+  ]
+}

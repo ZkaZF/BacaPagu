@@ -1,0 +1,40 @@
+{
+  "id": "vd-4700",
+  "nama": "PT. CIPTA ARTA KREASI KONSULTAN",
+  "n_kontrak": 4,
+  "total_nilai": 1417706780,
+  "rasio_rata_rata": 0.9268,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 1417706780
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Penyusunan DED Pembangunan SPAM Desa di Kabupaten/Kota Wilayah Eks Bakorwil III",
+      "agency_id": "ag-0036",
+      "nilai": 444234210,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Studi Kelayakan (FS) SPAM Regional Randugunting",
+      "agency_id": "ag-0036",
+      "nilai": 372446070,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Kajian Kebutuhan Air Baku SPAM Kabupaten/Kota Wilayah Eks Bakorwil I Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 324747500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan SPAM Regional Keburejo",
+      "agency_id": "ag-0036",
+      "nilai": 276279000,
+      "tahun": 2022
+    }
+  ]
+}

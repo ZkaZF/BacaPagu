@@ -1,0 +1,46 @@
+{
+  "id": "vd-4157",
+  "nama": "Indah Karya Contractor",
+  "n_kontrak": 5,
+  "total_nilai": 3789074303,
+  "rasio_rata_rata": 0.9021,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 5,
+      "nilai": 3789074303
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Ambalresmi-Pantai",
+      "agency_id": "ag-0012",
+      "nilai": 1731977667,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jalan Rendeng-Jogomertan",
+      "agency_id": "ag-0012",
+      "nilai": 1106198305,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 3 Pandansari Kecamatan Sruweng (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 361800319,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Kebagoran Kecamatan Pejagoan (DAK Reguler)",
+      "agency_id": "ag-0012",
+      "nilai": 312265987,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Rusak Sedang/Berat Beserta Perabot untuk SDN 1 Kuwayuhan Kec. Pejagoan (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 276832025,
+      "tahun": 2021
+    }
+  ]
+}

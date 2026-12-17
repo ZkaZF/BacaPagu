@@ -1,0 +1,62 @@
+{
+  "id": "vd-3879",
+  "nama": "cv wahana tama",
+  "n_kontrak": 6,
+  "total_nilai": 4905018696,
+  "rasio_rata_rata": 0.93,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 3805728946
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 609445562
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 489844188
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Puskesmas Sidorekso",
+      "agency_id": "ag-0015",
+      "nilai": 1442165033,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Puskesmas Rejosari",
+      "agency_id": "ag-0015",
+      "nilai": 1249879934,
+      "tahun": 2022
+    },
+    {
+      "nama": "Renovasi Puskesmas Tanjungrejo",
+      "agency_id": "ag-0015",
+      "nilai": 909737306,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Sojomerto - Cipluk - Kalisuren",
+      "agency_id": "ag-0013",
+      "nilai": 609445562,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi  sedang/berat ruang kelas  SMPN 1 Mayong (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 489844188,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 4 Dersalam",
+      "agency_id": "ag-0015",
+      "nilai": 203946673,
+      "tahun": 2021
+    }
+  ]
+}

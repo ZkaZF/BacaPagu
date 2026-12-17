@@ -1,22 +1,81 @@
 {
   "id": "vd-0912",
-  "nama": "Prima Mitra Perkasa, CV",
-  "n_kontrak": 1,
-  "total_nilai": 10730043583,
-  "rasio_rata_rata": 0.9991,
+  "nama": "CV. BINA PERSADA",
+  "n_kontrak": 11,
+  "total_nilai": 16331214912,
+  "rasio_rata_rata": 0.7917,
   "instansi": [
     {
-      "agency_id": "ag-0021",
+      "agency_id": "ag-0036",
+      "n": 10,
+      "nilai": 16061221083
+    },
+    {
+      "agency_id": "ag-0009",
       "n": 1,
-      "nilai": 10730043583
+      "nilai": 269993829
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pekerjaan Konstruksi Pembangunan Sport Center Lanjutan 2023",
-      "agency_id": "ag-0021",
-      "nilai": 10730043583,
+      "nama": "Pembangunan USB SMK Negeri Lumbir (Tahap II)",
+      "agency_id": "ag-0036",
+      "nilai": 4000000000,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Semarang-Godong",
+      "agency_id": "ag-0036",
+      "nilai": 3852500006,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Mrisi No. 24.190.008.0 Ruas Gubug - Kapung - Kedungjati Km. Smg. 37+875",
+      "agency_id": "ag-0036",
+      "nilai": 1700000081,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Dan Perawatan gedung kantor (Rehab Gedung Kantor PKK Provinsi Jawa Tengah)",
+      "agency_id": "ag-0036",
+      "nilai": 1511169446,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Dinding Penahan Tanah Jatinegara/Bts Kab. Pemalang - Slawi (116)",
+      "agency_id": "ag-0036",
+      "nilai": 1425000007,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Nglejok No. 24.135.001.0 Ruas Lingkar Selatan Purwodadi Km.Smg. 59+624",
+      "agency_id": "ag-0036",
+      "nilai": 1375000381,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi jembatan cacaban ruas jatinegara - slawi (116)",
+      "agency_id": "ag-0036",
+      "nilai": 1000000711,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PAKET 5 KOTA MAGELANG ( SLB NEGERI KOTA MAGELANG) DAN KABUPATEN MAGELANG ( SLB MAARIF MUNTILAN KABUPATEN MAGELANG) DANA ALOKASI KHUSUS (DAK) FISIK BIDANG PEMBINAAN PENDIDIKAN KHUSUS TAHUN ANGGARAN 2021",
+      "agency_id": "ag-0036",
+      "nilai": 592550001,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan Gudang Prosesing di KBP. Winong ( DAK )",
+      "agency_id": "ag-0036",
+      "nilai": 360000313,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Kentengsari Kec. Kedungjati",
+      "agency_id": "ag-0009",
+      "nilai": 269993829,
+      "tahun": 2019
     }
   ]
 }

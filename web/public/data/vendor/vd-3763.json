@@ -1,0 +1,70 @@
+{
+  "id": "vd-3763",
+  "nama": "cv.tri graha megah jaya",
+  "n_kontrak": 9,
+  "total_nilai": 5519139821,
+  "rasio_rata_rata": 0.9441,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 9,
+      "nilai": 5519139821
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Longsoran Jalan Sidomulyo - Klopoduwur",
+      "agency_id": "ag-0004",
+      "nilai": 1515045893,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fisik Lanjutan Panggung Pagelaran Tirtonadi",
+      "agency_id": "ag-0004",
+      "nilai": 1293050982,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pakis - Bangsri Kec. Blora/Jepon Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 452990603,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gorong- Gorong Ruas Jalan Sumberejo - Ngiyono Kec. Japah",
+      "agency_id": "ag-0004",
+      "nilai": 450350858,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Krocok - Bradak",
+      "agency_id": "ag-0004",
+      "nilai": 442556898,
+      "tahun": 2023
+    },
+    {
+      "nama": "Finishing Trotoar Jl. Arum Dalu Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 415712884,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Rehabilitasi/pemeliharaan estetika kawasan Tirtonadi",
+      "agency_id": "ag-0004",
+      "nilai": 359287031,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fisik Penataan Kawasan Tirtonadi",
+      "agency_id": "ag-0004",
+      "nilai": 323286144,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sambiroto - Bejirejo",
+      "agency_id": "ag-0004",
+      "nilai": 266858528,
+      "tahun": 2023
+    }
+  ]
+}

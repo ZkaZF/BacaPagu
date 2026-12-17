@@ -1,0 +1,66 @@
+{
+  "id": "vd-1492",
+  "nama": "GAYUNG MAS, CV",
+  "n_kontrak": 5,
+  "total_nilai": 2653310000,
+  "rasio_rata_rata": 0.8058,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 607585000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 521730000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 512270000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 506000000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 505725000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Peralatan Kemetrologian",
+      "agency_id": "ag-0021",
+      "nilai": 607585000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Peralatan Standar untuk tera-tera ulang",
+      "agency_id": "ag-0023",
+      "nilai": 521730000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat-Alat Kemetrologian",
+      "agency_id": "ag-0005",
+      "nilai": 512270000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Alat Tera Ulang",
+      "agency_id": "ag-0027",
+      "nilai": 506000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembelian peralatan standar kemetrologian (DAK)",
+      "agency_id": "ag-0019",
+      "nilai": 505725000,
+      "tahun": 2019
+    }
+  ]
+}

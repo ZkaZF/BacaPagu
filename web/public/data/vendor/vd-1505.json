@@ -1,0 +1,76 @@
+{
+  "id": "vd-1505",
+  "nama": "CV. GENAH",
+  "n_kontrak": 12,
+  "total_nilai": 9461314671,
+  "rasio_rata_rata": 0.96,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 12,
+      "nilai": 9461314671
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Panolan",
+      "agency_id": "ag-0004",
+      "nilai": 1854123905,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan  longsoran Ruas jalan Cabak - bleboh kec. Jiken",
+      "agency_id": "ag-0004",
+      "nilai": 1128799548,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Seso - Jatirejo Kec. Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 897156843,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Desa Prantaan",
+      "agency_id": "ag-0004",
+      "nilai": 874129557,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Nglebur",
+      "agency_id": "ag-0004",
+      "nilai": 768381045,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Trotoar/Drainase Lapangan Kridosono Blora",
+      "agency_id": "ag-0004",
+      "nilai": 707707475,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Trotoar/Drainase Jl. Kenanga Koplakan Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 633813304,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan Jaringan Perpipaan Desa Sumberagung Kecamatan Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 561483265,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kalangan Ruas Jalan Japah - Tunjungan Kec. Japah/Tunjungan Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 558001184,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Longsoran Sungai Kidangan Kecamatan Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 556422062,
+      "tahun": 2023
+    }
+  ]
+}

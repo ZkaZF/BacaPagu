@@ -1,22 +1,40 @@
 {
   "id": "vd-0663",
-  "nama": "CV. LANCAR MULYA BUWANA",
-  "n_kontrak": 1,
-  "total_nilai": 5147487172,
-  "rasio_rata_rata": 0.8,
+  "nama": "CV. ATHAR RIZKI",
+  "n_kontrak": 4,
+  "total_nilai": 1226101620,
+  "rasio_rata_rata": 0.6985,
   "instansi": [
     {
-      "agency_id": "ag-0023",
-      "n": 1,
-      "nilai": 5147487172
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 1226101620
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pemb jalan dan drainase kawasan kumuh Penawangan Kec. Pringapus Tahap II",
-      "agency_id": "ag-0023",
-      "nilai": 5147487172,
-      "tahun": 2023
+      "nama": "Material jalan pabrikan di balai pengelolaan jalan wilayah tegal 2",
+      "agency_id": "ag-0036",
+      "nilai": 431033900,
+      "tahun": 2019
+    },
+    {
+      "nama": "Material jalan non pabrikan di balai pengelolaan jalan wilayah tegal 2",
+      "agency_id": "ag-0036",
+      "nilai": 430413720,
+      "tahun": 2019
+    },
+    {
+      "nama": "Material Jalan Non Pabrikan Balai Pengelolaan Jalan Wilayah Tegal 1",
+      "agency_id": "ag-0036",
+      "nilai": 199723000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Material Jalan Pabrikan Balai Pengelolaan Jalan Wilayah Tegal 1",
+      "agency_id": "ag-0036",
+      "nilai": 164931000,
+      "tahun": 2019
     }
   ]
 }

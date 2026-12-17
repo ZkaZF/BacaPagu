@@ -1,45 +1,40 @@
 {
   "id": "vd-0994",
-  "nama": "CV REJEKI AGUNG",
+  "nama": "CV. BUENAVISTA",
   "n_kontrak": 4,
-  "total_nilai": 3499733616,
-  "rasio_rata_rata": 0.9731,
+  "total_nilai": 1389471587,
+  "rasio_rata_rata": 0.8508,
   "instansi": [
     {
-      "agency_id": "ag-0032",
-      "n": 2,
-      "nilai": 2693343000
-    },
-    {
-      "agency_id": "ag-0013",
-      "n": 2,
-      "nilai": 806390616
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1389471587
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Pancasila (Lingkar Alun-alun Salatiga)",
-      "agency_id": "ag-0032",
-      "nilai": 1524173000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan  Jl. Pepaya (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 466466708,
+      "tahun": 2021
     },
     {
-      "nama": "Pemeliharaan Berkala Jalan Paket II",
-      "agency_id": "ag-0032",
-      "nilai": 1169170000,
-      "tahun": 2023
+      "nama": "Rehabilitasi DI Ciranggon 40 Ha (331) Desa Limbangan Kec. Wanareja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 397996954,
+      "tahun": 2019
     },
     {
-      "nama": "Rehab Balai Penyuluhan KB Kec. Limbangan",
-      "agency_id": "ag-0013",
-      "nilai": 412521110,
-      "tahun": 2023
+      "nama": "Pembangunan Jalan Krawangsari RW.12 Kel. Donan Kec. Cilacap Tengah",
+      "agency_id": "ag-0007",
+      "nilai": 269596575,
+      "tahun": 2019
     },
     {
-      "nama": ",Pembangunan TPI Jomblom",
-      "agency_id": "ag-0013",
-      "nilai": 393869506,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Sindangraja (Sadabumi) Kec. Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 255411350,
+      "tahun": 2019
     }
   ]
 }

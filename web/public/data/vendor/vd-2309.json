@@ -1,0 +1,86 @@
+{
+  "id": "vd-2309",
+  "nama": "CV. MARGO KONCO",
+  "n_kontrak": 10,
+  "total_nilai": 15632595638,
+  "rasio_rata_rata": 0.9555,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 7,
+      "nilai": 9910413380
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 3636142414
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 2086039844
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Sarana dan Prasarana Daya Tarik Wisata Ketep Pass",
+      "agency_id": "ag-0016",
+      "nilai": 3636142414,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi rumah jabatan ketua DPRD",
+      "agency_id": "ag-0032",
+      "nilai": 2209822000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Satpol PP",
+      "agency_id": "ag-0032",
+      "nilai": 2186067000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen Terminal Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 1753800450,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penggantian Jembatan Penghubung RT 02 dan RT 04 RW 07 Kutowinangun Kidul Kec. Tingkir",
+      "agency_id": "ag-0032",
+      "nilai": 1453860000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehap GOR Pelajar Hatti Beriman",
+      "agency_id": "ag-0032",
+      "nilai": 1388790000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung BPBD",
+      "agency_id": "ag-0032",
+      "nilai": 1211992000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyempurnaan Sarana dan Prasarana Pasar Rejosari",
+      "agency_id": "ag-0032",
+      "nilai": 1124199000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Gedung Eks Hasil",
+      "agency_id": "ag-0032",
+      "nilai": 335683380,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Randurejo Kec. Pulokulon (DAK 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 332239394,
+      "tahun": 2021
+    }
+  ]
+}

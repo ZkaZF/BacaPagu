@@ -1,22 +1,45 @@
 {
   "id": "vd-0381",
-  "nama": "CV DANI",
-  "n_kontrak": 1,
-  "total_nilai": 3423800000,
-  "rasio_rata_rata": 0.9977,
+  "nama": "CV. AL FAJAR",
+  "n_kontrak": 4,
+  "total_nilai": 1311578647,
+  "rasio_rata_rata": 0.9223,
   "instansi": [
     {
-      "agency_id": "ag-0009",
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 1054104647
+    },
+    {
+      "agency_id": "ag-0025",
       "n": 1,
-      "nilai": 3423800000
+      "nilai": 257474000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengadaan Sapi Peranakan Limousine",
-      "agency_id": "ag-0009",
-      "nilai": 3423800000,
-      "tahun": 2023
+      "nama": "Rehab Ruang Kelas SDN Krapyak Kidul 02",
+      "agency_id": "ag-0031",
+      "nilai": 434849231,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Pembangunan Area Bermain, dan Pembangunan Toilet TK Negeri Pembina Utara (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 350457050,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas SDN Bandengan 02",
+      "agency_id": "ag-0031",
+      "nilai": 268798366,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang guru rusak sedang beserta perabotnya SMP Negeri 3 Nguter (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 257474000,
+      "tahun": 2022
     }
   ]
 }

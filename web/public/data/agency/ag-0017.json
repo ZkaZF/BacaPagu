@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Pati",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 14,
-  "total_nilai": 27332740106,
+  "n_paket": 451,
+  "total_nilai": 593051773755,
   "skor": 29,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1345",
-      "nilai": 11345184000,
-      "porsi": 0.4151,
+      "vendor_id": "vd-0058",
+      "nilai": 45960210035,
+      "porsi": 0.0775,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-4145",
+      "nilai": 22556337139,
+      "porsi": 0.038,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-4764",
+      "nilai": 17722619114,
+      "porsi": 0.0299,
       "n": 1
     },
     {
-      "vendor_id": "vd-0343",
-      "nilai": 4895177633,
-      "porsi": 0.1791,
+      "vendor_id": "vd-4707",
+      "nilai": 17718991787,
+      "porsi": 0.0299,
       "n": 1
     },
     {
-      "vendor_id": "vd-0324",
-      "nilai": 2671965000,
-      "porsi": 0.0978,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0219",
-      "nilai": 1558270265,
-      "porsi": 0.057,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1635",
-      "nilai": 1398044378,
-      "porsi": 0.0511,
+      "vendor_id": "vd-4695",
+      "nilai": 17119814135,
+      "porsi": 0.0289,
       "n": 1
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 141,
+      "nilai": 198922820557
+    },
+    {
+      "tahun": 2020,
+      "n": 89,
+      "nilai": 133327724799
+    },
+    {
+      "tahun": 2021,
+      "n": 122,
+      "nilai": 131232095997
+    },
+    {
+      "tahun": 2022,
+      "n": 85,
+      "nilai": 102236392296
+    },
     {
       "tahun": 2023,
       "n": 14,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
+      "nama": "Pembangunan Mapolres Pati",
+      "vendor_id": "vd-0058",
+      "nilai": 18988888888,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Dermaga Tambat Kapal Nelayan",
+      "vendor_id": "vd-4764",
+      "nilai": 17722619114,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Stadion Joyokusumo",
+      "vendor_id": "vd-4707",
+      "nilai": 17718991787,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung RSUD Kayen Tahap 2",
+      "vendor_id": "vd-4695",
+      "nilai": 17119814135,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Turap Dermaga Tambat Kapal",
+      "vendor_id": "vd-0058",
+      "nilai": 12879999901,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan Guyangan - Glonggong Kec. Pati/Jakenan Kab. Pati (Bantuan Sarana Prasarana Prov Jateng)",
+      "vendor_id": "vd-0058",
+      "nilai": 11600600797,
+      "tahun": 2019
+    },
+    {
       "nama": "Belanja Modal Bangunan Gedung Operasi",
-      "vendor_id": "vd-1345",
+      "vendor_id": "vd-4227",
       "nilai": 11345184000,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Makodim 0718/Pati",
-      "vendor_id": "vd-0343",
-      "nilai": 4895177633,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Kantor BAPPEDA Kab. Pati",
+      "vendor_id": "vd-4072",
+      "nilai": 10641777777,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Hall Senam Kab. Pati",
-      "vendor_id": "vd-0324",
-      "nilai": 2671965000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Margoyoso - Tayu Kec. Margoyoso/Tayu (DAK)",
+      "vendor_id": "vd-4463",
+      "nilai": 10241034982,
+      "tahun": 2019
     },
     {
-      "nama": "Pelebaran Jalan Winong - Jakenan Kec. Winong/Jakenan",
-      "vendor_id": "vd-0219",
-      "nilai": 1558270265,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pelebaran Jalan Sukolilo - Prawoto Kec. Sukolilo",
-      "vendor_id": "vd-1635",
-      "nilai": 1398044378,
-      "tahun": 2023
-    },
-    {
-      "nama": ",Belanja Modal Gedung dan Bangunan Puskemas Pucakwangi II",
-      "vendor_id": "vd-1090",
-      "nilai": 1337840000,
-      "tahun": 2023
-    },
-    {
-      "nama": ",Belanja Modal Bangunan Gedung Kantor LABKESDA PATI RENOVASI RUANG BSL 2",
-      "vendor_id": "vd-0235",
-      "nilai": 1070765041,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Tempat Parkir Syeh Jangkung Kec. Kayen (Lanjutan)",
-      "vendor_id": "vd-0757",
-      "nilai": 762667725,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pekerjaan Pengawasan Konstruksi Pembangunan Gedung Bedah (Ruang OK)",
-      "vendor_id": "vd-1491",
-      "nilai": 748085610,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Modal Gedung dan Bangunan Puskesmas Winong II",
-      "vendor_id": "vd-1399",
-      "nilai": 451173600,
-      "tahun": 2023
+      "nama": "Pengembangan Jaringan Distribusi Umum Perpipaan (Juwana - Trangkil) PDAM Desa Bringin Kec. Juwana",
+      "vendor_id": "vd-4314",
+      "nilai": 8991377719,
+      "tahun": 2020
     }
   ]
 }

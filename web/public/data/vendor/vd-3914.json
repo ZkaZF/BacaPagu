@@ -1,0 +1,45 @@
+{
+  "id": "vd-3914",
+  "nama": "CV. WANA JATI",
+  "n_kontrak": 4,
+  "total_nilai": 1332595259,
+  "rasio_rata_rata": 0.9012,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 1069343259
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 263252000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "belanja modal mebel (pengadaan mebelair dan sarpras)",
+      "agency_id": "ag-0034",
+      "nilai": 421135776,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Mebel Bagi Sekolah Penerima DAK Fisik Rehabilitasi sedang/berat Ruang Kelas (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 408375000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Meubelair Sekolah Pengganti",
+      "agency_id": "ag-0025",
+      "nilai": 263252000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Meubeler bagi Sekolah Penerima Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang - DAK",
+      "agency_id": "ag-0034",
+      "nilai": 239832483,
+      "tahun": 2022
+    }
+  ]
+}

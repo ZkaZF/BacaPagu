@@ -1,0 +1,86 @@
+{
+  "id": "vd-0977",
+  "nama": "CV. BRYTAMA MULYA",
+  "n_kontrak": 11,
+  "total_nilai": 12639508590,
+  "rasio_rata_rata": 0.9075,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 8,
+      "nilai": 11671500305
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 765323857
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 202684428
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Paket Tender Pengadaan/Pemeliharaan/Rehabilitasi Sarana dan Prasarana dalam Pengelolaan Destinasi Pariwisata Kabupaten/Kota (Pembangunan Amenitas dan Atraksi Kawasan Wisata Budaya dan Perkotaan-DAK Fisik Kolam Renang Kartika)",
+      "agency_id": "ag-0024",
+      "nilai": 3099040000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pusat Daur Ulang (PDU) Kapasitas 10 ton/hari",
+      "agency_id": "ag-0024",
+      "nilai": 2128639000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ngebung - Manyarejo (lanjutan), Kec. Kalijambe, Kab. Sragen (APBD Provinsi/Bankeu)",
+      "agency_id": "ag-0024",
+      "nilai": 1858858836,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Geneng - Wonorejo, Kec. Kalijambe",
+      "agency_id": "ag-0024",
+      "nilai": 1729729073,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya (OW Kolam Renang Kartika)",
+      "agency_id": "ag-0024",
+      "nilai": 1409138000,
+      "tahun": 2023
+    },
+    {
+      "nama": ",Belanja Modal  Instalasi Air Kotor Lainnya (Belanja Pembuatan Lindi dan Belanja Pembuatan Lindi di Lahan TPA Baru)",
+      "agency_id": "ag-0024",
+      "nilai": 520091300,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jembatan Ketro",
+      "agency_id": "ag-0024",
+      "nilai": 477464560,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Brojol - Girimargo",
+      "agency_id": "ag-0024",
+      "nilai": 448539536,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Gedung BPP Jaten",
+      "agency_id": "ag-0011",
+      "nilai": 383720546,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Gedung BPP Jatipuro",
+      "agency_id": "ag-0011",
+      "nilai": 381603311,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-1031",
+  "nama": "CV CAHAYA DIPUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 1849577073,
+  "rasio_rata_rata": 0.9987,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 1036700174
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 812876899
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bantuan Sosial Barang yang Direncanakan kepada Individu",
+      "agency_id": "ag-0012",
+      "nilai": 812876899,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan LPJU Jl. Ahmad Yani",
+      "agency_id": "ag-0035",
+      "nilai": 627702383,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan LPJU Komplek Alun-alun",
+      "agency_id": "ag-0035",
+      "nilai": 408997791,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "vd-5432",
+  "nama": "PT. SINERGI VISI UTAMA",
+  "n_kontrak": 6,
+  "total_nilai": 1529337050,
+  "rasio_rata_rata": 0.9784,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 654456000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 437922750
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 237347000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 199611300
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Layanan-Jasa Khusus",
+      "agency_id": "ag-0026",
+      "nilai": 437922750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Pengadaan Jasa Konsultansi Penyusunan Kajian Pendapatan Daerah",
+      "agency_id": "ag-0016",
+      "nilai": 358215000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Konsultansi ( Belanja Jasa Tenaga Ahli Penyusunan Dokumen RPJMD )",
+      "agency_id": "ag-0024",
+      "nilai": 237347000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan Analisis Jabatan",
+      "agency_id": "ag-0022",
+      "nilai": 199611300,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Rencana Induk Kelitbangan",
+      "agency_id": "ag-0016",
+      "nilai": 149792500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Masterplan Pendidikan",
+      "agency_id": "ag-0016",
+      "nilai": 146448500,
+      "tahun": 2019
+    }
+  ]
+}

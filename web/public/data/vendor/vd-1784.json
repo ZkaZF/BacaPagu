@@ -1,0 +1,40 @@
+{
+  "id": "vd-1784",
+  "nama": "CV JASA",
+  "n_kontrak": 4,
+  "total_nilai": 1139528796,
+  "rasio_rata_rata": 0.9849,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 1139528796
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karangwader - Leyangan R. 219",
+      "agency_id": "ag-0009",
+      "nilai": 387431407,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 2 LATAK KEC. GODONG",
+      "agency_id": "ag-0009",
+      "nilai": 312397389,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Jalan dan Drainase RT 03 dan RT 04 RW VI Ledok Kel Wirosari Kec Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 241000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN RUANG LAB TIK SD NEGERI 3 KURIPAN KEC. PURWODADI (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 198700000,
+      "tahun": 2022
+    }
+  ]
+}

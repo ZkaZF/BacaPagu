@@ -1,28 +1,39 @@
 {
   "id": "vd-1107",
-  "nama": "CV. SINAR TIGA MITRA",
-  "n_kontrak": 2,
-  "total_nilai": 5019656866,
-  "rasio_rata_rata": 0.9823,
+  "nama": "CV.Cherishindo Multi Karya",
+  "n_kontrak": 3,
+  "total_nilai": 645645000,
+  "rasio_rata_rata": 0.5945,
   "instansi": [
     {
-      "agency_id": "ag-0018",
+      "agency_id": "ag-0036",
       "n": 2,
-      "nilai": 5019656866
+      "nilai": 449295000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 196350000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penataan Alun alun Kajen (Tahap 2)",
-      "agency_id": "ag-0018",
-      "nilai": 4762227477,
-      "tahun": 2023
+      "nama": "Pengadaan Seragam OSIS Lengkap, Seragam Pramuka dan Atribut, Sepatu Praktek (Safety Shoes) dan Kaos Kaki Hitam, Sepatu Fantovel dan Kaos Kaki Hitam Siswa Kelas 10 SMK Boarding di Semarang, SMK Boarding di Pati dan SMK Boarding di Purbalingga",
+      "agency_id": "ag-0036",
+      "nilai": 268620000,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan Ruang UKS dan Area Bermain beserta APE Luar Ruang TK Pertiwi Doro Desa Doro Kecamatan Doro (DAK)",
-      "agency_id": "ag-0018",
-      "nilai": 257429389,
-      "tahun": 2023
+      "nama": "PPKBD dan Sub PPKBD KIT (Pengadaan Sarana Kerja PPKBD dan Sub PPKBD)",
+      "agency_id": "ag-0032",
+      "nilai": 196350000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Alat Rumah Tangga (Home Use) Berupa Kasur Busa Untuk SMK Boarding di Jawa Tengah dan Kipas Angin untuk SMK Semi Boarding di Jawa Tengah Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 180675000,
+      "tahun": 2021
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "id": "vd-1777",
+  "nama": "CV. JALA SUTRA",
+  "n_kontrak": 5,
+  "total_nilai": 9287113213,
+  "rasio_rata_rata": 0.9883,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 9287113213
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Ropoh - Banyumudal",
+      "agency_id": "ag-0029",
+      "nilai": 4458974700,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Serayu Dadapan",
+      "agency_id": "ag-0029",
+      "nilai": 3387860578,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 5 L/dtk Desa Tegalsari Kecamatan Garung Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 633409971,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Kapasitas 1,5 L/dtk Desa Sigedang Kecamatan Kejajar Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 510328207,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Mergosari di Ruas Jalan No.232 Wonokerto-Sempol",
+      "agency_id": "ag-0029",
+      "nilai": 296539757,
+      "tahun": 2022
+    }
+  ]
+}

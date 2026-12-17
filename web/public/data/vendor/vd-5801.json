@@ -1,0 +1,76 @@
+{
+  "id": "vd-5801",
+  "nama": "TERANG ABADI SATRIA",
+  "n_kontrak": 11,
+  "total_nilai": 6472154892,
+  "rasio_rata_rata": 0.9155,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 11,
+      "nilai": 6472154892
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngadirejo - Jumprit",
+      "agency_id": "ag-0027",
+      "nilai": 1337612106,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Rowoseneng - Tlogopucang",
+      "agency_id": "ag-0027",
+      "nilai": 1224479929,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Jurang - Salamsari Desa Salamsari Kec. Kedu Kab. Temanggung (Bankeu)",
+      "agency_id": "ag-0027",
+      "nilai": 1099653654,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan PSU Rusunawa",
+      "agency_id": "ag-0027",
+      "nilai": 628400000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Bengkal - Gambasan (M)",
+      "agency_id": "ag-0027",
+      "nilai": 488884003,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja bahan/material Pembangunan jalan lingkungan",
+      "agency_id": "ag-0027",
+      "nilai": 404284650,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Talud Kali Jambe Kelurahan Temanggung II Kecamatan Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 319600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja bahan baku bangunan pembangunan jalan lingkungan",
+      "agency_id": "ag-0027",
+      "nilai": 304500000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Dusun Getis Gilingsari s.d. Desa Candisari (M)",
+      "agency_id": "ag-0027",
+      "nilai": 258852800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan Pembangunan Sarana dan Prasarana Kelurahan",
+      "agency_id": "ag-0027",
+      "nilai": 203387250,
+      "tahun": 2021
+    }
+  ]
+}

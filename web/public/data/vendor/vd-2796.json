@@ -1,0 +1,76 @@
+{
+  "id": "vd-2796",
+  "nama": "CV.PILAR UTAMA",
+  "n_kontrak": 11,
+  "total_nilai": 5565075667,
+  "rasio_rata_rata": 0.984,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 11,
+      "nilai": 5565075667
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Puledagel",
+      "agency_id": "ag-0004",
+      "nilai": 984006387,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN JAPAH - BRADAK KEC.JAPAH/NGAWEN KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 944941176,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung BPP Kec.jati",
+      "agency_id": "ag-0004",
+      "nilai": 699710998,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Muraharjo - Jetak",
+      "agency_id": "ag-0004",
+      "nilai": 628367339,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN SPAM DESA GENENG KECAMATAN JEPON",
+      "agency_id": "ag-0004",
+      "nilai": 491877357,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Gedung DENPOM Blora",
+      "agency_id": "ag-0004",
+      "nilai": 448448006,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Puskesmas Medang",
+      "agency_id": "ag-0004",
+      "nilai": 404408777,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan di Lingkungan RW 01 Kelurahan Jetis Kecamatan Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 247907788,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Paving RT.003 /001 KelurahanTambahrejo Kecamatan Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 246646778,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Paving RT.003/003 Kelurahan Tambahrejo Kecamatan Blora KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 246538607,
+      "tahun": 2023
+    }
+  ]
+}

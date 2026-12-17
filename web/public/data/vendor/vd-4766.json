@@ -1,0 +1,63 @@
+{
+  "id": "vd-4766",
+  "nama": "PT. DUTA SUKMA RAHARJA",
+  "n_kontrak": 7,
+  "total_nilai": 23182617650,
+  "rasio_rata_rata": 0.8897,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 17834063203
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 5348554447
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Nusawungu - Kedungbenda (Nusawungu)",
+      "agency_id": "ag-0007",
+      "nilai": 4680777235,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan UPT Puskesmas KESUGIHAN I",
+      "agency_id": "ag-0007",
+      "nilai": 4184500508,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Puskesmas Karangpucung I",
+      "agency_id": "ag-0007",
+      "nilai": 3794644943,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Comal I Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 2788999006,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan DI.Penapen Desa Dondong Kecamatan Kesugihan (501)",
+      "agency_id": "ag-0007",
+      "nilai": 2594640032,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Saluran Pembuang Sentul (634) Kec. Cilacap Tengah",
+      "agency_id": "ag-0007",
+      "nilai": 2579500485,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Bremi/Meduri Kota/ Kab. Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 2559555441,
+      "tahun": 2021
+    }
+  ]
+}

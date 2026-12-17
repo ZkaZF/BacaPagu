@@ -1,0 +1,52 @@
+{
+  "id": "vd-4034",
+  "nama": "DAHIN ADILTHA BASTANTA",
+  "n_kontrak": 6,
+  "total_nilai": 7225319000,
+  "rasio_rata_rata": 0.9397,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 6,
+      "nilai": 7225319000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas, ruang tata usaha, ruang laboratorium komputer dengan tingkat kerusakan minimal sedang beserta perabotnya dan rehabilitasi toilet (jamban) dengan tingkat kerusakan minimal sedang beserta sanitasinya SMP N 6 SRAGEN DAK SMP 2022",
+      "agency_id": "ag-0024",
+      "nilai": 1883883000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tangkil - Baok, Kec. Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 1852345000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rekonstruksi Jalan Pucuk - Jengglong (Lanjutan)",
+      "agency_id": "ag-0024",
+      "nilai": 1135135000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Jaringan Irigasi DI. Garut",
+      "agency_id": "ag-0024",
+      "nilai": 899899000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kedung Duren Winong",
+      "agency_id": "ag-0024",
+      "nilai": 793397000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pisang, Kec. Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 660660000,
+      "tahun": 2019
+    }
+  ]
+}

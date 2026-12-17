@@ -1,0 +1,58 @@
+{
+  "id": "vd-1161",
+  "nama": "CV. CITRAMAS KENCANA",
+  "n_kontrak": 7,
+  "total_nilai": 31959166258,
+  "rasio_rata_rata": 0.8301,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 7,
+      "nilai": 31959166258
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sport Center Kecamatan 2",
+      "agency_id": "ag-0033",
+      "nilai": 7729600000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Konstruksi Pembangunan Masjid Mangkang",
+      "agency_id": "ag-0033",
+      "nilai": 6666666667,
+      "tahun": 2020
+    },
+    {
+      "nama": ",pembangunan UPTD puskesmas kagok (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 6567867444,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Agro Sodong",
+      "agency_id": "ag-0033",
+      "nilai": 4854400000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SMPN 1",
+      "agency_id": "ag-0033",
+      "nilai": 2465179193,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan TK Negeri Jatibarang Mijen",
+      "agency_id": "ag-0033",
+      "nilai": 2003650375,
+      "tahun": 2023
+    },
+    {
+      "nama": "LANJUTAN PEMBANGUNAN PUSKESMAS BUGANGAN",
+      "agency_id": "ag-0033",
+      "nilai": 1671802579,
+      "tahun": 2020
+    }
+  ]
+}

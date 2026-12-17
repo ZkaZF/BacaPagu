@@ -1,0 +1,51 @@
+{
+  "id": "vd-4217",
+  "nama": "KALIMOSODO",
+  "n_kontrak": 5,
+  "total_nilai": 10405810438,
+  "rasio_rata_rata": 0.9337,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 5497522330
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 4908288108
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Saluran Drainase dan Bangunan Pengendali Banjir Sub Sistem Banger Hilir (Bankeu)",
+      "agency_id": "ag-0031",
+      "nilai": 4908288108,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Salluran Dan Trotoar Jalan Perumnas Leyangan Dusun Leyangan - Dusun Mendiro Desa Leyangan (UTM.005) Kecamatan Ungaran Timur Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 3764013672,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Slomot",
+      "agency_id": "ag-0023",
+      "nilai": 884080023,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Pabelan Desa Pabelan - Kel. Bugel Kec. Sidorejo Kota Salatiga (PBL 021) Kec. Pabelan - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 427847854,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan TPS3R Kelurahan Bergas Lor Kecamatan Bergas Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 421580781,
+      "tahun": 2022
+    }
+  ]
+}

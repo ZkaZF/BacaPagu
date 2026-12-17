@@ -1,0 +1,34 @@
+{
+  "id": "vd-3120",
+  "nama": "CV. REPUBLIKA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 2052580455,
+  "rasio_rata_rata": 0.9971,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 2052580455
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalur Lambat Sultan Hadiwijoyo",
+      "agency_id": "ag-0008",
+      "nilai": 968007613,
+      "tahun": 2019
+    },
+    {
+      "nama": "Betonisasi Jalan Poros Desa Betahwalang dan Desa Serangan Kec. Bonang",
+      "agency_id": "ag-0008",
+      "nilai": 788079210,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan RW. 04 Dk. Maredan Ds. Balerejo Kec. Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 296493632,
+      "tahun": 2019
+    }
+  ]
+}

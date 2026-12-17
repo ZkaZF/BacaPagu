@@ -1,0 +1,46 @@
+{
+  "id": "vd-0578",
+  "nama": "CV. ARROZAQ PUTRA",
+  "n_kontrak": 5,
+  "total_nilai": 3074032441,
+  "rasio_rata_rata": 0.9054,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 5,
+      "nilai": 3074032441
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan (Rehabilitasi Sedang/Berat Sarana, Prasarana dan Utilitas Sekolah)",
+      "agency_id": "ag-0014",
+      "nilai": 1571921000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Nanggulan - Pakisan",
+      "agency_id": "ag-0014",
+      "nilai": 509126441,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Bangunan Pelengkap Jalan Paket 4",
+      "agency_id": "ag-0014",
+      "nilai": 388069000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 4",
+      "agency_id": "ag-0014",
+      "nilai": 320500000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Trate",
+      "agency_id": "ag-0014",
+      "nilai": 284416000,
+      "tahun": 2021
+    }
+  ]
+}

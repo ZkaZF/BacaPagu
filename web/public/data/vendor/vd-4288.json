@@ -1,0 +1,70 @@
+{
+  "id": "vd-4288",
+  "nama": "KURSI MAS",
+  "n_kontrak": 9,
+  "total_nilai": 8733596951,
+  "rasio_rata_rata": 0.9207,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 9,
+      "nilai": 8733596951
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI. Sebambyang ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 1790693514,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Sarana Prasarana Obyek Wisata Pantai Kartini (DAK Penugasan)",
+      "agency_id": "ag-0010",
+      "nilai": 1313180972,
+      "tahun": 2021
+    },
+    {
+      "nama": "Normalisasi Alur Kali Pasokan",
+      "agency_id": "ag-0010",
+      "nilai": 1299561529,
+      "tahun": 2022
+    },
+    {
+      "nama": "penataan lansekap obyek wisata bandengan (dak)",
+      "agency_id": "ag-0010",
+      "nilai": 938460068,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Plaza Pengunjung Destinasi Wisata Pantai Kartini",
+      "agency_id": "ag-0010",
+      "nilai": 892862429,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Bulus Ketileng Kab. Jepara ( BANPROV )",
+      "agency_id": "ag-0010",
+      "nilai": 891872864,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE JALAN SEKURO - JAMBU - KAWAK KEC. MLONGGO KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 685980251,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Taman Benteng VOC dan Taman di Lingkungan Kantor GOW",
+      "agency_id": "ag-0010",
+      "nilai": 523107324,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI. DUng Tekuk ( DAK )",
+      "agency_id": "ag-0010",
+      "nilai": 397878000,
+      "tahun": 2019
+    }
+  ]
+}

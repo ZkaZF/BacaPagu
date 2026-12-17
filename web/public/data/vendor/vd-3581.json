@@ -1,0 +1,81 @@
+{
+  "id": "vd-3581",
+  "nama": "CV.SURYA ABHINAYA GLOBALINDO",
+  "n_kontrak": 11,
+  "total_nilai": 16428607470,
+  "rasio_rata_rata": 0.8348,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 10,
+      "nilai": 15475435455
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 953172015
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Drainase Jalan Lawu.",
+      "agency_id": "ag-0011",
+      "nilai": 3899732466,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Matesih",
+      "agency_id": "ag-0011",
+      "nilai": 3247361425,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0011",
+      "nilai": 2255120000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0011",
+      "nilai": 1929293949,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Renovasi Puskesmas Kebakkramat I",
+      "agency_id": "ag-0011",
+      "nilai": 1139076160,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Renovasi Puskesmas Colomadu I",
+      "agency_id": "ag-0011",
+      "nilai": 1138388800,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN SALURAN DRAINASE / GORONG - GORONG TEPI JALAN JENDRAL SUDIRMAN ( DEPAN PASAR KE SELATAN SAMPAI GUDANG SENG / SISI TIMUR)",
+      "agency_id": "ag-0028",
+      "nilai": 953172015,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja modal pembangunan Puskesmas Kerjo",
+      "agency_id": "ag-0011",
+      "nilai": 547248956,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan-Pengadaan Penyempurnaan Gedung Dinas Kesehatan",
+      "agency_id": "ag-0011",
+      "nilai": 543780438,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I BATI",
+      "agency_id": "ag-0011",
+      "nilai": 522810710,
+      "tahun": 2020
+    }
+  ]
+}

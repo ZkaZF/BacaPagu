@@ -1,0 +1,73 @@
+{
+  "id": "vd-0506",
+  "nama": "CV. ANUGRAH",
+  "n_kontrak": 7,
+  "total_nilai": 5245245066,
+  "rasio_rata_rata": 0.9637,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 2917067615
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 992701393
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 788163200
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 547312858
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Pakaian Dinas Beserta Perlengkapannya",
+      "agency_id": "ag-0023",
+      "nilai": 2917067615,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban)  SD Negeri 01 Pait",
+      "agency_id": "ag-0018",
+      "nilai": 749520393,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Sewa Excavator",
+      "agency_id": "ag-0013",
+      "nilai": 546854000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Tegowanu   Tunjungharjo R. 37",
+      "agency_id": "ag-0009",
+      "nilai": 274857694,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jl. Gubug - Jeketro",
+      "agency_id": "ag-0009",
+      "nilai": 272455164,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD NEGERI 01 SAWANGAN (DAK SD)",
+      "agency_id": "ag-0018",
+      "nilai": 243181000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembelian material - Kegiatan Pemeliharaan bantaran dan tanggul sungai (  bulanan )",
+      "agency_id": "ag-0013",
+      "nilai": 241309200,
+      "tahun": 2019
+    }
+  ]
+}

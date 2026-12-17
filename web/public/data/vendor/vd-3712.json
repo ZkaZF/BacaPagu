@@ -1,0 +1,40 @@
+{
+  "id": "vd-3712",
+  "nama": "CV. TIGA PUTRI",
+  "n_kontrak": 4,
+  "total_nilai": 1899744902,
+  "rasio_rata_rata": 0.8838,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 1899744902
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Beji - Kedungbanteng",
+      "agency_id": "ag-0002",
+      "nilai": 722000410,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Teluk - Karangnanas",
+      "agency_id": "ag-0002",
+      "nilai": 705344016,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Wlahar",
+      "agency_id": "ag-0002",
+      "nilai": 244300218,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Tipar",
+      "agency_id": "ag-0002",
+      "nilai": 228100258,
+      "tahun": 2021
+    }
+  ]
+}

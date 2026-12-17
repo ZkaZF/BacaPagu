@@ -1,0 +1,46 @@
+{
+  "id": "vd-3084",
+  "nama": "CV RANGGA PUTRA",
+  "n_kontrak": 5,
+  "total_nilai": 3723781057,
+  "rasio_rata_rata": 0.9009,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 5,
+      "nilai": 3723781057
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 1687182280,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Kranggan",
+      "agency_id": "ag-0027",
+      "nilai": 1001996996,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sedengok",
+      "agency_id": "ag-0027",
+      "nilai": 498431233,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Drainase Ruas Jalan Sudikampir - Delok (M)",
+      "agency_id": "ag-0027",
+      "nilai": 273778719,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Gondang",
+      "agency_id": "ag-0027",
+      "nilai": 262391829,
+      "tahun": 2019
+    }
+  ]
+}

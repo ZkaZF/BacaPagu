@@ -1,0 +1,40 @@
+{
+  "id": "vd-0177",
+  "nama": "Cahaya duta persada",
+  "n_kontrak": 4,
+  "total_nilai": 7423562177,
+  "rasio_rata_rata": 0.9817,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 7423562177
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pematangan Lahan, Pembangunan Konstruksi Gedung dan Pematangan Infrastruktur Sarana Promosi Sentra Industri Kopi (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 3158000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan material Campuran Aspal Panas (CAP) Paket 2",
+      "agency_id": "ag-0021",
+      "nilai": 3050265954,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Gedung Pembangunan Wall Climbing Alun-Alun",
+      "agency_id": "ag-0021",
+      "nilai": 730296234,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Puskesmas Kaligesing",
+      "agency_id": "ag-0021",
+      "nilai": 484999989,
+      "tahun": 2022
+    }
+  ]
+}

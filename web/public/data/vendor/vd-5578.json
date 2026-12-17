@@ -1,0 +1,86 @@
+{
+  "id": "vd-5578",
+  "nama": "PT. Vasa Sarwahita",
+  "n_kontrak": 12,
+  "total_nilai": 3656122559,
+  "rasio_rata_rata": 0.9983,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 9,
+      "nilai": 2921268049
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 587124510
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 147730000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "RTBL Segmen Banjir Kanal Timur Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 436975000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sensus Pemetaan Bidang Berbasis NOP Kec. Gunungpati (1 paket)",
+      "agency_id": "ag-0033",
+      "nilai": 398200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sensus Pemetaan Bidang Berbasis NOP Kec. Ngaliyan dan Tugu (1 paket)",
+      "agency_id": "ag-0033",
+      "nilai": 398200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Sosialisasi Perda RTRW / Sosialisasi Perda Tata Ruang (Output : Raperda Perubahan RTRW = 50 buku (A5); Materi Teknis = 10 buku; Album Peta (ukuran A3) = 10 buku; Flashdisk berisi seluruh file dokumen = 5 buah)",
+      "agency_id": "ag-0033",
+      "nilai": 391270000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan RTBL Kawasan Puro Mangkunegaran",
+      "agency_id": "ag-0034",
+      "nilai": 387407760,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perwal tentang ketentuan teknis pemanfaatan dan pengendalian ruang",
+      "agency_id": "ag-0033",
+      "nilai": 375077603,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan dan Pensosialisasian Perda RTRW",
+      "agency_id": "ag-0033",
+      "nilai": 269967500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Kajian Pemberian Insentif dan Disinsentif dalam Pengendalian Pemanfaatan Ruang",
+      "agency_id": "ag-0033",
+      "nilai": 245643000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Study Perencanaan Pembangunan Trem",
+      "agency_id": "ag-0033",
+      "nilai": 219511600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyusunan Dokumen Strategi  dan Pengembangan Inter  Koneksi  Kawasan Pusat dan Sub  Pusat Kegiatan",
+      "agency_id": "ag-0034",
+      "nilai": 199716750,
+      "tahun": 2023
+    }
+  ]
+}

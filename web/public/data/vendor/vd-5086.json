@@ -1,0 +1,22 @@
+{
+  "id": "vd-5086",
+  "nama": "PT MANDALA BIMA PUTRA PERKASA",
+  "n_kontrak": 1,
+  "total_nilai": 10338471961,
+  "rasio_rata_rata": 0.9904,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 10338471961
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Ngalian - Kalidadap",
+      "agency_id": "ag-0029",
+      "nilai": 10338471961,
+      "tahun": 2019
+    }
+  ]
+}

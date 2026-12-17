@@ -1,0 +1,52 @@
+{
+  "id": "vd-2873",
+  "nama": "CV. PRISMA SEJAHTERA",
+  "n_kontrak": 6,
+  "total_nilai": 11281469024,
+  "rasio_rata_rata": 0.9695,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 6,
+      "nilai": 11281469024
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Sejati - Bayemharjo (Dana DAK) Kecamatan Giriwoyo/Giritontro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3638989641,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Dalam Kota Eromoko Kecamatan Eromoko (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 2974994000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih Bakalan-Tileng Desa Gambirmanis, Kecamatan Pracimantoro",
+      "agency_id": "ag-0028",
+      "nilai": 2246576043,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENGADAAN BAHAN BANGUNAN KEGIATAN PEMELIHARAAN RUTIN JALAN DAN JEMBATAN SE KAB. WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 978871685,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih (DAK) Desa Sidokarto, Kecamatan Girimarto",
+      "agency_id": "ag-0028",
+      "nilai": 722641925,
+      "tahun": 2020
+    },
+    {
+      "nama": "PAKET 10 - Rehabilitasi Ruang Kelas SDN 2 Purwoharjo Kec. Karangtengah, SDN 2 Jeblogan Kec. Karangtengah, dan SDN 2 Ngambarsari Kec. Karangtengah Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 719395730,
+      "tahun": 2021
+    }
+  ]
+}

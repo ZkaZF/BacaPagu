@@ -1,0 +1,62 @@
+{
+  "id": "vd-5393",
+  "nama": "PT. SEMARANG MULTI CONS",
+  "n_kontrak": 6,
+  "total_nilai": 109483156658,
+  "rasio_rata_rata": 0.8833,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 74083510861
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 24007140495
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 11392505302
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Material ATBL (loco) Katalog Lokal",
+      "agency_id": "ag-0033",
+      "nilai": 72020015177,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Olahraga dan Youth Center",
+      "agency_id": "ag-0013",
+      "nilai": 24007140495,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN BUTUH - GETASAN",
+      "agency_id": "ag-0023",
+      "nilai": 4700234970,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN BEDONO - LANJAN (NO. RUAS 41)",
+      "agency_id": "ag-0023",
+      "nilai": 4147843332,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN KARANGLO - NGAJARAN",
+      "agency_id": "ag-0023",
+      "nilai": 2544427000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Material HRS WC terkirim (katalog Lokal)",
+      "agency_id": "ag-0033",
+      "nilai": 2063495684,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "vd-2673",
+  "nama": "cv.pacinko",
+  "n_kontrak": 12,
+  "total_nilai": 10012061392,
+  "rasio_rata_rata": 0.9267,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 8,
+      "nilai": 6874509303
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 2493282667
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 644269422
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Rowolaku - Jetakkidul",
+      "agency_id": "ag-0018",
+      "nilai": 2382797362,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karya Bakti (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 1861387480,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sistem Drainase ROB Segmen 1 dan 2",
+      "agency_id": "ag-0018",
+      "nilai": 822228229,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kwasen - Podowani",
+      "agency_id": "ag-0018",
+      "nilai": 811119000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sistem Drainase Rob Sekunder Saluran Drainase Ds. Wonokerto Wetan Kec. Wonokerto",
+      "agency_id": "ag-0018",
+      "nilai": 735000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Angkatan Lor - Godo, Kec. Tambakromo/ Winong ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 644269422,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pandanarum - Silirejo",
+      "agency_id": "ag-0018",
+      "nilai": 643654121,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kepatihan - Gumawang",
+      "agency_id": "ag-0018",
+      "nilai": 598269107,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi kali mrican",
+      "agency_id": "ag-0018",
+      "nilai": 555149000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan jembatan (3 unit) RT 02, 03, 04, 05 RW 6, Kelurahan Bandengan, Kecamatan Pekalongan Utara",
+      "agency_id": "ag-0031",
+      "nilai": 346313187,
+      "tahun": 2022
+    }
+  ]
+}

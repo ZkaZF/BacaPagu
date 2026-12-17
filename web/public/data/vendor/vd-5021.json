@@ -1,0 +1,68 @@
+{
+  "id": "vd-5021",
+  "nama": "PT. KENCANA MAKMUR LESTARI",
+  "n_kontrak": 7,
+  "total_nilai": 8077537516,
+  "rasio_rata_rata": 0.9317,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 5580365955
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 2171580367
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 325591194
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Tenaga Outsourcing",
+      "agency_id": "ag-0018",
+      "nilai": 2478505477,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan Pihak Ketiga",
+      "agency_id": "ag-0026",
+      "nilai": 2171580367,
+      "tahun": 2021
+    },
+    {
+      "nama": "OUTSOURCING",
+      "agency_id": "ag-0018",
+      "nilai": 1545178628,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Jasa Outsourcing Tenaga Kebersihan",
+      "agency_id": "ag-0018",
+      "nilai": 637104230,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Jasa Tenaga Kebersihan dan Tenaga Lainnya",
+      "agency_id": "ag-0018",
+      "nilai": 504447758,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Tenaga Outsourching",
+      "agency_id": "ag-0018",
+      "nilai": 415129862,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pekerjaan Belanja Jasa Keamanan Tenaga Keamanan Lingkungan Kantor Kegiatan Penyediaan Jasa Kebersihan Dan Pelayanan Perkantoran Perangkat Daerah Provinsi Jawa Tengah Periode November s.d Desember Tahun Anggaran 2020",
+      "agency_id": "ag-0036",
+      "nilai": 325591194,
+      "tahun": 2020
+    }
+  ]
+}

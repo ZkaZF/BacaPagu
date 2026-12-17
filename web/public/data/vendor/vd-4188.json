@@ -1,0 +1,85 @@
+{
+  "id": "vd-4188",
+  "nama": "JAKON PRIMA",
+  "n_kontrak": 9,
+  "total_nilai": 6849671352,
+  "rasio_rata_rata": 0.8091,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 2433330240
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 1567000985
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 1,
+      "nilai": 1495663716
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1353676411
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngenden - Ngampon",
+      "agency_id": "ag-0005",
+      "nilai": 1495663716,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket Kecamatan Semarang Utara",
+      "agency_id": "ag-0033",
+      "nilai": 1234000985,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruas Jl. Basuki Rahmat Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 873300000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Tentara Pelajar Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 800600000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Saluran Drainase Kalisalak Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 759430240,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Nglasep (Lanjutan) Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 701978392,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas Sekolah Cabdindikwil V",
+      "agency_id": "ag-0036",
+      "nilai": 411778019,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi Gedung BPP DAK FISIK (BPP MIJEN)",
+      "agency_id": "ag-0033",
+      "nilai": 333000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Kios/MCK Kawasan Pelabuhan Perikanan Pantai Klidang Lor",
+      "agency_id": "ag-0036",
+      "nilai": 239920000,
+      "tahun": 2022
+    }
+  ]
+}

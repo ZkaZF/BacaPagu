@@ -1,0 +1,40 @@
+{
+  "id": "vd-3848",
+  "nama": "CV. VAIS PRATAMA",
+  "n_kontrak": 4,
+  "total_nilai": 4683496412,
+  "rasio_rata_rata": 0.9664,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 4683496412
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sawojajar - Pandansari Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1955083264,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Klampok - Dumeling Kec. Wanasari Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1921156860,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Jaya Kec. Sirampog",
+      "agency_id": "ag-0006",
+      "nilai": 422696516,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonsiliasi/Integrasi Lahan Tambak Desa Limbangan",
+      "agency_id": "ag-0006",
+      "nilai": 384559772,
+      "tahun": 2019
+    }
+  ]
+}

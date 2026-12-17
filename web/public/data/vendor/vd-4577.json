@@ -1,0 +1,68 @@
+{
+  "id": "vd-4577",
+  "nama": "PT. BAGASKARA PRATALA MANUNGGAL",
+  "n_kontrak": 7,
+  "total_nilai": 33199979167,
+  "rasio_rata_rata": 0.8705,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 15759289000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 11585285597
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 5855404570
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN PUCANGANOM - JEPURUN  KECAMATAN GIRITONTRO",
+      "agency_id": "ag-0028",
+      "nilai": 7921142819,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jelobo - Samben",
+      "agency_id": "ag-0014",
+      "nilai": 6739164000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kantor Kecamatan Cawas",
+      "agency_id": "ag-0014",
+      "nilai": 5500229000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Miricinde - Sendang Kecamatan Purwantoro",
+      "agency_id": "ag-0028",
+      "nilai": 3664142778,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pasar Kembang - Dompol (Tahap III)",
+      "agency_id": "ag-0014",
+      "nilai": 3519896000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN PAPRINGAN - PAGER",
+      "agency_id": "ag-0023",
+      "nilai": 3289096000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN MEDAYU - KEDUNGRINGIN",
+      "agency_id": "ag-0023",
+      "nilai": 2566308570,
+      "tahun": 2019
+    }
+  ]
+}

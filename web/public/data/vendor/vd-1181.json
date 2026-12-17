@@ -1,40 +1,76 @@
 {
   "id": "vd-1181",
-  "nama": "CV TIGA MITRA",
-  "n_kontrak": 4,
-  "total_nilai": 1372844600,
-  "rasio_rata_rata": 0.799,
+  "nama": "CV. DAMAR SEJATI",
+  "n_kontrak": 15,
+  "total_nilai": 38181528406,
+  "rasio_rata_rata": 0.9609,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 4,
-      "nilai": 1372844600
+      "agency_id": "ag-0007",
+      "n": 15,
+      "nilai": 38181528406
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penambahan Ruang Kelas Baru (RKB) SMP Nawa Kartika Kedungbanteng (Pokir)",
-      "agency_id": "ag-0026",
-      "nilai": 527864000,
+      "nama": "Pemeliharaan berkala/Rehabilitasi Jalan + Rekonstruksi /Peningkatan Kapasitas Struktur Jalan Sarwadadi - Binangun(DAK) (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 7717321707,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan ( Perubahan )",
+      "agency_id": "ag-0007",
+      "nilai": 3889563141,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ujungmanik - Brebeg(328)(Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 3421853106,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan jalan Moncolimo - Dayeuhluhur (2) (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 2923175017,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Nyakra - Wanareja (481)",
+      "agency_id": "ag-0007",
+      "nilai": 2751913221,
       "tahun": 2023
     },
     {
-      "nama": "Penambahan Ruang Kelas Baru SD Negeri Randusari 01 Kec. Pagerbarang, 2 ruang",
-      "agency_id": "ag-0026",
-      "nilai": 387216000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Karangjati - Gentasari(67)(Sampang)",
+      "agency_id": "ag-0007",
+      "nilai": 2525250902,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kendayakan 02",
-      "agency_id": "ag-0026",
-      "nilai": 274055000,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Pegadingan - Karangreja(10)(Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 2432928252,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Dukuhsalam 02",
-      "agency_id": "ag-0026",
-      "nilai": 183709600,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan  Sidaurip - Cisumur (Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 1909093974,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Penggalang - Karangsari (Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 1890695276,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Cipari - Mulyadadi (Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 1889368148,
+      "tahun": 2021
     }
   ]
 }

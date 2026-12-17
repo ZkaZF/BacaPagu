@@ -1,0 +1,34 @@
+{
+  "id": "vd-2320",
+  "nama": "CV. MATA AIR KONTRAKTOR",
+  "n_kontrak": 3,
+  "total_nilai": 1186573955,
+  "rasio_rata_rata": 0.8591,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 1186573955
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Krambetan-Bangsri",
+      "agency_id": "ag-0016",
+      "nilai": 580824592,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Paket 1 Rehabilitasi Ruang Kelas Sekolah SMPN 1 Kaliangkrik",
+      "agency_id": "ag-0016",
+      "nilai": 308000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Irigasi D.I.Kreo II Ds.Banjarsari Kec.Windusari",
+      "agency_id": "ag-0016",
+      "nilai": 297749363,
+      "tahun": 2023
+    }
+  ]
+}

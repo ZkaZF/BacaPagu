@@ -1,0 +1,79 @@
+{
+  "id": "vd-3578",
+  "nama": "CV SUNDAWA KARYA",
+  "n_kontrak": 8,
+  "total_nilai": 5082171456,
+  "rasio_rata_rata": 0.8246,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 4,
+      "nilai": 2250896000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 1261145739
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1223840222
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 346289495
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 12 Kabupaten Purbalingga (SMAN 1 Padamara Kab. Purbalingga dan SMAS Maarif Karangmoncol Kab. Purbalingga) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1223840222,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 4 Mrebet",
+      "agency_id": "ag-0020",
+      "nilai": 993387000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Perpustakaan, Ruang Lab. Komputer, Ruang Kelas & Toilet/Jamban SMP N 7 Purwokerto",
+      "agency_id": "ag-0002",
+      "nilai": 860713186,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tlahab Kidul - Gondang",
+      "agency_id": "ag-0020",
+      "nilai": 472658000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Cangkring I Kec. Mrebet",
+      "agency_id": "ag-0020",
+      "nilai": 437272000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 5 Purwokerto",
+      "agency_id": "ag-0002",
+      "nilai": 400432553,
+      "tahun": 2021
+    },
+    {
+      "nama": "Hibah Jasa Konstruksi ke KODIM",
+      "agency_id": "ag-0020",
+      "nilai": 347579000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Buntu 02 dan  SDN Buntu 03 Kec. Kroya (SG)",
+      "agency_id": "ag-0007",
+      "nilai": 346289495,
+      "tahun": 2023
+    }
+  ]
+}

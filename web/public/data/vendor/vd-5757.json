@@ -1,0 +1,34 @@
+{
+  "id": "vd-5757",
+  "nama": "sinar mustika kontruksi",
+  "n_kontrak": 3,
+  "total_nilai": 2325197331,
+  "rasio_rata_rata": 0.9042,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 2325197331
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi/Penambahan Ruang Puskesmas Poned Mandiraja 2",
+      "agency_id": "ag-0001",
+      "nilai": 1359362261,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Rumah Dinas Puskesmas Pagentan 2",
+      "agency_id": "ag-0001",
+      "nilai": 485494725,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Klampok 1",
+      "agency_id": "ag-0001",
+      "nilai": 480340345,
+      "tahun": 2023
+    }
+  ]
+}

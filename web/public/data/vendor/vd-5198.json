@@ -1,0 +1,34 @@
+{
+  "id": "vd-5198",
+  "nama": "PT NUANSA ELOK SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 3026870000,
+  "rasio_rata_rata": 0.9584,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 3,
+      "nilai": 3026870000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Kebersihan Gedung bulan Maret-Desember",
+      "agency_id": "ag-0011",
+      "nilai": 1540979000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Kebersihan Gedung (Bulan Maret - Desember )",
+      "agency_id": "ag-0011",
+      "nilai": 955438000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Kebersihan Gedung Bulan Agustus - Desember",
+      "agency_id": "ag-0011",
+      "nilai": 530453000,
+      "tahun": 2020
+    }
+  ]
+}

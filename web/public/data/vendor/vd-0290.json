@@ -1,0 +1,81 @@
+{
+  "id": "vd-0290",
+  "nama": "CV ADI PRATAMA",
+  "n_kontrak": 10,
+  "total_nilai": 3396851053,
+  "rasio_rata_rata": 0.9632,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 9,
+      "nilai": 2844515053
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 552336000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah Perluasan SPAM Desa Joho Kecamatan Purwantoro",
+      "agency_id": "ag-0028",
+      "nilai": 552336000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Patihan, Kecamatan Sidoharjo",
+      "agency_id": "ag-0024",
+      "nilai": 388791931,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Sambungmacan, Kecamatan Sambungmacan",
+      "agency_id": "ag-0024",
+      "nilai": 342976549,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Jurangjero, Kecamatan Karangmalang",
+      "agency_id": "ag-0024",
+      "nilai": 342520248,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Desa Sambiduwur, Kecamatan Tanon(HAMP)",
+      "agency_id": "ag-0024",
+      "nilai": 296326887,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Desa Jetis Karangpung, Kecamatan Kalijambe(HAMP)",
+      "agency_id": "ag-0024",
+      "nilai": 296235258,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Desa Jabung, Kecamatan Plupuh(HAMP)",
+      "agency_id": "ag-0024",
+      "nilai": 296081610,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Desa Gentan Banaran, Kecamatan Plupuh(HAMP)",
+      "agency_id": "ag-0024",
+      "nilai": 294915918,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Girimargo, Kecamatan Miri (HAMP)",
+      "agency_id": "ag-0024",
+      "nilai": 293573566,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Jati, Kecamatan Sumberlawang (HAMP)",
+      "agency_id": "ag-0024",
+      "nilai": 293093086,
+      "tahun": 2020
+    }
+  ]
+}

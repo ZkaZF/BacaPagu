@@ -1,0 +1,76 @@
+{
+  "id": "vd-2844",
+  "nama": "CV. Pratama Wijaya",
+  "n_kontrak": 13,
+  "total_nilai": 7252110529,
+  "rasio_rata_rata": 0.9638,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 13,
+      "nilai": 7252110529
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 1 Karangrau, Kec. Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 1022221221,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kemutug Kidul - Karangsalam",
+      "agency_id": "ag-0002",
+      "nilai": 973569584,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sanggreman - Purwojati",
+      "agency_id": "ag-0002",
+      "nilai": 693729231,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Buniayu - Prembun Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 676767106,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kec. Patikraja",
+      "agency_id": "ag-0002",
+      "nilai": 626828192,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Karangsalam - Karanggintung",
+      "agency_id": "ag-0002",
+      "nilai": 597168000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Individual Kec. Pekuncen (HALS)",
+      "agency_id": "ag-0002",
+      "nilai": 578910539,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan TPS 3R Kel. Purwokerto Kulon",
+      "agency_id": "ag-0002",
+      "nilai": 543210000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan PDU Kober",
+      "agency_id": "ag-0002",
+      "nilai": 492511059,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan IPAL Puskesmas Sokaraja 1",
+      "agency_id": "ag-0002",
+      "nilai": 284567443,
+      "tahun": 2021
+    }
+  ]
+}

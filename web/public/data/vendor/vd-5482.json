@@ -1,0 +1,75 @@
+{
+  "id": "vd-5482",
+  "nama": "PT. Surya Kencana Rahayu",
+  "n_kontrak": 9,
+  "total_nilai": 3947425230,
+  "rasio_rata_rata": 0.881,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 2278456735
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 1668968495
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat Untuk Keluarga Kurang Mampu di Kabupaten Cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 821018505,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Sambungan Rumah Listrik Murah Untuk Keluarga Kurang Mampu di Kabupaten Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 777090700,
+      "tahun": 2020
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Jeruklegi dan Kota Cilacap, di Kecamatan Kesugihan; Meterisasi LPJU Jalan Kuripan - Jangrana (Kesugihan); Meterisasi LPJU Jalan Pesanggrahan - Jatilawang (Kesugihan); Meterisasi LPJU Jalan Planjan - Karangjengkol (Kesugihan)",
+      "agency_id": "ag-0007",
+      "nilai": 417229480,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga kurang mampu di Kabupaten Purworejo",
+      "agency_id": "ag-0036",
+      "nilai": 390196530,
+      "tahun": 2022
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Kroya (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Kroya Kec. Kroya; Meterisasi LPJU Kec. Kroya, Ds. Mujur,Jl. Limboto, Jl. Towuti, Jl. Mindanau dan Jl. Ranau; Meterisasi LPJU Kec. Kroya, Ds. Pekuncen, Jl. Daha; Meterisasi LPJU Kec. Kroya, Ds. Gentasari, Jl. Gentasari - Mujur)",
+      "agency_id": "ag-0007",
+      "nilai": 372205410,
+      "tahun": 2020
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Sidareja (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Sidareja Kec. Cipari; Meterisasi LPJU Kec. Cipari, Ds. Pegadingan, Jl. Makamselawe Pegadimgan - karangreja; Meterisasi LPJU Kec. Cipari, Ds. Karangreja, Jl. karangreja - kutasari)",
+      "agency_id": "ag-0007",
+      "nilai": 340491108,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Rehabilitasi LPJU di Kabupaten Cilacap)",
+      "agency_id": "ag-0007",
+      "nilai": 319700150,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sambungan listrik murah untuk keluarga kurang mampu pokmas kec. wangon, pokmas kec. cilongok dan pokmas kec. pekuncen di kabupaten banyumas",
+      "agency_id": "ag-0036",
+      "nilai": 290151000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Abonemen di Kecamatan Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 219342347,
+      "tahun": 2019
+    }
+  ]
+}

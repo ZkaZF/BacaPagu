@@ -1,0 +1,50 @@
+{
+  "id": "vd-2319",
+  "nama": "CV. Masyhida",
+  "n_kontrak": 4,
+  "total_nilai": 2401300000,
+  "rasio_rata_rata": 0.9822,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 1566400000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 423500000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 411400000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Crane",
+      "agency_id": "ag-0028",
+      "nilai": 1097800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Vaksin, SubKeg Pengelolaan yankes bagi penduduk terdampak krisis kesehatan akibat bencana dan/atau berpotensi bencana, Dinkes Kab Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 468600000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Alat Angkut Sampah Arm Roll (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 423500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Alat Angkut Sampah Arm Roll",
+      "agency_id": "ag-0015",
+      "nilai": 411400000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-3707",
+  "nama": "CV.TIGA PILAR BERSATU",
+  "n_kontrak": 3,
+  "total_nilai": 2060880621,
+  "rasio_rata_rata": 0.9734,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 3,
+      "nilai": 2060880621
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Labuan I",
+      "agency_id": "ag-0031",
+      "nilai": 1363450077,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Talud Kali Bremi",
+      "agency_id": "ag-0031",
+      "nilai": 387500143,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Lab dan Rehab KM/WC SDI 03 (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 309930401,
+      "tahun": 2023
+    }
+  ]
+}

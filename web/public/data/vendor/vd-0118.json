@@ -1,34 +1,90 @@
 {
   "id": "vd-0118",
-  "nama": "CV. ALMAS PUTRI RAHAYU",
-  "n_kontrak": 3,
-  "total_nilai": 1666459115,
-  "rasio_rata_rata": 0.855,
+  "nama": "BANGUN KARSA",
+  "n_kontrak": 9,
+  "total_nilai": 8719805000,
+  "rasio_rata_rata": 0.9464,
   "instansi": [
     {
-      "agency_id": "ag-0007",
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 2148300000
+    },
+    {
+      "agency_id": "ag-0034",
       "n": 3,
-      "nilai": 1666459115
+      "nilai": 2062698000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 1986617000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 2,
+      "nilai": 1322310000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 1199880000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi SMP Terpadu Sabilunnajah Majenang (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 614295853,
-      "tahun": 2023
+      "nama": "Belanja Modal Kendaraan Bermotor Khusus",
+      "agency_id": "ag-0032",
+      "nilai": 2148300000,
+      "tahun": 2022
     },
     {
-      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Usaha Tani Desa Patimuan Kecamatan Patimuan",
-      "agency_id": "ag-0007",
-      "nilai": 538899262,
-      "tahun": 2023
+      "nama": "Belanja Modal Kendaraan Bermotor Khusus",
+      "agency_id": "ag-0033",
+      "nilai": 1739370000,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Serang - Adimulya (Wanareja)",
-      "agency_id": "ag-0007",
-      "nilai": 513264000,
-      "tahun": 2023
+      "nama": "Belanja Modal Alat Angkutan Darat Bermotor Lainnya DAK Pelayanan Rujukan RSUD dr. Soeratno Gemolong Pengadaan Ambulance",
+      "agency_id": "ag-0024",
+      "nilai": 1199880000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENGADAAN TRUCK DEREK",
+      "agency_id": "ag-0034",
+      "nilai": 952952000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan peralatan standar kemetrologian ( DAK )",
+      "agency_id": "ag-0004",
+      "nilai": 710710000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Kendaraan bermotor Khusus - pengadaan mobil promkes (DAK Penugasan Stunting)",
+      "agency_id": "ag-0034",
+      "nilai": 647746000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Kendaraan Kemetrologian ( DAK )",
+      "agency_id": "ag-0004",
+      "nilai": 611600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pengadaan Truk Arm Roll",
+      "agency_id": "ag-0034",
+      "nilai": 462000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Kendaraan Operasional Kantor / Lapangan Mini Bus (Belanja Kendaraan Operasional Dinas (Mobil Jenazah))",
+      "agency_id": "ag-0033",
+      "nilai": 247247000,
+      "tahun": 2021
     }
   ]
 }

@@ -1,0 +1,76 @@
+{
+  "id": "vd-4615",
+  "nama": "PT. BERLIAN MUDA SEJAHTERA",
+  "n_kontrak": 10,
+  "total_nilai": 9432472900,
+  "rasio_rata_rata": 0.8973,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 10,
+      "nilai": 9432472900
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Pakan Ternak bagi Masyarakat Terdampak Covid-19",
+      "agency_id": "ag-0036",
+      "nilai": 3056716800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Ternak Unggas (Itik) Pemulihan Ekonomi (42 kelompok)",
+      "agency_id": "ag-0036",
+      "nilai": 1520000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sapi Bakalan III (eks Karesidenan Pati)",
+      "agency_id": "ag-0036",
+      "nilai": 970200000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan ayam dan komponen pendukungnya dalam rangka penanggulangan kemiskinan berbasis inovasi peternakan",
+      "agency_id": "ag-0036",
+      "nilai": 915257200,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sapi Bakalan IV (eks Karesidenan Semarang)",
+      "agency_id": "ag-0036",
+      "nilai": 714128400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Pakan Unggas (Itik) Pemulihan Ekonomi (42 kelompok)",
+      "agency_id": "ag-0036",
+      "nilai": 697600000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sapi Bakalan I (eks Karesidenan Kedu)",
+      "agency_id": "ag-0036",
+      "nilai": 668695500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Pakan Itik",
+      "agency_id": "ag-0036",
+      "nilai": 392400000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pakan Itik",
+      "agency_id": "ag-0036",
+      "nilai": 267300000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sapi PFH Betina",
+      "agency_id": "ag-0036",
+      "nilai": 230175000,
+      "tahun": 2021
+    }
+  ]
+}

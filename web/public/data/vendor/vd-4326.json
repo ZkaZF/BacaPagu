@@ -1,0 +1,94 @@
+{
+  "id": "vd-4326",
+  "nama": "Mandalatama Armada Motor",
+  "n_kontrak": 8,
+  "total_nilai": 6221782836,
+  "rasio_rata_rata": 0.9912,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 2677781500
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 718000000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 701000685
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 700000001
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 537000000
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 478000650
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 410000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja modal pengadaan kendaraan dinas Wakil ketua DPRD",
+      "agency_id": "ag-0026",
+      "nilai": 2127781500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Kendaraan Bermotor Penumpang - Sedan",
+      "agency_id": "ag-0006",
+      "nilai": 718000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Kendaraan dinas perorangan",
+      "agency_id": "ag-0001",
+      "nilai": 701000685,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kendaraan Dinas/Operasional Walikota",
+      "agency_id": "ag-0035",
+      "nilai": 700000001,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Alat Angkutan Darat Bermotor",
+      "agency_id": "ag-0026",
+      "nilai": 550000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Kendaraan Dinas Roda 4",
+      "agency_id": "ag-0025",
+      "nilai": 537000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "pengadaan kendaraan dinas operasional",
+      "agency_id": "ag-0029",
+      "nilai": 478000650,
+      "tahun": 2020
+    },
+    {
+      "nama": "Kendaraan Dinas Roda Empat",
+      "agency_id": "ag-0015",
+      "nilai": 410000000,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "vd-5882",
+  "nama": "ZAIN PUTRA",
+  "n_kontrak": 5,
+  "total_nilai": 10382652500,
+  "rasio_rata_rata": 0.8637,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 2,
+      "nilai": 4838652500
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 3969000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1575000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Benih Bawang Putih Musim Kemarau",
+      "agency_id": "ag-0003",
+      "nilai": 3969000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Mulsa untuk Pengembangan Kawasan Bawang Putih",
+      "agency_id": "ag-0027",
+      "nilai": 3944902500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bantuan Benih Kacang Tanah Kab. Jepara",
+      "agency_id": "ag-0036",
+      "nilai": 1386000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Plastik Mulsa Hitam Perak",
+      "agency_id": "ag-0027",
+      "nilai": 893750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bantuan Sarana Produksi Bawang Merah Umbi",
+      "agency_id": "ag-0036",
+      "nilai": 189000000,
+      "tahun": 2019
+    }
+  ]
+}

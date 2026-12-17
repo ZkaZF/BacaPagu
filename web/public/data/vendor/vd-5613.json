@@ -1,0 +1,34 @@
+{
+  "id": "vd-5613",
+  "nama": "PT WONGS SOBO PUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 1259290001,
+  "rasio_rata_rata": 0.8645,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1259290001
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Sambungan listrik murah di Kabupaten Temanggung",
+      "agency_id": "ag-0036",
+      "nilai": 536318000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bantuan Sosial Barang yang Direncanakan kepada Individu",
+      "agency_id": "ag-0036",
+      "nilai": 405000001,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sambungan Rumah Listrik Murah dan Hemat untuk Keluarga kurang mampu di kabupaten Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 317972000,
+      "tahun": 2022
+    }
+  ]
+}

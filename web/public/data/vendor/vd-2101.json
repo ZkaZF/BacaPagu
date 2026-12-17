@@ -1,0 +1,40 @@
+{
+  "id": "vd-2101",
+  "nama": "cv.Kurnia Rahayu",
+  "n_kontrak": 4,
+  "total_nilai": 1619060543,
+  "rasio_rata_rata": 0.9098,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 4,
+      "nilai": 1619060543
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Mendelem Desa Sipedang Kec. Banjarmangu",
+      "agency_id": "ag-0001",
+      "nilai": 476092716,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Guntur Desa Pejawaran Kec. Pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 475554728,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembuatan Drainase dan Talud Ruas Singamerta - Pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 424521537,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Krangean II",
+      "agency_id": "ag-0001",
+      "nilai": 242891562,
+      "tahun": 2020
+    }
+  ]
+}

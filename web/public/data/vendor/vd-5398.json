@@ -1,0 +1,22 @@
+{
+  "id": "vd-5398",
+  "nama": "PT. SEMPALAN TEKNOLOGI NASIONAL",
+  "n_kontrak": 1,
+  "total_nilai": 5102086016,
+  "rasio_rata_rata": 0.8753,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 5102086016
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Relokasi Puskesmas Tahunan",
+      "agency_id": "ag-0010",
+      "nilai": 5102086016,
+      "tahun": 2021
+    }
+  ]
+}

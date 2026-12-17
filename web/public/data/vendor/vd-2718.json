@@ -1,0 +1,76 @@
+{
+  "id": "vd-2718",
+  "nama": "PANJI KARYA MANDIRI, CV",
+  "n_kontrak": 10,
+  "total_nilai": 16510745218,
+  "rasio_rata_rata": 0.9003,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 10,
+      "nilai": 16510745218
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Purwokerto Timur I",
+      "agency_id": "ag-0002",
+      "nilai": 5379999217,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas Kedungbanteng",
+      "agency_id": "ag-0002",
+      "nilai": 4691204612,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Cilongok Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1394087904,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Jalan, Irigasi dan Jaringan - Pengadaan Bangunan Pengambilan Air Bersih/Baku",
+      "agency_id": "ag-0002",
+      "nilai": 1167922851,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Dan Pemasangan Pipa Jaringan Distribusi Utama Dan Jaringan Distribusi Layanan Dari Depan Polsek Sumpiuh Utara Jalan s.d. Perempatan Kradenan Jalan Lingkar Sumpiuh",
+      "agency_id": "ag-0002",
+      "nilai": 987752204,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 1 Karanganyar, Kec. Jatilawang",
+      "agency_id": "ag-0002",
+      "nilai": 950000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan TPS3R Kel. Sumampir Kec. Purwokerto Utara",
+      "agency_id": "ag-0002",
+      "nilai": 646000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Individual Kec. Sumpiuh (HALS)",
+      "agency_id": "ag-0002",
+      "nilai": 518829253,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Basket SMP N 1 Jatilawang",
+      "agency_id": "ag-0002",
+      "nilai": 422708522,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Guru dan Ruang Perpustakaan  SD Negeri 1 Bantarsoka",
+      "agency_id": "ag-0002",
+      "nilai": 352240655,
+      "tahun": 2021
+    }
+  ]
+}

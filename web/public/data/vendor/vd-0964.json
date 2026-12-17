@@ -1,0 +1,91 @@
+{
+  "id": "vd-0964",
+  "nama": "CV. Borobudur Timur",
+  "n_kontrak": 13,
+  "total_nilai": 19251236000,
+  "rasio_rata_rata": 0.8006,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 7639200000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 5313236000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 5095000000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 1203800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bawu - Mindahan",
+      "agency_id": "ag-0010",
+      "nilai": 3628000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Drainase dan Trotoar Jl. Jendral Sudirman, Jl. Urip Sumoharjo dan Jl. Slamet Riyadi Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 2870000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi D.I BLADO Ds. Bumirejo, Ds. Jimbaran Kec. Margorejo - (Kegiatan IPDMIP)",
+      "agency_id": "ag-0017",
+      "nilai": 1968000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI. Bate ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 1910000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi TPI Juwana Unit II",
+      "agency_id": "ag-0017",
+      "nilai": 1838610000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0003",
+      "nilai": 1600000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN MAYONG - JEBOL (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1323500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karangrejo - Kuniran, Kec. Juwana/ Batangan",
+      "agency_id": "ag-0017",
+      "nilai": 826626000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyodetan Kali Pasokan",
+      "agency_id": "ag-0010",
+      "nilai": 777700000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Normalisasi Saluran Kawasan Simpang Lima (Lanjutan)",
+      "agency_id": "ag-0033",
+      "nilai": 753000000,
+      "tahun": 2021
+    }
+  ]
+}

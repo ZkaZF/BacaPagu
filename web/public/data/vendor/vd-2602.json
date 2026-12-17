@@ -1,0 +1,34 @@
+{
+  "id": "vd-2602",
+  "nama": "CV. NEW LEADER",
+  "n_kontrak": 3,
+  "total_nilai": 2183516201,
+  "rasio_rata_rata": 0.9067,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 2183516201
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan AC Sentral",
+      "agency_id": "ag-0034",
+      "nilai": 1297947660,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan AC Central lantai 5 dan 6",
+      "agency_id": "ag-0034",
+      "nilai": 482825149,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pekerjaan Peralatan Tata Udara Gedung Pengelola Sentra IKM",
+      "agency_id": "ag-0034",
+      "nilai": 402743392,
+      "tahun": 2019
+    }
+  ]
+}

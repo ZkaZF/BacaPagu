@@ -1,0 +1,70 @@
+{
+  "id": "vd-3837",
+  "nama": "CV. UPAYA KARYA",
+  "n_kontrak": 9,
+  "total_nilai": 7664269760,
+  "rasio_rata_rata": 0.9722,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 9,
+      "nilai": 7664269760
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN CANGKRING - SIGUGUR",
+      "agency_id": "ag-0018",
+      "nilai": 3694115000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Simego Kubang",
+      "agency_id": "ag-0018",
+      "nilai": 997008991,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN KUTOROJO - TAMBAKROTO",
+      "agency_id": "ag-0018",
+      "nilai": 976500000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer beserta Perabotnya SMPN 2 Kandangserang",
+      "agency_id": "ag-0018",
+      "nilai": 482218000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri 02 Tajur",
+      "agency_id": "ag-0018",
+      "nilai": 350186269,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SMP NEGERI 3 KANDANGSERANG",
+      "agency_id": "ag-0018",
+      "nilai": 347209000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Pintu Pengendali Banjir Seboyo Desa Jeruksari Kec. Tirto",
+      "agency_id": "ag-0018",
+      "nilai": 284903500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SMP NEGERI 3 KANDANGSERANG",
+      "agency_id": "ag-0018",
+      "nilai": 276821000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SMPN Satu Atap Wangkelang",
+      "agency_id": "ag-0018",
+      "nilai": 255308000,
+      "tahun": 2021
+    }
+  ]
+}

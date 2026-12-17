@@ -1,34 +1,46 @@
 {
   "id": "vd-1131",
-  "nama": "cv sumber arta berkah",
-  "n_kontrak": 3,
-  "total_nilai": 3909171272,
-  "rasio_rata_rata": 0.9299,
+  "nama": "cv.cipta mulya jaya",
+  "n_kontrak": 5,
+  "total_nilai": 3226700360,
+  "rasio_rata_rata": 0.9464,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 3,
-      "nilai": 3909171272
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 3226700360
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Selasar Tahap II (RSUD Dr. R. Soedjati S)",
-      "agency_id": "ag-0009",
-      "nilai": 2164059756,
+      "nama": "Peningkatan Jalan Cabean - Sugihwaras",
+      "agency_id": "ag-0004",
+      "nilai": 848914050,
       "tahun": 2023
     },
     {
-      "nama": "REVITALISASI SDN 4 PANDANHARUM KEC. GABUS (DAU MANDATORY TAHUN 2023)",
-      "agency_id": "ag-0009",
-      "nilai": 923469768,
+      "nama": "Peningkatan Jalan Ledok - Giyanti",
+      "agency_id": "ag-0004",
+      "nilai": 717465792,
       "tahun": 2023
     },
     {
-      "nama": "REVITALISASI SDN 4 BENDOHARJO KEC. GABUS (DAU MANDATORY TAHUN 2023)",
-      "agency_id": "ag-0009",
-      "nilai": 821641748,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung Kantor UPT Wilayah III Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 628617419,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Sendangharjo Kec. Blora (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 600906727,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaling Komplek Kaplingan Kridosono Kel.Tempelan Kec.Blora",
+      "agency_id": "ag-0004",
+      "nilai": 430796372,
+      "tahun": 2019
     }
   ]
 }

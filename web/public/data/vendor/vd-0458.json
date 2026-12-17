@@ -1,0 +1,34 @@
+{
+  "id": "vd-0458",
+  "nama": "CV. ANEKA KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 2277159759,
+  "rasio_rata_rata": 0.8693,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2277159759
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 4 Kabupaten Semarang dan Kota Semarang (SMAS Muhammadiyah Sumowono Kab. Semarang dan SMAN 16 Semarang Kota Semarang) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1016872471,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PAKET 7 KABUPATEN KENDAL ( SLB NEGERI KENDAL ) DAN KOTA PEKALONGAN ( SLB NEGERI  KOTA PEKALONGAN) DANA ALOKASI KHUSUS (DAK) FISIK BIDANG PEMBINAAN PENDIDIKAN KHUSUS TAHUN ANGGARAN 2021",
+      "agency_id": "ag-0036",
+      "nilai": 840878112,
+      "tahun": 2021
+    },
+    {
+      "nama": "42_10_01 Rehab dan Perluasan Gudang Promosi di Kebun Benih TPH Pendem (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 419409176,
+      "tahun": 2023
+    }
+  ]
+}

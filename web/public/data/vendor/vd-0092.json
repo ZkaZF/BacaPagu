@@ -1,28 +1,40 @@
 {
   "id": "vd-0092",
-  "nama": "CV. AFIF",
-  "n_kontrak": 2,
-  "total_nilai": 8109508033,
-  "rasio_rata_rata": 0.9554,
+  "nama": "ARYA DUTA",
+  "n_kontrak": 4,
+  "total_nilai": 10309795094,
+  "rasio_rata_rata": 0.9723,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 2,
-      "nilai": 8109508033
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 10309795094
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Kantor Kecamatan Geyer",
-      "agency_id": "ag-0009",
-      "nilai": 4713323451,
-      "tahun": 2023
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar",
+      "agency_id": "ag-0024",
+      "nilai": 8714953000,
+      "tahun": 2021
     },
     {
-      "nama": "Belanja Modal Gedung dan Bangunan",
-      "agency_id": "ag-0009",
-      "nilai": 3396184582,
-      "tahun": 2023
+      "nama": "Penataan RTH Taman Tiara Sachari",
+      "agency_id": "ag-0024",
+      "nilai": 654320995,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Landscape Taman Sukowati Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 599599024,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja barang yang akan diserahkan kepada masyarakat",
+      "agency_id": "ag-0024",
+      "nilai": 340922075,
+      "tahun": 2020
     }
   ]
 }

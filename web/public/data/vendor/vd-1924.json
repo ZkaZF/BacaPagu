@@ -1,0 +1,40 @@
+{
+  "id": "vd-1924",
+  "nama": "CV. KARYA BERSAMA SEJAHTERA",
+  "n_kontrak": 4,
+  "total_nilai": 9464663601,
+  "rasio_rata_rata": 0.9325,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 9464663601
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Pondok - Jenar",
+      "agency_id": "ag-0024",
+      "nilai": 5875897000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jekawal - Galeh",
+      "agency_id": "ag-0024",
+      "nilai": 2859528000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 5 SRAGEN DAK SMP 2021",
+      "agency_id": "ag-0024",
+      "nilai": 385895601,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Brangkal - Kragilan",
+      "agency_id": "ag-0024",
+      "nilai": 343343000,
+      "tahun": 2023
+    }
+  ]
+}

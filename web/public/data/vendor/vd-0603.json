@@ -1,39 +1,84 @@
 {
   "id": "vd-0603",
-  "nama": "CV. KARYA JAYA",
-  "n_kontrak": 3,
-  "total_nilai": 1171099358,
-  "rasio_rata_rata": 0.8855,
+  "nama": "CV ARTHA SAMUDERA PRATAMA",
+  "n_kontrak": 8,
+  "total_nilai": 17861060543,
+  "rasio_rata_rata": 0.9311,
   "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 8194588839
+    },
     {
       "agency_id": "ag-0032",
       "n": 1,
-      "nilai": 603101000
+      "nilai": 7095855000
     },
     {
-      "agency_id": "ag-0007",
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 1114335038
+    },
+    {
+      "agency_id": "ag-0015",
       "n": 2,
-      "nilai": 567998358
+      "nilai": 1015363832
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 440917834
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penambahan Jaringan SPAM Blotongan",
+      "nama": "Pembangunan SPAM Regional Petanglong Paket 1",
+      "agency_id": "ag-0036",
+      "nilai": 8194588839,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Jaringan SPAM Kaligojek Jaringan Kel. Kumpulrejo",
       "agency_id": "ag-0032",
-      "nilai": 603101000,
+      "nilai": 7095855000,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Ruang Kelas Baru (RKB) SMPN 1 dan SMPN 2 Majenang",
-      "agency_id": "ag-0007",
-      "nilai": 337862113,
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kedungdowo Kecamatan Kaliwungu",
+      "agency_id": "ag-0015",
+      "nilai": 519292090,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi Sarpras SDN Pahonjean 02 dan SDN Salebu 06 Kec. Majenang",
-      "agency_id": "ag-0007",
-      "nilai": 230136245,
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jepang Pakis Kecamatan Jati",
+      "agency_id": "ag-0015",
+      "nilai": 496071742,
       "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Mojo kecamatan Ringinarum",
+      "agency_id": "ag-0013",
+      "nilai": 440917834,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Semowo Kec. Pabelan",
+      "agency_id": "ag-0023",
+      "nilai": 424383583,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Banding Kec. Bringin",
+      "agency_id": "ag-0023",
+      "nilai": 346258353,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Kadirejo Kec. Pabelan",
+      "agency_id": "ag-0023",
+      "nilai": 343693102,
+      "tahun": 2022
     }
   ]
 }

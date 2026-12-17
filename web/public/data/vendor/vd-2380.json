@@ -1,0 +1,34 @@
+{
+  "id": "vd-2380",
+  "nama": "CV.MENARA MUKTI",
+  "n_kontrak": 3,
+  "total_nilai": 2531396325,
+  "rasio_rata_rata": 0.9682,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 2531396325
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Daerah Irigasi (DI) Bejirejo, Kec Kunduran Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 893509781,
+      "tahun": 2020
+    },
+    {
+      "nama": "REHABILITASI EMBUNG KELURAHAN KUNDURAN KECAMATAN KUNDURAN KABUPATEN BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 854886017,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Rowobungkul - Sambonganyar",
+      "agency_id": "ag-0004",
+      "nilai": 783000527,
+      "tahun": 2021
+    }
+  ]
+}

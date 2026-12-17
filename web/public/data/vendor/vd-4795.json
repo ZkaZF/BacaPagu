@@ -1,0 +1,86 @@
+{
+  "id": "vd-4795",
+  "nama": "PT ERKA SERVICE SOLUSINDO",
+  "n_kontrak": 19,
+  "total_nilai": 11840452661,
+  "rasio_rata_rata": 0.9435,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 16,
+      "nilai": 10127367235
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 1203146208
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 509939218
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Jasa Keamanan Bapenda / UPPD Paket 4 (Kab Magelang, Kota Magelang, Kab Purworejo, Kab Kebumen, Kab Temanggung, Kab Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 1547418600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Kerja Cleaning Service",
+      "agency_id": "ag-0036",
+      "nilai": 1491392560,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsolidasi Jasa Keamanan Bapenda / UPPD Paket 5 (Kab Pati, Kab Kudus, Kab Jepara, Kab Rembang, Kab Blora, Kab Grobogan)",
+      "agency_id": "ag-0036",
+      "nilai": 1474383275,
+      "tahun": 2020
+    },
+    {
+      "nama": "Outsourcing",
+      "agency_id": "ag-0018",
+      "nilai": 1203146208,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsolidasi Jasa Kebersihan Bapenda / UPPD Paket 2.1 (Kota Surakarta, Kab Karanganyar, Kab Sukoharjo, Kab Klaten, Kab Wonogiri)",
+      "agency_id": "ag-0036",
+      "nilai": 1094170611,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Teknis",
+      "agency_id": "ag-0036",
+      "nilai": 932116764,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsolidasi Jasa Kebersihan Bapenda / UPPD Paket 4 (Kab Magelang, Kab Purworejo, Kab Kebumen, Kab Temanggung, Kab Wonosobo)",
+      "agency_id": "ag-0036",
+      "nilai": 931667280,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Outsourcing Tenaga Kebersihan Komplek Gedung Sindoro Dan Gedung Perpustakaan Badan Pengembangan Sumber Daya Manusia Daerah Provinsi Jawa Tengah Periode Maret - Desember Tahun 2020",
+      "agency_id": "ag-0036",
+      "nilai": 516435600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Tenaga Outsourching Keamanan",
+      "agency_id": "ag-0036",
+      "nilai": 342054864,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN JASA CLEANING SERVICE DINAS SOSIAL PROVINSI  JAWA TENGAH",
+      "agency_id": "ag-0036",
+      "nilai": 300890000,
+      "tahun": 2019
+    }
+  ]
+}

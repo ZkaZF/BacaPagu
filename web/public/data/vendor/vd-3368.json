@@ -1,0 +1,40 @@
+{
+  "id": "vd-3368",
+  "nama": "CV. SEMATA WAYANG",
+  "n_kontrak": 4,
+  "total_nilai": 1588482100,
+  "rasio_rata_rata": 0.8411,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 4,
+      "nilai": 1588482100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Normalisasi Kali Siwatu",
+      "agency_id": "ag-0035",
+      "nilai": 868560000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket 10 - Pemeliharaan Saluran Jl. Banyumas RT.01 RW. 03",
+      "agency_id": "ag-0035",
+      "nilai": 263503500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi Muara Saluran Jl. Tentara Pelajar",
+      "agency_id": "ag-0035",
+      "nilai": 245230700,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Mintaragen 4",
+      "agency_id": "ag-0035",
+      "nilai": 211187900,
+      "tahun": 2020
+    }
+  ]
+}

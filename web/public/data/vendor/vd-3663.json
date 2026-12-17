@@ -1,0 +1,40 @@
+{
+  "id": "vd-3663",
+  "nama": "CV. TATA KHATULISTIWA",
+  "n_kontrak": 4,
+  "total_nilai": 2907288000,
+  "rasio_rata_rata": 0.9155,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 2907288000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Bulakrejo - Setran",
+      "agency_id": "ag-0025",
+      "nilai": 974771000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sidan - Triyagan",
+      "agency_id": "ag-0025",
+      "nilai": 861708000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Polokarto - Rejosari",
+      "agency_id": "ag-0025",
+      "nilai": 692466000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Langenharjo",
+      "agency_id": "ag-0025",
+      "nilai": 378343000,
+      "tahun": 2020
+    }
+  ]
+}

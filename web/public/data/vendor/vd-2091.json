@@ -1,0 +1,45 @@
+{
+  "id": "vd-2091",
+  "nama": "CV. Kunantriyan Utama",
+  "n_kontrak": 4,
+  "total_nilai": 2123844994,
+  "rasio_rata_rata": 0.9418,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1475365650
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 648479344
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Traffic Light",
+      "agency_id": "ag-0033",
+      "nilai": 702350000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Untuk Pos Jaga Palang pintu banyu urip ngampel",
+      "agency_id": "ag-0013",
+      "nilai": 648479344,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan TL ATCS (Pemeliharaan Traffic Light Tahun 2022)",
+      "agency_id": "ag-0033",
+      "nilai": 426085000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan APILL (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 346930650,
+      "tahun": 2020
+    }
+  ]
+}

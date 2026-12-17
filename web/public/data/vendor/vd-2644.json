@@ -1,0 +1,96 @@
+{
+  "id": "vd-2644",
+  "nama": "CV. NUSA INDAH",
+  "n_kontrak": 26,
+  "total_nilai": 27360735894,
+  "rasio_rata_rata": 0.8136,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 10,
+      "nilai": 12628013702
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 5,
+      "nilai": 6165673748
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 5388405938
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 1667007506
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 1511635000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan RM. Said",
+      "agency_id": "ag-0011",
+      "nilai": 3182269544,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Tasikmadu - Dagen",
+      "agency_id": "ag-0011",
+      "nilai": 2722942784,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Juanda",
+      "agency_id": "ag-0034",
+      "nilai": 2565628985,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I SIMPAR",
+      "agency_id": "ag-0011",
+      "nilai": 1845789927,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Manding Ds/Kel. Jatinom Kec. Sidoharjo (DAK)",
+      "agency_id": "ag-0028",
+      "nilai": 1667007506,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Mulsa, Benih Bawang Putih dan Pupuk Hayati Cair",
+      "agency_id": "ag-0029",
+      "nilai": 1511635000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket III",
+      "agency_id": "ag-0034",
+      "nilai": 1391461896,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jatiyoso - Beruk",
+      "agency_id": "ag-0011",
+      "nilai": 1165511388,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pasar Panimbang",
+      "agency_id": "ag-0007",
+      "nilai": 1130189150,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Gandrungmangu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 1067813258,
+      "tahun": 2021
+    }
+  ]
+}

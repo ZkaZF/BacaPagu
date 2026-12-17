@@ -1,0 +1,56 @@
+{
+  "id": "vd-5816",
+  "nama": "TININDO JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 3670538987,
+  "rasio_rata_rata": 0.8677,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 2054885000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1129653987
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 486000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan  Gedung Tempat Kerja-Bangunan Gedung Kantor - Pemeliharaan Gedung Tidak Bertingkat - Rehabilitasi Sedang/Berat Ruang Kelas Sekolah (DAU Spesifik Grand) Paket 1",
+      "agency_id": "ag-0014",
+      "nilai": 1574028000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi kolam atau bak pemijahan/induk/pakan alami/tandon di Loka Janti (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 670829389,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang besertaperabotnya SDN KEDUNGUPIT 1 DAK SD 2021",
+      "agency_id": "ag-0024",
+      "nilai": 486000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kantor Kecamatan Delanggu",
+      "agency_id": "ag-0014",
+      "nilai": 480857000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Hibah Penanganan Kawasan Permukiman Kumuh (BKM Kismoyoso Makmur)",
+      "agency_id": "ag-0036",
+      "nilai": 458824598,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,33 +1,67 @@
 {
   "id": "vd-1297",
-  "nama": "DWI TUNGGAL",
-  "n_kontrak": 3,
-  "total_nilai": 2874890875,
-  "rasio_rata_rata": 0.9896,
+  "nama": "CV. DN MITRA SEJATI",
+  "n_kontrak": 7,
+  "total_nilai": 10907580012,
+  "rasio_rata_rata": 0.8335,
   "instansi": [
     {
-      "agency_id": "ag-0027",
+      "agency_id": "ag-0033",
       "n": 3,
-      "nilai": 2874890875
+      "nilai": 4439469105
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 3266600000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3201510907
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Sabhara Polres Temanggung",
-      "agency_id": "ag-0027",
-      "nilai": 1186722606,
+      "nama": "LANJUTAN PEMBANGUNAN UPTD PUSKESMAS BULUSAN",
+      "agency_id": "ag-0033",
+      "nilai": 2426685848,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pasar Darurat Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 2090000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMK Negeri Jatipuro Kab. Karanganyar Dan SMKS Muhammadiyah 2 Jatinom Kab. Klaten DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1959245969,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kelurahan Panggung Kidul (DAU)",
+      "agency_id": "ag-0033",
+      "nilai": 1475198601,
       "tahun": 2023
     },
     {
-      "nama": "Pembangunan Gedung Sarpras Polres Temanggung",
-      "agency_id": "ag-0027",
-      "nilai": 995805730,
-      "tahun": 2023
+      "nama": "Rehab Gedung Kantor (Rehabilitasi VIP Room Borobudur Bandara Ahmad Yani)",
+      "agency_id": "ag-0036",
+      "nilai": 1242264938,
+      "tahun": 2022
     },
     {
-      "nama": "Rekonstruksi Jalan Janggleng - Porot",
-      "agency_id": "ag-0027",
-      "nilai": 692362539,
+      "nama": "Renovasi/Penambahan Ruang Puskesmas Doro I",
+      "agency_id": "ag-0018",
+      "nilai": 1176600000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SDN Gisikdrono 03",
+      "agency_id": "ag-0033",
+      "nilai": 537584656,
       "tahun": 2023
     }
   ]

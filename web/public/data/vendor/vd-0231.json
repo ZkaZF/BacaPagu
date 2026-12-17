@@ -1,0 +1,34 @@
+{
+  "id": "vd-0231",
+  "nama": "CV. ABI SANTOSA",
+  "n_kontrak": 3,
+  "total_nilai": 8551361112,
+  "rasio_rata_rata": 0.9962,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 8551361112
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bedug - Manisjangan (107) Lanjutan",
+      "agency_id": "ag-0021",
+      "nilai": 3446481717,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Karangrejo - Tridadi (17)",
+      "agency_id": "ag-0021",
+      "nilai": 2979123846,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Poros Desa Paket 8",
+      "agency_id": "ag-0021",
+      "nilai": 2125755549,
+      "tahun": 2019
+    }
+  ]
+}

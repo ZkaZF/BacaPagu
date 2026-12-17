@@ -1,0 +1,46 @@
+{
+  "id": "vd-2838",
+  "nama": "CV.PRATAMA KARYA",
+  "n_kontrak": 5,
+  "total_nilai": 1897134271,
+  "rasio_rata_rata": 0.9684,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 5,
+      "nilai": 1897134271
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Alat/Bahan untuk kegiatan kantor - perlengkapan Sekolah SDN Perbatasan",
+      "agency_id": "ag-0014",
+      "nilai": 683200000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Wajong I",
+      "agency_id": "ag-0014",
+      "nilai": 447098000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Kantor Kejaksaan Negeri Klaten",
+      "agency_id": "ag-0014",
+      "nilai": 284911000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 4",
+      "agency_id": "ag-0014",
+      "nilai": 246865271,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Alat/Bahan untuk Kegiatan Kantor-Perlengkapan Dinas (sepatu, ikat pinggang, tas ransel)",
+      "agency_id": "ag-0014",
+      "nilai": 235060000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-4471",
+  "nama": "PT. Agung Pradana Putra",
+  "n_kontrak": 3,
+  "total_nilai": 9431058686,
+  "rasio_rata_rata": 0.9512,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 9431058686
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Nungkulan - Gemawang Kecamatan Girimarto",
+      "agency_id": "ag-0028",
+      "nilai": 3569627900,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN TUNGGUL - PARE - KELORAN KECAMATAN SELOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 3197894047,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Ngadiroyo - Ngelo (Lanjutan) Kecamatan Jatiroto",
+      "agency_id": "ag-0028",
+      "nilai": 2663536739,
+      "tahun": 2020
+    }
+  ]
+}

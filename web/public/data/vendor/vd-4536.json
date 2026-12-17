@@ -1,0 +1,78 @@
+{
+  "id": "vd-4536",
+  "nama": "PT. ARIA MULTI GRAPHIA",
+  "n_kontrak": 7,
+  "total_nilai": 2897292280,
+  "rasio_rata_rata": 0.9789,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 1291701400
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 537033035
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 420725000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 417144145
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 230688700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Cetak",
+      "agency_id": "ag-0025",
+      "nilai": 664634080,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Blangko dan Formulir Dafduk/Capil",
+      "agency_id": "ag-0021",
+      "nilai": 537033035,
+      "tahun": 2019
+    },
+    {
+      "nama": "Cetak Blangko dan Formulir Pendaftaran Penduduk",
+      "agency_id": "ag-0015",
+      "nilai": 420725000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Barang Cetakan Security",
+      "agency_id": "ag-0003",
+      "nilai": 417144145,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Alat/Bahan untuk Kegiatan Kantor-Alat Tulis Kantor-Barang Cetakan",
+      "agency_id": "ag-0025",
+      "nilai": 320386000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Cetak - Pengadaan Barang Cetakan (LS)",
+      "agency_id": "ag-0025",
+      "nilai": 306681320,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Cetak - DAK / Pengadaan Blanko Akta Pencatatan Sipil",
+      "agency_id": "ag-0019",
+      "nilai": 230688700,
+      "tahun": 2019
+    }
+  ]
+}

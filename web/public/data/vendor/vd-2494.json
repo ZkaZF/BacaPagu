@@ -1,0 +1,40 @@
+{
+  "id": "vd-2494",
+  "nama": "CV MULYA",
+  "n_kontrak": 4,
+  "total_nilai": 7796874248,
+  "rasio_rata_rata": 0.9819,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 7796874248
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Sidomukti Desa Sidomukti Kecamatan Weleri (DAKBidang Irigasi)",
+      "agency_id": "ag-0013",
+      "nilai": 3724904606,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Kendal - TPI Bandengan",
+      "agency_id": "ag-0013",
+      "nilai": 1485000846,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Donomerto - Gentinggunung Kec. Sukorejo Kab. Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 1477499156,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Gempolsewu - Sendangsikucing",
+      "agency_id": "ag-0013",
+      "nilai": 1109469640,
+      "tahun": 2022
+    }
+  ]
+}

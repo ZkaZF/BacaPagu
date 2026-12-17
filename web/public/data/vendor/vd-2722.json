@@ -1,0 +1,52 @@
+{
+  "id": "vd-2722",
+  "nama": "CV. PANJI SAMUDRA GEMILANG",
+  "n_kontrak": 6,
+  "total_nilai": 3536222986,
+  "rasio_rata_rata": 0.9821,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 6,
+      "nilai": 3536222986
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi ruang kelas, ruang guru SMP NEGERI 2 NGEMPLAK",
+      "agency_id": "ag-0005",
+      "nilai": 1065270656,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Jembungan - Dukuh",
+      "agency_id": "ag-0005",
+      "nilai": 938773099,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas dan Rehabilitasi ruang Kepala Sekolah/Pimpinan  SMP NEGERI 3 BOYOLALI",
+      "agency_id": "ag-0005",
+      "nilai": 534823787,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kedung Ringin Desa Walen Kecamatan Simo (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 380614841,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Manggis Desa Doplang Kec Teras (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 372298410,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengaspalan Jalan Perumahan Griya Pulisen 1 RT 01 RT 04 RW12 Bangunharjo Kelurahan Pulisen Boyolali Kab. Boyolali (Bankeu)",
+      "agency_id": "ag-0005",
+      "nilai": 244442193,
+      "tahun": 2022
+    }
+  ]
+}

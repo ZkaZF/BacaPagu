@@ -1,0 +1,58 @@
+{
+  "id": "vd-0785",
+  "nama": "CV BASKORO AJI",
+  "n_kontrak": 7,
+  "total_nilai": 5483585829,
+  "rasio_rata_rata": 0.8483,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 7,
+      "nilai": 5483585829
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Kawasan Jalan Kyai Makmur",
+      "agency_id": "ag-0019",
+      "nilai": 2400240364,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Aula Kodim Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 1039998400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi DI. Simpur II",
+      "agency_id": "ag-0019",
+      "nilai": 824351008,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Gedung Layanan Perpustakaan Umum",
+      "agency_id": "ag-0019",
+      "nilai": 357888469,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Area Bermain TKN Pembina Ampelgading,Pembangunan Pagar dan Penataan Lingkungan TKN Pembina Ampelgading,Rehabilitasi gedung TKN Pembina Ampelgading",
+      "agency_id": "ag-0019",
+      "nilai": 346320066,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN 05 Cibuyur ( DAU 2023 )",
+      "agency_id": "ag-0019",
+      "nilai": 294172204,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru SMPN 2 MOGA (DAU 2023)",
+      "agency_id": "ag-0019",
+      "nilai": 220615318,
+      "tahun": 2023
+    }
+  ]
+}

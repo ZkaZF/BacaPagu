@@ -1,34 +1,86 @@
 {
   "id": "vd-0523",
-  "nama": "CV HARUMABUS",
-  "n_kontrak": 3,
-  "total_nilai": 6418863090,
-  "rasio_rata_rata": 0.9411,
+  "nama": "CV. ANUGRAH UTAMA",
+  "n_kontrak": 21,
+  "total_nilai": 10889234313,
+  "rasio_rata_rata": 0.8702,
   "instansi": [
     {
-      "agency_id": "ag-0021",
+      "agency_id": "ag-0014",
+      "n": 17,
+      "nilai": 8643094234
+    },
+    {
+      "agency_id": "ag-0036",
       "n": 3,
-      "nilai": 6418863090
+      "nilai": 1948936769
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 297203310
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengadaan ternak sapi dan obat hewan",
-      "agency_id": "ag-0021",
-      "nilai": 3248946090,
+      "nama": "Konstruksi Bangunan Sederhana",
+      "agency_id": "ag-0014",
+      "nilai": 2442596000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa di Desa Banyumudal Kecamatan Sapuran, Desa Mojosari Kecamatan Mojotengah Kabupaten Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 799912089,
       "tahun": 2023
     },
     {
-      "nama": "Pengadaan ternak kambing jawa randu dan obat hewan",
-      "agency_id": "ag-0021",
-      "nilai": 2317207320,
+      "nama": "Rehabilitasi Jaringan Irigasi DI Wantil",
+      "agency_id": "ag-0014",
+      "nilai": 755000541,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Hadiah Lomba/Penghargaan/Suvenir   Perbaikan dan Pembangunan Prasarana dan Sarana (Hadiah Lomba Hari Habitat Juara 1)",
+      "agency_id": "ag-0036",
+      "nilai": 735000988,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung Kerja - Bangunan Gedung Kantor",
+      "agency_id": "ag-0014",
+      "nilai": 714540000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) di Desa Wiro Kec. Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 569656000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 11",
+      "agency_id": "ag-0014",
+      "nilai": 506946000,
       "tahun": 2023
     },
     {
-      "nama": "Pengadaan ternak domba dan obat hewan",
-      "agency_id": "ag-0021",
-      "nilai": 852709680,
+      "nama": "Hadiah Barang Bagi Pemenang Lomba Hari Habitat (Juara 1) (Perbaikan dan Pembangunan Prasarana dan Sarana)",
+      "agency_id": "ag-0036",
+      "nilai": 414023692,
       "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Dukuh Kec Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 409879000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 5",
+      "agency_id": "ag-0014",
+      "nilai": 379000000,
+      "tahun": 2021
     }
   ]
 }

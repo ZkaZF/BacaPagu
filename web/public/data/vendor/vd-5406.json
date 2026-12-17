@@ -1,0 +1,39 @@
+{
+  "id": "vd-5406",
+  "nama": "PT SERBA GUNA MULIATAMA",
+  "n_kontrak": 3,
+  "total_nilai": 14969988360,
+  "rasio_rata_rata": 0.9143,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 11141117002
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 3828871358
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kemiri - Pakisarum (103)",
+      "agency_id": "ag-0021",
+      "nilai": 5857509961,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Candisari -  Sawit ( 128 )",
+      "agency_id": "ag-0021",
+      "nilai": 5283607041,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Perintis Kemerdekaan",
+      "agency_id": "ag-0034",
+      "nilai": 3828871358,
+      "tahun": 2021
+    }
+  ]
+}

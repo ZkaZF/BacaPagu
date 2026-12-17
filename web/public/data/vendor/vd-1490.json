@@ -1,0 +1,76 @@
+{
+  "id": "vd-1490",
+  "nama": "cv. gaya tehnik",
+  "n_kontrak": 10,
+  "total_nilai": 52573460125,
+  "rasio_rata_rata": 0.9671,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 10,
+      "nilai": 52573460125
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Giriwoyo - Pidekso (Dana Banprov) Kecamatan Giriwoyo Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 14051473000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor (Pembangunan Gedung Dinas Kesehatan Kabupaten Wonogiri)",
+      "agency_id": "ag-0028",
+      "nilai": 12549300000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Giribelah - Bayemharjo ( Dana Banprov) Kecamatan Giritontro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 9515946000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Sengir - Janggan Kecamatan Sidoharjo /Jatiroto (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 4216781000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Operasional Pelayanan Rumah Sakit Belanja Modal Bangunan kesehatan (Pembangunan Lift Gedung Anggrek )",
+      "agency_id": "ag-0028",
+      "nilai": 3498232000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Butuh - Bugelan (Dana DAK) Kecamatan Slogohimo/Kismantoro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3127833742,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN JURUG-PONDOK, KECAMATAN WONOGIRI/NGADIROJO",
+      "agency_id": "ag-0028",
+      "nilai": 1947705545,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Watangsono - Sambi (DAU) Kecamatan Jatisrono Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 1779209169,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Sarana Air Bersih Desa Ngunggahan, Desa Minggarharjo, Desa Baleharjo Kec. Eromoko",
+      "agency_id": "ag-0028",
+      "nilai": 1244921773,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang Peningkatan SPAM Desa Banaran Pracimantoro",
+      "agency_id": "ag-0028",
+      "nilai": 642057896,
+      "tahun": 2021
+    }
+  ]
+}

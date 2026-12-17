@@ -1,0 +1,55 @@
+{
+  "id": "vd-1668",
+  "nama": "CV. HIJOALEST SYNERGY",
+  "n_kontrak": 4,
+  "total_nilai": 2123386643,
+  "rasio_rata_rata": 0.9343,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 768349997
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 694127500
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 340989081
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 319920065
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Instalasi Pengolahan Air Limbah (IPAL) Medis  untuk 3 Puskesmas",
+      "agency_id": "ag-0026",
+      "nilai": 768349997,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan IPAL Puskesmas",
+      "agency_id": "ag-0034",
+      "nilai": 694127500,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN INSTALASI PENGOLAHAN LIMBAH CAIR PUSKESMAS KEDUNGTUBAN",
+      "agency_id": "ag-0004",
+      "nilai": 340989081,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan IPAL Labkesda",
+      "agency_id": "ag-0019",
+      "nilai": 319920065,
+      "tahun": 2021
+    }
+  ]
+}

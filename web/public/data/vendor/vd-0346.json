@@ -1,34 +1,34 @@
 {
   "id": "vd-0346",
-  "nama": "CV. CIPTA JASA",
+  "nama": "CV. AJI KURNIA JAYA",
   "n_kontrak": 3,
-  "total_nilai": 1850918970,
-  "rasio_rata_rata": 0.9259,
+  "total_nilai": 1267577000,
+  "rasio_rata_rata": 0.7104,
   "instansi": [
     {
-      "agency_id": "ag-0027",
+      "agency_id": "ag-0020",
       "n": 3,
-      "nilai": 1850918970
+      "nilai": 1267577000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Pitrosari Kecamatan Wonoboyo",
-      "agency_id": "ag-0027",
-      "nilai": 1336616598,
-      "tahun": 2023
+      "nama": "Rehabilitasi jaringan irigasi dan rawa DI Dagan (DAK) Kec. Bobotsari",
+      "agency_id": "ag-0020",
+      "nilai": 507826000,
+      "tahun": 2019
     },
     {
-      "nama": "Renovasi Ruang Multifungsi, Lab. Mini, Pembangunan Green House dan Sarana Pendukungnya BPP Kranggan",
-      "agency_id": "ag-0027",
-      "nilai": 281644382,
-      "tahun": 2023
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Kedungsiung (DAK) Kec. Bojongsari",
+      "agency_id": "ag-0020",
+      "nilai": 486579000,
+      "tahun": 2020
     },
     {
-      "nama": "PEMBANGUNAN RUANG LABORATORIUM KOMPUTER  SD NEGERI TEMBARAK",
-      "agency_id": "ag-0027",
-      "nilai": 232657990,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Beji - Pagedangan",
+      "agency_id": "ag-0020",
+      "nilai": 273172000,
+      "tahun": 2021
     }
   ]
 }

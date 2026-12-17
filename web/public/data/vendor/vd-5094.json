@@ -1,0 +1,56 @@
+{
+  "id": "vd-5094",
+  "nama": "PT MANUNGGAL ABADI SUKSES",
+  "n_kontrak": 5,
+  "total_nilai": 2122820930,
+  "rasio_rata_rata": 0.9239,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1291934785
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 507344245
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 323541900
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang, di Kecamatan Majenang; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Majenang ruas Cilopadang - Padangsari; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Majenang ruas Jl. Anggrek, Jl. Tanjung, Jl. Kantil; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Majenang ruas Sadahayu - Sepatnunggal - Sadabumi; Meterisasi LPJU Jalan Provinsi ruas Padangjaya sampai dengan batas Kab. Brebes (Kec. Salem); Meterisasi LPJU Jalan Sepatnunggal - Sadabumi (Majenang); Meterisasi LPJU Kec. Majenang, Ds. Salebu, Jl. Gunung Padang",
+      "agency_id": "ag-0007",
+      "nilai": 600177447,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemasangan Sambungan Listrik Murah di Wilayah Ungaran Telomoyo",
+      "agency_id": "ag-0036",
+      "nilai": 507344245,
+      "tahun": 2022
+    },
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang, di Kecamatan Cimanggu; Meterisasi LPJU Jalan Desa On Jaringan PLN di Kec.Cimanggu, Desa Bantarmangu; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Cimanggu ruas Cisalak - Kutabima; Meterisasi LPJU Jalan Kabupaten di Wilayah Kab. Cilacap, di Kec. Cimanggu ruas Mandala - Karangsari; Meterisasi LPJU Kec. Cimanggu, Ds. Kutabima, Dsn. Citulang",
+      "agency_id": "ag-0007",
+      "nilai": 422509102,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan LPJU Jalan Lokal Kecamatan Tegal Selatan",
+      "agency_id": "ag-0035",
+      "nilai": 323541900,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Meterisasi LPJU Jalan Binangun - Pucung Kidul (41), Pesawahan - Condong (366), Karangmangu - Bangkal (371),  Jepara Wetan - Widarapayung (373), Binangun - Kimojing (459) Kec. Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 269248236,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-1110",
+  "nama": "cv.cipago",
+  "n_kontrak": 4,
+  "total_nilai": 2262140083,
+  "rasio_rata_rata": 0.9297,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 1660634046
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 601506037
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Desa Bucu Kec. Kembang Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 682355392,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan desa Jerukwangi Kec. Bangsri Kab. Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 665125604,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah Desa Mondoteko Kec.Rembang Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 601506037,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Saprodi Budidaya Bandeng di Tambak",
+      "agency_id": "ag-0010",
+      "nilai": 313153050,
+      "tahun": 2020
+    }
+  ]
+}

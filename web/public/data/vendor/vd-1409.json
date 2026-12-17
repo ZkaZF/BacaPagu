@@ -1,0 +1,45 @@
+{
+  "id": "vd-1409",
+  "nama": "CV. ESSE BANGUN PRIMA",
+  "n_kontrak": 4,
+  "total_nilai": 4699538515,
+  "rasio_rata_rata": 0.8753,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 2763438515
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 1936100000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sigugur - Trajumas",
+      "agency_id": "ag-0018",
+      "nilai": 1551164308,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan gerbang masuk dan tembok keliling GOR Tegal Selatan",
+      "agency_id": "ag-0035",
+      "nilai": 1275000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pandanarum - Silirejo Desa Pandanarum",
+      "agency_id": "ag-0018",
+      "nilai": 1212274207,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Pembantu Kejambon",
+      "agency_id": "ag-0035",
+      "nilai": 661100000,
+      "tahun": 2019
+    }
+  ]
+}

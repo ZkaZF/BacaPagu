@@ -1,0 +1,22 @@
+{
+  "id": "vd-4687",
+  "nama": "PT. CATUR KARYA BERSAUDARA",
+  "n_kontrak": 1,
+  "total_nilai": 27741269980,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 27741269980
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Breakwater Sisi Timur PPP Tasikagung (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 27741269980,
+      "tahun": 2022
+    }
+  ]
+}

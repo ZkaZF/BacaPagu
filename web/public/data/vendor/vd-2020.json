@@ -1,0 +1,34 @@
+{
+  "id": "vd-2020",
+  "nama": "cv. kelphin d'inersia",
+  "n_kontrak": 3,
+  "total_nilai": 3503529409,
+  "rasio_rata_rata": 0.9512,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 3503529409
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kelurahan Kragilan, Kecamatan Gemolong",
+      "agency_id": "ag-0024",
+      "nilai": 1820616045,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Pemerintah Pusat (Pembangunan Rumah Dinas Pejabat Eselon IV Kejaksaan Negeri Sragen)",
+      "agency_id": "ag-0024",
+      "nilai": 1434142000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Perpustakaan Rehabilitasi ruang perpustakaan dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 5 SRAGEN DAK SMP 2021",
+      "agency_id": "ag-0024",
+      "nilai": 248771364,
+      "tahun": 2021
+    }
+  ]
+}

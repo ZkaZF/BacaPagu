@@ -1,0 +1,84 @@
+{
+  "id": "vd-1348",
+  "nama": "CV DWI CIPTA SARANA",
+  "n_kontrak": 8,
+  "total_nilai": 4196508167,
+  "rasio_rata_rata": 0.8298,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 1998367150
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 671843040
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 614371680
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 477000047
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 434926250
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan CPHMA asbuton 50/30 kemasan 25 kg",
+      "agency_id": "ag-0014",
+      "nilai": 782760000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Drum Tahap 2",
+      "agency_id": "ag-0003",
+      "nilai": 671843040,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal Drum Segel",
+      "agency_id": "ag-0020",
+      "nilai": 614371680,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan CPHMA Kemasan 25 Kg Tahap II",
+      "agency_id": "ag-0014",
+      "nilai": 490050000,
+      "tahun": 2021
+    },
+    {
+      "nama": "pengadaan material asphalt emulsi (Terkirim Lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 477000047,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material persediaan",
+      "agency_id": "ag-0029",
+      "nilai": 434926250,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Box Culvert",
+      "agency_id": "ag-0014",
+      "nilai": 377094750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Aspal Cadangan Material Tahap II",
+      "agency_id": "ag-0014",
+      "nilai": 348462400,
+      "tahun": 2021
+    }
+  ]
+}

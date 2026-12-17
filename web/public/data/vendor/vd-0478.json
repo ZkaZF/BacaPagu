@@ -1,40 +1,34 @@
 {
   "id": "vd-0478",
-  "nama": "cv. gaya tehnik",
-  "n_kontrak": 4,
-  "total_nilai": 37895928169,
-  "rasio_rata_rata": 0.9664,
+  "nama": "CV. ANINDITA",
+  "n_kontrak": 3,
+  "total_nilai": 1365620120,
+  "rasio_rata_rata": 0.8582,
   "instansi": [
     {
-      "agency_id": "ag-0028",
-      "n": 4,
-      "nilai": 37895928169
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 1365620120
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jalan Giriwoyo - Pidekso (Dana Banprov) Kecamatan Giriwoyo Kabupaten Wonogiri",
-      "agency_id": "ag-0028",
-      "nilai": 14051473000,
-      "tahun": 2023
+      "nama": "Revitalisasi SMP Negeri 3 Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 955670555,
+      "tahun": 2021
     },
     {
-      "nama": "Belanja Modal Bangunan Gedung Kantor (Pembangunan Gedung Dinas Kesehatan Kabupaten Wonogiri)",
-      "agency_id": "ag-0028",
-      "nilai": 12549300000,
-      "tahun": 2023
+      "nama": "Pembangunan ruang laboratorium beserta perabotnya SD Negeri 2 Kapencar - Kecamatan Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 206374954,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Jalan Giribelah - Bayemharjo ( Dana Banprov) Kecamatan Giritontro Kabupaten Wonogiri",
-      "agency_id": "ag-0028",
-      "nilai": 9515946000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Jalan Watangsono - Sambi (DAU) Kecamatan Jatisrono Kabupaten Wonogiri",
-      "agency_id": "ag-0028",
-      "nilai": 1779209169,
-      "tahun": 2023
+      "nama": "Pembangunan ruang perpustakaan beserta perabotnya SD Negeri Pulus - Kecamatan Sukoharjo",
+      "agency_id": "ag-0029",
+      "nilai": 203574611,
+      "tahun": 2021
     }
   ]
 }

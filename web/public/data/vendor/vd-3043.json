@@ -1,0 +1,57 @@
+{
+  "id": "vd-3043",
+  "nama": "CV RAFA GLOBAL ABADI",
+  "n_kontrak": 6,
+  "total_nilai": 3269240850,
+  "rasio_rata_rata": 0.9075,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 2314695250
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 954545600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja makanan dan minuman jamuan makan peserta diklat widyaiswara dan panitia",
+      "agency_id": "ag-0034",
+      "nilai": 1311725250,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Makan dan Minum Penyelenggaraan Kegiatan Pengamanan Terbuka Dalam Rangka Pemilihan Kepala Daerah Satpol PP Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 617697600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Makananan dan Minuman Pelatihan/Workshop/Seminar /Lokakarya (Diklatpim 3),Belanja Makananan dan Minuman Pelatihan/Workshop/Seminar /Lokakarya (Diklatpim 4)",
+      "agency_id": "ag-0034",
+      "nilai": 442131000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman Penyelenggaraan Latihan Dasar CPNS",
+      "agency_id": "ag-0028",
+      "nilai": 336848000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Biaya Makan dan Minum Kegiatan Latsar CPNS",
+      "agency_id": "ag-0034",
+      "nilai": 309768000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Makan dan Minum ( Extra Fooding ) Bagi Tenaga Persampahan,Belanja Makan dan Minum ( Extra Fooding ), Obat - obatan dan Vitamin Bagi Tenaga Kebersihan",
+      "agency_id": "ag-0034",
+      "nilai": 251071000,
+      "tahun": 2021
+    }
+  ]
+}

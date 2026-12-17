@@ -1,0 +1,85 @@
+{
+  "id": "vd-5112",
+  "nama": "PT. MEDIKANA PRATAMAJAYA",
+  "n_kontrak": 9,
+  "total_nilai": 21616455988,
+  "rasio_rata_rata": 0.9221,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 20318387788
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 617482800
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 366300000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 314285400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bantuan Sosial Stimulan Jamban Sehat (1)",
+      "agency_id": "ag-0036",
+      "nilai": 8652422805,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Bantuan Sosial Barang yang Direncanakan kepada keluarga (bansos stimulan jamban)",
+      "agency_id": "ag-0036",
+      "nilai": 7312689920,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bantuan Sosial Barang yang akan diserahkan Kepada Pihak Ketiga/Masyarakat (Demak, Blora, Klaten, Sragen, Batang, Brebes )",
+      "agency_id": "ag-0036",
+      "nilai": 1599840000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bantuan Sosial Stimulan Jamban Sehat (2)",
+      "agency_id": "ag-0036",
+      "nilai": 981008110,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bantuan Sosial Barang Yang akan diserahkan Kepada Pihak Ketiga/Masyarakat (Purbalingga, Banyumas, Cilacap)",
+      "agency_id": "ag-0036",
+      "nilai": 953691750,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAA PESTISIDA",
+      "agency_id": "ag-0036",
+      "nilai": 818735203,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengelolaan Pelayanan Kesehatan Lingkungan-Belanja Stimulan Jamban untuk Open Defecatio Free (ODF) Kabupaten Tahun 2021",
+      "agency_id": "ag-0020",
+      "nilai": 617482800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja gamelan jawa set pelog slendro",
+      "agency_id": "ag-0019",
+      "nilai": 366300000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan obat-obatan",
+      "agency_id": "ag-0014",
+      "nilai": 314285400,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,33 +1,57 @@
 {
   "id": "vd-1177",
-  "nama": "CV. TIARA PERTIWI",
-  "n_kontrak": 3,
-  "total_nilai": 1433472849,
-  "rasio_rata_rata": 0.7931,
+  "nama": "CV. DAMAI SEJAHTERA",
+  "n_kontrak": 7,
+  "total_nilai": 3102259535,
+  "rasio_rata_rata": 0.9613,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 3,
-      "nilai": 1433472849
+      "agency_id": "ag-0004",
+      "n": 7,
+      "nilai": 3102259535
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Bumijawa (DAU Terikat)",
-      "agency_id": "ag-0026",
-      "nilai": 895167855,
+      "nama": "Peningkatan Jalan Gondang - Sendangrejo - Karangtengah Kec. Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 691188055,
+      "tahun": 2022
+    },
+    {
+      "nama": "belanja pengadaan konstruksi/pembelian gedung kantor",
+      "agency_id": "ag-0004",
+      "nilai": 690706728,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Ruang Pertemuan Kajari Blora Kabupaten Blora",
+      "agency_id": "ag-0004",
+      "nilai": 518533874,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kembang Kec. Banjarejo (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 494494000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Wadek - Sendanggayam Kec. Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 268376909,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rebalitasi Ruang Kelas SDN Bulakpacing 02",
-      "agency_id": "ag-0026",
-      "nilai": 362571763,
-      "tahun": 2023
+      "nama": "Rehabilitasi Pagar TPA Blora",
+      "agency_id": "ag-0004",
+      "nilai": 223855428,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Ruang Kelas SDN 01 Bukateja ; Pembangunan Sarana, Prasarana dan Utilitas Sekolah : SDN 01 Bukateja",
-      "agency_id": "ag-0026",
-      "nilai": 175733231,
+      "nama": "Pembangunan Pagar dan Pemasangan Paving SDN 2 Mendenrejo Kec. Kradenan",
+      "agency_id": "ag-0004",
+      "nilai": 215104541,
       "tahun": 2023
     }
   ]

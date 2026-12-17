@@ -1,0 +1,40 @@
+{
+  "id": "vd-2521",
+  "nama": "CV MUSTIKA JATI",
+  "n_kontrak": 4,
+  "total_nilai": 1180042806,
+  "rasio_rata_rata": 0.9114,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 1180042806
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Cepiring",
+      "agency_id": "ag-0013",
+      "nilai": 498000018,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bangunan Gedung Perpustakaan SDN 2 Singorojo Kecamatan Singorojo",
+      "agency_id": "ag-0013",
+      "nilai": 266600043,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Bendung Mojosem  DI Mojosem Desa Mojoagung Kecamatan Plantungan",
+      "agency_id": "ag-0013",
+      "nilai": 214442714,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Saluran Bulupitu Desa Surokonto Kulon Kecamatan Pageruyung",
+      "agency_id": "ag-0013",
+      "nilai": 201000031,
+      "tahun": 2019
+    }
+  ]
+}

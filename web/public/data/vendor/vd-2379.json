@@ -1,0 +1,39 @@
+{
+  "id": "vd-2379",
+  "nama": "CV. MENARA INDOJAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1870693196,
+  "rasio_rata_rata": 0.8931,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 1548743135
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 321950061
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET 3 - Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya untuk SDN 1 Kepyar Kec. Purwantoro, SDN 1 Biting Kec. Purwantoro dan SDN 2 Golo Kec. Puhpelem Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun Anggaran 2022",
+      "agency_id": "ag-0028",
+      "nilai": 824705000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PAKET 5 DAU - Rehabilitasi Ruang Kelas SDN 2 Duren Kec. Jatiroto, SDN 1 Jatirejo Kec. Jatiroto, SDN 1 Wiroko Kec. Tirtomoyo, dan SDN 2 Girirejo Kec. Tirtomoyo Kegiatan DAU Fisik Bidang Pendidikan SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 724038135,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Wedusan Kec. Dukuhseti (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 321950061,
+      "tahun": 2022
+    }
+  ]
+}

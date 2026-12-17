@@ -1,0 +1,74 @@
+{
+  "id": "vd-3636",
+  "nama": "CV. TAMA BUENA DAHIN",
+  "n_kontrak": 8,
+  "total_nilai": 12008827032,
+  "rasio_rata_rata": 0.891,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 6,
+      "nilai": 10648312032
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1147365000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 213150000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan-Pembangunan Tahap 3 RS Sukowati Tangen-Dana DAU",
+      "agency_id": "ag-0024",
+      "nilai": 4933000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Pagar, Paving, Landscape, Kamar Jenazah, dan Mushola di RSUD Tangen",
+      "agency_id": "ag-0024",
+      "nilai": 3879790000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Kawasan Taman Satwa Taru Jurug",
+      "agency_id": "ag-0034",
+      "nilai": 1147365000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaan Bangunan Gedung Tempat Kerja Lainnya (BPP KECAMATAN SRAGEN)",
+      "agency_id": "ag-0024",
+      "nilai": 701222715,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP N 2 Kedawung",
+      "agency_id": "ag-0024",
+      "nilai": 499000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pedagang Skala Mikro Informal/Pedagang Kaki Lima yang yang Difasilitasi Penataan Lokasi dan Promosi",
+      "agency_id": "ag-0024",
+      "nilai": 449599317,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Gedung Kantor ( 1 Rehabilitasi Ruang Kelas Rusak sedang/berat SMAN 1 Plupuh 2 unit Kabupaten Sragen )",
+      "agency_id": "ag-0036",
+      "nilai": 213150000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Laboratorium Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA) dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 2 SIDOHARJO DAK SMP 2021",
+      "agency_id": "ag-0024",
+      "nilai": 185700000,
+      "tahun": 2021
+    }
+  ]
+}

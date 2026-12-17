@@ -1,0 +1,76 @@
+{
+  "id": "vd-2714",
+  "nama": "CV. Pangudi Mulya",
+  "n_kontrak": 12,
+  "total_nilai": 8225658745,
+  "rasio_rata_rata": 0.8717,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 12,
+      "nilai": 8225658745
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN JAMBU - CANDI",
+      "agency_id": "ag-0023",
+      "nilai": 1699614000,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHAB GEDUNG B KANTOR BUPATI SEMARANG",
+      "agency_id": "ag-0023",
+      "nilai": 1372567825,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Lemahireng - Pringapus (Nomor Ruas 20) Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 1279890031,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jembatan Dusun Pager Desa Pager - Dusun Poten Desa Siwal - Dusun Togaten Desa Mukiran (KLW 002)",
+      "agency_id": "ag-0023",
+      "nilai": 597062732,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Jlegong Desa Ngadikerso - Dusun Catak Desa Kebonagung - Desa Wonokerso Kec. Pringsurat Kab. Temanggung (SMW 009) Kec. Sumowono - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 583386954,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Dusun Lanjan Desa Lanjan - Dusun Trayu Desa Trayu (SMW 011) Kec. Sumowono - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 559954779,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN JEMBATAN DUSUN WAWAR LOR DESA BEDONO - DUSUN KALIGALEH DESA KELURAHAN",
+      "agency_id": "ag-0023",
+      "nilai": 496275000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Kembang Desa Sumogawe - Dusun Diwak, Dusun Senden, Dusun Gondang, Dusun Batur Wetan, Dusun Batur Kidul Desa Batur (GTS 008)",
+      "agency_id": "ag-0023",
+      "nilai": 448635165,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Tlogomayong Kel. Gondoriyo - Dusun Kaliwinong Desa Banyukuning Kec. Bandungan (JMB 003)",
+      "agency_id": "ag-0023",
+      "nilai": 334816207,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Sumowono Desa Sumowono - Dusun Mendongan Desa Mendongan (SMW 019)",
+      "agency_id": "ag-0023",
+      "nilai": 331511877,
+      "tahun": 2022
+    }
+  ]
+}

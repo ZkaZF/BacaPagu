@@ -1,0 +1,85 @@
+{
+  "id": "vd-1192",
+  "nama": "CV.DANUSAKTI",
+  "n_kontrak": 9,
+  "total_nilai": 16821712324,
+  "rasio_rata_rata": 0.7945,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 13448122655
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1790805805
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 827204762
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 755579102
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Unit Sekolah Baru (USB) SMA Negeri Tawangmangu Tahap III",
+      "agency_id": "ag-0036",
+      "nilai": 3882322776,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Terminal Tipe B Kutoarjo Tahap III",
+      "agency_id": "ag-0036",
+      "nilai": 3525558633,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Turi Sundang Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 2125540433,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SMP 45 Tahap II",
+      "agency_id": "ag-0033",
+      "nilai": 1790805805,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 15 Kabupaten Grobogan (SMAN 1 Grobogan Kab. Grobogan dan SMAS PGRI Purwodadi Kab. Grobogan) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1371698353,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Tangsi Kab. Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 1277355102,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 14 Kabupaten Sukoharjo (SMAN 1 Bulu Kab. Sukoharjo dan SMAS Muhammadiyah 1 Sukoharjo Kab. Sukoharjo) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1265647358,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliputu - Kajeksan",
+      "agency_id": "ag-0015",
+      "nilai": 827204762,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket 4",
+      "agency_id": "ag-0034",
+      "nilai": 755579102,
+      "tahun": 2021
+    }
+  ]
+}

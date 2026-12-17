@@ -1,0 +1,44 @@
+{
+  "id": "vd-5444",
+  "nama": "PT. STADIA REKA",
+  "n_kontrak": 3,
+  "total_nilai": 568910210,
+  "rasio_rata_rata": 0.9504,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 274000210
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 161810000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 133100000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyusunan Evaluasi Kapasitas Daerah di Provinsi Jawa Tengah Tahun 2019",
+      "agency_id": "ag-0036",
+      "nilai": 274000210,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Konsultansi Konstruksi Perencanaan Arsitektur (DED)",
+      "agency_id": "ag-0018",
+      "nilai": 161810000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Kajian Penetapan Batas Sempadan Pantai Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 133100000,
+      "tahun": 2019
+    }
+  ]
+}

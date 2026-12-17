@@ -1,0 +1,56 @@
+{
+  "id": "vd-3811",
+  "nama": "cv. tunggak semi",
+  "n_kontrak": 5,
+  "total_nilai": 3558860856,
+  "rasio_rata_rata": 0.8138,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 1986213081
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 914647775
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 658000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengelolaan Pendidikan Sekolah Menengah Pertama (SMP N 9 Batang)",
+      "agency_id": "ag-0003",
+      "nilai": 1263999768,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEKERJAAN KONSTRUKSI PAKET 1 KABUPATEN CILACAP ( SLB NEGERI CILACAP DAN SLB NEGERI KROYA CILACAP) DANA ALOKASI KHUSUS (DAK) FISIK BIDANG PEMBINAAN PENDIDIKAN KHUSUS TAHUN ANGGARAN 2021",
+      "agency_id": "ag-0036",
+      "nilai": 914647775,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Atap Gedung DKK",
+      "agency_id": "ag-0020",
+      "nilai": 658000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pegelolaan Pendidikan Menengah Pertama (SMP 7 BATANG)",
+      "agency_id": "ag-0003",
+      "nilai": 390397969,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengelolaan Pendidikan Sekolah Menengah Pertama (DAK Fisik SMP N 2 Tulis )",
+      "agency_id": "ag-0003",
+      "nilai": 331815344,
+      "tahun": 2021
+    }
+  ]
+}

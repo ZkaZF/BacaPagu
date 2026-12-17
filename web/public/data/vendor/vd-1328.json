@@ -1,0 +1,45 @@
+{
+  "id": "vd-1328",
+  "nama": "CV. DUTA KARYA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 3747359506,
+  "rasio_rata_rata": 0.8489,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1998991372
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 1748368134
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHABILITASI TEMPAT PELELANGAN IKAN (TPI) PPP KLIDANGLOR (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 1794407123,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Segara Anakan (539) Kec. Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 1270586412,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cikukun - Malabar (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 477781722,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan konstruksi rehab 2 ruang kelas SMA Cabdindik Wil. X Th. 2022",
+      "agency_id": "ag-0036",
+      "nilai": 204584249,
+      "tahun": 2022
+    }
+  ]
+}

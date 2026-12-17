@@ -1,0 +1,76 @@
+{
+  "id": "vd-2575",
+  "nama": "CV. NARENDRA",
+  "n_kontrak": 11,
+  "total_nilai": 2779899000,
+  "rasio_rata_rata": 0.7447,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 11,
+      "nilai": 2779899000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemenuhan Prasarana SMP Maarif Karanggedang",
+      "agency_id": "ag-0020",
+      "nilai": 424070000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi / Peningkatan Kapasitas Struktur Jalan Sirau - Kramat",
+      "agency_id": "ag-0020",
+      "nilai": 394500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Diponegoro 2 Karangmoncol",
+      "agency_id": "ag-0020",
+      "nilai": 317720000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 1 Karangmoncol",
+      "agency_id": "ag-0020",
+      "nilai": 259989000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Kebutuh - Karangcengis",
+      "agency_id": "ag-0020",
+      "nilai": 252800000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMPN 2 Kutasari (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 225135000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Dagan Kec. Bobotsari",
+      "agency_id": "ag-0020",
+      "nilai": 213531000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMP Negeri 4 Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 174616000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMPN 2 Kalimanah (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 174144000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMPN 1 Bukateja (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 172600000,
+      "tahun": 2023
+    }
+  ]
+}

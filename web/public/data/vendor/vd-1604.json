@@ -1,0 +1,40 @@
+{
+  "id": "vd-1604",
+  "nama": "CV. HAMPARAN BERLIAN",
+  "n_kontrak": 4,
+  "total_nilai": 6019844404,
+  "rasio_rata_rata": 0.9949,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 6019844404
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENYEDIAAN MAKANAN DAN MINUMAN PASIEN",
+      "agency_id": "ag-0018",
+      "nilai": 1992420874,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman Non Pasien",
+      "agency_id": "ag-0018",
+      "nilai": 1845717000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENYEDIAAN MAKANAN DAN MINUMAN PASIEN",
+      "agency_id": "ag-0018",
+      "nilai": 1255720980,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENYEDIAAN MAKANAN DAN MINUMAN NON PASIEN",
+      "agency_id": "ag-0018",
+      "nilai": 925985550,
+      "tahun": 2019
+    }
+  ]
+}

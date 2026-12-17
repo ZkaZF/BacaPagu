@@ -1,0 +1,39 @@
+{
+  "id": "vd-3791",
+  "nama": "cv. triton trisula",
+  "n_kontrak": 3,
+  "total_nilai": 1873357040,
+  "rasio_rata_rata": 0.8063,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 952945040
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 920412000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Mesin Kapal Perikanan untuk Perahu/Kapal Penangkap Ikan Berukuran Lebih Kecil dari 5 GT",
+      "agency_id": "ag-0022",
+      "nilai": 920412000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Unit Pemeliharaan Lapangan - Pengadaan Mesin Potong Rumput",
+      "agency_id": "ag-0036",
+      "nilai": 765527040,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Pengadaan Bantuan alat tangkap mesin Tahun 2021",
+      "agency_id": "ag-0036",
+      "nilai": 187418000,
+      "tahun": 2021
+    }
+  ]
+}

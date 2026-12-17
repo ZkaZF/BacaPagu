@@ -1,0 +1,64 @@
+{
+  "id": "vd-3948",
+  "nama": "CV. WIDYA UTAMA",
+  "n_kontrak": 8,
+  "total_nilai": 6319726034,
+  "rasio_rata_rata": 0.9948,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 8,
+      "nilai": 6319726034
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pebangunan Rumah Singgah",
+      "agency_id": "ag-0008",
+      "nilai": 1417441896,
+      "tahun": 2019
+    },
+    {
+      "nama": "Betonisasi dan Pengurukan jalan Desa  Wonorejo  wonorejo karanganyar",
+      "agency_id": "ag-0008",
+      "nilai": 1230009390,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja pembangunan PSC 119 (DAK Fisik Reguler)",
+      "agency_id": "ag-0008",
+      "nilai": 1082482029,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Brambang - Waru (Ruas No. 55)",
+      "agency_id": "ag-0008",
+      "nilai": 957234239,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Diklat Guru",
+      "agency_id": "ag-0008",
+      "nilai": 481970570,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Diponegoro (Demak, Jogoloyo)",
+      "agency_id": "ag-0008",
+      "nilai": 478096967,
+      "tahun": 2020
+    },
+    {
+      "nama": "Betonisasi Jalan Poros Penghubung Betahwalang - Serangan Kecamatan Bonang Kabupaten Demak",
+      "agency_id": "ag-0008",
+      "nilai": 455341854,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan talud jalan desa gempoldenok - desa harjowinangun kecamatan dempet",
+      "agency_id": "ag-0008",
+      "nilai": 217149089,
+      "tahun": 2021
+    }
+  ]
+}

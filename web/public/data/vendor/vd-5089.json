@@ -1,0 +1,86 @@
+{
+  "id": "vd-5089",
+  "nama": "PT. Mandiri Sukses Lancar Jaya Gemilang",
+  "n_kontrak": 42,
+  "total_nilai": 32208868246,
+  "rasio_rata_rata": 0.9355,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 37,
+      "nilai": 29332709646
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 1623191264
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1252967336
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Belanja Jasa Tenaga Teknis / Pramu Kantor Setda Kegiatan Penyediaan Jasa Pelayanan Umum Kantor Setda Provinsi Jawa Tengah Tahun Anggaran 2022",
+      "agency_id": "ag-0036",
+      "nilai": 3758679210,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Belanja Jasa Keamanan Tenaga Keamanan Lingkungan Kantor Kegiatan Penyediaan Jasa Peralatan dan Perlengkapan Kantor Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 2243572240,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Keamanan (Satpam)",
+      "agency_id": "ag-0036",
+      "nilai": 1766478602,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Outsourching Pramu Ruang",
+      "agency_id": "ag-0036",
+      "nilai": 1613252695,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Lainya ( Outsorcing 1 Tahun )",
+      "agency_id": "ag-0036",
+      "nilai": 1578757514,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Keamanan Tenaga Keamanan Lingkungan Kantor Kegiatan Penyediaan Jasa Kebersihan dan Pelayanan Perkantoran Perangkat Daerah",
+      "agency_id": "ag-0036",
+      "nilai": 1412924656,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Penyedia Tenaga Kerja - Jasa Lainnya",
+      "agency_id": "ag-0036",
+      "nilai": 1340775638,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Jasa Outsourching Kebersihan",
+      "agency_id": "ag-0036",
+      "nilai": 1251353360,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Kerja Non Pegawai (Pasar Mranggen)",
+      "agency_id": "ag-0008",
+      "nilai": 1155553882,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN BELANJA JASA KEAMANAN KEGIATAN PELAYANAN JASA PERKANTORAN PADA DINAS KEPEMUDAAAN, OLAHRAGA DAN PARIWISATA  PROVINSI JAWA TENGAH TAHUN ANGGARAN 2020",
+      "agency_id": "ag-0036",
+      "nilai": 1029936172,
+      "tahun": 2020
+    }
+  ]
+}

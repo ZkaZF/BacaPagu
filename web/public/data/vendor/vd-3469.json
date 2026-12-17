@@ -1,0 +1,40 @@
+{
+  "id": "vd-3469",
+  "nama": "cv.sinar utama",
+  "n_kontrak": 4,
+  "total_nilai": 2286989964,
+  "rasio_rata_rata": 0.9953,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 2286989964
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN LINGKUNGAN Gemulak, Kab. Demak, Sayung, Gemulak",
+      "agency_id": "ag-0008",
+      "nilai": 995599884,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN DUKUH BADONG, Kab. Demak, Sayung, Sidogemah",
+      "agency_id": "ag-0008",
+      "nilai": 498050718,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENINGKATAN JALAN DUKUH KALIGAWE, Kab. Demak, Sayung, Kalisari",
+      "agency_id": "ag-0008",
+      "nilai": 497821481,
+      "tahun": 2022
+    },
+    {
+      "nama": "pembangunan jalan utama Dusun Siklenting Desa Wedung Kec Wedung",
+      "agency_id": "ag-0008",
+      "nilai": 295517881,
+      "tahun": 2023
+    }
+  ]
+}

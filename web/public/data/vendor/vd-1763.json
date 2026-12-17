@@ -1,0 +1,74 @@
+{
+  "id": "vd-1763",
+  "nama": "CV.IZAF JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 24408825316,
+  "rasio_rata_rata": 0.8656,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 6,
+      "nilai": 20937815316
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2550000000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 921010000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gombong - Belik KAB. PEMALANG",
+      "agency_id": "ag-0019",
+      "nilai": 7999819200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ambowetan - Tumbal",
+      "agency_id": "ag-0019",
+      "nilai": 4757000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Tasikrejo - Ulujami",
+      "agency_id": "ag-0019",
+      "nilai": 3600000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Blimbing - Kebandaran",
+      "agency_id": "ag-0019",
+      "nilai": 2593000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ruas Randudongkal - Belik/Bts. Kab.Purbalingga",
+      "agency_id": "ag-0036",
+      "nilai": 2550000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi pasar Comal",
+      "agency_id": "ag-0019",
+      "nilai": 1211998116,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangdadap - Kaligawe",
+      "agency_id": "ag-0018",
+      "nilai": 921010000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi dan Penambahan Ruang Kerja Kepala Kejaksaan Negeri Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 775998000,
+      "tahun": 2023
+    }
+  ]
+}

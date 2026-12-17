@@ -1,0 +1,40 @@
+{
+  "id": "vd-1683",
+  "nama": "HUTAMA SAKTI CV",
+  "n_kontrak": 4,
+  "total_nilai": 7868214099,
+  "rasio_rata_rata": 0.9349,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 7868214099
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Bragolan (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 4253617720,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tridadi - Pucungroto (113)",
+      "agency_id": "ag-0021",
+      "nilai": 2646910833,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SDN 2 Redin Kecamatan Gebang",
+      "agency_id": "ag-0021",
+      "nilai": 554771731,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Bencorejo Kecamatan Banyuurip",
+      "agency_id": "ag-0021",
+      "nilai": 412913815,
+      "tahun": 2023
+    }
+  ]
+}

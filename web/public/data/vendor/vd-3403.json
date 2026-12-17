@@ -1,0 +1,76 @@
+{
+  "id": "vd-3403",
+  "nama": "CV. SETIA PRATAMA",
+  "n_kontrak": 12,
+  "total_nilai": 5148515633,
+  "rasio_rata_rata": 0.9495,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 12,
+      "nilai": 5148515633
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas Jalan  Boloh - Genengsari R. 196",
+      "agency_id": "ag-0009",
+      "nilai": 963341469,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Penataan Fasilitas Sarana dan Prasarana Pasar Burung",
+      "agency_id": "ag-0009",
+      "nilai": 699999845,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Nambuhan Kecamatan Purwodadi (DAK Bidang Irigasi 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 493214841,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perkuatan Tebing Avour Ngrijo Kec. Pulokulon",
+      "agency_id": "ag-0009",
+      "nilai": 485309160,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Drainase Lingkar simpang lima",
+      "agency_id": "ag-0009",
+      "nilai": 441150729,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Sungai Nampu Kec. Karangrayung",
+      "agency_id": "ag-0009",
+      "nilai": 386796289,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Ngaringan   Waduk R. 207",
+      "agency_id": "ag-0009",
+      "nilai": 326083091,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Karangsari - Lemah Putih R. 225",
+      "agency_id": "ag-0009",
+      "nilai": 324840337,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jaringan DI Kidang Kencono I Kecamatan Penawangan",
+      "agency_id": "ag-0009",
+      "nilai": 280580278,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Lingkungan Bandang Kelurahan Kunden Kecamatan Wirosari",
+      "agency_id": "ag-0009",
+      "nilai": 262243556,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-4727",
+  "nama": "PT. Citrayasa Inti Konstruksi",
+  "n_kontrak": 5,
+  "total_nilai": 35479190757,
+  "rasio_rata_rata": 0.9715,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 5,
+      "nilai": 35479190757
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Ngandong - Pijiharjo (Dana DAK) Kecamatan Eromoko/Manyaran Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 16779089514,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sumberejo - Ronggojati Kecamatan Batuwarno",
+      "agency_id": "ag-0028",
+      "nilai": 6587333352,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN SIDOREJO - PENGGUNG, KECAMATAN TIRTOMOYO",
+      "agency_id": "ag-0028",
+      "nilai": 5020396692,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Semen - Brenggolo Kecamatan Jatiroto",
+      "agency_id": "ag-0028",
+      "nilai": 4082159073,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN  SIDOHARJO - SENUTAN  KEC. SIDOHARJO / GIRIMARTO",
+      "agency_id": "ag-0028",
+      "nilai": 3010212126,
+      "tahun": 2019
+    }
+  ]
+}

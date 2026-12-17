@@ -1,0 +1,70 @@
+{
+  "id": "vd-2918",
+  "nama": "CV. PUTRA ANANTA",
+  "n_kontrak": 9,
+  "total_nilai": 8184592747,
+  "rasio_rata_rata": 0.965,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 9,
+      "nilai": 8184592747
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Boja - Darupono Kabupaten Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 1936000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jl. Sukomangli - Kalilumpang",
+      "agency_id": "ag-0013",
+      "nilai": 1477500000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Jetis - Bojonggede (Tahap 4)",
+      "agency_id": "ag-0013",
+      "nilai": 1302000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Curugsewu - Selo - Pagersari (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 920000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jl. Pagersari - Curugsewu (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 677582747,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Sojomerto - Kalibareng",
+      "agency_id": "ag-0013",
+      "nilai": 633250000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Gebangan  Kecamatan Pageruyung",
+      "agency_id": "ag-0013",
+      "nilai": 541260000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Balai Penyuluhan KB Kec. Kangkung",
+      "agency_id": "ag-0013",
+      "nilai": 409860000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SDN 1 Tambahrejo  Kecamatan Pageruyung",
+      "agency_id": "ag-0013",
+      "nilai": 287140000,
+      "tahun": 2021
+    }
+  ]
+}

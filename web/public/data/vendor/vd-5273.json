@@ -1,0 +1,106 @@
+{
+  "id": "vd-5273",
+  "nama": "PT PURA BARUTAMA",
+  "n_kontrak": 12,
+  "total_nilai": 41055565925,
+  "rasio_rata_rata": 0.9451,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 38379275000
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 730620000
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 2,
+      "nilai": 684465925
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 531850000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 268840000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 245300000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 215215000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Cetak Sekuriti Surat Ketetapan Kewajiban Pembayaran (SKKP)",
+      "agency_id": "ag-0036",
+      "nilai": 10484375000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Cetak (Cetak Sekuriti Surat Ketetapan Kewajiban Pembayaran (SKKP))",
+      "agency_id": "ag-0036",
+      "nilai": 9999000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Cetak (Cetak Sekuriti Surat Ketetapan Kewajiban Pembayaran (SKKP))",
+      "agency_id": "ag-0036",
+      "nilai": 9043650000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Cetak SKKP",
+      "agency_id": "ag-0036",
+      "nilai": 8852250000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Blangko KIA",
+      "agency_id": "ag-0029",
+      "nilai": 730620000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Blangko Kartu Identitas Anak (KIA)",
+      "agency_id": "ag-0005",
+      "nilai": 417554280,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Cetak Blanko Kartu Identitas Anak (KIA) - Penyediaan Peralatan dan Perlengkapan Kantor (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 311850000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Blangko Kartu Identitas Anak (KIA)",
+      "agency_id": "ag-0018",
+      "nilai": 268840000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan  keping KIA",
+      "agency_id": "ag-0005",
+      "nilai": 266911645,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penggilingan Padi / RMU",
+      "agency_id": "ag-0017",
+      "nilai": 245300000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-2517",
+  "nama": "CV.MUSTIKA",
+  "n_kontrak": 3,
+  "total_nilai": 1354258088,
+  "rasio_rata_rata": 0.9459,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 1354258088
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab gedung Kantor",
+      "agency_id": "ag-0001",
+      "nilai": 913098794,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan Gedung DPMPTSP",
+      "agency_id": "ag-0001",
+      "nilai": 237669050,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Situwangi, Rakit",
+      "agency_id": "ag-0001",
+      "nilai": 203490244,
+      "tahun": 2021
+    }
+  ]
+}

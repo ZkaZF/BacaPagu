@@ -1,0 +1,45 @@
+{
+  "id": "vd-2981",
+  "nama": "CV.PUTRA PERDANA",
+  "n_kontrak": 4,
+  "total_nilai": 3663508629,
+  "rasio_rata_rata": 0.9426,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 1978001715
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 1685506914
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Poros Batealit-Bringin (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1488253368,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Instalasi Bedah Sentral (IBS) dan Penghubung Selasar Rawat Inap - ICU",
+      "agency_id": "ag-0003",
+      "nilai": 1341944323,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jaringan Irigasi Kendo",
+      "agency_id": "ag-0010",
+      "nilai": 489748347,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sender Pengaman Jalan DPU Tersono - Sumurbanger (Kalimas Dk. Damyak Ds. Boja) Kecamatan Tersono",
+      "agency_id": "ag-0003",
+      "nilai": 343562591,
+      "tahun": 2023
+    }
+  ]
+}

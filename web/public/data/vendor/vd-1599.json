@@ -1,39 +1,75 @@
 {
   "id": "vd-1599",
-  "nama": "PT. Wastu Anopama",
-  "n_kontrak": 3,
-  "total_nilai": 1806536100,
-  "rasio_rata_rata": 0.9343,
+  "nama": "CV. HAKA DEWA",
+  "n_kontrak": 9,
+  "total_nilai": 6709412145,
+  "rasio_rata_rata": 0.9258,
   "instansi": [
     {
-      "agency_id": "ag-0036",
-      "n": 2,
-      "nilai": 1207857600
+      "agency_id": "ag-0002",
+      "n": 8,
+      "nilai": 5917180567
     },
     {
-      "agency_id": "ag-0013",
+      "agency_id": "ag-0001",
       "n": 1,
-      "nilai": 598678500
+      "nilai": 792231578
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengawasan Pembangunan Jembatan Ganepo Sragen (Galeh - Ngrampal) dan Bangunan Pelengkap Lanjutan",
-      "agency_id": "ag-0036",
-      "nilai": 758014560,
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N Karangkemiri, Kec. Karanglewas",
+      "agency_id": "ag-0002",
+      "nilai": 1687349165,
       "tahun": 2023
     },
     {
-      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Cepiring",
-      "agency_id": "ag-0013",
-      "nilai": 598678500,
+      "nama": "Peningkatan jalan Samudera - Kedungoleng",
+      "agency_id": "ag-0002",
+      "nilai": 973572291,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Sirkandi -Salamerta",
+      "agency_id": "ag-0001",
+      "nilai": 792231578,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Kalijering",
+      "agency_id": "ag-0002",
+      "nilai": 710971626,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliwangi - Kaliurip Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 648053000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Serbaguna SMPN 2 Jatilawang",
+      "agency_id": "ag-0002",
+      "nilai": 509248620,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan RKB dan Rehab Ruang Kelas SD N Gandeng, Kec. Tambak",
+      "agency_id": "ag-0002",
+      "nilai": 492084127,
       "tahun": 2023
     },
     {
-      "nama": "Perencanaan DED (10.02.1)",
-      "agency_id": "ag-0036",
-      "nilai": 449843040,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Banyumas - Kedunggede",
+      "agency_id": "ag-0002",
+      "nilai": 486386249,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Cemuris",
+      "agency_id": "ag-0002",
+      "nilai": 409515489,
+      "tahun": 2021
     }
   ]
 }

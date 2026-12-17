@@ -1,0 +1,81 @@
+{
+  "id": "vd-1796",
+  "nama": "CV. JATI KARYA",
+  "n_kontrak": 15,
+  "total_nilai": 14958359955,
+  "rasio_rata_rata": 0.8356,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 9,
+      "nilai": 9634985200
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 6,
+      "nilai": 5323374755
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tawangsari - Bulu",
+      "agency_id": "ag-0025",
+      "nilai": 4176360000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Dukuh Sangsang, Kecamatan Polokarto",
+      "agency_id": "ag-0025",
+      "nilai": 2286849000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi Dinding Penahan Tanah Ruas Boyolali - Selo - Jrakah/Bts. Kab. Magelang  (10.14.1)",
+      "agency_id": "ag-0036",
+      "nilai": 1468814995,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Mranggen, Kecamatan Polokarto",
+      "agency_id": "ag-0025",
+      "nilai": 1200220000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Gembong (Ruas Karanganyar - Jatipuro/Bts. Kab. Wonogiri), Km. SKA 18+020",
+      "agency_id": "ag-0036",
+      "nilai": 1154600000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung Kantor",
+      "agency_id": "ag-0036",
+      "nilai": 800059140,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jbt. Ngepeng Ruas Lingkar Timur Sukoharjo Km. Ska. 9+800",
+      "agency_id": "ag-0036",
+      "nilai": 671045000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jbt. Ngepung Ruas Sukoharjo - Weru - Watukelir Km. Ska 32+420",
+      "agency_id": "ag-0036",
+      "nilai": 653613620,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Tugu  II Ruas Karanganyar - Jatipuro /  Bts. Kab. Wonogiri",
+      "agency_id": "ag-0036",
+      "nilai": 575242000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Delegan - Pabelan, Kec. Kartasura",
+      "agency_id": "ag-0025",
+      "nilai": 455907000,
+      "tahun": 2023
+    }
+  ]
+}

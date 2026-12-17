@@ -1,0 +1,63 @@
+{
+  "id": "vd-4330",
+  "nama": "MANUNGGAL MANDIRI",
+  "n_kontrak": 7,
+  "total_nilai": 2759265841,
+  "rasio_rata_rata": 0.8418,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 6,
+      "nilai": 2265335221
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 493930620
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMATANGAN LAHAN PASAR BARITO KARYA MANDIRI",
+      "agency_id": "ag-0033",
+      "nilai": 1199142289,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Taman Adipura",
+      "agency_id": "ag-0010",
+      "nilai": 493930620,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sarana Prasarana Air Minum Kelurahan Pleburan Kec Semarang Selatan Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 330938413,
+      "tahun": 2021
+    },
+    {
+      "nama": "Sarana Air Bersih RW 04 Kelurahan Pudak Payung Kecamatan Banyumanik Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 206215170,
+      "tahun": 2022
+    },
+    {
+      "nama": "Sarana Air Bersih RT 07 RW 01 Kelurahan Gedawang Kecamatan Banyumanik Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 204461771,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan / Pengembangan SPAM / Sarpras RT.02 RW.06 Kel. Pudak Payung Kec. Banyumanik Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 162288789,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan / Pengembangan SPAM / Sarpras Sumur Artetis RT.08 RW.03 Kel. Ngijo Kec. Gunungpati Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 162288789,
+      "tahun": 2023
+    }
+  ]
+}

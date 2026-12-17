@@ -1,0 +1,34 @@
+{
+  "id": "vd-2203",
+  "nama": "CV. LUVINA NISCALA AGRAPANA",
+  "n_kontrak": 3,
+  "total_nilai": 1778949801,
+  "rasio_rata_rata": 0.9718,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1778949801
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Kecipir - Blangko",
+      "agency_id": "ag-0006",
+      "nilai": 824105161,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Bulakamba - Slatri",
+      "agency_id": "ag-0006",
+      "nilai": 483685813,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Jalan Kedungoleng - Kedungbanteng",
+      "agency_id": "ag-0006",
+      "nilai": 471158827,
+      "tahun": 2023
+    }
+  ]
+}

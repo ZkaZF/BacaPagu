@@ -1,0 +1,74 @@
+{
+  "id": "vd-0529",
+  "nama": "CV. ARBI MULYA",
+  "n_kontrak": 8,
+  "total_nilai": 4437478288,
+  "rasio_rata_rata": 0.8227,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 5,
+      "nilai": 3507840000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 725723588
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 203914700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi / Peningkatan Kapasitas Struktur Jalan Tobong - Karangaglik (DAK Reguler)",
+      "agency_id": "ag-0020",
+      "nilai": 2119572000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet ( Jamban ) dan Ruang Guru SD Negeri 3 Pliken",
+      "agency_id": "ag-0002",
+      "nilai": 428128128,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Tirtayasa Kec. Mrebet",
+      "agency_id": "ag-0020",
+      "nilai": 416968000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan - Tematik Kematian Ibu dan Stunting Desa Bantarbarang Kecamatan Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 371157000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan DAK Desa Pepedan Kecamatan Karangmoncol",
+      "agency_id": "ag-0020",
+      "nilai": 351739000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang kelas SMP N 1 Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 297595460,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan - Tematik Kematian Ibu dan Stunting DAK Desa Selaganggeng Kecamatan Mrebet",
+      "agency_id": "ag-0020",
+      "nilai": 248404000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perluasan SPAM Desa Kaliajir Kecamatan Purwanegara (DAK)",
+      "agency_id": "ag-0001",
+      "nilai": 203914700,
+      "tahun": 2021
+    }
+  ]
+}

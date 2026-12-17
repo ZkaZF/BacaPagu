@@ -1,0 +1,45 @@
+{
+  "id": "vd-4212",
+  "nama": "JOGLO PARTNERSHIP",
+  "n_kontrak": 4,
+  "total_nilai": 1280187762,
+  "rasio_rata_rata": 0.8178,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1066347762
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 213840000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan bantuan sarana produksi cabai rawit dan cabai besar (mulsa plastik hitam perak)",
+      "agency_id": "ag-0036",
+      "nilai": 424710000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Selang",
+      "agency_id": "ag-0036",
+      "nilai": 399615762,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENGADAAN POMPA AIR",
+      "agency_id": "ag-0036",
+      "nilai": 242022000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Barang Gebyar Hadiah PBB",
+      "agency_id": "ag-0007",
+      "nilai": 213840000,
+      "tahun": 2021
+    }
+  ]
+}

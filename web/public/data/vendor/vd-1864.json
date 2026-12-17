@@ -1,0 +1,34 @@
+{
+  "id": "vd-1864",
+  "nama": "CV. KALI PERTAMA KERJA",
+  "n_kontrak": 3,
+  "total_nilai": 922033064,
+  "rasio_rata_rata": 0.8142,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 3,
+      "nilai": 922033064
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Normalisasi Saluran Tersier Sibuntu, Kelurahan Tegalsari, Tegal Barat (P.0 s/d P.4)",
+      "agency_id": "ag-0035",
+      "nilai": 547697734,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pavingisasi dan Perbaikan Saluran Jl. Waringin Gg. 8 RT.2 RW.3",
+      "agency_id": "ag-0035",
+      "nilai": 196139410,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Pagar Keliling SDN Kejambon 2",
+      "agency_id": "ag-0035",
+      "nilai": 178195920,
+      "tahun": 2021
+    }
+  ]
+}

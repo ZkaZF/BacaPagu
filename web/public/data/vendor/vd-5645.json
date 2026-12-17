@@ -1,0 +1,52 @@
+{
+  "id": "vd-5645",
+  "nama": "putra permata",
+  "n_kontrak": 6,
+  "total_nilai": 10566321881,
+  "rasio_rata_rata": 0.97,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 6,
+      "nilai": 10566321881
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penanganan Long Segment Jalan Manden - Gondangan (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 5829957983,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tretep - Nglarangan",
+      "agency_id": "ag-0027",
+      "nilai": 1920265818,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Koramil 16/Gemawang",
+      "agency_id": "ag-0027",
+      "nilai": 1052023769,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Menuju Standar Ruas Gilingsari - Langgeng (M)",
+      "agency_id": "ag-0027",
+      "nilai": 634000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Salomo 3 Pringsurat",
+      "agency_id": "ag-0027",
+      "nilai": 614126366,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Gambasan - Bengkal",
+      "agency_id": "ag-0027",
+      "nilai": 515947945,
+      "tahun": 2019
+    }
+  ]
+}

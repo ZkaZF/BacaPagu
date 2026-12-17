@@ -1,0 +1,56 @@
+{
+  "id": "vd-4439",
+  "nama": "PRITINDO PRATAMA",
+  "n_kontrak": 5,
+  "total_nilai": 12853870330,
+  "rasio_rata_rata": 0.9465,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 11814770899
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 688668431
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 350431000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Instalasi lain-lain (Kamar Operasi / MOT)",
+      "agency_id": "ag-0016",
+      "nilai": 6436779883,
+      "tahun": 2019
+    },
+    {
+      "nama": "Meterisasi LPJU",
+      "agency_id": "ag-0016",
+      "nilai": 3796610292,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan jaringan gas medis RS Tipe B",
+      "agency_id": "ag-0016",
+      "nilai": 1581380724,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pembangkit Listrik Tenaga Mikro Hidro (PLTMH) (Kabupaten Batang)",
+      "agency_id": "ag-0036",
+      "nilai": 688668431,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan PJU Paket 2",
+      "agency_id": "ag-0012",
+      "nilai": 350431000,
+      "tahun": 2022
+    }
+  ]
+}

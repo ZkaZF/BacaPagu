@@ -1,0 +1,76 @@
+{
+  "id": "vd-2296",
+  "nama": "CV. MAPAN JAYA",
+  "n_kontrak": 18,
+  "total_nilai": 18939479000,
+  "rasio_rata_rata": 0.8864,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 18,
+      "nilai": 18939479000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Glondongan - Tugu",
+      "agency_id": "ag-0025",
+      "nilai": 2445870000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kepuh - Pondok",
+      "agency_id": "ag-0025",
+      "nilai": 2248845000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Mulur - Sidan",
+      "agency_id": "ag-0025",
+      "nilai": 1961400000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Gedung Parkir",
+      "agency_id": "ag-0025",
+      "nilai": 1960237000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kenokorejo - Tepisari",
+      "agency_id": "ag-0025",
+      "nilai": 1469891000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kemasan - Bulu",
+      "agency_id": "ag-0025",
+      "nilai": 1396039000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Langenharjo - Pondok",
+      "agency_id": "ag-0025",
+      "nilai": 1299780000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bulu-Pangkah",
+      "agency_id": "ag-0025",
+      "nilai": 957489000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Kamal - Pundungrejo",
+      "agency_id": "ag-0025",
+      "nilai": 886491000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bekonang - Sidan",
+      "agency_id": "ag-0025",
+      "nilai": 778663000,
+      "tahun": 2020
+    }
+  ]
+}

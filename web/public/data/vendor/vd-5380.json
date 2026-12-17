@@ -1,0 +1,72 @@
+{
+  "id": "vd-5380",
+  "nama": "PT.SATRIAMAS KARYATAMA",
+  "n_kontrak": 6,
+  "total_nilai": 41565560999,
+  "rasio_rata_rata": 0.9145,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 16888000000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 9554888000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 6218578633
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 5055555411
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 3848538955
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEKERJAAN PEMBANGUNAN GEDUNG RAWAT INAP LANJUTAN  BESERTA LIFT PASIEN RSUD AMBARAWA",
+      "agency_id": "ag-0023",
+      "nilai": 16888000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Wanarata",
+      "agency_id": "ag-0019",
+      "nilai": 6666000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan gedung pusk randublatung (pengganti) DAK",
+      "agency_id": "ag-0004",
+      "nilai": 6218578633,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Lapangan Tenis Indoor Peningkatan pembangunan sarana dan prasarana olahraga",
+      "agency_id": "ag-0030",
+      "nilai": 5055555411,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pasar Purwosari",
+      "agency_id": "ag-0034",
+      "nilai": 3848538955,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Purana (Lanjutan)",
+      "agency_id": "ag-0019",
+      "nilai": 2888888000,
+      "tahun": 2019
+    }
+  ]
+}

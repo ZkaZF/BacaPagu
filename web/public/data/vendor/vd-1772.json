@@ -1,0 +1,45 @@
+{
+  "id": "vd-1772",
+  "nama": "CV. JAGANANTA",
+  "n_kontrak": 4,
+  "total_nilai": 4001878740,
+  "rasio_rata_rata": 0.8165,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 2867675759
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1134202981
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Cibalung Ruas Jalan Purwojati - Kaliurip",
+      "agency_id": "ag-0002",
+      "nilai": 1616818773,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) Beserta Perabotnya Untuk SMKS Muhammadiyah 2 Sirampog Kab. Brebes DAK Fisik Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1134202981,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Perpustakaan, dan Ruang UKS SMP N 1 Lumbir",
+      "agency_id": "ag-0002",
+      "nilai": 670836470,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tembok BRC dan Pemasangan Paving Pusk. Baturraden II",
+      "agency_id": "ag-0002",
+      "nilai": 580020516,
+      "tahun": 2021
+    }
+  ]
+}

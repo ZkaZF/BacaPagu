@@ -1,0 +1,51 @@
+{
+  "id": "vd-4932",
+  "nama": "PT INTAN TIGA BRILLIANT",
+  "n_kontrak": 5,
+  "total_nilai": 12986431795,
+  "rasio_rata_rata": 0.887,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 7288537967
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 5697893828
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Panikel- Ujunggagak (207) Kec. Kampung Laut",
+      "agency_id": "ag-0007",
+      "nilai": 4709791261,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Bodri Kabupaten Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 2893893537,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Sengkarang Kabupaten Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 2804000291,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Cilaca Kec. Wanareja",
+      "agency_id": "ag-0007",
+      "nilai": 2090909178,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tambakreja - Cisumur (Jl. Praya Dinangga)(311)(Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 487837528,
+      "tahun": 2022
+    }
+  ]
+}

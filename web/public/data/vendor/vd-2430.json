@@ -1,0 +1,101 @@
+{
+  "id": "vd-2430",
+  "nama": "CV. Mitra Muda Rekayasa",
+  "n_kontrak": 32,
+  "total_nilai": 9400613247,
+  "rasio_rata_rata": 0.9523,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 19,
+      "nilai": 5813532322
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 6,
+      "nilai": 1626428425
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 1174387500
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 401265000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 245575000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 139425000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Masterplan Sumber Daya Air",
+      "agency_id": "ag-0033",
+      "nilai": 881643712,
+      "tahun": 2023
+    },
+    {
+      "nama": "DD. Sungai Gangsa, Sungai Kemiri dan Kali Bacin (Kab/ Kota Tegal, Kab. Brebes)",
+      "agency_id": "ag-0036",
+      "nilai": 587510000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemutahiran data drainase",
+      "agency_id": "ag-0033",
+      "nilai": 466862000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rencana Induk Sistem Drainase Perkotaan di Wilayah Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 464882000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Database Bangunan Gedung Kec. Margadana",
+      "agency_id": "ag-0035",
+      "nilai": 464860000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Penataan Ruang-Jasa Perencanaan Wilayah - DED SPAM Wosusokas",
+      "agency_id": "ag-0025",
+      "nilai": 401265000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Kajian Disposal area",
+      "agency_id": "ag-0033",
+      "nilai": 395774500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Sensus Pemetaan Bidang Berbasis NOP Kec. MIjen (1 paket)",
+      "agency_id": "ag-0033",
+      "nilai": 380820000,
+      "tahun": 2019
+    },
+    {
+      "nama": "DED Rechanneling The City",
+      "agency_id": "ag-0033",
+      "nilai": 373226400,
+      "tahun": 2023
+    },
+    {
+      "nama": "Survey Penyusunan Database Drainase dan Sepadan Sungai/drainase",
+      "agency_id": "ag-0033",
+      "nilai": 341044000,
+      "tahun": 2022
+    }
+  ]
+}

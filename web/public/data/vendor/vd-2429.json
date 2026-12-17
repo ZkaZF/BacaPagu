@@ -1,0 +1,40 @@
+{
+  "id": "vd-2429",
+  "nama": "CV. MITRA MUDA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 11999394721,
+  "rasio_rata_rata": 0.8462,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 11999394721
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan, Pedestrian dan Saluran Jalan Pamularsih",
+      "agency_id": "ag-0033",
+      "nilai": 5314629551,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Bugangan (tender ulang)",
+      "agency_id": "ag-0033",
+      "nilai": 3072666306,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan TTP Tahap III Agro Purwosari",
+      "agency_id": "ag-0033",
+      "nilai": 2115599893,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Konstruksi Pemb. Lap. Olahraga Kecamatan Paket 2",
+      "agency_id": "ag-0033",
+      "nilai": 1496498971,
+      "tahun": 2019
+    }
+  ]
+}

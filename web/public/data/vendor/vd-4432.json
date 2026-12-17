@@ -1,0 +1,34 @@
+{
+  "id": "vd-4432",
+  "nama": "PRAZZA MULIA",
+  "n_kontrak": 3,
+  "total_nilai": 945112467,
+  "rasio_rata_rata": 0.9379,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 945112467
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Kedungrejo Kec. Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 382244259,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N 1 Pamotan Kec. Pamotan",
+      "agency_id": "ag-0022",
+      "nilai": 283044361,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan / Betonisasi Jalan Poros Desa Kaliombo - Desa Sudo Kec. Sulang",
+      "agency_id": "ag-0022",
+      "nilai": 279823847,
+      "tahun": 2019
+    }
+  ]
+}

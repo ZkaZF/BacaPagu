@@ -1,28 +1,46 @@
 {
   "id": "vd-1452",
-  "nama": "PT. BERKAH JAYA CEMERLANG",
-  "n_kontrak": 2,
-  "total_nilai": 5873153000,
-  "rasio_rata_rata": 0.9609,
+  "nama": "CV. FORTUNA KARYA",
+  "n_kontrak": 5,
+  "total_nilai": 1131140944,
+  "rasio_rata_rata": 0.7881,
   "instansi": [
     {
-      "agency_id": "ag-0014",
-      "n": 2,
-      "nilai": 5873153000
+      "agency_id": "ag-0022",
+      "n": 5,
+      "nilai": 1131140944
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gudang Logistik BPBD",
-      "agency_id": "ag-0014",
-      "nilai": 4491687000,
-      "tahun": 2023
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Untuk Ds. Ngulahan Kec. Sedan Kab. Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 274300556,
+      "tahun": 2019
     },
     {
-      "nama": "Rekonstruksi Jalan Karangturi - Kaligayam",
-      "agency_id": "ag-0014",
-      "nilai": 1381466000,
-      "tahun": 2023
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Untuk Desa Doropayung Kecamatan Pancur Kab. Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 274234941,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Kapasitas 1 l/dt Desa Gedangan Kecamatan Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 205711796,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Kapasitas 1 l/dt Ds. Punjulharjo Kec. Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 191582183,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Kapasitas 1 l/dt Desa Bitingan Kecamatan Sale",
+      "agency_id": "ag-0022",
+      "nilai": 185311468,
+      "tahun": 2019
     }
   ]
 }

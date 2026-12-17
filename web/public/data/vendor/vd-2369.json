@@ -1,0 +1,46 @@
+{
+  "id": "vd-2369",
+  "nama": "cv. mekar teknologi",
+  "n_kontrak": 5,
+  "total_nilai": 5255851977,
+  "rasio_rata_rata": 0.9517,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 5255851977
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Gejlig - Salit Kabupaten Pekalongan",
+      "agency_id": "ag-0018",
+      "nilai": 2928417000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI bunut desa pekiringan ageng kec. Kajen (DAK Fisik Irigasi)",
+      "agency_id": "ag-0018",
+      "nilai": 679515455,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Rehab Puskesmas Talun (DAK)",
+      "agency_id": "ag-0018",
+      "nilai": 613850522,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Beserta Perabotnya dan Rehabilitasi Toilet (Jamban) dengan Tingkat Kerusakan Minimal Sedang Beserta Sanitasinya SMP Negeri  1 Sragi",
+      "agency_id": "ag-0018",
+      "nilai": 552653000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer beserta Perabotnya SMPN 1 Lebakbarang",
+      "agency_id": "ag-0018",
+      "nilai": 481416000,
+      "tahun": 2022
+    }
+  ]
+}

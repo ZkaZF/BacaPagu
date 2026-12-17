@@ -1,22 +1,34 @@
 {
   "id": "vd-1522",
-  "nama": "PT. KARYA BARATA SAKTI",
-  "n_kontrak": 1,
-  "total_nilai": 15904188354,
-  "rasio_rata_rata": 0.8985,
+  "nama": "CV. GINARIS BANYU BENING",
+  "n_kontrak": 3,
+  "total_nilai": 1720987377,
+  "rasio_rata_rata": 0.9393,
   "instansi": [
     {
-      "agency_id": "ag-0019",
-      "n": 1,
-      "nilai": 15904188354
+      "agency_id": "ag-0015",
+      "n": 3,
+      "nilai": 1720987377
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Kapasitas Ruas Jalan Ujunggede - Blimbing",
-      "agency_id": "ag-0019",
-      "nilai": 15904188354,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Gribig - Karangmalang (99)",
+      "agency_id": "ag-0015",
+      "nilai": 970533500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan saluran drainase jalan jekulo - bulungcangkring",
+      "agency_id": "ag-0015",
+      "nilai": 473097379,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 3 Panjang",
+      "agency_id": "ag-0015",
+      "nilai": 277356498,
+      "tahun": 2021
     }
   ]
 }

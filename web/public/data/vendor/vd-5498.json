@@ -1,0 +1,39 @@
+{
+  "id": "vd-5498",
+  "nama": "PT.TARA BINTANG PERMAI",
+  "n_kontrak": 3,
+  "total_nilai": 3447077841,
+  "rasio_rata_rata": 0.9233,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2544851712
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 902226129
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sarana dan Prasarana Stadion Jatidiri",
+      "agency_id": "ag-0036",
+      "nilai": 2544851712,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SDN Kandeman 02 Kec. Kandeman",
+      "agency_id": "ag-0003",
+      "nilai": 451380155,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN Kalipucang Kulon Kec. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 450845974,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,28 +1,34 @@
 {
   "id": "vd-0415",
-  "nama": "CV DUA DAYA PRATAMA",
-  "n_kontrak": 2,
-  "total_nilai": 9025088392,
-  "rasio_rata_rata": 0.9974,
+  "nama": "CV. AMANAH JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1562231214,
+  "rasio_rata_rata": 0.8748,
   "instansi": [
     {
-      "agency_id": "ag-0029",
-      "n": 2,
-      "nilai": 9025088392
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1562231214
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Amenitas dan Atraksi Taman Rekreasi Kalianget",
-      "agency_id": "ag-0029",
-      "nilai": 8045798792,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Kedawung - Gentasari (Kroya)",
+      "agency_id": "ag-0007",
+      "nilai": 628752659,
+      "tahun": 2020
     },
     {
-      "nama": "Revitalisasi SD Negeri 2 Besuki Kec. Wadaslintang",
-      "agency_id": "ag-0029",
-      "nilai": 979289600,
-      "tahun": 2023
+      "nama": "Revitalisasi SMP Negeri 4 Satu Atap Kedungreja (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 498855445,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Rumah Dinas Kejaksaan Negeri Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 434623110,
+      "tahun": 2019
     }
   ]
 }

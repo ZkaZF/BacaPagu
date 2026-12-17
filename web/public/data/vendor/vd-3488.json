@@ -1,0 +1,69 @@
+{
+  "id": "vd-3488",
+  "nama": "CV.SIROKARYA",
+  "n_kontrak": 8,
+  "total_nilai": 3520056708,
+  "rasio_rata_rata": 0.9824,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 6,
+      "nilai": 2680835557
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 839221151
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sumur Dalam  Terlindungi Tematik Kematian Ibu dan  Stunting Desa Gedangalas Kec. Gajah  (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 570800443,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Desa NGEGOT Kecamatan Mijen (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 495550075,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa TLOGOSIH Kecamatan Kebonagung (DAK)",
+      "agency_id": "ag-0008",
+      "nilai": 495515078,
+      "tahun": 2022
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Jumo Kecamatan Kedungjati (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 476927659,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Sumberejo Kecamatan Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 398694614,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Prigi Rt 02/01 Kecamatan Kebonagung",
+      "agency_id": "ag-0008",
+      "nilai": 398634145,
+      "tahun": 2022
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Pangkalan Kecamatan Karangrayung (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 362293492,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan - Pembangunan Taman Bukit",
+      "agency_id": "ag-0008",
+      "nilai": 321641202,
+      "tahun": 2021
+    }
+  ]
+}

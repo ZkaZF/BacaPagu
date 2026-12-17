@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Banyumas",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 137,
-  "total_nilai": 109892113200,
+  "n_paket": 823,
+  "total_nilai": 1129570198664,
   "skor": 16,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1516",
-      "nilai": 10080000000,
-      "porsi": 0.0917,
-      "n": 2
-    },
-    {
-      "vendor_id": "vd-0954",
-      "nilai": 9902904952,
-      "porsi": 0.0901,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-1545",
-      "nilai": 7719300609,
-      "porsi": 0.0702,
-      "n": 1
-    },
-    {
-      "vendor_id": "vd-0855",
-      "nilai": 6975999217,
-      "porsi": 0.0635,
+      "vendor_id": "vd-5035",
+      "nilai": 115052160075,
+      "porsi": 0.1019,
       "n": 3
     },
     {
-      "vendor_id": "vd-1322",
-      "nilai": 3645000000,
-      "porsi": 0.0332,
+      "vendor_id": "vd-5417",
+      "nilai": 60002063399,
+      "porsi": 0.0531,
       "n": 1
+    },
+    {
+      "vendor_id": "vd-4668",
+      "nilai": 49725000000,
+      "porsi": 0.044,
+      "n": 5
+    },
+    {
+      "vendor_id": "vd-4882",
+      "nilai": 33577468246,
+      "porsi": 0.0297,
+      "n": 2
+    },
+    {
+      "vendor_id": "vd-5062",
+      "nilai": 33361575000,
+      "porsi": 0.0295,
+      "n": 6
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 270,
+      "nilai": 291097142499
+    },
+    {
+      "tahun": 2020,
+      "n": 151,
+      "nilai": 179673087263
+    },
+    {
+      "tahun": 2021,
+      "n": 148,
+      "nilai": 382671440181
+    },
+    {
+      "tahun": 2022,
+      "n": 117,
+      "nilai": 166236415521
+    },
     {
       "tahun": 2023,
       "n": 137,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi Pasar Wage Tahap 1",
-      "vendor_id": "vd-0954",
-      "nilai": 9902904952,
-      "tahun": 2023
+      "nama": "PAKET 2 GERILYA SUDIRMAN",
+      "vendor_id": "vd-5035",
+      "nilai": 75952160000,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Unit Sekolah Baru  SMP Negeri 10 Purwokerto Tahap I",
-      "vendor_id": "vd-1545",
-      "nilai": 7719300609,
-      "tahun": 2023
+      "nama": "Paket Pengadaan Gedung Bedah Sentral Terpadu - Pembangunan Gedung Bedah Sentral Terpadu",
+      "vendor_id": "vd-5417",
+      "nilai": 60002063399,
+      "tahun": 2021
     },
     {
-      "nama": "Bangunan Gedung Kantor Permanen Pembangunan Gedung DPRD Tahap III",
-      "vendor_id": "vd-1516",
-      "nilai": 7680000000,
-      "tahun": 2023
+      "nama": "Bangunan Gedung Kantor Permanen Pembangunan Gedung DPRD Tahap II",
+      "vendor_id": "vd-4961",
+      "nilai": 28888969488,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan Puskesmas Purwokerto Timur I",
-      "vendor_id": "vd-0855",
-      "nilai": 5379999217,
-      "tahun": 2023
+      "nama": "Pembangunan Taman Apung Mas Kumambang",
+      "vendor_id": "vd-4882",
+      "nilai": 27958700000,
+      "tahun": 2021
     },
     {
-      "nama": "Bangunan Gedung Tempat Ibadah Permanen Pembangunan Masjid Agung Tahap III",
-      "vendor_id": "vd-1322",
-      "nilai": 3645000000,
-      "tahun": 2023
+      "nama": "Pembangunan Jalan Gerilya Sudirman Tahap III",
+      "vendor_id": "vd-5035",
+      "nilai": 24699999999,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan  Gedung Laboratorium Kesehatan",
-      "vendor_id": "vd-1566",
-      "nilai": 2703489204,
-      "tahun": 2023
+      "nama": "PAKET 1 GERILYA SUDIRMAN",
+      "vendor_id": "vd-5570",
+      "nilai": 21902052021,
+      "tahun": 2021
     },
     {
-      "nama": "Bangunan Gedung Kantor Permanen Pembangunan/ Rehabilitasi Rumah Singgah Sosial Jalan Kertawibawa, Desa Pasir Lor Kecamatan Karanglewas (Tahap II) KAB. BANYUMAS",
-      "vendor_id": "vd-1516",
-      "nilai": 2400000000,
-      "tahun": 2023
+      "nama": "Pembangunan Jalan Gerilya - Sudirman Tahap IV",
+      "vendor_id": "vd-4668",
+      "nilai": 19450000000,
+      "tahun": 2020
     },
     {
-      "nama": "Bangunan Gedung Kantor Permanen Pekerjaan elektrikal MEP Ruang Paripurna Gedung DPRD Kabupaten Banyumas",
-      "vendor_id": "vd-0142",
-      "nilai": 2096500708,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Sungai Serayu Pegalongan - Mandirancan Tahap II",
+      "vendor_id": "vd-5375",
+      "nilai": 16500000000,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Ruang Lab. IPA, Pembangunan Toilet (Jamban), Rehabilitasi Ruang Kelas, Rehabilitasi Ruang UKS, Rehabilitasi Ruang Lab Komputer dan Rehabilitasi Toilet (Jamban) SMPN 3 Ajibarang",
-      "vendor_id": "vd-0716",
-      "nilai": 2059212573,
-      "tahun": 2023
+      "nama": "Pembangunan Taman Botani dan Pintu Gerbang",
+      "vendor_id": "vd-5626",
+      "nilai": 15164394198,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 1 Pekaja, Kec. Kalibagor",
-      "vendor_id": "vd-0542",
-      "nilai": 2020593783,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Sungai Serayu Pegalongan - Mandirancan Tahap I",
+      "vendor_id": "vd-5035",
+      "nilai": 14400000076,
+      "tahun": 2020
     }
   ]
 }

@@ -1,0 +1,58 @@
+{
+  "id": "vd-1203",
+  "nama": "CV DAYANDARI",
+  "n_kontrak": 7,
+  "total_nilai": 4225054055,
+  "rasio_rata_rata": 0.9538,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 7,
+      "nilai": 4225054055
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Rejosari - kalijambe",
+      "agency_id": "ag-0018",
+      "nilai": 1473738000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Ruang Laboratorium Komputer dan Toilet dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 3 Bojong",
+      "agency_id": "ag-0018",
+      "nilai": 909900000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung BPP Kec. Karangadap",
+      "agency_id": "ag-0018",
+      "nilai": 555555555,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi sungai buangan pekuncen api-api",
+      "agency_id": "ag-0018",
+      "nilai": 420360000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pasar Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 374500500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban) SD Negeri Lolong",
+      "agency_id": "ag-0018",
+      "nilai": 258000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Jaringan Irigasi DI Jemono Desa Pringsurat Kec. Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 233000000,
+      "tahun": 2019
+    }
+  ]
+}

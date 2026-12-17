@@ -1,0 +1,106 @@
+{
+  "id": "vd-3669",
+  "nama": "cv.technicsi",
+  "n_kontrak": 24,
+  "total_nilai": 51118343266,
+  "rasio_rata_rata": 0.8244,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 17,
+      "nilai": 44760691568
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3900194698
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 771930000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 671320000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 608608000
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 229999000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 175600000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Pertemuan (Tahap V)",
+      "agency_id": "ag-0014",
+      "nilai": 11040000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Kaliwuluh - Deles",
+      "agency_id": "ag-0014",
+      "nilai": 9242000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelebaran Jalan Rinjani/Tengger",
+      "agency_id": "ag-0014",
+      "nilai": 5015000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Tegalan - Samben",
+      "agency_id": "ag-0014",
+      "nilai": 4906377000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Amenitas dan Atraksi Wisata Alam Bukit Sidoguro (DAK FISIK 2022)",
+      "agency_id": "ag-0014",
+      "nilai": 4622000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perkuatan Tebing Sungai Bodri (Kab. Kendal)",
+      "agency_id": "ag-0036",
+      "nilai": 2891000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Panggang-Balerante",
+      "agency_id": "ag-0014",
+      "nilai": 2800632000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Lahan Saluran Pembuang Lingkar Rowo Jombor (Bangunan Pembawa Irigasi)",
+      "agency_id": "ag-0014",
+      "nilai": 2335500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Padasklorot Kab. Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 1009194698,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Lahan Samping RSUD",
+      "agency_id": "ag-0014",
+      "nilai": 932500000,
+      "tahun": 2023
+    }
+  ]
+}

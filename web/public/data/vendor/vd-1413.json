@@ -1,0 +1,52 @@
+{
+  "id": "vd-1413",
+  "nama": "CV. FAFADIL BERKAH",
+  "n_kontrak": 6,
+  "total_nilai": 5798257964,
+  "rasio_rata_rata": 0.9376,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 6,
+      "nilai": 5798257964
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Sukorejo - Bringinsari (Tahap 5)",
+      "agency_id": "ag-0013",
+      "nilai": 1761295067,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Wonodadi - Kediten (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 1425066037,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Peningkatan Puskesmas Rowosari I ( Finishing )",
+      "agency_id": "ag-0013",
+      "nilai": 1001400000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Wonosari - Kartika Jaya (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 752000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Leban - Bandarejo",
+      "agency_id": "ag-0013",
+      "nilai": 482500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Paraan - Tanjunganom",
+      "agency_id": "ag-0013",
+      "nilai": 375996860,
+      "tahun": 2021
+    }
+  ]
+}

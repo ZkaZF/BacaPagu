@@ -1,0 +1,96 @@
+{
+  "id": "vd-0907",
+  "nama": "CV Bina Karya",
+  "n_kontrak": 20,
+  "total_nilai": 13801090558,
+  "rasio_rata_rata": 0.9442,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 11,
+      "nilai": 7860174629
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 4,
+      "nilai": 2517791265
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 1303574785
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 1249139298
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 2,
+      "nilai": 870410581
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Lingkungan Perpustakaan Daerah Kabupaten Boyolali Sumber dana DAK",
+      "agency_id": "ag-0005",
+      "nilai": 1992604591,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Margadana 7",
+      "agency_id": "ag-0035",
+      "nilai": 1361575200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Pangenrejo - Tegalrejo Lanjutan (90)",
+      "agency_id": "ag-0021",
+      "nilai": 1303574785,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Sruni-Mriyan",
+      "agency_id": "ag-0005",
+      "nilai": 935747060,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tegalgiri-Kepoh",
+      "agency_id": "ag-0005",
+      "nilai": 935356335,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi Kedung Jangan",
+      "agency_id": "ag-0005",
+      "nilai": 724830138,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI PURWODADI 01 KEC. TONJONG",
+      "agency_id": "ag-0006",
+      "nilai": 686175408,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Isolasi Rumah Singgah",
+      "agency_id": "ag-0005",
+      "nilai": 587875367,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Pembangunan Puskeswan Karangbale Larangan",
+      "agency_id": "ag-0006",
+      "nilai": 562963890,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kukusan Desa Cangkringan Kec Banyudono (DAK Penugasan)",
+      "agency_id": "ag-0005",
+      "nilai": 554026282,
+      "tahun": 2019
+    }
+  ]
+}

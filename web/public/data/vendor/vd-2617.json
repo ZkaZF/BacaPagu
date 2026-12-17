@@ -1,0 +1,64 @@
+{
+  "id": "vd-2617",
+  "nama": "CV. NORMA KARYA UTAMA",
+  "n_kontrak": 8,
+  "total_nilai": 26299479877,
+  "rasio_rata_rata": 0.9062,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 8,
+      "nilai": 26299479877
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Sidorejo - Penggung Kecamatan Tirtomoyo Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 6864548000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Slogoretno - Kembang ( DAU Fiskal) Kecamatan Jatipurno Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 4705826089,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Gemawang - Tempursari Kecamatan Ngadirojo/Sidoharjo (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 3791981056,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Slogoretno  Kembang Kecamatan Jatipurno Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3691393491,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Kerdu - Waleng Segmen 2  (DAU Fiskal) Kecamatan Ngadirojo/Girimarto Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2744889228,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Talud Ploso - Godang, Desa Genengharjo, Kecamatan Tirtomoyo Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2020108013,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Bangunan Pembuang Pengaman Sungai   Peningkatan Saluran Drainase Kali Krawang, Kelurahan Giriwono Kecamatan Wonogiri   (Bantuan Keuangan Provinsi Jawa Tengah - Bantuan Sarana Prasarana)",
+      "agency_id": "ag-0028",
+      "nilai": 1855734000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Plumbon Ds. Puloharjo, Ngadirejo Kec. Eromoko , Subkeg Rehabilitasi Jaringan Irigasi Permukaan, Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 625000000,
+      "tahun": 2022
+    }
+  ]
+}

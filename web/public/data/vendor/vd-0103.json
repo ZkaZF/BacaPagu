@@ -1,0 +1,63 @@
+{
+  "id": "vd-0103",
+  "nama": "AZKAIRA PERSADA",
+  "n_kontrak": 7,
+  "total_nilai": 5953539664,
+  "rasio_rata_rata": 0.8365,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 6,
+      "nilai": 5406638439
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 546901225
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sigentong - Semedo Kec. Kedungbanteng",
+      "agency_id": "ag-0026",
+      "nilai": 2055184759,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kramat - Plumbungan",
+      "agency_id": "ag-0026",
+      "nilai": 902426458,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyelesaian Jalingkos",
+      "agency_id": "ag-0026",
+      "nilai": 804272471,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Bojong - Sokasari",
+      "agency_id": "ag-0026",
+      "nilai": 697365793,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan RP. Suroso (lanjutan)",
+      "agency_id": "ag-0026",
+      "nilai": 556955958,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Jembatan Wanacala (Lanjutan)",
+      "agency_id": "ag-0006",
+      "nilai": 546901225,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Kali Cacaban Ruas Jalan Karngwuluh - Gembongdadi Kec. Suradadi (lanjutan)",
+      "agency_id": "ag-0026",
+      "nilai": 390433000,
+      "tahun": 2021
+    }
+  ]
+}

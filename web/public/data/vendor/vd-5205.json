@@ -1,0 +1,45 @@
+{
+  "id": "vd-5205",
+  "nama": "PT. NUSANTARA GLOBAL INOVASI",
+  "n_kontrak": 4,
+  "total_nilai": 1990140900,
+  "rasio_rata_rata": 0.9971,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1769966000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 220174900
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Alat Kantor Lainnya (Alat e-ticketing)",
+      "agency_id": "ag-0036",
+      "nilai": 872146000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin (Alat e-ticketing)",
+      "agency_id": "ag-0036",
+      "nilai": 549780000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Alat  Ticketing",
+      "agency_id": "ag-0036",
+      "nilai": 348040000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Mesin E Mobile 237 unit",
+      "agency_id": "ag-0033",
+      "nilai": 220174900,
+      "tahun": 2019
+    }
+  ]
+}

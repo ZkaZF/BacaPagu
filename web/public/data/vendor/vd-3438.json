@@ -1,0 +1,57 @@
+{
+  "id": "vd-3438",
+  "nama": "CV.SIMBAR AGUNG",
+  "n_kontrak": 6,
+  "total_nilai": 16690390331,
+  "rasio_rata_rata": 0.8698,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 4,
+      "nilai": 13713721331
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2976669000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Dinas Pangan, Pertanian dan Perikanan",
+      "agency_id": "ag-0029",
+      "nilai": 7068787577,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Puskesmas Kepil 1",
+      "agency_id": "ag-0029",
+      "nilai": 4345000593,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Loning Kragilan Kab. Purworejo (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 1896669000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi D.I TIMBANG",
+      "agency_id": "ag-0029",
+      "nilai": 1168349236,
+      "tahun": 2023
+    },
+    {
+      "nama": "Renovasi / Penambahan Ruang Puskesmas Kepil 2",
+      "agency_id": "ag-0029",
+      "nilai": 1131583925,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi  DI. Watujagir Kab. Wonosobo",
+      "agency_id": "ag-0036",
+      "nilai": 1080000000,
+      "tahun": 2022
+    }
+  ]
+}

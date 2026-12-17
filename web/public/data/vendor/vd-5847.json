@@ -1,0 +1,96 @@
+{
+  "id": "vd-5847",
+  "nama": "UMBUL SITI",
+  "n_kontrak": 11,
+  "total_nilai": 5547899318,
+  "rasio_rata_rata": 0.9305,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 6,
+      "nilai": 2575795110
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1139506355
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 891207000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 511298236
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 430092617
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsolidasi Pembangunan SPAM Desa Cawet Kecamatan Watukumpul, Desa Gendoang Kecamatan Moga, Desa Panjunan Kecamatan Petarukan Kabupaten Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 1139506355,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Irigasi Air Tanah Dalam Paket III",
+      "agency_id": "ag-0023",
+      "nilai": 1037502896,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Sukorejo",
+      "agency_id": "ag-0018",
+      "nilai": 529336000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Karanganyar Kec. Reban",
+      "agency_id": "ag-0003",
+      "nilai": 511298236,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan sumur dalam terlindungi/broncaptering Desa Labuhan Kidul Kecamatan Sluke Kab.Rembang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 430092617,
+      "tahun": 2023
+    },
+    {
+      "nama": "Prasarana Air Bersih Dsn. Randusari Ds. Plumutan Kec, Bancak",
+      "agency_id": "ag-0023",
+      "nilai": 376204590,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan sumur dalam terlindung Desa Regunung Kec. Tengaran",
+      "agency_id": "ag-0023",
+      "nilai": 373193624,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Winduaji",
+      "agency_id": "ag-0018",
+      "nilai": 361871000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih Ds. Padaan Kec. Pabelan (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 293278000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB Dsn. Gesangan Ds. Kebowan Kec. Suruh",
+      "agency_id": "ag-0023",
+      "nilai": 272585000,
+      "tahun": 2019
+    }
+  ]
+}

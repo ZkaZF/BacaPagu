@@ -1,0 +1,70 @@
+{
+  "id": "vd-2615",
+  "nama": "CV NOGO",
+  "n_kontrak": 9,
+  "total_nilai": 5439922976,
+  "rasio_rata_rata": 0.9599,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 9,
+      "nilai": 5439922976
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Banjarejo - Wonosemi - Sambonganyar - Rowobungkul Kec. Banjarejo/Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 1371325801,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kamolan - Jepangrejo - Badong Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1350923005,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kawak - Kedungbacin Kec. Todanan kab.blora",
+      "agency_id": "ag-0004",
+      "nilai": 483019540,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Dologan Kec. Japah (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 452450000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Sambonganyar - Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 447850666,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Japah - Tunjungan Kec. Japah/Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 444902735,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Gondang - Sendangrejo - Karangtengah",
+      "agency_id": "ag-0004",
+      "nilai": 350400441,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 2 Banjarejo Kec. Banjarejo (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 343054999,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Paving RT.001/006 Kelurahan Jepon Kecamatan Jepon KAB. BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 195995789,
+      "tahun": 2023
+    }
+  ]
+}

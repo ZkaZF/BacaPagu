@@ -1,22 +1,58 @@
 {
   "id": "vd-1518",
-  "nama": "PT. KARSA BAYU BANGUN PERKASA",
-  "n_kontrak": 1,
-  "total_nilai": 138444391000,
-  "rasio_rata_rata": 0.923,
+  "nama": "CV. GIGA RAHARJA PERKASA",
+  "n_kontrak": 7,
+  "total_nilai": 4197083673,
+  "rasio_rata_rata": 0.9943,
   "instansi": [
     {
-      "agency_id": "ag-0034",
-      "n": 1,
-      "nilai": 138444391000
+      "agency_id": "ag-0021",
+      "n": 7,
+      "nilai": 4197083673
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Baru RSUD Ibu Fatmawati Soekarno Kota Surakarta",
-      "agency_id": "ag-0034",
-      "nilai": 138444391000,
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Kaliwatukranggan, Desa Kaliwatukranggan, Kec. Butuh",
+      "agency_id": "ag-0021",
+      "nilai": 1120633665,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Suren Kecamatan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 840224901,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Sudorogo Kecamatan Kaligesing",
+      "agency_id": "ag-0021",
+      "nilai": 547492988,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Perdesaan (DAK) Paket 3 (Desa Sudorogo)",
+      "agency_id": "ag-0021",
+      "nilai": 527666152,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Sumber Panguripan)",
+      "agency_id": "ag-0021",
+      "nilai": 466733189,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan  Desa Kragilan",
+      "agency_id": "ag-0021",
+      "nilai": 465428000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Perdesaan (DAK) Paket 1",
+      "agency_id": "ag-0021",
+      "nilai": 228904778,
+      "tahun": 2019
     }
   ]
 }

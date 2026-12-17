@@ -1,0 +1,34 @@
+{
+  "id": "vd-4016",
+  "nama": "cv.zaky karya makmur",
+  "n_kontrak": 3,
+  "total_nilai": 915191486,
+  "rasio_rata_rata": 0.953,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 915191486
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N 2 Karangasem Kec. Bulu",
+      "agency_id": "ag-0022",
+      "nilai": 377446486,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N 1 Karangasem Kec. Bulu",
+      "agency_id": "ag-0022",
+      "nilai": 289069000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N 2 Karas Kec. Sedan",
+      "agency_id": "ag-0022",
+      "nilai": 248676000,
+      "tahun": 2021
+    }
+  ]
+}

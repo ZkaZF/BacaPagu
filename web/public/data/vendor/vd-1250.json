@@ -1,0 +1,86 @@
+{
+  "id": "vd-1250",
+  "nama": "CV.DIAMOND",
+  "n_kontrak": 13,
+  "total_nilai": 6328825177,
+  "rasio_rata_rata": 0.9418,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 8,
+      "nilai": 3449172260
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1914231917
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 965421000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kantor Mapolsek Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 965421000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bahan Baku Material BSRS paket 4",
+      "agency_id": "ag-0032",
+      "nilai": 947930940,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jelok - Polosiri",
+      "agency_id": "ag-0023",
+      "nilai": 796493097,
+      "tahun": 2021
+    },
+    {
+      "nama": "Gedung Ruang Kerja Komandan Kodim",
+      "agency_id": "ag-0032",
+      "nilai": 539216000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Gedung / Kantor Kejaksaan",
+      "agency_id": "ag-0032",
+      "nilai": 445252000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Kintelan Desa Pasekan Kec. Ambarawa - Dusun Tlogosari Desa Banyukuning Kec. Bandungan (AMB 005)",
+      "agency_id": "ag-0023",
+      "nilai": 444529000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Aula SMP Negeri 6",
+      "agency_id": "ag-0032",
+      "nilai": 414170000,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHAB RUANG BINA PRAJA GEDUNG A LANTAI I",
+      "agency_id": "ag-0023",
+      "nilai": 339760820,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pos Kesehatan Desa Tambakboyo Ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 333449000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung kantor",
+      "agency_id": "ag-0032",
+      "nilai": 306499000,
+      "tahun": 2021
+    }
+  ]
+}

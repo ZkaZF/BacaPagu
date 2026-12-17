@@ -1,0 +1,76 @@
+{
+  "id": "vd-4935",
+  "nama": "PT. INTI DELTA EKAPRANA",
+  "n_kontrak": 15,
+  "total_nilai": 11684314065,
+  "rasio_rata_rata": 0.9654,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 15,
+      "nilai": 11684314065
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Tenaga Outsourcing",
+      "agency_id": "ag-0018",
+      "nilai": 2845774051,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Tenaga Outsourcing",
+      "agency_id": "ag-0018",
+      "nilai": 1545616261,
+      "tahun": 2019
+    },
+    {
+      "nama": "JASA TENAGA KETENTRAMAN ,KETERTIBAN UMUM DAN PERLINDUNGAN MASYARAKAT",
+      "agency_id": "ag-0018",
+      "nilai": 1204012140,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Keamanan",
+      "agency_id": "ag-0018",
+      "nilai": 939109589,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Jasa Keamanan (Satpam)",
+      "agency_id": "ag-0018",
+      "nilai": 939081590,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Jasa Pelayanan Umum Kantor",
+      "agency_id": "ag-0018",
+      "nilai": 652010229,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Jasa Outsorcing",
+      "agency_id": "ag-0018",
+      "nilai": 639376549,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Tenaga Administrasi PBB",
+      "agency_id": "ag-0018",
+      "nilai": 617642520,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Jasa Pengamanan Obyek/Tempat Vital",
+      "agency_id": "ag-0018",
+      "nilai": 593158306,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Jasa Outsorcing",
+      "agency_id": "ag-0018",
+      "nilai": 470943457,
+      "tahun": 2019
+    }
+  ]
+}

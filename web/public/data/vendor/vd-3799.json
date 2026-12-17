@@ -1,0 +1,86 @@
+{
+  "id": "vd-3799",
+  "nama": "cv. tulusbaktisarana",
+  "n_kontrak": 10,
+  "total_nilai": 4408949500,
+  "rasio_rata_rata": 0.9448,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 2471974449
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 1376841876
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 560133175
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM JP Desa Pangkah",
+      "agency_id": "ag-0018",
+      "nilai": 575241700,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan tambahan Sumur Dalam Kapasitas 2,5 lt/dt Desa Widodaren Kec.Petarukan Kab.Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 560133175,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Legok Gunung",
+      "agency_id": "ag-0018",
+      "nilai": 544259000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM JP Desa Pododadi",
+      "agency_id": "ag-0018",
+      "nilai": 490151857,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan  Desa Pegandon Kec.Karangdadap",
+      "agency_id": "ag-0018",
+      "nilai": 472745208,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarpras Air Bersih Ponpes Al Fusha Kec.Kedungwuni",
+      "agency_id": "ag-0018",
+      "nilai": 389576684,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Mojo Kec. Cluwak (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 364464644,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Lundo Kec. Jaken (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 343452166,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Purwokerto Kec. Tayu (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 337275066,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Desa Gadu Kec. Gunungwungkal (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 331650000,
+      "tahun": 2022
+    }
+  ]
+}

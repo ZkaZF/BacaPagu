@@ -1,0 +1,51 @@
+{
+  "id": "vd-3356",
+  "nama": "CV SELARAS",
+  "n_kontrak": 5,
+  "total_nilai": 4913859670,
+  "rasio_rata_rata": 0.9535,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2952470944
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 1961388726
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Jepara-Keling Bts.Kab. Pati (205)",
+      "agency_id": "ag-0036",
+      "nilai": 2952470944,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Lau - Masin (67)",
+      "agency_id": "ag-0015",
+      "nilai": 678525243,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan saluran drainase/gorong-gorong jalan kesambi - bulungcangkring",
+      "agency_id": "ag-0015",
+      "nilai": 570536606,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tanjungkarang - Jati Wetan (Lanjutan)",
+      "agency_id": "ag-0015",
+      "nilai": 504118877,
+      "tahun": 2019
+    },
+    {
+      "nama": "Batu 3/5",
+      "agency_id": "ag-0015",
+      "nilai": 208208000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-0338",
+  "nama": "CV. Ahdi Jaya",
+  "n_kontrak": 4,
+  "total_nilai": 6797122160,
+  "rasio_rata_rata": 0.9764,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 6797122160
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Bangunan Gedung Kantor - Bangunan Gedung Kantor Permanen (Pembangunan Kantor Mako Polres Brebes)",
+      "agency_id": "ag-0006",
+      "nilai": 2964741460,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Mako Polres Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 1914379981,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jembatan Sungai Danu Desa Kedungoleng Kec. Paguyangan (Ruas Jalan Poros Dukuh Cipanas - Cigobang Desa Kedungoleng)",
+      "agency_id": "ag-0006",
+      "nilai": 1431810497,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Jembatan Ragatunjung",
+      "agency_id": "ag-0006",
+      "nilai": 486190222,
+      "tahun": 2019
+    }
+  ]
+}

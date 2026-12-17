@@ -1,0 +1,51 @@
+{
+  "id": "vd-4145",
+  "nama": "HOETAMA KARYA GEMILANG",
+  "n_kontrak": 5,
+  "total_nilai": 25753450367,
+  "rasio_rata_rata": 0.8952,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 22556337139
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 3197113228
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Stadion Joyokusumo (Lanjutan)",
+      "agency_id": "ag-0017",
+      "nilai": 8499999990,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud dan Peningkatan Jalan Kolam Tambat Kapal Kec. Juwana (Konsolidasi)",
+      "agency_id": "ag-0017",
+      "nilai": 6200270000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN SALURAN DRAINASE RUAS JALAN KARANGREJO - KUNIRAN KECAMATAN JUWANA/BATANGAN (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 3928396299,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE RUAS JALAN TLOGOWUNGU - BAPOH KECAMATAN TLOGOWUNGU/WEDARIJAKSA KABUPATEN PATI (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 3927670850,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan dan Saluran Pati - Tayu, cs",
+      "agency_id": "ag-0036",
+      "nilai": 3197113228,
+      "tahun": 2019
+    }
+  ]
+}

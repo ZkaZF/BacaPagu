@@ -1,0 +1,45 @@
+{
+  "id": "vd-5785",
+  "nama": "Surya Kharisma",
+  "n_kontrak": 4,
+  "total_nilai": 6003638154,
+  "rasio_rata_rata": 0.9339,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 5256891408
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 746746746
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan gedung dan bangunan - pengadaan bangunan gedung kantor",
+      "agency_id": "ag-0006",
+      "nilai": 3720280506,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tangglog - Songgom",
+      "agency_id": "ag-0006",
+      "nilai": 1049723674,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Sangkanjaya - Danareja",
+      "agency_id": "ag-0026",
+      "nilai": 746746746,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Puskesmas Kecipir Mampu Perawatan Jiwa dan Napza (Lanjutan)",
+      "agency_id": "ag-0006",
+      "nilai": 486887228,
+      "tahun": 2019
+    }
+  ]
+}

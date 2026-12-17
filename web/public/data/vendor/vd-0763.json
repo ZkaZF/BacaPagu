@@ -1,0 +1,76 @@
+{
+  "id": "vd-0763",
+  "nama": "CV. BANJAR SARI",
+  "n_kontrak": 12,
+  "total_nilai": 9672683456,
+  "rasio_rata_rata": 0.9849,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 12,
+      "nilai": 9672683456
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gebang - Tlogosono Kabupaten Purworejo (Bankeu)",
+      "agency_id": "ag-0021",
+      "nilai": 1857834319,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Ganggeng - Brenggong No. Ruas 58 Desa Ganggeng Kec. Purworejo Kab. Purworejo (Banprov)",
+      "agency_id": "ag-0021",
+      "nilai": 1487797726,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Puskesmas Ngombol (Lanjutan)",
+      "agency_id": "ag-0021",
+      "nilai": 1007563955,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin  Pengadaan Alat Kantor Lainnya (Lampu LED)",
+      "agency_id": "ag-0021",
+      "nilai": 726000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Poros Desa  Paket 5",
+      "agency_id": "ag-0021",
+      "nilai": 705192185,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Poros Desa Kebongunung, Kec. Loano, Kab. Purworejo, Kab. Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 663995167,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Selasar dan Pagar Rumah Sakit",
+      "agency_id": "ag-0021",
+      "nilai": 648437666,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 2 Maron Kecamatan Loano",
+      "agency_id": "ag-0021",
+      "nilai": 614334835,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 29 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 611277965,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Gedung SMP Negeri 19 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 597111226,
+      "tahun": 2023
+    }
+  ]
+}

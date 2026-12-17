@@ -1,0 +1,39 @@
+{
+  "id": "vd-3031",
+  "nama": "CV. QAISARA MITRA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 3136174000,
+  "rasio_rata_rata": 0.7561,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2674150000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 462024000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Alat Rumah Tangga Lainnya (Home use) - Pengadaan Interactive Flat Panel Display",
+      "agency_id": "ag-0036",
+      "nilai": 1863400000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Benih Bawang Putih 50 Ha@600 Kgx50 Ha=300 Kg Provinsi Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 810750000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Paket Pengadaan pakan lele",
+      "agency_id": "ag-0013",
+      "nilai": 462024000,
+      "tahun": 2019
+    }
+  ]
+}

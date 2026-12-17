@@ -3,8 +3,8 @@
   "nama": "Pemda Kabupaten Batang",
   "tipe": "kabupaten",
   "wilayah": "Jawa Tengah",
-  "n_paket": 58,
-  "total_nilai": 42331165557,
+  "n_paket": 360,
+  "total_nilai": 433526421566,
   "skor": 0,
   "tingkat": "rendah",
   "indikator": {
@@ -35,37 +35,57 @@
   },
   "top_vendor": [
     {
-      "vendor_id": "vd-1648",
-      "nilai": 4877777777,
-      "porsi": 0.1152,
+      "vendor_id": "vd-5688",
+      "nilai": 32722717948,
+      "porsi": 0.0755,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-5098",
+      "nilai": 18101178002,
+      "porsi": 0.0418,
       "n": 1
     },
     {
-      "vendor_id": "vd-0498",
-      "nilai": 4568470983,
-      "porsi": 0.1079,
+      "vendor_id": "vd-1945",
+      "nilai": 16679032393,
+      "porsi": 0.0385,
+      "n": 4
+    },
+    {
+      "vendor_id": "vd-4810",
+      "nilai": 13619148608,
+      "porsi": 0.0314,
       "n": 1
     },
     {
-      "vendor_id": "vd-0926",
-      "nilai": 2352802371,
-      "porsi": 0.0556,
-      "n": 5
-    },
-    {
-      "vendor_id": "vd-1549",
-      "nilai": 2311058408,
-      "porsi": 0.0546,
-      "n": 3
-    },
-    {
-      "vendor_id": "vd-0947",
-      "nilai": 2154545797,
-      "porsi": 0.0509,
-      "n": 2
+      "vendor_id": "vd-1253",
+      "nilai": 13595588017,
+      "porsi": 0.0314,
+      "n": 1
     }
   ],
   "per_tahun": [
+    {
+      "tahun": 2019,
+      "n": 84,
+      "nilai": 115022057642
+    },
+    {
+      "tahun": 2020,
+      "n": 27,
+      "nilai": 55683690535
+    },
+    {
+      "tahun": 2021,
+      "n": 119,
+      "nilai": 122159469990
+    },
+    {
+      "tahun": 2022,
+      "n": 72,
+      "nilai": 98330037842
+    },
     {
       "tahun": 2023,
       "n": 58,
@@ -74,64 +94,64 @@
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Gedung Praktek Balai Latihan Kerja Dinas Ketenagakerjaan Kabupaten Batang",
-      "vendor_id": "vd-1648",
-      "nilai": 4877777777,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Seturi Sungai Sambong Batang",
+      "vendor_id": "vd-5098",
+      "nilai": 18101178002,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Jembatan KKO Harun Desa Klidang Wetan Kecamatan Batang",
-      "vendor_id": "vd-0498",
-      "nilai": 4568470983,
-      "tahun": 2023
+      "nama": "Pembangunan GOR Indoor",
+      "vendor_id": "vd-4810",
+      "nilai": 13619148608,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan Gedung Instalasi Bedah Sentral (IBS) dan Penghubung Selasar Rawat Inap - ICU",
-      "vendor_id": "vd-0952",
-      "nilai": 1341944323,
-      "tahun": 2023
+      "nama": "Pembangunan Gor Indoor (Lanjutan)",
+      "vendor_id": "vd-1253",
+      "nilai": 13595588017,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan / Rehabilitasi - SMP Negeri 3 Tersono (Revitalisasi DAK)",
-      "vendor_id": "vd-0687",
-      "nilai": 1227269839,
-      "tahun": 2023
+      "nama": "Pembangunan Islamic Center Kab. Batang (Lanjutan)",
+      "vendor_id": "vd-5688",
+      "nilai": 12272397300,
+      "tahun": 2022
     },
     {
-      "nama": "Revitalisasi SDN Kasepuhan 06 Kec. Batang (DAK 2023)",
-      "vendor_id": "vd-1176",
-      "nilai": 1138999792,
-      "tahun": 2023
+      "nama": "Pembangunan Islamic Center Kab. Batang",
+      "vendor_id": "vd-3100",
+      "nilai": 11992039960,
+      "tahun": 2021
     },
     {
-      "nama": "Perluasan SPAM Jaringan Perpipaan Desa Pesaren Kec. Warungasem",
-      "vendor_id": "vd-1549",
-      "nilai": 1100101610,
-      "tahun": 2023
+      "nama": "Peningkatan Ruas Jalan Bandar - Tulis Kecamatan Bandar",
+      "vendor_id": "vd-5688",
+      "nilai": 10222222222,
+      "tahun": 2022
     },
     {
-      "nama": "Revitalisasi SDN Karanganyar Kec. Reban (DAK 2023)",
-      "vendor_id": "vd-0947",
-      "nilai": 1097086911,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Tulis - Batiombo Kecamatan Tulis",
+      "vendor_id": "vd-4459",
+      "nilai": 8382773424,
+      "tahun": 2021
     },
     {
-      "nama": "Revitalisasi SDN Tegalsari 03 Kec. Kandeman (DAK 2023)",
-      "vendor_id": "vd-0947",
-      "nilai": 1057458886,
-      "tahun": 2023
+      "nama": "Pembangunan Gedung ICU (DAK)",
+      "vendor_id": "vd-4551",
+      "nilai": 8127777000,
+      "tahun": 2020
     },
     {
-      "nama": "Pekerjaan perbaikan jalan rabat beton Gang Kakap Merah dan Gang Mawar Kelurahan Karangasem Utara Kec. Batang",
-      "vendor_id": "vd-0256",
-      "nilai": 1044876834,
-      "tahun": 2023
+      "nama": "Rehabilitasi dan Rekonstruksi Jalan Subah - Selokarto Kec. Subah",
+      "vendor_id": "vd-2771",
+      "nilai": 6925880063,
+      "tahun": 2022
     },
     {
-      "nama": "Pemeliharaan Jalan Blado - Kambangan",
-      "vendor_id": "vd-1407",
-      "nilai": 988452518,
-      "tahun": 2023
+      "nama": "Rehabilitasi dan Rekonstruksi Jl. Bandar - Limpung Kec. Bandar",
+      "vendor_id": "vd-1945",
+      "nilai": 6872006257,
+      "tahun": 2022
     }
   ]
 }

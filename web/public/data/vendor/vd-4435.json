@@ -1,0 +1,51 @@
+{
+  "id": "vd-4435",
+  "nama": "PRIMA DUTA KENCANA",
+  "n_kontrak": 5,
+  "total_nilai": 22551661142,
+  "rasio_rata_rata": 0.8566,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 11823633062
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 10728028080
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Jepara - Kedungmalang - Pecangaan (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 5940157190,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN JUGO - SUMBEREJO (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 5829218498,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN JEPARA - KEDUNGMALANG - PECANGAAN (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 4787870890,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN PAREN - WELAHAN (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 3065787709,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Keongsari - Blebak",
+      "agency_id": "ag-0010",
+      "nilai": 2928626855,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,22 +1,84 @@
 {
   "id": "vd-1583",
-  "nama": "TECTONIA GRANDIS, PT",
-  "n_kontrak": 1,
-  "total_nilai": 28569658419,
-  "rasio_rata_rata": 0.974,
+  "nama": "CV. GUNUNG JATI",
+  "n_kontrak": 8,
+  "total_nilai": 9102917159,
+  "rasio_rata_rata": 0.8251,
   "instansi": [
     {
-      "agency_id": "ag-0028",
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 4410174152
+    },
+    {
+      "agency_id": "ag-0025",
       "n": 1,
-      "nilai": 28569658419
+      "nilai": 1797478000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1088000039
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 984030968
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 823234000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jalan Sukoharjo - Hargosari (Dana DAK) Kecamatan Tirtomoyo Kabupaten Wonogiri",
-      "agency_id": "ag-0028",
-      "nilai": 28569658419,
-      "tahun": 2023
+      "nama": "Rehabilitasi Gedung Koramil Grogol",
+      "agency_id": "ag-0025",
+      "nilai": 1797478000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Karangmalang - Getassrabi",
+      "agency_id": "ag-0015",
+      "nilai": 1243340484,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran / Drainase dan Trotoar Jl. Pemuda Kabupaten Kudus (Bangub)",
+      "agency_id": "ag-0015",
+      "nilai": 1232343520,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Piji",
+      "agency_id": "ag-0015",
+      "nilai": 1228746473,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor Pembangunan Gedung Sekber (Lanjutan)",
+      "agency_id": "ag-0034",
+      "nilai": 1088000039,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi Pasar Satrio Wibowo",
+      "agency_id": "ag-0033",
+      "nilai": 984030968,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kayen - Tambakromo, Kec. Kayen/ Tambakromo ( DID )",
+      "agency_id": "ag-0017",
+      "nilai": 823234000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas, Pembangunan Ruang Unit Kesehatan dan Pembangunan Jamban SD 2 GARUNG KIDUL",
+      "agency_id": "ag-0015",
+      "nilai": 705743675,
+      "tahun": 2021
     }
   ]
 }

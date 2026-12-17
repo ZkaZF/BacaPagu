@@ -1,0 +1,86 @@
+{
+  "id": "vd-3125",
+  "nama": "CV. RESTU BUMI",
+  "n_kontrak": 11,
+  "total_nilai": 9996178400,
+  "rasio_rata_rata": 0.9656,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 4754773619
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 2623517030
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 4,
+      "nilai": 2617887751
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Besani Limbangan kec. Leksonono no Ruas 245",
+      "agency_id": "ag-0029",
+      "nilai": 2449811778,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung PKK",
+      "agency_id": "ag-0029",
+      "nilai": 1435701100,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan saluran drainase jalan mlati kidul - gulang",
+      "agency_id": "ag-0015",
+      "nilai": 1172157275,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi Pasar Gemolong ( Fisik Bangunan Pasar Gemolong )",
+      "agency_id": "ag-0024",
+      "nilai": 896280323,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SMP N 2 Kepil",
+      "agency_id": "ag-0029",
+      "nilai": 869260741,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Brambang - Wonorejo (Lanjutan)",
+      "agency_id": "ag-0024",
+      "nilai": 810732690,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Mushola, Kantin dan Ruang Tunggu",
+      "agency_id": "ag-0015",
+      "nilai": 707508800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Cengklik - Sukodono",
+      "agency_id": "ag-0024",
+      "nilai": 466194797,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembuatan TPS 3R Karang Tengah",
+      "agency_id": "ag-0024",
+      "nilai": 450309220,
+      "tahun": 2020
+    },
+    {
+      "nama": "pembangunan saluran drainase/gorong-gorong jalan jepang pakis - loram wetan",
+      "agency_id": "ag-0015",
+      "nilai": 376597780,
+      "tahun": 2019
+    }
+  ]
+}

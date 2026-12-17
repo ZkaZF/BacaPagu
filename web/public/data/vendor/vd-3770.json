@@ -1,0 +1,73 @@
+{
+  "id": "vd-3770",
+  "nama": "CV TRI LIA UTAMA",
+  "n_kontrak": 7,
+  "total_nilai": 3936108502,
+  "rasio_rata_rata": 0.8801,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 4,
+      "nilai": 2511197900
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 641526043
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 551722557
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 231662002
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Ruang Kelas SMPN 14",
+      "agency_id": "ag-0035",
+      "nilai": 1167067200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Normalisasi Saluran Melati Tembus SMA 1",
+      "agency_id": "ag-0035",
+      "nilai": 771714900,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KARANGMAJA KECAMATAN BANJARHARJO",
+      "agency_id": "ag-0006",
+      "nilai": 641526043,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase ROB Desa Pecakaran",
+      "agency_id": "ag-0018",
+      "nilai": 551722557,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Krandon 4",
+      "agency_id": "ag-0035",
+      "nilai": 287724800,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket 4 - Pembangunan Saluran Jl. Cempaka RW 01",
+      "agency_id": "ag-0035",
+      "nilai": 284691000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Berat  Ruang Kelas TK Pembina Slawi. (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 231662002,
+      "tahun": 2021
+    }
+  ]
+}

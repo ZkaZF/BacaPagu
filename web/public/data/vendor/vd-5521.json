@@ -1,0 +1,91 @@
+{
+  "id": "vd-5521",
+  "nama": "PT.TIDAR JAYA PERKASA",
+  "n_kontrak": 10,
+  "total_nilai": 10828906155,
+  "rasio_rata_rata": 0.9111,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 7099649749
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 1800087851
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 1797708380
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 131460175
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Jasa Tenaga Outsourching",
+      "agency_id": "ag-0018",
+      "nilai": 6330103860,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Jasa Keamanan Kantor",
+      "agency_id": "ag-0021",
+      "nilai": 955305842,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengelolaan Keamanan Kantor",
+      "agency_id": "ag-0021",
+      "nilai": 844782009,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja jasa keamanan rusun",
+      "agency_id": "ag-0034",
+      "nilai": 834995424,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Jasa Outsorcing",
+      "agency_id": "ag-0018",
+      "nilai": 513467610,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Keamanan Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 406220228,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Kemanan Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 349757612,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Tenaga Outsourching",
+      "agency_id": "ag-0018",
+      "nilai": 256078279,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan outsourching Jasa Tenaga Keamanan",
+      "agency_id": "ag-0034",
+      "nilai": 206735116,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Pakaian Dinas Harian (Bahan)",
+      "agency_id": "ag-0017",
+      "nilai": 131460175,
+      "tahun": 2019
+    }
+  ]
+}

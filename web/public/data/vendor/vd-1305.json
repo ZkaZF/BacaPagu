@@ -1,0 +1,40 @@
+{
+  "id": "vd-1305",
+  "nama": "CV. DUA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 3186428115,
+  "rasio_rata_rata": 0.8653,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 4,
+      "nilai": 3186428115
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Karanggayam  Kebakalan",
+      "agency_id": "ag-0012",
+      "nilai": 2328350419,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan D.I. Genyong Paladadi Ds. Seboro Kec. Sadang (25 Ha),Pemeliharaan D.I. Bangkong Ds. Karangkemiri Kec. Karanganyar (15 Ha)",
+      "agency_id": "ag-0012",
+      "nilai": 333358931,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan drainase pasar sruni",
+      "agency_id": "ag-0012",
+      "nilai": 272894881,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Muara Kali Rangkah Desa Rangkah Kecamatan Buayan",
+      "agency_id": "ag-0012",
+      "nilai": 251823884,
+      "tahun": 2019
+    }
+  ]
+}

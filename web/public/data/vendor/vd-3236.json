@@ -1,0 +1,46 @@
+{
+  "id": "vd-3236",
+  "nama": "CV. SAMDO EKA JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 4896463244,
+  "rasio_rata_rata": 0.9783,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 5,
+      "nilai": 4896463244
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Ruas Jalan Tegaljeruk   Beji Kec. Pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 1967674894,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas jalan Punggelan Jembangan Kec. Punggelan",
+      "agency_id": "ag-0001",
+      "nilai": 1478995943,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Srengseng Desa Sikumpul Kec. Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 579371036,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Bedana I Desa Bedana Kec. Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 483550565,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Busung Desa Tribuana Kec. Punggelan",
+      "agency_id": "ag-0001",
+      "nilai": 386870806,
+      "tahun": 2020
+    }
+  ]
+}

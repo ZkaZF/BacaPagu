@@ -1,0 +1,55 @@
+{
+  "id": "vd-4358",
+  "nama": "MITRA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 2868203855,
+  "rasio_rata_rata": 0.8555,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1158749600
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 1037654005
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 416952800
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 254847450
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Tender Makan Minuman Pasien Bahan Makanan Kering Paket I RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2022",
+      "agency_id": "ag-0036",
+      "nilai": 1158749600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bahan Pangan Kering (Makanan Pasien) dan Bahan Pangan Kering Pegawai RSUD Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 1037654005,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja bahan laboratorium kegiatan penunjang operasional laboratorium kesehatan (Lelang Umum)",
+      "agency_id": "ag-0014",
+      "nilai": 416952800,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Material Padas (quarry terkirim lokasi)",
+      "agency_id": "ag-0033",
+      "nilai": 254847450,
+      "tahun": 2020
+    }
+  ]
+}

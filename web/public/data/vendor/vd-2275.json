@@ -1,0 +1,39 @@
+{
+  "id": "vd-2275",
+  "nama": "CV MANDIRI CIPTA SARANA",
+  "n_kontrak": 3,
+  "total_nilai": 2461849562,
+  "rasio_rata_rata": 0.9642,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 1534183133
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 927666429
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan Rehabilitasi SDN Wringinputih 01 Bergas (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 1223609133,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Lab. Kesmavet Magelang (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 927666429,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan TPS 3R kec. Tuntang",
+      "agency_id": "ag-0023",
+      "nilai": 310574000,
+      "tahun": 2019
+    }
+  ]
+}

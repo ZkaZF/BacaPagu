@@ -1,0 +1,39 @@
+{
+  "id": "vd-3722",
+  "nama": "CV. TINO TRIPUTRA",
+  "n_kontrak": 3,
+  "total_nilai": 2031507364,
+  "rasio_rata_rata": 0.9319,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 1553028400
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 478478964
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyandang Masalah Kesejahteraan Sosial dan Rentan Sosial yang Mendapatkan Penyediaan Permakanan",
+      "agency_id": "ag-0010",
+      "nilai": 924779400,
+      "tahun": 2022
+    },
+    {
+      "nama": "Lanjutan Pembangunan Lapangan Hockey",
+      "agency_id": "ag-0010",
+      "nilai": 628249000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Lapangan Voli SMP 1 Undaan",
+      "agency_id": "ag-0015",
+      "nilai": 478478964,
+      "tahun": 2023
+    }
+  ]
+}

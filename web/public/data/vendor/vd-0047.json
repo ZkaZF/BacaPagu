@@ -1,44 +1,68 @@
 {
   "id": "vd-0047",
-  "nama": "Bintang Toedjoe",
-  "n_kontrak": 4,
-  "total_nilai": 6961850400,
-  "rasio_rata_rata": 0.8936,
+  "nama": "ALIN KARYA SAPTA",
+  "n_kontrak": 8,
+  "total_nilai": 4929042945,
+  "rasio_rata_rata": 0.9514,
   "instansi": [
     {
       "agency_id": "ag-0024",
-      "n": 3,
-      "nilai": 5792950400
+      "n": 7,
+      "nilai": 4376544945
     },
     {
-      "agency_id": "ag-0009",
+      "agency_id": "ag-0028",
       "n": 1,
-      "nilai": 1168900000
+      "nilai": 552498000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar - Hibah Peternakan (Sapi)",
+      "nama": "Rekonstruksi Jalan Muneng - Tanggulrejo",
       "agency_id": "ag-0024",
-      "nilai": 4435994400,
+      "nilai": 2753769000,
       "tahun": 2023
     },
     {
-      "nama": "Pengadaan Ternak Kambing Jawarandu",
-      "agency_id": "ag-0009",
-      "nilai": 1168900000,
+      "nama": "Belanja Hibah Perluasan SPAM Desa Bakalan Kecamatan Purwantoro",
+      "agency_id": "ag-0028",
+      "nilai": 552498000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jaringan Air Minum Lainnya (Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Karanganyar, Kecamatan Sambungmacan)",
+      "agency_id": "ag-0024",
+      "nilai": 291485945,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jaringan Air Minum Lainnya (Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Tlogotirto, Kecamatan Sumberlawang)",
+      "agency_id": "ag-0024",
+      "nilai": 290972000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jaringan Air Minum Lainnya (Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Jatibatur, Kecamatan Gemolong)",
+      "agency_id": "ag-0024",
+      "nilai": 289528000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jaringan Air Minum Lainnya (Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Kecik, Kecamatan Tanon)",
+      "agency_id": "ag-0024",
+      "nilai": 289226000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Kedawung, Kecamatan Mondokan",
+      "agency_id": "ag-0024",
+      "nilai": 244381000,
       "tahun": 2023
     },
     {
-      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar - Hibah Peternakan (Kambing)",
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Karangudi, Kecamatan Ngrampal",
       "agency_id": "ag-0024",
-      "nilai": 1135056000,
-      "tahun": 2023
-    },
-    {
-      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga Nirlaba, Sukarela dan Sosial yang Telah Memiliki Surat Keterangan Terdaftar - Hibah Peternakan (Kambing/Domba Perubahan)",
-      "agency_id": "ag-0024",
-      "nilai": 221900000,
+      "nilai": 217183000,
       "tahun": 2023
     }
   ]

@@ -1,0 +1,51 @@
+{
+  "id": "vd-0058",
+  "nama": "Aneka Tata Sarana",
+  "n_kontrak": 5,
+  "total_nilai": 50045600911,
+  "rasio_rata_rata": 0.9203,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 45960210035
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 4085390876
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Mapolres Pati",
+      "agency_id": "ag-0017",
+      "nilai": 18988888888,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Turap Dermaga Tambat Kapal",
+      "agency_id": "ag-0017",
+      "nilai": 12879999901,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan Guyangan - Glonggong Kec. Pati/Jakenan Kab. Pati (Bantuan Sarana Prasarana Prov Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 11600600797,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Drainase Ruas Jalan Galonan - Jalan Ketanggi Kec. Rembang Kabupaten Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 4085390876,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gudang Garam Nasional",
+      "agency_id": "ag-0017",
+      "nilai": 2490720449,
+      "tahun": 2019
+    }
+  ]
+}

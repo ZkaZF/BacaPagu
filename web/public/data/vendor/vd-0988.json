@@ -1,0 +1,84 @@
+{
+  "id": "vd-0988",
+  "nama": "cv. budi karya cipta",
+  "n_kontrak": 8,
+  "total_nilai": 5364043348,
+  "rasio_rata_rata": 0.9554,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 3044616209
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 903243908
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 698590671
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 401235650
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 316356910
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan dan Pemasangan Jaringan Pipa Sambungan Rumah Air Bersih Program Hibah Air Minum Perkotaan Wilayah Cabang Barat Tahun 2021 Perumda Air Minum Purwa Tirta Dharma Kabupaten Grobogan Tahun 2021",
+      "agency_id": "ag-0009",
+      "nilai": 2280881707,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Bejen Kecamatan Bejen",
+      "agency_id": "ag-0027",
+      "nilai": 903243908,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Gerit Kec. Cluwak (DAK-Reguler)",
+      "agency_id": "ag-0017",
+      "nilai": 480673322,
+      "tahun": 2022
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Rowosari Kecamatan Gubug (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 476766126,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM JP Lambanggelun",
+      "agency_id": "ag-0018",
+      "nilai": 401235650,
+      "tahun": 2022
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur DalamTerlindungi/Brocaptering Desa Rogomulyo Kec. Kaliwungu",
+      "agency_id": "ag-0023",
+      "nilai": 316356910,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Kebonagung Kec. Tegowanu (DAK 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 286968376,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Sumbersari Kec. Kayen (DAK-Penugasan)",
+      "agency_id": "ag-0017",
+      "nilai": 217917349,
+      "tahun": 2019
+    }
+  ]
+}

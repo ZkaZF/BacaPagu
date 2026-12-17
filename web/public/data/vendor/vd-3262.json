@@ -1,0 +1,34 @@
+{
+  "id": "vd-3262",
+  "nama": "CV. SAPTA ARGA",
+  "n_kontrak": 3,
+  "total_nilai": 1044385852,
+  "rasio_rata_rata": 0.9077,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 3,
+      "nilai": 1044385852
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Bendung dan Saluran Irigasi D.I. Suruh",
+      "agency_id": "ag-0016",
+      "nilai": 432000152,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Taman Bacaan Masyarakat SKB (DAK)",
+      "agency_id": "ag-0016",
+      "nilai": 325998485,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Dusun Prambanan - Sobodukuh Desa Japan Kec. Tegalrejo",
+      "agency_id": "ag-0016",
+      "nilai": 286387215,
+      "tahun": 2023
+    }
+  ]
+}

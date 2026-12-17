@@ -1,0 +1,44 @@
+{
+  "id": "vd-0741",
+  "nama": "CV. BANGUN KARYA GEMILANG",
+  "n_kontrak": 3,
+  "total_nilai": 3801619725,
+  "rasio_rata_rata": 0.8404,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 2181608484
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 1163107000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 456904241
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Accsesories Sambungan Rumah Air Bersih Program Air Minum Perkotaan",
+      "agency_id": "ag-0009",
+      "nilai": 2181608484,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Barang Aksesoris Sambungan Rumah Air Bersih Program Hibah Air Minum Perkotaan",
+      "agency_id": "ag-0018",
+      "nilai": 1163107000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Wates - Larikrejo",
+      "agency_id": "ag-0015",
+      "nilai": 456904241,
+      "tahun": 2019
+    }
+  ]
+}

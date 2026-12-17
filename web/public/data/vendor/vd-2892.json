@@ -1,0 +1,40 @@
+{
+  "id": "vd-2892",
+  "nama": "PURNAMA JAYA CV",
+  "n_kontrak": 4,
+  "total_nilai": 3096995545,
+  "rasio_rata_rata": 0.9546,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 3096995545
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pengkol - Bendungan R.79 (DAK Bidang Jalan 2021)",
+      "agency_id": "ag-0009",
+      "nilai": 1926655870,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Trotoar Jl. Gatot subroto",
+      "agency_id": "ag-0009",
+      "nilai": 473269486,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS SDN 4 NGRAJI KEC. PURWODADI (DAU)",
+      "agency_id": "ag-0009",
+      "nilai": 446130189,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Lingkungan Menuju Makam Eden",
+      "agency_id": "ag-0009",
+      "nilai": 250940000,
+      "tahun": 2022
+    }
+  ]
+}

@@ -1,28 +1,52 @@
 {
   "id": "vd-0569",
-  "nama": "CV. JATI MULYO",
-  "n_kontrak": 2,
-  "total_nilai": 9657857558,
-  "rasio_rata_rata": 0.9345,
+  "nama": "cv arlin mulia jaya",
+  "n_kontrak": 6,
+  "total_nilai": 2409802650,
+  "rasio_rata_rata": 0.9912,
   "instansi": [
     {
-      "agency_id": "ag-0028",
-      "n": 2,
-      "nilai": 9657857558
+      "agency_id": "ag-0012",
+      "n": 6,
+      "nilai": 2409802650
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jalan Sejati - Bayemharjo (Dana DAK) Kecamatan Giriwoyo/Giritontro Kabupaten Wonogiri",
-      "agency_id": "ag-0028",
-      "nilai": 7677857558,
-      "tahun": 2023
+      "nama": "Pengadaan Bibit Unggul Sapi PO",
+      "agency_id": "ag-0012",
+      "nilai": 633600000,
+      "tahun": 2019
     },
     {
-      "nama": "Pemeliharaan Berkala Jalan Klumpit - Batas Karanganyar  (DAU Fiskal) Kecamatan Wonogiri Kabupaten Wonogiri",
-      "agency_id": "ag-0028",
-      "nilai": 1980000000,
-      "tahun": 2023
+      "nama": "Pengadaan Pestisida Nabati Corporate Farming, Demfarm Jagung, Demfarm Padi, dan Rintisan Padi Organik",
+      "agency_id": "ag-0012",
+      "nilai": 511981250,
+      "tahun": 2021
+    },
+    {
+      "nama": "Hibah Gabah Pengisian Lumbung Pangan Masyarakat",
+      "agency_id": "ag-0012",
+      "nilai": 456768000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Gabah Lembaga Distribusi Pangan Masyarakat (LDPM) Tahap Penumbuhan",
+      "agency_id": "ag-0012",
+      "nilai": 327470000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Suku Cadang Kendaraan Bermotor Hadiah Pemacu Pelunasan PBB",
+      "agency_id": "ag-0012",
+      "nilai": 250965000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Hibah bibit/ benih tanaman dan saprotan untuk pemanfaatan pekarangan",
+      "agency_id": "ag-0012",
+      "nilai": 229018400,
+      "tahun": 2022
     }
   ]
 }

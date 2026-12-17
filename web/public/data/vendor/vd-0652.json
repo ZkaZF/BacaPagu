@@ -1,27 +1,33 @@
 {
   "id": "vd-0652",
-  "nama": "CV. KURNIA JAYA",
-  "n_kontrak": 2,
-  "total_nilai": 9771001000,
-  "rasio_rata_rata": 0.984,
+  "nama": "CV. ASTANA GUMILANG",
+  "n_kontrak": 3,
+  "total_nilai": 717147047,
+  "rasio_rata_rata": 0.973,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 2,
-      "nilai": 9771001000
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 717147047
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Jalan Majenang - Gani - Belukan KAB. SRAGEN",
-      "agency_id": "ag-0024",
-      "nilai": 7326001000,
+      "nama": "Revitalisasi SDN 1 Bayem Kecamatan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 254170948,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Towo - Pule KAB. SRAGEN",
-      "agency_id": "ag-0024",
-      "nilai": 2445000000,
+      "nama": "Rehabilitasi Ruang Kelas SDN Botorejo Kecamatan Bayan",
+      "agency_id": "ag-0021",
+      "nilai": 231612209,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Kuwurejo Kecamatan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 231363890,
       "tahun": 2023
     }
   ]

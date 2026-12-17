@@ -1,0 +1,46 @@
+{
+  "id": "vd-3497",
+  "nama": "CV SOFA MARWA",
+  "n_kontrak": 5,
+  "total_nilai": 4748055474,
+  "rasio_rata_rata": 0.9597,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 4748055474
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN NGABUL - RAGUKLAMPITAN KEC. BATEALIT KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1498999000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Ngabul - Raguklampitan (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1498985005,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Desa Damarjati Kec. Kalinyamatan Jepara (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 659440233,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi  sedang/berat ruang kelas  SMPN 1 Batealit(DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 593122164,
+      "tahun": 2022
+    },
+    {
+      "nama": "Lanjutan Pelebaran / Drainase Jalan Poros Ngasem - Ngabul Kab. Jepara (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 497509072,
+      "tahun": 2020
+    }
+  ]
+}

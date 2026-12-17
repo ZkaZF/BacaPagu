@@ -1,0 +1,34 @@
+{
+  "id": "vd-2015",
+  "nama": "CV KEDU MAS",
+  "n_kontrak": 3,
+  "total_nilai": 2879057388,
+  "rasio_rata_rata": 0.9324,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 2879057388
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kadar Dan Jalan Tembus Kadar",
+      "agency_id": "ag-0027",
+      "nilai": 1274567515,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Kranggan - Klepu (M)",
+      "agency_id": "ag-0027",
+      "nilai": 944379783,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Pemeliharaan Berkala Jalan Kandangan - Rowoseneng (M)",
+      "agency_id": "ag-0027",
+      "nilai": 660110090,
+      "tahun": 2023
+    }
+  ]
+}

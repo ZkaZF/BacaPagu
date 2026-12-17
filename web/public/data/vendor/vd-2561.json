@@ -1,0 +1,46 @@
+{
+  "id": "vd-2561",
+  "nama": "CV. NAHL LESTARI",
+  "n_kontrak": 5,
+  "total_nilai": 7264878577,
+  "rasio_rata_rata": 0.9844,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 5,
+      "nilai": 7264878577
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Pasar Gladag",
+      "agency_id": "ag-0013",
+      "nilai": 2985000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyempurnaan dan penataan gedung perpustakaan daerah lanjutan",
+      "agency_id": "ag-0013",
+      "nilai": 2944388500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Pelayanan SKCK Polres Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 679000077,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Korowelangkulon Kecamatan Cepiring",
+      "agency_id": "ag-0013",
+      "nilai": 366420000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer SDN Medono Kecamatan Boja",
+      "agency_id": "ag-0013",
+      "nilai": 290070000,
+      "tahun": 2021
+    }
+  ]
+}

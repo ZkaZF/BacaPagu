@@ -1,0 +1,68 @@
+{
+  "id": "vd-5068",
+  "nama": "PT. LUVINA PADMA PERSADA",
+  "n_kontrak": 7,
+  "total_nilai": 2294352852,
+  "rasio_rata_rata": 0.9698,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 1204252851
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 892440320
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 197659681
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Pengemudi",
+      "agency_id": "ag-0034",
+      "nilai": 582008439,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Kebersihan Kantor dan Tenaga Lainnya",
+      "agency_id": "ag-0018",
+      "nilai": 438053299,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Cleaning Service Rusunawa",
+      "agency_id": "ag-0034",
+      "nilai": 310431881,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Tenaga Outsourcing",
+      "agency_id": "ag-0018",
+      "nilai": 304023720,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Tenaga Outsourching",
+      "agency_id": "ag-0018",
+      "nilai": 252894840,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyediaan Jasa Tenaga Outsourcing Kebersihan Kantor dan Tenaga Lainnya",
+      "agency_id": "ag-0018",
+      "nilai": 209280992,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Tenaga Outsourcing Kebersihan UPPD Kota Tegal",
+      "agency_id": "ag-0036",
+      "nilai": 197659681,
+      "tahun": 2019
+    }
+  ]
+}

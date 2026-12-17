@@ -1,0 +1,34 @@
+{
+  "id": "vd-2960",
+  "nama": "CV. PUTRA LANGGENG JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 989796036,
+  "rasio_rata_rata": 0.8815,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 989796036
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Jambu Lintang Desa Gemuh Kec. Pecalungan",
+      "agency_id": "ag-0003",
+      "nilai": 394240593,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Lanjutan Drainase dan Trotoar dari Sebelah Utara Masjid Jami Roudlatul Muttaqin sampai depan MTs. Nurussalam Kec. Tersono",
+      "agency_id": "ag-0003",
+      "nilai": 357774099,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Mendolo Desa Padomasan Kecamatan Reban",
+      "agency_id": "ag-0003",
+      "nilai": 237781344,
+      "tahun": 2021
+    }
+  ]
+}

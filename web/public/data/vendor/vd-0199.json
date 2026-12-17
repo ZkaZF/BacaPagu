@@ -1,0 +1,72 @@
+{
+  "id": "vd-0199",
+  "nama": "CIPTA GRAHA",
+  "n_kontrak": 6,
+  "total_nilai": 16967405285,
+  "rasio_rata_rata": 0.8439,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 8122750074
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 4360196215
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 2206366029
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1181073967
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 1097019000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karanganyar-Tawangmangu",
+      "agency_id": "ag-0036",
+      "nilai": 8122750074,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kerjo - Gempolan",
+      "agency_id": "ag-0011",
+      "nilai": 3106197985,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Tanon - Tempelrejo",
+      "agency_id": "ag-0024",
+      "nilai": 2206366029,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Baturan - Klodran",
+      "agency_id": "ag-0011",
+      "nilai": 1253998230,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket IV",
+      "agency_id": "ag-0034",
+      "nilai": 1181073967,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Dalam Kota Sukoharjo",
+      "agency_id": "ag-0025",
+      "nilai": 1097019000,
+      "tahun": 2020
+    }
+  ]
+}

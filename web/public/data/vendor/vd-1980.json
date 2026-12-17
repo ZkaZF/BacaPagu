@@ -1,0 +1,46 @@
+{
+  "id": "vd-1980",
+  "nama": "CV. KARYA PUTSEGA",
+  "n_kontrak": 5,
+  "total_nilai": 2176660401,
+  "rasio_rata_rata": 0.8901,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 2176660401
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kuripan - Jangrana(34)(Kesugihan)",
+      "agency_id": "ag-0007",
+      "nilai": 485857892,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Jayawijaya Kec. Cilacap Tengah",
+      "agency_id": "ag-0007",
+      "nilai": 464500440,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan  Karangmangu - Bangkal (Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 445000673,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Saluran Pembuang Sadrana CS (Saluran Pembuang Ciglagah (619), Saluran Pembuang Keji (632), Saluran Pembuang Pasalakan (656), Saluran Pembuang Kebonmanis (626), Saluran Pembuang Sadrana (616)) Kec.Cilacap Utara",
+      "agency_id": "ag-0007",
+      "nilai": 395700516,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi/Pemeliharaan Saluran Pembuang Keji Gumilir (Jl. Nakula) Desa Gumilir Kecamatan Cilacap Utara",
+      "agency_id": "ag-0007",
+      "nilai": 385600880,
+      "tahun": 2020
+    }
+  ]
+}

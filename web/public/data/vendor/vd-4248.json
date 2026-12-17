@@ -1,0 +1,69 @@
+{
+  "id": "vd-4248",
+  "nama": "KARYA MANDIRI JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 7331965615,
+  "rasio_rata_rata": 0.9443,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 7,
+      "nilai": 5493984075
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1837981540
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Negeri 1 Boyolali Kab. Boyolali dan SMK Muhammadiyah 3 Klaten Utara Kab. Klaten",
+      "agency_id": "ag-0036",
+      "nilai": 1837981540,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Pembangunan Monumen Tanah Air Penataan Kawasan Budaya Gunung Tidar",
+      "agency_id": "ag-0030",
+      "nilai": 1106934922,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Pembangunan Monumen",
+      "agency_id": "ag-0030",
+      "nilai": 1071435293,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Tidar Selatan (6 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 1042322903,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya - Pengadaan/Pemeliharaan/Rehabilitasi Sarana dan Prasarana dalam Pengelolaan Kawasan Wisata Strategis Pariwisata Kabupaten/Kota",
+      "agency_id": "ag-0030",
+      "nilai": 818727035,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pagar Mengelilingi Gedung (Rusunawa Wates)",
+      "agency_id": "ag-0030",
+      "nilai": 699299704,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi Ruang Laboratorium-Sub Kegiatan Rehabilitasi Sedang/Berat Laboratorium SMP Negeri 13",
+      "agency_id": "ag-0030",
+      "nilai": 484429634,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan tempat parkir Pengadaan Sarana dan Prasarana Pendukung Gedung Kantor atau Bangunan Lainnya",
+      "agency_id": "ag-0030",
+      "nilai": 270834584,
+      "tahun": 2021
+    }
+  ]
+}

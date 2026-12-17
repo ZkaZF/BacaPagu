@@ -1,0 +1,76 @@
+{
+  "id": "vd-3945",
+  "nama": "CV. WIDYA PUTRA",
+  "n_kontrak": 10,
+  "total_nilai": 7669596512,
+  "rasio_rata_rata": 0.9681,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 10,
+      "nilai": 7669596512
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 20 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 1663868534,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 14 Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 1599473383,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kalisemo (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 1188124288,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Tuk Gunting (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 818497289,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SDN 2 Tlogorejoguwo Kecamatan Kaligesing",
+      "agency_id": "ag-0021",
+      "nilai": 509834492,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN 1 Tlogorejoguwo Kecamatan Kaligesing",
+      "agency_id": "ag-0021",
+      "nilai": 473292492,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Material UPT Pemeliharaan Jalan dan Irigasi Wilayah Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 423436970,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material UPT Pemeliharaan Jalan dan Irigasi Wilayah Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 400597692,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Gusti Ngisor (Rehabilitasi Saluran Primer)",
+      "agency_id": "ag-0021",
+      "nilai": 341866676,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material UPT Pemeliharaan Jalan dan Irigasi Wilayah Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 250604696,
+      "tahun": 2019
+    }
+  ]
+}

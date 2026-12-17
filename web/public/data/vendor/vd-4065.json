@@ -1,0 +1,64 @@
+{
+  "id": "vd-4065",
+  "nama": "DUTA PERKASA",
+  "n_kontrak": 8,
+  "total_nilai": 4132142848,
+  "rasio_rata_rata": 0.8935,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 8,
+      "nilai": 4132142848
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Bendung Irigasi Doyo Makmur",
+      "agency_id": "ag-0027",
+      "nilai": 894716582,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 2 Selopampang",
+      "agency_id": "ag-0027",
+      "nilai": 839252611,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI TLILIR",
+      "agency_id": "ag-0027",
+      "nilai": 781800663,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Lingkar Utama Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 577321442,
+      "tahun": 2019
+    },
+    {
+      "nama": "Renovasi Ruang Multifungsi, Lab. Mini, Pembangunan Green House dan Sarana Pendukungnya BPP Jumo",
+      "agency_id": "ag-0027",
+      "nilai": 305992190,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sidawung",
+      "agency_id": "ag-0027",
+      "nilai": 257608921,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Sedawe",
+      "agency_id": "ag-0027",
+      "nilai": 240251352,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kedung Gombak",
+      "agency_id": "ag-0027",
+      "nilai": 235199087,
+      "tahun": 2020
+    }
+  ]
+}

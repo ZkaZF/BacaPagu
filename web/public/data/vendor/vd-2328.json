@@ -1,0 +1,51 @@
+{
+  "id": "vd-2328",
+  "nama": "CV. MAULA",
+  "n_kontrak": 5,
+  "total_nilai": 4695066984,
+  "rasio_rata_rata": 0.8795,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 3352691335
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1342375649
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Terminal tipe B Purbalingga",
+      "agency_id": "ag-0036",
+      "nilai": 1342375649,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan jalan, saluran dan kolam minapolitan kecamatan gunungpati",
+      "agency_id": "ag-0033",
+      "nilai": 1234564651,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cumi Cumi Raya Kel. Bandarharjo Kec. Semarang Utara",
+      "agency_id": "ag-0033",
+      "nilai": 1226991552,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan dan Perawatan Taman Wilayah VI",
+      "agency_id": "ag-0033",
+      "nilai": 445580880,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan dan Perawatan Taman Wilayah I",
+      "agency_id": "ag-0033",
+      "nilai": 445554252,
+      "tahun": 2019
+    }
+  ]
+}

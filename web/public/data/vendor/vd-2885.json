@@ -1,0 +1,34 @@
+{
+  "id": "vd-2885",
+  "nama": "CV.PUNOKAWAN",
+  "n_kontrak": 3,
+  "total_nilai": 4205690000,
+  "rasio_rata_rata": 0.9474,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 4205690000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jembatan Mundu II",
+      "agency_id": "ag-0014",
+      "nilai": 2691999000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Mlese",
+      "agency_id": "ag-0014",
+      "nilai": 945434000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 29",
+      "agency_id": "ag-0014",
+      "nilai": 568257000,
+      "tahun": 2021
+    }
+  ]
+}

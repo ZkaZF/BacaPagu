@@ -1,0 +1,34 @@
+{
+  "id": "vd-4978",
+  "nama": "PT. KANAYA PRATAMA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 14238925917,
+  "rasio_rata_rata": 0.8712,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 14238925917
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung SDN Rejosari (APBD)",
+      "agency_id": "ag-0034",
+      "nilai": 6835462787,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG SDN KAWATAN",
+      "agency_id": "ag-0034",
+      "nilai": 4566503590,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konstruksi Lanjutan Pembangunan SDN Cengklik Tahap II",
+      "agency_id": "ag-0034",
+      "nilai": 2836959540,
+      "tahun": 2019
+    }
+  ]
+}

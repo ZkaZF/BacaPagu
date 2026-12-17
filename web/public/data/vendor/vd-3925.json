@@ -1,0 +1,40 @@
+{
+  "id": "vd-3925",
+  "nama": "cv warna",
+  "n_kontrak": 4,
+  "total_nilai": 1392247356,
+  "rasio_rata_rata": 0.9968,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 1392247356
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Pembangunan toilet (jamban) beserta sanitasinya SMP Negeri 2 Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 644737586,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan - Rehabilitasi ruang tata usaha dengan tingkat kerusakan minimal sedang SMP Negeri 2 Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 265015960,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan - Rehabilitasi ruang guru dengan tingkat kerusakan minimal sedang SMP Negeri 2 Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 255412047,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan - Rehabilitasi ruang tata usaha dengan tingkat kerusakan minimal sedang SMP Negeri 2 Bonang",
+      "agency_id": "ag-0008",
+      "nilai": 227081763,
+      "tahun": 2022
+    }
+  ]
+}

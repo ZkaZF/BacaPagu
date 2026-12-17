@@ -1,0 +1,40 @@
+{
+  "id": "vd-3828",
+  "nama": "CV. UMEGA ARTHA JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 2221345741,
+  "rasio_rata_rata": 0.8602,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 2221345741
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/rehabilitasi SMP Negeri 25",
+      "agency_id": "ag-0033",
+      "nilai": 987839205,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyapuan dan Pengangkutan Sampah Jalan Protokol Paket 1",
+      "agency_id": "ag-0033",
+      "nilai": 787294324,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan kebersihan halaman lingkungan Balaikota",
+      "agency_id": "ag-0033",
+      "nilai": 234000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan  kebersihan gedung Balaikota ,Ktr Walikota, Ktr Wkl Walikota & Ktr Sekda",
+      "agency_id": "ag-0033",
+      "nilai": 212212212,
+      "tahun": 2019
+    }
+  ]
+}

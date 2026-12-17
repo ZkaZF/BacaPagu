@@ -1,0 +1,34 @@
+{
+  "id": "vd-0347",
+  "nama": "CV AJI LESTARI",
+  "n_kontrak": 3,
+  "total_nilai": 6712450673,
+  "rasio_rata_rata": 0.9952,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 6712450673
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN GEDANGAN - DORANG KEC. WELAHAN KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 3724658000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Gedangan - Dorang (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1990740491,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Pringtulis - Nalumsari (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 997052182,
+      "tahun": 2021
+    }
+  ]
+}

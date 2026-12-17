@@ -1,0 +1,34 @@
+{
+  "id": "vd-2529",
+  "nama": "CV MUSTIKA WIJAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1635517468,
+  "rasio_rata_rata": 0.9604,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 1635517468
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Bongoh I Desa Ampelsari Kec. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 593275975,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Pereng Desa Penusupan Kec. Pejawaran Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 580024841,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Gandulan Desa Kalilunjar Kec. Pejawaran",
+      "agency_id": "ag-0001",
+      "nilai": 462216652,
+      "tahun": 2020
+    }
+  ]
+}

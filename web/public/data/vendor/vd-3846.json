@@ -1,0 +1,86 @@
+{
+  "id": "vd-3846",
+  "nama": "CV. UTAMA KARYA",
+  "n_kontrak": 15,
+  "total_nilai": 11735176311,
+  "rasio_rata_rata": 0.9133,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 7,
+      "nilai": 8453479389
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 7,
+      "nilai": 2991231254
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 290465668
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Berugenjang - Wonosoco",
+      "agency_id": "ag-0015",
+      "nilai": 4216742882,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Compacting Equepment (Vibratore Rollers)",
+      "agency_id": "ag-0015",
+      "nilai": 1155000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Pembangunan Laboratorium SD DAK",
+      "agency_id": "ag-0014",
+      "nilai": 1103621000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Kutuk - Batast Pati 01",
+      "agency_id": "ag-0015",
+      "nilai": 1034665900,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Jalan Wates - Larikrejo",
+      "agency_id": "ag-0015",
+      "nilai": 593271484,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi D.I. Ploso",
+      "agency_id": "ag-0015",
+      "nilai": 521265781,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi D.I. Suru",
+      "agency_id": "ag-0015",
+      "nilai": 485439337,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Sungai Kauman-Pasuruhan Kidul",
+      "agency_id": "ag-0015",
+      "nilai": 447094005,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Pagar SPNF SKB Klaten",
+      "agency_id": "ag-0014",
+      "nilai": 414368000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 14",
+      "agency_id": "ag-0014",
+      "nilai": 411100000,
+      "tahun": 2023
+    }
+  ]
+}

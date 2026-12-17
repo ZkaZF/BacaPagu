@@ -1,0 +1,34 @@
+{
+  "id": "vd-2211",
+  "nama": "cv. madu asri",
+  "n_kontrak": 3,
+  "total_nilai": 2572227779,
+  "rasio_rata_rata": 0.9541,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 2572227779
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Paninggaran - Werdi",
+      "agency_id": "ag-0018",
+      "nilai": 1396771617,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Perpustakaan  dan Toilet (Jamban) SD Negeri 02 Notogiwang",
+      "agency_id": "ag-0018",
+      "nilai": 741949000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan TPA - Bojonglarang",
+      "agency_id": "ag-0018",
+      "nilai": 433507162,
+      "tahun": 2020
+    }
+  ]
+}

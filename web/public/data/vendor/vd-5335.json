@@ -1,0 +1,33 @@
+{
+  "id": "vd-5335",
+  "nama": "PT. Rinenggo Ria Raya",
+  "n_kontrak": 2,
+  "total_nilai": 13800102284,
+  "rasio_rata_rata": 0.9281,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 7700006252
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 6100096032
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Breakwater",
+      "agency_id": "ag-0010",
+      "nilai": 7700006252,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Dermaga Jetty PPI Karanganyar Kec. Kragan (Lanjutan)",
+      "agency_id": "ag-0022",
+      "nilai": 6100096032,
+      "tahun": 2021
+    }
+  ]
+}

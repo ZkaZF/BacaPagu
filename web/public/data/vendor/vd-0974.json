@@ -1,22 +1,40 @@
 {
   "id": "vd-0974",
-  "nama": "CV.RAHAYOESANTOSA",
-  "n_kontrak": 1,
-  "total_nilai": 364455476,
-  "rasio_rata_rata": 0.9112,
+  "nama": "CV. BRITIS JAYA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 1400241044,
+  "rasio_rata_rata": 0.8265,
   "instansi": [
     {
-      "agency_id": "ag-0001",
-      "n": 1,
-      "nilai": 364455476
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1400241044
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Puskesmas Mandiraja 2",
-      "agency_id": "ag-0001",
-      "nilai": 364455476,
+      "nama": "Peningkatan Jalan Welahan Wetan - Jepara Kulon (Adipala)",
+      "agency_id": "ag-0007",
+      "nilai": 447565030,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Drainase Jl. Dr. Soetomo (Cilacap Selatan)",
+      "agency_id": "ag-0007",
+      "nilai": 397935000,
       "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pesawahan - Condong (366) Kec. Binangun",
+      "agency_id": "ag-0007",
+      "nilai": 317373656,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kalijaran - Paketingan Kec. Sampang",
+      "agency_id": "ag-0007",
+      "nilai": 237367358,
+      "tahun": 2019
     }
   ]
 }

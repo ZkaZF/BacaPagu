@@ -1,0 +1,86 @@
+{
+  "id": "vd-1205",
+  "nama": "CV. DAYA UTAMA",
+  "n_kontrak": 15,
+  "total_nilai": 11071466600,
+  "rasio_rata_rata": 0.8906,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 10,
+      "nilai": 5117976643
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 4,
+      "nilai": 4172439474
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1781050483
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Embung Kedunggading Kab. Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 1781050483,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Jalan Sukoharjo - Mulur (RSUD ke Timur)",
+      "agency_id": "ag-0025",
+      "nilai": 1542276000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bakalan - Godog",
+      "agency_id": "ag-0025",
+      "nilai": 1470447000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Gentan Desa Truko - Dusun Bungas Desa Kadirejo Kec. Pabelan (BRN 006)",
+      "agency_id": "ag-0023",
+      "nilai": 943177000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Rumdin Medis/Paramedis Puskesmas Ungaran",
+      "agency_id": "ag-0023",
+      "nilai": 857782291,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Jayan - Juron",
+      "agency_id": "ag-0025",
+      "nilai": 806541474,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Watuagung 01 Tuntang (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 529000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Puskesmas Bringin",
+      "agency_id": "ag-0023",
+      "nilai": 479110000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Area Terbuka di DTW Gedong Songo (Fasilitas Kebersihan, Jalur Pembuangan Limbah, Pembuangan Sampah sementara dan Sanitasi)",
+      "agency_id": "ag-0023",
+      "nilai": 471579055,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kenanga Bergas (Ruas 492)",
+      "agency_id": "ag-0023",
+      "nilai": 452336368,
+      "tahun": 2022
+    }
+  ]
+}

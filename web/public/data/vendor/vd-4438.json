@@ -1,0 +1,45 @@
+{
+  "id": "vd-4438",
+  "nama": "PRIMASETIA ENG CON",
+  "n_kontrak": 4,
+  "total_nilai": 3154490420,
+  "rasio_rata_rata": 0.938,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2170727420
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 983763000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Survei Kondisi Jalan (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 1100330000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsultansi Pengawasan / Supervisi Pembangunan Jalan dan Jembatan",
+      "agency_id": "ag-0014",
+      "nilai": 983763000,
+      "tahun": 2019
+    },
+    {
+      "nama": "DD Penanganan Banjir dan Rob Kab. Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 692862000,
+      "tahun": 2023
+    },
+    {
+      "nama": "DD Longstorage Kalipang, Perbaikan Longstorage Ronggo, dan Perbaikan Longstorage Warugunung (Kab.Rembang)",
+      "agency_id": "ag-0036",
+      "nilai": 377535420,
+      "tahun": 2023
+    }
+  ]
+}

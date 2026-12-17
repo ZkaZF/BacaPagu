@@ -1,0 +1,40 @@
+{
+  "id": "vd-5173",
+  "nama": "PT NASMOCO DEMAK",
+  "n_kontrak": 4,
+  "total_nilai": 2089950000,
+  "rasio_rata_rata": 0.9954,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 2089950000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pengadaan mobil promkes kegiatan penguatan promosi, surveilans dan tata laksana gizi",
+      "agency_id": "ag-0008",
+      "nilai": 648500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Alat Angkutan Darat Bermotor Lainnya",
+      "agency_id": "ag-0008",
+      "nilai": 594450000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin- Pengadaan kendaraan bermotor penumpang-Belanja Modal Pengadaan Kendaraan roda 4 ( Patwal)",
+      "agency_id": "ag-0008",
+      "nilai": 548500000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja modal Peralatan dan Mesin-Pengadaan Kendaraan bermotor penumpang-Belanja Modal Pengadaan kendaraan roda 4 ( Patroli)",
+      "agency_id": "ag-0008",
+      "nilai": 298500000,
+      "tahun": 2020
+    }
+  ]
+}

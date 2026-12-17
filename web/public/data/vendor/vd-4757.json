@@ -1,0 +1,86 @@
+{
+  "id": "vd-4757",
+  "nama": "PT DITYA BAKTI PERSADA",
+  "n_kontrak": 14,
+  "total_nilai": 94192025519,
+  "rasio_rata_rata": 0.9008,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 8,
+      "nilai": 62078430802
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 5,
+      "nilai": 31681464110
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 432130607
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung SMPN 20 (DID)",
+      "agency_id": "ag-0034",
+      "nilai": 15493584433,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SMP Negeri 3 Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 14441809949,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konstruksi Penataan Koridor Jl. Juanda",
+      "agency_id": "ag-0034",
+      "nilai": 14080022547,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Modal Pembangunan Gedung Mal Pelayanan Publik Sub Kegiatan Pengembangan dan Revitalisasi Prasarana Kota Kreatif, DISPORA Kabupaten Wonogiri (DID)",
+      "agency_id": "ag-0028",
+      "nilai": 10836328000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Karangtengah - Purwoharjo Kecamatan Karangtengah",
+      "agency_id": "ag-0028",
+      "nilai": 7629750837,
+      "tahun": 2020
+    },
+    {
+      "nama": "PEMBANGUNAN SDN  MOJO  (DAU PENDIDIKAN)",
+      "agency_id": "ag-0034",
+      "nilai": 6470000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "PENINGKATAN JALAN SUKOMANGU - NADI KEC. PURWANTORO/BULUKERTO",
+      "agency_id": "ag-0028",
+      "nilai": 6112012072,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Laboratorium : Pembangunan Gedung Labkesda subkeg Pengembangan Fasilitas Kesehatan Lainnya",
+      "agency_id": "ag-0028",
+      "nilai": 4167232000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konstruksi Pembangunan SDN Joyotakan",
+      "agency_id": "ag-0034",
+      "nilai": 4055047404,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung SMPN 18",
+      "agency_id": "ag-0034",
+      "nilai": 3502320298,
+      "tahun": 2020
+    }
+  ]
+}

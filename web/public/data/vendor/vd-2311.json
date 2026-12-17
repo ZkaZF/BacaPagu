@@ -1,0 +1,44 @@
+{
+  "id": "vd-2311",
+  "nama": "CV.Margosari",
+  "n_kontrak": 3,
+  "total_nilai": 2026530000,
+  "rasio_rata_rata": 0.72,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1072500000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 501655000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 452375000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Peralatan dan Alat Ukur Standart Kemetrologian",
+      "agency_id": "ag-0011",
+      "nilai": 1072500000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja modal pengadaan peralatan tera",
+      "agency_id": "ag-0014",
+      "nilai": 501655000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Peralatan Standar, Peralatan Penunjang, dan sistem Otomatisasi Pengujian Tangki Ukur Mobil (TUM)",
+      "agency_id": "ag-0035",
+      "nilai": 452375000,
+      "tahun": 2019
+    }
+  ]
+}

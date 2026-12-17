@@ -1,0 +1,76 @@
+{
+  "id": "vd-0173",
+  "nama": "BUNGAH JATI",
+  "n_kontrak": 10,
+  "total_nilai": 4909645401,
+  "rasio_rata_rata": 0.9187,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 10,
+      "nilai": 4909645401
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN TOLOKAN - NOGOSAREN",
+      "agency_id": "ag-0023",
+      "nilai": 855378000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 3 Pabelan (APBD)",
+      "agency_id": "ag-0023",
+      "nilai": 761000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Karang Desa Tegaron - Dusun Doyong Dlimas, Dusun Jrakah Desa Kebondowo (BBR 011) Kec. Banyubiru - Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 742031164,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan Desa Doplang - Lingkungan Berokan Kel. Bawen (BWN 006)",
+      "agency_id": "ag-0023",
+      "nilai": 530459000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Sedang/Berat Ruang Kelas SD Paket II",
+      "agency_id": "ag-0023",
+      "nilai": 429011000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan Desa Kebondalem - Dusun Kaliwinong Desa Banyukuning Kec. Bandungan (JMB 018)",
+      "agency_id": "ag-0023",
+      "nilai": 354300000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Banaran Desa Bancak - Dusun Truneng Desa Rejosari (BNC 014)",
+      "agency_id": "ag-0023",
+      "nilai": 345613797,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Ngelosari Desa Jombor - Dusun Dempel Desa Candirejo - Dusun Kesongo Lor Desa Kesongo - Dusun Calombo Desa Lopait (TNT 008)",
+      "agency_id": "ag-0023",
+      "nilai": 336037727,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Gedung BPP Kecamatan Jambu (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 282914713,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Belanja Modal Gedung Instalasi Meter Air dan Fasilitas Pendukung",
+      "agency_id": "ag-0023",
+      "nilai": 272900000,
+      "tahun": 2023
+    }
+  ]
+}

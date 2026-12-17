@@ -1,0 +1,40 @@
+{
+  "id": "vd-4357",
+  "nama": "MITRA KONSTRUKSI",
+  "n_kontrak": 4,
+  "total_nilai": 4212967265,
+  "rasio_rata_rata": 0.8118,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 4212967265
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan USB SMK Negeri Pagentan (Tahap III)",
+      "agency_id": "ag-0036",
+      "nilai": 1759106124,
+      "tahun": 2023
+    },
+    {
+      "nama": "42_13_01 Belanja Modal Bangunan Gedung Kantor LPHP Wilayah Semarang (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 1618262813,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung Arsip UPPD Grobogan",
+      "agency_id": "ag-0036",
+      "nilai": 466672416,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Sarana dan Prasarana Pembenihan dalam rangka Pengembangan Ikan Endemik Lokal di Loka Ngrajek",
+      "agency_id": "ag-0036",
+      "nilai": 368925912,
+      "tahun": 2023
+    }
+  ]
+}

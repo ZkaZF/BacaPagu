@@ -1,0 +1,34 @@
+{
+  "id": "vd-5056",
+  "nama": "PT. LAWU BERKAH ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 14185279553,
+  "rasio_rata_rata": 0.9555,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 14185279553
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cibalung - Cisalak (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 4863486286,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jl Kutabima - Karangsari Kec. Cimanggu (476)",
+      "agency_id": "ag-0007",
+      "nilai": 4731889652,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cidadap-Penyarang (104) Kec. Karangpucung",
+      "agency_id": "ag-0007",
+      "nilai": 4589903615,
+      "tahun": 2019
+    }
+  ]
+}

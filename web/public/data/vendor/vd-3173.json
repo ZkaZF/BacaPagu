@@ -1,0 +1,75 @@
+{
+  "id": "vd-3173",
+  "nama": "CV.RIZKYJAYAABADI",
+  "n_kontrak": 9,
+  "total_nilai": 5532830809,
+  "rasio_rata_rata": 0.9932,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 7,
+      "nilai": 4708793309
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 824037500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Wonosekar - Sumberejo ( Ruas 176 ) Kec Karangawen Kabupaten Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 998998756,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Barang Yang Akan Diserahkan Kepada Masyarakat - Pengadaan Domba Betina (DID Tambahan III)",
+      "agency_id": "ag-0008",
+      "nilai": 995680000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Bahan Kegiatan (Kelompok JPE- DID 2)",
+      "agency_id": "ag-0008",
+      "nilai": 805200550,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Barang Untuk Diserahkan Kepada Masyarakat  Tahap 1 dan Tahap 2 (Pengembangan Peternakan Ayam)",
+      "agency_id": "ag-0008",
+      "nilai": 694092000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fasilitasi Bantuan Sarana Produksi Bawang Merah (UMBI)",
+      "agency_id": "ag-0036",
+      "nilai": 496237500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Embung Ds. Boyolali - Gajah",
+      "agency_id": "ag-0008",
+      "nilai": 490157808,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan jalan penghubung Desa Kembangarum ke Desa Kalitengah Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 447137450,
+      "tahun": 2020
+    },
+    {
+      "nama": "Fasilitasi Bantuan Sarana Produksi Bawang Merah (TSS)",
+      "agency_id": "ag-0036",
+      "nilai": 327800000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Sriwulan - Bedono",
+      "agency_id": "ag-0008",
+      "nilai": 277526745,
+      "tahun": 2020
+    }
+  ]
+}

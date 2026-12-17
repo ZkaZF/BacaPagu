@@ -1,0 +1,79 @@
+{
+  "id": "vd-4565",
+  "nama": "PT. ASURANSI JASA INDONESIA (PERSERO)",
+  "n_kontrak": 8,
+  "total_nilai": 7520351930,
+  "rasio_rata_rata": 0.9265,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 3157225974
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 1706250000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 1500800000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1156075956
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Bantuan Asuransi Nelayan Jawa Tengah",
+      "agency_id": "ag-0036",
+      "nilai": 1706250000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Premi Asuransi Barang Milik Daerah (Premi Asuransi kendaraan 1 tahun )",
+      "agency_id": "ag-0033",
+      "nilai": 1156075956,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jaminan Asuransi Pasar Periode Nopember",
+      "agency_id": "ag-0023",
+      "nilai": 1084778258,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan jasa jaminan asuransi Gedung Kantor, Rumah Dinas dan Kendaraan Dinas",
+      "agency_id": "ag-0023",
+      "nilai": 877602770,
+      "tahun": 2019
+    },
+    {
+      "nama": "Premi Asuransi Nelayan",
+      "agency_id": "ag-0017",
+      "nilai": 763875000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jaminan Sosial Nelayan",
+      "agency_id": "ag-0017",
+      "nilai": 736925000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Penjaminan Asuransi Pasar Pemerintah Kabupaten Semarang periode Mei",
+      "agency_id": "ag-0023",
+      "nilai": 606618006,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jaminan Asuransi Pasar Periode Mei",
+      "agency_id": "ag-0023",
+      "nilai": 588226940,
+      "tahun": 2019
+    }
+  ]
+}

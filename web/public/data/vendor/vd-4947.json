@@ -1,0 +1,111 @@
+{
+  "id": "vd-4947",
+  "nama": "PT. JAVA DESAIN CONSULTAN",
+  "n_kontrak": 23,
+  "total_nilai": 6010133328,
+  "rasio_rata_rata": 0.8532,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 15,
+      "nilai": 3846280428
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 462669900
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 376475000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 359650500
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 276947000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 244920500
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 225390000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 217800000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Leger Jalan Provinsi",
+      "agency_id": "ag-0036",
+      "nilai": 525590450,
+      "tahun": 2021
+    },
+    {
+      "nama": "Studi Zonasi Sungai Kupang dan Sungai Sambong Kab. Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 466980250,
+      "tahun": 2019
+    },
+    {
+      "nama": "Desain Perencanaan Kegiatan Kontraktual Survey Kondisi Jalan",
+      "agency_id": "ag-0003",
+      "nilai": 462669900,
+      "tahun": 2021
+    },
+    {
+      "nama": "Studi Penanganan Banjir dan Rob di Kab/Kota Tegal dan Kab Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 440460350,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Dan Updating Peta DI (Daerah Irigasi) Kewenangan Prov. Jawa Tengah (Tahap 2)",
+      "agency_id": "ag-0036",
+      "nilai": 423130950,
+      "tahun": 2019
+    },
+    {
+      "nama": "Survey Kondisi jalan",
+      "agency_id": "ag-0004",
+      "nilai": 376475000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konsultansi Perhitungan Lalu Lintas Harian (LHR (Perhitungan Lalu Lintas))",
+      "agency_id": "ag-0036",
+      "nilai": 346291000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Data Kondisi Jalan",
+      "agency_id": "ag-0032",
+      "nilai": 276947000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultansi Kajian Informasi Potensi Rencana Pengelolaan Wilayah Pertambangan Rakyat di Kab. Wonosobo, Banyumas, Magelang, Wonogiri, dan Grobogan serta wilayah pencadangan nasional di Kab. Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 257257000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Inventarisasi Data Jalan Kabupaten Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 244920500,
+      "tahun": 2019
+    }
+  ]
+}

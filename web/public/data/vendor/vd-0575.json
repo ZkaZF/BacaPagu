@@ -1,0 +1,70 @@
+{
+  "id": "vd-0575",
+  "nama": "CV. AROMA WAHYU ABADI",
+  "n_kontrak": 9,
+  "total_nilai": 7939532359,
+  "rasio_rata_rata": 0.8537,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 9,
+      "nilai": 7939532359
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala Jalan Guwosobokerto - Welahan",
+      "agency_id": "ag-0010",
+      "nilai": 2806300000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Pecangaan ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 2013650000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan tambahan Sumur Air Tanah Dalam kapasitas 2 liter/detik Desa Tengguli Kecamatan Bangsri Kabupaten Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 746032038,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Blimbing desa Blimbingrejo Kec. Nalumsari Kabupaten Jepara ( BANPROV )",
+      "agency_id": "ag-0010",
+      "nilai": 480050000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sidodol ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 433340287,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Reservoir 400 m3 Tengguli Lanjutan",
+      "agency_id": "ag-0010",
+      "nilai": 406367358,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Reservoir 400 m3 Bulungan Lanjutan",
+      "agency_id": "ag-0010",
+      "nilai": 372772676,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan MCK Komunal/IPAL Komunal Paket I Desa Telukawur Kecamatan Tahunan",
+      "agency_id": "ag-0010",
+      "nilai": 369600000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Kali Wiso",
+      "agency_id": "ag-0010",
+      "nilai": 311420000,
+      "tahun": 2022
+    }
+  ]
+}

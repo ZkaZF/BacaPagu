@@ -1,0 +1,90 @@
+{
+  "id": "vd-4721",
+  "nama": "PT.CITRAMUDA INDO CONSULTANT",
+  "n_kontrak": 9,
+  "total_nilai": 1490713500,
+  "rasio_rata_rata": 0.9817,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 803191500
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 330275000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 145002000
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 107250000
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 104995000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultan Pendampingan dan Penyusunan Business Plan di 5 Desa Inovasi",
+      "agency_id": "ag-0007",
+      "nilai": 284201500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Konultan Penyusunan Kajian Optimalisasi  Corporate Social Responsibility (CSR)",
+      "agency_id": "ag-0007",
+      "nilai": 195404000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Data Dasar RPJMD",
+      "agency_id": "ag-0007",
+      "nilai": 177177000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Evaluasi RPJMD Kota Salatiga Tahun 2017-2022",
+      "agency_id": "ag-0032",
+      "nilai": 165825000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Evaluasi Renstra Perangkat Daerah Kota Salatiga Tahun 2017-2022",
+      "agency_id": "ag-0032",
+      "nilai": 164450000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Kajian Pengembangan Pasar Tradisional Menjadi Pasar Tradisional Modern Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 146409000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penyusunan Dokumen Kajian Pemberian Bantuan Sosial Skala Kota Tegal",
+      "agency_id": "ag-0035",
+      "nilai": 145002000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penelitian pada Kegiatan Penyusunan Rencana Induk Kelitbangan",
+      "agency_id": "ag-0028",
+      "nilai": 107250000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Kajian Ekonomi Unggulan Pedesaan di Kabupaten Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 104995000,
+      "tahun": 2019
+    }
+  ]
+}

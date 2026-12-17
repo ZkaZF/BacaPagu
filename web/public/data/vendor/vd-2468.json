@@ -1,0 +1,34 @@
+{
+  "id": "vd-2468",
+  "nama": "CV. MUGIYO NASTITI",
+  "n_kontrak": 3,
+  "total_nilai": 876035000,
+  "rasio_rata_rata": 0.9469,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 876035000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab kantor Kelurahan Mangunsari",
+      "agency_id": "ag-0032",
+      "nilai": 383207000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase RT 02 RW 05 Kelurahan Pulutan",
+      "agency_id": "ag-0032",
+      "nilai": 247674000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Kantor Dinas Pemberdayaan dan Perlindungan Anak (eks PDAU)",
+      "agency_id": "ag-0032",
+      "nilai": 245154000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-2378",
+  "nama": "CV. MELIWIS PUTIH",
+  "n_kontrak": 4,
+  "total_nilai": 19287014346,
+  "rasio_rata_rata": 0.9556,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 19287014346
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Hargosari - Purwoharjo (Dana DAK) Kecamatan Tirtomoyo/Karangtengah Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 7697856933,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Tengger - Golo Kecamatan Puhpelem Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 4634498903,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Dalam Kota Purwantoro Kecamatan Purwantoro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 4597522967,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMELIHARAAN BERKALA  JALAN POKOH - NAROGO KECAMATAN WONOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 2357135543,
+      "tahun": 2019
+    }
+  ]
+}

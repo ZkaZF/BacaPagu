@@ -1,40 +1,34 @@
 {
   "id": "vd-0596",
-  "nama": "CV KARYA BHAKTI USAHA",
-  "n_kontrak": 4,
-  "total_nilai": 2334564489,
-  "rasio_rata_rata": 0.9538,
+  "nama": "CV. ARTHA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1687996424,
+  "rasio_rata_rata": 0.9772,
   "instansi": [
     {
-      "agency_id": "ag-0027",
-      "n": 4,
-      "nilai": 2334564489
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1687996424
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Jaringan Irigasi Desa Karangtejo Kecamatan Jumo Kab. Temanggung (Bankeu Prov)",
-      "agency_id": "ag-0027",
-      "nilai": 884742552,
-      "tahun": 2023
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Wilayah UPT Bumiayu",
+      "agency_id": "ag-0006",
+      "nilai": 732204251,
+      "tahun": 2019
     },
     {
-      "nama": "Pemeliharaan Berkala Jalan Tegowanuh - Tepusen",
-      "agency_id": "ag-0027",
-      "nilai": 581916261,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Buaran - Cipanas",
+      "agency_id": "ag-0006",
+      "nilai": 494248485,
+      "tahun": 2019
     },
     {
-      "nama": "Rekonstruksi Jalan Ngaliyan - Kali Lutut",
-      "agency_id": "ag-0027",
-      "nilai": 544821975,
-      "tahun": 2023
-    },
-    {
-      "nama": "REVITALISASI SD NEGERI 1 GENTAN",
-      "agency_id": "ag-0027",
-      "nilai": 323083701,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Langkap - Cilibur",
+      "agency_id": "ag-0006",
+      "nilai": 461543688,
+      "tahun": 2022
     }
   ]
 }

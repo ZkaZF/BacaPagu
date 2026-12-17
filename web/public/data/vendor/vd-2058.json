@@ -1,0 +1,64 @@
+{
+  "id": "vd-2058",
+  "nama": "CV. KINAN KARYA GEMILANG",
+  "n_kontrak": 8,
+  "total_nilai": 3184737876,
+  "rasio_rata_rata": 0.9482,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 8,
+      "nilai": 3184737876
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Sambong - Ngroto Kec. Sambong/Cepu Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 732971931,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Pavingisasi Dukuh Jambe Kel.Tambakromo",
+      "agency_id": "ag-0004",
+      "nilai": 677621985,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Turirejo - Sumurboto Kec. Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 449810435,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Galuk - Nglangkrang - Temengeng Kec. Kedungtuban/Sambong",
+      "agency_id": "ag-0004",
+      "nilai": 407196413,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kentong - Cabean Kecamatan Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 263807230,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tanggul Pengendali Banjir Kel. Cepu Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 219260981,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tanggul Pengendali Banjir Kel. Balun Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 219148743,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tanggul Pengendali Banjir Kelurahan Tambakromo/Mulyorejo Kec. Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 214920158,
+      "tahun": 2023
+    }
+  ]
+}

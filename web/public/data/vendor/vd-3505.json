@@ -1,0 +1,76 @@
+{
+  "id": "vd-3505",
+  "nama": "CV. SOSROBAHU INDO PERKASA",
+  "n_kontrak": 14,
+  "total_nilai": 22106065817,
+  "rasio_rata_rata": 0.9404,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 14,
+      "nilai": 22106065817
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Magangan - Pongangan Kec. Ngampel / Kec. Kaliwungu Selatan",
+      "agency_id": "ag-0013",
+      "nilai": 7814061884,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi/ rehab gedung dan bangunan stadion utama (Ruang VIP, lantai teras dan aula tribun bagian barat, lantai tribun bagian timur dan pengecatan dinding)",
+      "agency_id": "ag-0013",
+      "nilai": 3256864347,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan dan Pembangunan DTW Curugsewu",
+      "agency_id": "ag-0013",
+      "nilai": 2191199800,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Pembangunan Kantor Makodim 0715/Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 1911233602,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Pidodo - TPI",
+      "agency_id": "ag-0013",
+      "nilai": 1336534572,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Gemuh",
+      "agency_id": "ag-0013",
+      "nilai": 873023153,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Bugangin - Sukolilan (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 872974474,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Bringinsari - Jambean",
+      "agency_id": "ag-0013",
+      "nilai": 871176291,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Boja - Darupono",
+      "agency_id": "ag-0013",
+      "nilai": 693340886,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Pidodo - Jomblom (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 653983300,
+      "tahun": 2020
+    }
+  ]
+}

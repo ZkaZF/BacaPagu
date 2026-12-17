@@ -1,0 +1,57 @@
+{
+  "id": "vd-3981",
+  "nama": "CV. WITA SURYA PAMULA SAKTI",
+  "n_kontrak": 6,
+  "total_nilai": 21200000000,
+  "rasio_rata_rata": 0.8795,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 2,
+      "nilai": 11435000000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 9765000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan kedunggede-cingebul (Bantuan Gubernur)",
+      "agency_id": "ag-0002",
+      "nilai": 7275000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan berkala/Rehabilitasi Jalan + Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Karangbawang - Gumelar",
+      "agency_id": "ag-0002",
+      "nilai": 4160000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Weleri - Patean",
+      "agency_id": "ag-0036",
+      "nilai": 3565000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Bumiayu - Salem (139)",
+      "agency_id": "ag-0036",
+      "nilai": 2500000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Jatinegara/Bts. Kab. Pemalang - Slawi (116)",
+      "agency_id": "ag-0036",
+      "nilai": 2415000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Cilopadang - Salem",
+      "agency_id": "ag-0036",
+      "nilai": 1285000000,
+      "tahun": 2022
+    }
+  ]
+}

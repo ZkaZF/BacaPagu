@@ -1,0 +1,62 @@
+{
+  "id": "vd-1794",
+  "nama": "CV. JATIDIRI",
+  "n_kontrak": 6,
+  "total_nilai": 2240069150,
+  "rasio_rata_rata": 0.894,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 1572886150
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 467830000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 199353000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengawasan Penggantian Jembatan Ganepo",
+      "agency_id": "ag-0036",
+      "nilai": 783735700,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Jembatan Ganefo",
+      "agency_id": "ag-0036",
+      "nilai": 484550000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pengawasan Keg. Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kab. Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 467830000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Kajian (Studi Ecodrainage Demak Kota)",
+      "agency_id": "ag-0008",
+      "nilai": 199353000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultansi Leger Jalan (Leger Jalan Sangkal Putung - Jatinom/Bts. Kab. Boyolali; Boyolali - Jatinom/Bts. Kab. Klaten)",
+      "agency_id": "ag-0036",
+      "nilai": 168511750,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material Jembatan Untuk Pekerjaan Lainnya Lokasi Kabupaten Batang dan Kabupaten Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 136088700,
+      "tahun": 2019
+    }
+  ]
+}

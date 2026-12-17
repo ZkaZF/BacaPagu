@@ -1,0 +1,94 @@
+{
+  "id": "vd-5272",
+  "nama": "PT. Pundarika Atma Semesta",
+  "n_kontrak": 8,
+  "total_nilai": 13724195600,
+  "rasio_rata_rata": 0.9944,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 3068000000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 2712155600
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 1859000000
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 1,
+      "nilai": 1773420000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1588000000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 1487420000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 1236200000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Mobil Damkar",
+      "agency_id": "ag-0016",
+      "nilai": 3068000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja modal pengadaan alal-alat angkutan darat bermotor (Pemadam kebakaran)",
+      "agency_id": "ag-0028",
+      "nilai": 1859000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Damkar Lengkap Aksesoris",
+      "agency_id": "ag-0006",
+      "nilai": 1773420000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Fire Truck Double Cabin",
+      "agency_id": "ag-0024",
+      "nilai": 1644000600,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja modal pengadaan modal mobil pemadam",
+      "agency_id": "ag-0034",
+      "nilai": 1588000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Jabatan - Belanja Kendaraan Dinas Roda Empat (Mobil Damkar)",
+      "agency_id": "ag-0009",
+      "nilai": 1487420000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Tanki Air",
+      "agency_id": "ag-0007",
+      "nilai": 1236200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Kendaraan Water Supply",
+      "agency_id": "ag-0024",
+      "nilai": 1068155000,
+      "tahun": 2021
+    }
+  ]
+}

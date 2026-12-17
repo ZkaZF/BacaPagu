@@ -1,0 +1,52 @@
+{
+  "id": "vd-1687",
+  "nama": "cv.ieffadia",
+  "n_kontrak": 6,
+  "total_nilai": 5615074852,
+  "rasio_rata_rata": 0.9979,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 6,
+      "nilai": 5615074852
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Katering",
+      "agency_id": "ag-0019",
+      "nilai": 1447378340,
+      "tahun": 2023
+    },
+    {
+      "nama": "Bahan Makanan Utama Pasien dan Jasa Tenaga Pengolah Makanan",
+      "agency_id": "ag-0019",
+      "nilai": 1205206365,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bahan Makan dan Minum pasien ( Katering )",
+      "agency_id": "ag-0019",
+      "nilai": 809775984,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Katering",
+      "agency_id": "ag-0019",
+      "nilai": 772430533,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Snack, Makanan dan Minuman pegawai",
+      "agency_id": "ag-0019",
+      "nilai": 699302725,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Snack Makanan dan Minuman Pegawai",
+      "agency_id": "ag-0019",
+      "nilai": 680980905,
+      "tahun": 2020
+    }
+  ]
+}

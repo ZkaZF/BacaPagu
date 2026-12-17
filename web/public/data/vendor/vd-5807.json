@@ -1,0 +1,28 @@
+{
+  "id": "vd-5807",
+  "nama": "TIGA BERSAUDARA",
+  "n_kontrak": 2,
+  "total_nilai": 10340146000,
+  "rasio_rata_rata": 0.987,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 2,
+      "nilai": 10340146000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Keseneng di Ruas 118 Keseneng-Candiyasan Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 9710000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 3 L/dtk Desa Ngalian Kecamatan Kepil Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 630146000,
+      "tahun": 2019
+    }
+  ]
+}

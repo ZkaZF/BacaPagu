@@ -1,0 +1,34 @@
+{
+  "id": "vd-1133",
+  "nama": "CV. CIPTA NUGRAHA",
+  "n_kontrak": 3,
+  "total_nilai": 948887538,
+  "rasio_rata_rata": 0.9824,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 3,
+      "nilai": 948887538
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Rehab/ Peningkatan Saluran drainase/ gorong-gorong RW V, IX dan XI Kelurahan Wates",
+      "agency_id": "ag-0030",
+      "nilai": 343623936,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Belanja Modal Bangunan Gedung Tempat Pendidikan Pembangunan Ruang Laboratorium Komputer Beserta Perabotnya SD Negeri Jurangombo 2",
+      "agency_id": "ag-0030",
+      "nilai": 317206664,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Peningkatan Jalan Lingkungan Kelurahan Panjang ( 2 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 288056938,
+      "tahun": 2023
+    }
+  ]
+}

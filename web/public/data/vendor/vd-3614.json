@@ -1,0 +1,39 @@
+{
+  "id": "vd-3614",
+  "nama": "CV. SURYATAMA WAHYU ABADI",
+  "n_kontrak": 3,
+  "total_nilai": 6716970653,
+  "rasio_rata_rata": 0.9335,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 5982785653
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 734185000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar (Pembangunan Pusat Kuliner Fashion Sugihwaras)",
+      "agency_id": "ag-0031",
+      "nilai": 5982785653,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Kayuwangi Desa Gedong - Dusun Nogosaren Desa Nogosaren Kec. Getasan (BBR 009)",
+      "agency_id": "ag-0023",
+      "nilai": 444454000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pos Kesehatan Desa Lodoyong",
+      "agency_id": "ag-0023",
+      "nilai": 289731000,
+      "tahun": 2019
+    }
+  ]
+}

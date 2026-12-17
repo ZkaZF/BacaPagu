@@ -1,0 +1,40 @@
+{
+  "id": "vd-4653",
+  "nama": "PT Brawijaya Pesantenan Pati",
+  "n_kontrak": 4,
+  "total_nilai": 1064323751,
+  "rasio_rata_rata": 0.9419,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 1064323751
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang (Meterisasi LPJU Abonemen di Wilayah Eks. Distrik Majenang Kec. Dayeuhluhur; Meterisasi LPJU Kec. Dayeuhluhur; Meterisasi LPJU Kec. Wanareja; Meterisasi LPJU Kec. Wanareja, Ds. Malabar, Dsn. Cicadas)",
+      "agency_id": "ag-0007",
+      "nilai": 318347780,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Pekerjaan Konstruksi Meterisasi LPJU Abonemen di Kecamatan Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 306030090,
+      "tahun": 2019
+    },
+    {
+      "nama": "Meterisasi LPJU Jalan Desa On Jaringan PLN di Wilayah Kab.Cilacap (Meterisasi LPJU Jalan Desa On Jaringan PLN di Wilayah Kab.Cilacap Kec. Cipari; Meterisasi LPJU Jalan Desa On Jaringan PLN di Wilayah Kab.Cilacap Kec. Kedungreja; Meterisasi LPJU Kec. Kedungreja, Ds. Rejamulya, RW. 08; Meterisasi LPJU Jalan Desa On Jaringan PLN di Wilayah Kab.Cilacap Kec. Patimuan; Meterisasi LPJU Kec. Patimuan, Ds. Purwodadi, Purwodadi - Cimrutu RW.5)",
+      "agency_id": "ag-0007",
+      "nilai": 222429217,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Penopang Lampu, Pengadaan Box Panel, dan Pekerjaan Konstruksi LPJU (Meterisasi LPJU Jalan Rawajaya - Cireong (No. Ruas 330), Kamulyan-Cikedondong (560), Medeng - Binangun (564) di Kecamatan Bantarsari )",
+      "agency_id": "ag-0007",
+      "nilai": 217516664,
+      "tahun": 2019
+    }
+  ]
+}

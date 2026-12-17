@@ -1,0 +1,52 @@
+{
+  "id": "vd-1937",
+  "nama": "CV. KARYA GUSEMA",
+  "n_kontrak": 6,
+  "total_nilai": 4033267562,
+  "rasio_rata_rata": 0.9782,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 4033267562
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tinggarjaya - Rejamulya (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 979132679,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Lintas Cinyawang - Bulupayung(534)(Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 956679340,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Jl. Kauman 2 (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 732838921,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Cipari - Segaralangu (Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 579112831,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi /Peningkatan Kapasitas Struktur Jalan Jl. Lintas Cinyawang - Bulupayung (DAK) (Reguler)",
+      "agency_id": "ag-0007",
+      "nilai": 428231296,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Hadimejo Kec. Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 357272495,
+      "tahun": 2019
+    }
+  ]
+}

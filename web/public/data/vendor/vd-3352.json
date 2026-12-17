@@ -1,0 +1,40 @@
+{
+  "id": "vd-3352",
+  "nama": "CV. Sekawan Ide'a",
+  "n_kontrak": 4,
+  "total_nilai": 18963275605,
+  "rasio_rata_rata": 0.9286,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 18963275605
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Penyediaan Konsumsi Atlet dan PelatihPPLOP Jawa Tengah Kegiatan Peningkatan Prestasi Atlet Pelajar melalui  Pusat Pendidikan dan Latihan Olahraga Pelajar  (PPLOP) Jawa Tengah Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 5206398120,
+      "tahun": 2019
+    },
+    {
+      "nama": "BELANJA MAKANAN DAN MINUMAN PESERTA KEGIATAN (ATLET DAN PELATIH PPLOP) KEGIATAN PEMBINAAN DAN PENGASUHAN ATLET PELAJAR DI PPLOP",
+      "agency_id": "ag-0036",
+      "nilai": 5158913760,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Makanan dan Minuman Peserta/Petugas/ Panitia (Pembinaan PPLOP)",
+      "agency_id": "ag-0036",
+      "nilai": 4990495350,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENYEDIAAN KONSUMSI PENGELOLAAN SMK BOARDING DI SEMARANG PERIODE MARET S.D. DESEMBER TAHUN ANGGARAN 2020",
+      "agency_id": "ag-0036",
+      "nilai": 3607468375,
+      "tahun": 2020
+    }
+  ]
+}

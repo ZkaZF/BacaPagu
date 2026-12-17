@@ -1,0 +1,52 @@
+{
+  "id": "vd-2725",
+  "nama": "CV. PAPAN LOH",
+  "n_kontrak": 6,
+  "total_nilai": 3096476457,
+  "rasio_rata_rata": 0.9044,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 6,
+      "nilai": 3096476457
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngadisepi - Babadan",
+      "agency_id": "ag-0027",
+      "nilai": 1098228339,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Ruas Jalan Sengon Pandak Banaran (M)",
+      "agency_id": "ag-0027",
+      "nilai": 653250701,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 2 Kledung (Rehab Ruang kelas, UKS dan Toilet/Jamban)",
+      "agency_id": "ag-0027",
+      "nilai": 408407817,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Sidelep - Sucen",
+      "agency_id": "ag-0027",
+      "nilai": 388282763,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Kali Setro Jalan Tuksongo - Soborejo (M)",
+      "agency_id": "ag-0027",
+      "nilai": 320281237,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja bahan bangunan/material pembangunan jalan lingkungan",
+      "agency_id": "ag-0027",
+      "nilai": 228025600,
+      "tahun": 2020
+    }
+  ]
+}

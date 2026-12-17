@@ -1,0 +1,81 @@
+{
+  "id": "vd-0032",
+  "nama": "ajijaya",
+  "n_kontrak": 10,
+  "total_nilai": 14717000820,
+  "rasio_rata_rata": 0.93,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 9,
+      "nilai": 13778961396
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 938039424
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gandarum - Tambakroto",
+      "agency_id": "ag-0018",
+      "nilai": 3405984980,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pengendalian banjir Depok",
+      "agency_id": "ag-0018",
+      "nilai": 2814903000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sistem Drainase Rob Saluran Sekunder 1.a dan 3 Ds. Jeruksari Kec.Tirto",
+      "agency_id": "ag-0018",
+      "nilai": 2486000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Jagung - Kwasen",
+      "agency_id": "ag-0018",
+      "nilai": 1875987812,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Saluran LC Gejlig Kec.Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 1104401104,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pancur - Bungu",
+      "agency_id": "ag-0010",
+      "nilai": 938039424,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SMP Negeri 2 Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 648986000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas Dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SD Negeri  01 Limbangan",
+      "agency_id": "ag-0018",
+      "nilai": 614580000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Material Untuk Pelaksanaan TMMD Reguler",
+      "agency_id": "ag-0018",
+      "nilai": 440918500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Aspal Pabrikasi",
+      "agency_id": "ag-0018",
+      "nilai": 387200000,
+      "tahun": 2019
+    }
+  ]
+}

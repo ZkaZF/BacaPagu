@@ -1,0 +1,81 @@
+{
+  "id": "vd-4937",
+  "nama": "PT. Investama Komando Security",
+  "n_kontrak": 21,
+  "total_nilai": 13631155583,
+  "rasio_rata_rata": 0.9351,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 18,
+      "nilai": 10194359640
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 3436795943
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Tender Jasa Keamanan RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2021",
+      "agency_id": "ag-0036",
+      "nilai": 1412993465,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Keamanan Rusun",
+      "agency_id": "ag-0034",
+      "nilai": 1292347208,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Jasa Keamanan RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2020",
+      "agency_id": "ag-0036",
+      "nilai": 1141994328,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Keamanan Kantor Dinas Kepemudaan dan Olahraga Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 929715856,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Tenaga Keamanan Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 892148205,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Barang dan Jasa BLUD - Jasa Keamanan RSUD Prof. Dr. Margono Soekarjo Purwokerto Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 881808150,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Keamanan Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 879563791,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Keamanan Kantor DPRD dan Rumah Jabatan Pimpinan DPRD Kota Surakarta Tahun 2022",
+      "agency_id": "ag-0034",
+      "nilai": 832133574,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Keamanan Kantor DPRD dan Rumah Jabatan Pimpinan DPRD Kota Surakarta Tahun 2021",
+      "agency_id": "ag-0034",
+      "nilai": 817133685,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Kemanan Kantor DPRD dan Rumah Jabatan Pimpinan DPRD",
+      "agency_id": "ag-0034",
+      "nilai": 714071273,
+      "tahun": 2020
+    }
+  ]
+}

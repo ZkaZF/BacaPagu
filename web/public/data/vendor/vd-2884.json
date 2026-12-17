@@ -1,0 +1,34 @@
+{
+  "id": "vd-2884",
+  "nama": "CV. PULUNG NUSANTARA",
+  "n_kontrak": 3,
+  "total_nilai": 6835393000,
+  "rasio_rata_rata": 0.8981,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 3,
+      "nilai": 6835393000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Taman Kuliner (Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 5600608000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Kantor",
+      "agency_id": "ag-0014",
+      "nilai": 758874000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kantor Kecamatan Gantiwarno",
+      "agency_id": "ag-0014",
+      "nilai": 475911000,
+      "tahun": 2023
+    }
+  ]
+}

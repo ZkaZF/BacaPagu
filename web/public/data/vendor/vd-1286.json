@@ -1,0 +1,75 @@
+{
+  "id": "vd-1286",
+  "nama": "CV. DIPA CAKRAWALA",
+  "n_kontrak": 9,
+  "total_nilai": 3268005844,
+  "rasio_rata_rata": 0.936,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 8,
+      "nilai": 2715103744
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 552902100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Alat Listrik/Elektronik dan Bahan Perlengkapan PJU",
+      "agency_id": "ag-0023",
+      "nilai": 552902100,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bahan Baku Material BSRS Paket 3 (27 unit)",
+      "agency_id": "ag-0032",
+      "nilai": 404313060,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bahan Baku Material BSRS Paket 1 (27 unit)",
+      "agency_id": "ag-0032",
+      "nilai": 401931666,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bahan Baku Material BSRS Paket 4 (27 unit)",
+      "agency_id": "ag-0032",
+      "nilai": 400835375,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bahan Baku Material BSRS Paket 2 (27 unit)",
+      "agency_id": "ag-0032",
+      "nilai": 400635630,
+      "tahun": 2022
+    },
+    {
+      "nama": "Bahan Baku Material BSRS Paket 1 (20 unit)",
+      "agency_id": "ag-0032",
+      "nilai": 279844950,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bahan Baku Material BSRS Paket 3 (20 unit)",
+      "agency_id": "ag-0032",
+      "nilai": 276746938,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bahan Baku Material BSRS Paket 4 (20 unit)",
+      "agency_id": "ag-0032",
+      "nilai": 275658075,
+      "tahun": 2021
+    },
+    {
+      "nama": "Bahan Baku Material BSRS Paket 2 (20 unit)",
+      "agency_id": "ag-0032",
+      "nilai": 275138050,
+      "tahun": 2021
+    }
+  ]
+}

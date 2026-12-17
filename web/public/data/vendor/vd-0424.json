@@ -1,0 +1,45 @@
+{
+  "id": "vd-0424",
+  "nama": "CV. AMARTHA PERSADA",
+  "n_kontrak": 4,
+  "total_nilai": 3199857000,
+  "rasio_rata_rata": 0.9277,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 2909997000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 289860000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Bringinsari - Purwosari (lanjutan) Kec. Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 969999000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kebumen - Tamanrejo Kec. Sukorejo Kab. Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 969999000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Mlatiharjo - Ngargosari Kec. Patean Kab. Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 969999000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Kumuh Kelurahan Cangkiran",
+      "agency_id": "ag-0033",
+      "nilai": 289860000,
+      "tahun": 2020
+    }
+  ]
+}

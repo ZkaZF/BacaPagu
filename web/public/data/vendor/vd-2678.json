@@ -1,0 +1,51 @@
+{
+  "id": "vd-2678",
+  "nama": "CV. PAKU ALAM",
+  "n_kontrak": 5,
+  "total_nilai": 15064637448,
+  "rasio_rata_rata": 0.801,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 13089904734
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1974732714
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Asrama Atlet",
+      "agency_id": "ag-0036",
+      "nilai": 5927569282,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN UNIT SEKOLAH BARU (USB) SMK DI KECAMATAN PAGENTAN KABUPATEN BANJARNEGARA TAHAP II",
+      "agency_id": "ag-0036",
+      "nilai": 3893029385,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I.Bd.Mudal Kec.Pamotan ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 1974732714,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Negeri 1 Wirosari dan SMKS Miftahus Saadah Kab. Grobogan",
+      "agency_id": "ag-0036",
+      "nilai": 1657815199,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Negeri 1 Kalinyamatan dan SMKS Roudlotul Mubtadiin Kab. Jepara",
+      "agency_id": "ag-0036",
+      "nilai": 1611490868,
+      "tahun": 2022
+    }
+  ]
+}

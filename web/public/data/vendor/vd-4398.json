@@ -1,0 +1,46 @@
+{
+  "id": "vd-4398",
+  "nama": "Panca kuda sakti",
+  "n_kontrak": 5,
+  "total_nilai": 3186825507,
+  "rasio_rata_rata": 0.9196,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 5,
+      "nilai": 3186825507
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang SMP (DAK) Locus SMPN 10 Pekalongan:  REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG KEPALA SEKOLAH/PIMPINAN DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG GURU DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG TATA USAHA DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI RUANG IBADAH DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG   REHABILITASI RUANG UKS DENGAN KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA  REHABILITASI TOILET [JAMBAN] DENGAN KERUSAKAN MINIMAL SEDANG BESERTA SANITASINYA  ",
+      "agency_id": "ag-0031",
+      "nilai": 1050317050,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Kawasan Jetayu (Jalan Rajawali)",
+      "agency_id": "ag-0031",
+      "nilai": 822900352,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang SMP (DAK) Locus SMPN 3 Pekalongan:  - Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang   - Rehabilitasi ruang kepala sekolah/pimpinan dengan tingkat kerusakan minimal sedang ",
+      "agency_id": "ag-0031",
+      "nilai": 690100795,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Lab, KM/WC dan Rehab Ruang KS SDN Kuripan Lor 01 (DAK)",
+      "agency_id": "ag-0031",
+      "nilai": 345976202,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Tunggu Rumah Dinas Walikota",
+      "agency_id": "ag-0031",
+      "nilai": 277531108,
+      "tahun": 2019
+    }
+  ]
+}

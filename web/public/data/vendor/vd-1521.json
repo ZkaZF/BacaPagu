@@ -1,0 +1,45 @@
+{
+  "id": "vd-1521",
+  "nama": "cv.gilang sukses mandiri",
+  "n_kontrak": 4,
+  "total_nilai": 2992675289,
+  "rasio_rata_rata": 0.934,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 3,
+      "nilai": 2706533678
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 286141611
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Peningkatan Jalan - Jl. Cempaka",
+      "agency_id": "ag-0030",
+      "nilai": 1813466920,
+      "tahun": 2023
+    },
+    {
+      "nama": ",Konstruksi Fisik Pembangunan Saluran Drainase / Gorong-gorong  RW II Kelurahan Gelangan - sub keg Penyediaan PSU",
+      "agency_id": "ag-0030",
+      "nilai": 461052303,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Peningkatan Saluran Drainase Jl. Ketepeng Raya",
+      "agency_id": "ag-0030",
+      "nilai": 432014455,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Gudang Saprodi di KBP. Banyubiru ( DAK )",
+      "agency_id": "ag-0036",
+      "nilai": 286141611,
+      "tahun": 2019
+    }
+  ]
+}

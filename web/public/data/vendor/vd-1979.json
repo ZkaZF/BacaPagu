@@ -1,0 +1,40 @@
+{
+  "id": "vd-1979",
+  "nama": "CV. KARYA PUTRA WIJAYA",
+  "n_kontrak": 4,
+  "total_nilai": 3541371000,
+  "rasio_rata_rata": 0.8029,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 4,
+      "nilai": 3541371000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Kapasitas Jalan Bojong - Panican (Bangub)",
+      "agency_id": "ag-0020",
+      "nilai": 2400000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Kali Gintung Ruas Jalan Kecombron - Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 422220000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Panican - Banyumudal di Desa Majatengah",
+      "agency_id": "ag-0020",
+      "nilai": 369882000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan  Tayasa - Gendengan",
+      "agency_id": "ag-0020",
+      "nilai": 349269000,
+      "tahun": 2020
+    }
+  ]
+}

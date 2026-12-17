@@ -1,45 +1,57 @@
 {
   "id": "vd-1313",
-  "nama": "GOEDANK SATRIA",
-  "n_kontrak": 4,
-  "total_nilai": 2050026160,
-  "rasio_rata_rata": 0.9636,
+  "nama": "CV. DUA SATU",
+  "n_kontrak": 6,
+  "total_nilai": 1856533441,
+  "rasio_rata_rata": 0.8782,
   "instansi": [
     {
-      "agency_id": "ag-0027",
-      "n": 3,
-      "nilai": 1565220585
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 1186993027
     },
     {
-      "agency_id": "ag-0015",
-      "n": 1,
-      "nilai": 484805575
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 669540414
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "REVITALISASI SD NEGERI 2 PENDOWO",
-      "agency_id": "ag-0027",
-      "nilai": 575800000,
+      "nama": "Renovasi Puskeswan Kragan (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 422191152,
+      "tahun": 2022
+    },
+    {
+      "nama": "Lanjutan Pembangunan Pasar Hewan Bangsri",
+      "agency_id": "ag-0010",
+      "nilai": 384972942,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI. Ngawot ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 307963634,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang Tata Usaha SMPN 4 Kembang  (DAK SMP 2021)",
+      "agency_id": "ag-0010",
+      "nilai": 251621991,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang perpustakaan dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 2 SEDAN (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 247349262,
       "tahun": 2023
     },
     {
-      "nama": "Rekonstruksi Jalan Ngipik - Karangwuni (M)",
-      "agency_id": "ag-0027",
-      "nilai": 494926091,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi Jalan Kandangan - Dakaran",
-      "agency_id": "ag-0027",
-      "nilai": 494494494,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan Jembatan Jalan Dersalam - Conge",
-      "agency_id": "ag-0015",
-      "nilai": 484805575,
-      "tahun": 2023
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 2 PENDOSAWALAN (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 242434460,
+      "tahun": 2021
     }
   ]
 }

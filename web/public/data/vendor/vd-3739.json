@@ -1,0 +1,40 @@
+{
+  "id": "vd-3739",
+  "nama": "CV. TIRTO TOWO TEHNIK",
+  "n_kontrak": 4,
+  "total_nilai": 1861843184,
+  "rasio_rata_rata": 0.9943,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 4,
+      "nilai": 1861843184
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sumur Dalam  Terlindungi Tematik Kematian Ibu dan  Stunting Desa guntur Kec. guntur (DAK Penugasan)",
+      "agency_id": "ag-0008",
+      "nilai": 567984302,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Dukuh Grogol Desa Wonosalam Kecamatan Wonosalam",
+      "agency_id": "ag-0008",
+      "nilai": 498100165,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM di desa Balerejo Kecamatan Dempet",
+      "agency_id": "ag-0008",
+      "nilai": 497976018,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan SPAM Dk. Gojoyo Desa Wedung Kec. Wedung",
+      "agency_id": "ag-0008",
+      "nilai": 297782699,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vd-4599",
+  "nama": "PT. BARNASUJANA PUTRA",
+  "n_kontrak": 4,
+  "total_nilai": 6883344116,
+  "rasio_rata_rata": 0.9394,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 3,
+      "nilai": 6174673742
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 708670374
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Tenaga Kebersihan",
+      "agency_id": "ag-0018",
+      "nilai": 2427997880,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Jasa Kebersihan Kantor",
+      "agency_id": "ag-0018",
+      "nilai": 2266997031,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan Jasa Cleaning Service dan Pramusaji",
+      "agency_id": "ag-0018",
+      "nilai": 1479678831,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Jasa Kebersihan Kantor",
+      "agency_id": "ag-0034",
+      "nilai": 708670374,
+      "tahun": 2019
+    }
+  ]
+}

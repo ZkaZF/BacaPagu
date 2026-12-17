@@ -1,0 +1,106 @@
+{
+  "id": "vd-5081",
+  "nama": "PT. MAKSI SOLUSI ENJINERING",
+  "n_kontrak": 12,
+  "total_nilai": 3647686310,
+  "rasio_rata_rata": 0.8772,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 972979550
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 828725700
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 746443920
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 413501000
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 340686000
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 190003140
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 155347000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Konsultan Manajemen Konstruksi (MK) Pembangunan Gedung MPP",
+      "agency_id": "ag-0035",
+      "nilai": 746443920,
+      "tahun": 2023
+    },
+    {
+      "nama": "Manajemen Konstruksi (MK) Pembangunan RSU Merah Putih",
+      "agency_id": "ag-0016",
+      "nilai": 540085700,
+      "tahun": 2021
+    },
+    {
+      "nama": "Jasa Manajemen Konstruksi Pembangunan Gedung Mall Pelayanan Publik",
+      "agency_id": "ag-0026",
+      "nilai": 413501000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawas Pembangunan Gedung Parkir dan Taman Plaza Tahap 2",
+      "agency_id": "ag-0025",
+      "nilai": 340686000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Perencanaan/ Belanja Jasa Pengadaan DED Lanjutan RS Salaman",
+      "agency_id": "ag-0016",
+      "nilai": 288640000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Konsultan Pengawas Pembangunan Lanjutan Rumah Sakit Ki Ageng Getas Pendowo Kecamatan Gubug",
+      "agency_id": "ag-0009",
+      "nilai": 273740500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Biaya Konsultasi Pengawasan Kontruksi untuk Bangunan",
+      "agency_id": "ag-0009",
+      "nilai": 202447350,
+      "tahun": 2022
+    },
+    {
+      "nama": "Biaya Konsultan Pengawas Pembangunan Gedung Kantor Kecamatan Tegowanu",
+      "agency_id": "ag-0009",
+      "nilai": 200710200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsultan Manajemen Konstruksi (MK) Pembangunan Gedung DPRD tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 190003140,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultasi Manajemen Konstruksi Peningkatan Fungsi Puskesmas Gubug I menjadi Rumah Sakit",
+      "agency_id": "ag-0009",
+      "nilai": 175120000,
+      "tahun": 2019
+    }
+  ]
+}

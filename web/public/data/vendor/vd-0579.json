@@ -1,61 +1,76 @@
 {
   "id": "vd-0579",
-  "nama": "CV JAYA SEMPURNA ABADI",
-  "n_kontrak": 5,
-  "total_nilai": 24315680287,
-  "rasio_rata_rata": 0.8515,
+  "nama": "CV. ARSA JAYA",
+  "n_kontrak": 12,
+  "total_nilai": 8849295089,
+  "rasio_rata_rata": 0.9833,
   "instansi": [
     {
-      "agency_id": "ag-0009",
-      "n": 2,
-      "nilai": 10261478597
-    },
-    {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 9009870675
-    },
-    {
-      "agency_id": "ag-0024",
-      "n": 1,
-      "nilai": 3145604000
-    },
-    {
-      "agency_id": "ag-0034",
-      "n": 1,
-      "nilai": 1898727015
+      "agency_id": "ag-0005",
+      "n": 12,
+      "nilai": 8849295089
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Preservasi Jalan Galeh-Ngrampal (DAK) (10.03)",
-      "agency_id": "ag-0036",
-      "nilai": 9009870675,
-      "tahun": 2023
+      "nama": "Pembangunan Jembatan Bojong Kecamatan Wonosamodro (Fisik)",
+      "agency_id": "ag-0005",
+      "nilai": 1473445973,
+      "tahun": 2022
     },
     {
-      "nama": "Peningkatan Jalan Ruas Jalan Diponegoro R.310 Kecamatan Purwodadi Kabupaten Grobogan",
-      "agency_id": "ag-0009",
-      "nilai": 6192111440,
-      "tahun": 2023
+      "nama": "Stimulan Menjaga Dunia Ekonomi Agar Tetap Berjalan Melalui Pekerjaan Pembangunan Gedung Serbaguna Desa Klari Kec. Karanggede",
+      "agency_id": "ag-0005",
+      "nilai": 1273556192,
+      "tahun": 2020
     },
     {
-      "nama": "Peningkatan Ruas Jalan R. Suprapto Kec. Purwodadi",
-      "agency_id": "ag-0009",
-      "nilai": 4069367157,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Jrebeng - Cukilan",
+      "agency_id": "ag-0005",
+      "nilai": 950405778,
+      "tahun": 2021
     },
     {
-      "nama": "Rekonstruksi Jalan Karangmalang - Grompol",
-      "agency_id": "ag-0024",
-      "nilai": 3145604000,
-      "tahun": 2023
+      "nama": "Pemeliharaan Berkala Jalan Rembun - Guli",
+      "agency_id": "ag-0005",
+      "nilai": 936763606,
+      "tahun": 2022
     },
     {
-      "nama": "Rekonstruksi Jalan Sawo",
-      "agency_id": "ag-0034",
-      "nilai": 1898727015,
-      "tahun": 2023
+      "nama": "Pembangunan RK SMPN 1 Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 919121842,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Krasak",
+      "agency_id": "ag-0005",
+      "nilai": 712550459,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penggantian Jembatan Gunung",
+      "agency_id": "ag-0005",
+      "nilai": 596200902,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pasar Ngancar Tahap II",
+      "agency_id": "ag-0005",
+      "nilai": 548500498,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 3 BAWU",
+      "agency_id": "ag-0005",
+      "nilai": 372994271,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas  SD NEGERI 2 SANGGE",
+      "agency_id": "ag-0005",
+      "nilai": 372152763,
+      "tahun": 2021
     }
   ]
 }

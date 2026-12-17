@@ -1,0 +1,76 @@
+{
+  "id": "vd-0593",
+  "nama": "CV ARTHA GRAHA",
+  "n_kontrak": 10,
+  "total_nilai": 8915110565,
+  "rasio_rata_rata": 0.9119,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 10,
+      "nilai": 8915110565
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cilongkrang - Purwasari (Wanareja)",
+      "agency_id": "ag-0007",
+      "nilai": 1911090242,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Cileumeuh - Karangreja (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 1337654989,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jambusari - Karangkemiri(107)(Jeruklegi)",
+      "agency_id": "ag-0007",
+      "nilai": 1037067529,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Ciruyung - Sidamulya (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 951445061,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ciwalen - Pamujaan(496)(Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 946937251,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tinggarjaya - Rejamulya(292)(Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 937393293,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Sawangan Desa Bengbulang",
+      "agency_id": "ag-0007",
+      "nilai": 897864615,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan D.I Kedungbunder",
+      "agency_id": "ag-0007",
+      "nilai": 474350573,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Pahonjean Kecamatan Majenang (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 217228460,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Limbangan Kecamatan Wanareja (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 204078552,
+      "tahun": 2019
+    }
+  ]
+}

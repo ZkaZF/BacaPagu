@@ -1,0 +1,55 @@
+{
+  "id": "vd-2383",
+  "nama": "CV MENTARI BUNGA LAISA",
+  "n_kontrak": 4,
+  "total_nilai": 2557541502,
+  "rasio_rata_rata": 0.8469,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 1049763550
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 755026052
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 463141800
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 289610100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Genset dan instalasinya",
+      "agency_id": "ag-0033",
+      "nilai": 1049763550,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pupuk Non Subsidi ZA",
+      "agency_id": "ag-0022",
+      "nilai": 755026052,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Kantong Plastik Limbah Medis",
+      "agency_id": "ag-0017",
+      "nilai": 463141800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Tabung Alat Pemadam Api Ringan (APAR) ( Dukungan Pemberdayaan Masyarakat/Relawan Pemadam Kebakaran melalui Penyediaan Sarana dan Prasarana )",
+      "agency_id": "ag-0030",
+      "nilai": 289610100,
+      "tahun": 2022
+    }
+  ]
+}

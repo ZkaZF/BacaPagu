@@ -1,34 +1,69 @@
 {
   "id": "vd-1586",
-  "nama": "PT. THORIQ ONE ROAD",
-  "n_kontrak": 3,
-  "total_nilai": 3148781705,
-  "rasio_rata_rata": 0.8443,
+  "nama": "cv.gunung muria asri",
+  "n_kontrak": 8,
+  "total_nilai": 8017937569,
+  "rasio_rata_rata": 0.9574,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 3,
-      "nilai": 3148781705
+      "agency_id": "ag-0010",
+      "n": 7,
+      "nilai": 7127657684
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 890279885
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Lanjutan UPTD Puskesmas Jeruklegi II",
-      "agency_id": "ag-0007",
-      "nilai": 1970145715,
+      "nama": "Pembangunan Gedung Islamic Center",
+      "agency_id": "ag-0010",
+      "nilai": 1980000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Lanjutan Pembangunan Minigor Disdikpora",
+      "agency_id": "ag-0010",
+      "nilai": 1492860035,
       "tahun": 2023
     },
     {
-      "nama": "Revitalisasi SMPN 2 Patimuan (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 735510700,
+      "nama": "Lanjutan Pembangunan Gedung Kodim Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 1179000330,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Damarjati - Gotri (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 998000257,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN DRAINASE PPP TASIKAGUNG (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 890279885,
       "tahun": 2023
     },
     {
-      "nama": "Revitalisasi SDN Cinyawang 04 Kec. Patimuan (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 443125290,
-      "tahun": 2023
+      "nama": "Penataan Lingkungan Obyek Wisata Pulau Panjang (DAK Penugasan)",
+      "agency_id": "ag-0010",
+      "nilai": 730002170,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Reservoir 400 m3 Bringin Lanjutan",
+      "agency_id": "ag-0010",
+      "nilai": 435994892,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Pembantu Kaliombo",
+      "agency_id": "ag-0010",
+      "nilai": 311800000,
+      "tahun": 2019
     }
   ]
 }

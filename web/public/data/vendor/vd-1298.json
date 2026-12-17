@@ -1,0 +1,86 @@
+{
+  "id": "vd-1298",
+  "nama": "Cv. Doa ibu",
+  "n_kontrak": 15,
+  "total_nilai": 15321557526,
+  "rasio_rata_rata": 0.8692,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 8,
+      "nilai": 9121010520
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 3475881835
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 6,
+      "nilai": 2724665171
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kec. Tegal Selatan",
+      "agency_id": "ag-0035",
+      "nilai": 3475881835,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas NGARINGAN - WADUK",
+      "agency_id": "ag-0009",
+      "nilai": 3130131736,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Ruas KEYONGAN - SUWATU",
+      "agency_id": "ag-0009",
+      "nilai": 2661635165,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dermaji (Sirongge) - Cihonje (Pasar)",
+      "agency_id": "ag-0002",
+      "nilai": 946828611,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Baru Puskesmas Godong 2",
+      "agency_id": "ag-0009",
+      "nilai": 926557537,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Longsoran Jalan Jembatan Sedayu",
+      "agency_id": "ag-0009",
+      "nilai": 548675932,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Air Valve  2 (27 Unit) dan 6 (20 Unit) dan Pengadaan Pipa  2 dan 4",
+      "agency_id": "ag-0009",
+      "nilai": 542850000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Derik",
+      "agency_id": "ag-0002",
+      "nilai": 493806055,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 1 SUMBERAGUNG KEC. NGARINGAN,PEMBANGUNAN RUANG LABORATORIUM TIK SDN 1 SUMBERAGUNG KEC. NGARINGAN,PEMBANGUNAN RUANG UKS SDN 1 SUMBERAGUNG KEC. NGARINGAN,REHABILITASI RUANG JAMBAN/TOILET SDN 1 SUMBERAGUNG KEC. NGARINGAN",
+      "agency_id": "ag-0009",
+      "nilai": 488153079,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Pancong Gales",
+      "agency_id": "ag-0002",
+      "nilai": 452032153,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "vd-2750",
+  "nama": "CV PENDEKAR MULYA SEJAHTERA",
+  "n_kontrak": 10,
+  "total_nilai": 11645480781,
+  "rasio_rata_rata": 0.8271,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 8,
+      "nilai": 9786523475
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 1234926000
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 624031306
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor dan Sarana Prasarana Pendukung Kompleks Polres Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 3623576622,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Gedung SMPN 1 Petarukan (DAK 2021)",
+      "agency_id": "ag-0019",
+      "nilai": 1684507704,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelaksanaan Pembangunan Gudang Obat/Apotik",
+      "agency_id": "ag-0019",
+      "nilai": 1563472376,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Ruang Kelas SMPN 14",
+      "agency_id": "ag-0035",
+      "nilai": 1234926000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rekonstruksi Jalan Majalangu - Danasari dan Jalan Kejene - Gongseng",
+      "agency_id": "ag-0019",
+      "nilai": 962789790,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pelaksanaan Pembangunan Ruang Perinatologi",
+      "agency_id": "ag-0019",
+      "nilai": 636588929,
+      "tahun": 2019
+    },
+    {
+      "nama": "1.01.02.2.02.24 Rehabilitasi Ruang TU, Ruang Kepala Sekolah dan Ruang BK SMPN 17 Pekalongan",
+      "agency_id": "ag-0031",
+      "nilai": 624031306,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Pusk.Jatiroyom",
+      "agency_id": "ag-0019",
+      "nilai": 533485348,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN 03 Ketapang ( DAU 2023 )",
+      "agency_id": "ag-0019",
+      "nilai": 414325212,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung SDN 03 Wanamulya",
+      "agency_id": "ag-0019",
+      "nilai": 367777494,
+      "tahun": 2019
+    }
+  ]
+}

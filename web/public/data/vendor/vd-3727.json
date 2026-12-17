@@ -1,0 +1,76 @@
+{
+  "id": "vd-3727",
+  "nama": "cv tirta cipta karya",
+  "n_kontrak": 10,
+  "total_nilai": 7427917488,
+  "rasio_rata_rata": 0.9779,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 7427917488
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ngrancahkulon-Musuk",
+      "agency_id": "ag-0005",
+      "nilai": 972734084,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Mangu-Ngemplak",
+      "agency_id": "ag-0005",
+      "nilai": 955392367,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Sambi - Wonogiri",
+      "agency_id": "ag-0005",
+      "nilai": 937183130,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Cepresan - Kemusu",
+      "agency_id": "ag-0005",
+      "nilai": 937119559,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Pule-Tlatar",
+      "agency_id": "ag-0005",
+      "nilai": 934996905,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas SMP NEGERI 1 SELO",
+      "agency_id": "ag-0005",
+      "nilai": 912896558,
+      "tahun": 2021
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Rigid Pavement Utara Pasar Sapi Karanggede",
+      "agency_id": "ag-0005",
+      "nilai": 775809212,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Simojo",
+      "agency_id": "ag-0005",
+      "nilai": 488749725,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Gading",
+      "agency_id": "ag-0005",
+      "nilai": 268604646,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengaspalan Jalan Perumahan Mojosongo Permai RT 1 - RT 3 RW 11 Kelurahan Mojosongo, Kecamatan Mojosongo Kab. Boyolali (Bankeu)",
+      "agency_id": "ag-0005",
+      "nilai": 244431302,
+      "tahun": 2022
+    }
+  ]
+}

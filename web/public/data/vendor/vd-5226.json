@@ -1,0 +1,96 @@
+{
+  "id": "vd-5226",
+  "nama": "PT PEMUDA SUKSES ABADI",
+  "n_kontrak": 10,
+  "total_nilai": 14491126530,
+  "rasio_rata_rata": 0.9551,
+  "instansi": [
+    {
+      "agency_id": "ag-0035",
+      "n": 4,
+      "nilai": 8552281521
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 2239600000
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 3,
+      "nilai": 2142940009
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 1111300000
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 445005000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Mobil Penyedot Air Banjir",
+      "agency_id": "ag-0035",
+      "nilai": 4769585800,
+      "tahun": 2022
+    },
+    {
+      "nama": "Kendaraan Truk Arm Roll",
+      "agency_id": "ag-0033",
+      "nilai": 2239600000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Mobil Tangki Sedot Kapasitas 8.000 lt",
+      "agency_id": "ag-0035",
+      "nilai": 1718229500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Ambulance COVID",
+      "agency_id": "ag-0035",
+      "nilai": 1455396220,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Alat Angkutan Darat Bermotor Lainnya",
+      "agency_id": "ag-0024",
+      "nilai": 1111300000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Truck Crane LPJU",
+      "agency_id": "ag-0019",
+      "nilai": 1055000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Mobil Promosi Kesehatan",
+      "agency_id": "ag-0019",
+      "nilai": 611000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Truck Tinja (DAK Penugasan)",
+      "agency_id": "ag-0035",
+      "nilai": 609070001,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Truk",
+      "agency_id": "ag-0019",
+      "nilai": 476940009,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Truck Tinja",
+      "agency_id": "ag-0026",
+      "nilai": 445005000,
+      "tahun": 2021
+    }
+  ]
+}

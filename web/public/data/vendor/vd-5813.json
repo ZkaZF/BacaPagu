@@ -1,0 +1,80 @@
+{
+  "id": "vd-5813",
+  "nama": "tigaserangkai",
+  "n_kontrak": 9,
+  "total_nilai": 4601964648,
+  "rasio_rata_rata": 0.8365,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 4,
+      "nilai": 2671434386
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 1173890262
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 756640000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penggantian Jembatan Ruas Jalan Jepalo - Perdopo Kec. Gunungwungkal",
+      "agency_id": "ag-0017",
+      "nilai": 832959979,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 2 KALIORI (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 756640000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pusat Daur Ulang Sampah Desa Tambahmulyo Kecamatan Gabus",
+      "agency_id": "ag-0017",
+      "nilai": 700000724,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pembangunan BPP Wedarijaksa",
+      "agency_id": "ag-0017",
+      "nilai": 599320289,
+      "tahun": 2019
+    },
+    {
+      "nama": "pembangunan los pasar tayu kulon",
+      "agency_id": "ag-0017",
+      "nilai": 539153394,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Sarimulyo - Pengkolrejo Kec. Ngawen/Japah",
+      "agency_id": "ag-0004",
+      "nilai": 444850627,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Pemasangan Paving SMP Negeri 2 Ngawen",
+      "agency_id": "ag-0004",
+      "nilai": 316189635,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Pembangunan Toilet (Jamban) SDN 1 Kajengan Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 206750000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Toilet (Jamban) SDN 2 Kajengan Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 206100000,
+      "tahun": 2023
+    }
+  ]
+}

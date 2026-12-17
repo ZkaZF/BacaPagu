@@ -1,0 +1,91 @@
+{
+  "id": "vd-0939",
+  "nama": "CV BINTANG SAKTI",
+  "n_kontrak": 16,
+  "total_nilai": 18401097882,
+  "rasio_rata_rata": 0.8429,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 7,
+      "nilai": 10941255000
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3857454356
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 6,
+      "nilai": 3276247000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 326141526
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Tlahab Lor - Siwarak",
+      "agency_id": "ag-0020",
+      "nilai": 3930000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Rehabilitasi Laboratorium Kesehatan Daerah",
+      "agency_id": "ag-0020",
+      "nilai": 3083848000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Karangpucung - Sidareja ( Rehabilitasi Dinding Penahan Tanah)",
+      "agency_id": "ag-0036",
+      "nilai": 2337832274,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Lanjutan Peningkatan Terminal Tipe B Purbalingga",
+      "agency_id": "ag-0036",
+      "nilai": 1519622082,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bobotsari - Serayularangan",
+      "agency_id": "ag-0020",
+      "nilai": 1159581000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Fasilitas Kesehatan Lainnya-Pembangunan Gedung PSC 119",
+      "agency_id": "ag-0020",
+      "nilai": 1143450000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penanganan Longsor Jalan Bantarbarang - Tumanggal",
+      "agency_id": "ag-0020",
+      "nilai": 817978000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Daleman - Kembangan",
+      "agency_id": "ag-0025",
+      "nilai": 766198000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi DI Pilang",
+      "agency_id": "ag-0025",
+      "nilai": 709373000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Bojong Kecamatan Mrebet",
+      "agency_id": "ag-0020",
+      "nilai": 610074000,
+      "tahun": 2023
+    }
+  ]
+}

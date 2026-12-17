@@ -1,0 +1,76 @@
+{
+  "id": "vd-5516",
+  "nama": "PT. TERUS JAYA SANTOSA",
+  "n_kontrak": 10,
+  "total_nilai": 42239671935,
+  "rasio_rata_rata": 0.8303,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 10,
+      "nilai": 42239671935
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Cinyawang - Sidanegara (Patimuan)(Penugasan)(DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 5701043301,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Moncolimo - Dayeuhluhur (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 5316171155,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan  Sidanegara - Cinyawang (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 5311011966,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Gunungtelu - Cidadap (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 5077112508,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangpucung - Tayem Timur (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 4696757310,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sidareja - Kunci ( 80 ) Kec. Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 3661814033,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Danasri - Kemojing (89) Kec. Nusawungu",
+      "agency_id": "ag-0007",
+      "nilai": 3615989565,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kawunganten - Sarwadadi (rigid) (105) Kec. Kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 3601203874,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Patimuan - Purwodadi (Ruas No. 294) Kec. Patimuan Kab Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 3114491676,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan A. Yani, Sutoyo, RE. Martadinata, Suprapto, Swadaya",
+      "agency_id": "ag-0007",
+      "nilai": 2144076547,
+      "tahun": 2019
+    }
+  ]
+}

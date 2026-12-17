@@ -1,22 +1,57 @@
 {
   "id": "vd-1519",
-  "nama": "PT. KARTIKA KARYA KONTRUKSINDO",
-  "n_kontrak": 1,
-  "total_nilai": 15084900084,
-  "rasio_rata_rata": 0.981,
+  "nama": "CV. GIGIH TENDER BERTIGA",
+  "n_kontrak": 6,
+  "total_nilai": 3229982088,
+  "rasio_rata_rata": 0.8021,
   "instansi": [
     {
-      "agency_id": "ag-0024",
-      "n": 1,
-      "nilai": 15084900084
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 1899449215
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1330532873
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan/Revitalisasi IPAL dan Unit Promosi Sentra IKM Batik",
-      "agency_id": "ag-0024",
-      "nilai": 15084900084,
+      "nama": "42_10_01 Rehab dan Pembangunan Gudang Benih, Prosesing dan Alsintan di Kebun Benih TPH Sri Widodo (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 759544080,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Drainase Ruas Lemahbang-Kaloran",
+      "agency_id": "ag-0036",
+      "nilai": 570988793,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Randualas",
+      "agency_id": "ag-0014",
+      "nilai": 560612000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Saluran Pembuang DI Jetisbolo (Nomor 151) (Bankeu Provinsi)",
+      "agency_id": "ag-0014",
+      "nilai": 510517215,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perbaikan Jalan Lingkungan Kelurahan Mojayan Kec. Klaten Tengah",
+      "agency_id": "ag-0014",
+      "nilai": 508220000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan gerobag sampah",
+      "agency_id": "ag-0014",
+      "nilai": 320100000,
+      "tahun": 2019
     }
   ]
 }

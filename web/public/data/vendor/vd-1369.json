@@ -1,34 +1,70 @@
 {
   "id": "vd-1369",
-  "nama": "Kuat Jaya Karya",
-  "n_kontrak": 3,
-  "total_nilai": 1631275689,
-  "rasio_rata_rata": 0.8906,
+  "nama": "CV. DWITAMA PERSADA",
+  "n_kontrak": 9,
+  "total_nilai": 16789574921,
+  "rasio_rata_rata": 0.9128,
   "instansi": [
     {
-      "agency_id": "ag-0006",
-      "n": 3,
-      "nilai": 1631275689
+      "agency_id": "ag-0028",
+      "n": 9,
+      "nilai": 16789574921
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehab Atap Gedung Paripurna DPRD Kabupaten Brebes",
-      "agency_id": "ag-0006",
-      "nilai": 779956233,
+      "nama": "Pembangunan Jalan Sempon - Jatirejo Kecamatan Jatisrono/Jatiroto Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 5445716722,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Watuondo - Pogog Kecamatan Bulukerto/Puhpelem (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 3996631360,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Pule - Bulusari Kecamatan Jatisrono/Slogohimo Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3701567053,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket 3-Rehabilitasi Ruang Kelas, Ruang Lab. IPA, Ruang Guru dan Ruang TU SMP Negeri 1 Tirtomoyo",
+      "agency_id": "ag-0028",
+      "nilai": 971260000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PAKET 5 DAK - Rehabilitasi Ruang Kelas SDN 2 Sumberejo Kec. Jatisrono dan Rehabilitasi Ruang Kelas SDN 5 Jatisrono Kec. Jatisrono Keg. DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 870927086,
       "tahun": 2023
     },
     {
-      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI LIMBANGAN WETAN 01 KEC. BREBES",
-      "agency_id": "ag-0006",
-      "nilai": 494527795,
-      "tahun": 2023
+      "nama": "Paket 7-Rehabilitasi Ruang Kelas SMP Negeri 1 Jatisrono, Rehabilitasi Ruang Lab. IPA SMP Negeri 4 Jatisrono dan Pembangunan Toilet (Jamban) SMP Negeri 2 Jatisrono",
+      "agency_id": "ag-0028",
+      "nilai": 800000312,
+      "tahun": 2022
     },
     {
-      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI SIGEMPOL 02 KEC. BREBES",
-      "agency_id": "ag-0006",
-      "nilai": 356791661,
-      "tahun": 2023
+      "nama": "Belanja Modal Pagar \nSub Kegiatan Perencanaan, Pembangunan, Pengawasan, dan Pemanfaatan Bangunan Gedung Daerah Kabupaten/Kota",
+      "agency_id": "ag-0028",
+      "nilai": 446037000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Obyek Wisata Jurug Kemukus Dusun Ngijo Purwoharjo Karang Tengah Belanja Modal Jalan Kabupaten Sub Kegiatan Pengadaan/Pemeliharaan/Rehabilitasi Sarana dan Prasarana dalam Pengelolaan Destinasi Pariwisata Kabupaten/Kota Dispora Kab. Wonogiri (Bankeu Provinsi)",
+      "agency_id": "ag-0028",
+      "nilai": 328524558,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Sayap Jembatan Kebyuk, Desa Tempursari, Kecamatan Sidoharjo Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 228910830,
+      "tahun": 2020
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "vd-4218",
+  "nama": "Kalimosodo Konstruksi",
+  "n_kontrak": 3,
+  "total_nilai": 4405662524,
+  "rasio_rata_rata": 0.9956,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 4405662524
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "penataan lingkungan kawasan obyek wisata pantai bandengan (DAK )",
+      "agency_id": "ag-0010",
+      "nilai": 2416789513,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Tulakan - Banyumanis (Banprov)",
+      "agency_id": "ag-0010",
+      "nilai": 1490964296,
+      "tahun": 2019
+    },
+    {
+      "nama": "Lanjutan Pembangunan Lapangan Hockey",
+      "agency_id": "ag-0010",
+      "nilai": 497908715,
+      "tahun": 2021
+    }
+  ]
+}

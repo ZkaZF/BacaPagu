@@ -1,0 +1,57 @@
+{
+  "id": "vd-1827",
+  "nama": "CV. JAYA MANUNGGAL",
+  "n_kontrak": 6,
+  "total_nilai": 9553400086,
+  "rasio_rata_rata": 0.9794,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 4,
+      "nilai": 9046294633
+    },
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 507105453
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pematangan Lahan TPST Bojong - Pembangunan TPA/TPST/SPA/TPS-3R/TPS",
+      "agency_id": "ag-0030",
+      "nilai": 5485345100,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fisik Rehabilitasi/Peningkatan Talud Gandekan",
+      "agency_id": "ag-0030",
+      "nilai": 1947124599,
+      "tahun": 2023
+    },
+    {
+      "nama": "Fisik Pematangan lahan/tanah rusus",
+      "agency_id": "ag-0030",
+      "nilai": 1090897000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pematangan Lahan TPA/TPST/SPA/TPS-3R/TPS Bojong",
+      "agency_id": "ag-0030",
+      "nilai": 522927934,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan tambahan intake kapasitas 1,7 liter/detik di Desa Galuh Timur Kec. Tonjong Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 273120319,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan jaringan perpipaan SPAM di Desa Plompong Kec. Sirampog Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 233985134,
+      "tahun": 2019
+    }
+  ]
+}

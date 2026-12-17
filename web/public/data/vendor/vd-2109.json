@@ -1,0 +1,34 @@
+{
+  "id": "vd-2109",
+  "nama": "CV. KUSTRI JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 1297123493,
+  "rasio_rata_rata": 0.9785,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1297123493
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Peyarang - Karangreja(498)(Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 493881942,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Rungkang - Karanggedang(507)(Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 493592485,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan toilet (jamban) beserta sanitasinya SMPN 2 Cimanggu (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 309649066,
+      "tahun": 2022
+    }
+  ]
+}

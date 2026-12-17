@@ -1,0 +1,45 @@
+{
+  "id": "vd-0038",
+  "nama": "AKBAR RAYA",
+  "n_kontrak": 4,
+  "total_nilai": 1887152759,
+  "rasio_rata_rata": 0.821,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 1581099803
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 306052956
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 32 Di Kabupaten Tegal (SMAN 1 Bojong) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 963974315,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Perpustakaan Sekolah SMK Negeri 2 Songgom Kab. Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 361513749,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan/ Rehabilitasi Panti Benih/ Bangsal/Hatchery",
+      "agency_id": "ag-0026",
+      "nilai": 306052956,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Sarpras Pendukung Hutan Kota",
+      "agency_id": "ag-0036",
+      "nilai": 255611739,
+      "tahun": 2019
+    }
+  ]
+}

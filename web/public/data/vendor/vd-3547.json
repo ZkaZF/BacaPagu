@@ -1,0 +1,86 @@
+{
+  "id": "vd-3547",
+  "nama": "CV. SUMBER ABADI",
+  "n_kontrak": 21,
+  "total_nilai": 15159748678,
+  "rasio_rata_rata": 0.9888,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 19,
+      "nilai": 12890152675
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 2009795803
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 259800200
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Persediaan untuk Dijual/Diserahkan-Persediaan untuk Dijual/Diserahkan kepada Masyarakat",
+      "agency_id": "ag-0014",
+      "nilai": 2009795803,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jungsemi Rejosari Kec Mijen ( Ruas 229 ) Kabupaten Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 998340306,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN PENGHUBUNG MARGOAYU-WONOSEKAR KARANGAWEN DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 998021872,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN LINGKUNGAN SUMBEREJO MRANGGEN DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997754110,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN PENGHUBUNG DESA KEBONBATUR MRANGGEN- KE KELURAHAN ROWOSARI TEMBALANG MRANGGEN DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 997698954,
+      "tahun": 2021
+    },
+    {
+      "nama": "BETONISASI JALAN POROS DESA BUMIHARJO KEC GUNTUR KAB DEMAK (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 997221822,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Sumberejo Kebonbatur ( Ruas 238 ) Kabupaten Demak ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 996515850,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN MANGUNREJO MENUJU KETITANG KEC. KEBONAGUNG KAB DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 995913574,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Penghubung Kangkung - Tlogorejo Mranggen Demak (BANGUB)",
+      "agency_id": "ag-0008",
+      "nilai": 995429546,
+      "tahun": 2022
+    },
+    {
+      "nama": "Betonisasi Jalan Penghubung Desa Tlogorejo - Ke Desa Rejosari Karangawen Demak",
+      "agency_id": "ag-0008",
+      "nilai": 717547872,
+      "tahun": 2020
+    }
+  ]
+}

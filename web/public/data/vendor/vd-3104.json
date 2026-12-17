@@ -1,0 +1,101 @@
+{
+  "id": "vd-3104",
+  "nama": "CV. REJEKINING ABADI",
+  "n_kontrak": 15,
+  "total_nilai": 18771593154,
+  "rasio_rata_rata": 0.7757,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 5899502527
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 5242093402
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 3618840871
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 1785118747
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 4,
+      "nilai": 1422939728
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 803097879
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Popda",
+      "agency_id": "ag-0034",
+      "nilai": 2920468066,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Unit Produksi Kopi",
+      "agency_id": "ag-0023",
+      "nilai": 2836360000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Andongbang Kab. Banyumas (DAK)",
+      "agency_id": "ag-0036",
+      "nilai": 2091750789,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Lemahbang - Bulu",
+      "agency_id": "ag-0024",
+      "nilai": 1785118747,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI. Bonggo Kab. Sragen",
+      "agency_id": "ag-0036",
+      "nilai": 1527090082,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Tirtotejo Selatan",
+      "agency_id": "ag-0034",
+      "nilai": 1413937336,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Plaosan",
+      "agency_id": "ag-0023",
+      "nilai": 1316076797,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Perengsari",
+      "agency_id": "ag-0023",
+      "nilai": 957442360,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket VI",
+      "agency_id": "ag-0034",
+      "nilai": 907688000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN PUSTU TAMBAKREJO (DBHCHT)",
+      "agency_id": "ag-0033",
+      "nilai": 803097879,
+      "tahun": 2021
+    }
+  ]
+}

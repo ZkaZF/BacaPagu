@@ -1,0 +1,33 @@
+{
+  "id": "vd-4703",
+  "nama": "PT. CIPTA KARISMA",
+  "n_kontrak": 2,
+  "total_nilai": 26368944670,
+  "rasio_rata_rata": 0.9622,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 18636392000
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 7732552670
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan dan Pemasangan Penerangan Jalan Umum Tenaga Surya Kabupaten Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 18636392000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan Lampu Penerangan Jalan Umum Tenaga Surya di Kabupaten Pati (Dana Bantuan Keuangan Sarana dan Prasarana Provinsi JawabTengah)",
+      "agency_id": "ag-0017",
+      "nilai": 7732552670,
+      "tahun": 2019
+    }
+  ]
+}

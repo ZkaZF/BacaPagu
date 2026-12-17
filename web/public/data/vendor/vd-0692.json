@@ -1,0 +1,76 @@
+{
+  "id": "vd-0692",
+  "nama": "cv.azzam",
+  "n_kontrak": 18,
+  "total_nilai": 38863849325,
+  "rasio_rata_rata": 0.9315,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 18,
+      "nilai": 38863849325
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fasilitasi Sembako Murah Eks Karesidenan Pekalongan 57950 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 4086923750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fasilitasi Sembako Murah Eks Karesidenan Kedu 49100 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 3462777500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fasilitasi Sembako Murah Eks Karesidenan Pati 47900 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 3378147500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Sembako Murah Eks. Karesidenan Surakarta 48000 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 3340800000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Fasilitasi Sembako Murah Eks Karesidenan Banyumas 43050 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 3040406250,
+      "tahun": 2022
+    },
+    {
+      "nama": "Fasilitasi Sembako Murah Eks Karesidenan Semarang 42550 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 3005093750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket Sembako Murah Eks. Karesidenan Kedu 39750 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 2776120125,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Cadangan Pangan Pemerintah Provinsi Jawa Tengah dan Pengisian Lumbung Pangan Masyarakat",
+      "agency_id": "ag-0036",
+      "nilai": 2555595000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Paket Sembako Murah Eks. Karesidenan Banyumas 34250 Paket",
+      "agency_id": "ag-0036",
+      "nilai": 2383800000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Cadangan Pangan Provinsi",
+      "agency_id": "ag-0036",
+      "nilai": 2106009050,
+      "tahun": 2020
+    }
+  ]
+}

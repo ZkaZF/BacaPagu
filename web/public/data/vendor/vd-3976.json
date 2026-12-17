@@ -1,0 +1,34 @@
+{
+  "id": "vd-3976",
+  "nama": "CV WISESA MAHAKA",
+  "n_kontrak": 3,
+  "total_nilai": 861752980,
+  "rasio_rata_rata": 0.8237,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 861752980
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Material  Sarana Prasarana Kelurahan Kutoarjo T.A. 2019",
+      "agency_id": "ag-0021",
+      "nilai": 337555900,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Belanja Material Irigasi Sarana dan Prasarana Kelurahan Semawung Kembaran",
+      "agency_id": "ag-0021",
+      "nilai": 313820100,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Material Sarana dan Prasarana Kelurahan bayem ( DAU Tambahan )",
+      "agency_id": "ag-0021",
+      "nilai": 210376980,
+      "tahun": 2019
+    }
+  ]
+}

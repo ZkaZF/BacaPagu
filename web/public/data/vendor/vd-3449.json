@@ -1,0 +1,45 @@
+{
+  "id": "vd-3449",
+  "nama": "SINAR BARU.CV",
+  "n_kontrak": 4,
+  "total_nilai": 2738120969,
+  "rasio_rata_rata": 0.8586,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1970468797
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 767652172
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Kerja Lainnya",
+      "agency_id": "ag-0006",
+      "nilai": 1178710400,
+      "tahun": 2021
+    },
+    {
+      "nama": " Pembangunan Ruang Laboratorium Komputer SMP Negeri 2 Pagerbarang, 1 ruang (DAK);  Rehabilitasi Ruang Guru SMP Negeri 2 Pagerbarang, 1 ruang (DAK);  Rehabilitasi toilet (jamban) SMP Negeri 2 Pagerbarang, 3 ruang (DAK)",
+      "agency_id": "ag-0026",
+      "nilai": 767652172,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 2 TANJUNG",
+      "agency_id": "ag-0006",
+      "nilai": 592783380,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI DAERAH IRIGASI CANDIWARU KEC. TONJONG",
+      "agency_id": "ag-0006",
+      "nilai": 198975017,
+      "tahun": 2020
+    }
+  ]
+}

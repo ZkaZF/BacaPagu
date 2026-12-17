@@ -1,0 +1,74 @@
+{
+  "id": "vd-3704",
+  "nama": "CV TIGA MITRA",
+  "n_kontrak": 8,
+  "total_nilai": 3146782304,
+  "rasio_rata_rata": 0.8146,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 6,
+      "nilai": 2271646663
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 591550141
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 283585500
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tamansari - Wotgalih Kec. Jatinegara",
+      "agency_id": "ag-0026",
+      "nilai": 731225231,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Ruang Kelas SDN Mintaragen 2",
+      "agency_id": "ag-0035",
+      "nilai": 591550141,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru (RKB) SMP Nawa Kartika Kedungbanteng (Pokir)",
+      "agency_id": "ag-0026",
+      "nilai": 527864000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SD Negeri Randusari 01 Kec. Pagerbarang, 2 ruang",
+      "agency_id": "ag-0026",
+      "nilai": 387216000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Gedung SMK Negeri 1 Kersana Kab. Brebes Kegiatan Pemenuhan Sarana Prasarana SMK Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 283585500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Kendayakan 02",
+      "agency_id": "ag-0026",
+      "nilai": 274055000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang berat/ Ruang Kelas - Rehabilitasi Ruang Kelas SD Negeri Dukuhsalam 02",
+      "agency_id": "ag-0026",
+      "nilai": 183709600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsolidasi Rehabilitasi Ruang Kelas SD Negeri 1 Dukuhwaru Kab. Tegal, Dukuhwaru,;  Penataan Lingkungan sekolah SDN Kabunan 01, Dukuhwaru; Pembangunan MCK/Sanitasi SDN Dukuhsalam 02; Rehabilitasi Ruang Kelas SDN Trayeman 01, Slawi.",
+      "agency_id": "ag-0026",
+      "nilai": 167576832,
+      "tahun": 2022
+    }
+  ]
+}

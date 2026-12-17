@@ -1,0 +1,39 @@
+{
+  "id": "vd-5704",
+  "nama": "SARANA MEDIKA SEJAHTERA",
+  "n_kontrak": 3,
+  "total_nilai": 986600800,
+  "rasio_rata_rata": 0.8713,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 756665800
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 229935000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Kimia dan Pupuk",
+      "agency_id": "ag-0030",
+      "nilai": 380898100,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan/Material (Bahan Kimia)",
+      "agency_id": "ag-0030",
+      "nilai": 375767700,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENGADAAN PERBEKALAN KESEHATAN (BMHP) DAN REAGENSIA",
+      "agency_id": "ag-0016",
+      "nilai": 229935000,
+      "tahun": 2020
+    }
+  ]
+}

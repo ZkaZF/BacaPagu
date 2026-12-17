@@ -1,0 +1,64 @@
+{
+  "id": "vd-3672",
+  "nama": "CV. TEGUH JAYA",
+  "n_kontrak": 8,
+  "total_nilai": 12561255264,
+  "rasio_rata_rata": 0.9231,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 8,
+      "nilai": 12561255264
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Ciputri (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 4508800719,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Plumpatan Kec. Kampunglaut",
+      "agency_id": "ag-0007",
+      "nilai": 1720686007,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cileumeuh - Napel (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 1564531327,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Cileumeuh - Karangreja (Cimanggu)",
+      "agency_id": "ag-0007",
+      "nilai": 1252314840,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Ciguling - Banjarsari(87)(Majenang)",
+      "agency_id": "ag-0007",
+      "nilai": 933210127,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kubangkangkung - Ujungmanik(166)(Kawunganten)",
+      "agency_id": "ag-0007",
+      "nilai": 932428693,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan  Cirelang - Pamulihan (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 923601449,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Gandrungmangu - Ciloning(83)(Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 725682102,
+      "tahun": 2022
+    }
+  ]
+}

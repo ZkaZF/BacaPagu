@@ -1,0 +1,56 @@
+{
+  "id": "vd-5312",
+  "nama": "PT. RAJAWALI NUSINDO",
+  "n_kontrak": 5,
+  "total_nilai": 3842262708,
+  "rasio_rata_rata": 0.7801,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 1874550172
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 1358910190
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 608802346
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Obat Paket XXXIV",
+      "agency_id": "ag-0010",
+      "nilai": 1358910190,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan bahan obat obatan",
+      "agency_id": "ag-0006",
+      "nilai": 654071000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Obat - Obatan APBD Kabupaten Brebes (generik)",
+      "agency_id": "ag-0006",
+      "nilai": 613925202,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Obat Penunjang",
+      "agency_id": "ag-0030",
+      "nilai": 608802346,
+      "tahun": 2019
+    },
+    {
+      "nama": "DAK Fisik Obat Non E-Catalog (Lelang)",
+      "agency_id": "ag-0006",
+      "nilai": 606553970,
+      "tahun": 2021
+    }
+  ]
+}

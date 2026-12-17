@@ -1,40 +1,58 @@
 {
   "id": "vd-0795",
-  "nama": "CV. MUTIARA INDAH",
-  "n_kontrak": 4,
-  "total_nilai": 3923905095,
-  "rasio_rata_rata": 0.785,
+  "nama": "CV. BATU MULYA KOKOH",
+  "n_kontrak": 7,
+  "total_nilai": 3359610020,
+  "rasio_rata_rata": 0.9583,
   "instansi": [
     {
-      "agency_id": "ag-0034",
-      "n": 4,
-      "nilai": 3923905095
+      "agency_id": "ag-0013",
+      "n": 7,
+      "nilai": 3359610020
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket XIV",
-      "agency_id": "ag-0034",
-      "nilai": 1081148029,
-      "tahun": 2023
+      "nama": "Peningkatan Jl. Pidodo - Jomblom (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 969064355,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket II",
-      "agency_id": "ag-0034",
-      "nilai": 1038514225,
-      "tahun": 2023
+      "nama": "Rehabilitasi Ruang Kelas SDN 6 Sidokumpul  Kecamatan Patean",
+      "agency_id": "ag-0013",
+      "nilai": 541224847,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket VI",
-      "agency_id": "ag-0034",
-      "nilai": 1010812156,
-      "tahun": 2023
+      "nama": "Peningkatan Jl. Mojoagung - Bendosari (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 486829477,
+      "tahun": 2019
     },
     {
-      "nama": "Pembangunan Saluran Penuntasan Kawasan Klewer dan Jl. Dr. Radjiman",
-      "agency_id": "ag-0034",
-      "nilai": 793430685,
-      "tahun": 2023
+      "nama": "Peningkatan Jl. Sumur - Penjalin",
+      "agency_id": "ag-0013",
+      "nilai": 421371143,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Jl. Magelung - Sumur",
+      "agency_id": "ag-0013",
+      "nilai": 416141892,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium komputer SDN 1 Sendangdawung Kecamatan Kangkung",
+      "agency_id": "ag-0013",
+      "nilai": 282528290,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Gorong-gorong Jl. Mlatiharjo - Ngargosari",
+      "agency_id": "ag-0013",
+      "nilai": 242450016,
+      "tahun": 2019
     }
   ]
 }

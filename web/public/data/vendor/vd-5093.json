@@ -1,0 +1,76 @@
+{
+  "id": "vd-5093",
+  "nama": "PT. Manira Arta Rama Mandiri",
+  "n_kontrak": 13,
+  "total_nilai": 27486386925,
+  "rasio_rata_rata": 0.8973,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 13,
+      "nilai": 27486386925
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Juanda (Lanjutan)",
+      "agency_id": "ag-0034",
+      "nilai": 7029510475,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Menteri Supeno dan KS Tubun (Lanjutan)",
+      "agency_id": "ag-0034",
+      "nilai": 4067803284,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Kontruksi Peningkatan Jalan Kahar Muzakir (DAK)",
+      "agency_id": "ag-0034",
+      "nilai": 4020029028,
+      "tahun": 2022
+    },
+    {
+      "nama": "KONSTRUKSI REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG PAKET 1 (SDN BETON, SDN KANDANGSAPI, SDN PETORAN, SDN DEBEGAN) - DAK",
+      "agency_id": "ag-0034",
+      "nilai": 3299814747,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Jalan",
+      "agency_id": "ag-0034",
+      "nilai": 1872205400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konstruksi Revitalisasi Masjid Al-Wustho",
+      "agency_id": "ag-0034",
+      "nilai": 1346953510,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket VI",
+      "agency_id": "ag-0034",
+      "nilai": 1063165183,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sumbing IV",
+      "agency_id": "ag-0034",
+      "nilai": 1025612285,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Talud Di Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 912000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Rutin/Berkala Jalan Kota (Tahap II)",
+      "agency_id": "ag-0034",
+      "nilai": 890660000,
+      "tahun": 2022
+    }
+  ]
+}

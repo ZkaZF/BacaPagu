@@ -1,0 +1,40 @@
+{
+  "id": "vd-2988",
+  "nama": "cv.putra qirana",
+  "n_kontrak": 4,
+  "total_nilai": 2099973397,
+  "rasio_rata_rata": 0.9727,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 2099973397
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Mojo - Kedungasri",
+      "agency_id": "ag-0013",
+      "nilai": 987024719,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Kedungsuren - Plalangan",
+      "agency_id": "ag-0013",
+      "nilai": 484948666,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jl. Rowosari - Gempolsewu",
+      "agency_id": "ag-0013",
+      "nilai": 385549135,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perbaikan  Afour Mbalong Desa Bulak Kecamatan Rowosari",
+      "agency_id": "ag-0013",
+      "nilai": 242450877,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vd-4990",
+  "nama": "PT KARSA PRABALA",
+  "n_kontrak": 1,
+  "total_nilai": 34670783400,
+  "rasio_rata_rata": 0.9124,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 34670783400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Pembangunan Area Parkir/Poliklinik VIP Ruang Rawat Inap VIP dan Super VIP",
+      "agency_id": "ag-0024",
+      "nilai": 34670783400,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "vd-4001",
+  "nama": "CV. YOSA PRATAMA",
+  "n_kontrak": 3,
+  "total_nilai": 2694920934,
+  "rasio_rata_rata": 0.9656,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 1619001938
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 800018096
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 275900900
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Karanglewas Tahap I",
+      "agency_id": "ag-0002",
+      "nilai": 1619001938,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Rumah Singgah, Pengurukan Dan Pavingisasi SMAN 1 Kampung Laut Kabupaten Cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 800018096,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Gedung Kantor",
+      "agency_id": "ag-0007",
+      "nilai": 275900900,
+      "tahun": 2019
+    }
+  ]
+}

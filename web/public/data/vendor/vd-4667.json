@@ -1,0 +1,111 @@
+{
+  "id": "vd-4667",
+  "nama": "PT. BUMI PANEN MAKMUR",
+  "n_kontrak": 13,
+  "total_nilai": 81442012512,
+  "rasio_rata_rata": 0.8101,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 36045289259
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 21424850042
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 2,
+      "nilai": 4967789000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 4906818277
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 4772217207
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 3302000000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 3235005399
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 2788043328
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Akses Perguruan Tinggi Jangli UNDIP",
+      "agency_id": "ag-0033",
+      "nilai": 27782148798,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Ambarawa - Bandungan; Lemahbang - Kaloran / Bts. Kab. Temanggung dan Perbaikan Alinyemen",
+      "agency_id": "ag-0036",
+      "nilai": 9190783134,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karanganyar-Jatipuro (Bts.Kab.Wonogiri)",
+      "agency_id": "ag-0036",
+      "nilai": 7200697497,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Sukowati (Sragen)",
+      "agency_id": "ag-0036",
+      "nilai": 5033369411,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Diponegoro R.310 (Bantuan Provinsi Tahun Anggaran 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 4906818277,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Tanjung - Conto  Kecamatan Bulukerto",
+      "agency_id": "ag-0028",
+      "nilai": 4772217207,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Panembahan Senopati",
+      "agency_id": "ag-0033",
+      "nilai": 4594904777,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Muradi",
+      "agency_id": "ag-0033",
+      "nilai": 3668235684,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan paket III",
+      "agency_id": "ag-0032",
+      "nilai": 3302000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jl. Kaliwungu - Mororejo (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 3235005399,
+      "tahun": 2019
+    }
+  ]
+}

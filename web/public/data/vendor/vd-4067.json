@@ -1,0 +1,69 @@
+{
+  "id": "vd-4067",
+  "nama": "DWI CAHYA",
+  "n_kontrak": 8,
+  "total_nilai": 4323638809,
+  "rasio_rata_rata": 0.8614,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 7,
+      "nilai": 3956973209
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 366665600
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Sumberrejo - Gondanglegi",
+      "agency_id": "ag-0024",
+      "nilai": 959783000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Jeruk - Sunggingan",
+      "agency_id": "ag-0024",
+      "nilai": 776555330,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Halmahera, Kec. Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 590590094,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SMP N 5 Sragen",
+      "agency_id": "ag-0024",
+      "nilai": 519200000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya dan rehabilitasi toilet (jamban) dengan tingkat kerusakan minimal sedang beserta sanitasinya SMP N 1 MONDOKAN DAK SMP 2022",
+      "agency_id": "ag-0024",
+      "nilai": 438444000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 3 SATU ATAP SUMBERLAWANG DAK SMP 2021",
+      "agency_id": "ag-0024",
+      "nilai": 394171364,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang besertaperabotnya SMP N 1 GONDANGREJO",
+      "agency_id": "ag-0011",
+      "nilai": 366665600,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMP NEGERI 1 GEMOLONG DAK SMP 2021",
+      "agency_id": "ag-0024",
+      "nilai": 278229421,
+      "tahun": 2021
+    }
+  ]
+}

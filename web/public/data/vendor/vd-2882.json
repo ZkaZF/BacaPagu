@@ -1,0 +1,34 @@
+{
+  "id": "vd-2882",
+  "nama": "CV. PULUNG MANUNGGAL PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 3182226407,
+  "rasio_rata_rata": 0.9307,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 3182226407
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Jalan Pasekaran - Pandansari Kec. Warungasem",
+      "agency_id": "ag-0003",
+      "nilai": 1636025838,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Jalan Curug Genting Kec. Blado",
+      "agency_id": "ag-0003",
+      "nilai": 1227051691,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengaspalan Jalan Penghubung antar Desa Ngadirejo - Desa Pacet Kec. Reban",
+      "agency_id": "ag-0003",
+      "nilai": 319148878,
+      "tahun": 2019
+    }
+  ]
+}

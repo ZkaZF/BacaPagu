@@ -1,0 +1,75 @@
+{
+  "id": "vd-4917",
+  "nama": "PT.Indonesian Consultant for Development and Empowerment",
+  "n_kontrak": 9,
+  "total_nilai": 1931941000,
+  "rasio_rata_rata": 0.9835,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 8,
+      "nilai": 1777787000
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 154154000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Konsultan  Evaluasi RPJMD Tahun 2016-2021 dan Perubahan Renstra PD Tahun 2016-2021",
+      "agency_id": "ag-0034",
+      "nilai": 312312000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Pelaksana Penyusunan Indikator Kinerja ASN",
+      "agency_id": "ag-0034",
+      "nilai": 297868500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Berorientasi Layanan-Jasa Studi Penelitian dan Bantuan Teknik Penyusunan Kajian Masterplan Investasi Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 237151500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan  Rancangan Awal Renstra Perangkat Daerah Tahun 2021-2026",
+      "agency_id": "ag-0034",
+      "nilai": 207735000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Capacity Building Teknokratis RPJMD Kota Surakarta Tahun 2021-2025",
+      "agency_id": "ag-0034",
+      "nilai": 198297000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pelaksana Penyusunan  Perkada",
+      "agency_id": "ag-0034",
+      "nilai": 197505000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan Dokumen Perwali Renstra PD Tahun 2021-2026",
+      "agency_id": "ag-0034",
+      "nilai": 178178000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Studi Peningkatan Pendapatan Masyarakat Miskin",
+      "agency_id": "ag-0010",
+      "nilai": 154154000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Penyusunan Dokumen Teknokratis RPJPD Kota Surakarta Tahun 2025-2045",
+      "agency_id": "ag-0034",
+      "nilai": 148740000,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vd-3711",
+  "nama": "CV. Tiga Putra Mandiri",
+  "n_kontrak": 5,
+  "total_nilai": 2101165369,
+  "rasio_rata_rata": 0.8343,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 1102531500
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 998633869
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Domba di Kecamatan Adipala",
+      "agency_id": "ag-0007",
+      "nilai": 845568000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SDN Tandang 02",
+      "agency_id": "ag-0033",
+      "nilai": 372880275,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Kelas Baru SDN Kalipancur 02",
+      "agency_id": "ag-0033",
+      "nilai": 323134522,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Perpustakaan SDN Tinjomoyo 01",
+      "agency_id": "ag-0033",
+      "nilai": 302619072,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Kambing di Kecamatan Cimanggu",
+      "agency_id": "ag-0007",
+      "nilai": 256963500,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-2255",
+  "nama": "CV. MAJU MAKMUR ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 868902160,
+  "rasio_rata_rata": 0.9013,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 868902160
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Bendung dan Saluran DI Gebangan Desa Gebangan Kecamatan Pageruyung",
+      "agency_id": "ag-0013",
+      "nilai": 228001449,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Saluran Suroloyo Desa Plososari Kecamatan Patean",
+      "agency_id": "ag-0013",
+      "nilai": 224400000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Bendung dan Saluran Leses DI Leses Desa Mlatiharjo Kecamatan Patean",
+      "agency_id": "ag-0013",
+      "nilai": 209500691,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Galbalak Desa Pagerwojo Kecamatan Limbangan",
+      "agency_id": "ag-0013",
+      "nilai": 207000020,
+      "tahun": 2019
+    }
+  ]
+}

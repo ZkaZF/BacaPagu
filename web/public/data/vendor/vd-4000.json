@@ -1,0 +1,81 @@
+{
+  "id": "vd-4000",
+  "nama": "CV. YOGYA RESITA",
+  "n_kontrak": 10,
+  "total_nilai": 36299728029,
+  "rasio_rata_rata": 0.8772,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 7,
+      "nilai": 26837334000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 9462394029
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Ngimbar - Kayumas",
+      "agency_id": "ag-0014",
+      "nilai": 10288002000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Ir. Soekarno",
+      "agency_id": "ag-0014",
+      "nilai": 6659112000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Trasan - Bulan",
+      "agency_id": "ag-0014",
+      "nilai": 6052844000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan Kauman - Cungul",
+      "agency_id": "ag-0024",
+      "nilai": 5443384559,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan + Rekonstruksi/Peningkatan Kapasitas Struktur Jalan Pilangsari - Peloksepur",
+      "agency_id": "ag-0024",
+      "nilai": 3428871000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Telukan - Sabranglor",
+      "agency_id": "ag-0014",
+      "nilai": 2406988000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 25",
+      "agency_id": "ag-0014",
+      "nilai": 800005000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jalan Saradan - Guworejo",
+      "agency_id": "ag-0024",
+      "nilai": 590138470,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Karangwuni - Pasar Senggol (Tahap II)",
+      "agency_id": "ag-0014",
+      "nilai": 427751000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Dan Jembatan Paket 26",
+      "agency_id": "ag-0014",
+      "nilai": 202632000,
+      "tahun": 2020
+    }
+  ]
+}

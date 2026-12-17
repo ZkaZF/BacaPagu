@@ -1,0 +1,146 @@
+{
+  "id": "vd-5551",
+  "nama": "PT. Tri Patra Konsultan",
+  "n_kontrak": 28,
+  "total_nilai": 9217744305,
+  "rasio_rata_rata": 0.9369,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 2090869865
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 1411844720
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 846021221
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 2,
+      "nilai": 809077500
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 702822585
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 623692350
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 557775000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 398585000
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 396187000
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 315789284
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 258046140
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 235289000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 221411700
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 190975500
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 159357440
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Studi LARAP (Land Acqusition Resettlement Action Plan) Bendungan Bodri Kabupaten Kendal",
+      "agency_id": "ag-0013",
+      "nilai": 832936500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pelaksana Masterplan Jaringan Jalan Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 800221400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konsultan Pengawasan Pembangunan GOR dan Youth Center",
+      "agency_id": "ag-0013",
+      "nilai": 680420565,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengawasan Pekerjaan Konstruksi (revitalisasi Gedung Wanita)",
+      "agency_id": "ag-0021",
+      "nilai": 593587500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan Dokumen AMDAL Kawasan Wisata Kreatif Simpang Mendut",
+      "agency_id": "ag-0016",
+      "nilai": 557775000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Survei Jembatan Provinsi",
+      "agency_id": "ag-0036",
+      "nilai": 472602480,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan DED Ducting Utilitas",
+      "agency_id": "ag-0034",
+      "nilai": 439536690,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsultasi Perencanaan - Teknis/DED  Rehabilitasi/Saluran Drainase/Gorong-Gorong",
+      "agency_id": "ag-0030",
+      "nilai": 398585000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Supervisi Pembangunan Jalan Jangli-UNDIP",
+      "agency_id": "ag-0033",
+      "nilai": 396142350,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan Database Jalan PertanianKabupaten kendal",
+      "agency_id": "ag-0013",
+      "nilai": 377733000,
+      "tahun": 2022
+    }
+  ]
+}

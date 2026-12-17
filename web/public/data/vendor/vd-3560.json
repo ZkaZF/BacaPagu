@@ -1,0 +1,85 @@
+{
+  "id": "vd-3560",
+  "nama": "CV. SUMBERKARYA",
+  "n_kontrak": 9,
+  "total_nilai": 4294557218,
+  "rasio_rata_rata": 0.9767,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 2415500406
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 1220153093
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 376200000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 282703719
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan aset pariwisata milik pemerintah daerah provinsi jawa tengah di goa seplawan kab. purworejo",
+      "agency_id": "ag-0036",
+      "nilai": 1676000185,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembuatan Gapura di Telaga Merdada Penataan DTW Kawasan Dieng (DTW Telaga Merdada)",
+      "agency_id": "ag-0036",
+      "nilai": 399600221,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Instalasi Pengolahan Air Limbah ( IPAL )",
+      "agency_id": "ag-0024",
+      "nilai": 376200000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perkuatan Sungai Ngrenjah Kec. Ngaringan",
+      "agency_id": "ag-0009",
+      "nilai": 355000422,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembuatan Reling Tangga Sikunir Penataan DTW Kawasan Dieng (DTW Sikunir)",
+      "agency_id": "ag-0036",
+      "nilai": 339900000,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 2 KROPAK KEC. WIROSARI",
+      "agency_id": "ag-0009",
+      "nilai": 312833548,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG BESERTA PERABOTNYA SDN 3 TEGALREJO KEC. WIROSARI",
+      "agency_id": "ag-0009",
+      "nilai": 308784590,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N 2 Leteh Kec. Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 282703719,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan Jalan Usaha Tani kelompok tani Sumber Raharjo Desa Pandanharum, Kecamatan Gabus",
+      "agency_id": "ag-0009",
+      "nilai": 243534533,
+      "tahun": 2022
+    }
+  ]
+}

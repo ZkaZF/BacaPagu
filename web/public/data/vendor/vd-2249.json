@@ -1,0 +1,76 @@
+{
+  "id": "vd-2249",
+  "nama": "CV. MAIA ABADI",
+  "n_kontrak": 11,
+  "total_nilai": 9920758305,
+  "rasio_rata_rata": 0.9796,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 11,
+      "nilai": 9920758305
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah agar Tetap Berjalan Melalui Pekerjaan Pembangunan / Relokasi Pasar Cepogo Tahap VIII",
+      "agency_id": "ag-0005",
+      "nilai": 2355356709,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan SMPN Satap Tamansari",
+      "agency_id": "ag-0005",
+      "nilai": 1278754245,
+      "tahun": 2021
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Agar Tetap Berjalan Melalui Pekerjaan Pembangunan Gedung Serbaguna Desa Suroteleng Kec. Selo",
+      "agency_id": "ag-0005",
+      "nilai": 1272272501,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Klakah - Batas Magelang",
+      "agency_id": "ag-0005",
+      "nilai": 940804218,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pelebaran Jalan Simo - Kalioso",
+      "agency_id": "ag-0005",
+      "nilai": 939000657,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung BPP Dinas Pertanian Kecamatan Sawit",
+      "agency_id": "ag-0005",
+      "nilai": 802289777,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab dan Perluasan Ruang Laboratorium DPUPR",
+      "agency_id": "ag-0005",
+      "nilai": 679640482,
+      "tahun": 2022
+    },
+    {
+      "nama": "pembangunan taman tematik obat",
+      "agency_id": "ag-0005",
+      "nilai": 495490646,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan lingkungan Desa Kragilan Kec. Mojosongo",
+      "agency_id": "ag-0005",
+      "nilai": 487523920,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas SD NEGERI 2 SARIMULYO",
+      "agency_id": "ag-0005",
+      "nilai": 373214371,
+      "tahun": 2021
+    }
+  ]
+}

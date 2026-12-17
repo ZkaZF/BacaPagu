@@ -1,0 +1,63 @@
+{
+  "id": "vd-4350",
+  "nama": "Metrotama Tangguh",
+  "n_kontrak": 7,
+  "total_nilai": 6299876569,
+  "rasio_rata_rata": 0.9038,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 6,
+      "nilai": 5970094169
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 329782400
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penyediaan Sarana dan Prasarana Kesehatan Lingkungan (Sanitarian Kit)",
+      "agency_id": "ag-0006",
+      "nilai": 1977426000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Sunan Muria",
+      "agency_id": "ag-0006",
+      "nilai": 1912637385,
+      "tahun": 2019
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 3 BULAKAMBA",
+      "agency_id": "ag-0006",
+      "nilai": 722400643,
+      "tahun": 2023
+    },
+    {
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SMP NEGERI 1 WANASARI",
+      "agency_id": "ag-0006",
+      "nilai": 515011031,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Daerah Irigasi Cikeusal Kidul Kec. Ketanggungan",
+      "agency_id": "ag-0006",
+      "nilai": 469226032,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI JARINGAN IRIGASI DI CIMPLUNG KEC. BANJARHARJO (DAK)",
+      "agency_id": "ag-0006",
+      "nilai": 373393078,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan /Rehabilitasi Gedung Balai Penyuluh KB di Kecamatan Talang",
+      "agency_id": "ag-0026",
+      "nilai": 329782400,
+      "tahun": 2023
+    }
+  ]
+}

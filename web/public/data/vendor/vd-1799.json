@@ -1,0 +1,40 @@
+{
+  "id": "vd-1799",
+  "nama": "CV. JATI MULYO",
+  "n_kontrak": 4,
+  "total_nilai": 19542564263,
+  "rasio_rata_rata": 0.9349,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 19542564263
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Sejati - Bayemharjo (Dana DAK) Kecamatan Giriwoyo/Giritontro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 7677857558,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jalan Gumiwang Lor - Lemahbang Kecamatan Wuryantoro Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 6134340150,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Johunut  Gendayakan Kecamatan Paranggupito Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3750366555,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Klumpit - Batas Karanganyar  (DAU Fiskal) Kecamatan Wonogiri Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 1980000000,
+      "tahun": 2023
+    }
+  ]
+}

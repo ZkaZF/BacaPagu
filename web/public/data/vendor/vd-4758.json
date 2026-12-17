@@ -1,0 +1,61 @@
+{
+  "id": "vd-4758",
+  "nama": "PT. DIVA MULYA PRATAMA",
+  "n_kontrak": 5,
+  "total_nilai": 6794404148,
+  "rasio_rata_rata": 0.9154,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 3509854700
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 2421550000
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 433999998
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 428999450
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Pengadaan Alat Kedokteran Bedah",
+      "agency_id": "ag-0001",
+      "nilai": 3509854700,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Electro Convulsive Therapi (ECT)",
+      "agency_id": "ag-0036",
+      "nilai": 1496600000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Peralatan dan Mesin BLUD -  Tender Cepat Alat Kedokteran RSUD Prof. Dr. Margono Soekarjo Tahun Anggaran 2019",
+      "agency_id": "ag-0036",
+      "nilai": 924950000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Vaccine Refrigerator- Dana DAK",
+      "agency_id": "ag-0024",
+      "nilai": 433999998,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Plasma Blast",
+      "agency_id": "ag-0018",
+      "nilai": 428999450,
+      "tahun": 2021
+    }
+  ]
+}

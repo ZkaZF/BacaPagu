@@ -1,0 +1,34 @@
+{
+  "id": "vd-0217",
+  "nama": "cv. abadi raya",
+  "n_kontrak": 3,
+  "total_nilai": 1569082076,
+  "rasio_rata_rata": 0.9009,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 3,
+      "nilai": 1569082076
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Kali Sisih Ruas Jalan Dalangan - Gemawang",
+      "agency_id": "ag-0027",
+      "nilai": 819735353,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Bahan-Bahan Bangunan Konstruksi, bahan baku dan paving",
+      "agency_id": "ag-0027",
+      "nilai": 418680068,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jembatan Kali Mlulon (M)",
+      "agency_id": "ag-0027",
+      "nilai": 330666655,
+      "tahun": 2021
+    }
+  ]
+}

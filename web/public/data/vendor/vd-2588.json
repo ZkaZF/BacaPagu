@@ -1,0 +1,58 @@
+{
+  "id": "vd-2588",
+  "nama": "cv. nathasae",
+  "n_kontrak": 7,
+  "total_nilai": 11468953356,
+  "rasio_rata_rata": 0.803,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 7,
+      "nilai": 11468953356
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Lanjutan Gedung D",
+      "agency_id": "ag-0007",
+      "nilai": 6905725069,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan UPT Puskesmas KAWUNGANTEN",
+      "agency_id": "ag-0007",
+      "nilai": 1947880182,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi dan Pembangunan Jaringan Irigasi Tersier Desa Cijati Kecamatan Cimanggu",
+      "agency_id": "ag-0007",
+      "nilai": 972558957,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Rumah Khusus Relokasi Bencana di Desa Cibeunying Kec. Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 805971954,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Saluran Pembuang Gligir (511)",
+      "agency_id": "ag-0007",
+      "nilai": 383627100,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi dan pembangunan Jaringan  Irigasi Usaha Tani Desa  Cinyawang Kecamatan Patimuan",
+      "agency_id": "ag-0007",
+      "nilai": 256290094,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kemuning Kel. Tritih Kulon",
+      "agency_id": "ag-0007",
+      "nilai": 196900000,
+      "tahun": 2021
+    }
+  ]
+}

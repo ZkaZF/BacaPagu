@@ -1,0 +1,51 @@
+{
+  "id": "vd-0957",
+  "nama": "cv. bokaje jaya",
+  "n_kontrak": 5,
+  "total_nilai": 4870443000,
+  "rasio_rata_rata": 0.8663,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 3300614442
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 1569828558
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Menawan-Rahtawu",
+      "agency_id": "ag-0015",
+      "nilai": 2101155708,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Beji - Turus",
+      "agency_id": "ag-0015",
+      "nilai": 1199458734,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Bangunan Bendung dan Bangunan Sayap Bendung  D.I Bd.Sumurtawang  Kec.Kragan ( DAK )",
+      "agency_id": "ag-0022",
+      "nilai": 776737142,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Pinggan Kec. Bulu",
+      "agency_id": "ag-0022",
+      "nilai": 499494779,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Menoro, Kecamatan Sedan",
+      "agency_id": "ag-0022",
+      "nilai": 293596637,
+      "tahun": 2021
+    }
+  ]
+}

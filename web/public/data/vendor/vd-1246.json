@@ -1,0 +1,40 @@
+{
+  "id": "vd-1246",
+  "nama": "CV. DHIKA",
+  "n_kontrak": 4,
+  "total_nilai": 3478931345,
+  "rasio_rata_rata": 0.9923,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 3478931345
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Kecamatan Lumbir Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1392522523,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Grujugan - Mujur",
+      "agency_id": "ag-0002",
+      "nilai": 998655525,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kalisalak - Binangun Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 598346670,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Kelurahan Purwanegara Kec.Purwokerto Utara",
+      "agency_id": "ag-0002",
+      "nilai": 489406627,
+      "tahun": 2019
+    }
+  ]
+}

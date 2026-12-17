@@ -1,0 +1,121 @@
+{
+  "id": "vd-4129",
+  "nama": "GREAT MATARAM",
+  "n_kontrak": 16,
+  "total_nilai": 14499975704,
+  "rasio_rata_rata": 0.8019,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 3,
+      "nilai": 5584115836
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 2318777016
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 2,
+      "nilai": 2207953129
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 959532490
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 2,
+      "nilai": 809770719
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 2,
+      "nilai": 806399438
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 550489533
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 547723949
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 444774000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 270439594
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan Obat-Obatan Dinas Kesehatan 2022 - Pengadaan Obat, Vaksin",
+      "agency_id": "ag-0005",
+      "nilai": 2555993071,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Obat",
+      "agency_id": "ag-0005",
+      "nilai": 1952872050,
+      "tahun": 2021
+    },
+    {
+      "nama": "Tender Pengadaan ObatVaksin",
+      "agency_id": "ag-0028",
+      "nilai": 1334740129,
+      "tahun": 2022
+    },
+    {
+      "nama": "PENGADAAN OBAT DAN PERBEKALAN KESEHATAN",
+      "agency_id": "ag-0016",
+      "nilai": 1266899040,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja obat obatan",
+      "agency_id": "ag-0005",
+      "nilai": 1075250715,
+      "tahun": 2020
+    },
+    {
+      "nama": "BELANJA OBAT",
+      "agency_id": "ag-0016",
+      "nilai": 1051877976,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Obat dan Perbekalan  Kesehatan",
+      "agency_id": "ag-0007",
+      "nilai": 959532490,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Obat-obatan dan Perbekalan Kesehatan (BMHP) Tahap II (Non Ecatalog)",
+      "agency_id": "ag-0028",
+      "nilai": 873213000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Obat dan Vaksin",
+      "agency_id": "ag-0011",
+      "nilai": 550489533,
+      "tahun": 2021
+    },
+    {
+      "nama": ",Belanja Bahan Obat-Obatan Non E-Catalog",
+      "agency_id": "ag-0024",
+      "nilai": 547723949,
+      "tahun": 2023
+    }
+  ]
+}

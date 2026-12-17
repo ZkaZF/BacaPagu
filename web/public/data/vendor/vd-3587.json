@@ -1,0 +1,50 @@
+{
+  "id": "vd-3587",
+  "nama": "CV. SURYA ASA",
+  "n_kontrak": 4,
+  "total_nilai": 1446981091,
+  "rasio_rata_rata": 0.8937,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 649623999
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 417234450
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 380122642
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Tlogo Tuntang (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 417234450,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konstruki Bangunan Atap Pasar Kliwon",
+      "agency_id": "ag-0027",
+      "nilai": 380122642,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Kel. Blotongan Kec. Sidorejo (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 356004999,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Sijamban (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 293619000,
+      "tahun": 2020
+    }
+  ]
+}

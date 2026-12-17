@@ -1,0 +1,80 @@
+{
+  "id": "vd-1975",
+  "nama": "CV. KARYA PUTRA MANDIRI",
+  "n_kontrak": 9,
+  "total_nilai": 11841714995,
+  "rasio_rata_rata": 0.9198,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 6,
+      "nilai": 8761921574
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 2,
+      "nilai": 1759793421
+    },
+    {
+      "agency_id": "ag-0002",
+      "n": 1,
+      "nilai": 1320000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Sanggar Bakti Pramuka",
+      "agency_id": "ag-0007",
+      "nilai": 4787578408,
+      "tahun": 2022
+    },
+    {
+      "nama": "Relokasi Korban Bencana Tanah Longsor di Desa Padangjaya Kecamatan Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 1873765663,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penataan Kawasan Alun-alun Purwokerto Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1320000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan - Pengadaa Bangunan Gedung Tempat Kerja Lainnya Penataan Lansekap",
+      "agency_id": "ag-0001",
+      "nilai": 1307941864,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Pasar Kroya Darurat ( Los Pasar )",
+      "agency_id": "ag-0007",
+      "nilai": 1081884582,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan RTH Alun - alun Kecamatan Wanadadi",
+      "agency_id": "ag-0001",
+      "nilai": 451851557,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Rumah Dinas Kodim",
+      "agency_id": "ag-0007",
+      "nilai": 416534796,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SD NEGERI KURIPAN KIDUL 04 KESUGIHAN",
+      "agency_id": "ag-0007",
+      "nilai": 352161400,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi TK MASYITHOH desa Welahan Wetan Kec Adipala (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 249996725,
+      "tahun": 2023
+    }
+  ]
+}

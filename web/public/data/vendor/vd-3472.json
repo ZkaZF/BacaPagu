@@ -1,0 +1,52 @@
+{
+  "id": "vd-3472",
+  "nama": "CV. SINDORO SINDARI",
+  "n_kontrak": 6,
+  "total_nilai": 6021966994,
+  "rasio_rata_rata": 0.9372,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 6021966994
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN KAMAR RAWAT INAP STANDAR (KRIS) RSUD KI AGENG SELO WIROSARI",
+      "agency_id": "ag-0009",
+      "nilai": 3663033641,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Baru Puskesmas Godong 1",
+      "agency_id": "ag-0009",
+      "nilai": 930909416,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Gendingan - Tambirejo Kec. Toroh",
+      "agency_id": "ag-0009",
+      "nilai": 495776376,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI Widuri Kec, Tawangharjo",
+      "agency_id": "ag-0009",
+      "nilai": 379582706,
+      "tahun": 2019
+    },
+    {
+      "nama": "REHABILITASI RUANG KELAS SDN 5 BANJARDOWO KEC. KRADENAN (DAU)",
+      "agency_id": "ag-0009",
+      "nilai": 309507959,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jaringan Irigasi DI Kandangrejo Kec. Klambu",
+      "agency_id": "ag-0009",
+      "nilai": 243156896,
+      "tahun": 2023
+    }
+  ]
+}

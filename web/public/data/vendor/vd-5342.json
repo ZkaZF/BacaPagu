@@ -1,0 +1,40 @@
+{
+  "id": "vd-5342",
+  "nama": "PT. RUDY PERSADA NUSANTARA",
+  "n_kontrak": 4,
+  "total_nilai": 48910116710,
+  "rasio_rata_rata": 0.8896,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 48910116710
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor : Pembangunan Gedung SMPN 16 (DAU)",
+      "agency_id": "ag-0034",
+      "nilai": 17222480000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung SMP Negeri 21",
+      "agency_id": "ag-0034",
+      "nilai": 14131524603,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Lanjutan Pembangunan Gedung SMPN 17 Kota Surakarta",
+      "agency_id": "ag-0034",
+      "nilai": 9999110934,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan  gedung  dan  bangunan  Rehab  Sedang/  Berat  Gedung  Kantor MPP",
+      "agency_id": "ag-0034",
+      "nilai": 7557001173,
+      "tahun": 2020
+    }
+  ]
+}

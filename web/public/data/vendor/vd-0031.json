@@ -1,0 +1,76 @@
+{
+  "id": "vd-0031",
+  "nama": "Agya Wiyasa",
+  "n_kontrak": 11,
+  "total_nilai": 6415388300,
+  "rasio_rata_rata": 0.9685,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 11,
+      "nilai": 6415388300
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Lingkar Selatan Sumpiuh Tambak Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1399017543,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan KH. Agus Salim - SMP 5 Karangklesem",
+      "agency_id": "ag-0002",
+      "nilai": 1146209003,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Karangtalun Kidul - Karangtalun Lor",
+      "agency_id": "ag-0002",
+      "nilai": 749000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pekaja - Wlahar Wetan Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 499453004,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan jalan Karanggedang - Nusadadi",
+      "agency_id": "ag-0002",
+      "nilai": 499000001,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kalirajut - Ronten",
+      "agency_id": "ag-0002",
+      "nilai": 499000001,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kecila - Nusamangir",
+      "agency_id": "ag-0002",
+      "nilai": 498877305,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 2 Karanggayam, Lumbir",
+      "agency_id": "ag-0002",
+      "nilai": 348053044,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 2 Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 279016185,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Jl. PDU Pasir Kidul dan Jl. Pawelutan Kel. Pasir Kidul Kec. Purwokerto Barat",
+      "agency_id": "ag-0002",
+      "nilai": 276801019,
+      "tahun": 2021
+    }
+  ]
+}

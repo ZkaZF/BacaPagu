@@ -1,0 +1,34 @@
+{
+  "id": "vd-3878",
+  "nama": "WAHANA SAKTI CV",
+  "n_kontrak": 3,
+  "total_nilai": 4523135131,
+  "rasio_rata_rata": 0.9175,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 4523135131
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Poros Desa  Paket 3",
+      "agency_id": "ag-0021",
+      "nilai": 2118501096,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Pituruh - Megulung Kabupaten Purworejo (Bankeu)",
+      "agency_id": "ag-0021",
+      "nilai": 1975459355,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kalisemo (Rehabilitasi Saluran Sekunder)",
+      "agency_id": "ag-0021",
+      "nilai": 429174680,
+      "tahun": 2019
+    }
+  ]
+}

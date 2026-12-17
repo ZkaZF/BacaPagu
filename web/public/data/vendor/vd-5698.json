@@ -1,0 +1,62 @@
+{
+  "id": "vd-5698",
+  "nama": "SANIGRAHA",
+  "n_kontrak": 6,
+  "total_nilai": 2725835055,
+  "rasio_rata_rata": 0.9757,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 1267085000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 2,
+      "nilai": 852932912
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 1,
+      "nilai": 605817143
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Traffic Light ATCS",
+      "agency_id": "ag-0033",
+      "nilai": 634365000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Palang Pintu Perlintasan KA dan Pos Jaga",
+      "agency_id": "ag-0013",
+      "nilai": 605817143,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan APJ / PJU",
+      "agency_id": "ag-0009",
+      "nilai": 490383351,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Traffic Light",
+      "agency_id": "ag-0033",
+      "nilai": 394900000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan dan Pemasangan APJ/PJU",
+      "agency_id": "ag-0009",
+      "nilai": 362549561,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMELIHARAAN TRAFFIC LIGHT",
+      "agency_id": "ag-0033",
+      "nilai": 237820000,
+      "tahun": 2019
+    }
+  ]
+}

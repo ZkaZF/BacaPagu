@@ -1,0 +1,76 @@
+{
+  "id": "vd-3928",
+  "nama": "CV. WARNA SEJATI",
+  "n_kontrak": 15,
+  "total_nilai": 17592446708,
+  "rasio_rata_rata": 0.9824,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 15,
+      "nilai": 17592446708
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan berkala jalan Tanjungsari - Sawahan (Hotel Azima - Gagaksipat)",
+      "agency_id": "ag-0005",
+      "nilai": 2703731602,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Gedung Serbaguna di Jalan Cendana",
+      "agency_id": "ag-0005",
+      "nilai": 1860556480,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung CSSD, Loundry, Gizi dan Jenazah Tahap 2 dan Ruang Tunggu Pasien",
+      "agency_id": "ag-0005",
+      "nilai": 1798966297,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab dan Perluasan Gedung Kantor Kesbangpol",
+      "agency_id": "ag-0005",
+      "nilai": 1569134452,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kacangan Kedungrejo",
+      "agency_id": "ag-0005",
+      "nilai": 1460825549,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Karangduren - Pengging",
+      "agency_id": "ag-0005",
+      "nilai": 1422741370,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pembangunan Kios Cinderamata",
+      "agency_id": "ag-0005",
+      "nilai": 1252289305,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Nogosari - Gondangrawe",
+      "agency_id": "ag-0005",
+      "nilai": 936735091,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Relokasi PSH Purworejo di Jeron tahap III",
+      "agency_id": "ag-0005",
+      "nilai": 896158982,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung BPP Dinas Pertanian Kecamatan Sambi",
+      "agency_id": "ag-0005",
+      "nilai": 822281951,
+      "tahun": 2022
+    }
+  ]
+}

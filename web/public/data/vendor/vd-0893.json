@@ -1,0 +1,34 @@
+{
+  "id": "vd-0893",
+  "nama": "CV. BIMA BAYU SUTA",
+  "n_kontrak": 3,
+  "total_nilai": 1408566039,
+  "rasio_rata_rata": 0.8408,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 3,
+      "nilai": 1408566039
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Pustu Pucungbedug Kecamatan Purwanegara",
+      "agency_id": "ag-0001",
+      "nilai": 666666667,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Kalibening",
+      "agency_id": "ag-0001",
+      "nilai": 461924558,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Rakit 1",
+      "agency_id": "ag-0001",
+      "nilai": 279974814,
+      "tahun": 2023
+    }
+  ]
+}

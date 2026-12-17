@@ -1,0 +1,34 @@
+{
+  "id": "vd-1041",
+  "nama": "CV. CAHAYA LINTANG PERSADA",
+  "n_kontrak": 3,
+  "total_nilai": 1572542551,
+  "rasio_rata_rata": 0.8509,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 1572542551
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan jalan Surusunda - Bengbulang (Karangpucung)",
+      "agency_id": "ag-0007",
+      "nilai": 917435541,
+      "tahun": 2023
+    },
+    {
+      "nama": "Normalisasi saluran pembuang Sidasari 1",
+      "agency_id": "ag-0007",
+      "nilai": 463402879,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Anakan Saluran Pembuang Ledeng I Kec. Kedungreja (398)",
+      "agency_id": "ag-0007",
+      "nilai": 191704131,
+      "tahun": 2019
+    }
+  ]
+}

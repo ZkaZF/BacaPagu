@@ -1,0 +1,46 @@
+{
+  "id": "vd-3916",
+  "nama": "CV. WANDJAYA",
+  "n_kontrak": 5,
+  "total_nilai": 2314906588,
+  "rasio_rata_rata": 0.91,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 2314906588
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Kolam Pembibitan BBI Siwarak di Kel. Ngampin, Rehab Bangsal dan Bangunan BBI Siwarak, Rehab Saluran Masuk dan Keluar BBI Siwarak",
+      "agency_id": "ag-0023",
+      "nilai": 643632000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran dan trotoar Jl. Mijen - Nyatnyono ( Gapura Sendang Putri )",
+      "agency_id": "ag-0023",
+      "nilai": 456801000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI.  Bolodewo",
+      "agency_id": "ag-0023",
+      "nilai": 443997422,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Jagoan Desa Kebonagung - Desa Kalimanggis Kec. Kaloran Kab. Temanggung (SMW 004)",
+      "agency_id": "ag-0023",
+      "nilai": 415385166,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Soka Desa Lerep - Dusun Keji Desa Keji (UBR 008)",
+      "agency_id": "ag-0023",
+      "nilai": 355091000,
+      "tahun": 2019
+    }
+  ]
+}

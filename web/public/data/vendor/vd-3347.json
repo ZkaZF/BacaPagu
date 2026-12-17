@@ -1,0 +1,39 @@
+{
+  "id": "vd-3347",
+  "nama": "CV. SEKAR KENCANA",
+  "n_kontrak": 3,
+  "total_nilai": 1512955846,
+  "rasio_rata_rata": 0.9807,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 777365711
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 735590135
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Plaza Pusat Jajanan Kuliner",
+      "agency_id": "ag-0022",
+      "nilai": 735590135,
+      "tahun": 2019
+    },
+    {
+      "nama": "Hibah pembangunan tambahan sumur dalam kapasitas 1,5 liter/detik kepada BKM Arum Manis Desa Kedungsari Kecamatan Gebog Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 392527675,
+      "tahun": 2019
+    },
+    {
+      "nama": "Hibah pembangunan tambahan sumur dalam kapasitas 1,5 liter/detik kepada LKM Tirto Rejo Desa Karangrowo Kecamatan Undaan Kabupaten Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 384838036,
+      "tahun": 2019
+    }
+  ]
+}

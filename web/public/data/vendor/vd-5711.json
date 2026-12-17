@@ -1,0 +1,34 @@
+{
+  "id": "vd-5711",
+  "nama": "Sari bukit indah",
+  "n_kontrak": 3,
+  "total_nilai": 2345430373,
+  "rasio_rata_rata": 0.9713,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 2345430373
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kalimeneng Kiri",
+      "agency_id": "ag-0021",
+      "nilai": 1521655096,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirta Manunggal)",
+      "agency_id": "ag-0021",
+      "nilai": 576091502,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Kroyo Kulon  Kecamatan Kemiri",
+      "agency_id": "ag-0021",
+      "nilai": 247683775,
+      "tahun": 2022
+    }
+  ]
+}

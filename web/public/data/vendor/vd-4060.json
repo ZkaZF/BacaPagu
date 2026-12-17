@@ -1,0 +1,34 @@
+{
+  "id": "vd-4060",
+  "nama": "DUA PUTRA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 3051177065,
+  "rasio_rata_rata": 0.9159,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 3051177065
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Baros - Karangbandung",
+      "agency_id": "ag-0006",
+      "nilai": 1451747820,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jalan Poros Desa Dukuh Maja Kec. Songgom",
+      "agency_id": "ag-0006",
+      "nilai": 968868445,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Mushola, Kantin dan Tempat Parkir SETWAN Kab. Brebes",
+      "agency_id": "ag-0006",
+      "nilai": 630560800,
+      "tahun": 2022
+    }
+  ]
+}

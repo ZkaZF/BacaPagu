@@ -1,0 +1,52 @@
+{
+  "id": "vd-4135",
+  "nama": "HANCOLO PUTRO",
+  "n_kontrak": 6,
+  "total_nilai": 4746889680,
+  "rasio_rata_rata": 0.9609,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 6,
+      "nilai": 4746889680
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Janggleng - Gandon",
+      "agency_id": "ag-0027",
+      "nilai": 1385656261,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Ploso- Kejiwan",
+      "agency_id": "ag-0027",
+      "nilai": 1088695505,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Jangleng - Gandon (M)",
+      "agency_id": "ag-0027",
+      "nilai": 946550000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jalan Caturanom - Glapansari (M)",
+      "agency_id": "ag-0027",
+      "nilai": 810810002,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konstruksi - Bedah Unit Pengolah Ikan (UPI) skala Mikro Kecil di Desa Guntur Kecamatan Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 264469903,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I Sidodadi",
+      "agency_id": "ag-0027",
+      "nilai": 250708009,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "vd-1952",
+  "nama": "CV. KARYA MANDIRI",
+  "n_kontrak": 11,
+  "total_nilai": 14241373413,
+  "rasio_rata_rata": 0.8625,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 9,
+      "nilai": 13493851643
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 747521770
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Gedung DPRD Kabupaten Cilacap (Lanjutan)",
+      "agency_id": "ag-0007",
+      "nilai": 8393041734,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi DI Ciengang I-II-III (IPDMIP)",
+      "agency_id": "ag-0007",
+      "nilai": 1099767317,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi DI. Cipetir",
+      "agency_id": "ag-0007",
+      "nilai": 770777700,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehab Kantor UPTD Pemeliharaan Jalan Sidareja DPUPR",
+      "agency_id": "ag-0007",
+      "nilai": 732103185,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SMP IT Buah Hati Boarding School Jeruklegi (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 647502433,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Hanum - Palugon (Dayeuhluhur)",
+      "agency_id": "ag-0007",
+      "nilai": 527859787,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Binangun - Kemojing(459)(Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 483640137,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rahabilitasi DI Citengah V 50 Ha (377) Desa Datar Kec Dayeuhluhur (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 478302840,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Babagan Kec. Lasem (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 373892823,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri 2 Kragan Kec. Kragan (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 373628947,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "vd-4659",
+  "nama": "PT. BUDI TARAKA",
+  "n_kontrak": 14,
+  "total_nilai": 20676907483,
+  "rasio_rata_rata": 0.9483,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 10,
+      "nilai": 18684064758
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 4,
+      "nilai": 1992842725
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi/Peningkatan Kapasitas Struktur Jalan (Khusus Kabupaten) Biting - Cening (DAK Reguler)",
+      "agency_id": "ag-0013",
+      "nilai": 6858341447,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala/Rehabilitasi Jalan + Rekonstruksi/Peningkatan Kapasitas Struktur Jalan (KhususKabupaten) Cangkring - Jaro (DAK Penugasan)",
+      "agency_id": "ag-0013",
+      "nilai": 2990100000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Kaliputih - Cening Kec. Singorojo",
+      "agency_id": "ag-0013",
+      "nilai": 1972269454,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Puskesmas Pegandon",
+      "agency_id": "ag-0013",
+      "nilai": 1478180689,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jl. Damarjati - Peron",
+      "agency_id": "ag-0013",
+      "nilai": 996403475,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Jatinem - Kediten (Tahap 4)",
+      "agency_id": "ag-0013",
+      "nilai": 982760006,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Bendosari Kecamatan Plantungan",
+      "agency_id": "ag-0013",
+      "nilai": 928037577,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jl. Banyuringin - Sukodadi",
+      "agency_id": "ag-0013",
+      "nilai": 919172213,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Sidokumpul Kecamatan Patean",
+      "agency_id": "ag-0013",
+      "nilai": 851086293,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengaspalan Jl. Penghubung Antara Ds. Wonomerto - Tombo Ruas Jl. Pesalakan -Tombo Kecamatan Bandar",
+      "agency_id": "ag-0003",
+      "nilai": 749640000,
+      "tahun": 2022
+    }
+  ]
+}

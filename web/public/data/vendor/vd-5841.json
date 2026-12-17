@@ -1,0 +1,34 @@
+{
+  "id": "vd-5841",
+  "nama": "Tunjung Wijaya",
+  "n_kontrak": 3,
+  "total_nilai": 1789306307,
+  "rasio_rata_rata": 0.9774,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 1789306307
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja alat kesenian hibah ke masyarakat",
+      "agency_id": "ag-0021",
+      "nilai": 1062936000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Guyangan Kecamatan Loano",
+      "agency_id": "ag-0021",
+      "nilai": 446087980,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Sidomulyo Kecamatan Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 280282327,
+      "tahun": 2021
+    }
+  ]
+}

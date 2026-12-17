@@ -1,0 +1,34 @@
+{
+  "id": "vd-2418",
+  "nama": "CV. MITRA KARYA LIMA",
+  "n_kontrak": 3,
+  "total_nilai": 13585949090,
+  "rasio_rata_rata": 0.9762,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 13585949090
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Jembatan Mungkung - Gambiran",
+      "agency_id": "ag-0024",
+      "nilai": 5864987930,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Gambiran - Beloran",
+      "agency_id": "ag-0024",
+      "nilai": 5328534000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Pungkruk - Gambiran (Pungkruk - Jembatan Mungkung)",
+      "agency_id": "ag-0024",
+      "nilai": 2392427160,
+      "tahun": 2022
+    }
+  ]
+}

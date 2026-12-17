@@ -1,0 +1,61 @@
+{
+  "id": "vd-5293",
+  "nama": "PT. PUTRA MAS INDAH BAROE",
+  "n_kontrak": 5,
+  "total_nilai": 61858918630,
+  "rasio_rata_rata": 0.8982,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 35987584398
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 14323706613
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 8628374001
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 2919253618
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN MAGELANG - NGABLAK Bts.Kab.SEMARANG (Kab. Magelang)",
+      "agency_id": "ag-0036",
+      "nilai": 19003584398,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penggantian Jembatan Ganepo Ruas Galeh - Ngrampal (Kabupaten Sragen) (Lanjutan)",
+      "agency_id": "ag-0036",
+      "nilai": 16984000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan City Walk Jalan Sunan Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 14323706613,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Kalisapi Ruas Jalan Sirkandi   Selamerta",
+      "agency_id": "ag-0001",
+      "nilai": 8628374001,
+      "tahun": 2019
+    },
+    {
+      "nama": "revitalisasi sentra IKM",
+      "agency_id": "ag-0030",
+      "nilai": 2919253618,
+      "tahun": 2019
+    }
+  ]
+}

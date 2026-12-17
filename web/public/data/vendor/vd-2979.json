@@ -1,0 +1,56 @@
+{
+  "id": "vd-2979",
+  "nama": "CV. PUTRA PANTURA",
+  "n_kontrak": 5,
+  "total_nilai": 3386957333,
+  "rasio_rata_rata": 0.9149,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 3,
+      "nilai": 2854844352
+    },
+    {
+      "agency_id": "ag-0031",
+      "n": 1,
+      "nilai": 321622490
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 210490491
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Taman Jalan kota Batang",
+      "agency_id": "ag-0003",
+      "nilai": 1775115791,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Taman Jalan Dr. Sutomo Batang",
+      "agency_id": "ag-0003",
+      "nilai": 585565655,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan Taman Terbuka Hijau/Pembuatan Talud Tebing Lapangan Wonotunggal Sebagai Sarana Kegiatan Upacara Hari Besar Nasional dan Taman Kota",
+      "agency_id": "ag-0003",
+      "nilai": 494162906,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Saluran Pematus Jalan Pelita II",
+      "agency_id": "ag-0031",
+      "nilai": 321622490,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Konstruksi Jalan",
+      "agency_id": "ag-0018",
+      "nilai": 210490491,
+      "tahun": 2020
+    }
+  ]
+}

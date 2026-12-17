@@ -1,0 +1,121 @@
+{
+  "id": "vd-5544",
+  "nama": "PT. Trikarsa Buwana Persada Gemilang",
+  "n_kontrak": 17,
+  "total_nilai": 4555985196,
+  "rasio_rata_rata": 0.9501,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 4,
+      "nilai": 1320286000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 2,
+      "nilai": 1182599946
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 595505900
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 343450650
+    },
+    {
+      "agency_id": "ag-0005",
+      "n": 2,
+      "nilai": 316250000
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 232320000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 174757000
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 143308000
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 125330700
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 122177000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Weleri",
+      "agency_id": "ag-0013",
+      "nilai": 591299973,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konsultansi Penyusunan RDTR Kecamatan Sukorejo",
+      "agency_id": "ag-0013",
+      "nilai": 591299973,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pekerjaan Pengadaan Peta Dasar dan Peta Tematik Skala 1:5000",
+      "agency_id": "ag-0034",
+      "nilai": 542916000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Penyusunan Rencana Induk Kerjasama Pemerintah dengan Badan Usaha",
+      "agency_id": "ag-0034",
+      "nilai": 381260000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyusunan Materi Teknis, Naskah Akademis dan Raperbup RDTR Perkotaan Ungaran",
+      "agency_id": "ag-0023",
+      "nilai": 343450650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyusunan Rencana Induk Sistem Penyediaan Air Minum (RISPAM) Kabupaten Jepara",
+      "agency_id": "ag-0010",
+      "nilai": 246686000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Konsultan Penyusunan Kajian Pengelolaan Sumber Daya Air",
+      "agency_id": "ag-0034",
+      "nilai": 246290000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Penyusunan Peta Lahan Pangan Pertanian Berkelanjutan (LP2B)",
+      "agency_id": "ag-0015",
+      "nilai": 232320000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Penyusunan Dokumen RPPLH",
+      "agency_id": "ag-0010",
+      "nilai": 199219900,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyusunan RAD Pengendalian Emisi Gas Rumah Kaca",
+      "agency_id": "ag-0007",
+      "nilai": 174757000,
+      "tahun": 2021
+    }
+  ]
+}

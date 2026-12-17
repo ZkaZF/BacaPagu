@@ -1,0 +1,40 @@
+{
+  "id": "vd-5806",
+  "nama": "Tiara Lestari",
+  "n_kontrak": 4,
+  "total_nilai": 2389001137,
+  "rasio_rata_rata": 0.8273,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 4,
+      "nilai": 2389001137
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas Sekolah SMPN 20 Filial",
+      "agency_id": "ag-0033",
+      "nilai": 674906342,
+      "tahun": 2021
+    },
+    {
+      "nama": "TPU Banjardowo",
+      "agency_id": "ag-0033",
+      "nilai": 664635565,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/rehabilitasi SMP Negeri 4",
+      "agency_id": "ag-0033",
+      "nilai": 647469218,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan dan penanganan sarana dan prasarana Kel Gunungpati Kec Gunungpati Kota Semarang",
+      "agency_id": "ag-0033",
+      "nilai": 401990012,
+      "tahun": 2020
+    }
+  ]
+}

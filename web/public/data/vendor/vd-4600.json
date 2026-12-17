@@ -1,0 +1,57 @@
+{
+  "id": "vd-4600",
+  "nama": "PT. BATU ALAM BERSINAR",
+  "n_kontrak": 6,
+  "total_nilai": 28630894255,
+  "rasio_rata_rata": 0.9312,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 4,
+      "nilai": 14641747597
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 13989146658
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Peningkatan Jalan Paket 1 (DAK)",
+      "agency_id": "ag-0030",
+      "nilai": 7453422944,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Peningkatan Jalan Paket 2 (DAK)",
+      "agency_id": "ag-0030",
+      "nilai": 6535723714,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Wonosari-Bolali",
+      "agency_id": "ag-0014",
+      "nilai": 5481598149,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Prawatan - Nangsri (Tahap IV)",
+      "agency_id": "ag-0014",
+      "nilai": 3616751346,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Taman Kuliner",
+      "agency_id": "ag-0014",
+      "nilai": 2852533000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Prawatan-Margorejo",
+      "agency_id": "ag-0014",
+      "nilai": 2690865102,
+      "tahun": 2020
+    }
+  ]
+}

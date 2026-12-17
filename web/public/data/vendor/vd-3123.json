@@ -1,0 +1,63 @@
+{
+  "id": "vd-3123",
+  "nama": "CV. RESTU",
+  "n_kontrak": 7,
+  "total_nilai": 20437138910,
+  "rasio_rata_rata": 0.9513,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 5,
+      "nilai": 18392364314
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 2,
+      "nilai": 2044774596
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Kaliwungu",
+      "agency_id": "ag-0021",
+      "nilai": 8004000025,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kemiri - Pakisarum (103) Lanjutan",
+      "agency_id": "ag-0021",
+      "nilai": 3450306079,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan jalan Guntur Ngasinan (1)",
+      "agency_id": "ag-0021",
+      "nilai": 3250000001,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kedungsri - Sidomulyo (77)",
+      "agency_id": "ag-0021",
+      "nilai": 2021391179,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Kalirejo - Hargorojo (118)",
+      "agency_id": "ag-0021",
+      "nilai": 1666667030,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan DID Kinerja Jalan Lingkungan",
+      "agency_id": "ag-0034",
+      "nilai": 1131026479,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Jalan Lingkungan Paket IX",
+      "agency_id": "ag-0034",
+      "nilai": 913748117,
+      "tahun": 2022
+    }
+  ]
+}

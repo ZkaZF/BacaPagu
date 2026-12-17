@@ -1,0 +1,34 @@
+{
+  "id": "vd-2384",
+  "nama": "cv.mentari persada",
+  "n_kontrak": 3,
+  "total_nilai": 2607757738,
+  "rasio_rata_rata": 0.8534,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 3,
+      "nilai": 2607757738
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Fasilitas TPI nyamplungsari Desa Nyamplungsari",
+      "agency_id": "ag-0019",
+      "nilai": 1675788707,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Pusk.Kalimas",
+      "agency_id": "ag-0019",
+      "nilai": 652740106,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Wahana Kolam Arus",
+      "agency_id": "ag-0019",
+      "nilai": 279228925,
+      "tahun": 2020
+    }
+  ]
+}

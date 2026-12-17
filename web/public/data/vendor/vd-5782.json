@@ -1,0 +1,34 @@
+{
+  "id": "vd-5782",
+  "nama": "SURYA BUANA INDAH",
+  "n_kontrak": 3,
+  "total_nilai": 15071904894,
+  "rasio_rata_rata": 0.9675,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 15071904894
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tembono-Peniron  (DID)",
+      "agency_id": "ag-0012",
+      "nilai": 6890308097,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN IPLT SEMALI",
+      "agency_id": "ag-0012",
+      "nilai": 4843943510,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Fasilitas TPA Kaligending",
+      "agency_id": "ag-0012",
+      "nilai": 3337653287,
+      "tahun": 2019
+    }
+  ]
+}

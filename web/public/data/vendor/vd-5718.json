@@ -1,0 +1,45 @@
+{
+  "id": "vd-5718",
+  "nama": "SATRIA JAYA MANDIRI",
+  "n_kontrak": 4,
+  "total_nilai": 6412870813,
+  "rasio_rata_rata": 0.8324,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 3809000216
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 3,
+      "nilai": 2603870597
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Puskesmas Bae",
+      "agency_id": "ag-0015",
+      "nilai": 3809000216,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi SDN Pendrikan Lor 02",
+      "agency_id": "ag-0033",
+      "nilai": 1792370036,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Kebun Bibit dan Taman Estetika Kebun Koleksi Kehati",
+      "agency_id": "ag-0033",
+      "nilai": 488499117,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Kumuh Kelurahan Penggaron kidul",
+      "agency_id": "ag-0033",
+      "nilai": 323001444,
+      "tahun": 2020
+    }
+  ]
+}

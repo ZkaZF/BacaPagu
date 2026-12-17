@@ -1,0 +1,63 @@
+{
+  "id": "vd-3092",
+  "nama": "CV. RATU",
+  "n_kontrak": 7,
+  "total_nilai": 10779059496,
+  "rasio_rata_rata": 0.8276,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 6,
+      "nilai": 6279112299
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 4499947197
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Gedung Kantor atau Bangunan lainnya",
+      "agency_id": "ag-0009",
+      "nilai": 4499947197,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Kawasan Permukiman Kumuh Kelurahan Jebres, Kecamatan Jebres, Kota Surakarta (Bantuan Keuangan Provinsi Jawa Tengah)",
+      "agency_id": "ag-0034",
+      "nilai": 1571983200,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Blag Bligan RW. 12 Pajang",
+      "agency_id": "ag-0034",
+      "nilai": 1339890066,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Talud Drainase Primer",
+      "agency_id": "ag-0034",
+      "nilai": 1305017997,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Kualitas Drainase Lingkungan Paket I",
+      "agency_id": "ag-0034",
+      "nilai": 1001664087,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perbaikan Saluran Primer Perkotaan",
+      "agency_id": "ag-0034",
+      "nilai": 637701600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jembatan Grojokan Nayu dan Jembatan Jenggolo Utara I",
+      "agency_id": "ag-0034",
+      "nilai": 422855349,
+      "tahun": 2022
+    }
+  ]
+}

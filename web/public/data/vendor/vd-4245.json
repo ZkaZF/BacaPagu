@@ -1,0 +1,75 @@
+{
+  "id": "vd-4245",
+  "nama": "karya jaya",
+  "n_kontrak": 9,
+  "total_nilai": 13717306032,
+  "rasio_rata_rata": 0.9203,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 8,
+      "nilai": 13367305707
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 350000325
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan  Berkala Jalan Randusari - Waleng Kecamatan Ngadirojo/Girimarto (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 4101337000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Gunungsari - Cangkring Kecamatan Jatisrono/Jatiroto Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3732676128,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket 7 - Rehabilitasi Ruang Kelas, Ruang Perpustakaan, Pembangunan PSB Pendidikan Inklusif, Pembangunan Ruang Laboratorium Komputer SMP Negeri 4 Purwantoro dan Pembangunan Toilet (Jamban) SMP Negeri 2 Purwantoro, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 1400000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Ruang PONED Rawat Inap UPTD Puskesmas Purwantoro 1",
+      "agency_id": "ag-0028",
+      "nilai": 1300000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Paket 1 - Rehabilitasi Ruang Kelas, Ruang TU, Ruang UKS dan Pembangunan Toilet (Jamban) SMP Negeri 2 Selogiri, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 1050000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket 8 - Pembangunan Toilet (Jamban) SMP Negeri 2 Ngadirojo, dan Rehabilitasi Ruang Kelas, Pembangunan Toilet (Jamban), Pembangunan Ruang UKS SMP Negeri 1 Slogohimo, DAK Bidang Pendidikan Sub Bidang Pendidikan SMP Dinas Pendidikan dan Kebudayaan Kabupaten Wonogiri Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 769515975,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan UPTD Puskesmas Nguntoronadi 1",
+      "agency_id": "ag-0028",
+      "nilai": 650109716,
+      "tahun": 2019
+    },
+    {
+      "nama": "PAKET 7 DAK - Rehabilitasi Ruang Kelas SDN 1 Ronggojati Kec. Batuwarno Keg. DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 363666888,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Prasarana dan Sarana D.I. Nyaen",
+      "agency_id": "ag-0036",
+      "nilai": 350000325,
+      "tahun": 2019
+    }
+  ]
+}

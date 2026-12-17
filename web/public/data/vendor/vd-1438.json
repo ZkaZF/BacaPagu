@@ -1,21 +1,75 @@
 {
   "id": "vd-1438",
-  "nama": "PT. ARAZ MULIA MANDIRI",
-  "n_kontrak": 1,
-  "total_nilai": 23987695275,
-  "rasio_rata_rata": 0.95,
+  "nama": "cv. fazzadhita",
+  "n_kontrak": 11,
+  "total_nilai": 7787689065,
+  "rasio_rata_rata": 0.8961,
   "instansi": [
     {
-      "agency_id": "ag-0021",
-      "n": 1,
-      "nilai": 23987695275
+      "agency_id": "ag-0018",
+      "n": 11,
+      "nilai": 7787689065
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Modal Gedung dan Bangunan - Belanja Modal Bangunan Gedung Tempat Pertemuan (Konstruksi Hotel Bintang 3 Tahap II)",
-      "agency_id": "ag-0021",
-      "nilai": 23987695275,
+      "nama": "Peningkatan Jalan Dadirejo - Karangjati - Pucung Desa Karangjati",
+      "agency_id": "ag-0018",
+      "nilai": 1651234357,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangjati - Kampil",
+      "agency_id": "ag-0018",
+      "nilai": 937056501,
+      "tahun": 2019
+    },
+    {
+      "nama": "Tengeng Rembun",
+      "agency_id": "ag-0018",
+      "nilai": 909588238,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Turap Saluran Buangan Arrayan Kec. Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 732000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi DI Kalijoyo",
+      "agency_id": "ag-0018",
+      "nilai": 715571000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Genset",
+      "agency_id": "ag-0018",
+      "nilai": 698000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Yosorejo - Curugmuncar",
+      "agency_id": "ag-0018",
+      "nilai": 611611000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kemplong - Mayangan",
+      "agency_id": "ag-0018",
+      "nilai": 503000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Jaringan Irigasi Simbang Singonolo Kec. Doro",
+      "agency_id": "ag-0018",
+      "nilai": 440706969,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 02 TENGENGKULON",
+      "agency_id": "ag-0018",
+      "nilai": 298921000,
       "tahun": 2023
     }
   ]

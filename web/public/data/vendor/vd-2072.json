@@ -1,0 +1,40 @@
+{
+  "id": "vd-2072",
+  "nama": "CV. KONDANG JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 2019628173,
+  "rasio_rata_rata": 0.9336,
+  "instansi": [
+    {
+      "agency_id": "ag-0031",
+      "n": 4,
+      "nilai": 2019628173
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Saluran Drainase Panjang Baru Timur",
+      "agency_id": "ag-0031",
+      "nilai": 979945782,
+      "tahun": 2023
+    },
+    {
+      "nama": "Jasa Konstruksi Rehab Gedung Balai KB Pekalongan Timur",
+      "agency_id": "ag-0031",
+      "nilai": 441426948,
+      "tahun": 2023
+    },
+    {
+      "nama": "PEMBANGUNAN KANTOR SEKRETARIAT  DINPERPA",
+      "agency_id": "ag-0031",
+      "nilai": 339594287,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengecoran Jalan dan Saluran Relokasi Warga Krapyak di Rt.06 Rw.02 Kelurahan Klego",
+      "agency_id": "ag-0031",
+      "nilai": 258661156,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "vd-1478",
+  "nama": "CV. GAPURA SINAR MULYA",
+  "n_kontrak": 8,
+  "total_nilai": 8851725710,
+  "rasio_rata_rata": 0.9793,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 8,
+      "nilai": 8851725710
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Pertemuan Di Kecamatan Ampel",
+      "agency_id": "ag-0005",
+      "nilai": 2474636633,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Alun-alun Utara Tahap 2",
+      "agency_id": "ag-0005",
+      "nilai": 1560524075,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah agar Tetap Berjalan melalui Pekerjaan Pembangunan / Relokasi Pasar Cepogo Tahap IX",
+      "agency_id": "ag-0005",
+      "nilai": 1182500147,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan viewing point dan lampu hias kebun raya",
+      "agency_id": "ag-0005",
+      "nilai": 938565767,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Demangan-Ngangkruk",
+      "agency_id": "ag-0005",
+      "nilai": 936986080,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Taman Median Jalan Interchange Exit Tol Boyolali",
+      "agency_id": "ag-0005",
+      "nilai": 781204265,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Akses Masuk Komplek Perkantoran Alun-Alun Utara",
+      "agency_id": "ag-0005",
+      "nilai": 494433848,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Sumber Cepoko Sawit",
+      "agency_id": "ag-0005",
+      "nilai": 482874895,
+      "tahun": 2021
+    }
+  ]
+}

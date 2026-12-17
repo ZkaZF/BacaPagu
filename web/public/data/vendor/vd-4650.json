@@ -1,0 +1,70 @@
+{
+  "id": "vd-4650",
+  "nama": "PT. BRADDA SOLO INDO",
+  "n_kontrak": 9,
+  "total_nilai": 9414628930,
+  "rasio_rata_rata": 0.9599,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 9,
+      "nilai": 9414628930
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Jasa Tenaga Outsourching Pertamanan",
+      "agency_id": "ag-0034",
+      "nilai": 4534510080,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Keamanan Rusun",
+      "agency_id": "ag-0034",
+      "nilai": 996421908,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Keamanan (Belanja Jasa Outsourcing Security)",
+      "agency_id": "ag-0034",
+      "nilai": 954554999,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Tenaga Keamanan Rusunawa TA.2019",
+      "agency_id": "ag-0034",
+      "nilai": 683196207,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan tenaga perawatan dan pemeliharaan Stadion Manahan",
+      "agency_id": "ag-0034",
+      "nilai": 675292996,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Outsourcing Penggali Kubur Pemakaman",
+      "agency_id": "ag-0034",
+      "nilai": 579829400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Jasa Outsourcing Cleaning Service",
+      "agency_id": "ag-0034",
+      "nilai": 515536236,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Jasa Oursourching Security",
+      "agency_id": "ag-0034",
+      "nilai": 264480024,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Jasa Out Sourching Tenaga IT",
+      "agency_id": "ag-0034",
+      "nilai": 210807080,
+      "tahun": 2019
+    }
+  ]
+}

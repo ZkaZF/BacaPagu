@@ -1,34 +1,34 @@
 {
   "id": "vd-0105",
-  "nama": "CV. AKROMAN",
+  "nama": "AZZILDA",
   "n_kontrak": 3,
-  "total_nilai": 1807623623,
-  "rasio_rata_rata": 0.9295,
+  "total_nilai": 3396648420,
+  "rasio_rata_rata": 0.9458,
   "instansi": [
     {
-      "agency_id": "ag-0006",
+      "agency_id": "ag-0023",
       "n": 3,
-      "nilai": 1807623623
+      "nilai": 3396648420
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI TARABAN 01 KEC. PAGUYANGAN",
-      "agency_id": "ag-0006",
-      "nilai": 711503139,
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Tirip",
+      "agency_id": "ag-0023",
+      "nilai": 1842560161,
       "tahun": 2023
     },
     {
-      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI WINDUAJI 01 KEC. PAGUYANGAN",
-      "agency_id": "ag-0006",
-      "nilai": 577902913,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Dusun Selelu Desa Kawengen - Dusun Watukebo Desa Kalikayen (UTM 001)",
+      "agency_id": "ag-0023",
+      "nilai": 785417000,
+      "tahun": 2019
     },
     {
-      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI SUTAMAJA 02 KEC. KERSANA",
-      "agency_id": "ag-0006",
-      "nilai": 518217571,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Sumogawe - Tajuk (Ruas 071)",
+      "agency_id": "ag-0023",
+      "nilai": 768671259,
+      "tahun": 2022
     }
   ]
 }

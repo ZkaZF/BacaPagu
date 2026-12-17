@@ -1,0 +1,40 @@
+{
+  "id": "vd-2420",
+  "nama": "CV. MITRA KARYA SEMBADA",
+  "n_kontrak": 4,
+  "total_nilai": 2239978814,
+  "rasio_rata_rata": 0.9237,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2239978814
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SDN Bulupayung 03 Kec. Patimuan (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 686987533,
+      "tahun": 2023
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Nusadadi",
+      "agency_id": "ag-0007",
+      "nilai": 581080897,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kertajaya - Kedungwadas(506)(Gandrungmangu)",
+      "agency_id": "ag-0007",
+      "nilai": 490096184,
+      "tahun": 2022
+    },
+    {
+      "nama": "Normalisasi Saluran Pembuang Bojong Lengkong Cipari dan rehab jembatan Kec. Kedungreja (399)",
+      "agency_id": "ag-0007",
+      "nilai": 481814200,
+      "tahun": 2019
+    }
+  ]
+}

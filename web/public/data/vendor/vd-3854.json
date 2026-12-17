@@ -1,0 +1,69 @@
+{
+  "id": "vd-3854",
+  "nama": "CV. VARIA USAHA MANDIRI",
+  "n_kontrak": 8,
+  "total_nilai": 5840929300,
+  "rasio_rata_rata": 0.9857,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 7,
+      "nilai": 5453929077
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 387000223
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Todanan - Karanganyar Kec. Todanan",
+      "agency_id": "ag-0004",
+      "nilai": 1437689218,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tempelemahbang - Prantaan Kec. Jiken/Bogorejo Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1050176253,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Pakis - Bangsri - Turirejo Kec. Blora/Jepon",
+      "agency_id": "ag-0004",
+      "nilai": 947248645,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penanganan Longsoran Jembatan Ruas Jalan Sembongin - Plosorejo",
+      "agency_id": "ag-0004",
+      "nilai": 861314259,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dalangan - Bedingin",
+      "agency_id": "ag-0004",
+      "nilai": 457000283,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Sudo Kec. Sulang (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 387000223,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Indoor dan Pemasangan Paving SMP Negeri 1 Kunduran",
+      "agency_id": "ag-0004",
+      "nilai": 351000103,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Mojowetan - Kedungnongo",
+      "agency_id": "ag-0004",
+      "nilai": 349500316,
+      "tahun": 2023
+    }
+  ]
+}

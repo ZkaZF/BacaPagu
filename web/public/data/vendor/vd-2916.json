@@ -1,0 +1,46 @@
+{
+  "id": "vd-2916",
+  "nama": "CV.PUTRA ADJI",
+  "n_kontrak": 5,
+  "total_nilai": 2694935245,
+  "rasio_rata_rata": 0.9767,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 2694935245
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tenogo - Wangkelang",
+      "agency_id": "ag-0018",
+      "nilai": 949949958,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SD NEGERI 01 SIDOSARI",
+      "agency_id": "ag-0018",
+      "nilai": 548159000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 3 Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 492214000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA)  dan Toilet dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 2 Bojong",
+      "agency_id": "ag-0018",
+      "nilai": 381381381,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Dkh Karangglagah Desa Kalijoyo Kec. Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 323230906,
+      "tahun": 2019
+    }
+  ]
+}

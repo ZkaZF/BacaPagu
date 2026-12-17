@@ -1,0 +1,64 @@
+{
+  "id": "vd-2479",
+  "nama": "cv mulia",
+  "n_kontrak": 8,
+  "total_nilai": 5890330568,
+  "rasio_rata_rata": 0.8464,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 8,
+      "nilai": 5890330568
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan  Jl. Nangka (Patimuan)",
+      "agency_id": "ag-0007",
+      "nilai": 3794007899,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Kendeng(142)(Cilacap Tengah)",
+      "agency_id": "ag-0007",
+      "nilai": 492353639,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Pasar Kemojing",
+      "agency_id": "ag-0007",
+      "nilai": 422293294,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan drainase Jalan Jati - Jepara (Kepudang)(Binangun), Pembangunan Talud Jalan Nusawangkal - Karangpakis (Nusawungu), Rehabilitasi Drainase Karangtengah - Brani (Sampang)",
+      "agency_id": "ag-0007",
+      "nilai": 401348345,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan DPT Ruas Kutasari - Karangreja (Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 218443893,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Jambusari Kecamatan Jeruklegi (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 193573280,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Matenggeng Kecamatan Dayeuhluhur (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 187930156,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Desa Cibalung Kecamatan Cimanggu (Penugasan)",
+      "agency_id": "ag-0007",
+      "nilai": 180380062,
+      "tahun": 2019
+    }
+  ]
+}

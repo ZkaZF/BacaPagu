@@ -1,0 +1,69 @@
+{
+  "id": "vd-2254",
+  "nama": "CV MAJU MAKMUR",
+  "n_kontrak": 8,
+  "total_nilai": 5783710796,
+  "rasio_rata_rata": 0.9482,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 3852178796
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 1931532000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Ruas DOKORO - KARANGASEM",
+      "agency_id": "ag-0009",
+      "nilai": 2400000467,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Mlatiharjo - Ngargosari (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 969432000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penanganan Longsoran Ruas Jalan Boloh  Jambon",
+      "agency_id": "ag-0009",
+      "nilai": 515000100,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Pagersari - Wirosari",
+      "agency_id": "ag-0013",
+      "nilai": 482100000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Sukomangli - Kalipuru (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 480000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan ruas jalan pulokulon Tuko",
+      "agency_id": "ag-0009",
+      "nilai": 364414443,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Sulur   Karangrejo R. 87",
+      "agency_id": "ag-0009",
+      "nilai": 303000767,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Brigjen Sudiarto R.51",
+      "agency_id": "ag-0009",
+      "nilai": 269763019,
+      "tahun": 2019
+    }
+  ]
+}

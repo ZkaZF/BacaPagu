@@ -1,0 +1,76 @@
+{
+  "id": "vd-4241",
+  "nama": "KARYA INDAH",
+  "n_kontrak": 16,
+  "total_nilai": 16718091912,
+  "rasio_rata_rata": 0.9543,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 16,
+      "nilai": 16718091912
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Ngemplak - Tlogosono (162) Kab. Purworejo (Banprov)",
+      "agency_id": "ag-0021",
+      "nilai": 3471655376,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Kalirejo - Hargorojo (118)",
+      "agency_id": "ag-0021",
+      "nilai": 2844786413,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG DAN FASUM POLSEK NGOMBOL",
+      "agency_id": "ag-0021",
+      "nilai": 2790900705,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan jalan Mranti - Bulus (155) (Lanjutan)",
+      "agency_id": "ag-0021",
+      "nilai": 2120731283,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Poros Desa Paket 3",
+      "agency_id": "ag-0021",
+      "nilai": 1753967031,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SDN Kiyangkongrejo Kecamatan Kutoarjo,",
+      "agency_id": "ag-0021",
+      "nilai": 626731851,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Material UPT Pemeliharaan Jalan dan Irigasi Wilayah Purwodadi",
+      "agency_id": "ag-0021",
+      "nilai": 501327145,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SDN Kertojayan Kecamatan Grabag",
+      "agency_id": "ag-0021",
+      "nilai": 439254921,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Material  UPT Pemeliharaan Jalan dan Irigasi Wilayah Purwodadi",
+      "agency_id": "ag-0021",
+      "nilai": 370755873,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Material Rabat Beton Kelurahan Kedungsari",
+      "agency_id": "ag-0021",
+      "nilai": 364113200,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-0694",
+  "nama": "CV. AZZURA MAHESWARI",
+  "n_kontrak": 4,
+  "total_nilai": 3269560883,
+  "rasio_rata_rata": 0.9951,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 4,
+      "nilai": 3269560883
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Gutomo Desa Gutomo Kec. Karanganyar (DAK Fisik Irigasi)",
+      "agency_id": "ag-0018",
+      "nilai": 1717165600,
+      "tahun": 2023
+    },
+    {
+      "nama": "LOLONG - MENDOLO",
+      "agency_id": "ag-0018",
+      "nilai": 997333328,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Laboratorium SMP NEGERI 2 WONOPRINGGO",
+      "agency_id": "ag-0018",
+      "nilai": 297457045,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Rehab Gedung Puskesmas Lebakbarang",
+      "agency_id": "ag-0018",
+      "nilai": 257604910,
+      "tahun": 2023
+    }
+  ]
+}

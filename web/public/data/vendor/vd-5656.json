@@ -1,0 +1,40 @@
+{
+  "id": "vd-5656",
+  "nama": "ragil kuning",
+  "n_kontrak": 4,
+  "total_nilai": 3359461473,
+  "rasio_rata_rata": 0.9391,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 4,
+      "nilai": 3359461473
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET 2 - Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya untuk SDN 3 Tubokarto Kec. Pracimantoro, SDN 5 Pracimantoro Kec. Pracimantoro, SDN Duwet Kec. Pracimantoro dan SDN 1 Minggarharjo Kec. Eromoko Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun Anggaran 2022",
+      "agency_id": "ag-0028",
+      "nilai": 1145789000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PAKET 2 DAK - Rehabilitasi ruang kelas - Rehabilitasi Ruang Guru - Rehabilitasi Ruang Kepala Sekolah SDN 1 Digal Kec. Pracimantoro, Rehabilitasi ruang kelas SDN 3 Pracimantoro Kec. Pracimantoro, dan Rehabilitasi Ruang Kelas SDN 1 Joho Kec. Pracimantoro Keg. DAK Fisik Bidang Pendidikan Sub Bidang SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 974657232,
+      "tahun": 2023
+    },
+    {
+      "nama": "PAKET 17 - Rehabilitasi Ruang Kelas SDN Bulu Kec. Selogiri, SDN 1 Jaten Kec. Selogiri, SDN 1 Pokoh Kidul Kec. Wonogiri dan SDN Wonomulyo Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
+      "agency_id": "ag-0028",
+      "nilai": 958500074,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Jasa Konstruksi Rehabilitasi Museum Wayang Wuryantoro - Kegiatan Sarpras Museum Tahun 2023",
+      "agency_id": "ag-0028",
+      "nilai": 280515167,
+      "tahun": 2023
+    }
+  ]
+}

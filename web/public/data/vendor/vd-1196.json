@@ -1,0 +1,40 @@
+{
+  "id": "vd-1196",
+  "nama": "CV DARMA PERKASA",
+  "n_kontrak": 4,
+  "total_nilai": 2088264918,
+  "rasio_rata_rata": 0.843,
+  "instansi": [
+    {
+      "agency_id": "ag-0003",
+      "n": 4,
+      "nilai": 2088264918
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja modal Pembangunan Tribun Stadion M. Sarengat",
+      "agency_id": "ag-0003",
+      "nilai": 1202214967,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Gupit, Pendokgiono dan Gandu Kec. Gringsing",
+      "agency_id": "ag-0003",
+      "nilai": 396709888,
+      "tahun": 2023
+    },
+    {
+      "nama": "5.2.03.01.01.0002 Belanja Modal Bangunan Gudang - Belanja Modal Bangunan Pagar, Halaman, Tempat Parkir",
+      "agency_id": "ag-0003",
+      "nilai": 253918846,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Bendung Wangan Tulung (JI. Bandung) Kecamatan Subah",
+      "agency_id": "ag-0003",
+      "nilai": 235421217,
+      "tahun": 2023
+    }
+  ]
+}

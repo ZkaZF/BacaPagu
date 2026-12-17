@@ -1,0 +1,77 @@
+{
+  "id": "vd-2624",
+  "nama": "CV NUGARADA ABADI",
+  "n_kontrak": 6,
+  "total_nilai": 8221827700,
+  "rasio_rata_rata": 0.8617,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 2812573500
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 1819699200
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 1227732000
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 980850000
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 927465000
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 453508000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peralatan Pencegahan dan Pengendalian Penyakit dan Sanitasi Total Berbasis Masyarakat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 2812573500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pendant",
+      "agency_id": "ag-0025",
+      "nilai": 1819699200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Peralatan dan Mesin - Pengadaan Laboratorium Lingkungan ( Alat Uji Kualitas Pangan )",
+      "agency_id": "ag-0015",
+      "nilai": 1227732000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Mesin dan Peralatan Sentra IKM Tempurung",
+      "agency_id": "ag-0020",
+      "nilai": 980850000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat-Alat Laboratorium",
+      "agency_id": "ag-0027",
+      "nilai": 927465000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Alat Kedokteran/ Lansia Kit",
+      "agency_id": "ag-0016",
+      "nilai": 453508000,
+      "tahun": 2020
+    }
+  ]
+}

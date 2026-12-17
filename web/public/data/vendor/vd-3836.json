@@ -1,0 +1,39 @@
+{
+  "id": "vd-3836",
+  "nama": "cv unzila mulia",
+  "n_kontrak": 3,
+  "total_nilai": 1686012564,
+  "rasio_rata_rata": 0.8137,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 903275499
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 782737065
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gudang Tahap II",
+      "agency_id": "ag-0011",
+      "nilai": 782737065,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Watulintang",
+      "agency_id": "ag-0023",
+      "nilai": 701240387,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kolam atau bak pemijahan/induk/calon induk/larva/tandon",
+      "agency_id": "ag-0023",
+      "nilai": 202035112,
+      "tahun": 2021
+    }
+  ]
+}

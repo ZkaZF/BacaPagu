@@ -1,0 +1,39 @@
+{
+  "id": "vd-5604",
+  "nama": "PT. WIJAYA GUGUS PERSADA",
+  "n_kontrak": 3,
+  "total_nilai": 17943635597,
+  "rasio_rata_rata": 0.9479,
+  "instansi": [
+    {
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 12998244843
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 4945390754
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Fisik Pembangunan Gedung Inspektorat Kota Magelang",
+      "agency_id": "ag-0030",
+      "nilai": 6893395576,
+      "tahun": 2019
+    },
+    {
+      "nama": "Fisik Pembangunan Kolam Renang (Tahap 7)",
+      "agency_id": "ag-0030",
+      "nilai": 6104849267,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan UPTD Puskesmas Eromoko 1 ( BANPROV)",
+      "agency_id": "ag-0028",
+      "nilai": 4945390754,
+      "tahun": 2020
+    }
+  ]
+}

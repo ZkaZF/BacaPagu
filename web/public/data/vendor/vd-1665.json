@@ -1,0 +1,76 @@
+{
+  "id": "vd-1665",
+  "nama": "CV. HIDAYAT PUTRA MANDIRI",
+  "n_kontrak": 10,
+  "total_nilai": 27557189310,
+  "rasio_rata_rata": 0.9768,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 10,
+      "nilai": 27557189310
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Rawat Inap Kelas 3 RSUD Pandan Arang",
+      "agency_id": "ag-0005",
+      "nilai": 12870160673,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Simpang Alun-alun Utara",
+      "agency_id": "ag-0005",
+      "nilai": 4597957207,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Ruas Jalan Simo-Papringan",
+      "agency_id": "ag-0005",
+      "nilai": 2448200872,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas, ruang perpustakaan, ruang guru, ruang TU, ruang laboratorium komputer dan toilet (jamban) SMP NEGERI 2 BANYUDONO",
+      "agency_id": "ag-0005",
+      "nilai": 2437036485,
+      "tahun": 2022
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Pembangunan/Relokasi Pasar Nogosari Tahap II",
+      "agency_id": "ag-0005",
+      "nilai": 1944004646,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rigid pavement Guwo-Kalitlawah (Ruas Jalan Karanggede-Juwangi)",
+      "agency_id": "ag-0005",
+      "nilai": 931029597,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas, Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA), Rehabilitasi ruang guru, dan Rehabilitasi toilet (jamban) SMP NEGERI 1 NGEMPLAK",
+      "agency_id": "ag-0005",
+      "nilai": 843402736,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Blok Sampah",
+      "agency_id": "ag-0005",
+      "nilai": 734531119,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Embung Tegalrejo, Desa Tegalsari, Kecamatan Karanggede",
+      "agency_id": "ag-0005",
+      "nilai": 495542056,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas SMP NEGERI 2 BANYUDONO",
+      "agency_id": "ag-0005",
+      "nilai": 255323919,
+      "tahun": 2021
+    }
+  ]
+}

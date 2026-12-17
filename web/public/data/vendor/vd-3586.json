@@ -1,0 +1,56 @@
+{
+  "id": "vd-3586",
+  "nama": "cv. surya ali beken",
+  "n_kontrak": 5,
+  "total_nilai": 3558139793,
+  "rasio_rata_rata": 0.8931,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1597500000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1513137793
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 447502000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN PENYELESAIAN GEDUNG PARKIR TAHAP II KOMPLEK BALAIKOTA",
+      "agency_id": "ag-0034",
+      "nilai": 1513137793,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Itik",
+      "agency_id": "ag-0036",
+      "nilai": 855000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sapi Bakalan VI (eks Karesidenan Banyumas)",
+      "agency_id": "ag-0036",
+      "nilai": 742500000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PSAB Kel. Karang jati Kec. Bergas",
+      "agency_id": "ag-0023",
+      "nilai": 224141000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB. Dsn. Bandungan Ds.Kalongan Kec. Ungaran Timur",
+      "agency_id": "ag-0023",
+      "nilai": 223361000,
+      "tahun": 2019
+    }
+  ]
+}

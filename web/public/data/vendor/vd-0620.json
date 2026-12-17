@@ -1,0 +1,58 @@
+{
+  "id": "vd-0620",
+  "nama": "cv. aryatama",
+  "n_kontrak": 7,
+  "total_nilai": 12737577391,
+  "rasio_rata_rata": 0.9467,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 7,
+      "nilai": 12737577391
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Sambi - Pasar Lama Kecamatan Jatisrono Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3258200000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Kaliancar  Gemantar Kecamatan Selogiri Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2677500001,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Kepatihan - Keloran (DAU) Kecamatan Selogiri Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 2288001143,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Suci - Nujo Kecamatan Pracimantoro",
+      "agency_id": "ag-0028",
+      "nilai": 2182199989,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENINGKATAN JALAN NAMBANGAN - SENDANG IJO KECAMATAN SELOGIRI",
+      "agency_id": "ag-0028",
+      "nilai": 1182200083,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Balong Ds. Kedungombo Kec. Baturetno, Subkeg Rehabilitasi Jaringan Irigasi Permukaan, Dinas Pekerjaan Umum Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 860336000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Talud Jalan Lingkungan Tengger Rt. 2 Rw. 1 Kelurahan Tanjungsari, Kecamatan Jatisrono Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 289140175,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-0184",
+  "nama": "Cakrawala",
+  "n_kontrak": 5,
+  "total_nilai": 1868007624,
+  "rasio_rata_rata": 0.9949,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 5,
+      "nilai": 1868007624
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peninggian lokasi sebelah kiri dan kanan serambi Masjid Agung Demak",
+      "agency_id": "ag-0008",
+      "nilai": 396842016,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan talud jalan ruas Kangkung - Tlogorejo Mranggen",
+      "agency_id": "ag-0008",
+      "nilai": 396503774,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Desa Bogosari - Desa Tlogoweru Kec. Guntur",
+      "agency_id": "ag-0008",
+      "nilai": 386784749,
+      "tahun": 2019
+    },
+    {
+      "nama": "Betonisasi Jalan Sari ke Mojosimo Rowo - Mojosimo Rowo ke Mlekang",
+      "agency_id": "ag-0008",
+      "nilai": 381916950,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan tangki septik skala individual Desa BABALAN Kecamatan WEDUNG (APBD)",
+      "agency_id": "ag-0008",
+      "nilai": 305960135,
+      "tahun": 2022
+    }
+  ]
+}

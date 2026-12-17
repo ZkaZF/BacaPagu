@@ -1,0 +1,76 @@
+{
+  "id": "vd-2168",
+  "nama": "CV Lima Karsa",
+  "n_kontrak": 20,
+  "total_nilai": 14318833556,
+  "rasio_rata_rata": 0.9647,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 20,
+      "nilai": 14318833556
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Halmahera Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 1840193175,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Saluran Drainase Ruas Jalan Sorogo Kecamatan Cepu",
+      "agency_id": "ag-0004",
+      "nilai": 1810839499,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penanganan Longsoran Sungai Nglangitan",
+      "agency_id": "ag-0004",
+      "nilai": 1555695460,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D I  Kulur",
+      "agency_id": "ag-0004",
+      "nilai": 1229502931,
+      "tahun": 2021
+    },
+    {
+      "nama": "REHABILITASI EMBUNG SUMURBOTO KEC.JEPON KAB.BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 980980080,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Gendongan Kecamatan Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 968539206,
+      "tahun": 2020
+    },
+    {
+      "nama": "PERLUASAN SPAM JARINGAN PERPIPAAN DESA KUTUKAN KECAMATAN RANDUBLATUNG",
+      "agency_id": "ag-0004",
+      "nilai": 781548579,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Bogem - Sumberejo Kec. Japah/ngawen  Kab. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 599599269,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan Jaringan Perpipaan Desa Sendangwungu Kecamatan Banjarejo",
+      "agency_id": "ag-0004",
+      "nilai": 565565485,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pavingisasi Jalan Desa Patalan - Desa Tempurejo Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 471769777,
+      "tahun": 2022
+    }
+  ]
+}

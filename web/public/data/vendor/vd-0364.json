@@ -1,45 +1,40 @@
 {
   "id": "vd-0364",
-  "nama": "CV.CITRA MANDIRI UTAMA",
+  "nama": "CV. ALAM JAYA",
   "n_kontrak": 4,
-  "total_nilai": 10879136310,
-  "rasio_rata_rata": 0.9823,
+  "total_nilai": 2700248897,
+  "rasio_rata_rata": 0.9476,
   "instansi": [
     {
-      "agency_id": "ag-0013",
-      "n": 3,
-      "nilai": 6911569557
-    },
-    {
-      "agency_id": "ag-0029",
-      "n": 1,
-      "nilai": 3967566753
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 2700248897
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "PEMBANGUNAN RUMAH KEMASAN DAN PUSAT PENGEMBANGAN SENTRA IKM KABUPATEN WONOSOBO",
-      "agency_id": "ag-0029",
-      "nilai": 3967566753,
-      "tahun": 2023
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KALIWADAS 01 KECAMATAN BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 887565124,
+      "tahun": 2021
     },
     {
-      "nama": "Belanja Modal Bangunan Gedung Kantor Kecamatan Kaliwungu Selatan",
-      "agency_id": "ag-0013",
-      "nilai": 3642987917,
-      "tahun": 2023
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Wilayah UPT Bantarkawung",
+      "agency_id": "ag-0006",
+      "nilai": 699444635,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Tamanrejo Kecamatan Sukorejo",
-      "agency_id": "ag-0013",
-      "nilai": 1846766775,
-      "tahun": 2023
+      "nama": "REVITALISASI DAK FISIK BIDANG PENDIDIKAN SD NEGERI KALINUSU 02 KECAMATAN BUMIAYU",
+      "agency_id": "ag-0006",
+      "nilai": 655553761,
+      "tahun": 2021
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Plososari Kecamatan Patean",
-      "agency_id": "ag-0013",
-      "nilai": 1421814865,
-      "tahun": 2023
+      "nama": "Peningkatan Jl. Buaran - Telaga",
+      "agency_id": "ag-0006",
+      "nilai": 457685377,
+      "tahun": 2019
     }
   ]
 }

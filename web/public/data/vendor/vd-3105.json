@@ -1,0 +1,56 @@
+{
+  "id": "vd-3105",
+  "nama": "CV. REJO AGUNG",
+  "n_kontrak": 5,
+  "total_nilai": 7387992448,
+  "rasio_rata_rata": 0.9159,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 3,
+      "nilai": 5083310946
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 1,
+      "nilai": 1664297148
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 640384354
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "KONSTRUKSI REHABILITASI RUANG KELAS DENGAN TINGKAT KERUSAKAN MINIMAL SEDANG PAKET 3 (SDN BIBIS WETAN, SDN GEBANG, SDN SDN JOGLO, SDN MOJOSONGO III) - DAK",
+      "agency_id": "ag-0034",
+      "nilai": 2531680367,
+      "tahun": 2021
+    },
+    {
+      "nama": "Konstruksi Penataan Kawasan Ekonomi Kreatif",
+      "agency_id": "ag-0034",
+      "nilai": 1830142563,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Gedung dan Bangunan-pengadaan bangunan gedung pertokoan/koperasi/pasar(pasar jatitengah)",
+      "agency_id": "ag-0024",
+      "nilai": 1664297148,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor  Rehab Sedang/Berat Perluasan Kantor UPTD Metrologi Legal",
+      "agency_id": "ag-0034",
+      "nilai": 721488016,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penyempurnaan Puskesmas Colomadu II",
+      "agency_id": "ag-0011",
+      "nilai": 640384354,
+      "tahun": 2020
+    }
+  ]
+}

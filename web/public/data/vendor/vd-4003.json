@@ -1,0 +1,96 @@
+{
+  "id": "vd-4003",
+  "nama": "CV. YOTHAN PERKASA",
+  "n_kontrak": 11,
+  "total_nilai": 23431104426,
+  "rasio_rata_rata": 0.8779,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 5,
+      "nilai": 8760850544
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 5280059650
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 4623697813
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2670019762
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 2096476657
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Sragi - Bulakpelem",
+      "agency_id": "ag-0018",
+      "nilai": 3031742599,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi dan Rekonstruksi Jl. K.H. Achmad Dahlan, Jl. Wachid Hasyim, Jl. A. Yani dan Jl. Dr. Cipto Kecamatan Batang",
+      "agency_id": "ag-0003",
+      "nilai": 2879870389,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ambowetan - Kaliprau",
+      "agency_id": "ag-0019",
+      "nilai": 2768532377,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Wiradesa - Kalibening Bts. Kab. Banjarnegara",
+      "agency_id": "ag-0036",
+      "nilai": 2670019762,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jl. Banjiran - Sawahjoho dan Jl. Warungasem - Pandansari Kec. Warungasem",
+      "agency_id": "ag-0003",
+      "nilai": 2400189261,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Pawuhan - Lebakbarang",
+      "agency_id": "ag-0018",
+      "nilai": 2207964117,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Jalan Berkala Yamansari - Babakan",
+      "agency_id": "ag-0026",
+      "nilai": 2096476657,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstuksi Jalan Kalirandu - Temuireng",
+      "agency_id": "ag-0019",
+      "nilai": 1855165436,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Wonokerto - Perumahan Nelayan",
+      "agency_id": "ag-0018",
+      "nilai": 1837254000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Api-api - Pecakaran",
+      "agency_id": "ag-0018",
+      "nilai": 1083931517,
+      "tahun": 2020
+    }
+  ]
+}

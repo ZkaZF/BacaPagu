@@ -1,0 +1,46 @@
+{
+  "id": "vd-2139",
+  "nama": "CV. LANGGENG MULYO",
+  "n_kontrak": 5,
+  "total_nilai": 2679573000,
+  "rasio_rata_rata": 0.8502,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 5,
+      "nilai": 2679573000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Gumpang - Mayang",
+      "agency_id": "ag-0025",
+      "nilai": 1645100000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor - Bangunan BPP Polokarto",
+      "agency_id": "ag-0025",
+      "nilai": 303623000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase Jalan Cemani - Banaran, Kec. Grogol",
+      "agency_id": "ag-0025",
+      "nilai": 259350000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang perpustakaan rusak sedang beserta perabotnya SMP Negeri 7 Sukoharjo (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 256500000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Ngemplak 01 Kecamatan Kartasura (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 215000000,
+      "tahun": 2022
+    }
+  ]
+}

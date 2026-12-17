@@ -1,0 +1,64 @@
+{
+  "id": "vd-3059",
+  "nama": "CV.RAHMAD",
+  "n_kontrak": 8,
+  "total_nilai": 5554630287,
+  "rasio_rata_rata": 0.8623,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 8,
+      "nilai": 5554630287
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Gedung Kantor",
+      "agency_id": "ag-0014",
+      "nilai": 2515101000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Konstruksi Gedung TPS 3R beserta sarana pendukung paket II",
+      "agency_id": "ag-0014",
+      "nilai": 568742000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 18",
+      "agency_id": "ag-0014",
+      "nilai": 515684000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 11",
+      "agency_id": "ag-0014",
+      "nilai": 491686000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 4",
+      "agency_id": "ag-0014",
+      "nilai": 406840000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Dan Jembatan Paket 17",
+      "agency_id": "ag-0014",
+      "nilai": 374311000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 12",
+      "agency_id": "ag-0014",
+      "nilai": 371121000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 7",
+      "agency_id": "ag-0014",
+      "nilai": 311145287,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vd-1843",
+  "nama": "CV. JK MULYA",
+  "n_kontrak": 6,
+  "total_nilai": 8295261447,
+  "rasio_rata_rata": 0.8048,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 6,
+      "nilai": 8295261447
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Kantor Baperlitbang",
+      "agency_id": "ag-0011",
+      "nilai": 6760160970,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Kelurahan Gayamdompo",
+      "agency_id": "ag-0011",
+      "nilai": 387113147,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I SEDAYU II",
+      "agency_id": "ag-0011",
+      "nilai": 350632915,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I PLUMPUNG",
+      "agency_id": "ag-0011",
+      "nilai": 330003930,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I GRASAK I",
+      "agency_id": "ag-0011",
+      "nilai": 283931128,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I KURYO",
+      "agency_id": "ag-0011",
+      "nilai": 183419357,
+      "tahun": 2019
+    }
+  ]
+}

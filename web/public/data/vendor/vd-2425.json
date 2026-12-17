@@ -1,0 +1,39 @@
+{
+  "id": "vd-2425",
+  "nama": "CV. Mitra Mandiri",
+  "n_kontrak": 3,
+  "total_nilai": 723861500,
+  "rasio_rata_rata": 0.9714,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 473192500
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 250669000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Cetak",
+      "agency_id": "ag-0015",
+      "nilai": 251570000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penataan Halaman dan Rehabilitasi Sedang/Berat Ruang Perpustakaan SD NEGERI 01 BLACANAN",
+      "agency_id": "ag-0018",
+      "nilai": 250669000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan cetak buku rapor kes dan kartu PHBS",
+      "agency_id": "ag-0015",
+      "nilai": 221622500,
+      "tahun": 2019
+    }
+  ]
+}

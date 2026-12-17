@@ -1,0 +1,51 @@
+{
+  "id": "vd-3987",
+  "nama": "CV.WP",
+  "n_kontrak": 5,
+  "total_nilai": 3879465200,
+  "rasio_rata_rata": 0.9639,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 3089965200
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 789500000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Ternak Sapi Peranakan Brahman",
+      "agency_id": "ag-0009",
+      "nilai": 1710840000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Barang Untuk Dijual/ Diserahkan Kepada Masyarakat- Sapi PO Betina Bunting",
+      "agency_id": "ag-0008",
+      "nilai": 789500000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan sapi peranakan Limousine,anting ternak dan obat obatan ternak",
+      "agency_id": "ag-0009",
+      "nilai": 539888200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bibit Ternak  Sapi Peranakan Ongole (PO)",
+      "agency_id": "ag-0009",
+      "nilai": 468000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan kambing jawarandu dan Obat obatan Ternak",
+      "agency_id": "ag-0009",
+      "nilai": 371237000,
+      "tahun": 2019
+    }
+  ]
+}

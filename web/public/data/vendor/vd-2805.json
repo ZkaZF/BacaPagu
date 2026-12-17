@@ -1,0 +1,51 @@
+{
+  "id": "vd-2805",
+  "nama": "CV PLUMPUNGAN INDAH SEJAHTERA",
+  "n_kontrak": 5,
+  "total_nilai": 4924017331,
+  "rasio_rata_rata": 0.9542,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 4,
+      "nilai": 4501604000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 422413331
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan sanitasi setempat",
+      "agency_id": "ag-0032",
+      "nilai": 2191073000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Sanitasi Setempat",
+      "agency_id": "ag-0032",
+      "nilai": 1292155000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengelolaan Sistem Air Limbah Ponpes Sunan Giri",
+      "agency_id": "ag-0032",
+      "nilai": 524500000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Sanitasi Setempat",
+      "agency_id": "ag-0032",
+      "nilai": 493876000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Laboratorium IPA SMPN 3 Pabelan (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 422413331,
+      "tahun": 2021
+    }
+  ]
+}

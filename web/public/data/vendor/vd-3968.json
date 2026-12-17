@@ -1,0 +1,39 @@
+{
+  "id": "vd-3968",
+  "nama": "CV. Wira Pradana",
+  "n_kontrak": 3,
+  "total_nilai": 3199225089,
+  "rasio_rata_rata": 0.8008,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 2396775089
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 802450000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi jaringan irigasi DI Tinalun Kecamatan Pringapus Kabupaten Semarang (No. DI 452)",
+      "agency_id": "ag-0023",
+      "nilai": 1199603040,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi jaringan irigasi DI Sukomerto Kecamatan Susukan Kabupaten Semarang (No. DI 434)",
+      "agency_id": "ag-0023",
+      "nilai": 1197172049,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Air Baku Ls. Mukiran (Ljtn) Kab. Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 802450000,
+      "tahun": 2019
+    }
+  ]
+}

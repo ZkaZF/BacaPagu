@@ -1,0 +1,64 @@
+{
+  "id": "vd-3007",
+  "nama": "CV PUTRA WALUYA KARYA",
+  "n_kontrak": 8,
+  "total_nilai": 1388836428,
+  "rasio_rata_rata": 0.9391,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 8,
+      "nilai": 1388836428
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja jasa konsultan pengawasan SMP Wilayah Barat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 302985600,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Perencanaan Wilayah Barat SD (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 179962750,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pengawasan Rehabilitasi Sedang / Berat Ruang Kelas SD Wilayah Eks Distrik Sidareja",
+      "agency_id": "ag-0007",
+      "nilai": 179026350,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Perencanaan SD Wilayah Barat (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 169449825,
+      "tahun": 2022
+    },
+    {
+      "nama": "Jasa Konsultan pengawas Pembangunan Kantor Kejaksaan Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 144848000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pengawasan Rehabilitasi Sedang / Berat Ruang Kelas SD Wilayah Eks Distrik Jeruklegi",
+      "agency_id": "ag-0007",
+      "nilai": 144316650,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Perencanaan Rehabilitasi Sedang / Berat Ruang Kelas SD Wilayah Eks Distrik Jeruklegi",
+      "agency_id": "ag-0007",
+      "nilai": 138084000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Jasa Konsultan Pengawasan Wilayah Barat SD (DAK)",
+      "agency_id": "ag-0007",
+      "nilai": 130163253,
+      "tahun": 2021
+    }
+  ]
+}

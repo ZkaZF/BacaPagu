@@ -1,0 +1,51 @@
+{
+  "id": "vd-1941",
+  "nama": "CV. KARYA IKHLAS",
+  "n_kontrak": 5,
+  "total_nilai": 17183001164,
+  "rasio_rata_rata": 0.8592,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 4,
+      "nilai": 15679430164
+    },
+    {
+      "agency_id": "ag-0018",
+      "n": 1,
+      "nilai": 1503571000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Comal - Bodeh",
+      "agency_id": "ag-0019",
+      "nilai": 6500000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Susukan - Mojo Kabupaten Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 6000000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Susukan - Mojo dan Jalan Tegalmlati - Loning",
+      "agency_id": "ag-0019",
+      "nilai": 1599999000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Puskesmas Petarukan (DAK Penugasan Penurunan AKI-AKB)",
+      "agency_id": "ag-0019",
+      "nilai": 1579431164,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Tajur - Kandangserang",
+      "agency_id": "ag-0018",
+      "nilai": 1503571000,
+      "tahun": 2020
+    }
+  ]
+}

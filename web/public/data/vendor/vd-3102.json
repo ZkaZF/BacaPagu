@@ -1,0 +1,81 @@
+{
+  "id": "vd-3102",
+  "nama": "CV REJEKI AGUNG",
+  "n_kontrak": 20,
+  "total_nilai": 14582912831,
+  "rasio_rata_rata": 0.9511,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 14,
+      "nilai": 11260052000
+    },
+    {
+      "agency_id": "ag-0013",
+      "n": 6,
+      "nilai": 3322860831
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemeliharaan Berkala/ Rehabilitasi Jalan (Khusus Kota) Jl. Bisma",
+      "agency_id": "ag-0032",
+      "nilai": 2151868000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Pancasila (Lingkar Alun-alun Salatiga)",
+      "agency_id": "ag-0032",
+      "nilai": 1524173000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Paket II",
+      "agency_id": "ag-0032",
+      "nilai": 1169170000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Jati - Wadas - Mojoagung",
+      "agency_id": "ag-0013",
+      "nilai": 969795237,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan ( Khusus Kota) Jl. Ki Pitrang",
+      "agency_id": "ag-0032",
+      "nilai": 958855000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Makam Kumpulrejo",
+      "agency_id": "ag-0032",
+      "nilai": 908999000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Paket II (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 898481000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan IPLT",
+      "agency_id": "ag-0032",
+      "nilai": 735615000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Andong",
+      "agency_id": "ag-0032",
+      "nilai": 680916000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jl. Ngadiwarno - Gondoarum",
+      "agency_id": "ag-0013",
+      "nilai": 677259008,
+      "tahun": 2022
+    }
+  ]
+}

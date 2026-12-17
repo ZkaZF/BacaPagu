@@ -1,0 +1,58 @@
+{
+  "id": "vd-3918",
+  "nama": "CV. WANODYA KARYA",
+  "n_kontrak": 7,
+  "total_nilai": 7245824621,
+  "rasio_rata_rata": 0.9515,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 7,
+      "nilai": 7245824621
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Pelem - Gondang Kecamatan Wonogiri Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 3325573000,
+      "tahun": 2022
+    },
+    {
+      "nama": "PAKET 7 - REHABILITASI RUANG KELAS SMPN 1 JATIROTO DAN REHAB RUANG KELAS SMPN 2 JATIROTO DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 1219470000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 11 - REHABILITASI RUANG KEPALA SEKOLAH, RUANG GURU, RUANG TATA USAHA, RUANG UKS DAN JAMBAN PADA SMPN 2 PUHPELEM DAK BIDANG PENDIDIKAN SUB BIDANG PENDIDIKAN SMP",
+      "agency_id": "ag-0028",
+      "nilai": 871612000,
+      "tahun": 2021
+    },
+    {
+      "nama": "PAKET 2_Rehabilitasi Sedang/Berat Ruang Kelas, Ruang Guru/KS & Jamban (DAK PAUD) TK Negeri Pembina Kecamatan Ngadirojo dan Girimarto",
+      "agency_id": "ag-0028",
+      "nilai": 594513002,
+      "tahun": 2022
+    },
+    {
+      "nama": "PAKET 6 DAU - Rehabilitasi Ruang Kelas SDN 4 Karangtengah Kec. Karangtengah, SDN 3 Temboro Kec. Karangtengah, dan SDN 3 Purwoharjo Kec. Karangtengah Kegiatan DAU Fisik Bidang Pendidikan SD TA. 2023",
+      "agency_id": "ag-0028",
+      "nilai": 533614000,
+      "tahun": 2023
+    },
+    {
+      "nama": "BELANJA MODAL PENGADAAN KONSTRUKSI/PEMBELIAN BANGUNAN MONUMEN PELAKSANAAN PELAYANAN PAJAK DAERAH/RETRIBUSI DAERAH",
+      "agency_id": "ag-0028",
+      "nilai": 435577619,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Talud Pojok, Desa Ngambarsari, Kecamatan Karangtengah Kegiatan Rehabilitasi dan Rekonstruksi Pasca Bencana BPBD Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 265465000,
+      "tahun": 2020
+    }
+  ]
+}

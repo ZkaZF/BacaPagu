@@ -61,6 +61,24 @@ def check_detail(a, where, errors):
                 errors.append(f"{at}: {key} harus 0-1")
         if item["status"] != "ok" and item["skor"] is not None:
             errors.append(f"{at}: skor harus null bila status bukan ok")
+    check_per_tahun(a, where, errors)
+
+
+def check_per_tahun(a, where, errors):
+    """Ringkasan per tahun harus konsisten dengan total instansi."""
+    jumlah_n, jumlah_nilai, tahun_ada = 0, 0, []
+    for i, item in enumerate(a["per_tahun"]):
+        at = f"{where}.per_tahun[{i}]"
+        if not need(item, ["tahun", "n", "nilai"], at, errors):
+            return
+        check_money(item["nilai"], at, errors)
+        jumlah_n += item["n"]
+        jumlah_nilai += item["nilai"]
+        tahun_ada.append(item["tahun"])
+    if tahun_ada != sorted(set(tahun_ada)):
+        errors.append(f"{where}: per_tahun harus urut menaik dan tanpa tahun ganda")
+    if jumlah_n != a["n_paket"] or jumlah_nilai != a["total_nilai"]:
+        errors.append(f"{where}: jumlah per_tahun tidak sama dengan n_paket/total_nilai")
 
 
 def check_graph(graph, errors):
@@ -134,6 +152,10 @@ def validate(folder: Path) -> list[str]:
         detail = load(folder / "agency" / f"{agency.get('id')}.json")
         if detail is not None:
             check_detail(detail, f"agency/{agency.get('id')}", errors)
+            tahun_meta = meta.get("tahun", []) if meta is not None else []
+            for item in detail.get("per_tahun", []):
+                if tahun_meta and item.get("tahun") not in tahun_meta:
+                    errors.append(f"agency/{agency.get('id')}: tahun tidak ada di meta.json")
     graph = load(folder / "graph.json")
     if graph is not None:
         check_graph(graph, errors)

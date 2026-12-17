@@ -1,39 +1,73 @@
 {
   "id": "vd-0257",
-  "nama": "cv.berkah jaya putera",
-  "n_kontrak": 3,
-  "total_nilai": 1623487617,
-  "rasio_rata_rata": 0.8461,
+  "nama": "cv.adhi pratama sejahtera",
+  "n_kontrak": 7,
+  "total_nilai": 2509534441,
+  "rasio_rata_rata": 0.9045,
   "instansi": [
     {
-      "agency_id": "ag-0033",
+      "agency_id": "ag-0015",
       "n": 2,
-      "nilai": 1172269968
+      "nilai": 1072799676
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 3,
+      "nilai": 783575191
     },
     {
       "agency_id": "ag-0023",
       "n": 1,
-      "nilai": 451217649
+      "nilai": 394910000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 258249574
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Penambahan Ruang Kelas Baru SMPN 24 Semarang",
-      "agency_id": "ag-0033",
-      "nilai": 630602000,
-      "tahun": 2023
+      "nama": "Pembuatan Pagar, Penataan Halaman, dan Rehap Gedung DKK",
+      "agency_id": "ag-0015",
+      "nilai": 709666000,
+      "tahun": 2019
     },
     {
-      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas SDN Gisikdrono 02",
-      "agency_id": "ag-0033",
-      "nilai": 541667968,
-      "tahun": 2023
-    },
-    {
-      "nama": "Rehabilitasi Jaringan Irigasi D.I. Tanjung",
+      "nama": "Pembangunan Puskesmas Pembantu Kenteng Susukan",
       "agency_id": "ag-0023",
-      "nilai": 451217649,
-      "tahun": 2023
+      "nilai": 394910000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 4 Temulus",
+      "agency_id": "ag-0015",
+      "nilai": 363133676,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Bangunan Gedung Tempat Pendidikan - Pembangunan ruang laboratorium ilmu pengetahuan alam (IPA) SMP Negeri 2 Sayung",
+      "agency_id": "ag-0008",
+      "nilai": 330320016,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Saluran Sekunder D.I Kuasen  Kec. Gunungpati",
+      "agency_id": "ag-0033",
+      "nilai": 258249574,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan - Rehabilitasi ruang guru dengan tingkat kerusakan minimal sedang SMP Negeri 1 Gajah",
+      "agency_id": "ag-0008",
+      "nilai": 226657267,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Tempat Pendidikan - Rehabilitasi ruang guru dengan tingkat kerusakan minimal sedang SMP Negeri 2 Bonang",
+      "agency_id": "ag-0008",
+      "nilai": 226597908,
+      "tahun": 2022
     }
   ]
 }

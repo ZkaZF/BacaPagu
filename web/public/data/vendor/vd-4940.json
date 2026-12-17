@@ -1,0 +1,22 @@
+{
+  "id": "vd-4940",
+  "nama": "PT.IYHAMULIK BENGKANG TURAN",
+  "n_kontrak": 1,
+  "total_nilai": 14772675340,
+  "rasio_rata_rata": 0.95,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 14772675340
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "REHAB GEDUNG DPRD",
+      "agency_id": "ag-0021",
+      "nilai": 14772675340,
+      "tahun": 2022
+    }
+  ]
+}

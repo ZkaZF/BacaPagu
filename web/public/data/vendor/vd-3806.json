@@ -1,0 +1,63 @@
+{
+  "id": "vd-3806",
+  "nama": "CV. TUNAS JAYA",
+  "n_kontrak": 7,
+  "total_nilai": 4187776133,
+  "rasio_rata_rata": 0.8203,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 5,
+      "nilai": 2470580133
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 1717196000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": ",BELANJA PEMELIHARAAN BANGUNAN GEDUNG- BANGUNAN GEDUNG TEMPAT KERJA- BANGUNAN GEDUNG KANTOR (REHABILITASI SEDANG/BERAT RUANG KELAS DAU SG) SDN 1 KAYUMAS JATINOM, SDN 1 PANDEYAN JATINOM, SDN 3 KRAJAN JATINOM, SDN 1 SIDOWARNO WONOSARI, SDN JLOBO WONOSARI, SDN 2 SABRANG DELANGGU, SDN 2 SOCOKANGSI JATINOM",
+      "agency_id": "ag-0014",
+      "nilai": 1397504000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 1 Kejobong",
+      "agency_id": "ag-0020",
+      "nilai": 1038595133,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 3 Bukateja",
+      "agency_id": "ag-0020",
+      "nilai": 536490000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP Negeri 2 Kemangkon",
+      "agency_id": "ag-0020",
+      "nilai": 329858000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Jaringan Irigasi Paket 1",
+      "agency_id": "ag-0014",
+      "nilai": 319692000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMP N 2 Bukateja",
+      "agency_id": "ag-0020",
+      "nilai": 312868000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Tunggu PKB",
+      "agency_id": "ag-0020",
+      "nilai": 252769000,
+      "tahun": 2019
+    }
+  ]
+}

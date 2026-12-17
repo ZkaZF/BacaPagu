@@ -1,0 +1,91 @@
+{
+  "id": "vd-3562",
+  "nama": "CV. SUMBER MAKMUR",
+  "n_kontrak": 13,
+  "total_nilai": 5004912458,
+  "rasio_rata_rata": 0.9592,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 9,
+      "nilai": 3932795898
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 453849440
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 326586057
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 1,
+      "nilai": 291681063
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Irigasi Air Tanah Dalam Paket I",
+      "agency_id": "ag-0023",
+      "nilai": 1080702447,
+      "tahun": 2022
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur DalamTerlindungi/Brocaptering Desa Mukiran Kec. Kaliwungu",
+      "agency_id": "ag-0023",
+      "nilai": 660461179,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih Kel. Bergas Lor Kec. Bergas, Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 540779069,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penambahan sumur dalam terlindung Desa Losari Kecamatan Sumowono",
+      "agency_id": "ag-0023",
+      "nilai": 336700991,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan sumur dalam terlindung Desa Kesongo Kecamatan Tuntang",
+      "agency_id": "ag-0023",
+      "nilai": 335979353,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Balai Penyuluh KB Kec Bansari",
+      "agency_id": "ag-0027",
+      "nilai": 326586057,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembuatan Saluran Jl. Anjani Rt 08/ Rw 02",
+      "agency_id": "ag-0035",
+      "nilai": 291681063,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB Dsn Glagahombo Kel. Ngampin Kec. Ambarawa",
+      "agency_id": "ag-0023",
+      "nilai": 272053000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih Ds. Kalisidi Kec. Ungaran Barat (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 261734146,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB Ds. Tawang Kec. Susukan",
+      "agency_id": "ag-0023",
+      "nilai": 232385713,
+      "tahun": 2021
+    }
+  ]
+}

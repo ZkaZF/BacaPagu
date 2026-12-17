@@ -1,28 +1,45 @@
 {
   "id": "vd-1646",
-  "nama": "SONGO JAYA MANDIRI",
-  "n_kontrak": 2,
-  "total_nilai": 9610343860,
-  "rasio_rata_rata": 0.9731,
+  "nama": "CV.HASTA MULIA",
+  "n_kontrak": 4,
+  "total_nilai": 2384927030,
+  "rasio_rata_rata": 0.905,
   "instansi": [
     {
       "agency_id": "ag-0028",
-      "n": 2,
-      "nilai": 9610343860
+      "n": 3,
+      "nilai": 1288486829
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 1096440201
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Sarana Prasarana Penunjang di Daya Tarik Wisata/DTW Gunung Sewu UNESCO Global Geopark, Kawasan Pantai Sembukan (BANPROV)",
-      "agency_id": "ag-0028",
-      "nilai": 4881734000,
-      "tahun": 2023
+      "nama": "Rehab Gedung Kantor Bappeda / Disperinaker",
+      "agency_id": "ag-0014",
+      "nilai": 1096440201,
+      "tahun": 2019
     },
     {
-      "nama": "Belanja Modal Pembangunan Kawasan Wisata Pantai Klothok Paranggupito (DAK)",
+      "nama": "PAKET 4 - Rehabilitasi Ruang Kelas SDN 1 Brenggolo Kec. Jatiroto dan SDN 1 Sanggrong Kec. Jatiroto Kegiatan DAK Fisik Bidang Pendidikan Sub Bidang SD Tahun 2021",
       "agency_id": "ag-0028",
-      "nilai": 4728609860,
-      "tahun": 2023
+      "nilai": 802974959,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal FKTP Puskesmas UPTD Puskesmas Kismantoro",
+      "agency_id": "ag-0028",
+      "nilai": 301099470,
+      "tahun": 2019
+    },
+    {
+      "nama": "PAKET 1_Pembangunan Ruang Guru/Kepala Sekolah & Ruang UKS (DAK PAUD) TKN Pembina Kecamatan Baturetno",
+      "agency_id": "ag-0028",
+      "nilai": 184412400,
+      "tahun": 2022
     }
   ]
 }

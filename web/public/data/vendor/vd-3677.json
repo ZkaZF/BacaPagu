@@ -1,0 +1,39 @@
+{
+  "id": "vd-3677",
+  "nama": "CV TEHNIK OLAH PRATAMA",
+  "n_kontrak": 3,
+  "total_nilai": 9767611795,
+  "rasio_rata_rata": 0.8634,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 8765946789
+    },
+    {
+      "agency_id": "ag-0015",
+      "n": 2,
+      "nilai": 1001665006
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Polres Blora",
+      "agency_id": "ag-0004",
+      "nilai": 8765946789,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Medini - Kutuk",
+      "agency_id": "ag-0015",
+      "nilai": 548888158,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Kutuk - Gatet",
+      "agency_id": "ag-0015",
+      "nilai": 452776848,
+      "tahun": 2020
+    }
+  ]
+}

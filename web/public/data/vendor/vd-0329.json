@@ -1,33 +1,70 @@
 {
   "id": "vd-0329",
-  "nama": "CV. CALIARSA",
-  "n_kontrak": 2,
-  "total_nilai": 4445149792,
-  "rasio_rata_rata": 0.8326,
+  "nama": "cv. agung mandiri",
+  "n_kontrak": 9,
+  "total_nilai": 4497550475,
+  "rasio_rata_rata": 0.9507,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 1,
-      "nilai": 3246089057
-    },
-    {
-      "agency_id": "ag-0036",
-      "n": 1,
-      "nilai": 1199060735
+      "agency_id": "ag-0018",
+      "n": 9,
+      "nilai": 4497550475
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan TPST Jalingkos (Kagok)",
-      "agency_id": "ag-0026",
-      "nilai": 3246089057,
+      "nama": "KUTOSARI - LEGOKGUNUNG",
+      "agency_id": "ag-0018",
+      "nilai": 997993741,
       "tahun": 2023
     },
     {
-      "nama": "Konsolidasi Pembangunan SPAM Desa Tembongwah Kecamatan Balapulang, Desa Dukuhbenda Kecamatan Bumijawa, dan Desa Mokaha Kecamatan Jatinegara Kabupaten Tegal",
-      "agency_id": "ag-0036",
-      "nilai": 1199060735,
+      "nama": "Pembangunan Ruang Unit Kesehatan Sekolah, Toilet, Laboratorium dan Rehabilitasi Ruang Kelas SD NEGERI 03 GEJLIG (DAK FISIK)",
+      "agency_id": "ag-0018",
+      "nilai": 740988787,
       "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Jaringan Irigasi DI Karangkabur Desa Brondong Kec. Kesesi",
+      "agency_id": "ag-0018",
+      "nilai": 652482662,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Toilet, Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 01 KAJEN",
+      "agency_id": "ag-0018",
+      "nilai": 518061000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru SD Negeri 01 Legokclile",
+      "agency_id": "ag-0018",
+      "nilai": 478626000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih  Dk.Kasocikal Desa Doro Kec.Doro",
+      "agency_id": "ag-0018",
+      "nilai": 330330331,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Perpipaan melalui Pemanfaatan idle Capacity SPAM Terbangun (Petanglong)-Pengembangan Jaringan Perpipaan Desa Kel.Pekajangan",
+      "agency_id": "ag-0018",
+      "nilai": 287135375,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Sarpras Air Bersih Desa Banjarsari Kec.Talun",
+      "agency_id": "ag-0018",
+      "nilai": 255696000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengembangan jaringan Perpipaan SPAM Desa Kesesi  kec.Kesesi",
+      "agency_id": "ag-0018",
+      "nilai": 236236579,
+      "tahun": 2019
     }
   ]
 }

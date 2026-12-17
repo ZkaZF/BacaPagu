@@ -1,0 +1,34 @@
+{
+  "id": "vd-4424",
+  "nama": "PO ELSA 5758",
+  "n_kontrak": 3,
+  "total_nilai": 8878104870,
+  "rasio_rata_rata": 0.8232,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 3,
+      "nilai": 8878104870
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Makan minum pasien (BLUD)",
+      "agency_id": "ag-0036",
+      "nilai": 3220433600,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja Makan Minum Pasien",
+      "agency_id": "ag-0036",
+      "nilai": 2879782280,
+      "tahun": 2020
+    },
+    {
+      "nama": "Belanja makanan dan minuman pasien",
+      "agency_id": "ag-0036",
+      "nilai": 2777888990,
+      "tahun": 2021
+    }
+  ]
+}

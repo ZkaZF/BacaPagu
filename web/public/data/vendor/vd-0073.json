@@ -1,28 +1,55 @@
 {
   "id": "vd-0073",
-  "nama": "CV. ADHI KARYA NUGRAHA",
-  "n_kontrak": 2,
-  "total_nilai": 2913913947,
-  "rasio_rata_rata": 0.9824,
+  "nama": "ANVEMY MULIA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 16610357553,
+  "rasio_rata_rata": 0.8693,
   "instansi": [
     {
-      "agency_id": "ag-0030",
-      "n": 2,
-      "nilai": 2913913947
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 6333676230
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 5476854845
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 3310738477
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 1489088001
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Fisik Pembangunan/Pengembangan Saluran Drainase RW.14 Kampung Malanggaten",
-      "agency_id": "ag-0030",
-      "nilai": 2465539970,
-      "tahun": 2023
+      "nama": "Belanja Modal Pembangunan Taman",
+      "agency_id": "ag-0027",
+      "nilai": 6333676230,
+      "tahun": 2020
     },
     {
-      "nama": "DID Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Magersari  (3 Lokasi)",
-      "agency_id": "ag-0030",
-      "nilai": 448373977,
-      "tahun": 2023
+      "nama": "Pematangan Lahan sebagai Bagian Konstruksi Sentra IKM (DAK)",
+      "agency_id": "ag-0033",
+      "nilai": 5476854845,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Ruang Terbuka Hijau Publik Ungaran Timur",
+      "agency_id": "ag-0023",
+      "nilai": 3310738477,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Alun-alun Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 1489088001,
+      "tahun": 2022
     }
   ]
 }

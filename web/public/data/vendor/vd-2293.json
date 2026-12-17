@@ -1,0 +1,34 @@
+{
+  "id": "vd-2293",
+  "nama": "CV.MANUNGGAL KARYA",
+  "n_kontrak": 3,
+  "total_nilai": 4407750000,
+  "rasio_rata_rata": 0.9286,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 4407750000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Tanjunganom - Daleman",
+      "agency_id": "ag-0025",
+      "nilai": 1965941000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jalan Brontowiryan",
+      "agency_id": "ag-0025",
+      "nilai": 1423992000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Baki - Pajang",
+      "agency_id": "ag-0025",
+      "nilai": 1017817000,
+      "tahun": 2020
+    }
+  ]
+}

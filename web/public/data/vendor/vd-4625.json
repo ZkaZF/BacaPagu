@@ -1,0 +1,34 @@
+{
+  "id": "vd-4625",
+  "nama": "PT. BHINA KARYA ESTETIKA",
+  "n_kontrak": 3,
+  "total_nilai": 15921783361,
+  "rasio_rata_rata": 0.908,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 3,
+      "nilai": 15921783361
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Pungsari - Bukuran",
+      "agency_id": "ag-0024",
+      "nilai": 7040705684,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Ngeluk - Asem Jajar (DAK APBN)",
+      "agency_id": "ag-0024",
+      "nilai": 4992606982,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Bontit - Kaliwedi (DAK APBN)",
+      "agency_id": "ag-0024",
+      "nilai": 3888470695,
+      "tahun": 2019
+    }
+  ]
+}

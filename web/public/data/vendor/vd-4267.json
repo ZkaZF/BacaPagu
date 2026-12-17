@@ -1,0 +1,63 @@
+{
+  "id": "vd-4267",
+  "nama": "KELAPA GADING",
+  "n_kontrak": 7,
+  "total_nilai": 5269979460,
+  "rasio_rata_rata": 0.8979,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 6,
+      "nilai": 3480263000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 1789716460
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Pasar Darurat Pasar Jongke",
+      "agency_id": "ag-0034",
+      "nilai": 1789716460,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konstruksi Bangunan Sederhana",
+      "agency_id": "ag-0014",
+      "nilai": 1208072000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 3",
+      "agency_id": "ag-0014",
+      "nilai": 620911000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 15",
+      "agency_id": "ag-0014",
+      "nilai": 562547000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Kantor Kecamatan Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 485000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Dan Jembatan Paket 28",
+      "agency_id": "ag-0014",
+      "nilai": 344000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kemujan",
+      "agency_id": "ag-0014",
+      "nilai": 259733000,
+      "tahun": 2023
+    }
+  ]
+}

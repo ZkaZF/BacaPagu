@@ -1,0 +1,75 @@
+{
+  "id": "vd-4674",
+  "nama": "PT. CAHAYA PERSADA MASPATIANA",
+  "n_kontrak": 9,
+  "total_nilai": 3815406700,
+  "rasio_rata_rata": 0.941,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 2640156000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 1175250700
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "DD Penanganan Rob (Kota Tegal, Kabupaten Tegal dan Kabupaten Pemalang)",
+      "agency_id": "ag-0036",
+      "nilai": 858000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "DD Sungai Pakijangan, DD Sungai Gangsa (Lanjutan) (Kab.Brebes), DD Kaligung Lama (Kab.Tegal)",
+      "agency_id": "ag-0036",
+      "nilai": 650460000,
+      "tahun": 2022
+    },
+    {
+      "nama": "DD Penanganan Banjir dan Rob Kab. Brebes (Lanjutan)",
+      "agency_id": "ag-0036",
+      "nilai": 636696000,
+      "tahun": 2023
+    },
+    {
+      "nama": "DD Sungai Kuto (Kab. Kendal)",
+      "agency_id": "ag-0036",
+      "nilai": 495000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengelolaan Aset Irigasi (PAI)",
+      "agency_id": "ag-0007",
+      "nilai": 336006000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengelolaan Aset Irigasi (PAI) Se Kabupaten Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 320475100,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengelolaan Aset Irigasi (PAI)",
+      "agency_id": "ag-0007",
+      "nilai": 192696000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Survey dan Identifikasi Aset Saluran Pembuang di wilayah Jeruklegi dan Kota",
+      "agency_id": "ag-0007",
+      "nilai": 186618750,
+      "tahun": 2022
+    },
+    {
+      "nama": "Survei Capaian Indeks Kinerja Sistem Irigasi (IKSI)",
+      "agency_id": "ag-0007",
+      "nilai": 139454850,
+      "tahun": 2023
+    }
+  ]
+}

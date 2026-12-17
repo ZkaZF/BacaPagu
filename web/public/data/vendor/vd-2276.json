@@ -1,0 +1,73 @@
+{
+  "id": "vd-2276",
+  "nama": "CV MANDIRI JAYA",
+  "n_kontrak": 7,
+  "total_nilai": 9818310695,
+  "rasio_rata_rata": 0.8716,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 4351263354
+    },
+    {
+      "agency_id": "ag-0025",
+      "n": 3,
+      "nilai": 3938656920
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 1032890000
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 495500421
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMK Maarif 4 Kebumen dan SMKS Maarif 9 Kebumen Kab. Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 2182974192,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Ruang Praktik Siswa (RPS) DAK Fisik Reguler Untuk SMKS Plus Nururrohmah dan SMK Negeri 1 Gombong Kab. Kebumen",
+      "agency_id": "ag-0036",
+      "nilai": 2168289162,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Pakaian Kerja Lapangan",
+      "agency_id": "ag-0025",
+      "nilai": 1903651860,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pakaian Dinas Harian dan Perlengkapannya",
+      "agency_id": "ag-0025",
+      "nilai": 1699665660,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENGADAAN PERBEKALAN KESEHATAN (BMHP) DAN REAGENSIA",
+      "agency_id": "ag-0016",
+      "nilai": 1032890000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Gedung Kantor dan Arsip Dinas Kesehatan Kab. Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 495500421,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Kain Batik",
+      "agency_id": "ag-0025",
+      "nilai": 335339400,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "vd-5661",
+  "nama": "RAHMATIKA",
+  "n_kontrak": 8,
+  "total_nilai": 14411157043,
+  "rasio_rata_rata": 0.925,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 8,
+      "nilai": 14411157043
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PELEBARAN JALAN JAMBU - BONDO",
+      "agency_id": "ag-0010",
+      "nilai": 4391487503,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pelebaran Jalan Mindahan - Damaran",
+      "agency_id": "ag-0010",
+      "nilai": 4257968921,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN  SAMBUNGOYOT - TULAKAN",
+      "agency_id": "ag-0010",
+      "nilai": 1297874023,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan campuran aspal panas (hotmix) Jalan Paket 2",
+      "agency_id": "ag-0010",
+      "nilai": 1246147434,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan campuran aspal panas (hotmix) Jalan Paket 1",
+      "agency_id": "ag-0010",
+      "nilai": 1245693431,
+      "tahun": 2021
+    },
+    {
+      "nama": "PENINGKATAN JALAN MANYARGADING - GUWOSBOKERTO KAB. JEPARA (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 975104189,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan irigasi DI. Kartinah ( DAK PENUGASAN )",
+      "agency_id": "ag-0010",
+      "nilai": 561049270,
+      "tahun": 2020
+    },
+    {
+      "nama": "penataan jalan dan area parkir obyek wisata",
+      "agency_id": "ag-0010",
+      "nilai": 435832272,
+      "tahun": 2020
+    }
+  ]
+}

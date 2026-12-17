@@ -1,0 +1,34 @@
+{
+  "id": "vd-1142",
+  "nama": "CV. CITIPLAN",
+  "n_kontrak": 3,
+  "total_nilai": 1370079570,
+  "rasio_rata_rata": 0.8651,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 1370079570
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pemutakhiran Data Wajib Pajak dan Objek Pajak PBB-P2",
+      "agency_id": "ag-0023",
+      "nilai": 674144070,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemutakhiran Data Wajib Pajak dan Objek Pajak PBB-P2",
+      "agency_id": "ag-0023",
+      "nilai": 427183500,
+      "tahun": 2023
+    },
+    {
+      "nama": "Kajian Potensi Pendapatan Pajak Daerah dan Retribusi Daerah Kabupten Semarang Tahun Anggaran 2019",
+      "agency_id": "ag-0023",
+      "nilai": 268752000,
+      "tahun": 2019
+    }
+  ]
+}

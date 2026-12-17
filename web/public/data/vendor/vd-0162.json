@@ -1,40 +1,39 @@
 {
   "id": "vd-0162",
-  "nama": "CV. ARKEYNO",
-  "n_kontrak": 4,
-  "total_nilai": 1532424489,
-  "rasio_rata_rata": 0.8571,
+  "nama": "BRIZKY PUTRA MANDIRI",
+  "n_kontrak": 3,
+  "total_nilai": 1158635177,
+  "rasio_rata_rata": 0.9202,
   "instansi": [
     {
-      "agency_id": "ag-0007",
-      "n": 4,
-      "nilai": 1532424489
+      "agency_id": "ag-0030",
+      "n": 2,
+      "nilai": 871905477
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 286729700
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Revitalisasi SDN Sarwadadi 01 Kec. Kawunganten (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 522522522,
+      "nama": "Fisik Peningkatan Jalan Lingkungan Kelurahan Wates (3 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 529320526,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan Jalan Cigaru - Cijeunjing (Majenang)",
-      "agency_id": "ag-0007",
-      "nilai": 396537722,
+      "nama": "Fisik Peningkatan Saluran Drainase Lingkungan Kelurahan Rejowinangun Utara (4 Lokasi)",
+      "agency_id": "ag-0030",
+      "nilai": 342584951,
       "tahun": 2023
     },
     {
-      "nama": "Rehab Sarpras SMPN 1 dan SMPN 2 Cipari (SG)",
-      "agency_id": "ag-0007",
-      "nilai": 334834813,
-      "tahun": 2023
-    },
-    {
-      "nama": "Pembangunan ruang laboratorium komputer SMPN 4 Satu Atap Cimanggu (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 278529432,
-      "tahun": 2023
+      "nama": "Paket 5 Pembangunan Perpustakaan Sekolah SDN Tempurejo 1 Tempuran",
+      "agency_id": "ag-0016",
+      "nilai": 286729700,
+      "tahun": 2022
     }
   ]
 }

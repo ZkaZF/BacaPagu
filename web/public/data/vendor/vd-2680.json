@@ -1,0 +1,52 @@
+{
+  "id": "vd-2680",
+  "nama": "CV. PALAGAN",
+  "n_kontrak": 6,
+  "total_nilai": 2808738615,
+  "rasio_rata_rata": 0.905,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 6,
+      "nilai": 2808738615
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dusun Polobogo Desa Polobogo - Dusun Jaten Desa Gedangan Kec. Tuntang (GTS 030)",
+      "agency_id": "ag-0023",
+      "nilai": 870471000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Aji Gebukan",
+      "agency_id": "ag-0023",
+      "nilai": 607993034,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Sorogeneng Desa Samban - Dusun Poncoruso Desa Poncoruso (BWN 014)",
+      "agency_id": "ag-0023",
+      "nilai": 515864966,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Nyatnyono Kec. Ungaran Barat",
+      "agency_id": "ag-0023",
+      "nilai": 364977322,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Poncoruso Desa Poncoruso - Dusun Kalikembar Desa Pakopen Kec. Bandungan (BWN 017)",
+      "agency_id": "ag-0023",
+      "nilai": 262351843,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Dusun Pereng Desa Kaliwungu - Dusun Kemiri Desa Jetis (KLW 008)",
+      "agency_id": "ag-0023",
+      "nilai": 187080450,
+      "tahun": 2021
+    }
+  ]
+}

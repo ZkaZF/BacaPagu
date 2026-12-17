@@ -1,0 +1,44 @@
+{
+  "id": "vd-5150",
+  "nama": "PT. MULTI REJEKI SCIENCEINDO",
+  "n_kontrak": 3,
+  "total_nilai": 6379542000,
+  "rasio_rata_rata": 0.835,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 1,
+      "nilai": 4209792000
+    },
+    {
+      "agency_id": "ag-0004",
+      "n": 1,
+      "nilai": 1982200000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 187550000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja bahan laboratorium (Crystalmix Reagent (Test kit))",
+      "agency_id": "ag-0014",
+      "nilai": 4209792000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan PCR Portable",
+      "agency_id": "ag-0004",
+      "nilai": 1982200000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Alat Laboratorium Paket 2 Labkes",
+      "agency_id": "ag-0001",
+      "nilai": 187550000,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-4682",
+  "nama": "PT. CAKRA UTAMA ASCARYA",
+  "n_kontrak": 4,
+  "total_nilai": 15096176840,
+  "rasio_rata_rata": 0.9921,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 4,
+      "nilai": 15096176840
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Karangrejo - Ngaran 115",
+      "agency_id": "ag-0021",
+      "nilai": 5020959053,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penggantian Jembatan Palpitu (Ruas Jalan Jeketro - Donorejo)",
+      "agency_id": "ag-0021",
+      "nilai": 4246025529,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Bapangsari - Tlogokotes (32) Kecamatan Bagelen, Kabupaten Purworejo",
+      "agency_id": "ag-0021",
+      "nilai": 2957453752,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kaliharjo - Somongari (21)",
+      "agency_id": "ag-0021",
+      "nilai": 2871738506,
+      "tahun": 2019
+    }
+  ]
+}

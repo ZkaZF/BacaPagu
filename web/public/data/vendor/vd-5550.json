@@ -1,0 +1,33 @@
+{
+  "id": "vd-5550",
+  "nama": "PT. TRINANDA KARYA UTAMA",
+  "n_kontrak": 2,
+  "total_nilai": 20747618329,
+  "rasio_rata_rata": 0.8183,
+  "instansi": [
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 18010000000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 2737618329
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "LANJUTAN PEMBANGUNAN GOR INDOOR MANAHAN  (Saldo Bankeu TA 2020) dan LANJUTAN PEMBANGUNAN GOR INDOOR MANAHAN (Pendamping Saldo Bankeu TA 2020)",
+      "agency_id": "ag-0034",
+      "nilai": 18010000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Renovasi Kel. Srondol Kulon",
+      "agency_id": "ag-0033",
+      "nilai": 2737618329,
+      "tahun": 2021
+    }
+  ]
+}

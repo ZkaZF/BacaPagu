@@ -1,0 +1,45 @@
+{
+  "id": "vd-3894",
+  "nama": "CV.WAHYU KARUNIA ABADI",
+  "n_kontrak": 4,
+  "total_nilai": 3371575396,
+  "rasio_rata_rata": 0.8,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 1819603218
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 2,
+      "nilai": 1551972178
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kebak - Simo (no ruas 61) Kec Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 1555303512,
+      "tahun": 2020
+    },
+    {
+      "nama": "Normalisasi dan rehab bantaran/tanggul sungai Kaligung, Kel. Susukan dan Kel. Sidomulyo Kec. Ungaran Timur Kab. Semarang",
+      "agency_id": "ag-0023",
+      "nilai": 1192868570,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Sibendo Kecamatan Tengaran  Kabupaten Semarang (No. DI 292)",
+      "agency_id": "ag-0023",
+      "nilai": 359103608,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I PEPE",
+      "agency_id": "ag-0011",
+      "nilai": 264299706,
+      "tahun": 2020
+    }
+  ]
+}

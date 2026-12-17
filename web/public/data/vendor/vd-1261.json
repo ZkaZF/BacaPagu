@@ -1,40 +1,52 @@
 {
   "id": "vd-1261",
-  "nama": "CV.WIDYATAMA",
-  "n_kontrak": 4,
-  "total_nilai": 3575501932,
-  "rasio_rata_rata": 0.9774,
+  "nama": "CV. DIENG ARTHA MAS",
+  "n_kontrak": 6,
+  "total_nilai": 7586464387,
+  "rasio_rata_rata": 0.9791,
   "instansi": [
     {
-      "agency_id": "ag-0004",
-      "n": 4,
-      "nilai": 3575501932
+      "agency_id": "ag-0029",
+      "n": 6,
+      "nilai": 7586464387
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Saluran Pengendali Banjir Kecamatan Cepu",
-      "agency_id": "ag-0004",
-      "nilai": 1796302413,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan dan Senderan Ruas Windusari - Medolo (No. ruas 44) Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 2494425465,
+      "tahun": 2019
     },
     {
-      "nama": "Renovasi Gedung Rawat Jalan RS Randublatung",
-      "agency_id": "ag-0004",
-      "nilai": 1120656399,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Lurah Sudarto ( No. Ruas 34 ) Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 2493550231,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Sambongwangan - Gembyungan",
-      "agency_id": "ag-0004",
-      "nilai": 441654189,
-      "tahun": 2023
+      "nama": "Pembangunan Infrastruktur DI Waru Desa Bumitirto Selomerto Kab. Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 993067594,
+      "tahun": 2020
     },
     {
-      "nama": "Peningkatan Jalan dengan Paving RT.001/003 Kelurahan Kauman Kecamatan Blora KAB. BLORA",
-      "agency_id": "ag-0004",
-      "nilai": 216888931,
-      "tahun": 2023
+      "nama": "Pembangunan senderan dan pengamanan jalan Ruas jalan Mergosari Sukoharjo Kecamatan Sukoharjo",
+      "agency_id": "ag-0029",
+      "nilai": 875620204,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jaringan Irigasi Made Desa Pagerejo Kec. Kertek",
+      "agency_id": "ag-0029",
+      "nilai": 383386874,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Kalitulang",
+      "agency_id": "ag-0029",
+      "nilai": 346414019,
+      "tahun": 2020
     }
   ]
 }

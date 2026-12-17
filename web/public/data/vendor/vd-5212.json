@@ -1,0 +1,51 @@
+{
+  "id": "vd-5212",
+  "nama": "PT. PAMITRAN BREBES ADHIDAYA",
+  "n_kontrak": 5,
+  "total_nilai": 20569751847,
+  "rasio_rata_rata": 0.903,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 18243397459
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 2326354388
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi Komplek Pendopo Bumiayu",
+      "agency_id": "ag-0006",
+      "nilai": 9748734009,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Karangsari menghubungkan Buntrak, Balai Desa Wlahar",
+      "agency_id": "ag-0006",
+      "nilai": 3395000781,
+      "tahun": 2019
+    },
+    {
+      "nama": "BANGUNAN PEDIATRIC INTENSIVE CARE UNIT (PICU)",
+      "agency_id": "ag-0006",
+      "nilai": 2642882669,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gedung Kantor Laboratorium",
+      "agency_id": "ag-0006",
+      "nilai": 2456780000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi drainase dan dinding penahan tanah kersana - bandungsari (136)",
+      "agency_id": "ag-0036",
+      "nilai": 2326354388,
+      "tahun": 2019
+    }
+  ]
+}

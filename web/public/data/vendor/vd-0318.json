@@ -1,0 +1,64 @@
+{
+  "id": "vd-0318",
+  "nama": "CV. AGA KONSTRUKSI",
+  "n_kontrak": 8,
+  "total_nilai": 3563942204,
+  "rasio_rata_rata": 0.9947,
+  "instansi": [
+    {
+      "agency_id": "ag-0008",
+      "n": 8,
+      "nilai": 3563942204
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "BETONISASI JALAN POROS DESA MIJEN KEC MIJEN KAB DEMAK ( BANGUB )",
+      "agency_id": "ag-0008",
+      "nilai": 498843447,
+      "tahun": 2019
+    },
+    {
+      "nama": "Betonisasi Jalan Desa Kangkung Kecamatan Mranggen Demak",
+      "agency_id": "ag-0008",
+      "nilai": 496202857,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Penghubung Desa Botorejo menuju Desa Sidomulyo Wonosalam",
+      "agency_id": "ag-0008",
+      "nilai": 484981401,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Banyumeneng- Kawengen (Ruas no. 68)",
+      "agency_id": "ag-0008",
+      "nilai": 483589045,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Modal Bangunan Fasilitas Umum - Penataan Lingkungan Kawasan WisataTembiring",
+      "agency_id": "ag-0008",
+      "nilai": 467770753,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penataan Halaman BPN",
+      "agency_id": "ag-0008",
+      "nilai": 396213200,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pelebaran Jalan Wonosalam - Tlogosih",
+      "agency_id": "ag-0008",
+      "nilai": 387755087,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Balai Penyuluhan KB Kecamatan Bonang (DAK FISIK)",
+      "agency_id": "ag-0008",
+      "nilai": 348586414,
+      "tahun": 2020
+    }
+  ]
+}

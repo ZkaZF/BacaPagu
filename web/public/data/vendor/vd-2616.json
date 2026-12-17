@@ -1,0 +1,81 @@
+{
+  "id": "vd-2616",
+  "nama": "cv. noor sayekti",
+  "n_kontrak": 10,
+  "total_nilai": 4724551773,
+  "rasio_rata_rata": 0.9126,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 9,
+      "nilai": 4334551773
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 390000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jembatan Surowangsan Kel. Kauman Kidul (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 1167008000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Kecamatan Tingkir (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 567290000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Kel. Randuacir",
+      "agency_id": "ag-0032",
+      "nilai": 512000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Gudang Material DPUPR",
+      "agency_id": "ag-0032",
+      "nilai": 412978000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jl. Kemiri - Candi Kelurahan Salatiga (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 398398000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Talud Jalan Dusun Pandanan Desa Getasan - Dusun Sengon, Dusun Manggihan Desa Manggihan - Dusun Krasak, Dusun Polobogo Desa Polobogo (GTS 015)",
+      "agency_id": "ag-0023",
+      "nilai": 390000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jl. Kemiri 3 RT 08 RW 11 Kelurahan Salatiga",
+      "agency_id": "ag-0032",
+      "nilai": 370304000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Saluran Drainase RT 01 RT 03 RW 01 Kelurahan Kalibening",
+      "agency_id": "ag-0032",
+      "nilai": 362860000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RT 1 RW 6 Sukoharjo Cebongan",
+      "agency_id": "ag-0032",
+      "nilai": 342289000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Kel. Bugel dan Kel. Kauman Kidul (DID)",
+      "agency_id": "ag-0032",
+      "nilai": 201424773,
+      "tahun": 2019
+    }
+  ]
+}

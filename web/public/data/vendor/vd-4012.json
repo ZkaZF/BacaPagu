@@ -1,0 +1,57 @@
+{
+  "id": "vd-4012",
+  "nama": "cv.zahra adi putra",
+  "n_kontrak": 6,
+  "total_nilai": 3799120282,
+  "rasio_rata_rata": 0.9472,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 3,
+      "nilai": 2838812282
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 960308000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Dusun Krajan Desa Bringin - Dusun Pakis Desa Pakis (BRN 004)",
+      "agency_id": "ag-0023",
+      "nilai": 1436475000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Getasan - Batur (Ruas 072)",
+      "agency_id": "ag-0023",
+      "nilai": 723133999,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Klepu - Kemasan (Ruas 013)",
+      "agency_id": "ag-0023",
+      "nilai": 679203283,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan PSU Perumahan Lembah Asri",
+      "agency_id": "ag-0032",
+      "nilai": 481360000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RT 03 RW 02 Ngemplak Kelurahan Dukuh",
+      "agency_id": "ag-0032",
+      "nilai": 278736000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase RT 02 RW 01 Klumpit Kelurahan Sidorejo Kidul",
+      "agency_id": "ag-0032",
+      "nilai": 200212000,
+      "tahun": 2022
+    }
+  ]
+}

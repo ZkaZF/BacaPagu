@@ -1,0 +1,46 @@
+{
+  "id": "vd-2250",
+  "nama": "CV. MAJAPAHIT",
+  "n_kontrak": 5,
+  "total_nilai": 2518335050,
+  "rasio_rata_rata": 0.9611,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 5,
+      "nilai": 2518335050
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jasa Konsultansi Pra Studi Kelayakan Waduk Karanganyar di Kab. Pemalang",
+      "agency_id": "ag-0036",
+      "nilai": 767794500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Perencanaan Embung Kedokan, Embung Selur, Embung Salam (Kab. Wonogiri)",
+      "agency_id": "ag-0036",
+      "nilai": 470767000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perencanaan Embung Tirtosworo, Embung Guwotirto, Embung Bangkan (Kab. Wonogiri)",
+      "agency_id": "ag-0036",
+      "nilai": 470294000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perencanaan Emb. Banjarsari, Ls. Gempolsari dan Ls. Sentul (Kabupaten Pati)",
+      "agency_id": "ag-0036",
+      "nilai": 427168500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultansi Kajian Sempadan Sungai Pemali di Kab. Brebes",
+      "agency_id": "ag-0036",
+      "nilai": 382311050,
+      "tahun": 2020
+    }
+  ]
+}

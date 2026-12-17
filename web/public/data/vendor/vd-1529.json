@@ -1,0 +1,70 @@
+{
+  "id": "vd-1529",
+  "nama": "CV GLAGAH PRAKARSA",
+  "n_kontrak": 9,
+  "total_nilai": 10186924959,
+  "rasio_rata_rata": 0.8952,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 9,
+      "nilai": 10186924959
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Banyuurip (DAK)",
+      "agency_id": "ag-0021",
+      "nilai": 4098675659,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN GEDUNG KANTOR KECAMATAN GRABAG",
+      "agency_id": "ag-0021",
+      "nilai": 2794398390,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung BPP Grabag (17.13)",
+      "agency_id": "ag-0021",
+      "nilai": 600000521,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Trotoar Kota Purworejo dan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 600000096,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Trotoar Kota Purworejo dan Kutoarjo",
+      "agency_id": "ag-0021",
+      "nilai": 535343811,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konstruksi Gedung Puskeswan",
+      "agency_id": "ag-0021",
+      "nilai": 466621315,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Limbangan Kecamatan Bener",
+      "agency_id": "ag-0021",
+      "nilai": 412583957,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SDN Sawangan Kecamatan Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 350000230,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Pamriyan Kecamatan Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 329300980,
+      "tahun": 2023
+    }
+  ]
+}

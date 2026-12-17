@@ -1,0 +1,64 @@
+{
+  "id": "vd-2742",
+  "nama": "CV. PELANGI CIPTA MANDIRI",
+  "n_kontrak": 8,
+  "total_nilai": 10500670264,
+  "rasio_rata_rata": 0.9559,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 8,
+      "nilai": 10500670264
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perluasan Gedung Layanan Perpustakaan Umum Kabupaten/ Kota",
+      "agency_id": "ag-0018",
+      "nilai": 4335000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jalan YOSOREJO - BLACANAN KAB. PEKALONGAN",
+      "agency_id": "ag-0018",
+      "nilai": 1968562000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Ruang Tata Usaha dan Ruang Kepala Sekolah dengan Tingkat Kerusakan Minimal Sedang Beserta Perabotnya SMP Negeri  1 Bojong",
+      "agency_id": "ag-0018",
+      "nilai": 889900341,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyempurnaan Gedung Kantor Sekretariat Bersama",
+      "agency_id": "ag-0018",
+      "nilai": 856900409,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru SD Negeri 02 Pait",
+      "agency_id": "ag-0018",
+      "nilai": 814440175,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 2 Siwalan",
+      "agency_id": "ag-0018",
+      "nilai": 699047000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Rehabilitasi Ruang Guru/Kepala Sekolah/TU SD NEGERI 03 PAIT",
+      "agency_id": "ag-0018",
+      "nilai": 497700000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehab Balai Kelurahan Mayangan",
+      "agency_id": "ag-0018",
+      "nilai": 439120339,
+      "tahun": 2019
+    }
+  ]
+}

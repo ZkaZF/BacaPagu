@@ -1,0 +1,46 @@
+{
+  "id": "vd-3611",
+  "nama": "CV. SURYA RIZKI JAYA",
+  "n_kontrak": 5,
+  "total_nilai": 2578583248,
+  "rasio_rata_rata": 0.819,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 2578583248
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Kegiatan Sanitasi Total Berbasis Masyarakat (STBM)",
+      "agency_id": "ag-0007",
+      "nilai": 891242611,
+      "tahun": 2019
+    },
+    {
+      "nama": "Relokasi Gedung SD Negeri Sadabumi 03 Kec. Majenang",
+      "agency_id": "ag-0007",
+      "nilai": 757602735,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Bahan Bangunan Rumah (BBR)",
+      "agency_id": "ag-0007",
+      "nilai": 368187000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan drainase Jati - Jepara (Binangun)",
+      "agency_id": "ag-0007",
+      "nilai": 338338338,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Tas Pelatihan/ SL",
+      "agency_id": "ag-0007",
+      "nilai": 223212564,
+      "tahun": 2022
+    }
+  ]
+}

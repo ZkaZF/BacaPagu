@@ -1,0 +1,46 @@
+{
+  "id": "vd-1744",
+  "nama": "CV. INTAN BERCAHAYA",
+  "n_kontrak": 5,
+  "total_nilai": 5631695661,
+  "rasio_rata_rata": 0.8362,
+  "instansi": [
+    {
+      "agency_id": "ag-0007",
+      "n": 5,
+      "nilai": 5631695661
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan - Pembangunan Puskesmas Nusawungu II (lanjutan) (dana DBHCHT)",
+      "agency_id": "ag-0007",
+      "nilai": 2718791095,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan UPT Puskesmas GANDRUNGMANGU I",
+      "agency_id": "ag-0007",
+      "nilai": 2005720121,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Pasar Kemojing",
+      "agency_id": "ag-0007",
+      "nilai": 377008703,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan pagar keliling UPT PKM Dayeuhluhur I",
+      "agency_id": "ag-0007",
+      "nilai": 294716892,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Bahan Bangunan Rumah (BBR)",
+      "agency_id": "ag-0007",
+      "nilai": 235458850,
+      "tahun": 2021
+    }
+  ]
+}

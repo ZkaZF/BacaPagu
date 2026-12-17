@@ -1,0 +1,45 @@
+{
+  "id": "vd-4485",
+  "nama": "PT ALDAVI WISNU SANJAYA",
+  "n_kontrak": 4,
+  "total_nilai": 16285153500,
+  "rasio_rata_rata": 0.9245,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 3,
+      "nilai": 13084153500
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 3201000000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Aspal Drum Pen 60/70 ex Pertamina",
+      "agency_id": "ag-0021",
+      "nilai": 8348147500,
+      "tahun": 2020
+    },
+    {
+      "nama": "PENGADAAN ASPAL PENETRASI 60/70 EX - PERTAMINA",
+      "agency_id": "ag-0028",
+      "nilai": 3201000000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Aspal Drum Pen 60/70 ex Pertamina",
+      "agency_id": "ag-0021",
+      "nilai": 2821236000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Aspal Drum Pen 60/70 Ex Pertamina",
+      "agency_id": "ag-0021",
+      "nilai": 1914770000,
+      "tahun": 2019
+    }
+  ]
+}

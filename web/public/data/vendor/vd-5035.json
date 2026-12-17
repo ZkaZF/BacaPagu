@@ -1,0 +1,90 @@
+{
+  "id": "vd-5035",
+  "nama": "PT. KRAKATAU INDAH",
+  "n_kontrak": 9,
+  "total_nilai": 251892437248,
+  "rasio_rata_rata": 0.918,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 115052160075
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 3,
+      "nilai": 58944023618
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 50290500000
+    },
+    {
+      "agency_id": "ag-0001",
+      "n": 1,
+      "nilai": 13905408555
+    },
+    {
+      "agency_id": "ag-0020",
+      "n": 1,
+      "nilai": 13700345000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PAKET 2 GERILYA SUDIRMAN",
+      "agency_id": "ag-0002",
+      "nilai": 75952160000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Pengadaan Gedung dan Bangunan BLUD - Belanja Pembangunan Gedung Dialisa dan HCU",
+      "agency_id": "ag-0036",
+      "nilai": 50290500000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Gedung B Tahap 1 RSUD CILACAP (IGD, Ruang O.K, Rawat Inap, Instalasi Radiologi dan Instalasi Laboratorium)",
+      "agency_id": "ag-0007",
+      "nilai": 28156734439,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Jalan Gerilya Sudirman Tahap III",
+      "agency_id": "ag-0002",
+      "nilai": 24699999999,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Gedung B Segmen 3 RSUD Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 19834289179,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Sungai Serayu Pegalongan - Mandirancan Tahap I",
+      "agency_id": "ag-0002",
+      "nilai": 14400000076,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Bangunan Gedung Rsud Hj. Anna Lasmanah Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 13905408555,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jembatan Ruas Jalan Wirasana - Kalikajar (Ban-Gub)",
+      "agency_id": "ag-0020",
+      "nilai": 13700345000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsolidasi Penyelesaian Pembangunan Gedung B dan Penyelesaian Ruang Laboratorium RSUD Cilacap",
+      "agency_id": "ag-0007",
+      "nilai": 10953000000,
+      "tahun": 2021
+    }
+  ]
+}

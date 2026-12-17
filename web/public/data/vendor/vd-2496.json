@@ -1,0 +1,40 @@
+{
+  "id": "vd-2496",
+  "nama": "cv. mulya jaya",
+  "n_kontrak": 4,
+  "total_nilai": 4388555758,
+  "rasio_rata_rata": 0.9772,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 4,
+      "nilai": 4388555758
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Kaligangsa Wetan - Randusanga Wetan",
+      "agency_id": "ag-0006",
+      "nilai": 1483874655,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jembatan Ciheuleut Desa Sindangwangi Kec. Bantarkawung",
+      "agency_id": "ag-0006",
+      "nilai": 976470355,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Pamulihan - Jemasih",
+      "agency_id": "ag-0006",
+      "nilai": 969478246,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perbaikan Jembatan Cilontar Ruas Jalan Kaliloka - Plompong",
+      "agency_id": "ag-0006",
+      "nilai": 958732502,
+      "tahun": 2022
+    }
+  ]
+}

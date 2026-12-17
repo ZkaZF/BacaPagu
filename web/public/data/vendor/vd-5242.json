@@ -1,0 +1,22 @@
+{
+  "id": "vd-5242",
+  "nama": "PT. PILAR CADAS PUTRA",
+  "n_kontrak": 1,
+  "total_nilai": 16335857475,
+  "rasio_rata_rata": 0.8399,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 16335857475
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung Penunjang Medik Tahap 1 (Radiologi dan Ruang Operasi)",
+      "agency_id": "ag-0026",
+      "nilai": 16335857475,
+      "tahun": 2020
+    }
+  ]
+}

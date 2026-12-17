@@ -1,0 +1,46 @@
+{
+  "id": "vd-0557",
+  "nama": "CV. ARIF PUTRA",
+  "n_kontrak": 5,
+  "total_nilai": 5774832276,
+  "rasio_rata_rata": 0.9632,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 5,
+      "nilai": 5774832276
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PEMBANGUNAN JEMBATAN KALI WISO JL. BRIGJEN KATAMSO (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1809903530,
+      "tahun": 2020
+    },
+    {
+      "nama": "Lanjutan Peningkatan Jalan Poros Batealit - Sumosari (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1493908789,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Langon - Sukosono (BANPROV),Peningkatan Jalan Poros Langon - Sukosono",
+      "agency_id": "ag-0010",
+      "nilai": 1490763281,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi  sedang/berat ruang kelas  SMPN 1 Nalumsari (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 539121507,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan TPST Sengonbugel",
+      "agency_id": "ag-0010",
+      "nilai": 441135169,
+      "tahun": 2021
+    }
+  ]
+}

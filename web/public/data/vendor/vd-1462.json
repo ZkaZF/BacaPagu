@@ -1,0 +1,39 @@
+{
+  "id": "vd-1462",
+  "nama": "cv galang perkasa",
+  "n_kontrak": 3,
+  "total_nilai": 5372566366,
+  "rasio_rata_rata": 0.8849,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 1,
+      "nilai": 3452806189
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 1919760177
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Beji - Turus",
+      "agency_id": "ag-0015",
+      "nilai": 3452806189,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Banjarsari - Tambahmulyo Kec. Gabus/Jakenan (DID)",
+      "agency_id": "ag-0017",
+      "nilai": 1486451610,
+      "tahun": 2019
+    },
+    {
+      "nama": "Revitalisasi SD Negeri Sriwedari 02 (pembangunan toilet (jamban) beserta sanitasinya dan rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang)",
+      "agency_id": "ag-0017",
+      "nilai": 433308567,
+      "tahun": 2021
+    }
+  ]
+}

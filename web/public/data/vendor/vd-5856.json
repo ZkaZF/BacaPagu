@@ -1,0 +1,74 @@
+{
+  "id": "vd-5856",
+  "nama": "VIAN INDO PERKASA",
+  "n_kontrak": 8,
+  "total_nilai": 3093428010,
+  "rasio_rata_rata": 0.9684,
+  "instansi": [
+    {
+      "agency_id": "ag-0032",
+      "n": 3,
+      "nilai": 1640936000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 4,
+      "nilai": 1229882889
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 1,
+      "nilai": 222609121
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Kampung Hijau Ngentak",
+      "agency_id": "ag-0032",
+      "nilai": 916636000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sumur Kel. Tingkir Tengah Kec. Tingkir (DAK)",
+      "agency_id": "ag-0032",
+      "nilai": 461400000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penambahan sumur dalam terlindung Desa Bedono Kecamatan Jambu",
+      "agency_id": "ag-0023",
+      "nilai": 384299889,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Sarana Air Bersih Ds. Dersansari Kec. Suruh (DAK)",
+      "agency_id": "ag-0023",
+      "nilai": 296339000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB Dsn. Macanmati DS. Klepu Kec. Pringapus",
+      "agency_id": "ag-0023",
+      "nilai": 275036000,
+      "tahun": 2019
+    },
+    {
+      "nama": "PSAB. Ds. Suruh Kec. Suruh",
+      "agency_id": "ag-0023",
+      "nilai": 274208000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sumur Artesis RW.5 Sidorejo Kidul",
+      "agency_id": "ag-0032",
+      "nilai": 262900000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan sumur bor dan tower air di Kelompok Masyarakat Desa Bancak Kecamatan Bancak Kabupaten Semarang",
+      "agency_id": "ag-0036",
+      "nilai": 222609121,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vd-5729",
+  "nama": "SELA KENCANA",
+  "n_kontrak": 5,
+  "total_nilai": 2039992428,
+  "rasio_rata_rata": 0.975,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 5,
+      "nilai": 2039992428
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Aspal Jalan Mutisari-Sikunang",
+      "agency_id": "ag-0029",
+      "nilai": 963324928,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Paket Percontohan Nila di Kolam / Tambak",
+      "agency_id": "ag-0029",
+      "nilai": 300678000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Revitalisasi SD Negeri 1 Sikunang Kec. Kejajar",
+      "agency_id": "ag-0029",
+      "nilai": 283000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Paket Percontohan Nila di Kolam / Tambak",
+      "agency_id": "ag-0029",
+      "nilai": 275277500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Paket Budidaya Lele di Kolam",
+      "agency_id": "ag-0029",
+      "nilai": 217712000,
+      "tahun": 2020
+    }
+  ]
+}

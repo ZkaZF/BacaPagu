@@ -1,0 +1,40 @@
+{
+  "id": "vd-5465",
+  "nama": "PT.SUMBER WIJAYA SAKTI MGL",
+  "n_kontrak": 4,
+  "total_nilai": 33740683552,
+  "rasio_rata_rata": 0.9391,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 4,
+      "nilai": 33740683552
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Salam-Kaligesik (Bangub)",
+      "agency_id": "ag-0016",
+      "nilai": 15664850680,
+      "tahun": 2022
+    },
+    {
+      "nama": "PEMBANGUNAN JEMBATAN KEDUNGINGAS DI RUAS JALAN PAKELAN - SALAMKANCI",
+      "agency_id": "ag-0016",
+      "nilai": 11040533193,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Mal Pelayanan Publik",
+      "agency_id": "ag-0016",
+      "nilai": 3565950000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan HOTMIX ( Latasir ) ( lelang )",
+      "agency_id": "ag-0016",
+      "nilai": 3469349679,
+      "tahun": 2019
+    }
+  ]
+}

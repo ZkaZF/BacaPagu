@@ -1,0 +1,34 @@
+{
+  "id": "vd-0845",
+  "nama": "CV. BERKAH LANCAR JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 6659827609,
+  "rasio_rata_rata": 0.8765,
+  "instansi": [
+    {
+      "agency_id": "ag-0026",
+      "n": 3,
+      "nilai": 6659827609
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Gedung LABKESDA",
+      "agency_id": "ag-0026",
+      "nilai": 3759112000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan / Rehabilitasi Gedung / bangunan Puskesmas Danasari",
+      "agency_id": "ag-0026",
+      "nilai": 2528343236,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Angkur 4 buah",
+      "agency_id": "ag-0026",
+      "nilai": 372372373,
+      "tahun": 2021
+    }
+  ]
+}

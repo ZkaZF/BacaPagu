@@ -1,0 +1,58 @@
+{
+  "id": "vd-0914",
+  "nama": "BINA REKA MURNI CV.",
+  "n_kontrak": 7,
+  "total_nilai": 6036792060,
+  "rasio_rata_rata": 0.9907,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 7,
+      "nilai": 6036792060
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Pingit",
+      "agency_id": "ag-0029",
+      "nilai": 1587412807,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Kedungtumpeng",
+      "agency_id": "ag-0029",
+      "nilai": 1392411289,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Aji Pagedangan",
+      "agency_id": "ag-0029",
+      "nilai": 905867620,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Capar",
+      "agency_id": "ag-0029",
+      "nilai": 726942451,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Gizi",
+      "agency_id": "ag-0029",
+      "nilai": 598252912,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ruas 244 Prumasan - Lamuk",
+      "agency_id": "ag-0029",
+      "nilai": 545578888,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Senderan Jalan Ruas Plobangan-Bakungan Desa Wulungsari Kecamatan Selomerto",
+      "agency_id": "ag-0029",
+      "nilai": 280326093,
+      "tahun": 2021
+    }
+  ]
+}

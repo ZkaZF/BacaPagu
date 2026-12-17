@@ -1,0 +1,40 @@
+{
+  "id": "vd-3944",
+  "nama": "CV. WIDYA KARYA RAHARJA",
+  "n_kontrak": 4,
+  "total_nilai": 1213802837,
+  "rasio_rata_rata": 0.9795,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 4,
+      "nilai": 1213802837
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Karangtalun, Kecamatan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 343882000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Karanganyar, Kecamatan Plupuh",
+      "agency_id": "ag-0024",
+      "nilai": 342438736,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Sarana dan Prasarana Air Bersih Perdesaan Desa Sumomorodukuh, Kecamatan Plupuh (HAMP)",
+      "agency_id": "ag-0024",
+      "nilai": 293866852,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Treatment Embung Desa Ngepringan Kecamatan Jenar",
+      "agency_id": "ag-0024",
+      "nilai": 233615249,
+      "tahun": 2020
+    }
+  ]
+}

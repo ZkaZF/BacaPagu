@@ -1,0 +1,46 @@
+{
+  "id": "vd-3922",
+  "nama": "CV. WARDHANA SURYA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 2260796716,
+  "rasio_rata_rata": 0.9803,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 5,
+      "nilai": 2260796716
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jl. Kendal - Ketapang",
+      "agency_id": "ag-0013",
+      "nilai": 696687022,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jl. Tawang - Sendangsikucing",
+      "agency_id": "ag-0013",
+      "nilai": 498000683,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jl. Tamanrejo - Ngabean (Tahap 2)",
+      "agency_id": "ag-0013",
+      "nilai": 396526364,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehab Kelurahan Ketapang",
+      "agency_id": "ag-0013",
+      "nilai": 380210252,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Pembantu Kedungsuren Pusk. Kaliwungu Selatan",
+      "agency_id": "ag-0013",
+      "nilai": 289372395,
+      "tahun": 2019
+    }
+  ]
+}

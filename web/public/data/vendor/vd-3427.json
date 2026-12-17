@@ -1,0 +1,34 @@
+{
+  "id": "vd-3427",
+  "nama": "CV. SHOFA NUGRAHA",
+  "n_kontrak": 3,
+  "total_nilai": 1164565002,
+  "rasio_rata_rata": 0.9648,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1164565002
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas beserta perabotnya, Rehabilitasi Ruang Guru dan Kepala Sekolah, Rehabilitasi Toilet (Jamban) dan Pembangunan Ruang UKS TK Negeri Purwokerto Utara",
+      "agency_id": "ag-0002",
+      "nilai": 404454258,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 3 Pengadegan, Wangon",
+      "agency_id": "ag-0002",
+      "nilai": 394809780,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Ruang Kelas Baru (RKB) SD N 1 Sokaraja Kulon, Sokaraja",
+      "agency_id": "ag-0002",
+      "nilai": 365300964,
+      "tahun": 2023
+    }
+  ]
+}

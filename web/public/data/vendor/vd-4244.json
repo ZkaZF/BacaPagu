@@ -1,0 +1,70 @@
+{
+  "id": "vd-4244",
+  "nama": "KARYA JATI PERKASA",
+  "n_kontrak": 9,
+  "total_nilai": 11172898752,
+  "rasio_rata_rata": 0.9815,
+  "instansi": [
+    {
+      "agency_id": "ag-0016",
+      "n": 9,
+      "nilai": 11172898752
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Babrik-Salamkanci (Bangub)",
+      "agency_id": "ag-0016",
+      "nilai": 2448986097,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Hotmix (Latasir)",
+      "agency_id": "ag-0016",
+      "nilai": 2272868400,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan dan Pelebaran Jalan beserta Pengaman Jalan Krambetan - Bangsri",
+      "agency_id": "ag-0016",
+      "nilai": 1569671828,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jembatan Jarakan Desa Girirejo, Tempuran",
+      "agency_id": "ag-0016",
+      "nilai": 1433000010,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Hotmix (HRS)",
+      "agency_id": "ag-0016",
+      "nilai": 1137521000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengaspalan Jalan di Propang Akmil",
+      "agency_id": "ag-0016",
+      "nilai": 789232407,
+      "tahun": 2022
+    },
+    {
+      "nama": "Biaya Bahan Makan Pasien",
+      "agency_id": "ag-0016",
+      "nilai": 599387790,
+      "tahun": 2022
+    },
+    {
+      "nama": "Ruas Jalan Ketunggeng - Pucanganom",
+      "agency_id": "ag-0016",
+      "nilai": 482908490,
+      "tahun": 2023
+    },
+    {
+      "nama": "Belanja Modal Kendaraan Bermotor Khusus",
+      "agency_id": "ag-0016",
+      "nilai": 439322730,
+      "tahun": 2021
+    }
+  ]
+}

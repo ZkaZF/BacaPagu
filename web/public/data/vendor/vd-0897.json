@@ -1,39 +1,57 @@
 {
   "id": "vd-0897",
-  "nama": "PRANAN JAYA, CV",
-  "n_kontrak": 3,
-  "total_nilai": 1262962422,
-  "rasio_rata_rata": 0.8302,
+  "nama": "CV.BIMA KARYA TAMA.",
+  "n_kontrak": 6,
+  "total_nilai": 2395969931,
+  "rasio_rata_rata": 0.8959,
   "instansi": [
     {
-      "agency_id": "ag-0026",
-      "n": 2,
-      "nilai": 998524741
+      "agency_id": "ag-0031",
+      "n": 5,
+      "nilai": 2032588245
     },
     {
-      "agency_id": "ag-0035",
+      "agency_id": "ag-0036",
       "n": 1,
-      "nilai": 264437681
+      "nilai": 363381686
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rehabilitasi Sedang / Berat Ruang Kelas Sekolah SMP Negeri 2 Pagerbarang (DAU Terikat)",
-      "agency_id": "ag-0026",
-      "nilai": 623955951,
+      "nama": "PEMBUATAN PANGGUNG KESENIAN OBYEK WISATA PANTAI SLAMARAN",
+      "agency_id": "ag-0031",
+      "nilai": 837998178,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan peninggian sisi utara dan penggantian tugu Nama Taman Makam Pahlawan (Rehab taman makam pahlawan)",
+      "agency_id": "ag-0031",
+      "nilai": 409170368,
+      "tahun": 2019
+    },
+    {
+      "nama": "FASILITASI PENGELOLAAN SAMPAH BERUPA BANGUNAN TPS3R KAB. MAGELANG (BID2PSLB3_16_05)",
+      "agency_id": "ag-0036",
+      "nilai": 363381686,
       "tahun": 2023
     },
     {
-      "nama": "Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SDN 01 Dukuhdamu ; Rehabilitasi sedang/berat Ruang Kelas - Rehabilitasi Ruang Kelas SDN 01 Dukuhdamu",
-      "agency_id": "ag-0026",
-      "nilai": 374568790,
-      "tahun": 2023
+      "nama": "Pembangunan Saluran Jl. WR. Supratman (Lanjutan)",
+      "agency_id": "ag-0031",
+      "nilai": 319719849,
+      "tahun": 2020
     },
     {
-      "nama": "Pembangunan toilet (jamban) SMPN 18 (DAK Fisik Reguler 2023)",
-      "agency_id": "ag-0035",
-      "nilai": 264437681,
-      "tahun": 2023
+      "nama": "Pembangunan IPAL Cair RPH Kertoharjo",
+      "agency_id": "ag-0031",
+      "nilai": 281874829,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan dan Normalisasi Saluran Margo Utomo Kel.Noyontaansari",
+      "agency_id": "ag-0031",
+      "nilai": 183825021,
+      "tahun": 2020
     }
   ]
 }

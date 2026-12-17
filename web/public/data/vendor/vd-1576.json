@@ -1,0 +1,39 @@
+{
+  "id": "vd-1576",
+  "nama": "CV GUNA PERKASA",
+  "n_kontrak": 3,
+  "total_nilai": 5489045980,
+  "rasio_rata_rata": 0.8695,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 3822379720
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 1666666260
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi jalan Wonosari - Tegallontar",
+      "agency_id": "ag-0018",
+      "nilai": 1999728000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Paninggaran - Werdi",
+      "agency_id": "ag-0018",
+      "nilai": 1822651720,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Ruas Jalan Blimbing - Kendalsari",
+      "agency_id": "ag-0019",
+      "nilai": 1666666260,
+      "tahun": 2019
+    }
+  ]
+}

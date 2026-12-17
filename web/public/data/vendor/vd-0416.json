@@ -1,0 +1,46 @@
+{
+  "id": "vd-0416",
+  "nama": "CV. AMANAH JAYA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 2208079000,
+  "rasio_rata_rata": 0.7668,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 5,
+      "nilai": 2208079000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Jalan Karangmoncol - Rajawana",
+      "agency_id": "ag-0020",
+      "nilai": 660000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Lambur-Serayukaranganyar",
+      "agency_id": "ag-0020",
+      "nilai": 460698000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Karangtengah - Kalialang",
+      "agency_id": "ag-0020",
+      "nilai": 389620000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Bancar - Lamongan",
+      "agency_id": "ag-0020",
+      "nilai": 363998000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Drainase Jalan Rajawana - Rembang",
+      "agency_id": "ag-0020",
+      "nilai": 333763000,
+      "tahun": 2022
+    }
+  ]
+}

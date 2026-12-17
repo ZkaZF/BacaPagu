@@ -1,0 +1,46 @@
+{
+  "id": "vd-2272",
+  "nama": "cv mandala putra",
+  "n_kontrak": 5,
+  "total_nilai": 3098304981,
+  "rasio_rata_rata": 0.9428,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 3098304981
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Batas Boyolali   Ngrambat R. 74",
+      "agency_id": "ag-0009",
+      "nilai": 978001266,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Ngenden Kec. Ngaringan (DAK Bidang Irigasi 2019)",
+      "agency_id": "ag-0009",
+      "nilai": 781323938,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan ( ATB ) Warukaranganyar   Kenteng R. 67 KEc. Toroh",
+      "agency_id": "ag-0009",
+      "nilai": 580000638,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kenteng Kecamatan Toroh (DAK Bidang Irigasi 2020)",
+      "agency_id": "ag-0009",
+      "nilai": 479975581,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pambangunan Talud Ruas Jalan Ngaringan - Dumpil Kec. Ngaringan",
+      "agency_id": "ag-0009",
+      "nilai": 279003558,
+      "tahun": 2021
+    }
+  ]
+}

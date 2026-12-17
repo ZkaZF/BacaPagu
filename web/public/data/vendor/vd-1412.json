@@ -1,0 +1,39 @@
+{
+  "id": "vd-1412",
+  "nama": "CV. FABILA GEMILANG",
+  "n_kontrak": 3,
+  "total_nilai": 2023048845,
+  "rasio_rata_rata": 0.7973,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1699189901
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 323858944
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pekerjaan Konstruksi Paket 19 Di Kota Semarang (SMAN 10 Semarang, SMAN 11 Semarang dan SMAN 12 Semarang) Dana Alokasi Khusus (DAK) Fisik SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1334960939,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehab Gedung Kantor Panti Percontohan Penanganan Disabilitas Mental Ngudi Rahayu Boja Kendal",
+      "agency_id": "ag-0036",
+      "nilai": 364228962,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan/Rehabilitasi SDN Nongkosawit 02",
+      "agency_id": "ag-0033",
+      "nilai": 323858944,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vd-5013",
+  "nama": "PT. KARYA MULYA MANUNGGAL",
+  "n_kontrak": 3,
+  "total_nilai": 15368700191,
+  "rasio_rata_rata": 0.9453,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 9123300191
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 2,
+      "nilai": 6245400000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN BANYUBIRU - CANDRAN",
+      "agency_id": "ag-0023",
+      "nilai": 9123300191,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala/ Rehabilitasi Jalan (Khusus Kota) Jl. Patimura",
+      "agency_id": "ag-0032",
+      "nilai": 3817900000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala/ Rehabilitasi Jalan (Khusus Kota) Jl. Abiyoso",
+      "agency_id": "ag-0032",
+      "nilai": 2427500000,
+      "tahun": 2021
+    }
+  ]
+}

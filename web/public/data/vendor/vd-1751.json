@@ -1,0 +1,40 @@
+{
+  "id": "vd-1751",
+  "nama": "CV. Intishar Karya",
+  "n_kontrak": 4,
+  "total_nilai": 2399000100,
+  "rasio_rata_rata": 0.9555,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 2399000100
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Supervisi Konstruksi Pantai dan Sungai",
+      "agency_id": "ag-0036",
+      "nilai": 937832500,
+      "tahun": 2022
+    },
+    {
+      "nama": "Supervisi Konstruksi Pembangunan Sarana dan Prasarana Sungai Dan Pantai",
+      "agency_id": "ag-0036",
+      "nilai": 544655100,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Konstruksi Irigasi APBD Paket-3",
+      "agency_id": "ag-0036",
+      "nilai": 539460000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perencanaan LS Kalipang (Kab. Rembang), Embung Karangjati (Kab. Blora) dan Review Desain LS. Ronggomulyo (Kab. Rembang)",
+      "agency_id": "ag-0036",
+      "nilai": 377052500,
+      "tahun": 2020
+    }
+  ]
+}

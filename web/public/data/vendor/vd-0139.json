@@ -1,44 +1,46 @@
 {
   "id": "vd-0139",
-  "nama": "CV. ANINDYA KARYA KONSULTAN",
-  "n_kontrak": 3,
-  "total_nilai": 858155235,
-  "rasio_rata_rata": 0.9568,
+  "nama": "bijak perkasa mandiri",
+  "n_kontrak": 5,
+  "total_nilai": 4665754447,
+  "rasio_rata_rata": 0.9272,
   "instansi": [
     {
-      "agency_id": "ag-0012",
-      "n": 1,
-      "nilai": 457329435
-    },
-    {
-      "agency_id": "ag-0032",
-      "n": 1,
-      "nilai": 201825000
-    },
-    {
-      "agency_id": "ag-0024",
-      "n": 1,
-      "nilai": 199000800
+      "agency_id": "ag-0002",
+      "n": 5,
+      "nilai": 4665754447
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Belanja Jasa Bantuan Teknik Penyusunan Dokumen Perencanaan:- Penyusunan Dokumen Survey Kondisi Jalan",
-      "agency_id": "ag-0012",
-      "nilai": 457329435,
-      "tahun": 2023
+      "nama": "Pembangunan PDU Kel. Sokanegara Kec. Purwokerto Timur (DAK)",
+      "agency_id": "ag-0002",
+      "nilai": 1961081153,
+      "tahun": 2021
     },
     {
-      "nama": "Jasa Konsultansi Masterplan Sistem Jaringan Jalan Kota Salatiga",
-      "agency_id": "ag-0032",
-      "nilai": 201825000,
-      "tahun": 2023
+      "nama": "Pengadaan Dan Pemasangan Jaringan Distribusi dari BPT Polindes Ke Pertigaan Losari (AJB)",
+      "agency_id": "ag-0002",
+      "nilai": 975551232,
+      "tahun": 2019
     },
     {
-      "nama": "Survei Kondisi Jembatan",
-      "agency_id": "ag-0024",
-      "nilai": 199000800,
-      "tahun": 2023
+      "nama": "PEMBANGUNAN JEMBATAN GANTUNG UNTUK PIPA Dn. 200 MM DI SUNGAI TAJUM DESA PANCASAN KECAMATAN AJIBARANG",
+      "agency_id": "ag-0002",
+      "nilai": 930207696,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Klapagading Kulon - Bojong",
+      "agency_id": "ag-0002",
+      "nilai": 499443443,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Cikakak - Planjan",
+      "agency_id": "ag-0002",
+      "nilai": 299470923,
+      "tahun": 2019
     }
   ]
 }

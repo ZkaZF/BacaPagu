@@ -1,0 +1,81 @@
+{
+  "id": "vd-5492",
+  "nama": "PT. SUTIKNO TIRTA KENCANA",
+  "n_kontrak": 10,
+  "total_nilai": 75415091319,
+  "rasio_rata_rata": 0.8874,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 7,
+      "nilai": 64464259694
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 3,
+      "nilai": 10950831625
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Madukara",
+      "agency_id": "ag-0001",
+      "nilai": 14205005801,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan jalan dan pemeliharaan Jalan se Kecamatan Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 13501764913,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Bawang",
+      "agency_id": "ag-0001",
+      "nilai": 10784519083,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Se Kecamatan Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 8590395867,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan ruas Jalan  Masaran   Kebondalem ( Lanjutan )",
+      "agency_id": "ag-0001",
+      "nilai": 7597509051,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karas - Sedan - Lodan",
+      "agency_id": "ag-0022",
+      "nilai": 5698839535,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Semampir   Gotongroyong Kec. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 5122596872,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Kebondalem    Duren",
+      "agency_id": "ag-0001",
+      "nilai": 4662468107,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Tireman - Ngotet Kec. Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 3509456658,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jalan Ruas Tireman - Ngotet Kec. Rembang ( Jalan Lingkar )",
+      "agency_id": "ag-0022",
+      "nilai": 1742535432,
+      "tahun": 2019
+    }
+  ]
+}

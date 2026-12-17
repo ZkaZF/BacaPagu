@@ -1,0 +1,126 @@
+{
+  "id": "vd-2821",
+  "nama": "CV. Prambanan",
+  "n_kontrak": 21,
+  "total_nilai": 7131106632,
+  "rasio_rata_rata": 0.9354,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 2,
+      "nilai": 1439894500
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 6,
+      "nilai": 1397842820
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 2,
+      "nilai": 1150943830
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 748726000
+    },
+    {
+      "agency_id": "ag-0033",
+      "n": 2,
+      "nilai": 655897700
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 491620532
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 398910050
+    },
+    {
+      "agency_id": "ag-0026",
+      "n": 1,
+      "nilai": 333850000
+    },
+    {
+      "agency_id": "ag-0034",
+      "n": 1,
+      "nilai": 199578000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 171492200
+    },
+    {
+      "agency_id": "ag-0032",
+      "n": 1,
+      "nilai": 142351000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "MK Pengawasan Pembangunan Islamic Center Kab. Batang (Lanjutan)",
+      "agency_id": "ag-0003",
+      "nilai": 745978830,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jasa Konsultansi Pengawasan (Pembangunan RSU Ketanggungan)",
+      "agency_id": "ag-0006",
+      "nilai": 727039500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Jasa Konsultansi Pengawasan Pembangunan RSU Ketanggungan Tahap II",
+      "agency_id": "ag-0006",
+      "nilai": 712855000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Manajemen Konstruksi GOR Mulitievent",
+      "agency_id": "ag-0016",
+      "nilai": 491620532,
+      "tahun": 2023
+    },
+    {
+      "nama": "MK Pengawasan Pembangunan Islamic Center Kab. Batang",
+      "agency_id": "ag-0003",
+      "nilai": 404965000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Konstruksi Irigasi APBD Paket-1",
+      "agency_id": "ag-0036",
+      "nilai": 383955000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Konstruksi Air Baku P.1",
+      "agency_id": "ag-0036",
+      "nilai": 364771000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Jasa Konsultansi Pengawasan Supervisi Pembangunan Rumah Sakit Tipe D Tahap IV",
+      "agency_id": "ag-0033",
+      "nilai": 358197000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Konsultan Pengawas kegiatan Kontraktual",
+      "agency_id": "ag-0009",
+      "nilai": 356400000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Jasa Manajemen Konstruksi Pembangunan Gedung TIK",
+      "agency_id": "ag-0026",
+      "nilai": 333850000,
+      "tahun": 2021
+    }
+  ]
+}

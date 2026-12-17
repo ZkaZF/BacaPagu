@@ -1,0 +1,51 @@
+{
+  "id": "vd-0494",
+  "nama": "CV ANUGERAH ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 2004550759,
+  "rasio_rata_rata": 0.9054,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 3,
+      "nilai": 1401650140
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 602900619
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perluasan Jaringan Perpipaan Desa Adirejo Kecamatan Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 549771292,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan Jaringan Perpipaan Desa Tamanrejo Kecamatan Tunjungan",
+      "agency_id": "ag-0004",
+      "nilai": 541568848,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Mojosari, Kecamatan Sedan",
+      "agency_id": "ag-0022",
+      "nilai": 323000517,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN POS PELAYANAN POLRES BLORA",
+      "agency_id": "ag-0004",
+      "nilai": 310310000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Landoh, Kecamatan Sulang",
+      "agency_id": "ag-0022",
+      "nilai": 279900102,
+      "tahun": 2021
+    }
+  ]
+}

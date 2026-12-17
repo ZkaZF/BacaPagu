@@ -1,0 +1,81 @@
+{
+  "id": "vd-2227",
+  "nama": "CV. MAHARANI PUTRI GEMILANG",
+  "n_kontrak": 10,
+  "total_nilai": 8188267705,
+  "rasio_rata_rata": 0.8899,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 7,
+      "nilai": 5324952037
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 3,
+      "nilai": 2863315668
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "PENINGKATAN JALAN KARANGGONDANG - PAILUS",
+      "agency_id": "ag-0010",
+      "nilai": 1466679000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pasangan Talud / Bronjong Saluran Pembuang Serut Desa Karangampel",
+      "agency_id": "ag-0015",
+      "nilai": 1290196793,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Mlati Kidul - Jepang Pendem (288)",
+      "agency_id": "ag-0015",
+      "nilai": 1213983842,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karanggondang - Pailus",
+      "agency_id": "ag-0010",
+      "nilai": 801643668,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Setro",
+      "agency_id": "ag-0015",
+      "nilai": 742517856,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Padurenan - Batas Jepara (119)",
+      "agency_id": "ag-0015",
+      "nilai": 696210829,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Buyut Kapal ( DAK )",
+      "agency_id": "ag-0010",
+      "nilai": 594993000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Mojo Perak",
+      "agency_id": "ag-0015",
+      "nilai": 471040583,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Pintu Pengatur Banjir Kirig - Karangrowo",
+      "agency_id": "ag-0015",
+      "nilai": 468337476,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas dan Pembangunan Ruang Unit Kesehatan SD 1 MENAWAN",
+      "agency_id": "ag-0015",
+      "nilai": 442664658,
+      "tahun": 2021
+    }
+  ]
+}

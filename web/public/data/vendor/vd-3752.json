@@ -1,0 +1,34 @@
+{
+  "id": "vd-3752",
+  "nama": "CV.total bangun kebumen",
+  "n_kontrak": 3,
+  "total_nilai": 838751643,
+  "rasio_rata_rata": 0.8929,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 838751643
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Agrowisata Embung Cangkring (Gardu Pandang, Gasebo, Pintu Masuk Agrowisata, dan Taman)",
+      "agency_id": "ag-0012",
+      "nilai": 394125577,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Desa Pucangan Kecamatan Sadang (DAK)",
+      "agency_id": "ag-0012",
+      "nilai": 235845000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehab Gedung Kantor Korwil Kec. Prembun",
+      "agency_id": "ag-0012",
+      "nilai": 208781066,
+      "tahun": 2019
+    }
+  ]
+}

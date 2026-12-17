@@ -1,0 +1,46 @@
+{
+  "id": "vd-0486",
+  "nama": "CV. ANNAFA PUTRA",
+  "n_kontrak": 5,
+  "total_nilai": 1754540273,
+  "rasio_rata_rata": 0.9719,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 5,
+      "nilai": 1754540273
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Tempel - Jiworejo - Singonegoro",
+      "agency_id": "ag-0004",
+      "nilai": 450381067,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Gabus - Buluroto",
+      "agency_id": "ag-0004",
+      "nilai": 355488316,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Badong - Kenduruhan",
+      "agency_id": "ag-0004",
+      "nilai": 354536159,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Pemasangan Paving SDN 3 Tempurejo Kec. Blora",
+      "agency_id": "ag-0004",
+      "nilai": 349455034,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Guru SMPN 4 Blora (DAK)",
+      "agency_id": "ag-0004",
+      "nilai": 244679697,
+      "tahun": 2021
+    }
+  ]
+}

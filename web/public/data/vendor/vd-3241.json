@@ -1,0 +1,34 @@
+{
+  "id": "vd-3241",
+  "nama": "CV SAMUDERA PRATAMA",
+  "n_kontrak": 3,
+  "total_nilai": 2162380000,
+  "rasio_rata_rata": 0.9832,
+  "instansi": [
+    {
+      "agency_id": "ag-0006",
+      "n": 3,
+      "nilai": 2162380000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Pakaian Dinas dan Atributnya",
+      "agency_id": "ag-0006",
+      "nilai": 816255000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Pakaian Dinas dan Atributnya DPRD",
+      "agency_id": "ag-0006",
+      "nilai": 699490000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Pakaian Dinas dan Atributnya",
+      "agency_id": "ag-0006",
+      "nilai": 646635000,
+      "tahun": 2020
+    }
+  ]
+}

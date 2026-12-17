@@ -1,0 +1,50 @@
+{
+  "id": "vd-5000",
+  "nama": "PT. KARYA BANGUN NUSAINDO",
+  "n_kontrak": 4,
+  "total_nilai": 3084402345,
+  "rasio_rata_rata": 0.8627,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 2,
+      "nilai": 1747978769
+    },
+    {
+      "agency_id": "ag-0003",
+      "n": 1,
+      "nilai": 696992840
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 639430736
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas Ruang Laboratorium IPA dan Toilet dengan tingkat kerusakan minimal sedang beserta perabotnya SMPN 2 Kajen",
+      "agency_id": "ag-0018",
+      "nilai": 988112000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Penataan Halaman, Pembangunan Toilet dan Rehabilitasi Ruang Kelas SD NEGERI TEGALDOWO",
+      "agency_id": "ag-0018",
+      "nilai": 759866769,
+      "tahun": 2023
+    },
+    {
+      "nama": "Penambahan Ruang Gedung Mako Polres Batang",
+      "agency_id": "ag-0003",
+      "nilai": 696992840,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung BINMAS Polres Pemalang",
+      "agency_id": "ag-0019",
+      "nilai": 639430736,
+      "tahun": 2020
+    }
+  ]
+}

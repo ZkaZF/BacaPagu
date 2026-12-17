@@ -1,0 +1,70 @@
+{
+  "id": "vd-3170",
+  "nama": "CV. RIZKY AGUNG",
+  "n_kontrak": 9,
+  "total_nilai": 3348058000,
+  "rasio_rata_rata": 0.9153,
+  "instansi": [
+    {
+      "agency_id": "ag-0014",
+      "n": 9,
+      "nilai": 3348058000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengembangan Jaringan Perpipaan SPAM Untuk Desa Beluk Kec. Bayat Kabupaten Klaten",
+      "agency_id": "ag-0014",
+      "nilai": 518326000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 10",
+      "agency_id": "ag-0014",
+      "nilai": 487119000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Pokak Wadon",
+      "agency_id": "ag-0014",
+      "nilai": 435000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 5",
+      "agency_id": "ag-0014",
+      "nilai": 406271000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan dan Jembatan Paket 8",
+      "agency_id": "ag-0014",
+      "nilai": 389106000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Jaringan Air Minum Desa Gempol Kec. Karanganom",
+      "agency_id": "ag-0014",
+      "nilai": 360711000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) di Desa Jimbung Kec. Kalikotes",
+      "agency_id": "ag-0014",
+      "nilai": 286410000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Konstruksi Instalasi Pengolah Air Limbah (IPAL)",
+      "agency_id": "ag-0014",
+      "nilai": 274843000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Desa Talang Kec. Bayat",
+      "agency_id": "ag-0014",
+      "nilai": 190272000,
+      "tahun": 2022
+    }
+  ]
+}

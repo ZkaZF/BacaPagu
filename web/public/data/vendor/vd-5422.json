@@ -1,0 +1,39 @@
+{
+  "id": "vd-5422",
+  "nama": "PT. SINAR MUDA RICHINDO",
+  "n_kontrak": 3,
+  "total_nilai": 8865831134,
+  "rasio_rata_rata": 0.8547,
+  "instansi": [
+    {
+      "agency_id": "ag-0017",
+      "n": 2,
+      "nilai": 4885731496
+    },
+    {
+      "agency_id": "ag-0022",
+      "n": 1,
+      "nilai": 3980099638
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Penataan Drainase Ruas Jalan Clangapan - Japerejo Kec. Pamotan Kabupaten Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 3980099638,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN SALURAN DRAINASE RUAS JALAN BANJARSARI - TAMBAHMULYO KAB. PATI (Bantuan Keuangan Sarpras Prov. Jateng)",
+      "agency_id": "ag-0017",
+      "nilai": 2594063427,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase dan Trotoar Jalan M.H Thamrin Kec. Pati (No. Ruas 15)",
+      "agency_id": "ag-0017",
+      "nilai": 2291668069,
+      "tahun": 2020
+    }
+  ]
+}

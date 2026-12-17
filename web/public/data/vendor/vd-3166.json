@@ -1,0 +1,40 @@
+{
+  "id": "vd-3166",
+  "nama": "CV. RIZKI JAYA",
+  "n_kontrak": 4,
+  "total_nilai": 4871476451,
+  "rasio_rata_rata": 0.9764,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 4,
+      "nilai": 4871476451
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Banyuringin - Sukodadi (Tahap 4)",
+      "agency_id": "ag-0013",
+      "nilai": 1932034060,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Gonoharjo - Nglimut",
+      "agency_id": "ag-0013",
+      "nilai": 979986442,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Tambahsari - Biting (Tahap 3)",
+      "agency_id": "ag-0013",
+      "nilai": 979976893,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jl. Boja - Campurejo",
+      "agency_id": "ag-0013",
+      "nilai": 979479056,
+      "tahun": 2019
+    }
+  ]
+}

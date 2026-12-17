@@ -1,0 +1,75 @@
+{
+  "id": "vd-4304",
+  "nama": "Lintang Abadi",
+  "n_kontrak": 9,
+  "total_nilai": 8013161606,
+  "rasio_rata_rata": 0.9763,
+  "instansi": [
+    {
+      "agency_id": "ag-0029",
+      "n": 8,
+      "nilai": 6116055580
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 1897106026
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Walangkerek (DAK)",
+      "agency_id": "ag-0027",
+      "nilai": 1897106026,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi D.I TANDU",
+      "agency_id": "ag-0029",
+      "nilai": 1460875858,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Sedang / Berat Gedung Kantor (DAK)",
+      "agency_id": "ag-0029",
+      "nilai": 1190381384,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Ruas Jalan Wilayah I",
+      "agency_id": "ag-0029",
+      "nilai": 1039421340,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Senderan dan Drainase jalan Pacarmulyo Limbangan Kec. Leksono Kab. Wonosobo ( No. ruas 256)",
+      "agency_id": "ag-0029",
+      "nilai": 923478564,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tambahan Mata Air Kapasitas 2 L/dtk Desa Batursari Kecamatan Sapuran Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 561336669,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Ruas 154 Kedalon - Banyumudal",
+      "agency_id": "ag-0029",
+      "nilai": 423878547,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N 1 Besuki Kec. Wadaslintang",
+      "agency_id": "ag-0029",
+      "nilai": 279135376,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Kapasitas 1,50 L/dtk Desa Bogoran Kecamatan Sapuran Kabupaten Wonosobo",
+      "agency_id": "ag-0029",
+      "nilai": 237547842,
+      "tahun": 2019
+    }
+  ]
+}

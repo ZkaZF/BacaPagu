@@ -1,0 +1,39 @@
+{
+  "id": "vd-1343",
+  "nama": "CV. DUTA TIRTA",
+  "n_kontrak": 3,
+  "total_nilai": 784406518,
+  "rasio_rata_rata": 0.9208,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 2,
+      "nilai": 508027934
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 1,
+      "nilai": 276378584
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Rehabilitasi ruang perpustakaan SMPN 2 Welahan (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 276378584,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang tata usaha dengan tingkat kerusakan minimal sedang beserta perabotnya SMP AL YAQIN SLUKE (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 257407746,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Dresi Wetan Kec. Kaliori (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 250620188,
+      "tahun": 2023
+    }
+  ]
+}

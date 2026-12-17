@@ -1,0 +1,81 @@
+{
+  "id": "vd-1714",
+  "nama": "indesco developer (cv)",
+  "n_kontrak": 12,
+  "total_nilai": 6769862030,
+  "rasio_rata_rata": 0.803,
+  "instansi": [
+    {
+      "agency_id": "ag-0020",
+      "n": 11,
+      "nilai": 6561371992
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 208490038
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Modal Bangunan Kesehatan-Pembangunan gedung Rawat Inap RSUD Panti Nugroho-Dana APBD",
+      "agency_id": "ag-0020",
+      "nilai": 2148308000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Rajawana - Panusupan",
+      "agency_id": "ag-0020",
+      "nilai": 1645069638,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Jalan Antar Desa Gembong - Galuh Kec. Bojongsari Kabupaten Purbalingga (Bangub)",
+      "agency_id": "ag-0020",
+      "nilai": 595771354,
+      "tahun": 2019
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan - Tematik Kematian Ibu dan Stunting DAK Desa Plumutan Kecamatan Kemangkon",
+      "agency_id": "ag-0020",
+      "nilai": 362441000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Trotoar Jalan Bukateja - Kutawis",
+      "agency_id": "ag-0020",
+      "nilai": 338677000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemenuhan Prasarana SMPN 2 Bukateja (DAU)",
+      "agency_id": "ag-0020",
+      "nilai": 320097000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan DAK Desa Candiwulan Kecamatan Kutasari",
+      "agency_id": "ag-0020",
+      "nilai": 294522000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Trotoar Jalan Cahyana Baru Depan Kec. Purbalingga",
+      "agency_id": "ag-0020",
+      "nilai": 269405000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SMPN 1 Kawunganten dan SMPN 2 Kawunganten",
+      "agency_id": "ag-0007",
+      "nilai": 208490038,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Sistem Air Minum Pedesaan (DAK) Desa Tunjungmuli Kec. Karangmoncol",
+      "agency_id": "ag-0020",
+      "nilai": 200000000,
+      "tahun": 2020
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vd-0437",
+  "nama": "CV. ANANTA",
+  "n_kontrak": 3,
+  "total_nilai": 4963261231,
+  "rasio_rata_rata": 0.9837,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 3,
+      "nilai": 4963261231
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Instalasi Farmasi Kabupaten",
+      "agency_id": "ag-0009",
+      "nilai": 2041498921,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Pusat Kuliner",
+      "agency_id": "ag-0009",
+      "nilai": 1960000612,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian Jembatan Belor Ruas Jalan Ngaringan Waduk R.307 Kecamatan Ngaringan Kabupaten Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 961761698,
+      "tahun": 2023
+    }
+  ]
+}

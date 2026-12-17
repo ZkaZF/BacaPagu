@@ -1,0 +1,52 @@
+{
+  "id": "vd-0589",
+  "nama": "CV. ARTHACO",
+  "n_kontrak": 6,
+  "total_nilai": 2203204736,
+  "rasio_rata_rata": 0.9388,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 6,
+      "nilai": 2203204736
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Bahan/Material",
+      "agency_id": "ag-0027",
+      "nilai": 504708600,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Ruang Laboratorium Komputer  SMP N 1 Tretep",
+      "agency_id": "ag-0027",
+      "nilai": 438311758,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SDN 1 Ngemplak",
+      "agency_id": "ag-0027",
+      "nilai": 362415081,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan sarana dan Prasarana Lokal Kelurahan",
+      "agency_id": "ag-0027",
+      "nilai": 310017400,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Bahan Baku Bangunan",
+      "agency_id": "ag-0027",
+      "nilai": 300356454,
+      "tahun": 2022
+    },
+    {
+      "nama": "REVITALISASI SD NEGERI NGALIYAN",
+      "agency_id": "ag-0027",
+      "nilai": 287395443,
+      "tahun": 2023
+    }
+  ]
+}

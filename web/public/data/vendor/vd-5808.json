@@ -1,0 +1,40 @@
+{
+  "id": "vd-5808",
+  "nama": "TIGA BUNGA",
+  "n_kontrak": 4,
+  "total_nilai": 1456707438,
+  "rasio_rata_rata": 0.9128,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 4,
+      "nilai": 1456707438
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Renovasi Balai Penyuluhan Pertanian (BPP)  Kec. Godong dan Sarana Pendukungnya DAK Bidang Pertanian",
+      "agency_id": "ag-0009",
+      "nilai": 500498469,
+      "tahun": 2022
+    },
+    {
+      "nama": "Uprating Instalasi Pengolahan Air Desa Banjarejo Kecamatan Gabus (DAK)",
+      "agency_id": "ag-0009",
+      "nilai": 444695856,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM dan Jaringan Perpipaan Desa Mangunrejo Kecamatan Pulokulon",
+      "agency_id": "ag-0009",
+      "nilai": 284591947,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan SPAM dan Jaringan Perpipaan Desa Anggaswangi Kecamatan Godong",
+      "agency_id": "ag-0009",
+      "nilai": 226921166,
+      "tahun": 2022
+    }
+  ]
+}

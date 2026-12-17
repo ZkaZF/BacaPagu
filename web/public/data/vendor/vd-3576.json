@@ -1,0 +1,46 @@
+{
+  "id": "vd-3576",
+  "nama": "CV. SUMBING MAS PERKASA",
+  "n_kontrak": 5,
+  "total_nilai": 4610750886,
+  "rasio_rata_rata": 0.9583,
+  "instansi": [
+    {
+      "agency_id": "ag-0027",
+      "n": 5,
+      "nilai": 4610750886
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Revitalisasi SMP Negeri 2 Kedu",
+      "agency_id": "ag-0027",
+      "nilai": 1476273832,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 2 Temanggung",
+      "agency_id": "ag-0027",
+      "nilai": 1211538858,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMPN 2 Kranggan",
+      "agency_id": "ag-0027",
+      "nilai": 1207593265,
+      "tahun": 2021
+    },
+    {
+      "nama": "Revitalisasi SMP Negeri 1 Kandangan",
+      "agency_id": "ag-0027",
+      "nilai": 428713998,
+      "tahun": 2022
+    },
+    {
+      "nama": "Revitalisasi SMPN 3 Kedu",
+      "agency_id": "ag-0027",
+      "nilai": 286630933,
+      "tahun": 2021
+    }
+  ]
+}

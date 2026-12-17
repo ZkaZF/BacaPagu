@@ -1,0 +1,55 @@
+{
+  "id": "vd-1959",
+  "nama": "CV. KARYA MUKTI",
+  "n_kontrak": 4,
+  "total_nilai": 2835363570,
+  "rasio_rata_rata": 0.8324,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 1135651200
+    },
+    {
+      "agency_id": "ag-0028",
+      "n": 1,
+      "nilai": 888140000
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 472613381
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 1,
+      "nilai": 338958989
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pembangunan gedung Depot arsip dinas kearsipan dan Perpustakaan kabupaten karanganyar",
+      "agency_id": "ag-0011",
+      "nilai": 1135651200,
+      "tahun": 2021
+    },
+    {
+      "nama": "PEMBANGUNAN JEMBATAN BLARAKSARI KECAMATAN TIRTOMOYO",
+      "agency_id": "ag-0028",
+      "nilai": 888140000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Lapangan Selomerto",
+      "agency_id": "ag-0029",
+      "nilai": 472613381,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Sileri I",
+      "agency_id": "ag-0016",
+      "nilai": 338958989,
+      "tahun": 2019
+    }
+  ]
+}

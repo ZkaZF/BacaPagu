@@ -1,0 +1,34 @@
+{
+  "id": "vd-2709",
+  "nama": "CV. PANDU KARYA UTAMA",
+  "n_kontrak": 3,
+  "total_nilai": 1632971243,
+  "rasio_rata_rata": 0.8897,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1632971243
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Banjarsari - Batuanten",
+      "agency_id": "ag-0002",
+      "nilai": 697001000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Pustu Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 499999323,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Pustu Desa Grujugan",
+      "agency_id": "ag-0002",
+      "nilai": 435970920,
+      "tahun": 2022
+    }
+  ]
+}

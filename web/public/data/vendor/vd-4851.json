@@ -1,0 +1,61 @@
+{
+  "id": "vd-4851",
+  "nama": "PT. GRAFICINDO MEGAH UTAMA",
+  "n_kontrak": 5,
+  "total_nilai": 2608542200,
+  "rasio_rata_rata": 0.9806,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 2,
+      "nilai": 792000000
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 1,
+      "nilai": 692782200
+    },
+    {
+      "agency_id": "ag-0017",
+      "n": 1,
+      "nilai": 562518000
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 1,
+      "nilai": 561242000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "pengadaan blangko kependudukan dan pencatatan sipil",
+      "agency_id": "ag-0023",
+      "nilai": 692782200,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Cetak KK, Kutipan dan Register Akta",
+      "agency_id": "ag-0017",
+      "nilai": 562518000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Cetak",
+      "agency_id": "ag-0029",
+      "nilai": 561242000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Belanja Cetak Blangko Kartu Identitas Anak (KIA)",
+      "agency_id": "ag-0011",
+      "nilai": 462000000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Alat Tulis Kantor \nBlangko formulir pendaftaran penduduk (Dokumen Security Printing) \n- Blangko Kartu Keluarga (KK)",
+      "agency_id": "ag-0011",
+      "nilai": 330000000,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "vd-1483",
+  "nama": "CV.GARUDA PERKASA",
+  "n_kontrak": 8,
+  "total_nilai": 8824601488,
+  "rasio_rata_rata": 0.8901,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 8,
+      "nilai": 8824601488
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jalan Gambiran - Saradan",
+      "agency_id": "ag-0024",
+      "nilai": 1826661000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rekonstruksi Jalan Sribit - Tenggak",
+      "agency_id": "ag-0024",
+      "nilai": 1757279000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Suwatu",
+      "agency_id": "ag-0024",
+      "nilai": 1540049082,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jembatan Citran, Trobayan",
+      "agency_id": "ag-0024",
+      "nilai": 1394875000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rekonstruksi Jalan Kedungupit - Sapen",
+      "agency_id": "ag-0024",
+      "nilai": 812321000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Kedung Gatot",
+      "agency_id": "ag-0024",
+      "nilai": 616086000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Gesi - Cengklik",
+      "agency_id": "ag-0024",
+      "nilai": 489304887,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kedungmojo",
+      "agency_id": "ag-0024",
+      "nilai": 388025519,
+      "tahun": 2019
+    }
+  ]
+}

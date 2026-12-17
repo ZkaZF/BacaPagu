@@ -1,0 +1,40 @@
+{
+  "id": "vd-3684",
+  "nama": "CV. TELAGA SAKTI",
+  "n_kontrak": 4,
+  "total_nilai": 3142341455,
+  "rasio_rata_rata": 0.882,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 4,
+      "nilai": 3142341455
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Poros Jebol - Pendosawalan (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 1497442028,
+      "tahun": 2021
+    },
+    {
+      "nama": "Perbaikan Saluran Drainase Pembuang Tambaksari - Tanah Abang ( Lanjutan )",
+      "agency_id": "ag-0010",
+      "nilai": 729000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Slampar",
+      "agency_id": "ag-0010",
+      "nilai": 640000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengembangan Balai Penyuluhan KB Karimun Jawa",
+      "agency_id": "ag-0010",
+      "nilai": 275899427,
+      "tahun": 2022
+    }
+  ]
+}

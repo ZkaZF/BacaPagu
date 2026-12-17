@@ -1,0 +1,63 @@
+{
+  "id": "vd-4387",
+  "nama": "NELTA PRATAMA",
+  "n_kontrak": 7,
+  "total_nilai": 4355063820,
+  "rasio_rata_rata": 0.8455,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 3449425624
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 905638196
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehab Gedung dan Sarpras Kejaksaan Negeri Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 2059170578,
+      "tahun": 2020
+    },
+    {
+      "nama": "REHAB GEDUNG KANTOR CABANG DINAS KEHUTANAN WILAYAH II",
+      "agency_id": "ag-0036",
+      "nilai": 468580321,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyempurnaan gedung museum olahraga api abadi mrapen",
+      "agency_id": "ag-0036",
+      "nilai": 437057875,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jl. Panjang - Peganjaran",
+      "agency_id": "ag-0015",
+      "nilai": 388007344,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Balai Penyuluh KB Kecamatan Jati dan Pagar",
+      "agency_id": "ag-0015",
+      "nilai": 384229016,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Ruas Jalan Prambatan - Gribig",
+      "agency_id": "ag-0015",
+      "nilai": 348634801,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas SD 1 Temulus",
+      "agency_id": "ag-0015",
+      "nilai": 269383885,
+      "tahun": 2021
+    }
+  ]
+}

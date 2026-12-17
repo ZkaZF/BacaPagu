@@ -1,0 +1,91 @@
+{
+  "id": "vd-4104",
+  "nama": "FITMAN",
+  "n_kontrak": 19,
+  "total_nilai": 10603549589,
+  "rasio_rata_rata": 0.8982,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 12,
+      "nilai": 7180143019
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 4,
+      "nilai": 2027822298
+    },
+    {
+      "agency_id": "ag-0016",
+      "n": 2,
+      "nilai": 1127906233
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 267678039
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Pageraji - Langgongsari (gedong papak) Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 1247500500,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Dermaji Sirongge Cihonje Pasar",
+      "agency_id": "ag-0002",
+      "nilai": 1118850000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Konstruksi Paket 3 Kabupaten Purbalingga (SMAN 1 Kutasari Kab. Purbalingga dan SMAN 1 Karangreja Kab. Purbalingga) Dana Alokasi Khusus (DAK) Fisik Bidang Pendidikan SMA",
+      "agency_id": "ag-0036",
+      "nilai": 1048713062,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Rehabilitasi Sedang/Berat Ruang Kelas Sekolah (SMPN 1 Sawangan)",
+      "agency_id": "ag-0016",
+      "nilai": 836553550,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Karangmangu - Tipar",
+      "agency_id": "ag-0002",
+      "nilai": 749400000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Kranggan - Krajan",
+      "agency_id": "ag-0002",
+      "nilai": 746506000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Bangunan Gedung Kantor Permanen Pembangunan Kantor KORWILCAM Sumbang Kecamatan Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 628000000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Tunjung - Kedungwringin",
+      "agency_id": "ag-0002",
+      "nilai": 497000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru  SD Negeri 1 Sokawera",
+      "agency_id": "ag-0002",
+      "nilai": 442550479,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas SD N Sudimara, Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 374000000,
+      "tahun": 2023
+    }
+  ]
+}

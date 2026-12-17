@@ -1,0 +1,40 @@
+{
+  "id": "vd-3491",
+  "nama": "CV. SKALA CITRA NUSA",
+  "n_kontrak": 4,
+  "total_nilai": 1525385628,
+  "rasio_rata_rata": 0.9905,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 4,
+      "nilai": 1525385628
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Ruang Kelas dan Ruang Guru SD Negeri 3 Cikembulan",
+      "agency_id": "ag-0002",
+      "nilai": 452524987,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Kalibagor PDAM - Pekaja Tahap II",
+      "agency_id": "ag-0002",
+      "nilai": 414700118,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Dangiurang",
+      "agency_id": "ag-0002",
+      "nilai": 404405354,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi Ruang Kelas, Toilet ( Jamban ) dan Ruang Guru  SD Negeri  2 Dawuhan Kulon",
+      "agency_id": "ag-0002",
+      "nilai": 253755169,
+      "tahun": 2021
+    }
+  ]
+}

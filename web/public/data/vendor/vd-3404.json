@@ -1,0 +1,46 @@
+{
+  "id": "vd-3404",
+  "nama": "CV. SETIA USAHA",
+  "n_kontrak": 5,
+  "total_nilai": 2785200745,
+  "rasio_rata_rata": 0.8896,
+  "instansi": [
+    {
+      "agency_id": "ag-0023",
+      "n": 5,
+      "nilai": 2785200745
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI. Grenjeng Kanan",
+      "agency_id": "ag-0023",
+      "nilai": 873798072,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi D.I. Kawuk",
+      "agency_id": "ag-0023",
+      "nilai": 775109350,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi / Pemeliharaan Jembatan Kali Cukilan Kec. Suruh",
+      "agency_id": "ag-0023",
+      "nilai": 472068000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan saluran Drainase dan trotoar Jalan Suprapto sistem Kali gung",
+      "agency_id": "ag-0023",
+      "nilai": 392628304,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi DI Grenjeng Kiri",
+      "agency_id": "ag-0023",
+      "nilai": 271597019,
+      "tahun": 2021
+    }
+  ]
+}

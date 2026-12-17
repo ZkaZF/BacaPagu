@@ -1,0 +1,22 @@
+{
+  "id": "vd-5524",
+  "nama": "PT. Tigamas Mitra Selaras",
+  "n_kontrak": 1,
+  "total_nilai": 30363247162,
+  "rasio_rata_rata": 0.875,
+  "instansi": [
+    {
+      "agency_id": "ag-0033",
+      "n": 1,
+      "nilai": 30363247162
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Kawasan Pasar Johar Tahap III/Segmen Alun-Alun Pasar Johar",
+      "agency_id": "ag-0033",
+      "nilai": 30363247162,
+      "tahun": 2019
+    }
+  ]
+}

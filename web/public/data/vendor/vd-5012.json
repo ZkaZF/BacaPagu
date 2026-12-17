@@ -1,0 +1,45 @@
+{
+  "id": "vd-5012",
+  "nama": "PT. Karya Manunggal Jaya Lestari",
+  "n_kontrak": 4,
+  "total_nilai": 13042217076,
+  "rasio_rata_rata": 0.7995,
+  "instansi": [
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 8291132600
+    },
+    {
+      "agency_id": "ag-0035",
+      "n": 2,
+      "nilai": 4751084476
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Bumiayu - Salem Bts. Kab. Brebes ( Kab. Tegal )",
+      "agency_id": "ag-0036",
+      "nilai": 4182665870,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi jalan bumiayu - salem (139)",
+      "agency_id": "ag-0036",
+      "nilai": 4108466730,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jl. KS. Tubun",
+      "agency_id": "ag-0035",
+      "nilai": 2621261850,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jl. Muarareja I CS.",
+      "agency_id": "ag-0035",
+      "nilai": 2129822626,
+      "tahun": 2019
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vd-3573",
+  "nama": "CV SUMBER WENING",
+  "n_kontrak": 4,
+  "total_nilai": 1552709862,
+  "rasio_rata_rata": 0.8876,
+  "instansi": [
+    {
+      "agency_id": "ag-0011",
+      "n": 4,
+      "nilai": 1552709862
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Paseban",
+      "agency_id": "ag-0011",
+      "nilai": 476990660,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum ( SPAM - DAK) Desa Jatisobo Kec Jatipuro",
+      "agency_id": "ag-0011",
+      "nilai": 425931305,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan di Kawasan Perdesaan-Pulosari",
+      "agency_id": "ag-0011",
+      "nilai": 398847929,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Sistem Penyediaan Air Minum (SPAM) Dusun Gembong Desa Malanggaten Kecamatan Kebakkramat",
+      "agency_id": "ag-0011",
+      "nilai": 250939968,
+      "tahun": 2020
+    }
+  ]
+}

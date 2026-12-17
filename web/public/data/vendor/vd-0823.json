@@ -1,33 +1,39 @@
 {
   "id": "vd-0823",
-  "nama": "CV. NORMA KARYA UTAMA",
-  "n_kontrak": 3,
-  "total_nilai": 9306449317,
-  "rasio_rata_rata": 0.8795,
+  "nama": "CV. BERINGIN KENCANA",
+  "n_kontrak": 4,
+  "total_nilai": 2344450111,
+  "rasio_rata_rata": 0.9212,
   "instansi": [
     {
-      "agency_id": "ag-0028",
-      "n": 3,
-      "nilai": 9306449317
+      "agency_id": "ag-0007",
+      "n": 4,
+      "nilai": 2344450111
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Jalan Slogoretno - Kembang ( DAU Fiskal) Kecamatan Jatipurno Kabupaten Wonogiri",
-      "agency_id": "ag-0028",
-      "nilai": 4705826089,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan  Tambaksari - Rejamulya (Kedungreja)",
+      "agency_id": "ag-0007",
+      "nilai": 938291494,
+      "tahun": 2021
     },
     {
-      "nama": "Pembangunan Jalan Kerdu - Waleng Segmen 2  (DAU Fiskal) Kecamatan Ngadirojo/Girimarto Kabupaten Wonogiri",
-      "agency_id": "ag-0028",
-      "nilai": 2744889228,
-      "tahun": 2023
+      "nama": "Peningkatan Jalan Cipari - Mulyadadi(324)(Cipari)",
+      "agency_id": "ag-0007",
+      "nilai": 735846011,
+      "tahun": 2022
     },
     {
-      "nama": "Belanja Modal Bangunan Pembuang Pengaman Sungai   Peningkatan Saluran Drainase Kali Krawang, Kelurahan Giriwono Kecamatan Wonogiri   (Bantuan Keuangan Provinsi Jawa Tengah - Bantuan Sarana Prasarana)",
-      "agency_id": "ag-0028",
-      "nilai": 1855734000,
+      "nama": "Peningkatan Jalan Jl. Kauman 2 (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 397907506,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Jl. Batukurung (Sidareja)",
+      "agency_id": "ag-0007",
+      "nilai": 272405100,
       "tahun": 2023
     }
   ]

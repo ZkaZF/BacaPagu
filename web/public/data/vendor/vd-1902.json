@@ -1,0 +1,63 @@
+{
+  "id": "vd-1902",
+  "nama": "CV. KARUNIA",
+  "n_kontrak": 7,
+  "total_nilai": 3690508295,
+  "rasio_rata_rata": 0.9456,
+  "instansi": [
+    {
+      "agency_id": "ag-0018",
+      "n": 6,
+      "nilai": 3326611327
+    },
+    {
+      "agency_id": "ag-0027",
+      "n": 1,
+      "nilai": 363896968
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peninggian Tanggul kali Meduri",
+      "agency_id": "ag-0018",
+      "nilai": 852340336,
+      "tahun": 2020
+    },
+    {
+      "nama": "Normalisasi / Pengerukan kali Mrican Ds. Wiradesa Kec. Wiradesa",
+      "agency_id": "ag-0018",
+      "nilai": 766117344,
+      "tahun": 2019
+    },
+    {
+      "nama": "Normalisasi dan Pengerukan kali silempeng siwalan boyoteluk semut",
+      "agency_id": "ag-0018",
+      "nilai": 617159386,
+      "tahun": 2020
+    },
+    {
+      "nama": "Normalisasi dan Pengerukan kali Mrican",
+      "agency_id": "ag-0018",
+      "nilai": 457090119,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang SDN 1 Tegalsari",
+      "agency_id": "ag-0027",
+      "nilai": 363896968,
+      "tahun": 2021
+    },
+    {
+      "nama": "Normalisasi / Pengerukan Kali Buangan Balongan Ds. Pakumbulan, Ds. Simbang Wetan Kec. Buaran",
+      "agency_id": "ag-0018",
+      "nilai": 329786466,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyiapan Lahan Kawasan Madukaran",
+      "agency_id": "ag-0018",
+      "nilai": 304117676,
+      "tahun": 2019
+    }
+  ]
+}

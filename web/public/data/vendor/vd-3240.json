@@ -1,0 +1,70 @@
+{
+  "id": "vd-3240",
+  "nama": "CV.SAMUDERA ARTHA",
+  "n_kontrak": 9,
+  "total_nilai": 8605685734,
+  "rasio_rata_rata": 0.98,
+  "instansi": [
+    {
+      "agency_id": "ag-0005",
+      "n": 9,
+      "nilai": 8605685734
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Stimulan Menjaga Dunia Usaha Ekonomi Daerah agar Tetap  Berjalan Melalui Pekerjaan Pembangunan Jalan Simpang Pengging Dampak Covid-19",
+      "agency_id": "ag-0005",
+      "nilai": 1542501213,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala jalan Ampel - Jetis",
+      "agency_id": "ag-0005",
+      "nilai": 1468377579,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penataan Lingkungan Parkir Perpustakaan Daerah",
+      "agency_id": "ag-0005",
+      "nilai": 1077447150,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan TPA Winong",
+      "agency_id": "ag-0005",
+      "nilai": 991348408,
+      "tahun": 2019
+    },
+    {
+      "nama": "Stimulan Menjaga Dunia Ekonomi Daerah Agar Tetap Berjalan Melalui Pekerjaan Peningkatan Jalan Demangan - Ngangkruk",
+      "agency_id": "ag-0005",
+      "nilai": 958806014,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pemeliharaan Berkala Jalan Perkutut",
+      "agency_id": "ag-0005",
+      "nilai": 743965786,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penggantian jembatan Jomboran",
+      "agency_id": "ag-0005",
+      "nilai": 643321540,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pekerjaan Rehabilitasi ruang kelas SMP NEGERI 5 BOYOLALI",
+      "agency_id": "ag-0005",
+      "nilai": 621921026,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Talud Sungai Alun ALun Utara",
+      "agency_id": "ag-0005",
+      "nilai": 557997018,
+      "tahun": 2021
+    }
+  ]
+}

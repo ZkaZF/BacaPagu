@@ -1,0 +1,28 @@
+{
+  "id": "vd-4461",
+  "nama": "PT. ADJI KARYA ABADI",
+  "n_kontrak": 2,
+  "total_nilai": 16731555380,
+  "rasio_rata_rata": 0.8814,
+  "instansi": [
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 16731555380
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Ruas Jalan Mantingan - Ngabul / Jl. Sultan Hadlirin (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 13141655380,
+      "tahun": 2019
+    },
+    {
+      "nama": "PENINGKATAN JALAN BAKALAN - PENDOSAWALAN - PANCUR (DAK)",
+      "agency_id": "ag-0010",
+      "nilai": 3589900000,
+      "tahun": 2021
+    }
+  ]
+}

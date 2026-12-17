@@ -1,0 +1,61 @@
+{
+  "id": "vd-4662",
+  "nama": "PT. BUMEN REDJA ABADI",
+  "n_kontrak": 5,
+  "total_nilai": 2600604999,
+  "rasio_rata_rata": 0.9753,
+  "instansi": [
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 922500000
+    },
+    {
+      "agency_id": "ag-0008",
+      "n": 1,
+      "nilai": 749785000
+    },
+    {
+      "agency_id": "ag-0030",
+      "n": 1,
+      "nilai": 564320000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 363999999
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan bis",
+      "agency_id": "ag-0008",
+      "nilai": 749785000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Operasional",
+      "agency_id": "ag-0030",
+      "nilai": 564320000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Kendaraan Dinas Bermotor Perorangan Mobil Double Kabin",
+      "agency_id": "ag-0019",
+      "nilai": 492750000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Truk pengangkut layos dan mimbar upacara",
+      "agency_id": "ag-0019",
+      "nilai": 429750000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan Mobil Jenazah",
+      "agency_id": "ag-0009",
+      "nilai": 363999999,
+      "tahun": 2021
+    }
+  ]
+}

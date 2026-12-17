@@ -1,0 +1,76 @@
+{
+  "id": "vd-2433",
+  "nama": "CV. MITRA NIAGA",
+  "n_kontrak": 17,
+  "total_nilai": 10447404758,
+  "rasio_rata_rata": 0.9932,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 17,
+      "nilai": 10447404758
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan dan Rehabilitasi Gedung SD N 2 Karangjati, Kec. Kemranjen",
+      "agency_id": "ag-0002",
+      "nilai": 1105183004,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individual Kelurahan Pasirmuncang, Kedungwuluh Kec. Purwokerto Barat",
+      "agency_id": "ag-0002",
+      "nilai": 996690000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Daerah Irigasi Tepibarak",
+      "agency_id": "ag-0002",
+      "nilai": 990292005,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan Jalan Candinegara - Lesmana",
+      "agency_id": "ag-0002",
+      "nilai": 848249588,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Individual Kec. Cilongok (HALS)",
+      "agency_id": "ag-0002",
+      "nilai": 820000002,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Individu Kec. Pekuncen",
+      "agency_id": "ag-0002",
+      "nilai": 810643615,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Tangki Septik Skala Individu Desa Datar, Kawungcarang, Karanggintung Kec. Sumbang",
+      "agency_id": "ag-0002",
+      "nilai": 800000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Jamban/Tangki Septik Kabupaten Banyumas",
+      "agency_id": "ag-0002",
+      "nilai": 699005852,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan IPAL Komunal Desa Kalisari Kec. Cilongok",
+      "agency_id": "ag-0002",
+      "nilai": 496985363,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jalan Karangtalun Lor - Wlahar",
+      "agency_id": "ag-0002",
+      "nilai": 496950000,
+      "tahun": 2022
+    }
+  ]
+}

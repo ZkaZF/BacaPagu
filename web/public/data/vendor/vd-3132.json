@@ -1,0 +1,46 @@
+{
+  "id": "vd-3132",
+  "nama": "CV.REZA PUTRA",
+  "n_kontrak": 5,
+  "total_nilai": 3270654054,
+  "rasio_rata_rata": 0.9107,
+  "instansi": [
+    {
+      "agency_id": "ag-0015",
+      "n": 5,
+      "nilai": 3270654054
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan/Rehabilitasi Tempat Parkir dan Sarana Prasarana Makopolres Kudus",
+      "agency_id": "ag-0015",
+      "nilai": 1484522569,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas, Rehabilitasi Sedang/Berat Ruang Unit Kesehatan, Rehabilitasi Toilet (Jamban) dengan tingkat kerusakan minimal sedang beserta sanitasinya dan Rehabilitasi Ruang Ibadah dengan tingkat kerusakan minimal sedang (DAK) SMP NEGERI 5 KUDUS",
+      "agency_id": "ag-0015",
+      "nilai": 664113083,
+      "tahun": 2021
+    },
+    {
+      "nama": "Belanja Modal Mebel",
+      "agency_id": "ag-0015",
+      "nilai": 401467000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pasangan Talud Sungai Drakah Desa Gamong",
+      "agency_id": "ag-0015",
+      "nilai": 369228963,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Sedang/ Berat Ruang Kelas dan Rehabilitasi Sedang/ Berat Ruang Guru SD 2 BURIKAN",
+      "agency_id": "ag-0015",
+      "nilai": 351322439,
+      "tahun": 2021
+    }
+  ]
+}

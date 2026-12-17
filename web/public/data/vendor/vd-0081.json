@@ -1,0 +1,34 @@
+{
+  "id": "vd-0081",
+  "nama": "ARFIA JAYA",
+  "n_kontrak": 3,
+  "total_nilai": 2661520000,
+  "rasio_rata_rata": 0.9784,
+  "instansi": [
+    {
+      "agency_id": "ag-0013",
+      "n": 3,
+      "nilai": 2661520000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rekonstruksi Jl. Meteseh - Tambangan",
+      "agency_id": "ag-0013",
+      "nilai": 1176000000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jl. Lingkar Pasar Kaliwungu",
+      "agency_id": "ag-0013",
+      "nilai": 985000000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Rehabilitasi Mushola",
+      "agency_id": "ag-0013",
+      "nilai": 500520000,
+      "tahun": 2019
+    }
+  ]
+}

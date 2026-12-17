@@ -1,0 +1,46 @@
+{
+  "id": "vd-1132",
+  "nama": "cv cipta mustika karya",
+  "n_kontrak": 5,
+  "total_nilai": 9130729646,
+  "rasio_rata_rata": 0.8936,
+  "instansi": [
+    {
+      "agency_id": "ag-0022",
+      "n": 5,
+      "nilai": 9130729646
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pelebaran Jalan Tegaldowo - Timbrangan",
+      "agency_id": "ag-0022",
+      "nilai": 4201203079,
+      "tahun": 2022
+    },
+    {
+      "nama": "Peningkatan Jalan Pasucen - Kajar (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 3625331258,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Sedang/Berat Ruang Kelas PAUD TK Negeri 1 Rembang dan TK Negeri 2 Rembang",
+      "agency_id": "ag-0022",
+      "nilai": 476041010,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya SD Negeri Ngroto Kec. Pancur (DAK)",
+      "agency_id": "ag-0022",
+      "nilai": 464063326,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi sedang/berat ruang kelas SD N Kedung Kec. Pancur",
+      "agency_id": "ag-0022",
+      "nilai": 364090973,
+      "tahun": 2021
+    }
+  ]
+}

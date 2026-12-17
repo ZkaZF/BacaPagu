@@ -1,0 +1,58 @@
+{
+  "id": "vd-1651",
+  "nama": "CV.HAYATI",
+  "n_kontrak": 7,
+  "total_nilai": 9463875000,
+  "rasio_rata_rata": 0.9958,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 7,
+      "nilai": 9463875000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pengadaan Sapi Peranakan Ongole dan Konsentrat",
+      "agency_id": "ag-0009",
+      "nilai": 3282350000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Ternak Sapi Limousine dan Konsentrat",
+      "agency_id": "ag-0009",
+      "nilai": 1835130000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Ternak Sapi Peranakan Brahman",
+      "agency_id": "ag-0009",
+      "nilai": 1288560000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Ternak Sapi Peranakan Onggole",
+      "agency_id": "ag-0009",
+      "nilai": 1156990000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengadaan Bibit Ternak Sapi Peranakan Limousine Betina",
+      "agency_id": "ag-0009",
+      "nilai": 1101375000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan  ternak sapi peranakan Simmental/Limaousine",
+      "agency_id": "ag-0009",
+      "nilai": 409600000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Ternak Kerbau",
+      "agency_id": "ag-0009",
+      "nilai": 389870000,
+      "tahun": 2021
+    }
+  ]
+}

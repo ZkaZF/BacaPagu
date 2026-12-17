@@ -1,50 +1,76 @@
 {
   "id": "vd-1188",
-  "nama": "CV. TIRTA AISH ABADI",
-  "n_kontrak": 4,
-  "total_nilai": 1760572916,
-  "rasio_rata_rata": 0.8896,
+  "nama": "CV DANI",
+  "n_kontrak": 15,
+  "total_nilai": 15828938487,
+  "rasio_rata_rata": 0.977,
   "instansi": [
     {
-      "agency_id": "ag-0011",
-      "n": 2,
-      "nilai": 1058308034
-    },
-    {
-      "agency_id": "ag-0003",
-      "n": 1,
-      "nilai": 519618868
-    },
-    {
-      "agency_id": "ag-0033",
-      "n": 1,
-      "nilai": 182646014
+      "agency_id": "ag-0009",
+      "n": 15,
+      "nilai": 15828938487
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Jetis Kecamatan Jaten",
-      "agency_id": "ag-0011",
-      "nilai": 543392096,
+      "nama": "Pengadaan  ternak sapi peranakan onggole (PO)",
+      "agency_id": "ag-0009",
+      "nilai": 5225940000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Sapi Peranakan Limousine",
+      "agency_id": "ag-0009",
+      "nilai": 3423800000,
       "tahun": 2023
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Ujungnegoro Kec. Kandeman Kab. Batang",
-      "agency_id": "ag-0003",
-      "nilai": 519618868,
-      "tahun": 2023
+      "nama": "Pengadaan Bibit Ternak Sapi Peranakan Simmental Betina",
+      "agency_id": "ag-0009",
+      "nilai": 990000000,
+      "tahun": 2020
     },
     {
-      "nama": "Peningkatan SPAM Jaringan Perpipaan Desa Alastuwo Kecamatan Kebakkramat",
-      "agency_id": "ag-0011",
-      "nilai": 514915938,
-      "tahun": 2023
+      "nama": "Pengadaan Sapi Peranakan Limousine Betina (APBD Perubahan 2022)",
+      "agency_id": "ag-0009",
+      "nilai": 864300000,
+      "tahun": 2022
     },
     {
-      "nama": "Pembangunan / Pengembangan SPAM / Sarpras Jl. Griya Mijen Asri RT.07 RW.04 Kel. Wonolopo Kec. Mijen Kota Semarang",
-      "agency_id": "ag-0033",
-      "nilai": 182646014,
-      "tahun": 2023
+      "nama": "Pembangunan IPAL rumah potong hewan Getasrejo",
+      "agency_id": "ag-0009",
+      "nilai": 773066438,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan bibit sapi Peranakan Ongole, Obat dan Pakan Ternak",
+      "agency_id": "ag-0009",
+      "nilai": 753815700,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pengadaan sapi peranakan simmental betina dan konsentrat",
+      "agency_id": "ag-0009",
+      "nilai": 585395000,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan TPS 3R",
+      "agency_id": "ag-0009",
+      "nilai": 578775183,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rehabilitasi ruang kelas dengan tingkat kerusakan minimal sedang beserta perabotnya (DAK FISIK) SMP SMPN 2 Tanggungharjo",
+      "agency_id": "ag-0009",
+      "nilai": 468288233,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengadaan Bibit Ternak Sapi Peranakan Brahman Betina dan Anting Ternak",
+      "agency_id": "ag-0009",
+      "nilai": 451774400,
+      "tahun": 2019
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "vd-1879",
+  "nama": "CV. KARINA",
+  "n_kontrak": 4,
+  "total_nilai": 7123136562,
+  "rasio_rata_rata": 0.9749,
+  "instansi": [
+    {
+      "agency_id": "ag-0004",
+      "n": 4,
+      "nilai": 7123136562
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Cabak - Bleboh Kec. Jiken",
+      "agency_id": "ag-0004",
+      "nilai": 4687107188,
+      "tahun": 2022
+    },
+    {
+      "nama": "peningkatan jalan medang - jatirejo",
+      "agency_id": "ag-0004",
+      "nilai": 1317229743,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jalan Jepon - Bogorejo - Jambetelu",
+      "agency_id": "ag-0004",
+      "nilai": 668246890,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Pakis - Bangsri",
+      "agency_id": "ag-0004",
+      "nilai": 450552741,
+      "tahun": 2023
+    }
+  ]
+}

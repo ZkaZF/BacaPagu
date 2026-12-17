@@ -1,0 +1,64 @@
+{
+  "id": "vd-1231",
+  "nama": "CV. DEWATA TEKNIK",
+  "n_kontrak": 8,
+  "total_nilai": 4882059827,
+  "rasio_rata_rata": 0.9208,
+  "instansi": [
+    {
+      "agency_id": "ag-0001",
+      "n": 8,
+      "nilai": 4882059827
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jalan Ruas Jalan Medayu - Sigeblog",
+      "agency_id": "ag-0001",
+      "nilai": 1871154000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Tinggar",
+      "agency_id": "ag-0001",
+      "nilai": 635094080,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Krangean II Desa Pandansari Kec. Wanayasa",
+      "agency_id": "ag-0001",
+      "nilai": 490369995,
+      "tahun": 2020
+    },
+    {
+      "nama": "Talud dan Drainase jalan Ruas Jalan Ratamba - Sumber",
+      "agency_id": "ag-0001",
+      "nilai": 414808770,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peningkatan Jaringan Irigasi DI. Gemawang III Desa Sokayasa Kec. Banjarnegara Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 396809727,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Palet II Desa Argasoka Kec. Banjarnegara Kab. Banjarnegara",
+      "agency_id": "ag-0001",
+      "nilai": 396633912,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rehabilitasi Jaringan Irigasi Kayim III",
+      "agency_id": "ag-0001",
+      "nilai": 389693895,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Ruang Perpustakaan SMPN 1 Bawang",
+      "agency_id": "ag-0001",
+      "nilai": 287495448,
+      "tahun": 2022
+    }
+  ]
+}

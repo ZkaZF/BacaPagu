@@ -1,34 +1,84 @@
 {
   "id": "vd-1593",
-  "nama": "PT.TRISUKSES PERMATA",
-  "n_kontrak": 3,
-  "total_nilai": 712539806,
-  "rasio_rata_rata": 0.9416,
+  "nama": "CV.GUPALA",
+  "n_kontrak": 8,
+  "total_nilai": 4470501200,
+  "rasio_rata_rata": 0.8409,
   "instansi": [
     {
-      "agency_id": "ag-0007",
+      "agency_id": "ag-0036",
       "n": 3,
-      "nilai": 712539806
+      "nilai": 3165243600
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 2,
+      "nilai": 703469800
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 1,
+      "nilai": 222840000
+    },
+    {
+      "agency_id": "ag-0009",
+      "n": 1,
+      "nilai": 199337600
+    },
+    {
+      "agency_id": "ag-0012",
+      "n": 1,
+      "nilai": 179610200
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pengadaan Perabot Pembangunan ruang laboratorium komputer SMP Swasta (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 281047524,
-      "tahun": 2023
+      "nama": "Pengadaan Mesin Perajang Tembakau",
+      "agency_id": "ag-0036",
+      "nilai": 1759335600,
+      "tahun": 2019
     },
     {
-      "nama": "Pengadaan Perabot Pembangunan Ruang Laboratorium Komputer SD Wilayah Timur (DAK)",
-      "agency_id": "ag-0007",
-      "nilai": 225126408,
-      "tahun": 2023
+      "nama": "Belanja Modal Pengadaan Peralatan dan Mesin BLUD - Tender Paket 1 BM Peralatan Kantor Lainnya",
+      "agency_id": "ag-0036",
+      "nilai": 1045029000,
+      "tahun": 2021
     },
     {
-      "nama": "Pengadaan Perabot Pembangunan Ruang Laboratorium Komputer SD Wilayah Barat (DAK)",
+      "nama": "Belanja Alat Tulis Kantor - DAK (kertas HVS)",
+      "agency_id": "ag-0019",
+      "nilai": 398402400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Gamelan Slendro Pelog Seperangkat Gamelan Bahan Perunggu SMK Boarding di Pati (LS)",
+      "agency_id": "ag-0036",
+      "nilai": 360879000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Peralatan Pendidikan TIK untuk SKB dan Pengadaan Media Pendidikan",
+      "agency_id": "ag-0019",
+      "nilai": 305067400,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengadaan Mesin Jahit",
       "agency_id": "ag-0007",
-      "nilai": 206365874,
-      "tahun": 2023
+      "nilai": 222840000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Penyediaan Bahan/Material (Alat Tulis Kantor dan Kertas Cover)",
+      "agency_id": "ag-0009",
+      "nilai": 199337600,
+      "tahun": 2021
+    },
+    {
+      "nama": "BELANJA MICROPHONE",
+      "agency_id": "ag-0012",
+      "nilai": 179610200,
+      "tahun": 2021
     }
   ]
 }

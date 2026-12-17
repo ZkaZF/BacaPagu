@@ -1,0 +1,46 @@
+{
+  "id": "vd-4399",
+  "nama": "PANCA SAKTI",
+  "n_kontrak": 5,
+  "total_nilai": 3850145000,
+  "rasio_rata_rata": 0.9037,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 5,
+      "nilai": 3850145000
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas/ Penambahan Ruang Puskesmas Gatak (DBHCHT)",
+      "agency_id": "ag-0025",
+      "nilai": 1920372000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Gedung Sekolah SMPN 1 Baki",
+      "agency_id": "ag-0025",
+      "nilai": 981160000,
+      "tahun": 2019
+    },
+    {
+      "nama": "Penyediaan sarana dan prasarana pengelolaan persampahan di TPA/TPST/SPA kabupaten/kota-Belanja Hibah barang kepada badan dan lembaga nirlaba, sukarela bersifat sosial kemasyarakatan  Barokah Sejahtera Jalan Palagan Tentara Pelajar Sanggrahan (Bangunan TPS3R)",
+      "agency_id": "ag-0025",
+      "nilai": 444266000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Rehabilitasi Jalan Menggah - Mondokan, Kec. Polokarto",
+      "agency_id": "ag-0025",
+      "nilai": 298108000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Rehabilitasi ruang laboratorium IPA rusak sedang beserta perabotnya SMP Negeri 6 Sukoharjo (DAK)",
+      "agency_id": "ag-0025",
+      "nilai": 206239000,
+      "tahun": 2022
+    }
+  ]
+}

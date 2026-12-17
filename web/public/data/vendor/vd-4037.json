@@ -1,0 +1,34 @@
+{
+  "id": "vd-4037",
+  "nama": "DANTA PERKASA KEBUMEN",
+  "n_kontrak": 3,
+  "total_nilai": 8909703985,
+  "rasio_rata_rata": 0.8533,
+  "instansi": [
+    {
+      "agency_id": "ag-0012",
+      "n": 3,
+      "nilai": 8909703985
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Puskesmas Gombong II",
+      "agency_id": "ag-0012",
+      "nilai": 3985300000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Pembangunan Gedung Kantor Unit Metrologi Legal",
+      "agency_id": "ag-0012",
+      "nilai": 2568668708,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Puskesmas Karanggayam II",
+      "agency_id": "ag-0012",
+      "nilai": 2355735277,
+      "tahun": 2019
+    }
+  ]
+}

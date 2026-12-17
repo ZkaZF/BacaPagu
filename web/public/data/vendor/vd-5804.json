@@ -1,0 +1,58 @@
+{
+  "id": "vd-5804",
+  "nama": "TERBIT MULYA ABADI",
+  "n_kontrak": 7,
+  "total_nilai": 3710104848,
+  "rasio_rata_rata": 0.9588,
+  "instansi": [
+    {
+      "agency_id": "ag-0021",
+      "n": 7,
+      "nilai": 3710104848
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirto Bening)",
+      "agency_id": "ag-0021",
+      "nilai": 934961186,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perkotaan (BP-SPAMS Tirta Mulya)",
+      "agency_id": "ag-0021",
+      "nilai": 893661390,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Wadas Kecamatan Bener",
+      "agency_id": "ag-0021",
+      "nilai": 557137675,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Keburusan, Kec. Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 449941310,
+      "tahun": 2023
+    },
+    {
+      "nama": "Revitalisasi SDN Ngargosari",
+      "agency_id": "ag-0021",
+      "nilai": 403208220,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perdesaan Desa Blimbing Kecamatan Bruno",
+      "agency_id": "ag-0021",
+      "nilai": 247868162,
+      "tahun": 2022
+    },
+    {
+      "nama": "Perluasan SPAM Jaringan Perpipaan di Kawasan Perkotaan Desa Waru, Kec. Pituruh",
+      "agency_id": "ag-0021",
+      "nilai": 223326905,
+      "tahun": 2023
+    }
+  ]
+}

@@ -1,34 +1,46 @@
 {
   "id": "vd-0263",
-  "nama": "CV BERKAH WIJAYA",
-  "n_kontrak": 3,
-  "total_nilai": 14967732567,
-  "rasio_rata_rata": 0.9578,
+  "nama": "CV. ADHI WAHYU PRATAMA",
+  "n_kontrak": 5,
+  "total_nilai": 6539867472,
+  "rasio_rata_rata": 0.8589,
   "instansi": [
     {
-      "agency_id": "ag-0016",
-      "n": 3,
-      "nilai": 14967732567
+      "agency_id": "ag-0033",
+      "n": 5,
+      "nilai": 6539867472
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Pembangunan Gedung Kantor Kecamatan Srumbung",
-      "agency_id": "ag-0016",
-      "nilai": 6681780827,
-      "tahun": 2023
+      "nama": "Lanjutan Pembangunan SMP 1",
+      "agency_id": "ag-0033",
+      "nilai": 2725518665,
+      "tahun": 2020
     },
     {
-      "nama": "Peningkatan Jalan Jambu - Krambetan, Dsn Demesan, Girirejo, Tempuran",
-      "agency_id": "ag-0016",
-      "nilai": 5460675800,
-      "tahun": 2023
+      "nama": "Belanja Konstruksi Pemb. Lap. Olahraga Kecamatan Paket 4",
+      "agency_id": "ag-0033",
+      "nilai": 1497802297,
+      "tahun": 2019
     },
     {
-      "nama": "Peningkatan Jalan Prebutan - Salamsari",
-      "agency_id": "ag-0016",
-      "nilai": 2825275940,
-      "tahun": 2023
+      "nama": "Renovasi Ruang Komisi",
+      "agency_id": "ag-0033",
+      "nilai": 1430157530,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemeliharaan dan Perawatan Taman Wilayah III",
+      "agency_id": "ag-0033",
+      "nilai": 451900948,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pemelliharaan kebersihan gedung B,C dan D",
+      "agency_id": "ag-0033",
+      "nilai": 434488032,
+      "tahun": 2019
     }
   ]
 }

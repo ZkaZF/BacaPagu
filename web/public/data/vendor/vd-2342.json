@@ -1,0 +1,39 @@
+{
+  "id": "vd-2342",
+  "nama": "CV. Mega Bintang",
+  "n_kontrak": 3,
+  "total_nilai": 3819297619,
+  "rasio_rata_rata": 0.9109,
+  "instansi": [
+    {
+      "agency_id": "ag-0025",
+      "n": 1,
+      "nilai": 2194579790
+    },
+    {
+      "agency_id": "ag-0024",
+      "n": 2,
+      "nilai": 1624717829
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Rehabilitasi Jalan Langkap - Sanggang",
+      "agency_id": "ag-0025",
+      "nilai": 2194579790,
+      "tahun": 2019
+    },
+    {
+      "nama": "Rekonstruksi Jalan Brambang - Wonorejo (Lanjutan)",
+      "agency_id": "ag-0024",
+      "nilai": 814556186,
+      "tahun": 2021
+    },
+    {
+      "nama": "Rekonstruksi Jalan Bukuran - Sangiran",
+      "agency_id": "ag-0024",
+      "nilai": 810161643,
+      "tahun": 2020
+    }
+  ]
+}

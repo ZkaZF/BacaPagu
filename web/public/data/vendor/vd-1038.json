@@ -1,21 +1,105 @@
 {
   "id": "vd-1038",
-  "nama": "CV. Samudra Inti Perkasa",
-  "n_kontrak": 1,
-  "total_nilai": 4984916714,
-  "rasio_rata_rata": 0.997,
+  "nama": "CV. CAHAYA KONSULTAN",
+  "n_kontrak": 22,
+  "total_nilai": 9315081901,
+  "rasio_rata_rata": 0.9333,
   "instansi": [
     {
-      "agency_id": "ag-0013",
+      "agency_id": "ag-0036",
+      "n": 8,
+      "nilai": 5761084980
+    },
+    {
+      "agency_id": "ag-0023",
+      "n": 6,
+      "nilai": 1203682984
+    },
+    {
+      "agency_id": "ag-0029",
+      "n": 3,
+      "nilai": 1185008250
+    },
+    {
+      "agency_id": "ag-0033",
       "n": 1,
-      "nilai": 4984916714
+      "nilai": 397026687
+    },
+    {
+      "agency_id": "ag-0019",
+      "n": 1,
+      "nilai": 356840000
+    },
+    {
+      "agency_id": "ag-0007",
+      "n": 2,
+      "nilai": 297369000
+    },
+    {
+      "agency_id": "ag-0021",
+      "n": 1,
+      "nilai": 114070000
     }
   ],
   "paket_terbesar": [
     {
-      "nama": "Rekonstruksi Jalan Getas - Kaliputih Kec. Singorojo Kab. Kendal",
-      "agency_id": "ag-0013",
-      "nilai": 4984916714,
+      "nama": "Pengawasan Pembangunan Jalan Bandungsari - Salem - Bts. Kab. Brebes (Relokasi)",
+      "agency_id": "ag-0036",
+      "nilai": 902480700,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 858192500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Purwodadi",
+      "agency_id": "ag-0036",
+      "nilai": 851854300,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Peningkatan Jalan Bidang Pelaksana Jalan Wilayah Barat 1",
+      "agency_id": "ag-0036",
+      "nilai": 708277350,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Magelang",
+      "agency_id": "ag-0036",
+      "nilai": 702982500,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Fisik DAK",
+      "agency_id": "ag-0036",
+      "nilai": 680229090,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pengawasan Jalan dan Jembatan BPJ Wilayah Pekalongan",
+      "agency_id": "ag-0036",
+      "nilai": 610276040,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengawasan Penggantian Jembatan Dengkeng",
+      "agency_id": "ag-0036",
+      "nilai": 446792500,
+      "tahun": 2020
+    },
+    {
+      "nama": "Konsultan Pengawas Rehab /Pemeliharaan Berkala Jalan Sapuran - Kaliwiro (129)",
+      "agency_id": "ag-0029",
+      "nilai": 436668450,
+      "tahun": 2022
+    },
+    {
+      "nama": "Konsutan Pengawas Rehabilitasi/Pemeliharaan Berkala Jalan Kaliwiro - Wadaslintang (191)",
+      "agency_id": "ag-0029",
+      "nilai": 429159300,
       "tahun": 2023
     }
   ]

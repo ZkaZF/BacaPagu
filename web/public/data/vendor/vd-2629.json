@@ -1,0 +1,81 @@
+{
+  "id": "vd-2629",
+  "nama": "CV.NUGRAHA SAMODRA SAKTI",
+  "n_kontrak": 16,
+  "total_nilai": 7205988596,
+  "rasio_rata_rata": 0.9689,
+  "instansi": [
+    {
+      "agency_id": "ag-0024",
+      "n": 15,
+      "nilai": 6915343250
+    },
+    {
+      "agency_id": "ag-0011",
+      "n": 1,
+      "nilai": 290645346
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Belanja Hibah Barang kepada Badan dan Lembaga yang Bersifat Nirlaba, Sukarela dan Sosial yang Dibentuk Berdasarkan Peraturan Perundang-Undangan (Perluasan SPAM Jaringan Perpipaan Pengembangan Jaringan Distribusi dan Sambungan Rumah (SR) Desa Kandangsapi, Kecamatan Jenar)",
+      "agency_id": "ag-0024",
+      "nilai": 694894000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Modal Jalan, Irigasi dan Jaringan - Pengadaan Instalasi Air Minum / Air Bersih Lain - lain ( Instalasi Air Bersih )",
+      "agency_id": "ag-0024",
+      "nilai": 615138107,
+      "tahun": 2020
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Kecik, Kecamatan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 555565000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Wonorejo, Kecamatan Kalijambe",
+      "agency_id": "ag-0024",
+      "nilai": 555531000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Gading, Kecamatan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 551790000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Gawan, Kecamatan tanon",
+      "agency_id": "ag-0024",
+      "nilai": 542600000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan SPAM Jaringan Perpipaan Uprating Instalasi Pengolahan Air (IPA)/Penambahan Sumur Dalam Terlindungi/Broncaptering Desa Karangtalun, Kecamtan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 536754000,
+      "tahun": 2023
+    },
+    {
+      "nama": "Pembangunan Tambahan Sumur Dalam Kapasitas 1,5 liter/detik Desa Jono, Kecamatan Tanon",
+      "agency_id": "ag-0024",
+      "nilai": 393388456,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Saren, Kecamatan Kalijambe",
+      "agency_id": "ag-0024",
+      "nilai": 388515710,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan SPAM Jaringan Perpipaan - Tematik Penanggulangan Kemiskinan Pembangunan Sumur Dalam Terlindungi Desa Ngrombo, Kecamatan Plupuh",
+      "agency_id": "ag-0024",
+      "nilai": 388427270,
+      "tahun": 2021
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vd-3002",
+  "nama": "CV. PUTRA TUNGGAL",
+  "n_kontrak": 5,
+  "total_nilai": 21095317087,
+  "rasio_rata_rata": 0.888,
+  "instansi": [
+    {
+      "agency_id": "ag-0028",
+      "n": 3,
+      "nilai": 20470590082
+    },
+    {
+      "agency_id": "ag-0014",
+      "n": 2,
+      "nilai": 624727005
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Pembangunan Jalan Kepuhsari - Pijiharjo  Kecamatan Manyaran Kabupaten Wonogiri",
+      "agency_id": "ag-0028",
+      "nilai": 8446013082,
+      "tahun": 2022
+    },
+    {
+      "nama": "Pembangunan Jalan Batuwarno - Karangtengah Kecamatan Batuwarno/ Karangtengah (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 6436328000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Jalan Pracimantoro - Gambirmanis Kecamatan Pracimantoro (Dana APBD)",
+      "agency_id": "ag-0028",
+      "nilai": 5588249000,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pemeliharaan Rutin Jalan Paket 13",
+      "agency_id": "ag-0014",
+      "nilai": 455558000,
+      "tahun": 2022
+    },
+    {
+      "nama": "Belanja Jaringan Irigasi Paket VI",
+      "agency_id": "ag-0014",
+      "nilai": 169169005,
+      "tahun": 2019
+    }
+  ]
+}

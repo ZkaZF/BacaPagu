@@ -1,0 +1,68 @@
+{
+  "id": "vd-1221",
+  "nama": "CV.DELTA KARYA",
+  "n_kontrak": 7,
+  "total_nilai": 3915118761,
+  "rasio_rata_rata": 0.8958,
+  "instansi": [
+    {
+      "agency_id": "ag-0002",
+      "n": 3,
+      "nilai": 1546472765
+    },
+    {
+      "agency_id": "ag-0036",
+      "n": 2,
+      "nilai": 1427463092
+    },
+    {
+      "agency_id": "ag-0010",
+      "n": 2,
+      "nilai": 941182904
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Perbaikan dan Pembangunan Prasarana dan Sarana Irigasi DI Cijalu Kab. Cilacap",
+      "agency_id": "ag-0036",
+      "nilai": 1052870377,
+      "tahun": 2023
+    },
+    {
+      "nama": "Peningkatan Jalan Baseh - Peninis",
+      "agency_id": "ag-0002",
+      "nilai": 895492386,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Saluran Drainase Jalan Suwawal - Slagi (BANPROV)",
+      "agency_id": "ag-0010",
+      "nilai": 746292099,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pembangunan Gedung Pertemuan / Mess CDK Wilayah VI",
+      "agency_id": "ag-0036",
+      "nilai": 374592715,
+      "tahun": 2022
+    },
+    {
+      "nama": ",Rehabilitasi Ruang Kelas SDN Banjarsari Kidul",
+      "agency_id": "ag-0002",
+      "nilai": 371939579,
+      "tahun": 2022
+    },
+    {
+      "nama": "Drainase tertutup jalan lingkungan, RT 4 RW 4 pasir kidul, Kab. Banyumas, PurwokertoBarat, Pasir Kidul",
+      "agency_id": "ag-0002",
+      "nilai": 279040800,
+      "tahun": 2021
+    },
+    {
+      "nama": "Pengadaan Rehabilitasi ruang laboratorium Ilmu pengetahuan alam (IPA)  SMPN 2 Kalinyamatan (DAK 2022)",
+      "agency_id": "ag-0010",
+      "nilai": 194890805,
+      "tahun": 2022
+    }
+  ]
+}

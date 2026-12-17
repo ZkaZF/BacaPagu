@@ -1,0 +1,46 @@
+{
+  "id": "vd-3923",
+  "nama": "CV.WARINGIN",
+  "n_kontrak": 5,
+  "total_nilai": 1761531654,
+  "rasio_rata_rata": 0.9743,
+  "instansi": [
+    {
+      "agency_id": "ag-0009",
+      "n": 5,
+      "nilai": 1761531654
+    }
+  ],
+  "paket_terbesar": [
+    {
+      "nama": "Peningkatan Jl. Dalam Kota Gubug R.304",
+      "agency_id": "ag-0009",
+      "nilai": 479912418,
+      "tahun": 2020
+    },
+    {
+      "nama": "Pembangunan Talud Ruas Jalan Lebak   Lebengjumuk Kec, Grobogan",
+      "agency_id": "ag-0009",
+      "nilai": 383505499,
+      "tahun": 2019
+    },
+    {
+      "nama": "Pembangunan Drainase Dalam Kota Geyer Kec. Geyer",
+      "agency_id": "ag-0009",
+      "nilai": 361790385,
+      "tahun": 2021
+    },
+    {
+      "nama": "Peningkatan Jl. Bago   Randurejo R. 228",
+      "agency_id": "ag-0009",
+      "nilai": 284444885,
+      "tahun": 2019
+    },
+    {
+      "nama": "PEMBANGUNAN RUANG PERPUSTAKAAN SDN 1 PULUTAN KEC. PENAWANGAN,REHABILITASI RUANG GURU SDN 1 PULUTAN KEC. PENAWANGAN",
+      "agency_id": "ag-0009",
+      "nilai": 251878467,
+      "tahun": 2021
+    }
+  ]
+}
