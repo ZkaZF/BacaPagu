@@ -5,19 +5,19 @@
   "wilayah": "Jawa Tengah",
   "n_paket": 606,
   "total_nilai": 653333864775,
-  "skor": 16,
+  "skor": 0,
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.0367,
+      "nilai": 0.2084,
       "skor": 0.0,
-      "n": 606,
+      "n": 13,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.3531,
-      "skor": 0.3828,
-      "n": 606,
+      "nilai": 0.0,
+      "skor": 0.0,
+      "n": 13,
       "status": "ok"
     },
     "peserta_tunggal": {

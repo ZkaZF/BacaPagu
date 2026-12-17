@@ -5,9 +5,9 @@
       "type": "agency",
       "label": "Pemda Kabupaten Banjarnegara",
       "value": 922840573517,
-      "tingkat": "rendah",
-      "x": 119.0,
-      "y": 459.8
+      "tingkat": "sedang",
+      "x": -19.8,
+      "y": 411.1
     },
     {
       "id": "ag-0002",
@@ -15,8 +15,8 @@
       "label": "Pemda Kabupaten Banyumas",
       "value": 1129570198664,
       "tingkat": "rendah",
-      "x": 444.6,
-      "y": 312.1
+      "x": 397.1,
+      "y": 248.3
     },
     {
       "id": "ag-0003",
@@ -24,8 +24,8 @@
       "label": "Pemda Kabupaten Batang",
       "value": 433526421566,
       "tingkat": "rendah",
-      "x": -104.9,
-      "y": -167.0
+      "x": -72.3,
+      "y": -195.6
     },
     {
       "id": "ag-0004",
@@ -33,8 +33,8 @@
       "label": "Pemda Kabupaten Blora",
       "value": 1186802038284,
       "tingkat": "rendah",
-      "x": -478.2,
-      "y": -23.2
+      "x": -418.8,
+      "y": -9.8
     },
     {
       "id": "ag-0005",
@@ -42,8 +42,8 @@
       "label": "Pemda Kabupaten Boyolali",
       "value": 1301987424399,
       "tingkat": "rendah",
-      "x": 570.1,
-      "y": -219.9
+      "x": 307.4,
+      "y": 468.2
     },
     {
       "id": "ag-0006",
@@ -51,8 +51,8 @@
       "label": "Pemda Kabupaten Brebes",
       "value": 900974113343,
       "tingkat": "rendah",
-      "x": -307.8,
-      "y": 430.0
+      "x": -262.1,
+      "y": 352.4
     },
     {
       "id": "ag-0007",
@@ -60,17 +60,17 @@
       "label": "Pemda Kabupaten Cilacap",
       "value": 1523730322798,
       "tingkat": "rendah",
-      "x": 362.4,
-      "y": 4.2
+      "x": 318.8,
+      "y": -71.9
     },
     {
       "id": "ag-0008",
       "type": "agency",
       "label": "Pemda Kabupaten Demak",
       "value": 932240908369,
-      "tingkat": "sedang",
-      "x": -297.0,
-      "y": -159.8
+      "tingkat": "tinggi",
+      "x": -261.0,
+      "y": -131.6
     },
     {
       "id": "ag-0009",
@@ -78,8 +78,8 @@
       "label": "Pemda Kabupaten Grobogan",
       "value": 1040281526710,
       "tingkat": "rendah",
-      "x": -278.2,
-      "y": -7.1
+      "x": -236.8,
+      "y": -38.4
     },
     {
       "id": "ag-0010",
@@ -87,8 +87,8 @@
       "label": "Pemda Kabupaten Jepara",
       "value": 653333864775,
       "tingkat": "rendah",
-      "x": -11.9,
-      "y": -387.6
+      "x": 217.1,
+      "y": -186.0
     },
     {
       "id": "ag-0011",
@@ -96,17 +96,17 @@
       "label": "Pemda Kabupaten Karanganyar",
       "value": 577832952067,
       "tingkat": "rendah",
-      "x": 293.4,
-      "y": 44.8
+      "x": 183.0,
+      "y": 152.0
     },
     {
       "id": "ag-0012",
       "type": "agency",
       "label": "Pemda Kabupaten Kebumen",
       "value": 543104727748,
-      "tingkat": "rendah",
-      "x": 323.0,
-      "y": -241.3
+      "tingkat": null,
+      "x": 235.3,
+      "y": -266.8
     },
     {
       "id": "ag-0013",
@@ -114,8 +114,8 @@
       "label": "Pemda Kabupaten Kendal",
       "value": 710890554479,
       "tingkat": "rendah",
-      "x": -298.3,
-      "y": 39.2
+      "x": -252.3,
+      "y": -28.6
     },
     {
       "id": "ag-0014",
@@ -123,8 +123,8 @@
       "label": "Pemda Kabupaten Klaten",
       "value": 977723488826,
       "tingkat": "rendah",
-      "x": -182.6,
-      "y": 194.2
+      "x": -171.1,
+      "y": 145.1
     },
     {
       "id": "ag-0015",
@@ -132,8 +132,8 @@
       "label": "Pemda Kabupaten Kudus",
       "value": 536875009300,
       "tingkat": "rendah",
-      "x": -290.1,
-      "y": -179.3
+      "x": -240.1,
+      "y": -200.1
     },
     {
       "id": "ag-0016",
@@ -141,8 +141,8 @@
       "label": "Pemda Kabupaten Magelang",
       "value": 616543350528,
       "tingkat": "rendah",
-      "x": 225.2,
-      "y": -205.3
+      "x": 177.4,
+      "y": -220.6
     },
     {
       "id": "ag-0017",
@@ -150,17 +150,17 @@
       "label": "Pemda Kabupaten Pati",
       "value": 593051773755,
       "tingkat": "rendah",
-      "x": -342.9,
-      "y": -68.5
+      "x": -300.8,
+      "y": -42.6
     },
     {
       "id": "ag-0018",
       "type": "agency",
       "label": "Pemda Kabupaten Pekalongan",
       "value": 756129753822,
-      "tingkat": "rendah",
-      "x": 255.3,
-      "y": 26.4
+      "tingkat": "sedang",
+      "x": 215.3,
+      "y": 104.4
     },
     {
       "id": "ag-0019",
@@ -168,8 +168,8 @@
       "label": "Pemda Kabupaten Pemalang",
       "value": 600204467716,
       "tingkat": "rendah",
-      "x": 80.7,
-      "y": -187.1
+      "x": -23.5,
+      "y": -194.4
     },
     {
       "id": "ag-0020",
@@ -177,17 +177,17 @@
       "label": "Pemda Kabupaten Purbalingga",
       "value": 508535511557,
       "tingkat": "rendah",
-      "x": 319.2,
-      "y": 125.8
+      "x": 265.9,
+      "y": 126.7
     },
     {
       "id": "ag-0021",
       "type": "agency",
       "label": "Pemda Kabupaten Purworejo",
       "value": 1110463905117,
-      "tingkat": "rendah",
-      "x": -361.6,
-      "y": -630.2
+      "tingkat": "sedang",
+      "x": -185.6,
+      "y": -658.0
     },
     {
       "id": "ag-0022",
@@ -195,8 +195,8 @@
       "label": "Pemda Kabupaten Rembang",
       "value": 427010970978,
       "tingkat": "rendah",
-      "x": -524.7,
-      "y": 127.3
+      "x": -453.2,
+      "y": 84.4
     },
     {
       "id": "ag-0023",
@@ -204,8 +204,8 @@
       "label": "Pemda Kabupaten Semarang",
       "value": 713116042839,
       "tingkat": "rendah",
-      "x": -144.3,
-      "y": 13.7
+      "x": -44.1,
+      "y": -9.8
     },
     {
       "id": "ag-0024",
@@ -213,8 +213,8 @@
       "label": "Pemda Kabupaten Sragen",
       "value": 976574242040,
       "tingkat": "rendah",
-      "x": -263.0,
-      "y": 96.6
+      "x": -261.0,
+      "y": 144.8
     },
     {
       "id": "ag-0025",
@@ -222,8 +222,8 @@
       "label": "Pemda Kabupaten Sukoharjo",
       "value": 703382331262,
       "tingkat": "rendah",
-      "x": 76.8,
-      "y": 68.2
+      "x": 61.6,
+      "y": -4.1
     },
     {
       "id": "ag-0026",
@@ -231,8 +231,8 @@
       "label": "Pemda Kabupaten Tegal",
       "value": 605930113378,
       "tingkat": "rendah",
-      "x": 304.7,
-      "y": 198.5
+      "x": 285.1,
+      "y": -31.9
     },
     {
       "id": "ag-0027",
@@ -240,8 +240,8 @@
       "label": "Pemda Kabupaten Temanggung",
       "value": 608359440609,
       "tingkat": "rendah",
-      "x": 239.8,
-      "y": 178.0
+      "x": 297.2,
+      "y": 16.1
     },
     {
       "id": "ag-0028",
@@ -249,8 +249,8 @@
       "label": "Pemda Kabupaten Wonogiri",
       "value": 1341888578154,
       "tingkat": "rendah",
-      "x": 144.6,
-      "y": 335.8
+      "x": 25.3,
+      "y": 360.4
     },
     {
       "id": "ag-0029",
@@ -258,8 +258,8 @@
       "label": "Pemda Kabupaten Wonosobo",
       "value": 690695848283,
       "tingkat": "rendah",
-      "x": -149.6,
-      "y": -221.3
+      "x": -220.4,
+      "y": -165.2
     },
     {
       "id": "ag-0030",
@@ -267,8 +267,8 @@
       "label": "Pemda Kota Magelang",
       "value": 356334636396,
       "tingkat": "rendah",
-      "x": -146.3,
-      "y": 259.9
+      "x": -189.1,
+      "y": 174.2
     },
     {
       "id": "ag-0031",
@@ -276,8 +276,8 @@
       "label": "Pemda Kota Pekalongan",
       "value": 339766912740,
       "tingkat": "rendah",
-      "x": -34.1,
-      "y": 295.5
+      "x": 166.0,
+      "y": 134.7
     },
     {
       "id": "ag-0032",
@@ -285,8 +285,8 @@
       "label": "Pemda Kota Salatiga",
       "value": 425453545540,
       "tingkat": "rendah",
-      "x": 9.0,
-      "y": -69.7
+      "x": 62.5,
+      "y": -38.1
     },
     {
       "id": "ag-0033",
@@ -294,8 +294,8 @@
       "label": "Pemda Kota Semarang",
       "value": 1647409717197,
       "tingkat": "rendah",
-      "x": -208.7,
-      "y": 181.8
+      "x": 16.8,
+      "y": -65.0
     },
     {
       "id": "ag-0034",
@@ -303,17 +303,17 @@
       "label": "Pemda Kota Surakarta",
       "value": 1544324823708,
       "tingkat": "rendah",
-      "x": -59.2,
-      "y": 328.0
+      "x": -91.0,
+      "y": 276.7
     },
     {
       "id": "ag-0035",
       "type": "agency",
       "label": "Pemda Kota Tegal",
       "value": 368873922912,
-      "tingkat": "rendah",
-      "x": -36.3,
-      "y": 235.0
+      "tingkat": "sedang",
+      "x": -18.9,
+      "y": 142.9
     },
     {
       "id": "ag-0036",
@@ -321,2920 +321,2920 @@
       "label": "Pemda Provinsi Jawa Tengah",
       "value": 5612608617276,
       "tingkat": "rendah",
-      "x": 7.6,
-      "y": -222.3
+      "x": 1.4,
+      "y": -210.3
     },
     {
       "id": "vd-0014",
       "type": "vendor",
       "label": "ADHI TAMA SEJAHTERA",
       "value": 46505118471,
-      "x": -345.0,
-      "y": 636.8
+      "x": -445.8,
+      "y": 455.0
     },
     {
       "id": "vd-0018",
       "type": "vendor",
       "label": "ADIKARYA PUTRA CISADANE",
       "value": 66516633722,
-      "x": -586.4,
-      "y": -922.8
+      "x": -291.3,
+      "y": -988.6
     },
     {
       "id": "vd-0058",
       "type": "vendor",
       "label": "Aneka Tata Sarana",
       "value": 50045600911,
-      "x": -721.9,
-      "y": -14.3
+      "x": -629.1,
+      "y": 28.6
     },
     {
       "id": "vd-0063",
       "type": "vendor",
       "label": "ANIKATAMA WIRAPERKASA",
       "value": 35968408158,
-      "x": -171.9,
-      "y": -633.4
+      "x": -114.0,
+      "y": -575.0
     },
     {
       "id": "vd-0089",
       "type": "vendor",
       "label": "ARTA SARANA TEKNIK",
       "value": 14530060279,
-      "x": 634.0,
-      "y": -521.3
+      "x": 513.8,
+      "y": -533.6
     },
     {
       "id": "vd-0109",
       "type": "vendor",
       "label": "Bahtera Putra Makmur",
       "value": 14548530136,
-      "x": -898.8,
-      "y": -29.9
+      "x": -788.9,
+      "y": -47.5
     },
     {
       "id": "vd-0133",
       "type": "vendor",
       "label": "Berkah Bersama",
       "value": 39363238374,
-      "x": 278.9,
-      "y": -335.2
+      "x": 359.2,
+      "y": -229.2
     },
     {
       "id": "vd-0140",
       "type": "vendor",
       "label": "BILQIS BERLIANA CONSTRUCTION",
       "value": 24287602646,
-      "x": 575.4,
-      "y": 407.1
+      "x": 679.3,
+      "y": 19.1
     },
     {
       "id": "vd-0141",
       "type": "vendor",
       "label": "BIMA AGUNG",
       "value": 90829722409,
-      "x": -131.6,
-      "y": -58.3
+      "x": 115.4,
+      "y": -234.6
     },
     {
       "id": "vd-0143",
       "type": "vendor",
       "label": "Bimapatria Pradanaraya",
       "value": 51059712155,
-      "x": -128.3,
-      "y": 417.6
+      "x": -215.7,
+      "y": 409.8
     },
     {
       "id": "vd-0144",
       "type": "vendor",
       "label": "Bina Artha Perkasa",
       "value": 26079720783,
-      "x": 130.8,
-      "y": 277.7
+      "x": 317.2,
+      "y": 42.4
     },
     {
       "id": "vd-0171",
       "type": "vendor",
       "label": "BUMI SARANA MAKMUR",
       "value": 30114909657,
-      "x": -167.0,
-      "y": 121.0
+      "x": -131.0,
+      "y": 97.7
     },
     {
       "id": "vd-0192",
       "type": "vendor",
       "label": "CHIKO KARYA PRATAMA",
       "value": 61832098869,
-      "x": -455.9,
-      "y": 208.4
+      "x": -412.6,
+      "y": 175.6
     },
     {
       "id": "vd-0194",
       "type": "vendor",
       "label": "ci.manunggal",
       "value": 16876077516,
-      "x": -345.3,
-      "y": -18.0
+      "x": -246.5,
+      "y": -68.3
     },
     {
       "id": "vd-0200",
       "type": "vendor",
       "label": "cipta jaya teknologi",
       "value": 9147632190,
-      "x": 202.1,
-      "y": -325.2
+      "x": 285.1,
+      "y": -166.6
     },
     {
       "id": "vd-0203",
       "type": "vendor",
       "label": "CIPTA USAHA",
       "value": 20131276093,
-      "x": -319.8,
-      "y": 463.5
+      "x": -361.0,
+      "y": 390.6
     },
     {
       "id": "vd-0242",
       "type": "vendor",
       "label": "CV. ADHI BERKAH UTAMA",
       "value": 28337366071,
-      "x": 128.8,
-      "y": -106.5
+      "x": 88.0,
+      "y": -125.9
     },
     {
       "id": "vd-0259",
       "type": "vendor",
       "label": "CV ADHI SURYA",
       "value": 30512152477,
-      "x": -210.0,
-      "y": -625.6
+      "x": -137.0,
+      "y": -593.3
     },
     {
       "id": "vd-0305",
       "type": "vendor",
       "label": "CV. ADI WIRASTAMA",
       "value": 17805013033,
-      "x": -574.5,
-      "y": -499.1
+      "x": -500.7,
+      "y": -482.4
     },
     {
       "id": "vd-0312",
       "type": "vendor",
       "label": "CV. ADYATMA",
       "value": 27958817006,
-      "x": -460.1,
-      "y": 37.3
+      "x": -231.8,
+      "y": -241.7
     },
     {
       "id": "vd-0423",
       "type": "vendor",
       "label": "CV. AMARTA JAYA SENTOSA",
       "value": 21903267491,
-      "x": -189.8,
-      "y": 57.3
+      "x": -150.1,
+      "y": -40.1
     },
     {
       "id": "vd-0558",
       "type": "vendor",
       "label": "CV ARI MULYA",
       "value": 33993542202,
-      "x": -661.6,
-      "y": -67.0
+      "x": -571.7,
+      "y": -18.4
     },
     {
       "id": "vd-0595",
       "type": "vendor",
       "label": "CV. ARTHA HUDA ABADI",
       "value": 25951463532,
-      "x": -234.3,
-      "y": -214.3
+      "x": 236.5,
+      "y": -315.6
     },
     {
       "id": "vd-0603",
       "type": "vendor",
       "label": "CV ARTHA SAMUDERA PRATAMA",
       "value": 17861060543,
-      "x": -195.1,
-      "y": -171.9
+      "x": -129.1,
+      "y": -178.7
     },
     {
       "id": "vd-0677",
       "type": "vendor",
       "label": "CV. AURORA",
       "value": 27586597019,
-      "x": 179.8,
-      "y": -168.2
+      "x": 140.2,
+      "y": -105.0
     },
     {
       "id": "vd-0692",
       "type": "vendor",
       "label": "cv.azzam",
       "value": 38863849325,
-      "x": -11.5,
-      "y": -632.7
+      "x": 32.2,
+      "y": -592.1
     },
     {
       "id": "vd-0735",
       "type": "vendor",
       "label": "CV. BANGUN CIPTA",
       "value": 30425724448,
-      "x": -328.1,
-      "y": -28.3
+      "x": -217.2,
+      "y": -111.0
     },
     {
       "id": "vd-0794",
       "type": "vendor",
       "label": "CV.BATU INTAN",
       "value": 31399618435,
-      "x": 203.4,
-      "y": -251.8
+      "x": 117.7,
+      "y": -308.4
     },
     {
       "id": "vd-0808",
       "type": "vendor",
       "label": "BEJO LUMINTU, CV",
       "value": 56860654047,
-      "x": 116.1,
-      "y": 140.0
+      "x": 30.9,
+      "y": 163.5
     },
     {
       "id": "vd-0877",
       "type": "vendor",
       "label": "cv bhakti nusa",
       "value": 13882268970,
-      "x": -727.7,
-      "y": 26.2
+      "x": -620.8,
+      "y": 61.9
     },
     {
       "id": "vd-0937",
       "type": "vendor",
       "label": "CV. BINTANG PERWIRA",
       "value": 17302396585,
-      "x": 441.2,
-      "y": -149.1
+      "x": 304.8,
+      "y": -127.7
     },
     {
       "id": "vd-0940",
       "type": "vendor",
       "label": "CV. BINTANG SAMUDRA",
       "value": 29321675426,
-      "x": 186.6,
-      "y": -116.1
+      "x": 193.2,
+      "y": -96.0
     },
     {
       "id": "vd-0970",
       "type": "vendor",
       "label": "CV. BRILLIANT",
       "value": 16705981685,
-      "x": -147.0,
-      "y": -488.4
+      "x": -250.3,
+      "y": -399.7
     },
     {
       "id": "vd-0991",
       "type": "vendor",
       "label": "CV. BUDI MULYO TEHNIK",
       "value": 22406067148,
-      "x": -26.6,
-      "y": 378.1
+      "x": 39.1,
+      "y": 254.6
     },
     {
       "id": "vd-1010",
       "type": "vendor",
       "label": "CV. BUMI KONSTRUKSI",
       "value": 10538106646,
-      "x": -904.5,
-      "y": 289.4
+      "x": -792.2,
+      "y": 208.4
     },
     {
       "id": "vd-1026",
       "type": "vendor",
       "label": "CV. CAHAYA ASAZA",
       "value": 11148845621,
-      "x": 45.6,
-      "y": 230.4
+      "x": 96.9,
+      "y": 113.5
     },
     {
       "id": "vd-1095",
       "type": "vendor",
       "label": "CV. CENGKIR GADING",
       "value": 43655983975,
-      "x": -573.8,
-      "y": 12.1
+      "x": -493.0,
+      "y": -33.5
     },
     {
       "id": "vd-1161",
       "type": "vendor",
       "label": "CV. CITRAMAS KENCANA",
       "value": 31959166258,
-      "x": -541.2,
-      "y": 460.9
+      "x": 168.6,
+      "y": -374.2
     },
     {
       "id": "vd-1181",
       "type": "vendor",
       "label": "CV. DAMAR SEJATI",
       "value": 38181528406,
-      "x": 781.3,
-      "y": -71.1
+      "x": 653.1,
+      "y": -230.8
     },
     {
       "id": "vd-1183",
       "type": "vendor",
       "label": "CV DANADIPA",
       "value": 23237306022,
-      "x": -610.7,
-      "y": 707.2
+      "x": -428.4,
+      "y": 678.3
     },
     {
       "id": "vd-1253",
       "type": "vendor",
       "label": "CV.Dian Kencana Cemerlang",
       "value": 16096230950,
-      "x": -276.3,
-      "y": 156.7
+      "x": -236.4,
+      "y": 35.2
     },
     {
       "id": "vd-1262",
       "type": "vendor",
       "label": "CV. DIENG PERDANA",
       "value": 22768743100,
-      "x": 294.2,
-      "y": -476.3
+      "x": 218.7,
+      "y": -475.1
     },
     {
       "id": "vd-1288",
       "type": "vendor",
       "label": "CV. DIPOMAN",
       "value": 40326174377,
-      "x": 67.4,
-      "y": -91.8
+      "x": 49.1,
+      "y": -115.7
     },
     {
       "id": "vd-1304",
       "type": "vendor",
       "label": "CV DUA DAYA PRATAMA",
       "value": 13648912849,
-      "x": -393.6,
-      "y": -575.6
+      "x": -521.7,
+      "y": -378.4
     },
     {
       "id": "vd-1380",
       "type": "vendor",
       "label": "CV. EKA JAYA",
       "value": 31241408192,
-      "x": 107.5,
-      "y": 559.8
+      "x": 96.5,
+      "y": 477.7
     },
     {
       "id": "vd-1392",
       "type": "vendor",
       "label": "CV. ELOK MANDIRI",
       "value": 15401108827,
-      "x": -585.2,
-      "y": -249.8
+      "x": -500.8,
+      "y": -227.5
     },
     {
       "id": "vd-1414",
       "type": "vendor",
       "label": "CV. FAHD ARSIETA",
       "value": 13714176289,
-      "x": 291.7,
-      "y": -441.5
+      "x": 182.8,
+      "y": -464.2
     },
     {
       "id": "vd-1477",
       "type": "vendor",
       "label": "CV. GANGSAR PADOS REJEKI",
       "value": 60209895284,
-      "x": -179.7,
-      "y": -30.3
+      "x": -119.9,
+      "y": -131.8
     },
     {
       "id": "vd-1490",
       "type": "vendor",
       "label": "cv. gaya tehnik",
       "value": 52573460125,
-      "x": 324.4,
-      "y": 734.4
+      "x": 80.3,
+      "y": 738.9
     },
     {
       "id": "vd-1545",
       "type": "vendor",
       "label": "CV. Graha Amanah",
       "value": 23046409625,
-      "x": 198.8,
-      "y": 86.0
+      "x": 173.2,
+      "y": -26.6
     },
     {
       "id": "vd-1548",
       "type": "vendor",
       "label": "CV. GRAHACAYA RYSTYAS",
       "value": 33379091556,
-      "x": -100.1,
-      "y": -269.6
+      "x": 61.1,
+      "y": -239.8
     },
     {
       "id": "vd-1555",
       "type": "vendor",
       "label": "CV. GRAHA SENTOSA",
       "value": 43481572421,
-      "x": -413.6,
-      "y": -196.8
+      "x": -354.9,
+      "y": -197.4
     },
     {
       "id": "vd-1665",
       "type": "vendor",
       "label": "CV. HIDAYAT PUTRA MANDIRI",
       "value": 27557189310,
-      "x": 938.3,
-      "y": -406.5
+      "x": 469.4,
+      "y": 740.4
     },
     {
       "id": "vd-1705",
       "type": "vendor",
       "label": "CV. INDAH HARUM CONST",
       "value": 30381998057,
-      "x": 250.2,
-      "y": 374.9
+      "x": 115.6,
+      "y": 414.1
     },
     {
       "id": "vd-1802",
       "type": "vendor",
       "label": "CV.JATI WUNGU",
       "value": 13217349946,
-      "x": -932.5,
-      "y": 190.7
+      "x": -813.1,
+      "y": 126.9
     },
     {
       "id": "vd-1835",
       "type": "vendor",
       "label": "CV JAYA SEMPURNA ABADI",
       "value": 62990768226,
-      "x": -0.2,
-      "y": 112.8
+      "x": -60.4,
+      "y": 124.7
     },
     {
       "id": "vd-1843",
       "type": "vendor",
       "label": "CV. JK MULYA",
       "value": 8295261447,
-      "x": 675.5,
-      "y": -94.0
+      "x": 540.1,
+      "y": 130.6
     },
     {
       "id": "vd-1867",
       "type": "vendor",
       "label": "CV. KANA KOMPUTINDO",
       "value": 19556598445,
-      "x": -1.8,
-      "y": -109.2
+      "x": 27.7,
+      "y": -144.2
     },
     {
       "id": "vd-1868",
       "type": "vendor",
       "label": "CV. KANA SURYA LESTARI",
       "value": 30921097750,
-      "x": -105.1,
-      "y": 58.3
+      "x": -95.1,
+      "y": 25.7
     },
     {
       "id": "vd-1875",
       "type": "vendor",
       "label": "CV KARANGJATI",
       "value": 33569044890,
-      "x": 80.4,
-      "y": -45.9
+      "x": -15.1,
+      "y": 231.8
     },
     {
       "id": "vd-1910",
       "type": "vendor",
       "label": "CV. KARYA AGUNG",
       "value": 39270409959,
-      "x": 3.9,
-      "y": -88.8
+      "x": -30.3,
+      "y": -66.6
     },
     {
       "id": "vd-1945",
       "type": "vendor",
       "label": "CV. Karya Jaya",
       "value": 42988964887,
-      "x": 13.7,
-      "y": -54.9
+      "x": 38.9,
+      "y": -39.8
     },
     {
       "id": "vd-1952",
       "type": "vendor",
       "label": "CV. KARYA MANDIRI",
       "value": 14241373413,
-      "x": -107.1,
-      "y": 190.8
+      "x": -107.7,
+      "y": 70.1
     },
     {
       "id": "vd-1963",
       "type": "vendor",
       "label": "CV. KARYA NUGRAHA",
       "value": 28737485233,
-      "x": 209.5,
-      "y": -53.6
+      "x": 151.2,
+      "y": 61.5
     },
     {
       "id": "vd-1984",
       "type": "vendor",
       "label": "KARYA SAKTI. CV",
       "value": 19362413451,
-      "x": -290.8,
-      "y": 287.5
+      "x": -211.7,
+      "y": 241.3
     },
     {
       "id": "vd-2044",
       "type": "vendor",
       "label": "CV. KHARISMA ADITAMA",
       "value": 37766185075,
-      "x": -455.9,
-      "y": -1000.0
+      "x": -360.9,
+      "y": -932.8
     },
     {
       "id": "vd-2077",
       "type": "vendor",
       "label": "CV. KREASI PRATAMA KARYA",
       "value": 17486248056,
-      "x": 654.9,
-      "y": 16.2
+      "x": 505.4,
+      "y": 297.7
     },
     {
       "id": "vd-2103",
       "type": "vendor",
       "label": "CV. KURNIA TEKNIK",
       "value": 10277731243,
-      "x": 606.3,
-      "y": 47.5
+      "x": 530.8,
+      "y": 33.8
     },
     {
       "id": "vd-2122",
       "type": "vendor",
       "label": "CV. LAKSANA ADIPRIMA",
       "value": 20135249085,
-      "x": 898.5,
-      "y": -388.9
-    },
-    {
-      "id": "vd-2132",
-      "type": "vendor",
-      "label": "CV. LANCAR MULYA BUWANA",
-      "value": 26941192968,
-      "x": -236.9,
-      "y": -104.1
+      "x": 399.4,
+      "y": 805.1
     },
     {
       "id": "vd-2148",
       "type": "vendor",
       "label": "CV. LARISSA KONSTRUKSI",
       "value": 31375481700,
-      "x": -322.0,
-      "y": -269.6
+      "x": -291.5,
+      "y": -235.9
     },
     {
       "id": "vd-2151",
       "type": "vendor",
       "label": "LEGRA SEJAHTERA. CV",
       "value": 34476162704,
-      "x": 399.2,
-      "y": 353.9
+      "x": 217.4,
+      "y": 435.4
     },
     {
       "id": "vd-2166",
       "type": "vendor",
       "label": "CV LIDYA JAYA",
       "value": 9645906142,
-      "x": -611.1,
-      "y": -457.1
+      "x": -469.1,
+      "y": -497.3
     },
     {
       "id": "vd-2169",
       "type": "vendor",
       "label": "CV.LIMA PUTRA",
       "value": 29878965625,
-      "x": -181.6,
-      "y": 274.8
+      "x": -208.2,
+      "y": 154.1
     },
     {
       "id": "vd-2279",
       "type": "vendor",
       "label": "CV. MANDIRI PUTRA PRIMA",
       "value": 19983512228,
-      "x": -665.7,
-      "y": -121.3
+      "x": -572.5,
+      "y": -139.2
     },
     {
       "id": "vd-2390",
       "type": "vendor",
       "label": "cvmeteorjaya",
       "value": 41704529409,
-      "x": -557.9,
-      "y": -155.3
+      "x": -488.8,
+      "y": -121.9
     },
     {
       "id": "vd-2422",
       "type": "vendor",
       "label": "CV. MITRA KERJA",
       "value": 32035705005,
-      "x": 519.1,
-      "y": 115.8
+      "x": 222.2,
+      "y": 628.1
     },
     {
       "id": "vd-2474",
       "type": "vendor",
       "label": "CV. MUKTI JAYA",
       "value": 32910899409,
-      "x": -400.1,
-      "y": -133.2
+      "x": -354.8,
+      "y": -130.5
     },
     {
       "id": "vd-2514",
       "type": "vendor",
       "label": "CV. MURNI",
       "value": 25541454303,
-      "x": 243.3,
-      "y": 453.0
+      "x": 287.0,
+      "y": 225.1
     },
     {
       "id": "vd-2565",
       "type": "vendor",
       "label": "CV. NAKULA SADEWA",
       "value": 29791292761,
-      "x": -588.8,
-      "y": -118.0
+      "x": -512.4,
+      "y": -147.9
     },
     {
       "id": "vd-2566",
       "type": "vendor",
       "label": "CV. NALENDRA PUTRA",
       "value": 5116384135,
-      "x": -532.7,
-      "y": -536.3
+      "x": -438.5,
+      "y": -515.8
     },
     {
       "id": "vd-2583",
       "type": "vendor",
       "label": "CV. NASYA KARYA PERDANA",
       "value": 10865419966,
-      "x": -289.6,
-      "y": -507.5
+      "x": -6.8,
+      "y": -378.5
     },
     {
       "id": "vd-2630",
       "type": "vendor",
       "label": "CV.NUGROHO",
       "value": 22789022974,
-      "x": 859.4,
-      "y": -477.0
+      "x": 573.6,
+      "y": 714.4
     },
     {
       "id": "vd-2644",
       "type": "vendor",
       "label": "CV. NUSA INDAH",
       "value": 27360735894,
-      "x": 142.2,
-      "y": 112.2
+      "x": 46.3,
+      "y": 111.1
     },
     {
       "id": "vd-2754",
       "type": "vendor",
       "label": "CV. PERDANA JAYA",
       "value": 27476439669,
-      "x": 396.1,
-      "y": 14.8
+      "x": 363.8,
+      "y": -52.9
     },
     {
       "id": "vd-2767",
       "type": "vendor",
       "label": "CV. PERMATA",
       "value": 24230012000,
-      "x": 421.7,
-      "y": 411.0
+      "x": 313.0,
+      "y": 382.9
     },
     {
       "id": "vd-2771",
       "type": "vendor",
       "label": "CV.PERMATA KARYA",
       "value": 13176708063,
-      "x": 258.1,
-      "y": -142.4
+      "x": 253.3,
+      "y": -135.2
     },
     {
       "id": "vd-2780",
       "type": "vendor",
       "label": "CV.PERWIRA KARYA",
       "value": 32085154355,
-      "x": 305.3,
-      "y": -19.2
+      "x": 230.5,
+      "y": -6.0
     },
     {
       "id": "vd-2864",
       "type": "vendor",
       "label": "Prima Mitra Perkasa, CV",
       "value": 10730043583,
-      "x": -646.3,
-      "y": -878.2
+      "x": -244.4,
+      "y": -1000.0
     },
     {
       "id": "vd-2901",
       "type": "vendor",
       "label": "CV.PURWOAGUNG",
       "value": 11617397002,
-      "x": 253.7,
-      "y": -457.1
+      "x": 216.6,
+      "y": -447.9
     },
     {
       "id": "vd-2983",
       "type": "vendor",
       "label": "CV. PUTRA PERINTIS",
       "value": 48171942485,
-      "x": 682.3,
-      "y": 205.6
+      "x": 586.1,
+      "y": 105.7
     },
     {
       "id": "vd-3003",
       "type": "vendor",
       "label": "CV. PUTRA TUNGGAL BUDI MULYA",
       "value": 15163598114,
-      "x": -521.2,
-      "y": 185.1
+      "x": 65.1,
+      "y": 320.8
     },
     {
       "id": "vd-3070",
       "type": "vendor",
       "label": "CV. Rajawali Diesel",
       "value": 14618116200,
-      "x": 99.4,
-      "y": -63.4
+      "x": 59.6,
+      "y": -76.4
     },
     {
       "id": "vd-3089",
       "type": "vendor",
       "label": "CV. RASYD",
       "value": 20030547541,
-      "x": 608.6,
-      "y": 92.0
+      "x": 520.5,
+      "y": 68.6
     },
     {
       "id": "vd-3100",
       "type": "vendor",
       "label": "CV.REFA PUTERA MANDIRI",
       "value": 22192627278,
-      "x": -222.1,
-      "y": -85.2
+      "x": -54.6,
+      "y": -257.1
     },
     {
       "id": "vd-3239",
       "type": "vendor",
       "label": "CV. SAMOEDRA INDONESIA PERKASA",
       "value": 13386718000,
-      "x": 595.4,
-      "y": 239.9
+      "x": 491.1,
+      "y": 363.0
     },
     {
       "id": "vd-3253",
       "type": "vendor",
       "label": "CV. SANI BISONO",
       "value": 28117909474,
-      "x": -66.4,
-      "y": 515.8
+      "x": -140.3,
+      "y": 455.2
     },
     {
       "id": "vd-3291",
       "type": "vendor",
       "label": "CV.SARI JAYA",
       "value": 8908121916,
-      "x": 11.6,
-      "y": 64.8
+      "x": 168.5,
+      "y": -65.1
     },
     {
       "id": "vd-3317",
       "type": "vendor",
       "label": "CV. SATRIYA PINANDHITA",
       "value": 21780849836,
-      "x": 640.1,
-      "y": 157.3
+      "x": 516.5,
+      "y": 329.3
     },
     {
       "id": "vd-3371",
       "type": "vendor",
       "label": "CV.SEMBILAN SEMBILAN",
       "value": 17120514327,
-      "x": -704.7,
-      "y": -304.3
+      "x": -601.7,
+      "y": -321.1
     },
     {
       "id": "vd-3382",
       "type": "vendor",
       "label": "CV Sendiko Lancar Langgeng",
       "value": 28418203380,
-      "x": -466.7,
-      "y": -484.6
+      "x": -550.9,
+      "y": -350.9
     },
     {
       "id": "vd-3401",
       "type": "vendor",
       "label": "CV. SETIA MANDIRI",
       "value": 43523352621,
-      "x": -183.9,
-      "y": -93.6
+      "x": -163.5,
+      "y": -118.6
     },
     {
       "id": "vd-3435",
       "type": "vendor",
       "label": "CV. SIDOMULYO",
       "value": 32674611228,
-      "x": -24.1,
-      "y": 34.1
+      "x": -31.7,
+      "y": 11.8
     },
     {
       "id": "vd-3438",
       "type": "vendor",
       "label": "CV.SIMBAR AGUNG",
       "value": 16690390331,
-      "x": -180.9,
-      "y": -464.5
+      "x": -217.2,
+      "y": -400.5
     },
     {
       "id": "vd-3442",
       "type": "vendor",
       "label": "cv.simpatik karya mandiri",
       "value": 23556087005,
-      "x": -36.8,
-      "y": -158.8
+      "x": -68.9,
+      "y": -103.3
     },
     {
       "id": "vd-3505",
       "type": "vendor",
       "label": "CV. SOSROBAHU INDO PERKASA",
       "value": 22106065817,
-      "x": -731.6,
-      "y": 147.7
+      "x": -632.9,
+      "y": -22.4
     },
     {
       "id": "vd-3530",
       "type": "vendor",
       "label": "SUGRIWO SUBALI, CV",
       "value": 12301949619,
-      "x": 720.8,
-      "y": 315.6
+      "x": 664.9,
+      "y": -102.8
     },
     {
       "id": "vd-3558",
       "type": "vendor",
       "label": "CV. SUMBER JAYA",
       "value": 51157684976,
-      "x": 50.3,
-      "y": -177.9
+      "x": 85.0,
+      "y": -179.7
     },
     {
       "id": "vd-3574",
       "type": "vendor",
       "label": "CV SUMBER WIJAYA SAKTI I",
       "value": 49958838689,
-      "x": 347.2,
-      "y": -396.8
+      "x": 135.0,
+      "y": -428.7
     },
     {
       "id": "vd-3580",
       "type": "vendor",
       "label": "CV.SURYA ABADI",
       "value": 23531374213,
-      "x": -26.3,
-      "y": 143.3
+      "x": -44.7,
+      "y": 106.0
     },
     {
       "id": "vd-3609",
       "type": "vendor",
       "label": "CV SURYA PUTRA KONTRAKTOR",
       "value": 24183625729,
-      "x": 86.8,
-      "y": -96.0
+      "x": -88.4,
+      "y": 248.2
     },
     {
       "id": "vd-3614",
       "type": "vendor",
       "label": "CV. SURYATAMA WAHYU ABADI",
       "value": 6716970653,
-      "x": -258.0,
-      "y": 350.0
+      "x": 211.9,
+      "y": 237.6
     },
     {
       "id": "vd-3668",
       "type": "vendor",
       "label": "CV. TAUFIK",
       "value": 16822005882,
-      "x": 975.7,
-      "y": -280.7
+      "x": 488.6,
+      "y": 784.6
     },
     {
       "id": "vd-3669",
       "type": "vendor",
       "label": "cv.technicsi",
       "value": 51118343266,
-      "x": 2.4,
-      "y": 188.2
+      "x": -60.1,
+      "y": 171.6
     },
     {
       "id": "vd-3816",
       "type": "vendor",
       "label": "CV. TUNJUNG JAYA",
       "value": 33948954966,
-      "x": 235.8,
-      "y": 280.1
+      "x": 163.6,
+      "y": 266.5
     },
     {
       "id": "vd-3926",
       "type": "vendor",
       "label": "Warna Indah, CV",
       "value": 26401384204,
-      "x": -435.5,
-      "y": -513.8
+      "x": -503.8,
+      "y": -414.6
     },
     {
       "id": "vd-3938",
       "type": "vendor",
       "label": "CV WICAKSONO ABADI WULANTAMA",
       "value": 29513207059,
-      "x": -224.6,
-      "y": -588.2
+      "x": -166.5,
+      "y": -573.9
     },
     {
       "id": "vd-3954",
       "type": "vendor",
       "label": "CV. WIJAYA KUSUMA",
       "value": 40502297661,
-      "x": -116.1,
-      "y": -139.8
+      "x": 11.5,
+      "y": -224.1
     },
     {
       "id": "vd-4000",
       "type": "vendor",
       "label": "CV. YOGYA RESITA",
       "value": 36299728029,
-      "x": -464.6,
-      "y": 294.4
+      "x": -409.8,
+      "y": 293.0
     },
     {
       "id": "vd-4039",
       "type": "vendor",
       "label": "daya prima jaya",
       "value": 14619483331,
-      "x": -223.9,
-      "y": 496.6
+      "x": 311.7,
+      "y": 89.6
     },
     {
       "id": "vd-4059",
       "type": "vendor",
       "label": "DUA PUTRA PERKASA",
       "value": 13759943138,
-      "x": -29.1,
-      "y": 512.4
+      "x": 72.7,
+      "y": 363.6
     },
     {
       "id": "vd-4070",
       "type": "vendor",
       "label": "DWIKARSA MANDIRI",
       "value": 36107821697,
-      "x": 438.5,
-      "y": -81.8
+      "x": 282.3,
+      "y": -266.5
     },
     {
       "id": "vd-4072",
       "type": "vendor",
       "label": "DWI MITRA MANDIRI MANUNGGAL",
       "value": 19454557854,
-      "x": -300.6,
-      "y": -103.2
+      "x": -183.0,
+      "y": -241.0
     },
     {
       "id": "vd-4076",
       "type": "vendor",
       "label": "DZARRIN PUTRA UTAMA",
       "value": 11864378253,
-      "x": 123.6,
-      "y": 66.3
+      "x": 64.2,
+      "y": 120.9
     },
     {
       "id": "vd-4096",
       "type": "vendor",
       "label": "FAJAR ABADI UTAMA",
       "value": 16017143972,
-      "x": -705.7,
-      "y": 199.9
+      "x": -626.9,
+      "y": -92.2
     },
     {
       "id": "vd-4097",
       "type": "vendor",
       "label": "FAJAR BINTANG ABADI",
       "value": 14036611000,
-      "x": 666.0,
-      "y": 314.1
+      "x": 611.2,
+      "y": 294.6
     },
     {
       "id": "vd-4134",
       "type": "vendor",
       "label": "GUNUNG SUGIH",
       "value": 9379168681,
-      "x": -507.5,
-      "y": 361.4
+      "x": -303.7,
+      "y": 159.2
     },
     {
       "id": "vd-4144",
       "type": "vendor",
       "label": "HKM",
       "value": 37598756010,
-      "x": 81.6,
-      "y": 112.5
+      "x": 18.1,
+      "y": 130.2
     },
     {
       "id": "vd-4145",
       "type": "vendor",
       "label": "HOETAMA KARYA GEMILANG",
       "value": 25753450367,
-      "x": -317.3,
-      "y": -358.0
+      "x": -265.7,
+      "y": -325.7
     },
     {
       "id": "vd-4194",
       "type": "vendor",
       "label": "Jati Raya",
       "value": 8881662240,
-      "x": -75.1,
-      "y": 651.2
+      "x": -46.8,
+      "y": 494.7
     },
     {
       "id": "vd-4227",
       "type": "vendor",
       "label": "KARTIKA BANGUN NUSANTARA",
       "value": 11345184000,
-      "x": -761.9,
-      "y": -171.5
+      "x": -683.1,
+      "y": -84.6
     },
     {
       "id": "vd-4229",
       "type": "vendor",
       "label": "KARTIKASARI MANUNGGAL PUTRA",
       "value": 28886474596,
-      "x": -309.5,
-      "y": 107.3
+      "x": -316.7,
+      "y": 78.1
+    },
+    {
+      "id": "vd-4251",
+      "type": "vendor",
+      "label": "karya pratama sejati",
+      "value": 7824478214,
+      "x": -444.7,
+      "y": -332.7
     },
     {
       "id": "vd-4284",
       "type": "vendor",
       "label": "KOPERASI JASA TRANSPORTASI MULIA ORDA SERASI",
       "value": 35773011615,
-      "x": 161.6,
-      "y": -649.5
+      "x": 83.4,
+      "y": -576.4
     },
     {
       "id": "vd-4289",
       "type": "vendor",
       "label": "Kusuma",
       "value": 22457679960,
-      "x": -232.5,
-      "y": -272.4
+      "x": -146.7,
+      "y": -231.8
     },
     {
       "id": "vd-4314",
       "type": "vendor",
       "label": "MAESTRA PERSADA SEJAHTERA",
       "value": 17925066794,
-      "x": -37.6,
-      "y": -193.6
+      "x": -73.8,
+      "y": -46.0
     },
     {
       "id": "vd-4343",
       "type": "vendor",
       "label": "MEKAR JAYA",
       "value": 15350191389,
-      "x": -24.6,
-      "y": -8.1
+      "x": -22.6,
+      "y": -110.2
     },
     {
       "id": "vd-4366",
       "type": "vendor",
       "label": "MSS",
       "value": 14905381079,
-      "x": 249.4,
-      "y": -220.8
+      "x": 151.9,
+      "y": -299.4
     },
     {
       "id": "vd-4382",
       "type": "vendor",
       "label": "NAFEEZA KARYA",
       "value": 14302383728,
-      "x": 562.2,
-      "y": 464.4
+      "x": 683.6,
+      "y": 53.6
     },
     {
       "id": "vd-4423",
       "type": "vendor",
       "label": "PITULAS MOYA MANDIRI",
       "value": 13717083838,
-      "x": -61.2,
-      "y": 602.5
+      "x": 103.1,
+      "y": 435.5
     },
     {
       "id": "vd-4435",
       "type": "vendor",
       "label": "PRIMA DUTA KENCANA",
       "value": 22551661142,
-      "x": 52.8,
-      "y": -527.7
+      "x": 240.8,
+      "y": -399.2
     },
     {
       "id": "vd-4448",
       "type": "vendor",
       "label": "PT. ADHI KARYA (Persero) Tbk",
       "value": 118988288000,
-      "x": 90.2,
-      "y": -633.4
+      "x": 10.6,
+      "y": -620.4
     },
     {
       "id": "vd-4449",
       "type": "vendor",
       "label": "PT. ADHI PERSADA GEDUNG",
       "value": 106466328000,
-      "x": 39.7,
-      "y": -630.4
+      "x": -56.2,
+      "y": -603.0
     },
     {
       "id": "vd-4457",
       "type": "vendor",
       "label": "PT. ADI NUGROHO KONSTRUKSINDO",
       "value": 54609375674,
-      "x": 90.8,
-      "y": 613.3
+      "x": -51.7,
+      "y": 563.1
     },
     {
       "id": "vd-4459",
       "type": "vendor",
       "label": "PT ADITAMA MANUNGGAL",
       "value": 19339019359,
-      "x": -9.8,
-      "y": -407.9
+      "x": -58.1,
+      "y": -383.6
     },
     {
       "id": "vd-4460",
       "type": "vendor",
       "label": "PT. ADITYA AP",
       "value": 112733974399,
-      "x": 2.1,
-      "y": -32.3
+      "x": -49.6,
+      "y": -126.6
     },
     {
       "id": "vd-4461",
       "type": "vendor",
       "label": "PT. ADJI KARYA ABADI",
       "value": 16731555380,
-      "x": -21.5,
-      "y": -820.8
+      "x": 513.7,
+      "y": -397.4
     },
     {
       "id": "vd-4463",
       "type": "vendor",
       "label": "PT.ADRIAN MARGA KARYA",
       "value": 32920101053,
-      "x": -423.1,
-      "y": -157.4
+      "x": -383.9,
+      "y": -149.1
     },
     {
       "id": "vd-4469",
       "type": "vendor",
       "label": "PT. AGUNG DARMA INTRA",
       "value": 41728371723,
-      "x": 403.5,
-      "y": -15.5
+      "x": 346.5,
+      "y": -31.8
     },
     {
       "id": "vd-4474",
       "type": "vendor",
       "label": "PT AHZA PUTRA MAILANIK",
       "value": 62099562484,
-      "x": -185.3,
-      "y": -597.4
+      "x": -99.1,
+      "y": -610.0
     },
     {
       "id": "vd-4477",
       "type": "vendor",
       "label": "PT. AKBAR SINAR ABADI",
       "value": 15827153296,
-      "x": 148.7,
-      "y": -537.8
+      "x": -128.8,
+      "y": -522.6
     },
     {
       "id": "vd-4487",
       "type": "vendor",
       "label": "PT.ALEXIS MITRA BANGUN",
       "value": 50915465029,
-      "x": 169.2,
-      "y": 880.7
+      "x": -106.9,
+      "y": 776.9
     },
     {
       "id": "vd-4499",
       "type": "vendor",
       "label": "PT. AMARO SUKSES BERSAMA",
       "value": 44081493448,
-      "x": -277.9,
-      "y": -253.6
+      "x": -302.1,
+      "y": -144.7
     },
     {
       "id": "vd-4501",
       "type": "vendor",
       "label": "PT. ANALISA JAYA KONSTRUKSI",
       "value": 29906270944,
-      "x": -580.4,
-      "y": -967.5
+      "x": -258.4,
+      "y": -959.9
     },
     {
       "id": "vd-4507",
       "type": "vendor",
       "label": "PT. ANEKA BANGUN SARANA",
       "value": 31236666735,
-      "x": 394.1,
-      "y": 151.7
+      "x": 255.1,
+      "y": 99.2
     },
     {
       "id": "vd-4509",
       "type": "vendor",
       "label": "PT. ANGGAZA WIDYA RIDHAMULIA",
       "value": 51464934079,
-      "x": 12.5,
-      "y": -567.2
+      "x": -243.9,
+      "y": -508.1
     },
     {
       "id": "vd-4511",
       "type": "vendor",
       "label": "PT. ANINDYAGUNA",
       "value": 27771571617,
-      "x": 694.8,
-      "y": -15.8
+      "x": 507.1,
+      "y": 258.7
     },
     {
       "id": "vd-4529",
       "type": "vendor",
       "label": "PT. ARAZ MULIA MANDIRI",
       "value": 23987695275,
-      "x": -626.9,
-      "y": -914.2
+      "x": -340.5,
+      "y": -969.4
     },
     {
       "id": "vd-4533",
       "type": "vendor",
       "label": "PT. ARDI TEKINDO PERKASA",
       "value": 48821301920,
-      "x": 335.8,
-      "y": -120.6
+      "x": 333.8,
+      "y": -211.3
     },
     {
       "id": "vd-4538",
       "type": "vendor",
       "label": "PT.ARIES",
       "value": 71552321747,
-      "x": -159.1,
-      "y": -9.7
+      "x": -168.7,
+      "y": -6.4
     },
     {
       "id": "vd-4544",
       "type": "vendor",
       "label": "PT. ARMADA HADA GRAHA",
       "value": 25513519562,
-      "x": 92.8,
-      "y": -292.7
+      "x": 71.3,
+      "y": -307.3
     },
     {
       "id": "vd-4551",
       "type": "vendor",
       "label": "PT. Artadinata Azzahra Sejahtera",
       "value": 106098526667,
-      "x": -29.4,
-      "y": 107.5
+      "x": 32.8,
+      "y": 63.0
     },
     {
       "id": "vd-4555",
       "type": "vendor",
       "label": "PT. ARTIKA MANUNGGAL JAYA",
       "value": 32871970998,
-      "x": 914.7,
-      "y": -333.9
+      "x": 545.5,
+      "y": 747.0
     },
     {
       "id": "vd-4562",
       "type": "vendor",
       "label": "PT. ASTHA SAKA",
       "value": 31676893720,
-      "x": 51.8,
-      "y": 364.0
+      "x": 167.7,
+      "y": 120.9
     },
     {
       "id": "vd-4573",
       "type": "vendor",
       "label": "PT. AZA BANAR",
       "value": 30202652596,
-      "x": 511.5,
-      "y": -495.0
+      "x": 410.3,
+      "y": -483.6
     },
     {
       "id": "vd-4577",
       "type": "vendor",
       "label": "PT. BAGASKARA PRATALA MANUNGGAL",
       "value": 33199979167,
-      "x": -109.7,
-      "y": 351.2
+      "x": -122.0,
+      "y": 310.7
     },
     {
       "id": "vd-4581",
       "type": "vendor",
       "label": "PT. BAKRI KARYA SERVISUTAMA",
       "value": 6471843877,
-      "x": 620.9,
-      "y": 194.8
+      "x": 465.4,
+      "y": 341.2
     },
     {
       "id": "vd-4583",
       "type": "vendor",
       "label": "PT. BAKTI PUTRA PELITA",
       "value": 18673181531,
-      "x": -28.9,
-      "y": 190.6
+      "x": -35.6,
+      "y": 173.7
     },
     {
       "id": "vd-4591",
       "type": "vendor",
       "label": "PT. BANGUN CIPTA PRIMA MANDIRI",
       "value": 12782052068,
-      "x": 734.0,
-      "y": 277.9
+      "x": 623.3,
+      "y": -146.4
     },
     {
       "id": "vd-4593",
       "type": "vendor",
       "label": "PT. BANGUN GUMELAR JAYA",
       "value": 67744361058,
-      "x": -353.4,
-      "y": -170.8
+      "x": -332.9,
+      "y": -70.2
     },
     {
       "id": "vd-4600",
       "type": "vendor",
       "label": "PT. BATU ALAM BERSINAR",
       "value": 28630894255,
-      "x": -361.5,
-      "y": 455.9
+      "x": -351.2,
+      "y": 333.2
     },
     {
       "id": "vd-4605",
       "type": "vendor",
       "label": "PT. BELIMBING SRIWIJAYA",
       "value": 26170085000,
-      "x": 563.7,
-      "y": -426.5
+      "x": 367.7,
+      "y": -539.0
     },
     {
       "id": "vd-4617",
       "type": "vendor",
       "label": "PT. BERUANG BANYAK SEKALI",
       "value": 76776192755,
-      "x": -240.4,
-      "y": 19.1
+      "x": -150.1,
+      "y": -70.0
     },
     {
       "id": "vd-4618",
       "type": "vendor",
       "label": "PT. BETON BUDI MULYA",
       "value": 91728870191,
-      "x": -635.5,
-      "y": 103.7
+      "x": -574.8,
+      "y": 140.8
     },
     {
       "id": "vd-4619",
       "type": "vendor",
       "label": "PT. BETTINDO BINTANG PERKASA",
       "value": 16237797688,
-      "x": 446.5,
-      "y": 339.3
+      "x": 252.0,
+      "y": 424.7
     },
     {
       "id": "vd-4638",
       "type": "vendor",
       "label": "PT. Bina Sarana Bersama",
       "value": 14786788163,
-      "x": -638.8,
-      "y": 310.9
+      "x": -572.3,
+      "y": 360.7
     },
     {
       "id": "vd-4639",
       "type": "vendor",
       "label": "PT BINA WARGA SEJAHTERA",
       "value": 13736144806,
-      "x": -392.3,
-      "y": 611.3
+      "x": -473.4,
+      "y": 420.3
     },
     {
       "id": "vd-4643",
       "type": "vendor",
       "label": "PT. Bintang Rama Perdana",
       "value": 59178341872,
-      "x": -211.2,
-      "y": 106.8
+      "x": -155.7,
+      "y": 48.6
     },
     {
       "id": "vd-4649",
       "type": "vendor",
       "label": "PT. BOKAMA REKA JAYA",
       "value": 36449222773,
-      "x": -32.4,
-      "y": -83.9
+      "x": 38.2,
+      "y": 22.4
     },
     {
       "id": "vd-4651",
       "type": "vendor",
       "label": "PT BRANTAS ABIPRAYA (Persero)",
       "value": 109037051431,
-      "x": 8.3,
-      "y": -668.1
+      "x": -25.1,
+      "y": -616.4
     },
     {
       "id": "vd-4659",
       "type": "vendor",
       "label": "PT. BUDI TARAKA",
       "value": 20676907483,
-      "x": -461.5,
-      "y": -193.6
+      "x": -359.6,
+      "y": -255.4
     },
     {
       "id": "vd-4660",
       "type": "vendor",
       "label": "PT. BUKIT AURUMN SEJAHTERA",
       "value": 39885652276,
-      "x": -22.3,
-      "y": 69.0
+      "x": 9.9,
+      "y": 9.3
     },
     {
       "id": "vd-4666",
       "type": "vendor",
       "label": "PT. BUMI MAS PERDANA",
       "value": 10980978650,
-      "x": 375.0,
-      "y": -157.5
+      "x": 372.1,
+      "y": 48.3
     },
     {
       "id": "vd-4667",
       "type": "vendor",
       "label": "PT. BUMI PANEN MAKMUR",
       "value": 81442012512,
-      "x": -92.7,
-      "y": 88.7
+      "x": -78.5,
+      "y": 54.6
     },
     {
       "id": "vd-4668",
       "type": "vendor",
       "label": "PT Bumi Purwakarta Perkasa",
       "value": 58475000000,
-      "x": 424.3,
-      "y": -26.1
+      "x": 354.8,
+      "y": -9.5
     },
     {
       "id": "vd-4672",
       "type": "vendor",
       "label": "PT.BUTON TIRTO BASKORO",
       "value": 35607773576,
-      "x": 201.6,
-      "y": 860.6
+      "x": -17.2,
+      "y": 786.1
     },
     {
       "id": "vd-4676",
       "type": "vendor",
       "label": "PT. CAHAYA PUTRA WALI",
       "value": 37496821331,
-      "x": 389.7,
-      "y": 470.0
+      "x": 250.4,
+      "y": 457.0
     },
     {
       "id": "vd-4677",
       "type": "vendor",
       "label": "PT. CAHAYA SEMPURNA SEJATI",
       "value": 118853837299,
-      "x": 355.9,
-      "y": -295.3
+      "x": 307.9,
+      "y": -308.5
     },
     {
       "id": "vd-4681",
       "type": "vendor",
       "label": "PT. Cakra Surya Jaya",
       "value": 5821438434,
-      "x": -30.2,
-      "y": 718.7
+      "x": 425.0,
+      "y": 396.8
     },
     {
       "id": "vd-4684",
       "type": "vendor",
       "label": "PT CAKRAWALA SURYA JAYA",
       "value": 10066450650,
-      "x": 599.9,
-      "y": -559.2
+      "x": 476.7,
+      "y": -566.5
     },
     {
       "id": "vd-4686",
       "type": "vendor",
       "label": "PT. CAKRA WIGUNA BUANA",
       "value": 24809411545,
-      "x": -99.7,
-      "y": 515.4
+      "x": -172.5,
+      "y": 455.2
     },
     {
       "id": "vd-4687",
       "type": "vendor",
       "label": "PT. CATUR KARYA BERSAUDARA",
       "value": 27741269980,
-      "x": 130.9,
-      "y": -611.7
+      "x": 45.0,
+      "y": -557.4
     },
     {
       "id": "vd-4688",
       "type": "vendor",
       "label": "PT CEMACO MAKMUR CORPORATAMA",
       "value": 35960900653,
-      "x": -40.2,
-      "y": -40.4
+      "x": -29.9,
+      "y": 54.4
     },
     {
       "id": "vd-4695",
       "type": "vendor",
       "label": "PT. CHIMARDER 777",
       "value": 315157547409,
-      "x": -106.8,
-      "y": 18.7
+      "x": -67.3,
+      "y": 22.1
     },
     {
       "id": "vd-4698",
       "type": "vendor",
       "label": "PT. CIPTA ADHI GUNA",
       "value": 17922738298,
-      "x": -481.9,
-      "y": 802.1
+      "x": -453.7,
+      "y": 649.9
     },
     {
       "id": "vd-4699",
       "type": "vendor",
       "label": "PT. CIPTA ANEKA SOLUSI",
       "value": 9212870501,
-      "x": 491.9,
-      "y": 499.4
+      "x": 656.1,
+      "y": 138.3
     },
     {
       "id": "vd-4703",
       "type": "vendor",
       "label": "PT. CIPTA KARISMA",
       "value": 26368944670,
-      "x": -513.3,
-      "y": -3.4
+      "x": -382.5,
+      "y": 54.2
     },
     {
       "id": "vd-4707",
       "type": "vendor",
       "label": "PT. CIPTA PRIMA SELARAS",
       "value": 20567388540,
-      "x": -288.3,
-      "y": -371.5
+      "x": -283.6,
+      "y": -298.4
     },
     {
       "id": "vd-4723",
       "type": "vendor",
       "label": "PT. CITRA PRASASTI KONSORINDO",
       "value": 61308070024,
-      "x": 276.8,
-      "y": -569.2
+      "x": 80.8,
+      "y": -534.0
     },
     {
       "id": "vd-4727",
       "type": "vendor",
       "label": "PT. Citrayasa Inti Konstruksi",
       "value": 35479190757,
-      "x": 243.6,
-      "y": 715.1
+      "x": 21.4,
+      "y": 697.7
     },
     {
       "id": "vd-4733",
       "type": "vendor",
       "label": "PT. DAPOT MAHADY JAYA",
       "value": 34413244097,
-      "x": 237.5,
-      "y": -560.7
+      "x": -69.4,
+      "y": -561.7
     },
     {
       "id": "vd-4734",
       "type": "vendor",
       "label": "PT. DARLIN AUDIYA",
       "value": 33764830292,
-      "x": -654.6,
-      "y": 268.6
+      "x": -607.5,
+      "y": 303.3
     },
     {
       "id": "vd-4741",
       "type": "vendor",
       "label": "PT. DAYA SAMUDERA CIPTA MANDIRI",
       "value": 49227868325,
-      "x": 207.0,
-      "y": 190.4
+      "x": 123.5,
+      "y": 114.2
     },
     {
       "id": "vd-4743",
       "type": "vendor",
       "label": "PT. DECO CIPTA PRATAMA",
       "value": 17640459000,
-      "x": -457.3,
-      "y": 515.3
+      "x": -406.3,
+      "y": 430.1
     },
     {
       "id": "vd-4757",
       "type": "vendor",
       "label": "PT DITYA BAKTI PERSADA",
       "value": 94192025519,
-      "x": -155.0,
-      "y": 426.2
+      "x": -188.7,
+      "y": 410.2
     },
     {
       "id": "vd-4763",
       "type": "vendor",
       "label": "PT. DUTA GLOBAL PEMBANGUNAN",
       "value": 7711904461,
-      "x": 528.9,
-      "y": 502.4
+      "x": 676.8,
+      "y": 104.4
     },
     {
       "id": "vd-4764",
       "type": "vendor",
       "label": "PT DUTA MAS INDAH",
       "value": 309780307335,
-      "x": -247.3,
-      "y": -12.4
+      "x": -189.9,
+      "y": -75.6
     },
     {
       "id": "vd-4772",
       "type": "vendor",
       "label": "PT. DWI PONGGO SETO",
       "value": 20550053821,
-      "x": 286.6,
-      "y": 695.3
+      "x": 61.6,
+      "y": 690.3
     },
     {
       "id": "vd-4785",
       "type": "vendor",
       "label": "PT. EMERALD PUTRA PERWIRA",
       "value": 8478000005,
-      "x": 675.5,
-      "y": 72.0
+      "x": 566.6,
+      "y": 241.8
     },
     {
       "id": "vd-4790",
       "type": "vendor",
       "label": "PT. ENERGI PUTRA NUSANTARA JAYA",
       "value": 75467107022,
-      "x": 241.2,
-      "y": -608.3
+      "x": 122.2,
+      "y": -545.4
     },
     {
       "id": "vd-4791",
       "type": "vendor",
       "label": "PT. ENTA",
       "value": 33977908825,
-      "x": -576.0,
-      "y": 64.6
+      "x": -499.0,
+      "y": 5.4
     },
     {
       "id": "vd-4805",
       "type": "vendor",
       "label": "PT. FANIDITA SARANA",
       "value": 54047193189,
-      "x": -81.9,
-      "y": -87.1
+      "x": -98.9,
+      "y": -121.6
     },
     {
       "id": "vd-4810",
       "type": "vendor",
       "label": "FILIA PRATAMA.PT",
       "value": 15538167238,
-      "x": -100.8,
-      "y": -415.2
+      "x": -104.8,
+      "y": -425.9
     },
     {
       "id": "vd-4812",
       "type": "vendor",
       "label": "PT. Fokus Indo Lighting",
       "value": 9428498697,
-      "x": -149.5,
-      "y": 629.7
+      "x": -117.5,
+      "y": 498.6
     },
     {
       "id": "vd-4816",
       "type": "vendor",
       "label": "PT. GALA KARYA",
       "value": 44664838705,
-      "x": 179.4,
-      "y": -603.4
+      "x": 160.8,
+      "y": -543.5
     },
     {
       "id": "vd-4834",
       "type": "vendor",
       "label": "PT. GELORA NUSANTARA ABADI",
       "value": 30796919195,
-      "x": -55.1,
-      "y": -58.9
+      "x": -52.9,
+      "y": -63.7
     },
     {
       "id": "vd-4838",
       "type": "vendor",
       "label": "PT. GENTAYU CAKRA WIBOWO",
       "value": 37536467369,
-      "x": 536.9,
-      "y": -460.2
+      "x": 402.3,
+      "y": -521.8
     },
     {
       "id": "vd-4843",
       "type": "vendor",
       "label": "PT. GEONIKA UTAMAPERDANA",
       "value": 43737683000,
-      "x": -382.1,
-      "y": -319.5
+      "x": -351.2,
+      "y": -280.4
     },
     {
       "id": "vd-4852",
       "type": "vendor",
       "label": "PT.GRAFIKOM ERATAMA MANDIRI",
       "value": 59655313227,
-      "x": 205.7,
-      "y": -636.3
+      "x": 155.5,
+      "y": -586.1
     },
     {
       "id": "vd-4858",
       "type": "vendor",
       "label": "PT. GRAHA KREASINDO UTAMA",
       "value": 65295127428,
-      "x": 942.8,
-      "y": -263.6
+      "x": 510.7,
+      "y": 756.9
     },
     {
       "id": "vd-4867",
       "type": "vendor",
       "label": "PT. GUMILAR ARTHA SEJAHTERA",
       "value": 54987707281,
-      "x": 966.7,
-      "y": -323.7
+      "x": 522.9,
+      "y": 709.2
     },
     {
       "id": "vd-4875",
       "type": "vendor",
       "label": "PT.HALAHATI NAPOSOBULUNG",
       "value": 12308700000,
-      "x": 60.8,
-      "y": -819.1
+      "x": 562.1,
+      "y": -358.3
     },
     {
       "id": "vd-4879",
       "type": "vendor",
       "label": "PT. HARASTRA",
       "value": 30051923446,
-      "x": 795.7,
-      "y": 40.1
+      "x": 674.2,
+      "y": -199.9
     },
     {
       "id": "vd-4882",
       "type": "vendor",
       "label": "PT. HARYA DEWA",
       "value": 42963969572,
-      "x": 424.9,
-      "y": 602.7
+      "x": 283.4,
+      "y": 527.1
     },
     {
       "id": "vd-4888",
       "type": "vendor",
       "label": "PT HEFA SARANA KONTRAKTOR",
       "value": 35139494427,
-      "x": -306.0,
-      "y": -230.0
+      "x": -313.9,
+      "y": -109.2
     },
     {
       "id": "vd-4890",
       "type": "vendor",
       "label": "PT. HEKSA MANDIRI BETON",
       "value": 43897840788,
-      "x": 390.3,
-      "y": -253.7
+      "x": 304.9,
+      "y": -336.0
     },
     {
       "id": "vd-4894",
       "type": "vendor",
       "label": "PT. HEXINDO MULTI UTAMA",
       "value": 23190815694,
-      "x": 652.8,
-      "y": 435.7
+      "x": 649.1,
+      "y": -22.2
     },
     {
       "id": "vd-4895",
       "type": "vendor",
       "label": "PT. HIBAT DIZA SEMPURNA",
       "value": 26797278173,
-      "x": -658.3,
-      "y": -26.2
+      "x": -572.2,
+      "y": -60.0
     },
     {
       "id": "vd-4897",
       "type": "vendor",
       "label": "PT. HIKMAH KURNIA",
       "value": 45774664176,
-      "x": 207.7,
-      "y": 225.5
+      "x": -108.3,
+      "y": 195.3
     },
     {
       "id": "vd-4900",
       "type": "vendor",
       "label": "PT HUTA INSPIRA",
       "value": 56835073851,
-      "x": -44.8,
-      "y": -645.8
+      "x": -14.1,
+      "y": -577.2
     },
     {
       "id": "vd-4913",
       "type": "vendor",
       "label": "PT. INDOFARMA GLOBAL MEDIKA CAB. SEMARANG",
       "value": 52665995244,
-      "x": 157.3,
-      "y": -37.4
+      "x": 114.3,
+      "y": 84.3
     },
     {
       "id": "vd-4921",
       "type": "vendor",
       "label": "PT.INDO SURYA CONST",
       "value": 95960311596,
-      "x": 222.3,
-      "y": 32.2
+      "x": 108.0,
+      "y": 202.4
     },
     {
       "id": "vd-4926",
       "type": "vendor",
       "label": "PT. INDRA GEMILANG PERKASA",
       "value": 16980177192,
-      "x": 364.2,
-      "y": 69.3
+      "x": 417.9,
+      "y": -35.9
     },
     {
       "id": "vd-4930",
       "type": "vendor",
       "label": "PT. INNECO WIRA SAKTI HUTAMA",
       "value": 18333245079,
-      "x": -47.0,
-      "y": -562.5
+      "x": 92.8,
+      "y": -632.2
     },
     {
       "id": "vd-4938",
       "type": "vendor",
       "label": "PT. ISTAKA KARYA (Persero)",
       "value": 110775611177,
-      "x": -547.0,
-      "y": 757.5
+      "x": -534.5,
+      "y": 592.6
     },
     {
       "id": "vd-4940",
       "type": "vendor",
       "label": "PT.IYHAMULIK BENGKANG TURAN",
       "value": 14772675340,
-      "x": -491.2,
-      "y": -978.2
+      "x": -175.3,
+      "y": -991.3
     },
     {
       "id": "vd-4951",
       "type": "vendor",
       "label": "PT. JAYA ARNIKON",
       "value": 103209369556,
-      "x": -79.4,
-      "y": -654.4
+      "x": -37.2,
+      "y": -540.5
     },
     {
       "id": "vd-4953",
       "type": "vendor",
       "label": "PT. JAYA KARYA KONTRUKSI",
       "value": 19714666883,
-      "x": -523.6,
-      "y": 790.4
+      "x": -488.6,
+      "y": 647.1
     },
     {
       "id": "vd-4958",
       "type": "vendor",
       "label": "PT.JAYA SEMANGGI ENJINIRING",
       "value": 71746396831,
-      "x": 351.0,
-      "y": 206.7
+      "x": 225.0,
+      "y": 183.7
     },
     {
       "id": "vd-4959",
       "type": "vendor",
       "label": "PT. JAYA SEMPURNA SAKTI",
       "value": 118804645028,
-      "x": -59.9,
-      "y": 73.8
+      "x": -93.6,
+      "y": 85.4
     },
     {
       "id": "vd-4960",
       "type": "vendor",
       "label": "PT. JILANUSA BANGUN PERSADA",
       "value": 65002497060,
-      "x": -538.0,
-      "y": -99.7
+      "x": -470.2,
+      "y": -92.6
     },
     {
       "id": "vd-4961",
       "type": "vendor",
       "label": "PT. JOGLO MULTI AYU",
       "value": 150487043862,
-      "x": 144.7,
-      "y": 198.3
+      "x": 92.5,
+      "y": 168.0
     },
     {
       "id": "vd-4977",
       "type": "vendor",
       "label": "PT. KANA LESTARI MAKMUR",
       "value": 66690385092,
-      "x": 952.7,
-      "y": -364.2
+      "x": 569.4,
+      "y": 678.6
     },
     {
       "id": "vd-4980",
       "type": "vendor",
       "label": "PT.KANZA SEJAHTERA",
       "value": 44296008711,
-      "x": 653.9,
-      "y": 116.7
+      "x": 548.0,
+      "y": 287.5
     },
     {
       "id": "vd-4983",
       "type": "vendor",
       "label": "PT. KARISMA CIPTA TUNGGAL",
       "value": 68777833786,
-      "x": 398.0,
-      "y": -98.7
+      "x": 271.5,
+      "y": -59.6
     },
     {
       "id": "vd-4985",
       "type": "vendor",
       "label": "PT. KARSA BAYU BANGUN PERKASA",
       "value": 138444391000,
-      "x": -180.1,
-      "y": 754.5
+      "x": -292.4,
+      "y": 583.3
     },
     {
       "id": "vd-4990",
       "type": "vendor",
       "label": "PT KARSA PRABALA",
       "value": 34670783400,
-      "x": -682.9,
-      "y": 58.2
+      "x": -579.9,
+      "y": 324.3
     },
     {
       "id": "vd-4992",
       "type": "vendor",
       "label": "PT. KARTIKA JATI SENTOSA",
       "value": 70682242024,
-      "x": -435.4,
-      "y": 326.7
+      "x": -432.7,
+      "y": 266.0
     },
     {
       "id": "vd-4993",
       "type": "vendor",
       "label": "PT. KARTIKA KARYA KONTRUKSINDO",
       "value": 25740900176,
-      "x": -621.6,
-      "y": 148.7
+      "x": -563.1,
+      "y": 169.9
     },
     {
       "id": "vd-4998",
       "type": "vendor",
       "label": "PT. KARYA ADI KENCANA",
       "value": 71376000996,
-      "x": 330.0,
-      "y": -450.6
+      "x": 252.8,
+      "y": -449.9
     },
     {
       "id": "vd-5001",
       "type": "vendor",
       "label": "PT. KARYA BARATA SAKTI",
       "value": 47391620914,
-      "x": 264.5,
-      "y": -267.9
+      "x": 186.2,
+      "y": -170.3
     },
     {
       "id": "vd-5007",
       "type": "vendor",
       "label": "PT. KARYAJATI TATA MANDIRI",
       "value": 58968751672,
-      "x": -78.0,
-      "y": 158.9
+      "x": -121.8,
+      "y": 152.7
     },
     {
       "id": "vd-5009",
       "type": "vendor",
       "label": "PT. KARYA KAMEFADA WIJAYA INDONESIA",
       "value": 19453460537,
-      "x": 18.2,
-      "y": 711.7
+      "x": 394.0,
+      "y": 416.9
     },
     {
       "id": "vd-5011",
       "type": "vendor",
       "label": "pt karya luhur pribumi",
       "value": 12926111187,
-      "x": 106.5,
-      "y": -810.8
+      "x": 523.6,
+      "y": -356.2
     },
     {
       "id": "vd-5013",
       "type": "vendor",
       "label": "PT. KARYA MULYA MANUNGGAL",
       "value": 15368700191,
-      "x": -67.8,
-      "y": -280.4
+      "x": 221.8,
+      "y": -49.1
     },
     {
       "id": "vd-5030",
       "type": "vendor",
       "label": "PT. KOKOH PRIMA PERKASA",
       "value": 31646558629,
-      "x": -395.2,
-      "y": 22.5
+      "x": -304.3,
+      "y": 36.9
     },
     {
       "id": "vd-5035",
       "type": "vendor",
       "label": "PT. KRAKATAU INDAH",
       "value": 251892437248,
-      "x": 275.2,
-      "y": 158.3
+      "x": 214.7,
+      "y": 138.9
     },
     {
       "id": "vd-5040",
       "type": "vendor",
       "label": "PT. KUALA BATEE INDONESIA",
       "value": 31703546715,
-      "x": 721.1,
-      "y": 13.1
+      "x": 534.9,
+      "y": 180.4
     },
     {
       "id": "vd-5043",
       "type": "vendor",
       "label": "PT KUSUMA KARYA",
       "value": 18850000603,
-      "x": -532.4,
-      "y": -986.8
+      "x": -211.3,
+      "y": -985.0
     },
     {
       "id": "vd-5051",
       "type": "vendor",
       "label": "PT. LANTAR ABYUDAYA PERKASA",
       "value": 27461659826,
-      "x": -200.9,
-      "y": 718.8
+      "x": -207.7,
+      "y": 608.1
     },
     {
       "id": "vd-5059",
       "type": "vendor",
       "label": "PT. LESTARI NAULI JAYA",
       "value": 67570487860,
-      "x": -284.8,
-      "y": -52.3
+      "x": -275.2,
+      "y": -94.6
     },
     {
       "id": "vd-5062",
       "type": "vendor",
       "label": "PT. LINGGAR JATI",
       "value": 33361575000,
-      "x": 725.0,
-      "y": 614.5
+      "x": 735.8,
+      "y": 383.7
     },
     {
       "id": "vd-5063",
       "type": "vendor",
       "label": "PT. LINGGARJATI PERKASA",
       "value": 17228438872,
-      "x": 550.7,
-      "y": 173.1
+      "x": 548.1,
+      "y": -63.7
     },
     {
       "id": "vd-5075",
       "type": "vendor",
       "label": "PT MAJAPAHIT ASTABAJA",
       "value": 32189836760,
-      "x": 89.5,
-      "y": 397.9
+      "x": 362.2,
+      "y": -148.4
     },
     {
       "id": "vd-5083",
       "type": "vendor",
       "label": "PT. MAMAN PUTRA BRAYAN",
       "value": 19204779255,
-      "x": 138.4,
-      "y": 411.9
+      "x": 9.1,
+      "y": 335.5
     },
     {
       "id": "vd-5084",
       "type": "vendor",
       "label": "PT. MAM ENERGINDO",
       "value": 89496986148,
-      "x": 696.0,
-      "y": -55.8
+      "x": 527.6,
+      "y": 222.2
     },
     {
       "id": "vd-5086",
       "type": "vendor",
       "label": "PT MANDALA BIMA PUTRA PERKASA",
       "value": 10338471961,
-      "x": -411.2,
-      "y": -542.5
+      "x": -548.4,
+      "y": -402.4
     },
     {
       "id": "vd-5089",
       "type": "vendor",
       "label": "PT. Mandiri Sukses Lancar Jaya Gemilang",
       "value": 32208868246,
-      "x": -266.3,
-      "y": -135.1
+      "x": -137.7,
+      "y": -288.7
     },
     {
       "id": "vd-5093",
       "type": "vendor",
       "label": "PT. Manira Arta Rama Mandiri",
       "value": 27486386925,
-      "x": -122.4,
-      "y": 772.2
+      "x": -184.5,
+      "y": 636.5
     },
     {
       "id": "vd-5098",
       "type": "vendor",
       "label": "PT.MARGA KARYA",
       "value": 20304483162,
-      "x": -50.0,
-      "y": -432.5
+      "x": -141.6,
+      "y": -419.0
     },
     {
       "id": "vd-5104",
       "type": "vendor",
       "label": "PT. MATRA KARYA",
       "value": 20850000000,
-      "x": 69.2,
-      "y": -561.7
+      "x": -210.1,
+      "y": -526.8
     },
     {
       "id": "vd-5116",
       "type": "vendor",
       "label": "PT. Mekar Jaya Mandiri",
       "value": 28253082335,
-      "x": -44.5,
-      "y": 17.7
+      "x": -34.7,
+      "y": -12.6
     },
     {
       "id": "vd-5124",
       "type": "vendor",
       "label": "PT. MITRA ANDALAN SAKTI",
       "value": 145376985810,
-      "x": 104.5,
-      "y": 37.6
+      "x": 230.2,
+      "y": -108.6
     },
     {
       "id": "vd-5134",
       "type": "vendor",
       "label": "PT. MITRA MUKTI SENT",
       "value": 28694834634,
-      "x": 913.0,
-      "y": -461.6
+      "x": 426.3,
+      "y": 776.7
     },
     {
       "id": "vd-5136",
       "type": "vendor",
       "label": "PT. MITRA PRATAMA MOBILINDO",
       "value": 27433599665,
-      "x": 49.3,
-      "y": 2.2
+      "x": 22.9,
+      "y": 89.5
     },
     {
       "id": "vd-5140",
       "type": "vendor",
       "label": "PT. MOHANDAS OELOENG",
       "value": 66573730315,
-      "x": -131.8,
-      "y": -268.3
+      "x": 18.7,
+      "y": -258.7
     },
     {
       "id": "vd-5157",
       "type": "vendor",
       "label": "PT. MUTIARA ELWAN PERKASA",
       "value": 35290297080,
-      "x": 62.9,
-      "y": 89.7
+      "x": -10.2,
+      "y": 163.1
     },
     {
       "id": "vd-5190",
       "type": "vendor",
       "label": "PT. NEW CAKTI",
       "value": 86969371843,
-      "x": -227.8,
-      "y": -485.6
+      "x": -204.9,
+      "y": -452.6
     },
     {
       "id": "vd-5195",
       "type": "vendor",
       "label": "PT. NISAJANA HASNA RIZQY",
       "value": 84266322897,
-      "x": 175.8,
-      "y": 3.0
+      "x": 117.5,
+      "y": -75.2
     },
     {
       "id": "vd-5199",
       "type": "vendor",
       "label": "pt nurcahya jaya mandiri",
       "value": 60184382551,
-      "x": -394.1,
-      "y": -100.0
+      "x": -356.5,
+      "y": -160.9
     },
     {
       "id": "vd-5210",
       "type": "vendor",
       "label": "PT. PADAT SARI PERKASA",
       "value": 20719878286,
-      "x": -559.8,
-      "y": 327.3
+      "x": -499.6,
+      "y": 237.9
     },
     {
       "id": "vd-5214",
       "type": "vendor",
       "label": "PT. Panca Karya Sentosa",
       "value": 44076005333,
-      "x": 387.1,
-      "y": -285.0
+      "x": 337.7,
+      "y": -302.7
     },
     {
       "id": "vd-5225",
       "type": "vendor",
       "label": "PT. Pembangunan Perumahan (Persero) Tbk",
       "value": 87153334395,
-      "x": -102.3,
-      "y": -623.9
+      "x": 10.3,
+      "y": -540.9
     },
     {
       "id": "vd-5234",
       "type": "vendor",
       "label": "PT PERMATA ANUGERAH YALAPERSADA",
       "value": 93810231124,
-      "x": -686.1,
-      "y": 143.5
+      "x": -611.2,
+      "y": 265.2
     },
     {
       "id": "vd-5236",
       "type": "vendor",
       "label": "PT.PERMATA NIRWANA NUSANTARA",
       "value": 11661345074,
-      "x": -443.6,
-      "y": 582.4
+      "x": -494.5,
+      "y": 385.9
     },
     {
       "id": "vd-5240",
       "type": "vendor",
       "label": "PT.PERWITA KONSTRUKSI",
       "value": 39060370938,
-      "x": -105.2,
-      "y": -462.3
+      "x": -55.3,
+      "y": -439.6
     },
     {
       "id": "vd-5242",
       "type": "vendor",
       "label": "PT. PILAR CADAS PUTRA",
       "value": 16335857475,
-      "x": 717.9,
-      "y": 354.2
+      "x": 628.7,
+      "y": -105.8
     },
     {
       "id": "vd-5248",
       "type": "vendor",
       "label": "PT. PONCOREDJO",
       "value": 54545942734,
-      "x": -157.0,
-      "y": 75.9
+      "x": -173.6,
+      "y": 33.3
     },
     {
       "id": "vd-5250",
       "type": "vendor",
       "label": "PT. PP URBAN",
       "value": 28230511000,
-      "x": 434.3,
-      "y": 227.4
+      "x": 427.9,
+      "y": -90.7
     },
     {
       "id": "vd-5264",
       "type": "vendor",
       "label": "pt prima jaya baru",
       "value": 16029075554,
-      "x": 412.8,
-      "y": 676.5
+      "x": 125.0,
+      "y": 681.2
     },
     {
       "id": "vd-5267",
       "type": "vendor",
       "label": "PT. PROFIL MAS",
       "value": 23233662727,
-      "x": 277.8,
-      "y": 748.1
+      "x": 37.8,
+      "y": 735.8
     },
     {
       "id": "vd-5270",
       "type": "vendor",
       "label": "PT Pulung Manunggal Abadi",
       "value": 46714181466,
-      "x": 166.7,
-      "y": -265.3
+      "x": 171.6,
+      "y": -272.0
     },
     {
       "id": "vd-5273",
       "type": "vendor",
       "label": "PT PURA BARUTAMA",
       "value": 41055565925,
-      "x": 58.7,
-      "y": -222.7
+      "x": 16.9,
+      "y": 36.3
     },
     {
       "id": "vd-5282",
       "type": "vendor",
       "label": "PT.PUTAT ALAM MUKTI",
       "value": 30340149418,
-      "x": 886.4,
-      "y": -431.8
+      "x": 454.3,
+      "y": 798.8
     },
     {
       "id": "vd-5283",
       "type": "vendor",
       "label": "PT. Putera Jaya Andalan",
       "value": 61782143803,
-      "x": -429.4,
-      "y": -255.3
+      "x": -296.0,
+      "y": -323.8
     },
     {
       "id": "vd-5284",
       "type": "vendor",
       "label": "PT. PUTRA BINTORO GEMILANG",
       "value": 32262527879,
-      "x": -659.7,
-      "y": -405.0
+      "x": -635.2,
+      "y": -278.9
     },
     {
       "id": "vd-5287",
       "type": "vendor",
       "label": "PT.PUTRA KALIMANTAN MANDIRI",
       "value": 48122408460,
-      "x": 94.8,
-      "y": -22.6
+      "x": 128.3,
+      "y": -91.5
     },
     {
       "id": "vd-5293",
       "type": "vendor",
       "label": "PT. PUTRA MAS INDAH BAROE",
       "value": 61858918630,
-      "x": -119.9,
-      "y": 120.5
+      "x": -171.4,
+      "y": 80.6
     },
     {
       "id": "vd-5299",
       "type": "vendor",
       "label": "PT. PUTRA WALI MANDIRI",
       "value": 60507370460,
-      "x": -160.1,
-      "y": 231.1
+      "x": -259.0,
+      "y": 216.3
     },
     {
       "id": "vd-5320",
       "type": "vendor",
       "label": "PT. RATNA",
       "value": 15193154302,
-      "x": 213.7,
-      "y": 742.6
+      "x": -15.5,
+      "y": 708.5
     },
     {
       "id": "vd-5321",
       "type": "vendor",
       "label": "PT. RATTAN PRIYA TANAYA",
       "value": 80588859820,
-      "x": 15.4,
-      "y": 138.2
+      "x": -17.0,
+      "y": 107.7
     },
     {
       "id": "vd-5326",
       "type": "vendor",
       "label": "PT.REKA ESTI UTAMA",
       "value": 204702477306,
-      "x": -100.6,
-      "y": 136.7
+      "x": -67.6,
+      "y": -5.2
     },
     {
       "id": "vd-5335",
       "type": "vendor",
       "label": "PT. Rinenggo Ria Raya",
       "value": 13800102284,
-      "x": -432.1,
-      "y": -279.9
+      "x": -184.6,
+      "y": -156.6
     },
     {
       "id": "vd-5342",
       "type": "vendor",
       "label": "PT. RUDY PERSADA NUSANTARA",
       "value": 48910116710,
-      "x": -139.2,
-      "y": 734.4
+      "x": -239.5,
+      "y": 628.7
     },
     {
       "id": "vd-5352",
       "type": "vendor",
       "label": "PT.SAKA PILAR UTAMA",
       "value": 73571855566,
-      "x": 41.9,
-      "y": -37.0
+      "x": 121.9,
+      "y": -163.4
     },
     {
       "id": "vd-5355",
       "type": "vendor",
       "label": "PT SALIM PERKASA CONSTRUCTION",
       "value": 28103460099,
-      "x": -241.8,
-      "y": 712.5
+      "x": -258.3,
+      "y": 597.0
     },
     {
       "id": "vd-5374",
       "type": "vendor",
       "label": "PT SASMITO",
       "value": 34376041044,
-      "x": 113.9,
-      "y": -558.8
+      "x": -175.4,
+      "y": -521.8
     },
     {
       "id": "vd-5375",
       "type": "vendor",
       "label": "PT. SATRIA BUANA PAMULA SAKTI",
       "value": 16500000000,
-      "x": 815.9,
-      "y": 507.5
+      "x": 698.9,
+      "y": 451.7
     },
     {
       "id": "vd-5380",
       "type": "vendor",
       "label": "PT.SATRIAMAS KARYATAMA",
       "value": 41565560999,
-      "x": -226.0,
-      "y": 89.0
+      "x": -227.2,
+      "y": 64.2
     },
     {
       "id": "vd-5384",
       "type": "vendor",
       "label": "PT.SATWIKA MITRA PRATAMA",
       "value": 44888470424,
-      "x": -99.1,
-      "y": 235.8
+      "x": -285.1,
+      "y": 218.1
     },
     {
       "id": "vd-5389",
       "type": "vendor",
       "label": "PT. SELO KENCONO PUTRA PERSADA",
       "value": 79119974599,
-      "x": 309.4,
-      "y": -120.1
+      "x": 319.3,
+      "y": -237.6
     },
     {
       "id": "vd-5391",
       "type": "vendor",
       "label": "PT. SEMANGAT MUDA",
       "value": 42047655742,
-      "x": 133.7,
-      "y": 873.8
+      "x": -139.6,
+      "y": 757.0
     },
     {
       "id": "vd-5393",
       "type": "vendor",
       "label": "PT. SEMARANG MULTI CONS",
       "value": 109483156658,
-      "x": -403.8,
-      "y": 175.8
+      "x": -212.7,
+      "y": -94.8
     },
     {
       "id": "vd-5395",
       "type": "vendor",
       "label": "PT. SEMBILAN SEMBILAN CAHAYA",
       "value": 162970393759,
-      "x": -537.9,
-      "y": -338.1
+      "x": -469.7,
+      "y": -296.8
     },
     {
       "id": "vd-5398",
       "type": "vendor",
       "label": "PT. SEMPALAN TEKNOLOGI NASIONAL",
       "value": 5102086016,
-      "x": -60.5,
-      "y": -813.1
+      "x": 486.8,
+      "y": -416.2
     },
     {
       "id": "vd-5400",
       "type": "vendor",
       "label": "PT. SENDANG KENCANA ABADI",
       "value": 28797108953,
-      "x": -893.4,
-      "y": -87.5
+      "x": -788.0,
+      "y": 3.1
     },
     {
       "id": "vd-5411",
       "type": "vendor",
       "label": "PT. SEVEN EMERALD KONSTRUKSINDO",
       "value": 9733632397,
-      "x": -921.7,
-      "y": 241.1
+      "x": -804.8,
+      "y": 168.2
     },
     {
       "id": "vd-5417",
       "type": "vendor",
       "label": "PT.Sinar Cerah Sempurna",
       "value": 159134211618,
-      "x": 157.0,
-      "y": 444.7
+      "x": 357.1,
+      "y": 118.9
     },
     {
       "id": "vd-5423",
       "type": "vendor",
       "label": "PT. SINAR PUTRA MAHABA",
       "value": 26239008040,
-      "x": 51.7,
-      "y": 435.2
+      "x": 138.7,
+      "y": 276.1
     },
     {
       "id": "vd-5427",
       "type": "vendor",
       "label": "PT. SINAR UTAMA KARYA",
       "value": 80774831872,
-      "x": -433.1,
-      "y": -115.8
+      "x": -378.6,
+      "y": -107.6
     },
     {
       "id": "vd-5437",
       "type": "vendor",
       "label": "PT. SOMATRA POLAREKA SARANA",
       "value": 16563000244,
-      "x": 680.8,
-      "y": 375.7
+      "x": 636.2,
+      "y": -61.5
     },
     {
       "id": "vd-5455",
       "type": "vendor",
       "label": "PT. SUMBER ALAM SEJAHTERA",
       "value": 49668287320,
-      "x": 118.9,
-      "y": -665.5
+      "x": 118.2,
+      "y": -588.3
     },
     {
       "id": "vd-5465",
       "type": "vendor",
       "label": "PT.SUMBER WIJAYA SAKTI MGL",
       "value": 33740683552,
-      "x": 585.0,
-      "y": -384.9
+      "x": 444.7,
+      "y": -487.2
     },
     {
       "id": "vd-5472",
       "type": "vendor",
       "label": "PT. SURYA BAYU SEJAHTERA",
       "value": 106123954371,
-      "x": -347.3,
-      "y": 238.9
+      "x": -343.5,
+      "y": 167.5
     },
     {
       "id": "vd-5474",
       "type": "vendor",
       "label": "PT. SURYA CIPTA SARANA",
       "value": 55178030751,
-      "x": -79.4,
-      "y": 758.3
+      "x": -144.7,
+      "y": 629.7
     },
     {
       "id": "vd-5477",
       "type": "vendor",
       "label": "PT. SURYA HUTAMA KARYA",
       "value": 22401870602,
-      "x": 517.5,
-      "y": 211.4
+      "x": 444.0,
+      "y": 238.4
     },
     {
       "id": "vd-5480",
       "type": "vendor",
       "label": "PT. SURYA JAYA MULYA",
       "value": 25884947246,
-      "x": -469.6,
-      "y": 87.4
+      "x": -368.0,
+      "y": 13.7
     },
     {
       "id": "vd-5481",
       "type": "vendor",
       "label": "PT. SURYA KARYA SETIABUDI",
       "value": 12156482440,
-      "x": 483.4,
-      "y": -532.1
+      "x": 465.0,
+      "y": -459.5
     },
     {
       "id": "vd-5492",
       "type": "vendor",
       "label": "PT. SUTIKNO TIRTA KENCANA",
       "value": 75415091319,
-      "x": -298.7,
-      "y": 477.4
+      "x": -346.6,
+      "y": 410.5
     },
     {
       "id": "vd-5497",
       "type": "vendor",
       "label": "PT. TANGGUL JAYA",
       "value": 54492617116,
-      "x": 174.5,
-      "y": 60.9
+      "x": 94.5,
+      "y": 52.8
     },
     {
       "id": "vd-5502",
       "type": "vendor",
       "label": "PT TAWAKAL TSANI MAKMUR",
       "value": 33908650823,
-      "x": -538.2,
-      "y": -937.4
+      "x": -309.7,
+      "y": -946.6
     },
     {
       "id": "vd-5503",
       "type": "vendor",
       "label": "TECTONIA GRANDIS, PT",
       "value": 50684205000,
-      "x": 368.2,
-      "y": 715.3
+      "x": 135.5,
+      "y": 723.1
     },
     {
       "id": "vd-5511",
       "type": "vendor",
       "label": "PT. Telekomunikasi Indonesia, Tbk.",
       "value": 65124387250,
-      "x": 45.5,
-      "y": 165.6
+      "x": 112.3,
+      "y": 29.3
     },
     {
       "id": "vd-5516",
       "type": "vendor",
       "label": "PT. TERUS JAYA SANTOSA",
       "value": 42239671935,
-      "x": 797.1,
-      "y": -19.1
+      "x": 691.9,
+      "y": -164.6
     },
     {
       "id": "vd-5524",
       "type": "vendor",
       "label": "PT. Tigamas Mitra Selaras",
       "value": 30363247162,
-      "x": -569.2,
-      "y": 427.7
+      "x": 77.6,
+      "y": -395.2
     },
     {
       "id": "vd-5529",
       "type": "vendor",
       "label": "PT. TITIAN USAHA GRAHA UTAMA",
       "value": 32674037753,
-      "x": -584.2,
-      "y": 743.5
+      "x": -503.6,
+      "y": 615.0
     },
     {
       "id": "vd-5530",
       "type": "vendor",
       "label": "PT. TOLERANSI ACEH",
       "value": 11758372137,
-      "x": 689.8,
-      "y": 412.1
+      "x": 674.9,
+      "y": -57.7
     },
     {
       "id": "vd-5533",
       "type": "vendor",
       "label": "PT TOTAL CAKRA ALAM",
       "value": 27857811705,
-      "x": 533.5,
-      "y": 439.1
+      "x": 654.8,
+      "y": 73.7
     },
     {
       "id": "vd-5535",
       "type": "vendor",
       "label": "PT.TOTALINDO EKA PERSADA Tbk",
       "value": 82253082763,
-      "x": 61.1,
-      "y": -667.6
+      "x": 56.7,
+      "y": -616.2
     },
     {
       "id": "vd-5542",
       "type": "vendor",
       "label": "PT. TRI JAYA CIPTA MAKMUR",
       "value": 27982697083,
-      "x": 372.4,
-      "y": 669.0
+      "x": 167.3,
+      "y": 694.7
     },
     {
       "id": "vd-5547",
       "type": "vendor",
       "label": "PT. TRI MEGA INDAH",
       "value": 23813743584,
-      "x": -202.9,
-      "y": 291.7
+      "x": -201.5,
+      "y": 266.6
     },
     {
       "id": "vd-5550",
       "type": "vendor",
       "label": "PT. TRINANDA KARYA UTAMA",
       "value": 20747618329,
-      "x": -262.5,
-      "y": 519.4
+      "x": -138.3,
+      "y": 252.5
     },
     {
       "id": "vd-5558",
       "type": "vendor",
       "label": "PT. Tri Tunggal Utama Jaya",
       "value": 26881448934,
-      "x": 271.8,
-      "y": 73.6
+      "x": 205.0,
+      "y": 81.6
     },
     {
       "id": "vd-5563",
       "type": "vendor",
       "label": "PT. TUNAS HARAPAN JAYA BARU",
       "value": 56485481011,
-      "x": -653.5,
-      "y": -363.9
+      "x": -602.6,
+      "y": -278.4
     },
     {
       "id": "vd-5566",
       "type": "vendor",
       "label": "PT Tuwuh Handayani",
       "value": 10335799953,
-      "x": -51.6,
-      "y": 429.6
+      "x": 5.0,
+      "y": 286.5
     },
     {
       "id": "vd-5568",
       "type": "vendor",
       "label": "PT. UNGGUL PERDANA MULYA",
       "value": 14315016697,
-      "x": -437.9,
-      "y": 414.6
+      "x": -423.4,
+      "y": 337.8
     },
     {
       "id": "vd-5570",
       "type": "vendor",
       "label": "PT. UNITEKNINDO INTI SARANA",
       "value": 21902052021,
-      "x": 758.2,
-      "y": 581.7
+      "x": 668.0,
+      "y": 477.4
     },
     {
       "id": "vd-5576",
       "type": "vendor",
       "label": "PT. VALENTARA SARANA RAYA",
       "value": 81093995928,
-      "x": -66.3,
-      "y": -363.7
+      "x": -136.7,
+      "y": -339.2
     },
     {
       "id": "vd-5591",
       "type": "vendor",
       "label": "PT.Wahyu Wijaya Sentosa",
       "value": 25215134723,
-      "x": 329.2,
-      "y": 683.6
+      "x": 97.2,
+      "y": 708.0
     },
     {
       "id": "vd-5602",
       "type": "vendor",
       "label": "PT. WIDYA SATRIA",
       "value": 49020175891,
-      "x": 196.7,
-      "y": -564.9
+      "x": 193.0,
+      "y": -559.0
     },
     {
       "id": "vd-5604",
       "type": "vendor",
       "label": "PT. WIJAYA GUGUS PERSADA",
       "value": 17943635597,
-      "x": -9.6,
-      "y": 567.4
+      "x": -196.4,
+      "y": 480.6
     },
     {
       "id": "vd-5607",
       "type": "vendor",
       "label": "PT. WIJAYA TAMA PUTRA",
       "value": 25363516690,
-      "x": 93.1,
-      "y": 876.2
+      "x": -76.5,
+      "y": 756.6
     },
     {
       "id": "vd-5611",
       "type": "vendor",
       "label": "PT. WIRA BHAKTI MULIA",
       "value": 30371644130,
-      "x": 339.3,
-      "y": -37.0
+      "x": 171.8,
+      "y": 215.9
     },
     {
       "id": "vd-5623",
       "type": "vendor",
       "label": "ZEIN GLOBAL KONTRAKTOR, PT",
       "value": 28083502510,
-      "x": 243.9,
-      "y": 865.5
+      "x": -57.8,
+      "y": 789.2
     },
     {
       "id": "vd-5626",
       "type": "vendor",
       "label": "PULAU INTAN PERDANA",
       "value": 15164394198,
-      "x": 790.5,
-      "y": 550.0
+      "x": 712.6,
+      "y": 416.9
     },
     {
       "id": "vd-5630",
       "type": "vendor",
       "label": "PURISIDI",
       "value": 30521150437,
-      "x": -510.2,
-      "y": 488.8
+      "x": 115.2,
+      "y": 262.8
     },
     {
       "id": "vd-5631",
       "type": "vendor",
       "label": "purnama putra wijaya",
       "value": 67263783722,
-      "x": 363.0,
-      "y": 488.9
+      "x": 217.2,
+      "y": 463.3
     },
     {
       "id": "vd-5633",
       "type": "vendor",
       "label": "puspa jaya",
       "value": 26954823289,
-      "x": -689.9,
-      "y": -345.5
+      "x": -635.2,
+      "y": -233.3
     },
     {
       "id": "vd-5661",
       "type": "vendor",
       "label": "RAHMATIKA",
       "value": 14411157043,
-      "x": -103.6,
-      "y": -809.0
+      "x": 544.1,
+      "y": -404.3
     },
     {
       "id": "vd-5688",
       "type": "vendor",
       "label": "sahabat berkarya bersama",
       "value": 77610828508,
-      "x": 18.8,
-      "y": 30.7
+      "x": 22.3,
+      "y": -114.1
     },
     {
       "id": "vd-5777",
       "type": "vendor",
       "label": "SUMBER MITRA JAYA",
       "value": 27205339956,
-      "x": 67.2,
-      "y": 119.9
+      "x": 35.7,
+      "y": -46.2
     },
     {
       "id": "vd-5782",
       "type": "vendor",
       "label": "SURYA BUANA INDAH",
       "value": 15071904894,
-      "x": 661.9,
-      "y": -476.6
+      "x": 435.5,
+      "y": -592.1
     },
     {
       "id": "vd-5786",
       "type": "vendor",
       "label": "SURYA MANDALA KRIDA",
       "value": 55124552022,
-      "x": -56.8,
-      "y": 159.4
+      "x": -92.5,
+      "y": 121.3
     },
     {
       "id": "vd-5807",
       "type": "vendor",
       "label": "TIGA BERSAUDARA",
       "value": 10340146000,
-      "x": -351.4,
-      "y": -576.0
+      "x": -476.5,
+      "y": -436.8
     },
     {
       "id": "vd-5830",
       "type": "vendor",
       "label": "TRI JASA TEHNIK",
       "value": 20037559404,
-      "x": 18.7,
-      "y": -817.3
+      "x": 553.5,
+      "y": -318.4
     }
   ],
   "edges": [
@@ -3349,7 +3349,7 @@
       "target": "vd-4958",
       "value": 55777777777,
       "count": 1,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2023
       ]
@@ -4084,7 +4084,7 @@
       "target": "vd-2122",
       "value": 20135249085,
       "count": 8,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2019,
         2021,
@@ -4816,6 +4816,17 @@
     },
     {
       "source": "ag-0008",
+      "target": "vd-4251",
+      "value": 6798787191,
+      "count": 3,
+      "dominan": true,
+      "tahun": [
+        2019,
+        2023
+      ]
+    },
+    {
+      "source": "ag-0008",
       "target": "vd-4688",
       "value": 2304099600,
       "count": 4,
@@ -5054,16 +5065,6 @@
       "dominan": false,
       "tahun": [
         2020
-      ]
-    },
-    {
-      "source": "ag-0009",
-      "target": "vd-2132",
-      "value": 2891534099,
-      "count": 1,
-      "dominan": false,
-      "tahun": [
-        2022
       ]
     },
     {
@@ -5652,7 +5653,7 @@
       "target": "vd-4511",
       "value": 27771571617,
       "count": 1,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2023
       ]
@@ -6075,7 +6076,7 @@
       "target": "vd-4695",
       "value": 69090993492,
       "count": 3,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2019,
         2021,
@@ -6672,6 +6673,16 @@
     },
     {
       "source": "ag-0015",
+      "target": "vd-4251",
+      "value": 1025691023,
+      "count": 1,
+      "dominan": false,
+      "tahun": [
+        2019
+      ]
+    },
+    {
+      "source": "ag-0015",
       "target": "vd-4660",
       "value": 4226695780,
       "count": 3,
@@ -6747,7 +6758,7 @@
       "target": "vd-5395",
       "value": 20799999491,
       "count": 1,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2023
       ]
@@ -7106,7 +7117,7 @@
       "target": "vd-4227",
       "value": 11345184000,
       "count": 1,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2023
       ]
@@ -7471,7 +7482,7 @@
       "target": "vd-4980",
       "value": 44296008711,
       "count": 1,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2023
       ]
@@ -7940,7 +7951,7 @@
       "target": "vd-3816",
       "value": 12488876647,
       "count": 1,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2023
       ]
@@ -8559,17 +8570,6 @@
     },
     {
       "source": "ag-0023",
-      "target": "vd-2132",
-      "value": 8593962470,
-      "count": 2,
-      "dominan": false,
-      "tahun": [
-        2022,
-        2023
-      ]
-    },
-    {
-      "source": "ag-0023",
       "target": "vd-3003",
       "value": 15163598114,
       "count": 4,
@@ -9135,7 +9135,7 @@
       "target": "vd-5234",
       "value": 93810231124,
       "count": 1,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2023
       ]
@@ -9308,7 +9308,7 @@
       "target": "vd-4961",
       "value": 51160000000,
       "count": 1,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2023
       ]
@@ -11264,17 +11264,6 @@
     },
     {
       "source": "ag-0033",
-      "target": "vd-2132",
-      "value": 14455836326,
-      "count": 2,
-      "dominan": false,
-      "tahun": [
-        2019,
-        2022
-      ]
-    },
-    {
-      "source": "ag-0033",
       "target": "vd-3100",
       "value": 8116998713,
       "count": 2,
@@ -11726,7 +11715,7 @@
       "target": "vd-4985",
       "value": 138444391000,
       "count": 1,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2023
       ]
@@ -12036,7 +12025,7 @@
       "target": "vd-4551",
       "value": 19777777777,
       "count": 1,
-      "dominan": false,
+      "dominan": true,
       "tahun": [
         2023
       ]
@@ -12401,16 +12390,6 @@
       "target": "vd-1910",
       "value": 12550479145,
       "count": 2,
-      "dominan": false,
-      "tahun": [
-        2022
-      ]
-    },
-    {
-      "source": "ag-0036",
-      "target": "vd-2132",
-      "value": 999860073,
-      "count": 1,
       "dominan": false,
       "tahun": [
         2022

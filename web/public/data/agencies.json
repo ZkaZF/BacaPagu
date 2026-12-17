@@ -6,8 +6,8 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 500,
     "total_nilai": 922840573517,
-    "skor": 0,
-    "tingkat": "rendah"
+    "skor": 58,
+    "tingkat": "sedang"
   },
   {
     "id": "ag-0002",
@@ -16,7 +16,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 823,
     "total_nilai": 1129570198664,
-    "skor": 25,
+    "skor": 16,
     "tingkat": "rendah"
   },
   {
@@ -36,7 +36,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 923,
     "total_nilai": 1186802038284,
-    "skor": 0,
+    "skor": 4,
     "tingkat": "rendah"
   },
   {
@@ -46,7 +46,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 870,
     "total_nilai": 1301987424399,
-    "skor": 4,
+    "skor": 27,
     "tingkat": "rendah"
   },
   {
@@ -76,8 +76,8 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 743,
     "total_nilai": 932240908369,
-    "skor": 42,
-    "tingkat": "sedang"
+    "skor": 73,
+    "tingkat": "tinggi"
   },
   {
     "id": "ag-0009",
@@ -86,7 +86,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 933,
     "total_nilai": 1040281526710,
-    "skor": 2,
+    "skor": 4,
     "tingkat": "rendah"
   },
   {
@@ -96,7 +96,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 606,
     "total_nilai": 653333864775,
-    "skor": 16,
+    "skor": 0,
     "tingkat": "rendah"
   },
   {
@@ -106,7 +106,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 336,
     "total_nilai": 577832952067,
-    "skor": 0,
+    "skor": 13,
     "tingkat": "rendah"
   },
   {
@@ -116,8 +116,8 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 547,
     "total_nilai": 543104727748,
-    "skor": 0,
-    "tingkat": "rendah"
+    "skor": null,
+    "tingkat": null
   },
   {
     "id": "ag-0013",
@@ -126,7 +126,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 594,
     "total_nilai": 710890554479,
-    "skor": 0,
+    "skor": 29,
     "tingkat": "rendah"
   },
   {
@@ -146,7 +146,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 496,
     "total_nilai": 536875009300,
-    "skor": 0,
+    "skor": 5,
     "tingkat": "rendah"
   },
   {
@@ -166,7 +166,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 451,
     "total_nilai": 593051773755,
-    "skor": 0,
+    "skor": 29,
     "tingkat": "rendah"
   },
   {
@@ -176,8 +176,8 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 695,
     "total_nilai": 756129753822,
-    "skor": 0,
-    "tingkat": "rendah"
+    "skor": 49,
+    "tingkat": "sedang"
   },
   {
     "id": "ag-0019",
@@ -196,7 +196,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 455,
     "total_nilai": 508535511557,
-    "skor": 0,
+    "skor": 5,
     "tingkat": "rendah"
   },
   {
@@ -206,8 +206,8 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 633,
     "total_nilai": 1110463905117,
-    "skor": 17,
-    "tingkat": "rendah"
+    "skor": 35,
+    "tingkat": "sedang"
   },
   {
     "id": "ag-0022",
@@ -236,7 +236,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 533,
     "total_nilai": 976574242040,
-    "skor": 0,
+    "skor": 13,
     "tingkat": "rendah"
   },
   {
@@ -246,7 +246,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 544,
     "total_nilai": 703382331262,
-    "skor": 0,
+    "skor": 10,
     "tingkat": "rendah"
   },
   {
@@ -286,7 +286,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 495,
     "total_nilai": 690695848283,
-    "skor": 22,
+    "skor": 16,
     "tingkat": "rendah"
   },
   {
@@ -336,7 +336,7 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 851,
     "total_nilai": 1544324823708,
-    "skor": 0,
+    "skor": 19,
     "tingkat": "rendah"
   },
   {
@@ -346,8 +346,8 @@
     "wilayah": "Jawa Tengah",
     "n_paket": 305,
     "total_nilai": 368873922912,
-    "skor": 0,
-    "tingkat": "rendah"
+    "skor": 40,
+    "tingkat": "sedang"
   },
   {
     "id": "ag-0036",

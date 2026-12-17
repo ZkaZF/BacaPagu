@@ -9,15 +9,15 @@
   "tingkat": "rendah",
   "indikator": {
     "konsentrasi": {
-      "nilai": 0.0573,
+      "nilai": 0.2195,
       "skor": 0.0,
-      "n": 302,
+      "n": 36,
       "status": "ok"
     },
     "rasio_hps": {
-      "nilai": 0.0596,
+      "nilai": 0.0833,
       "skor": 0.0,
-      "n": 302,
+      "n": 36,
       "status": "ok"
     },
     "peserta_tunggal": {
