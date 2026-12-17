@@ -35,10 +35,17 @@ export type GlossaryKey = keyof typeof DEFINITIONS;
 interface GlossaryTermProps {
   term: GlossaryKey;
   label?: string;
+  align?: "left" | "right";
 }
 
-export function GlossaryTerm({ term, label }: GlossaryTermProps) {
+const POPOVER_WIDTH_PX = 256;
+const VIEWPORT_MARGIN_PX = 16;
+
+export function GlossaryTerm({ term, label, align }: GlossaryTermProps) {
   const [open, setOpen] = useState(false);
+  const [resolvedAlign, setResolvedAlign] = useState<"left" | "right">(
+    align ?? "left"
+  );
   const popoverId = useId();
   const wrapperRef = useRef<HTMLSpanElement | null>(null);
   const buttonRef = useRef<HTMLButtonElement | null>(null);
@@ -63,6 +70,28 @@ export function GlossaryTerm({ term, label }: GlossaryTermProps) {
     };
   }, [open]);
 
+  const handleToggle = () => {
+    if (!open && buttonRef.current && typeof window !== "undefined") {
+      const rect = buttonRef.current.getBoundingClientRect();
+      const canAlignLeft =
+        rect.left + POPOVER_WIDTH_PX <= window.innerWidth - VIEWPORT_MARGIN_PX;
+      const canAlignRight =
+        rect.right - POPOVER_WIDTH_PX >= VIEWPORT_MARGIN_PX;
+
+      if (align === "right") {
+        setResolvedAlign(canAlignRight || !canAlignLeft ? "right" : "left");
+      } else {
+        setResolvedAlign(canAlignLeft || !canAlignRight ? "left" : "right");
+      }
+    }
+    setOpen((prev) => !prev);
+  };
+
+  const smAlignClass =
+    resolvedAlign === "right"
+      ? "sm:right-0 sm:left-auto"
+      : "sm:left-0 sm:right-auto";
+
   return (
     <span ref={wrapperRef} className="relative inline-block">
       <button
@@ -70,8 +99,8 @@ export function GlossaryTerm({ term, label }: GlossaryTermProps) {
         type="button"
         aria-expanded={open}
         aria-controls={open ? popoverId : undefined}
-        onClick={() => setOpen((prev) => !prev)}
-        className="-my-2.5 inline-flex min-h-[44px] min-w-[44px] items-center justify-center px-1 font-bold text-current underline decoration-dotted underline-offset-4"
+        onClick={handleToggle}
+        className="-mx-1 -my-2.5 inline-flex min-h-[44px] cursor-pointer items-center justify-center px-1 font-bold text-current underline decoration-dotted underline-offset-4"
       >
         {label ?? term}
       </button>
@@ -80,14 +109,28 @@ export function GlossaryTerm({ term, label }: GlossaryTermProps) {
           id={popoverId}
           role="region"
           aria-label={`Arti istilah ${term}`}
-          className="absolute left-0 top-full z-40 block w-64 max-w-[82vw] rounded-[12px] border border-graphite-fill bg-deep-abyss p-3 text-left text-[12.5px] font-medium leading-[1.48] text-pure-white shadow-[var(--shadow-md)] sm:left-1/2 sm:-translate-x-1/2"
+          className={`fixed inset-x-4 bottom-4 z-50 block rounded-[16px] border border-graphite-fill bg-deep-abyss p-4 text-left text-[13px] font-medium leading-[1.48] text-pure-white shadow-[var(--shadow-md)] sm:absolute sm:inset-x-auto sm:bottom-auto sm:top-full sm:z-40 sm:mt-2 sm:w-64 sm:max-w-[calc(100vw-2rem)] sm:rounded-[12px] sm:p-3 sm:text-[12.5px] ${smAlignClass}`}
         >
-          <span className="block font-display text-[13px] font-bold text-mint-whisper">
-            {definition.judul}
+          <span className="flex items-start justify-between gap-2">
+            <span className="block font-display text-[13.5px] font-bold text-mint-whisper sm:text-[13px]">
+              {definition.judul}
+            </span>
+            <button
+              type="button"
+              onClick={() => {
+                setOpen(false);
+                buttonRef.current?.focus();
+              }}
+              aria-label={`Tutup arti istilah ${term}`}
+              className="-mr-1.5 -mt-2 inline-flex min-h-[44px] min-w-[44px] shrink-0 cursor-pointer items-center justify-center rounded-[56px] text-[16px] font-bold text-fog-border transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:hidden"
+            >
+              ×
+            </button>
           </span>
           <span className="mt-1 block text-fog-border">{definition.arti}</span>
           <Link
             href="/metodologi#glosarium"
+            onClick={() => setOpen(false)}
             className="mt-2 inline-flex min-h-[44px] items-center font-bold text-mint-whisper underline underline-offset-4"
           >
             Lihat glosarium lengkap
