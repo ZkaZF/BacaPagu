@@ -45,6 +45,9 @@ function BandingkanFallback() {
 export default function BandingkanPage() {
   const meta = getMeta();
   const isSample = isSampleDataset(meta.versi_data, meta.sumber);
+  const tahunFokus =
+    (meta as typeof meta & { tahun_fokus?: number | null }).tahun_fokus ??
+    (meta.tahun.length > 0 ? Math.max(...meta.tahun) : 2023);
   const { agencies, vendorLabels } = getCompareData();
   const config = getIndikatorConfig();
 
@@ -107,9 +110,11 @@ export default function BandingkanPage() {
               Bandingkan {COMPARE_MIN}-{COMPARE_MAX} Instansi
             </h1>
             <p className="text-[15px] font-normal leading-[1.55] text-graphite">
-              Lihat skor pola, indikator, dan penyedia teratas secara
-              berdampingan. Perbandingan ini menandai pola yang perlu dicek,
-              bukan tuduhan atau peringkat kesalahan.
+              Pilih {COMPARE_MIN} sampai {COMPARE_MAX} instansi untuk
+              membandingkan skor pola, tingkat perhatian (Tinggi, Sedang,
+              Rendah), dan penyedia teratas secara berdampingan. Tujuannya
+              membantu warga melihat konteks antarinstansi, bukan menuduh atau
+              membuat peringkat kesalahan.
             </p>
           </div>
           <ShareActions />
@@ -121,6 +126,7 @@ export default function BandingkanPage() {
           agencies={agencies}
           vendorLabels={vendorLabels}
           indikatorInfo={indikatorInfo}
+          tahunFokus={tahunFokus}
         />
       </Suspense>
     </main>

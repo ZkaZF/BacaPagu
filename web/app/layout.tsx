@@ -38,13 +38,33 @@ const ibmPlexMono = localFont({
   display: "swap",
 });
 
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ||
+  "https://bacapagu.my.id";
+
+const SITE_DESCRIPTION =
+  "Peta pola pengadaan pemerintah yang bisa dibaca warga, menampilkan pola yang perlu dicek beserta kemungkinan penjelasan lain, bukan tuduhan.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Radar Pola Pengadaan",
-    template: "%s | Radar Pola Pengadaan",
+    default: "BacaPagu · Radar Pola Pengadaan",
+    template: "%s | BacaPagu",
   },
-  description:
-    "Peta pola pengadaan pemerintah yang bisa dibaca warga, menampilkan pola yang perlu dicek beserta kemungkinan penjelasan lain, bukan tuduhan.",
+  description: SITE_DESCRIPTION,
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: SITE_URL,
+    siteName: "BacaPagu · Radar Pola Pengadaan",
+    title: "BacaPagu · Radar Pola Pengadaan",
+    description: SITE_DESCRIPTION,
+  },
+  twitter: {
+    card: "summary",
+    title: "BacaPagu · Radar Pola Pengadaan",
+    description: SITE_DESCRIPTION,
+  },
 };
 
 export default function RootLayout({

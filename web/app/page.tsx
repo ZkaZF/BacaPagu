@@ -8,6 +8,8 @@ import {
   getMeta,
 } from "@/lib/data";
 import { formatRupiahRingkas, isSampleDataset } from "@/lib/format";
+import { getTingkatBarClass, TINGKAT_COPY } from "@/lib/tingkatCopy";
+import type { TingkatPerhatian } from "@/lib/types";
 
 export default function HomePage() {
   const meta = getMeta();
@@ -18,6 +20,10 @@ export default function HomePage() {
 
   const tahunMin = meta.tahun.length > 0 ? Math.min(...meta.tahun) : null;
   const tahunMax = meta.tahun.length > 0 ? Math.max(...meta.tahun) : null;
+  const tahunFokus =
+    (meta as typeof meta & { tahun_fokus?: number | null }).tahun_fokus ??
+    tahunMax ??
+    2023;
 
   const sortedAgencies = [...agencies].sort(
     (a, b) => (b.skor ?? -1) - (a.skor ?? -1)
@@ -26,6 +32,7 @@ export default function HomePage() {
   const previewAgencies = sortedAgencies.slice(0, 3);
   const previewVendors = graph.nodes
     .filter((node) => node.type === "vendor")
+    .sort((a, b) => b.value - a.value)
     .slice(0, 3);
   const dominantEdgesCount = graph.edges.filter((edge) => edge.dominan).length;
 
@@ -78,11 +85,11 @@ export default function HomePage() {
                     bisa dibaca warga
                   </span>
                 </h1>
-
                 <p className="max-w-xl text-[16px] font-normal leading-[1.55] text-graphite">
-                  Mengubah tabel tender terbuka menjadi peta jaringan instansi
-                  dan penyedia lengkap dengan kemungkinan penjelasan lain serta
-                  draf pertanyaan PPID yang terukur.
+                  Ubah data tender terbuka menjadi peta sederhana: lihat siapa
+                  penyedia terbesar di tiap instansi, pola apa yang layak dicek
+                  warga lengkap dengan penjelasan wajarnya, lalu buat draf surat
+                  pertanyaan PPID.
                 </p>
 
                 <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -139,8 +146,8 @@ export default function HomePage() {
               {chartPoints.length > 0 && (
                 <div className="rounded-[2px] border border-mist bg-paper p-3.5">
                   <div className="mb-2 flex items-baseline justify-between gap-2">
-                    <span className="text-[11px] font-medium uppercase tracking-[0.05em] text-iron">
-                      Sebaran Skor 12 Instansi Teratas (Fokus 2023)
+                    <span className="text-[11.5px] font-medium uppercase tracking-[0.05em] text-iron">
+                      Sebaran Skor 12 Instansi Teratas (Fokus {tahunFokus})
                     </span>
                     <span className="font-sans text-[12px] font-semibold tabular-nums text-pure-black">
                       Puncak {chartPoints[0].skor}/100
@@ -187,7 +194,7 @@ export default function HomePage() {
 
               <div className="grid gap-3 sm:grid-cols-2">
                 <div className="min-w-0 space-y-1.5">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.05em] text-iron">
+                  <p className="text-[11.5px] font-medium uppercase tracking-[0.05em] text-iron">
                     Instansi (Persegi)
                   </p>
                   <div className="space-y-1.5">
@@ -208,7 +215,7 @@ export default function HomePage() {
                           <p className="truncate text-[12.5px] font-semibold leading-[1.25] text-pure-black">
                             {agency.nama}
                           </p>
-                          <p className="text-[11.5px] font-medium tabular-nums text-iron">
+                          <p className="text-[12px] font-medium tabular-nums text-iron">
                             Skor {agency.skor ?? "N/A"} |{" "}
                             {formatRupiahRingkas(agency.total_nilai)}
                           </p>
@@ -219,7 +226,7 @@ export default function HomePage() {
                 </div>
 
                 <div className="min-w-0 space-y-1.5">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.05em] text-iron">
+                  <p className="text-[11.5px] font-medium uppercase tracking-[0.05em] text-iron">
                     Penyedia (Lingkaran)
                   </p>
                   <div className="space-y-1.5">
@@ -239,7 +246,7 @@ export default function HomePage() {
                           <p className="truncate text-[12.5px] font-semibold leading-[1.25] text-pure-black">
                             {vendor.label}
                           </p>
-                          <p className="text-[11.5px] font-medium tabular-nums text-iron">
+                          <p className="text-[12px] font-medium tabular-nums text-iron">
                             {formatRupiahRingkas(vendor.value)}
                           </p>
                         </div>
@@ -274,7 +281,7 @@ export default function HomePage() {
                   <span className="text-[12px] font-semibold text-pure-black">
                     I1 Konsentrasi
                   </span>
-                  <span className="text-[10.5px] font-medium text-iron">
+                  <span className="text-[11.5px] font-medium text-iron">
                     Aktif
                   </span>
                 </Link>
@@ -285,7 +292,7 @@ export default function HomePage() {
                   <span className="text-[12px] font-semibold text-pure-black">
                     I2 Rasio HPS
                   </span>
-                  <span className="text-[10.5px] font-medium text-iron">
+                  <span className="text-[11.5px] font-medium text-iron">
                     Aktif
                   </span>
                 </Link>
@@ -306,7 +313,7 @@ export default function HomePage() {
                   >
                     I3 Peserta
                   </span>
-                  <span className="text-[10.5px] font-medium text-iron">
+                  <span className="text-[11.5px] font-medium text-iron">
                     {indikatorConfig.peserta_tunggal.aktif
                       ? "Aktif"
                       : "Nonaktif"}
@@ -373,11 +380,11 @@ export default function HomePage() {
             <p className="max-w-2xl text-[15px] font-normal leading-[1.55] text-mist">
               Skor dan indikator I1-I2 dihitung dari{" "}
               <strong className="font-semibold text-white">
-                tahun fokus 2023
+                tahun fokus {tahunFokus}
               </strong>{" "}
               (kelengkapan pagu RUP paling utuh), sementara peta jaringan dan
               daftar penyedia merangkum periode {tahunMin ?? 2019}-
-              {tahunMax ?? 2023}.
+              {tahunMax ?? tahunFokus}.
             </p>
             <div className="flex flex-wrap gap-3">
               <Link
@@ -406,9 +413,11 @@ export default function HomePage() {
                 Instansi pada Snapshot Aktif
               </h2>
               <p className="text-[15.5px] font-normal leading-[1.55] text-iron">
-                Pilih salah satu instansi di bawah untuk membaca kartu
-                indikator (tahun fokus 2023), kemungkinan penjelasan lain, atau
-                membuka posisinya di peta graf.
+                Tiga instansi teratas menurut skor pola tahun fokus{" "}
+                {tahunFokus} dari {agencies.length} instansi pada cakupan{" "}
+                {meta.cakupan}. Pilih instansi untuk membaca kartu indikator,
+                kemungkinan penjelasan lain, atau membuka posisinya di peta
+                graf.
               </p>
             </div>
             <Link
@@ -422,12 +431,7 @@ export default function HomePage() {
           <div className="mt-6 grid gap-5 md:grid-cols-3">
             {previewAgencies.map((agency) => {
               const skor = agency.skor ?? 0;
-              const barColor =
-                agency.tingkat === "tinggi"
-                  ? "bg-pure-black"
-                  : agency.tingkat === "sedang"
-                    ? "bg-signal-blue"
-                    : "bg-steel";
+              const barColor = getTingkatBarClass(agency.tingkat);
 
               return (
                 <article
@@ -511,32 +515,81 @@ export default function HomePage() {
 
       {/* Pita Penutup Gelap (#1a1a1a): Ajakan Tindak Lanjut PPID */}
       <section className="w-full bg-obsidian px-4 py-14 text-white sm:px-6">
-        <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-6 md:flex-row md:items-center">
-          <div className="max-w-2xl space-y-2">
-            <h2 className="font-display text-[28px] font-normal leading-[1.28] tracking-[-0.015em] text-white sm:text-[34px]">
-              Siapkan pertanyaan resmi{" "}
-              <span className="rounded-[2px] bg-glacier-tint px-1.5 text-obsidian">
-                berbasis fakta terbuka
-              </span>
-            </h2>
-            <p className="text-[15.5px] font-normal leading-[1.55] text-mist">
-              Susun draf permohonan informasi publik sesuai UU No. 14 Tahun 2008
-              langsung di browser tanpa login atau penyimpanan data pribadi.
-            </p>
+        <div className="mx-auto max-w-[1200px] space-y-10">
+          <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+            <div className="max-w-2xl space-y-2">
+              <h2 className="font-display text-[28px] font-normal leading-[1.28] tracking-[-0.015em] text-white sm:text-[34px]">
+                Siapkan pertanyaan resmi{" "}
+                <span className="rounded-[2px] bg-glacier-tint px-1.5 text-obsidian">
+                  berbasis fakta terbuka
+                </span>
+              </h2>
+              <p className="text-[15.5px] font-normal leading-[1.55] text-mist">
+                Susun draf permohonan informasi publik sesuai UU No. 14 Tahun
+                2008 langsung di browser tanpa login atau penyimpanan data
+                pribadi.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <Link
+                href="/permohonan"
+                className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[2px] bg-white px-6 py-3 text-[15px] font-medium text-pure-black transition-colors hover:bg-glacier-tint"
+              >
+                Buat Draf PPID
+              </Link>
+              <Link
+                href="/metodologi"
+                className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[2px] border border-ash bg-transparent px-6 py-3 text-[15px] font-medium text-white transition-colors hover:border-white"
+              >
+                Pelajari Metodologi
+              </Link>
+            </div>
           </div>
-          <div className="flex flex-wrap gap-3">
-            <Link
-              href="/permohonan"
-              className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[2px] bg-white px-6 py-3 text-[15px] font-medium text-pure-black transition-colors hover:bg-glacier-tint"
-            >
-              Buat Draf PPID
-            </Link>
-            <Link
-              href="/metodologi"
-              className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[2px] border border-ash bg-transparent px-6 py-3 text-[15px] font-medium text-white transition-colors hover:border-white"
-            >
-              Pelajari Metodologi
-            </Link>
+
+          <div className="rounded-[2px] border border-graphite bg-[#222222] p-5 sm:p-6">
+            <div className="flex flex-col gap-2 border-b border-graphite pb-4 sm:flex-row sm:items-end sm:justify-between">
+              <div className="space-y-1">
+                <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-glacier-tint">
+                  PANDUAN CEPAT UNTUK WARGA
+                </p>
+                <h3 className="font-sans text-[19px] font-bold tracking-[-0.01em] text-white sm:text-[21px]">
+                  Arti Tingkat Perhatian
+                </h3>
+              </div>
+              <Link
+                href="/metodologi#ringkas-warga"
+                className="inline-flex min-h-[44px] w-fit items-center text-[13px] font-medium text-glacier-tint underline decoration-graphite underline-offset-4 hover:text-white"
+              >
+                Baca cara hitung lengkap
+              </Link>
+            </div>
+
+            <div className="mt-4 grid gap-4 md:grid-cols-3">
+              {(["tinggi", "sedang", "rendah"] as TingkatPerhatian[]).map(
+                (level) => {
+                  const info = TINGKAT_COPY[level];
+                  return (
+                    <div
+                      key={level}
+                      className="space-y-2 rounded-[2px] border border-graphite bg-obsidian p-4"
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <BadgeLevel tingkat={level} />
+                        <span className="text-[12px] font-medium text-mist">
+                          {info.warnaLabel}
+                        </span>
+                      </div>
+                      <p className="text-[13.5px] font-semibold text-white">
+                        {info.ringkas}
+                      </p>
+                      <p className="text-[13px] font-normal leading-[1.55] text-mist">
+                        {info.alasanAwam}
+                      </p>
+                    </div>
+                  );
+                }
+              )}
+            </div>
           </div>
         </div>
       </section>

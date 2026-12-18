@@ -7,7 +7,7 @@ interface BadgeLevelProps {
 export function BadgeLevel({ tingkat }: BadgeLevelProps) {
   if (tingkat === "tinggi") {
     return (
-      <span className="print-badge-dark inline-flex items-center gap-1.5 rounded-[2px] border border-pure-black bg-obsidian px-2.5 py-1 text-[12px] font-medium leading-none text-white">
+      <span className="print-badge-dark inline-flex items-center gap-1.5 rounded-[2px] border border-steel bg-obsidian px-2.5 py-1 text-[12px] font-medium leading-none text-white">
         <svg
           aria-hidden="true"
           viewBox="0 0 24 24"

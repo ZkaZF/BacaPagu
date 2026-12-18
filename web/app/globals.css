@@ -209,7 +209,7 @@
 @media print {
   @page {
     size: A4;
-    margin: 14mm;
+    margin: 12mm;
   }
 
   html {
@@ -260,7 +260,7 @@
     min-height: 0 !important;
   }
 
-  .print-sheet [class*="bg-obsidian"]:not(.print-badge-dark):not(.print-bar-track),
+  .print-sheet [class*="bg-obsidian"]:not(.print-badge-dark):not(.print-bar-track):not(.print-bar),
   .print-sheet [class*="bg-cloud"],
   .print-sheet [class*="bg-paper"],
   .print-sheet [class*="bg-[#"] {
@@ -314,17 +314,25 @@
     border: 1px solid var(--color-mist) !important;
   }
 
-  .print-sheet .print-bar.bg-white {
+  .print-sheet .print-bar.bg-white,
+  .print-sheet .print-bar.bg-obsidian,
+  .print-sheet .print-bar.bg-pure-black {
     background: var(--color-obsidian) !important;
   }
 
-  .print-sheet .print-bar.bg-glacier-tint {
+  .print-sheet .print-bar.bg-glacier-tint,
+  .print-sheet .print-bar.bg-signal-blue {
     background: var(--color-signal-blue) !important;
   }
 
+  .print-sheet .print-bar.bg-steel {
+    background: var(--color-steel) !important;
+  }
+
   .print-sheet .print-median-marker {
-    background: var(--color-pure-black) !important;
-    outline: 1px solid var(--color-white);
+    width: 3px !important;
+    background: var(--color-signal-blue) !important;
+    outline: 1.5px solid var(--color-white);
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -355,8 +363,13 @@
 
   .print-sheet .compare-table th,
   .print-sheet .compare-table td {
-    padding-top: 6px !important;
-    padding-bottom: 6px !important;
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+  }
+
+  .print-sheet .compare-table .compare-label th {
+    padding-top: 8px !important;
+    padding-bottom: 2px !important;
   }
 
   .print-sheet .compare-scroll {

@@ -79,7 +79,12 @@ jobs:
           SSH_OPTS=(-i "$HOME/.ssh/deploy_key" -p "$PORT" -o BatchMode=yes -o ConnectTimeout=15 -o UserKnownHostsFile="$HOME/.ssh/known_hosts")
 
           ssh "${SSH_OPTS[@]}" "$REMOTE" "mkdir -p '${RELEASE_DIR}'"
-          rsync -az --delete --no-o --no-g --chmod=D755,F644 -e "ssh -i $HOME/.ssh/deploy_key -p ${PORT} -o BatchMode=yes -o ConnectTimeout=15 -o UserKnownHostsFile=$HOME/.ssh/known_hosts" web/out/ "${REMOTE}:${RELEASE_DIR}/"
+          PREV_RELEASE=$(ssh "${SSH_OPTS[@]}" "$REMOTE" "if [ -d '/var/www/bacapagu/current' ]; then readlink -f '/var/www/bacapagu/current'; fi")
+          RSYNC_OPTS=(-az --delete --no-o --no-g --chmod=D755,F644)
+          if [ -n "${PREV_RELEASE}" ]; then
+            RSYNC_OPTS+=(--link-dest="${PREV_RELEASE}")
+          fi
+          rsync "${RSYNC_OPTS[@]}" -e "ssh -i $HOME/.ssh/deploy_key -p ${PORT} -o BatchMode=yes -o ConnectTimeout=15 -o UserKnownHostsFile=$HOME/.ssh/known_hosts" web/out/ "${REMOTE}:${RELEASE_DIR}/"
 
           ssh "${SSH_OPTS[@]}" "$REMOTE" bash -s -- "${RELEASE_ID}" <<'REMOTE_SCRIPT'
           set -euo pipefail
@@ -89,6 +94,8 @@ jobs:
 
           test -f "${RELEASE_DIR}/index.html"
           test -f "${RELEASE_DIR}/graf.html"
+          test -f "${RELEASE_DIR}/vendor.html"
+          test -f "${RELEASE_DIR}/bandingkan.html"
           test -f "${RELEASE_DIR}/404.html"
           test -f "${RELEASE_DIR}/data/meta.json"
 
@@ -109,7 +116,7 @@ jobs:
           public_html=$(curl -fsSL --retry 2 --retry-delay 2 https://bacapagu.my.id/)
           grep -qi "Radar Pola Pengadaan" <<< "$public_html"
 
-          for path in "/" "/graf" "/instansi" "/instansi/ag-0008" "/metodologi" "/permohonan" "/data/meta.json" "/data/graph.json"; do
+          for path in "/" "/graf" "/instansi" "/instansi/ag-0008" "/bandingkan" "/vendor" "/metodologi" "/permohonan" "/data/meta.json" "/data/graph.json"; do
             code=$(curl -sS --retry 2 --retry-delay 1 -o /dev/null -w "%{http_code}" "https://bacapagu.my.id${path}")
             echo "GET ${path} -> ${code}"
             [ "$code" = "200" ] || { echo "::error::Route ${path} mengembalikan HTTP ${code}"; exit 1; }

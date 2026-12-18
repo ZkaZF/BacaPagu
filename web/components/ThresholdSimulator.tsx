@@ -12,6 +12,7 @@ import type {
 interface ThresholdSimulatorProps {
   agencies: AgencySimulationItem[];
   indikatorConfig: IndikatorConfigMap;
+  tahunFokus?: number;
 }
 
 const MIN_GAP = 0.05;
@@ -42,6 +43,7 @@ function computeNormalized(nilai: number, lo: number, hi: number): number {
 export function ThresholdSimulator({
   agencies,
   indikatorConfig,
+  tahunFokus = 2023,
 }: ThresholdSimulatorProps) {
   const defaultI1Lo = round2(indikatorConfig.konsentrasi.lo);
   const defaultI1Hi = round2(indikatorConfig.konsentrasi.hi);
@@ -179,7 +181,7 @@ export function ThresholdSimulator({
     >
       <div className="flex flex-col gap-4 border-b border-mist pb-5 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-2xl space-y-1.5">
-          <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+          <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
             UNTUK PENELITI / UJI KEPEKAAN AMBANG HEURISTIK
           </p>
           <h2
@@ -187,15 +189,15 @@ export function ThresholdSimulator({
             className="font-display text-[26px] font-normal leading-[1.2] tracking-[-0.015em] text-pure-black sm:text-[32px]"
           >
             Simulasi Ambang{" "}
-            <span className="font-mono text-[22px] sm:text-[26px]">
+            <span className="whitespace-nowrap font-mono text-[22px] sm:text-[26px]">
               lo / hi
             </span>
           </h2>
           <p className="text-[14px] font-normal leading-[1.55] text-iron">
             Geser batas bawah (<span className="font-mono font-semibold">lo</span>)
             dan batas atas (<span className="font-mono font-semibold">hi</span>)
-            untuk menguji bagaimana sebaran skor dan tingkat perhatian 36 pemda
-            berubah ketika parameter heuristik digeser.
+            untuk menguji bagaimana sebaran skor dan tingkat perhatian{" "}
+            {agencies.length} pemda berubah ketika parameter heuristik digeser.
           </p>
         </div>
 
@@ -254,14 +256,14 @@ export function ThresholdSimulator({
         <span className="font-mono font-semibold text-pure-black">
           indikator.yaml
         </span>{" "}
-        (tahun fokus 2023).
+        (tahun fokus {tahunFokus}).
       </div>
 
       <div className="mt-5 grid gap-4 md:grid-cols-2">
         <div className="space-y-4 rounded-[2px] border border-mist bg-paper p-5">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
-              <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
+              <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
                 INDIKATOR I1 / BOBOT{" "}
                 {indikatorConfig.konsentrasi.bobot.toFixed(2).replace(".", ",")}
               </p>
@@ -314,7 +316,7 @@ export function ThresholdSimulator({
         <div className="space-y-4 rounded-[2px] border border-mist bg-paper p-5">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
-              <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
+              <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
                 INDIKATOR I2 / BOBOT{" "}
                 {indikatorConfig.rasio_hps.bobot.toFixed(2).replace(".", ",")}
               </p>
@@ -367,7 +369,7 @@ export function ThresholdSimulator({
 
       <div className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <div className="rounded-[2px] border border-mist bg-paper p-4">
-          <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
+          <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
             TINGGI (≥ 67)
           </p>
           <p className="mt-1 font-sans text-[22px] font-bold tabular-nums text-pure-black">
@@ -378,8 +380,8 @@ export function ThresholdSimulator({
           </p>
         </div>
         <div className="rounded-[2px] border border-mist bg-paper p-4">
-          <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
-            SEDANG (34-66)
+          <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
+            SEDANG (34–66)
           </p>
           <p className="mt-1 font-sans text-[22px] font-bold tabular-nums text-pure-black">
             {summary.sim.sedang} pemda
@@ -389,7 +391,7 @@ export function ThresholdSimulator({
           </p>
         </div>
         <div className="rounded-[2px] border border-mist bg-paper p-4">
-          <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
+          <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
             RENDAH (&lt; 34)
           </p>
           <p className="mt-1 font-sans text-[22px] font-bold tabular-nums text-pure-black">
@@ -400,7 +402,7 @@ export function ThresholdSimulator({
           </p>
         </div>
         <div className="rounded-[2px] border border-graphite bg-obsidian p-4 text-white">
-          <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-mist">
+          <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-mist">
             BERGESER KATEGORI
           </p>
           <p className="mt-1 font-sans text-[22px] font-bold tabular-nums text-glacier-tint">
@@ -418,7 +420,7 @@ export function ThresholdSimulator({
             <div className="space-y-1.5">
               <label
                 htmlFor="sim-fokus-instansi"
-                className="block text-[11px] font-medium uppercase tracking-[0.06em] text-glacier-tint"
+                className="block text-[12px] font-medium uppercase tracking-[0.06em] text-glacier-tint"
               >
                 SOROTAN SATU INSTANSI
               </label>
@@ -438,7 +440,7 @@ export function ThresholdSimulator({
 
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               <div className="rounded-[2px] border border-graphite bg-[#222222] px-3.5 py-2.5">
-                <p className="text-[10.5px] font-medium uppercase text-mist">
+                <p className="text-[11.5px] font-medium uppercase text-mist">
                   I1 (s1 simulasi)
                 </p>
                 <p className="mt-0.5 font-mono text-[13.5px] font-semibold text-white">
@@ -448,7 +450,7 @@ export function ThresholdSimulator({
                 </p>
               </div>
               <div className="rounded-[2px] border border-graphite bg-[#222222] px-3.5 py-2.5">
-                <p className="text-[10.5px] font-medium uppercase text-mist">
+                <p className="text-[11.5px] font-medium uppercase text-mist">
                   I2 (s2 simulasi)
                 </p>
                 <p className="mt-0.5 font-mono text-[13.5px] font-semibold text-white">
@@ -458,7 +460,7 @@ export function ThresholdSimulator({
                 </p>
               </div>
               <div className="rounded-[2px] border border-graphite bg-[#222222] px-3.5 py-2.5">
-                <p className="text-[10.5px] font-medium uppercase text-mist">
+                <p className="text-[11.5px] font-medium uppercase text-mist">
                   Resmi (Baku)
                 </p>
                 <div className="mt-1 flex flex-wrap items-center gap-2">
@@ -469,7 +471,7 @@ export function ThresholdSimulator({
                 </div>
               </div>
               <div className="rounded-[2px] border border-graphite bg-[#222222] px-3.5 py-2.5">
-                <p className="text-[10.5px] font-medium uppercase text-glacier-tint">
+                <p className="text-[11.5px] font-medium uppercase text-glacier-tint">
                   Hasil Simulasi
                 </p>
                 <div className="mt-1 flex flex-wrap items-center gap-2">
@@ -487,7 +489,8 @@ export function ThresholdSimulator({
       <div className="mt-5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="text-[13.5px] font-medium text-pure-black">
-            Perbandingan 36 pemda ({displayedRows.length} ditampilkan)
+            Perbandingan {agencies.length} pemda ({displayedRows.length}{" "}
+            ditampilkan)
           </p>
           <div className="flex flex-wrap items-center gap-1.5">
             <button
@@ -540,7 +543,7 @@ export function ThresholdSimulator({
                       {row.agency.nama}
                     </Link>
                     {row.levelChanged && (
-                      <span className="shrink-0 rounded-[2px] border border-signal-blue/45 bg-glacier-tint px-2 py-0.5 text-[11px] font-medium text-obsidian">
+                      <span className="shrink-0 rounded-[2px] border border-signal-blue/45 bg-glacier-tint px-2 py-0.5 text-[11.5px] font-medium text-obsidian">
                         Berubah
                       </span>
                     )}
@@ -572,7 +575,7 @@ export function ThresholdSimulator({
                 <caption className="sr-only">
                   Simulasi perbandingan skor dan tingkat perhatian instansi
                 </caption>
-                <thead className="sticky top-0 z-10 border-b border-mist bg-paper text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+                <thead className="sticky top-0 z-10 border-b border-mist bg-paper text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
                   <tr>
                     <th scope="col" className="px-4 py-2.5">
                       Instansi

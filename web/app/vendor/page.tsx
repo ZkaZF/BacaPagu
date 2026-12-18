@@ -1,18 +1,29 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { VendorIndexClient } from "@/components/VendorIndexClient";
+import {
+  VendorIndexClient,
+  type VendorRowTuple,
+} from "@/components/VendorIndexClient";
 import { getMeta, getVendorSummaries } from "@/lib/data";
 import { formatRentangTahun, isSampleDataset } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Daftar Penyedia (Deskriptif)",
   description:
-    "Indeks seluruh penyedia barang dan jasa secara deskriptif tanpa skor, lengkap dengan pencarian dan urutan menurut jumlah instansi pemberi kerja.",
+    "Indeks seluruh penyedia barang dan jasa secara deskriptif tanpa skor, lengkap dengan pencarian dan pengurutan menurut nilai kontrak, nama, atau jumlah instansi.",
 };
 
 export default function VendorIndexPage() {
   const meta = getMeta();
-  const vendors = getVendorSummaries();
+  const vendors: VendorRowTuple[] = getVendorSummaries().map((v) => [
+    v.id,
+    v.nama,
+    v.n_instansi,
+    v.n_kontrak,
+    v.total_nilai,
+    v.rasio_rata_rata,
+    v.in_graph ? 1 : 0,
+  ]);
   const isSample = isSampleDataset(meta.versi_data, meta.sumber);
   const rentangTahun = formatRentangTahun(meta.tahun);
 

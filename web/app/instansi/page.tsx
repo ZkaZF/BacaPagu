@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AgencyRankingClient } from "@/components/AgencyRankingClient";
+import { BadgeLevel } from "@/components/BadgeLevel";
 import { getAgencies, getMeta } from "@/lib/data";
 import { isSampleDataset } from "@/lib/format";
+import { TINGKAT_COPY } from "@/lib/tingkatCopy";
+import type { TingkatPerhatian } from "@/lib/types";
 
 export const metadata: Metadata = {
   title: "Peringkat Pola Instansi",
@@ -26,12 +29,12 @@ export default function InstansiPage() {
             Daftar Peringkat Pola Instansi
           </h1>
           <p className="text-[15px] font-normal leading-[1.55] text-graphite">
-            Urutkan instansi berdasarkan skor pola, total nilai kontrak, atau
-            jumlah paket. Skor hanya diberikan kepada instansi pemerintah untuk
-            menandai pola yang perlu dicek, bukan tuduhan. Baca dasar
-            perhitungan di{" "}
+            Cari atau urutkan pemerintah daerah menurut skor pola, total nilai
+            kontrak, atau jumlah paket. Tingkat perhatian (Tinggi, Sedang,
+            Rendah) menandai seberapa menonjol pola pengadaannya untuk dicek
+            publik, bukan tuduhan. Pelajari cara hitungnya di{" "}
             <Link
-              href="/metodologi"
+              href="/metodologi#ringkas-warga"
               className="font-semibold text-pure-black underline decoration-ash underline-offset-4 hover:decoration-pure-black"
             >
               halaman Metodologi
@@ -54,6 +57,31 @@ export default function InstansiPage() {
             Buka Peta Graf
           </Link>
         </div>
+      </section>
+
+      <section
+        aria-label="Arti tingkat perhatian"
+        className="grid gap-3 rounded-[2px] border border-mist bg-white p-4 shadow-[var(--shadow-sm)] sm:p-5 md:grid-cols-3"
+      >
+        {(["tinggi", "sedang", "rendah"] as TingkatPerhatian[]).map((level) => {
+          const info = TINGKAT_COPY[level];
+          return (
+            <div
+              key={level}
+              className="space-y-2 rounded-[2px] border border-mist bg-paper p-3.5"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <BadgeLevel tingkat={level} />
+                <span className="text-[12px] font-medium text-iron">
+                  {info.ringkas}
+                </span>
+              </div>
+              <p className="text-[12.5px] font-normal leading-[1.55] text-graphite">
+                {info.alasanAwam}
+              </p>
+            </div>
+          );
+        })}
       </section>
 
       <AgencyRankingClient agencies={agencies} isSample={isSample} />

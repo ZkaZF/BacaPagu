@@ -3,8 +3,6 @@ import type { IndikatorMap } from "@/lib/types";
 export interface IndikatorMetaItem {
   kode: string;
   judul: string;
-  ambang: string;
-  nMin: number;
   pola: string;
   mengapa: string;
   penjelasanLain: string;
@@ -29,8 +27,6 @@ export const INDIKATOR_META: Record<keyof IndikatorMap, IndikatorMetaItem> = {
   konsentrasi: {
     kode: "I1",
     judul: "Konsentrasi Pemenang",
-    ambang: "lo 25% – hi 60%",
-    nMin: 8,
     pola: "Porsi nilai kontrak terbesar yang dimenangkan oleh satu penyedia di instansi ini.",
     mengapa:
       "Porsi dominan yang tinggi layak diperiksa untuk memastikan akses pasar penyedia tetap terbuka.",
@@ -42,8 +38,6 @@ export const INDIKATOR_META: Record<keyof IndikatorMap, IndikatorMetaItem> = {
   rasio_hps: {
     kode: "I2",
     judul: "Kontrak Mendekati HPS",
-    ambang: "lo 20% – hi 60%",
-    nMin: 10,
     pola: "Proporsi tender dengan nilai kontrak akhir sangat dekat dengan Harga Perkiraan Sendiri (≥ 99%).",
     mengapa:
       "Penawaran yang konsisten hampir menyentuh pagu perkiraan wajar menjadi bahan pertanyaan atas dinamika persaingan harga.",
@@ -55,8 +49,6 @@ export const INDIKATOR_META: Record<keyof IndikatorMap, IndikatorMetaItem> = {
   peserta_tunggal: {
     kode: "I3",
     judul: "Peserta Tunggal",
-    ambang: "lo 10% – hi 40%",
-    nMin: 10,
     pola: "Proporsi paket tender yang hanya diikuti oleh satu penyedia yang memasukkan penawaran.",
     mengapa:
       "Frekuensi lelang dengan satu penawar membantu melihat seberapa kompetitif proses tender di instansi ini.",
@@ -68,8 +60,6 @@ export const INDIKATOR_META: Record<keyof IndikatorMap, IndikatorMetaItem> = {
   bawah_ambang: {
     kode: "I4",
     judul: "Menumpuk di Bawah Ambang",
-    ambang: "lo 15% – hi 50%",
-    nMin: 15,
     pola: "Porsi paket non-tender bernilai tepat di bawah batas metode pengadaan langsung.",
     mengapa:
       "Konsentrasi nilai paket tepat di bawah ambang metode pengadaan langsung layak dilihat dari sisi perencanaan paket.",

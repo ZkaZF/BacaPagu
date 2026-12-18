@@ -11,7 +11,7 @@ export function SiteFooter({ sumber, versiMetodologi }: SiteFooterProps) {
       <div className="mx-auto grid max-w-[1200px] gap-8 sm:grid-cols-2 lg:grid-cols-12">
         <div className="space-y-2.5 lg:col-span-5">
           <p className="font-sans text-[18px] font-bold tracking-[-0.02em] text-white">
-            radarpagu
+            BacaPagu
           </p>
           <p className="font-display text-[20px] font-normal leading-[1.3] text-white">
             Radar Pola Pengadaan Publik

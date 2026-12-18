@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { BadgeLevel } from "@/components/BadgeLevel";
-import { HomeInteractiveSection } from "@/components/HomeInteractiveSection";
+import { GraphConsole } from "@/components/GraphConsole";
 import {
   getAgencies,
   getAgencyQuickDetails,
@@ -10,6 +10,8 @@ import {
   getMeta,
 } from "@/lib/data";
 import { isSampleDataset } from "@/lib/format";
+import { TINGKAT_COPY } from "@/lib/tingkatCopy";
+import type { TingkatPerhatian } from "@/lib/types";
 
 export const metadata: Metadata = {
   title: "Peta Graf Jaringan",
@@ -21,9 +23,9 @@ const ALUR_LANGKAH = [
   {
     nomor: "01",
     label: "TEMUKAN",
-    judul: "Sorot hubungan dominan pada graf",
+    judul: "Pilih satu instansi atau lihat seluruh tahun",
     deskripsi:
-      "Klik persegi berlogo instansi berwarna putih atau biru muda untuk membaca pola pengadaan tanpa mengubah tata letak jaringan.",
+      "Secara bawaan peta menampilkan 1 instansi beserta penyedianya agar mudah dibaca. Anda tetap bisa beralih ke mode Semua Instansi per tahun. Tingkat perhatian ditandai melalui perbedaan visual, ikon, dan label teks.",
   },
   {
     nomor: "02",
@@ -48,6 +50,9 @@ export default function GrafPage() {
   const graph = getGraphData();
   const indikatorConfig = getIndikatorConfig();
   const isSample = isSampleDataset(meta.versi_data, meta.sumber);
+  const tahunFokus =
+    meta.tahun_fokus ??
+    (meta.tahun.length > 0 ? Math.max(...meta.tahun) : 2023);
 
   return (
     <main className="flex flex-col">
@@ -67,11 +72,12 @@ export default function GrafPage() {
             </div>
           }
         >
-          <HomeInteractiveSection
+          <GraphConsole
             agencies={agencies}
             agencyQuickDetails={agencyQuickDetails}
             graph={graph}
             availableYears={meta.tahun}
+            tahunFokus={tahunFokus}
             indikatorConfig={indikatorConfig}
             isSample={isSample}
           />
@@ -111,23 +117,40 @@ export default function GrafPage() {
             ))}
           </div>
 
-          <div className="rounded-[2px] border border-graphite bg-[#222222] p-5 sm:p-6">
-            <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
-              <div className="max-w-2xl space-y-1.5">
-                <h3 className="font-sans text-[20px] font-bold leading-[1.25] text-white">
-                  Skor hanya untuk instansi, penyedia ditampilkan deskriptif
-                </h3>
-                <p className="text-[14px] font-normal leading-[1.55] text-mist">
-                  Setiap tingkat perhatian selalu memakai kombinasi warna, ikon,
-                  dan teks agar mudah dibaca semua pengguna.
-                </p>
-              </div>
+          <div className="space-y-5 rounded-[2px] border border-graphite bg-[#222222] p-5 sm:p-6">
+            <div className="max-w-2xl space-y-1.5">
+              <h3 className="font-sans text-[20px] font-bold leading-[1.25] text-white">
+                Skor hanya untuk instansi, penyedia ditampilkan deskriptif
+              </h3>
+              <p className="text-[14px] font-normal leading-[1.55] text-mist">
+                Setiap tingkat perhatian selalu memakai kombinasi warna kontras,
+                ikon, dan alasan sederhana agar warga langsung paham kenapa
+                sebuah pola ditandai.
+              </p>
+            </div>
 
-              <div className="flex flex-wrap items-center gap-3">
-                <BadgeLevel tingkat="rendah" />
-                <BadgeLevel tingkat="sedang" />
-                <BadgeLevel tingkat="tinggi" />
-              </div>
+            <div className="grid gap-3 md:grid-cols-3">
+              {(["tinggi", "sedang", "rendah"] as TingkatPerhatian[]).map(
+                (level) => {
+                  const info = TINGKAT_COPY[level];
+                  return (
+                    <div
+                      key={level}
+                      className="space-y-2 rounded-[2px] border border-graphite bg-obsidian p-4"
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <BadgeLevel tingkat={level} />
+                        <span className="text-[12px] font-medium text-mist">
+                          {info.ringkas}
+                        </span>
+                      </div>
+                      <p className="text-[13px] font-normal leading-[1.55] text-mist">
+                        {info.alasanAwam}
+                      </p>
+                    </div>
+                  );
+                }
+              )}
             </div>
           </div>
         </div>

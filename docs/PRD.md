@@ -203,6 +203,7 @@ Semua uang berupa **integer rupiah**. Semua nilai yang tak tersedia `null` + `st
   "versi_data": "2026-12-12",
   "sumber": "Opentender.net (ICW/LKPP) — OCDS, lisensi ODbL",
   "tahun": [2023, 2024, 2025],
+  "tahun_fokus": 2023,
   "cakupan": "Jawa Tengah",
   "n_paket": 0,
   "total_nilai": 0,
@@ -230,7 +231,16 @@ Semua uang berupa **integer rupiah**. Semua nilai yang tak tersedia `null` + `st
   },
   "top_vendor": [{ "vendor_id": "vd-0042", "nilai": 9100000000, "porsi": 0.20, "n": 7 }],
   "per_tahun": [{ "tahun": 2024, "n": 60, "nilai": 20000000000 }],
-  "paket_terbesar": [{ "nama": "…", "vendor_id": "vd-0042", "nilai": 2100000000, "tahun": 2024 }]
+  "paket_terbesar": [
+    {
+      "nama": "…",
+      "vendor_id": "vd-0042",
+      "nilai": 2100000000,
+      "tahun": 2024,
+      "id_tender": "4222209",
+      "url_sumber": "https://lpse.contoh.go.id/..."
+    }
+  ]
 }
 ```
 
@@ -256,9 +266,19 @@ Semua uang berupa **integer rupiah**. Semua nilai yang tak tersedia `null` + `st
   "total_nilai": 3330004800,
   "rasio_rata_rata": 0.8,
   "instansi": [{ "agency_id": "ag-0026", "n": 3, "nilai": 2702005600 }],
-  "paket_terbesar": [{ "nama": "…", "agency_id": "ag-0026", "nilai": 1039216000, "tahun": 2023 }]
+  "paket_terbesar": [
+    {
+      "nama": "…",
+      "agency_id": "ag-0026",
+      "nilai": 1039216000,
+      "tahun": 2023,
+      "id_tender": "4222209",
+      "url_sumber": "https://lpse.contoh.go.id/..."
+    }
+  ]
 }
 ```
+(`id_tender` dan `url_sumber` pada `paket_terbesar` bersifat opsional bila tersedia di arsip.)
 
 Anggaran ukuran: `graph.json` ≤ 2 MB, seluruh `public/data` ≤ 15 MB. Halaman statis `/vendor/[id]` dibuat untuk semua vendor dengan ≥ 3 kontrak atau yang tampil di graf (2.888 vendor pada snapshot aktif).
 
@@ -291,7 +311,7 @@ Opentender OCDS ──► data-pipeline (Python) ──► web/public/data/*.jso
 |---|---|---|
 | 01 | **Static export, tanpa backend/DB** | Cepat, minim bug, tidak ada proses yang bisa crash saat juri menilai |
 | 02 | **Pra-komputasi di Python**, hasil JSON di-commit | Pemrosesan berat dilakukan sekali; UI hanya membaca |
-| 03 | **Cytoscape.js + layout preset** deterministik (koordinat `x, y` dari pipeline `networkx` seed tetap, dengan opsi penataan klaster radial deterministik di client tanpa simulasi fisika acak) | Render instan dan deterministik; filter hanya show/hide |
+| 03 | **Cytoscape.js + layout preset** deterministik (koordinat terstruktur `x, y` dihitung di `data-pipeline/graf.py` memakai `networkx` seed tetap + cincin radial) | Render instan dan deterministik; filter hanya show/hide |
 | 04 | **Skor hanya untuk instansi** | Mengurangi risiko pencemaran nama baik; fokus pada akuntabilitas lembaga publik |
 | 05 | **Deploy atomik** dengan symlink rilis di VPS | Rollback satu perintah |
 | 06 | **Monorepo** | Disyaratkan rulebook bila ada lebih dari satu proyek |
@@ -304,7 +324,7 @@ Opentender OCDS ──► data-pipeline (Python) ──► web/public/data/*.jso
 ## 13. UX/UI
 
 ### 13.1 Peta situs
-`/` Beranda (ringkasan & pratinjau graf) · `/graf` Peta graf jaringan penuh · `/instansi` Peringkat · `/instansi/[id]` Detail · `/bandingkan` Bandingkan instansi · `/vendor/[id]` Detail vendor · `/metodologi` Metodologi & sumber · `/permohonan` Generator draf PPID · `404`.
+`/` Beranda (ringkasan & pratinjau graf) · `/graf` Peta graf jaringan penuh · `/instansi` Peringkat · `/instansi/[id]` Detail · `/bandingkan` Bandingkan instansi · `/vendor` Indeks penyedia · `/vendor/[id]` Detail vendor · `/metodologi` Metodologi & sumber · `/permohonan` Generator draf PPID · `404`.
 
 ### 13.2 Alur utama
 1. **Temukan:** Beranda → graf → klik node instansi persegi (putih berhalo untuk Tinggi, biru muda untuk Sedang) → panel ringkas → "Lihat detail".

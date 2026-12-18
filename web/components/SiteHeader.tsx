@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
 interface SiteHeaderProps {
   versiData: string;
@@ -10,10 +10,41 @@ interface SiteHeaderProps {
   isSample: boolean;
 }
 
+const BANNER_STORAGE_PREFIX = "bacapagu:banner-dismissed:";
+const bannerListeners = new Set<() => void>();
+
+function subscribeBanner(listener: () => void): () => void {
+  bannerListeners.add(listener);
+  const handleStorage = () => listener();
+  window.addEventListener("storage", handleStorage);
+  return () => {
+    bannerListeners.delete(listener);
+    window.removeEventListener("storage", handleStorage);
+  };
+}
+
+function readBannerDismissed(storageKey: string): boolean {
+  try {
+    return window.localStorage.getItem(storageKey) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function persistBannerDismissed(storageKey: string): void {
+  try {
+    window.localStorage.setItem(storageKey, "1");
+  } catch {
+    // Abaikan jika penyimpanan browser dibatasi (mode privat).
+  }
+  bannerListeners.forEach((listener) => listener());
+}
+
 const DESKTOP_NAV_ITEMS = [
   { href: "/", label: "Beranda" },
   { href: "/graf", label: "Peta Graf" },
   { href: "/instansi", label: "Peringkat" },
+  { href: "/bandingkan", label: "Bandingkan" },
   { href: "/vendor", label: "Penyedia" },
   { href: "/metodologi", label: "Metodologi" },
 ] as const;
@@ -30,9 +61,21 @@ const MOBILE_NAV_ITEMS = [
 
 export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
   const pathname = usePathname();
-  const [bannerOpen, setBannerOpen] = useState(true);
+  const storageKey = `${BANNER_STORAGE_PREFIX}${versiData}`;
+  const bannerDismissedInStorage = useSyncExternalStore(
+    subscribeBanner,
+    () => readBannerDismissed(storageKey),
+    () => false
+  );
+  const [bannerClosedLocal, setBannerClosedLocal] = useState(false);
+  const bannerOpen = !bannerClosedLocal && !bannerDismissedInStorage;
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const menuButtonRef = useRef<HTMLButtonElement | null>(null);
+
+  const handleCloseBanner = () => {
+    setBannerClosedLocal(true);
+    persistBannerDismissed(storageKey);
+  };
 
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/";
@@ -52,7 +95,6 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
   }, [mobileMenuOpen]);
 
   const isPermohonanActive = isActive("/permohonan");
-  const isBandingkanActive = isActive("/bandingkan");
 
   return (
     <>
@@ -82,7 +124,7 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
             </div>
             <button
               type="button"
-              onClick={() => setBannerOpen(false)}
+              onClick={handleCloseBanner}
               aria-label="Tutup banner pengumuman"
               className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-[2px] bg-transparent text-mist transition-colors hover:bg-graphite hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-glacier-tint"
             >
@@ -130,7 +172,7 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
               </svg>
             </span>
             <span className="font-sans text-[18px] font-bold tracking-[-0.02em] text-pure-black">
-              radarpagu
+              BacaPagu
             </span>
           </Link>
 
@@ -145,7 +187,7 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  className={`inline-flex min-h-[44px] items-center rounded-[2px] px-3 py-2 text-[14px] font-medium transition-colors lg:px-3.5 ${
+                  className={`inline-flex min-h-[44px] items-center whitespace-nowrap rounded-[2px] px-2.5 py-2 text-[14px] font-medium transition-colors lg:px-3.5 ${
                     active
                       ? "bg-glacier-tint text-pure-black"
                       : "text-graphite hover:bg-paper hover:text-pure-black"
@@ -158,17 +200,6 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
           </nav>
 
           <div className="hidden items-center gap-2.5 md:flex">
-            <Link
-              href="/bandingkan"
-              aria-current={isBandingkanActive ? "page" : undefined}
-              className={`hidden min-h-[44px] items-center justify-center whitespace-nowrap rounded-[2px] border px-4 py-2 text-[14px] font-medium transition-colors xl:inline-flex ${
-                isBandingkanActive
-                  ? "border-pure-black bg-glacier-tint text-pure-black"
-                  : "border-mist bg-white text-pure-black hover:border-pure-black"
-              }`}
-            >
-              Bandingkan
-            </Link>
             <Link
               href="/permohonan"
               aria-current={isPermohonanActive ? "page" : undefined}

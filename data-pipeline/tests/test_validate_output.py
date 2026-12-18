@@ -73,3 +73,21 @@ def test_per_tahun_harus_sama_dengan_total(tmp_path):
     masalah = []
     check_detail(agency, "agency/ag-1", masalah)
     assert masalah == ["agency/ag-1: jumlah per_tahun tidak sama dengan n_paket/total_nilai"]
+
+
+def test_paket_opsional_url_sumber_harus_http():
+    vendor = vendor_contoh()
+    vendor["paket_terbesar"] = [
+        {
+            "nama": "Paket",
+            "agency_id": "ag-1",
+            "nilai": 100,
+            "tahun": 2023,
+            "id_tender": "4222209",
+            "url_sumber": "javascript:alert(1)",
+        }
+    ]
+    masalah = []
+    check_vendor(vendor, "vendor/vd-1", masalah)
+    assert len(masalah) == 1
+    assert "url_sumber" in masalah[0]

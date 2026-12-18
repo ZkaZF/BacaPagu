@@ -6,10 +6,12 @@ from ingest import (
     baca_folder,
     bersihkan,
     cari_nama_mirip,
+    cek_duplikat_nama_paket,
     daftar_pemda,
     gabung_tahun,
     kunci_vendor,
     periksa_berkas,
+    rapikan_nama_vendor,
     tanggal_janggal,
 )
 
@@ -149,3 +151,23 @@ def test_pagu_dan_related_processes_opsional(tmp_path):
     data = baca_folder(tmp_path, 2019)
     assert list(data.tender["ocid"]) == ["x-1"]
     assert data.dibuang.empty
+
+
+def test_rapikan_nama_vendor_menyamakan_kapitalisasi():
+    assert rapikan_nama_vendor("CV. MAJU JAYA") == "CV Maju Jaya"
+    assert rapikan_nama_vendor("pt. karya bersama tbk") == "PT Karya Bersama Tbk"
+    assert rapikan_nama_vendor("CV Karya Mandiri") == "CV Karya Mandiri"
+
+
+def test_cek_duplikat_nama_paket_menemukan_nama_ganda():
+    tender = pd.DataFrame(
+        [
+            {"ocid": "x-1", "pemda": "Pemda A", "tahun": 2023, "nama_paket": "Rehab Jalan"},
+            {"ocid": "x-2", "pemda": "Pemda A", "tahun": 2023, "nama_paket": "rehab jalan"},
+            {"ocid": "x-3", "pemda": "Pemda A", "tahun": 2022, "nama_paket": "Rehab Jalan"},
+        ]
+    )
+    duplikat = cek_duplikat_nama_paket(tender)
+    assert len(duplikat) == 1
+    assert duplikat[0]["ocid"] == ["x-1", "x-2"]
+    assert duplikat[0]["jumlah"] == 2

@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { BadgeLevel } from "@/components/BadgeLevel";
 import { EntityEmblem } from "@/components/EntityEmblem";
 import { formatRupiahRingkas } from "@/lib/format";
+import { getTingkatBarClass } from "@/lib/tingkatCopy";
 import type { AgencySummary, TingkatPerhatian } from "@/lib/types";
 
 interface AgencyRankingClientProps {
@@ -14,12 +15,6 @@ interface AgencyRankingClientProps {
 
 type SortKey = "skor" | "total_nilai" | "n_paket";
 type FilterTingkat = "semua" | TingkatPerhatian;
-
-function getScoreBarClass(tingkat: TingkatPerhatian | null): string {
-  if (tingkat === "tinggi") return "bg-pure-black";
-  if (tingkat === "sedang") return "bg-signal-blue";
-  return "bg-steel";
-}
 
 export function AgencyRankingClient({
   agencies,
@@ -55,18 +50,19 @@ export function AgencyRankingClient({
         return true;
       })
       .sort((a, b) => {
-        const valA =
-          sortBy === "skor"
-            ? (a.skor ?? -1)
-            : sortBy === "total_nilai"
-              ? a.total_nilai
-              : a.n_paket;
-        const valB =
-          sortBy === "skor"
-            ? (b.skor ?? -1)
-            : sortBy === "total_nilai"
-              ? b.total_nilai
-              : b.n_paket;
+        if (sortBy === "skor") {
+          if (a.skor === null && b.skor === null) {
+            return a.nama.localeCompare(b.nama, "id");
+          }
+          if (a.skor === null) return 1;
+          if (b.skor === null) return -1;
+          if (a.skor !== b.skor) {
+            return sortAsc ? a.skor - b.skor : b.skor - a.skor;
+          }
+          return b.total_nilai - a.total_nilai;
+        }
+        const valA = sortBy === "total_nilai" ? a.total_nilai : a.n_paket;
+        const valB = sortBy === "total_nilai" ? b.total_nilai : b.n_paket;
         return sortAsc ? valA - valB : valB - valA;
       });
   }, [agencies, filterTingkat, query, sortAsc, sortBy]);
@@ -75,7 +71,7 @@ export function AgencyRankingClient({
     <section className="rounded-[2px] border border-mist bg-white p-4 text-obsidian sm:p-6">
       <div className="flex flex-col gap-4 border-b border-mist pb-5 lg:flex-row lg:items-end lg:justify-between">
         <div className="space-y-1.5">
-          <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+          <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
             Filter tingkat perhatian
           </p>
           <div
@@ -85,26 +81,36 @@ export function AgencyRankingClient({
           >
             {(
               [
-                { value: "semua", label: "Semua" },
-                { value: "tinggi", label: "Tinggi" },
-                { value: "sedang", label: "Sedang" },
-                { value: "rendah", label: "Rendah" },
+                { value: "semua", label: "Semua", dotClass: null },
+                { value: "tinggi", label: "Tinggi", dotClass: "bg-obsidian" },
+                { value: "sedang", label: "Sedang", dotClass: "bg-signal-blue" },
+                { value: "rendah", label: "Rendah", dotClass: "bg-steel" },
               ] as const
             ).map((item) => {
               const active = filterTingkat === item.value;
+              const resolvedDotClass =
+                active && item.value === "tinggi"
+                  ? "bg-white border border-white/60"
+                  : item.dotClass;
               return (
                 <button
                   key={item.value}
                   type="button"
                   aria-pressed={active}
                   onClick={() => setFilterTingkat(item.value)}
-                  className={`min-h-[44px] rounded-[2px] px-2 py-2 text-center text-[12.5px] font-medium transition-colors sm:px-3.5 sm:text-[13px] ${
+                  className={`inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-[2px] px-2 py-2 text-center text-[12px] font-medium transition-colors sm:px-3.5 sm:text-[13px] ${
                     active
                       ? "bg-pure-black text-white"
                       : "bg-transparent text-graphite hover:bg-white hover:text-pure-black"
                   }`}
                 >
-                  {item.label}
+                  {resolvedDotClass && (
+                    <span
+                      aria-hidden="true"
+                      className={`h-2 w-2 shrink-0 rounded-[2px] ${resolvedDotClass}`}
+                    />
+                  )}
+                  <span>{item.label}</span>
                 </button>
               );
             })}
@@ -114,7 +120,7 @@ export function AgencyRankingClient({
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
           <div className="space-y-1.5">
             <label
-              className="block text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron"
+              className="block text-[12px] font-medium uppercase tracking-[0.06em] text-iron"
               htmlFor="cari-instansi"
             >
               Cari nama instansi
@@ -134,7 +140,7 @@ export function AgencyRankingClient({
           </div>
 
           <div className="space-y-1.5">
-            <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+            <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
               Urutkan daftar
             </p>
             <div
@@ -220,8 +226,8 @@ export function AgencyRankingClient({
                   key={agency.id}
                   className="rounded-[2px] border border-mist bg-white p-4"
                 >
-                  <div className="flex flex-wrap items-start justify-between gap-3">
-                    <div className="flex min-w-0 flex-1 items-center gap-3">
+                  <div className="flex flex-wrap items-start justify-between gap-2.5">
+                    <div className="flex min-w-[200px] flex-1 items-center gap-3">
                       <EntityEmblem
                         kind="agency"
                         id={agency.id}
@@ -238,37 +244,38 @@ export function AgencyRankingClient({
                             {agency.nama}
                           </Link>
                         </h2>
-                        <p className="text-[12px] font-medium text-iron">
-                          {agency.wilayah ? `${agency.wilayah} | ` : ""}
-                          <span className="font-mono">{agency.id}</span>
-                        </p>
+                        {agency.wilayah && (
+                          <p className="text-[12px] font-medium text-iron">
+                            {agency.wilayah}
+                          </p>
+                        )}
                       </div>
                     </div>
                     <BadgeLevel tingkat={agency.tingkat} />
                   </div>
 
-                  <div className="mt-4 grid grid-cols-3 gap-2 rounded-[2px] border border-mist bg-paper p-3 text-[13px]">
+                  <div className="mt-4 grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.25fr)_minmax(0,0.75fr)] gap-2 rounded-[2px] border border-mist bg-paper p-3 text-[13px]">
                     <div>
-                      <p className="text-[11px] font-medium uppercase text-iron">
+                      <p className="text-[12px] font-medium uppercase text-iron">
                         Skor
                       </p>
-                      <p className="font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
+                      <p className="whitespace-nowrap font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
                         {agency.skor !== null ? `${agency.skor}/100` : "N/A"}
                       </p>
                     </div>
                     <div>
-                      <p className="text-[11px] font-medium uppercase text-iron">
+                      <p className="text-[12px] font-medium uppercase text-iron">
                         Nilai
                       </p>
-                      <p className="font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
+                      <p className="whitespace-nowrap font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
                         {formatRupiahRingkas(agency.total_nilai)}
                       </p>
                     </div>
                     <div>
-                      <p className="text-[11px] font-medium uppercase text-iron">
+                      <p className="text-[12px] font-medium uppercase text-iron">
                         Paket
                       </p>
-                      <p className="font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
+                      <p className="whitespace-nowrap font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
                         {agency.n_paket}
                       </p>
                     </div>
@@ -280,9 +287,12 @@ export function AgencyRankingClient({
                       className="mt-3 h-2 w-full overflow-hidden rounded-[2px] border border-mist bg-paper"
                     >
                       <div
-                        className={`h-full ${getScoreBarClass(agency.tingkat)}`}
+                        className={`h-full rounded-[2px] ${getTingkatBarClass(agency.tingkat)}`}
                         style={{
-                          width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
+                          width:
+                            skorVal === 0
+                              ? "0%"
+                              : `${Math.min(Math.max(skorVal, 2), 100)}%`,
                         }}
                       />
                     </div>
@@ -314,7 +324,7 @@ export function AgencyRankingClient({
                 Daftar peringkat pola pengadaan instansi pemerintah
               </caption>
               <thead>
-                <tr className="border-b border-mist bg-paper text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+                <tr className="border-b border-mist bg-paper text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
                   <th scope="col" className="px-5 py-3">
                     Instansi
                   </th>
@@ -361,10 +371,11 @@ export function AgencyRankingClient({
                                 {agency.nama}
                               </Link>
                             </p>
-                            <p className="text-[12px] font-medium text-iron">
-                              {agency.wilayah ? `${agency.wilayah} | ` : ""}
-                              <span className="font-mono">{agency.id}</span>
-                            </p>
+                            {agency.wilayah && (
+                              <p className="text-[12px] font-medium text-iron">
+                                {agency.wilayah}
+                              </p>
+                            )}
                           </div>
                         </div>
                       </td>
@@ -384,9 +395,12 @@ export function AgencyRankingClient({
                               className="h-1.5 w-full overflow-hidden rounded-[2px] border border-mist bg-paper"
                             >
                               <div
-                                className={`h-full ${getScoreBarClass(agency.tingkat)}`}
+                                className={`h-full rounded-[2px] ${getTingkatBarClass(agency.tingkat)}`}
                                 style={{
-                                  width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
+                                  width:
+                                    skorVal === 0
+                                      ? "0%"
+                                      : `${Math.min(Math.max(skorVal, 2), 100)}%`,
                                 }}
                               />
                             </div>

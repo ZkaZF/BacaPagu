@@ -80,7 +80,7 @@ export default async function VendorDetailPage({
               </li>
               <li aria-hidden="true">/</li>
               <li aria-current="page" className="font-semibold text-pure-black">
-                Profil Penyedia ({vendor.id})
+                {vendor.label}
               </li>
             </ol>
           </nav>
@@ -134,7 +134,7 @@ export default async function VendorDetailPage({
             }`}
           >
             <div className="rounded-[2px] border border-graphite bg-[#222222] p-4">
-              <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-mist">
+              <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-mist">
                 TOTAL NILAI KONTRAK{isSample ? " (CONTOH)" : ""}
               </p>
               <p className="mt-1 font-sans text-[24px] font-bold tracking-[-0.015em] tabular-nums text-white">
@@ -238,25 +238,56 @@ export default async function VendorDetailPage({
               penyedia ini secara deskriptif.
             </p>
             <ul className="mt-5 space-y-3">
-              {detail.paket_terbesar.map((paket, idx) => (
-                <li
-                  key={`${paket.tahun}-${paket.agency_id}-${idx}`}
-                  className="rounded-[2px] border border-graphite bg-[#222222] p-4"
-                >
-                  <p className="break-words font-sans text-[15.5px] font-semibold text-white">
-                    {paket.nama}
-                  </p>
-                  <div className="mt-2 flex flex-col gap-1 text-[13px] font-normal text-mist sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
-                    <span className="min-w-0">
-                      {namaInstansiMap.get(paket.agency_id) ?? paket.agency_id}{" "}
-                      | Tahun {paket.tahun}
-                    </span>
-                    <span className="shrink-0 font-semibold tabular-nums text-white sm:text-right">
-                      {formatRupiahPenuh(paket.nilai)}
-                    </span>
-                  </div>
-                </li>
-              ))}
+              {detail.paket_terbesar.map((paketRaw, idx) => {
+                const paket = paketRaw as typeof paketRaw & {
+                  id_tender?: string | null;
+                  url_sumber?: string | null;
+                };
+                const idTender = paket.id_tender?.trim() || null;
+                const urlSumber =
+                  paket.url_sumber &&
+                  /^https?:\/\//i.test(paket.url_sumber.trim())
+                    ? paket.url_sumber.trim()
+                    : null;
+                return (
+                  <li
+                    key={`${paket.tahun}-${paket.agency_id}-${idx}`}
+                    className="rounded-[2px] border border-graphite bg-[#222222] p-4"
+                  >
+                    <p className="break-words font-sans text-[15.5px] font-semibold text-white">
+                      {paket.nama}
+                    </p>
+                    <div className="mt-2 flex flex-col gap-1 text-[13px] font-normal text-mist sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+                      <span className="min-w-0">
+                        {namaInstansiMap.get(paket.agency_id) ?? paket.agency_id}{" "}
+                        | Tahun {paket.tahun}
+                      </span>
+                      <span className="shrink-0 font-semibold tabular-nums text-white sm:text-right">
+                        {formatRupiahPenuh(paket.nilai)}
+                      </span>
+                    </div>
+                    {(idTender || urlSumber) && (
+                      <div className="mt-2.5 flex flex-wrap items-center gap-3">
+                        {idTender && (
+                          <span className="font-mono text-[12px] font-medium text-mist">
+                            ID Tender: {idTender}
+                          </span>
+                        )}
+                        {urlSumber && (
+                          <a
+                            href={urlSumber}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex min-h-[44px] items-center rounded-[2px] border border-ash px-3.5 py-1.5 text-[12.5px] font-medium text-white transition-colors hover:border-glacier-tint hover:text-glacier-tint"
+                          >
+                            Sumber tender
+                          </a>
+                        )}
+                      </div>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
           </div>
         </section>
