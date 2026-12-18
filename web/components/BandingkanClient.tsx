@@ -12,7 +12,12 @@ import {
   type CompareAgency,
 } from "@/lib/compare";
 import { formatRupiahPenuh, formatRupiahRingkas } from "@/lib/format";
-import type { IndikatorMap, TingkatPerhatian } from "@/lib/types";
+import {
+  getScorePctBarClass,
+  getTingkatAlasanAwam,
+  getTingkatBarClass,
+} from "@/lib/tingkatCopy";
+import type { IndikatorMap } from "@/lib/types";
 
 export interface IndikatorInfo {
   key: keyof IndikatorMap;
@@ -28,21 +33,10 @@ interface BandingkanClientProps {
   agencies: CompareAgency[];
   vendorLabels: Record<string, string>;
   indikatorInfo: IndikatorInfo[];
+  tahunFokus?: number;
 }
 
 const COL_MIN_PX = 136;
-
-function barClass(pct: number): string {
-  if (pct >= 67) return "bg-signal-yellow";
-  if (pct >= 34) return "bg-mint-whisper";
-  return "bg-graphite-fill";
-}
-
-function tingkatBarClass(tingkat: TingkatPerhatian | null): string {
-  if (tingkat === "tinggi") return "bg-signal-yellow";
-  if (tingkat === "sedang") return "bg-mint-whisper";
-  return "bg-graphite-fill";
-}
 
 function LabelRow({
   colSpan,
@@ -56,7 +50,7 @@ function LabelRow({
       <th
         colSpan={colSpan}
         scope="colgroup"
-        className="px-3 pb-1 pt-4 text-left text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill sm:px-5"
+        className="px-3 pb-1 pt-4 text-left text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill sm:px-5"
       >
         {children}
       </th>
@@ -111,8 +105,11 @@ function IndikatorCell({
           className="mt-1.5 h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
         >
           <div
-            className={`print-bar h-full rounded-[56px] ${barClass(skorPct)}`}
-            style={{ width: `${Math.max(skorPct, 6)}%` }}
+            className={`print-bar h-full rounded-[56px] ${getScorePctBarClass(skorPct)}`}
+            style={{
+              width:
+                skorPct === 0 ? "0%" : `${Math.min(Math.max(skorPct, 2), 100)}%`,
+            }}
           />
         </div>
         <p className="mt-1.5 text-[12px] font-semibold text-graphite-fill">
@@ -136,6 +133,7 @@ export function BandingkanClient({
   agencies,
   vendorLabels,
   indikatorInfo,
+  tahunFokus = 2023,
 }: BandingkanClientProps) {
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -215,7 +213,7 @@ export function BandingkanClient({
               <div key={param} className="space-y-1.5">
                 <label
                   htmlFor={id}
-                  className="block text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border"
+                  className="block text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border"
                 >
                   Instansi {param.toUpperCase()}
                   {optional ? " (opsional)" : ""}
@@ -289,8 +287,8 @@ export function BandingkanClient({
               Perbandingan {cols} instansi
             </h2>
             <p className="text-[14.5px] font-medium leading-[1.58] text-graphite-fill">
-              Skor dan indikator dihitung dari paket tahun fokus 2023 dan
-              bersifat relatif terhadap cakupan data. Perhatikan juga jumlah
+              Skor dan indikator dihitung dari paket tahun fokus {tahunFokus}{" "}
+              dan bersifat relatif terhadap cakupan data. Perhatikan juga jumlah
               paket (n) tiap instansi, karena sampel yang kecil membuat angka
               lebih mudah berubah. Baca dasar perhitungan di{" "}
               <Link
@@ -344,9 +342,11 @@ export function BandingkanClient({
                             {agency.nama}
                           </Link>
                         </p>
-                        <p className="font-mono text-[11.5px] font-semibold text-graphite-fill">
-                          {agency.id}
-                        </p>
+                        {agency.wilayah && (
+                          <p className="text-[12px] font-semibold text-graphite-fill">
+                            {agency.wilayah}
+                          </p>
+                        )}
                       </div>
                     </th>
                   ))}
@@ -360,7 +360,12 @@ export function BandingkanClient({
                 <tr>
                   {selected.map((agency) => (
                     <Cell key={agency.id}>
-                      <BadgeLevel tingkat={agency.tingkat} />
+                      <div className="space-y-1.5">
+                        <BadgeLevel tingkat={agency.tingkat} />
+                        <p className="text-[12px] font-medium leading-[1.48] text-graphite-fill">
+                          {getTingkatAlasanAwam(agency.tingkat)}
+                        </p>
+                      </div>
                     </Cell>
                   ))}
                 </tr>
@@ -378,9 +383,12 @@ export function BandingkanClient({
                           className="mt-1.5 h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
                         >
                           <div
-                            className={`print-bar h-full rounded-[56px] ${tingkatBarClass(agency.tingkat)}`}
+                            className={`print-bar h-full rounded-[56px] ${getTingkatBarClass(agency.tingkat)}`}
                             style={{
-                              width: `${Math.min(Math.max(agency.skor, 6), 100)}%`,
+                              width:
+                                agency.skor === 0
+                                  ? "0%"
+                                  : `${Math.min(Math.max(agency.skor, 2), 100)}%`,
                             }}
                           />
                         </div>
@@ -396,7 +404,7 @@ export function BandingkanClient({
                       <p className="font-display text-[18px] font-extrabold tabular-nums text-obsidian-shell">
                         {formatRupiahRingkas(agency.total_nilai)}
                       </p>
-                      <p className="mt-0.5 break-words text-[11.5px] font-semibold tabular-nums text-graphite-fill">
+                      <p className="mt-0.5 break-words text-[12px] font-semibold tabular-nums text-graphite-fill">
                         {formatRupiahPenuh(agency.total_nilai)}
                       </p>
                     </Cell>
@@ -415,7 +423,7 @@ export function BandingkanClient({
                 </tr>
 
                 <SectionRow colSpan={cols}>
-                  Indikator pola (tahun fokus 2023)
+                  Indikator pola (tahun fokus {tahunFokus})
                 </SectionRow>
                 {indikatorInfo.map((info) => (
                   <Fragment key={info.key}>
@@ -487,7 +495,7 @@ export function BandingkanClient({
                                     />
                                   </div>
                                   {shared && (
-                                    <span className="mt-1.5 inline-flex rounded-[56px] border border-stone-border px-2 py-0.5 text-[11px] font-bold text-graphite-fill">
+                                    <span className="mt-1.5 inline-flex rounded-[56px] border border-stone-border px-2.5 py-0.5 text-[12px] font-bold text-graphite-fill">
                                       Juga di instansi lain di tabel ini
                                     </span>
                                   )}
