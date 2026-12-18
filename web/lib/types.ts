@@ -158,3 +158,21 @@ export interface AgencyQuickDetail {
     n: number;
   } | null;
 }
+
+export interface VendorIndexItem {
+  id: string;
+  nama: string;
+  n_kontrak: number;
+  total_nilai: number;
+  n_instansi: number;
+  rasio_rata_rata: number | null;
+  in_graph: boolean;
+}
+
+export interface AgencySimulationItem {
+  id: string;
+  nama: string;
+  skor: number | null;
+  tingkat: TingkatPerhatian | null;
+  indikator: IndikatorMap;
+}
