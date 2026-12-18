@@ -52,7 +52,7 @@ function LabelRow({
   children: React.ReactNode;
 }) {
   return (
-    <tr>
+    <tr className="compare-label">
       <th
         colSpan={colSpan}
         scope="colgroup"
@@ -112,7 +112,9 @@ function IndikatorCell({
         >
           <div
             className={`print-bar h-full ${barClass(skorPct)}`}
-            style={{ width: `${Math.max(skorPct, 6)}%` }}
+            style={{
+              width: skorPct === 0 ? "0%" : `${Math.max(skorPct, 6)}%`,
+            }}
           />
         </div>
         <p className="mt-1.5 text-[12px] font-medium text-iron">
@@ -281,7 +283,7 @@ export function BandingkanClient({
           aria-labelledby="hasil-bandingkan"
           className="rounded-[2px] border border-mist bg-white p-4 text-obsidian sm:p-6 lg:p-8"
         >
-          <div className="space-y-2 pb-5">
+          <div className="print-keep-with-next space-y-2 pb-5">
             <h2
               id="hasil-bandingkan"
               className="font-display text-[26px] font-normal leading-[1.2] tracking-[-0.015em] text-pure-black sm:text-[32px]"
@@ -380,7 +382,10 @@ export function BandingkanClient({
                           <div
                             className={`print-bar h-full ${tingkatBarClass(agency.tingkat)}`}
                             style={{
-                              width: `${Math.min(Math.max(agency.skor, 6), 100)}%`,
+                              width:
+                                agency.skor === 0
+                                  ? "0%"
+                                  : `${Math.min(Math.max(agency.skor, 6), 100)}%`,
                             }}
                           />
                         </div>

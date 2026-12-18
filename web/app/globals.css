@@ -260,16 +260,22 @@
     min-height: 0 !important;
   }
 
-  .print-sheet [class*="bg-obsidian"],
+  .print-sheet [class*="bg-obsidian"]:not(.print-badge-dark):not(.print-bar-track),
   .print-sheet [class*="bg-cloud"],
-  .print-sheet [class*="bg-paper"] {
+  .print-sheet [class*="bg-paper"],
+  .print-sheet [class*="bg-[#"] {
     background: var(--color-white) !important;
     box-shadow: none !important;
+  }
+
+  .print-sheet [class*="border-graphite"] {
+    border-color: var(--color-mist) !important;
   }
 
   .print-sheet section[class*="bg-obsidian"],
   .print-sheet section[class*="bg-paper"],
   .print-sheet div[class*="bg-obsidian"],
+  .print-sheet [class*="bg-[#"],
   .print-sheet article {
     border: 1px solid var(--color-mist);
     border-radius: 2px !important;
@@ -291,6 +297,7 @@
 
   .print-sheet .print-badge-dark {
     background: var(--color-obsidian) !important;
+    border-color: var(--color-pure-black) !important;
     color: var(--color-white) !important;
   }
 
@@ -307,11 +314,23 @@
     border: 1px solid var(--color-mist) !important;
   }
 
+  .print-sheet .print-bar.bg-white {
+    background: var(--color-obsidian) !important;
+  }
+
+  .print-sheet .print-bar.bg-glacier-tint {
+    background: var(--color-signal-blue) !important;
+  }
+
   .print-sheet .print-median-marker {
     background: var(--color-pure-black) !important;
+    outline: 1px solid var(--color-white);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   .print-sheet article,
+  .print-sheet .print-avoid-break,
   .print-sheet .compare-vendor,
   .print-sheet .compare-table tr {
     break-inside: avoid;
@@ -321,9 +340,23 @@
   .print-sheet h1,
   .print-sheet h2,
   .print-sheet h3,
-  .print-sheet .compare-section {
+  .print-sheet .compare-section,
+  .print-sheet .compare-label {
     break-after: avoid;
     page-break-after: avoid;
+  }
+
+  .print-sheet .print-keep-with-next {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .print-sheet .compare-table th,
+  .print-sheet .compare-table td {
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
   }
 
   .print-sheet .compare-scroll {

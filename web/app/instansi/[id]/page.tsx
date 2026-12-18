@@ -206,7 +206,7 @@ export default async function InstansiDetailPage({
 
         <div
           role="note"
-          className="rounded-[2px] border border-mist border-l-2 border-l-pure-black bg-white px-4 py-3 text-[13.5px] font-normal leading-[1.55] text-graphite"
+          className="print-avoid-break rounded-[2px] border border-mist border-l-2 border-l-pure-black bg-white px-4 py-3 text-[13.5px] font-normal leading-[1.55] text-graphite"
         >
           <span className="font-semibold text-pure-black">
             Catatan penting:
@@ -217,7 +217,7 @@ export default async function InstansiDetailPage({
 
         {/* Panel Telemetri Gelap Obsidian */}
         <div className="space-y-4 rounded-[2px] border border-graphite bg-obsidian p-5 text-white">
-          <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+          <div className="print-avoid-break grid grid-cols-2 gap-3 md:grid-cols-4">
             <div className="rounded-[2px] border border-graphite bg-[#222222] p-4">
               <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-mist">
                 SKOR POLA
@@ -276,7 +276,7 @@ export default async function InstansiDetailPage({
             </div>
           </div>
 
-          <div className="rounded-[2px] border border-graphite bg-[#222222] px-4 py-4">
+          <div className="print-avoid-break rounded-[2px] border border-graphite bg-[#222222] px-4 py-4">
             <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
               <div className="min-w-0 space-y-1">
                 <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-mist">
@@ -411,7 +411,7 @@ export default async function InstansiDetailPage({
         id="indikator-temuan"
         className="scroll-mt-24 rounded-[2px] border border-mist bg-white p-5 text-obsidian sm:p-7"
       >
-        <div className="space-y-2 border-b border-mist pb-5">
+        <div className="print-keep-with-next space-y-2 border-b border-mist pb-5">
           <h2 className="font-display text-[26px] font-normal leading-[1.2] tracking-[-0.015em] text-pure-black sm:text-[32px]">
             Ringkasan Indikator &amp; Kemungkinan Penjelasan Lain
           </h2>
@@ -508,7 +508,10 @@ export default async function InstansiDetailPage({
                               ? "bg-signal-blue"
                               : "bg-steel"
                         }`}
-                        style={{ width: `${Math.max(scorePct, 6)}%` }}
+                        style={{
+                          width:
+                            scorePct === 0 ? "0%" : `${Math.max(scorePct, 6)}%`,
+                        }}
                       />
                     </div>
                   )}
@@ -600,13 +603,15 @@ export default async function InstansiDetailPage({
           id="penyedia-teratas"
           className="scroll-mt-24 rounded-[2px] border border-graphite bg-obsidian p-6 text-white"
         >
-          <h2 className="font-display text-[24px] font-normal tracking-[-0.015em] text-white">
-            5 Penyedia Teratas (Deskriptif)
-          </h2>
-          <p className="mt-1 text-[13.5px] font-normal text-mist">
-            Perbandingan nilai kontrak penyedia di instansi ini. Klik nama
-            penyedia untuk melihat profil deskriptif tanpa skor.
-          </p>
+          <div className="print-keep-with-next">
+            <h2 className="font-display text-[24px] font-normal tracking-[-0.015em] text-white">
+              5 Penyedia Teratas (Deskriptif)
+            </h2>
+            <p className="mt-1 text-[13.5px] font-normal text-mist">
+              Perbandingan nilai kontrak penyedia di instansi ini. Klik nama
+              penyedia untuk melihat profil deskriptif tanpa skor.
+            </p>
+          </div>
           <div className="mt-5 space-y-3">
             {agency.top_vendor.slice(0, 5).map((vendor) => {
               const vendorNama =
@@ -621,7 +626,7 @@ export default async function InstansiDetailPage({
                   key={vendor.vendor_id}
                   href={`/vendor/${vendor.vendor_id}`}
                   aria-label={`Lihat profil penyedia ${vendorNama}`}
-                  className="block rounded-[2px] border border-graphite bg-[#222222] p-4 transition-colors hover:border-ash"
+                  className="print-avoid-break block rounded-[2px] border border-graphite bg-[#222222] p-4 transition-colors hover:border-ash"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div className="flex min-w-0 flex-1 items-center gap-3">
@@ -665,16 +670,18 @@ export default async function InstansiDetailPage({
             id="tren-tahunan"
             className="scroll-mt-24 rounded-[2px] border border-graphite bg-obsidian p-6 text-white"
           >
-            <h2 className="font-display text-[24px] font-normal tracking-[-0.015em] text-white">
-              Tren Pengadaan per Tahun
-            </h2>
-            <p className="mt-1 text-[13.5px] font-normal text-mist">
-              Ringkasan jumlah paket dan total nilai kontrak per tahun pada
-              snapshot aktif{rentangTahun ? ` (${rentangTahun})` : ""}.
-            </p>
+            <div className="print-keep-with-next">
+              <h2 className="font-display text-[24px] font-normal tracking-[-0.015em] text-white">
+                Tren Pengadaan per Tahun
+              </h2>
+              <p className="mt-1 text-[13.5px] font-normal text-mist">
+                Ringkasan jumlah paket dan total nilai kontrak per tahun pada
+                snapshot aktif{rentangTahun ? ` (${rentangTahun})` : ""}.
+              </p>
+            </div>
             <p
               role="note"
-              className="mt-3 rounded-[2px] border border-graphite bg-[#222222] px-4 py-3 text-[12.5px] font-normal leading-[1.55] text-mist"
+              className="print-avoid-break mt-3 rounded-[2px] border border-graphite bg-[#222222] px-4 py-3 text-[12.5px] font-normal leading-[1.55] text-mist"
             >
               <span className="font-semibold text-white">
                 Catatan kelengkapan sumber:
@@ -704,7 +711,7 @@ export default async function InstansiDetailPage({
                   return (
                     <div
                       key={row.tahun}
-                      className="rounded-[2px] border border-graphite bg-[#222222] p-4"
+                      className="print-avoid-break rounded-[2px] border border-graphite bg-[#222222] p-4"
                     >
                       <div className="flex flex-wrap items-baseline justify-between gap-2 text-[14px]">
                         <span className="font-sans font-bold tabular-nums text-white">
@@ -735,14 +742,16 @@ export default async function InstansiDetailPage({
             id="paket-terbesar"
             className="scroll-mt-24 rounded-[2px] border border-graphite bg-obsidian p-6 text-white"
           >
-            <h2 className="font-display text-[24px] font-normal tracking-[-0.015em] text-white">
-              Paket Terbesar{isSample ? " (Contoh)" : ""}
-            </h2>
-            <p className="mt-1 text-[13.5px] font-normal text-mist">
-              Daftar paket dengan nilai kontrak tertinggi pada instansi ini.
-              Pilih paket untuk menyusun draf permohonan ke{" "}
-              <GlossaryTerm term="PPID" />.
-            </p>
+            <div className="print-keep-with-next">
+              <h2 className="font-display text-[24px] font-normal tracking-[-0.015em] text-white">
+                Paket Terbesar{isSample ? " (Contoh)" : ""}
+              </h2>
+              <p className="mt-1 text-[13.5px] font-normal text-mist">
+                Daftar paket dengan nilai kontrak tertinggi pada instansi ini.
+                Pilih paket untuk menyusun draf permohonan ke{" "}
+                <GlossaryTerm term="PPID" />.
+              </p>
+            </div>
             <div className="mt-5 space-y-3">
               {agency.paket_terbesar.slice(0, 10).map((paket, idx) => {
                 const vendorNama =
@@ -750,7 +759,7 @@ export default async function InstansiDetailPage({
                 return (
                   <div
                     key={`${paket.tahun}-${paket.vendor_id}-${idx}`}
-                    className="rounded-[2px] border border-graphite bg-[#222222] p-4"
+                    className="print-avoid-break rounded-[2px] border border-graphite bg-[#222222] p-4"
                   >
                     <p className="break-words font-sans text-[15px] font-semibold text-white">
                       {paket.nama}

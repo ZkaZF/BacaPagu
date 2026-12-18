@@ -219,7 +219,7 @@ export function EntityEmblem({
     const spec = getAgencyEmblemSpec(name);
     const boxClass =
       tingkat === "tinggi"
-        ? "border-pure-black bg-obsidian"
+        ? "print-badge-dark border-pure-black bg-obsidian"
         : tingkat === "sedang"
           ? "border-signal-blue/45 bg-glacier-tint"
           : "border-mist bg-paper";

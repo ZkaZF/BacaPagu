@@ -213,11 +213,11 @@ export default async function VendorDetailPage({
                     </h3>
                   </div>
                 </div>
-                <div className="flex items-center justify-between border-t border-mist pt-3.5 text-[13.5px]">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-mist pt-3.5 text-[13.5px]">
                   <span className="font-medium tabular-nums text-iron">
                     {item.count} kontrak | {formatRupiahPenuh(item.value)}
                   </span>
-                  <span className="font-semibold text-pure-black">
+                  <span className="shrink-0 font-semibold text-pure-black">
                     Lihat Instansi
                   </span>
                 </div>
@@ -246,10 +246,15 @@ export default async function VendorDetailPage({
                   <p className="break-words font-sans text-[15.5px] font-semibold text-white">
                     {paket.nama}
                   </p>
-                  <p className="mt-2 text-[13px] font-normal text-mist">
-                    {namaInstansiMap.get(paket.agency_id) ?? paket.agency_id} |{" "}
-                    Tahun {paket.tahun} | {formatRupiahPenuh(paket.nilai)}
-                  </p>
+                  <div className="mt-2 flex flex-col gap-1 text-[13px] font-normal text-mist sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+                    <span className="min-w-0">
+                      {namaInstansiMap.get(paket.agency_id) ?? paket.agency_id}{" "}
+                      | Tahun {paket.tahun}
+                    </span>
+                    <span className="shrink-0 font-semibold tabular-nums text-white sm:text-right">
+                      {formatRupiahPenuh(paket.nilai)}
+                    </span>
+                  </div>
                 </li>
               ))}
             </ul>
