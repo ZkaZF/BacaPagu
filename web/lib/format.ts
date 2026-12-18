@@ -8,29 +8,37 @@ export function buildEdgeKey(
 }
 
 export function formatRupiahRingkas(nilai: number): string {
-  if (nilai >= 1_000_000_000_000) {
-    return `Rp${(nilai / 1_000_000_000_000).toFixed(1).replace(".", ",")} T`;
+  if (!Number.isFinite(nilai)) return "Rp0";
+  const sign = nilai < 0 ? "-" : "";
+  const abs = Math.abs(nilai);
+  if (abs >= 999_950_000_000) {
+    return `${sign}Rp${(abs / 1_000_000_000_000).toFixed(1).replace(".", ",")} T`;
   }
-  if (nilai >= 1_000_000_000) {
-    return `Rp${(nilai / 1_000_000_000).toFixed(1).replace(".", ",")} M`;
+  if (abs >= 999_950_000) {
+    return `${sign}Rp${(abs / 1_000_000_000).toFixed(1).replace(".", ",")} M`;
   }
-  if (nilai >= 1_000_000) {
-    return `Rp${(nilai / 1_000_000).toFixed(1).replace(".", ",")} Jt`;
+  if (abs >= 1_000_000) {
+    return `${sign}Rp${(abs / 1_000_000).toFixed(1).replace(".", ",")} Jt`;
   }
-  return `Rp${nilai.toLocaleString("id-ID")}`;
+  return `${sign}Rp${Math.round(abs).toLocaleString("id-ID")}`;
 }
 
 export function formatRupiahPenuh(nilai: number): string {
-  return `Rp${nilai.toLocaleString("id-ID")}`;
+  if (!Number.isFinite(nilai)) return "Rp0";
+  const sign = nilai < 0 ? "-" : "";
+  return `${sign}Rp${Math.round(Math.abs(nilai)).toLocaleString("id-ID")}`;
 }
 
 export function formatPersen(nilai: number): string {
+  if (!Number.isFinite(nilai)) return "0%";
   return `${Math.round(nilai * 100)}%`;
 }
 
+const SAMPLE_PATTERN = /\b(contoh|fixture|sample|dummy)\b/i;
+
 export function isSampleDataset(versiData: string, sumber?: string): boolean {
-  const haystack = `${versiData} ${sumber ?? ""}`.toLowerCase();
-  return haystack.includes("contoh") || haystack.includes("fixture");
+  const haystack = `${versiData ?? ""} ${sumber ?? ""}`;
+  return SAMPLE_PATTERN.test(haystack);
 }
 
 export function formatSumberPublik(sumber: string): string {

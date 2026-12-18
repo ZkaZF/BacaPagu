@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { load as loadYaml } from "js-yaml";
 import type { CompareData } from "@/lib/compare";
 import {
   INDIKATOR_META,
@@ -26,12 +27,7 @@ import type {
 export { formatRupiahPenuh, formatRupiahRingkas } from "@/lib/format";
 
 const DATA_DIR = path.join(process.cwd(), "public", "data");
-const PIPELINE_CONFIG_DIR = path.resolve(
-  process.cwd(),
-  "..",
-  "data-pipeline",
-  "config"
-);
+const WEB_CONFIG_DIR = path.join(process.cwd(), "config");
 const jsonCache = new Map<string, unknown>();
 
 const DEFAULT_INDIKATOR_CONFIG: IndikatorConfigMap = {
@@ -44,7 +40,7 @@ const DEFAULT_INDIKATOR_CONFIG: IndikatorConfigMap = {
     aktif: true,
     rasio_dekat: 0.99,
   },
-  peserta_tunggal: { n_min: 10, lo: 0.1, hi: 0.4, bobot: 0.25, aktif: true },
+  peserta_tunggal: { n_min: 10, lo: 0.1, hi: 0.4, bobot: 0.25, aktif: false },
   bawah_ambang: {
     n_min: 15,
     lo: 0.15,
@@ -67,14 +63,14 @@ function readJsonFile<T>(relativePath: string): T {
   return parsed;
 }
 
-function parseYamlScalar(rawValue: string): string | number | boolean | null {
-  const v = rawValue.trim().replace(/^['"]|['"]$/g, "");
-  if (v === "null" || v === "~") return null;
-  if (v === "true") return true;
-  if (v === "false") return false;
-  const num = Number(v);
-  if (v !== "" && Number.isFinite(num)) return num;
-  return v;
+function readYamlConfig(filename: string): Record<string, unknown> | null {
+  const yamlPath = path.join(WEB_CONFIG_DIR, filename);
+  if (!fs.existsSync(yamlPath)) return null;
+  const loaded = loadYaml(fs.readFileSync(yamlPath, "utf-8"));
+  if (loaded && typeof loaded === "object" && !Array.isArray(loaded)) {
+    return loaded as Record<string, unknown>;
+  }
+  return null;
 }
 
 export function getIndikatorConfig(): IndikatorConfigMap {
@@ -91,35 +87,25 @@ export function getIndikatorConfig(): IndikatorConfigMap {
     bawah_ambang: { ...DEFAULT_INDIKATOR_CONFIG.bawah_ambang },
   };
 
-  const yamlPath = path.join(PIPELINE_CONFIG_DIR, "indikator.yaml");
-  if (fs.existsSync(yamlPath)) {
-    const raw = fs.readFileSync(yamlPath, "utf-8");
-    for (const line of raw.split(/\r?\n/)) {
-      const trimmed = line.trim();
-      if (!trimmed || trimmed.startsWith("#")) continue;
-      const match = trimmed.match(/^([a-z_]+)\s*:\s*\{(.+)\}\s*$/);
-      if (!match) continue;
-      const key = match[1] as keyof IndikatorMap;
-      if (!(key in config)) continue;
-
-      const parsedItem: Record<string, string | number | boolean | null> = {};
-      for (const pair of match[2].split(",")) {
-        const kv = pair.match(/^\s*([A-Za-z_]+)\s*:\s*(.+?)\s*$/);
-        if (!kv) continue;
-        parsedItem[kv[1]] = parseYamlScalar(kv[2]);
+  const parsed = readYamlConfig("indikator.yaml");
+  if (parsed) {
+    for (const key of INDIKATOR_ORDER) {
+      const rawItem = parsed[key];
+      if (!rawItem || typeof rawItem !== "object" || Array.isArray(rawItem)) {
+        continue;
       }
-
+      const item = rawItem as Record<string, unknown>;
       const target: IndikatorConfigItem = { ...config[key] };
-      if (typeof parsedItem.n_min === "number") target.n_min = parsedItem.n_min;
-      if (typeof parsedItem.lo === "number") target.lo = parsedItem.lo;
-      if (typeof parsedItem.hi === "number") target.hi = parsedItem.hi;
-      if (typeof parsedItem.bobot === "number") target.bobot = parsedItem.bobot;
-      if (typeof parsedItem.aktif === "boolean") target.aktif = parsedItem.aktif;
-      if (typeof parsedItem.rasio_dekat === "number") {
-        target.rasio_dekat = parsedItem.rasio_dekat;
+      if (typeof item.n_min === "number") target.n_min = item.n_min;
+      if (typeof item.lo === "number") target.lo = item.lo;
+      if (typeof item.hi === "number") target.hi = item.hi;
+      if (typeof item.bobot === "number") target.bobot = item.bobot;
+      if (typeof item.aktif === "boolean") target.aktif = item.aktif;
+      if (typeof item.rasio_dekat === "number") {
+        target.rasio_dekat = item.rasio_dekat;
       }
-      if ("T" in parsedItem) {
-        target.T = typeof parsedItem.T === "number" ? parsedItem.T : null;
+      if ("T" in item) {
+        target.T = typeof item.T === "number" ? item.T : null;
       }
       config[key] = target;
     }
@@ -129,22 +115,17 @@ export function getIndikatorConfig(): IndikatorConfigMap {
   return config;
 }
 
-function cleanYamlText(rawValue: string): string {
-  const trimmed = rawValue.trim();
-  if (
-    (trimmed.startsWith('"') && trimmed.endsWith('"')) ||
-    (trimmed.startsWith("'") && trimmed.endsWith("'"))
-  ) {
-    return trimmed.slice(1, -1);
+function asStringList(value: unknown): string[] {
+  if (Array.isArray(value)) {
+    return value
+      .filter((entry): entry is string => typeof entry === "string")
+      .map((entry) => entry.trim())
+      .filter(Boolean);
   }
-  return trimmed;
-}
-
-interface RawPenjelasanSection {
-  pola?: string;
-  mengapa?: string;
-  penjelasan_lain: string[];
-  pertanyaan: string[];
+  if (typeof value === "string" && value.trim()) {
+    return [value.trim()];
+  }
+  return [];
 }
 
 export function getPenjelasanConfig(): Partial<
@@ -157,150 +138,44 @@ export function getPenjelasanConfig(): Partial<
   }
 
   const result: Partial<Record<keyof IndikatorMap, PenjelasanItem>> = {};
-  const yamlPath = path.join(PIPELINE_CONFIG_DIR, "penjelasan.yaml");
-  if (fs.existsSync(yamlPath)) {
-    const raw = fs.readFileSync(yamlPath, "utf-8");
-    const lines = raw.split(/\r?\n/);
-    const partial: Partial<Record<keyof IndikatorMap, RawPenjelasanSection>> =
-      {};
+  const parsed = readYamlConfig("penjelasan.yaml");
+  const group =
+    parsed?.indikator &&
+    typeof parsed.indikator === "object" &&
+    !Array.isArray(parsed.indikator)
+      ? (parsed.indikator as Record<string, unknown>)
+      : parsed;
 
-    let inIndikatorGroup = false;
-    let currentKey: keyof IndikatorMap | null = null;
-    let currentField:
-      | "pola"
-      | "mengapa"
-      | "penjelasan_lain"
-      | "pertanyaan"
-      | null = null;
-    let blockIndent = -1;
-    let blockLines: string[] = [];
-
-    const flushBlock = () => {
-      if (
-        currentKey &&
-        (currentField === "pola" || currentField === "mengapa") &&
-        blockLines.length > 0
-      ) {
-        partial[currentKey]![currentField] = blockLines
-          .join(" ")
-          .replace(/\s+/g, " ")
-          .trim();
-      }
-      blockIndent = -1;
-      blockLines = [];
-    };
-
-    for (const line of lines) {
-      const trimmed = line.trim();
-      if (!trimmed || trimmed.startsWith("#")) continue;
-      const indent = line.search(/\S/);
-
-      if (blockIndent >= 0) {
-        if (indent > blockIndent) {
-          blockLines.push(trimmed);
-          continue;
-        }
-        flushBlock();
-      }
-
-      if (indent === 0) {
-        currentKey = null;
-        currentField = null;
-        const rootMatch = trimmed.match(/^([a-z_]+)\s*:\s*$/);
-        if (!rootMatch) continue;
-        const rootKey = rootMatch[1];
-        if (rootKey === "indikator") {
-          inIndikatorGroup = true;
-        } else {
-          inIndikatorGroup = false;
-          if (rootKey in DEFAULT_INDIKATOR_CONFIG) {
-            currentKey = rootKey as keyof IndikatorMap;
-            partial[currentKey] = partial[currentKey] ?? {
-              penjelasan_lain: [],
-              pertanyaan: [],
-            };
-          }
-        }
+  if (group) {
+    for (const key of INDIKATOR_ORDER) {
+      const rawItem = group[key];
+      if (!rawItem || typeof rawItem !== "object" || Array.isArray(rawItem)) {
         continue;
       }
-
-      if (inIndikatorGroup && indent === 2) {
-        currentField = null;
-        const secMatch = trimmed.match(/^([a-z_]+)\s*:\s*$/);
-        if (secMatch && secMatch[1] in DEFAULT_INDIKATOR_CONFIG) {
-          currentKey = secMatch[1] as keyof IndikatorMap;
-          partial[currentKey] = partial[currentKey] ?? {
-            penjelasan_lain: [],
-            pertanyaan: [],
-          };
-        } else {
-          currentKey = null;
-        }
-        continue;
-      }
-
-      if (!currentKey) continue;
+      const item = rawItem as Record<string, unknown>;
+      const polaRaw = item.apa_polanya ?? item.pola;
+      const mengapaRaw = item.mengapa_dilihat ?? item.mengapa;
+      const penjelasanLain = asStringList(
+        item.kemungkinan_penjelasan_lain ?? item.penjelasan_lain
+      );
+      const pertanyaan = asStringList(
+        item.hal_yang_bisa_ditanyakan ?? item.pertanyaan
+      );
 
       if (
-        (currentField === "penjelasan_lain" || currentField === "pertanyaan") &&
-        trimmed.startsWith("- ")
+        typeof polaRaw === "string" &&
+        polaRaw.trim() &&
+        penjelasanLain.length > 0 &&
+        pertanyaan.length > 0
       ) {
-        const listVal = cleanYamlText(trimmed.slice(2));
-        if (listVal) partial[currentKey]![currentField].push(listVal);
-        continue;
-      }
-
-      const fieldMatch = trimmed.match(/^([a-z_]+)\s*:\s*(.*)$/);
-      if (!fieldMatch) continue;
-      const rawField = fieldMatch[1];
-      const rawVal = fieldMatch[2].trim();
-
-      const mappedField =
-        rawField === "apa_polanya" || rawField === "pola"
-          ? "pola"
-          : rawField === "mengapa_dilihat" || rawField === "mengapa"
-            ? "mengapa"
-            : rawField === "kemungkinan_penjelasan_lain" ||
-                rawField === "penjelasan_lain"
-              ? "penjelasan_lain"
-              : rawField === "hal_yang_bisa_ditanyakan" ||
-                  rawField === "pertanyaan"
-                ? "pertanyaan"
-                : null;
-
-      currentField = mappedField;
-      if (!mappedField) continue;
-
-      if (rawVal === ">-" || rawVal === ">" || rawVal === "|-" || rawVal === "|") {
-        if (mappedField === "pola" || mappedField === "mengapa") {
-          blockIndent = indent;
-          blockLines = [];
-        }
-        continue;
-      }
-
-      if (rawVal) {
-        const cleaned = cleanYamlText(rawVal);
-        if (mappedField === "pola" || mappedField === "mengapa") {
-          partial[currentKey]![mappedField] = cleaned;
-        } else if (cleaned) {
-          partial[currentKey]![mappedField].push(cleaned);
-        }
-      }
-    }
-    flushBlock();
-
-    for (const [key, item] of Object.entries(partial)) {
-      if (
-        item?.pola &&
-        item.penjelasan_lain.length > 0 &&
-        item.pertanyaan.length > 0
-      ) {
-        result[key as keyof IndikatorMap] = {
-          pola: item.pola,
-          mengapa: item.mengapa,
-          penjelasan_lain: item.penjelasan_lain,
-          pertanyaan: item.pertanyaan,
+        result[key] = {
+          pola: polaRaw.trim(),
+          mengapa:
+            typeof mengapaRaw === "string" && mengapaRaw.trim()
+              ? mengapaRaw.trim()
+              : undefined,
+          penjelasan_lain: penjelasanLain,
+          pertanyaan,
         };
       }
     }
@@ -333,61 +208,36 @@ export function getPenjelasanUmum(): PenjelasanUmum {
     ...DEFAULT_PENJELASAN_UMUM,
     status_pesan: { ...DEFAULT_PENJELASAN_UMUM.status_pesan },
   };
-  const yamlPath = path.join(PIPELINE_CONFIG_DIR, "penjelasan.yaml");
-  if (fs.existsSync(yamlPath)) {
-    const lines = fs.readFileSync(yamlPath, "utf-8").split(/\r?\n/);
-    const start = lines.findIndex((line) => /^umum:\s*$/.test(line));
-    if (start >= 0) {
-      const setField = (name: string, value: string) => {
-        if (!value) return;
-        if (name === "label_temuan") result.label_temuan = value;
-        else if (name === "disclaimer") result.disclaimer = value;
-        else if (
-          name === "sampel_kurang" ||
-          name === "data_tidak_tersedia" ||
-          name === "nonaktif"
-        ) {
-          result.status_pesan[name] = value;
-        }
-      };
+  const parsed = readYamlConfig("penjelasan.yaml");
+  const umum =
+    parsed?.umum && typeof parsed.umum === "object" && !Array.isArray(parsed.umum)
+      ? (parsed.umum as Record<string, unknown>)
+      : null;
 
-      let fieldName = "";
-      let fieldIndent = -1;
-      let block: string[] = [];
-      const flush = () => {
-        if (fieldName) {
-          setField(fieldName, block.join(" ").replace(/\s+/g, " ").trim());
-        }
-        fieldName = "";
-        block = [];
-      };
-
-      for (const line of lines.slice(start + 1)) {
-        const trimmed = line.trim();
-        if (!trimmed || trimmed.startsWith("#")) continue;
-        const indent = line.search(/\S/);
-        if (indent === 0) break;
-        if (fieldName && indent > fieldIndent) {
-          block.push(trimmed);
-          continue;
-        }
-        flush();
-        const match = trimmed.match(/^([a-z_]+)\s*:\s*(.*)$/);
-        if (!match) continue;
-        const rawVal = match[2].trim();
-        if (
-          rawVal === ">-" ||
-          rawVal === ">" ||
-          rawVal === "|-" ||
-          rawVal === "|"
-        ) {
-          fieldName = match[1];
-          fieldIndent = indent;
-        } else if (rawVal) {
-          setField(match[1], cleanYamlText(rawVal));
+  if (umum) {
+    if (typeof umum.label_temuan === "string" && umum.label_temuan.trim()) {
+      result.label_temuan = umum.label_temuan.trim();
+    }
+    if (typeof umum.disclaimer === "string" && umum.disclaimer.trim()) {
+      result.disclaimer = umum.disclaimer.trim();
+    }
+    const statusPesan =
+      umum.status_pesan &&
+      typeof umum.status_pesan === "object" &&
+      !Array.isArray(umum.status_pesan)
+        ? (umum.status_pesan as Record<string, unknown>)
+        : null;
+    if (statusPesan) {
+      for (const k of [
+        "sampel_kurang",
+        "data_tidak_tersedia",
+        "nonaktif",
+      ] as const) {
+        const val = statusPesan[k];
+        if (typeof val === "string" && val.trim()) {
+          result.status_pesan[k] = val.trim();
         }
       }
-      flush();
     }
   }
 
@@ -683,17 +533,20 @@ export function getCompareData(): CompareData {
   return { agencies, vendorLabels };
 }
 
-/** Daftar indikator beserta pertanyaan tindak lanjut untuk generator draf PPID. */
+/** Daftar indikator aktif beserta pertanyaan tindak lanjut untuk generator draf PPID. */
 export function getIndikatorPromptOptions(): IndikatorPromptOption[] {
+  const indikatorConfig = getIndikatorConfig();
   const penjelasan = getPenjelasanConfig();
-  return INDIKATOR_ORDER.map((key) => {
-    const meta = INDIKATOR_META[key];
-    const copy = penjelasan[key];
-    return {
-      key,
-      kode: meta.kode,
-      judul: meta.judul,
-      pertanyaan: copy?.pertanyaan ?? [meta.pertanyaan],
-    };
-  });
+  return INDIKATOR_ORDER.filter((key) => indikatorConfig[key].aktif).map(
+    (key) => {
+      const meta = INDIKATOR_META[key];
+      const copy = penjelasan[key];
+      return {
+        key,
+        kode: meta.kode,
+        judul: meta.judul,
+        pertanyaan: copy?.pertanyaan ?? [meta.pertanyaan],
+      };
+    }
+  );
 }

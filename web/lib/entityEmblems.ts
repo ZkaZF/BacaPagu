@@ -227,12 +227,12 @@ function getAgencyGlyphPaths(sector: AgencySector, stroke: string): string {
 
 function getStatusCornerBadgeSvg(tingkat: TingkatPerhatian | null): string {
   if (tingkat === "tinggi") {
-    return `<circle cx="51" cy="13" r="9.5" fill="#132322"/><path d="M51 8.4l4.6 8.2h-9.2L51 8.4Z" fill="none" stroke="#ffcd48" stroke-width="1.8" stroke-linejoin="round"/><path d="M51 11.4v2.3M51 15.2h.01" stroke="#ffcd48" stroke-width="1.8" stroke-linecap="round"/>`;
+    return `<circle cx="51" cy="13" r="9.5" fill="#132322"/><path d="M51 8.4l4.6 8.2h-9.2L51 8.4Z" fill="none" stroke="#ff6b6b" stroke-width="1.8" stroke-linejoin="round"/><path d="M51 11.4v2.3M51 15.2h.01" stroke="#ff6b6b" stroke-width="1.8" stroke-linecap="round"/>`;
   }
   if (tingkat === "sedang") {
-    return `<circle cx="51" cy="13" r="9.5" fill="#132322"/><circle cx="51" cy="13" r="5" fill="none" stroke="#97ddbc" stroke-width="1.8"/><path d="M51 12.2v3M51 10.2h.01" stroke="#97ddbc" stroke-width="1.8" stroke-linecap="round"/>`;
+    return `<circle cx="51" cy="13" r="9.5" fill="#132322"/><circle cx="51" cy="13" r="5" fill="none" stroke="#ffcd48" stroke-width="1.8"/><path d="M51 12.2v3M51 10.2h.01" stroke="#ffcd48" stroke-width="1.8" stroke-linecap="round"/>`;
   }
-  return `<circle cx="51" cy="13" r="9.5" fill="#edf7f5"/><path d="m47.4 13.2 2.4 2.4 4.8-4.8" fill="none" stroke="#132322" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return `<circle cx="51" cy="13" r="9.5" fill="#edf7f5"/><path d="m47.4 13.2 2.4 2.4 4.8-4.8" fill="none" stroke="#2563eb" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>`;
 }
 
 /**
@@ -245,11 +245,9 @@ export function buildAgencyNodeLogoUri(
   tingkat: TingkatPerhatian | null
 ): string {
   const spec = getAgencyEmblemSpec(name);
-  const ink = tingkat === "rendah" || tingkat === null ? "#edf7f5" : "#132322";
+  const ink = tingkat === "sedang" ? "#132322" : "#ffffff";
   const shieldFill =
-    tingkat === "rendah" || tingkat === null
-      ? "rgba(7,15,15,0.32)"
-      : "rgba(19,35,34,0.10)";
+    tingkat === "sedang" ? "rgba(19,35,34,0.10)" : "rgba(7,15,15,0.28)";
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
     <path d="M32 6L52 13v17c0 12.5-8.5 22.4-20 27C20.5 52.4 12 42.5 12 30V13L32 6Z" fill="${shieldFill}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round"/>
