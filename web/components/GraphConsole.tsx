@@ -92,7 +92,7 @@ const ONBOARDING_STEPS = [
     nomor: "1",
     judul: "Pilih node instansi",
     deskripsi:
-      "Klik persegi berwarna kuning atau mint di peta graf, atau gunakan pemilih node keyboard di bawah kanvas.",
+      "Klik persegi berwarna merah, kuning, atau biru di peta graf, atau gunakan pemilih node keyboard di bawah kanvas.",
   },
   {
     nomor: "2",

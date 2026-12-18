@@ -27,6 +27,12 @@ import type {
 export { formatRupiahPenuh, formatRupiahRingkas } from "@/lib/format";
 
 const DATA_DIR = path.join(process.cwd(), "public", "data");
+const PIPELINE_CONFIG_DIR = path.resolve(
+  process.cwd(),
+  "..",
+  "data-pipeline",
+  "config"
+);
 const WEB_CONFIG_DIR = path.join(process.cwd(), "config");
 const jsonCache = new Map<string, unknown>();
 
@@ -64,8 +70,12 @@ function readJsonFile<T>(relativePath: string): T {
 }
 
 function readYamlConfig(filename: string): Record<string, unknown> | null {
-  const yamlPath = path.join(WEB_CONFIG_DIR, filename);
-  if (!fs.existsSync(yamlPath)) return null;
+  const candidates = [
+    path.join(PIPELINE_CONFIG_DIR, filename),
+    path.join(WEB_CONFIG_DIR, filename),
+  ];
+  const yamlPath = candidates.find((candidate) => fs.existsSync(candidate));
+  if (!yamlPath) return null;
   const loaded = loadYaml(fs.readFileSync(yamlPath, "utf-8"));
   if (loaded && typeof loaded === "object" && !Array.isArray(loaded)) {
     return loaded as Record<string, unknown>;

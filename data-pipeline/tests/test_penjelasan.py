@@ -41,3 +41,14 @@ def test_rasio_hps_mencatat_sumber_opentender():
     teks = data["indikator"]["rasio_hps"]["apa_polanya"]
     assert "Opentender" in teks
     assert "LPSE" in teks
+
+
+def test_config_web_selaras_dengan_pipeline():
+    akar = Path(__file__).parents[2]
+    web_cfg = akar / "web" / "config"
+    if not web_cfg.exists():
+        return
+    for nama in ("indikator.yaml", "penjelasan.yaml"):
+        sumber = (Path(__file__).parents[1] / "config" / nama).read_text(encoding="utf-8")
+        salinan = (web_cfg / nama).read_text(encoding="utf-8")
+        assert salinan == sumber, f"web/config/{nama} berbeda dengan data-pipeline/config/{nama}"

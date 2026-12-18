@@ -8,6 +8,7 @@ import {
   useState,
   useSyncExternalStore,
 } from "react";
+import { copyTextToClipboard } from "@/lib/clipboard";
 import {
   formatIndikatorQuestions,
   type IndikatorPromptOption,
@@ -262,15 +263,12 @@ export function PermohonanForm({
   ]);
 
   const handleCopy = async () => {
-    try {
-      if (!navigator.clipboard) {
-        throw new Error("Clipboard unavailable");
-      }
-      await navigator.clipboard.writeText(drafTeks);
+    const result = await copyTextToClipboard(drafTeks);
+    if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    if (result.ok) {
       setCopyStatus("copied");
-      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
       copyTimerRef.current = setTimeout(() => setCopyStatus("idle"), 2500);
-    } catch {
+    } else {
       setCopyStatus("error");
     }
   };
