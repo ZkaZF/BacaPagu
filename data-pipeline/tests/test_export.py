@@ -71,6 +71,8 @@ def test_ringkasan_per_tahun_dan_meta(tmp_path):
     meta = json.loads((tmp_path / "meta.json").read_text(encoding="utf-8"))
     detail = json.loads((tmp_path / "agency" / "ag-0001.json").read_text(encoding="utf-8"))
     assert meta["tahun"] == [2022, 2023]
+    assert meta["tahun_fokus"] == 2023
+    assert detail["paket_terbesar"][0]["id_tender"]
     assert detail["per_tahun"] == [
         {"tahun": 2022, "n": 6, "nilai": 5400},
         {"tahun": 2023, "n": 6, "nilai": 5400},

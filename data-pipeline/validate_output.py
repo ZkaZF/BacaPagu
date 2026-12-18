@@ -42,6 +42,17 @@ def check_agency(a, where, errors):
         errors.append(f"{where}: tingkat tidak sesuai skor")
 
 
+def check_paket_opsional(item: dict, where: str, errors: list[str]) -> None:
+    id_tender = item.get("id_tender")
+    if id_tender is not None and (not isinstance(id_tender, str) or not id_tender.strip()):
+        errors.append(f"{where}: id_tender harus string tidak kosong")
+    url_sumber = item.get("url_sumber")
+    if url_sumber is not None and (
+        not isinstance(url_sumber, str) or not url_sumber.startswith(("http://", "https://"))
+    ):
+        errors.append(f"{where}: url_sumber harus URL http(s)")
+
+
 def check_detail(a, where, errors):
     check_agency(a, where, errors)
     keys = ["indikator", "top_vendor", "per_tahun", "paket_terbesar"]
@@ -61,6 +72,11 @@ def check_detail(a, where, errors):
                 errors.append(f"{at}: {key} harus 0-1")
         if item["status"] != "ok" and item["skor"] is not None:
             errors.append(f"{at}: skor harus null bila status bukan ok")
+    for i, item in enumerate(a["paket_terbesar"]):
+        at = f"{where}.paket_terbesar[{i}]"
+        if need(item, ["nama", "vendor_id", "nilai", "tahun"], at, errors):
+            check_money(item["nilai"], at, errors)
+            check_paket_opsional(item, at, errors)
     check_per_tahun(a, where, errors)
 
 
@@ -116,6 +132,7 @@ def check_vendor_rincian(vendor, where, errors):
         at = f"{where}.paket_terbesar[{i}]"
         if need(item, ["nama", "agency_id", "nilai", "tahun"], at, errors):
             check_money(item["nilai"], at, errors)
+            check_paket_opsional(item, at, errors)
 
 
 def check_vendor(vendor, where, errors):
@@ -144,9 +161,15 @@ def validate(folder: Path) -> list[str]:
 
     meta = load(folder / "meta.json")
     if meta is not None:
-        keys = ["versi_data", "sumber", "tahun", "cakupan", "n_paket", "total_nilai"]
+        keys = ["versi_data", "sumber", "tahun", "tahun_fokus", "cakupan", "n_paket", "total_nilai"]
         need(meta, [*keys, "n_instansi", "versi_metodologi"], "meta.json", errors)
         check_money(meta.get("total_nilai"), "meta.json", errors)
+        tahun_fokus = meta.get("tahun_fokus")
+        if tahun_fokus is not None:
+            if not isinstance(tahun_fokus, int) or isinstance(tahun_fokus, bool):
+                errors.append("meta.json: tahun_fokus harus integer")
+            elif meta.get("tahun") and tahun_fokus not in meta["tahun"]:
+                errors.append("meta.json: tahun_fokus harus ada di daftar tahun")
     for agency in load(folder / "agencies.json") or []:
         check_agency(agency, f"agencies.json {agency.get('id')}", errors)
         detail = load(folder / "agency" / f"{agency.get('id')}.json")
