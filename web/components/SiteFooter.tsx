@@ -41,6 +41,12 @@ export function SiteFooter({ sumber, versiMetodologi }: SiteFooterProps) {
             Peringkat
           </Link>
           <Link
+            href="/vendor"
+            className="inline-flex min-h-[44px] items-center text-fog-border transition-colors hover:text-pure-white"
+          >
+            Penyedia
+          </Link>
+          <Link
             href="/metodologi"
             className="inline-flex min-h-[44px] items-center text-fog-border transition-colors hover:text-pure-white"
           >

@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BadgeLevel } from "@/components/BadgeLevel";
-import { getIndikatorConfig, getMeta } from "@/lib/data";
+import { ThresholdSimulator } from "@/components/ThresholdSimulator";
+import {
+  getAgencySimulationItems,
+  getIndikatorConfig,
+  getMeta,
+} from "@/lib/data";
 import { formatRentangTahun, formatSumberPublik } from "@/lib/format";
 import type { IndikatorMap } from "@/lib/types";
 
@@ -87,6 +92,7 @@ const GLOSARIUM = [
 export default function MetodologiPage() {
   const meta = getMeta();
   const indikatorConfig = getIndikatorConfig();
+  const simulationAgencies = getAgencySimulationItems();
   const sumberPublik = formatSumberPublik(meta.sumber);
   const rentangTahun = formatRentangTahun(meta.tahun);
 
@@ -148,6 +154,12 @@ export default function MetodologiPage() {
             className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
           >
             Sumber &amp; JSON
+          </a>
+          <a
+            href="#simulasi-peneliti"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+          >
+            Untuk Peneliti
           </a>
         </nav>
       </section>
@@ -517,6 +529,11 @@ export default function MetodologiPage() {
           </div>
         </div>
       </section>
+
+      <ThresholdSimulator
+        agencies={simulationAgencies}
+        indikatorConfig={indikatorConfig}
+      />
     </main>
   );
 }

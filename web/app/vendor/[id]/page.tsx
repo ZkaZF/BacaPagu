@@ -68,6 +68,15 @@ export default async function VendorDetailPage({
               </Link>
             </li>
             <li aria-hidden="true">/</li>
+            <li>
+              <Link
+                href="/vendor"
+                className="inline-flex min-h-[44px] items-center hover:text-pure-white hover:underline"
+              >
+                Daftar Penyedia
+              </Link>
+            </li>
+            <li aria-hidden="true">/</li>
             <li aria-current="page" className="font-bold text-pure-white">
               Profil Penyedia ({vendor.id})
             </li>
