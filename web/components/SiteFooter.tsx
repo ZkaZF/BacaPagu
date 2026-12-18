@@ -11,10 +11,11 @@ export function SiteFooter({ sumber, versiMetodologi }: SiteFooterProps) {
       <div className="mx-auto flex max-w-[1200px] flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
         <div className="space-y-1">
           <p className="font-display text-[16px] font-bold tracking-[-0.02em] text-pure-white">
-            Radar Pola Pengadaan
+            BacaPagu
           </p>
           <p className="text-[13px] font-medium text-fog-border">
-            Sumber: {sumber} · Metodologi v{versiMetodologi}
+            Radar Pola Pengadaan · Sumber: {sumber} · Metodologi v
+            {versiMetodologi}
           </p>
         </div>
 

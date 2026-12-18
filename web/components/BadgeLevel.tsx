@@ -7,7 +7,7 @@ interface BadgeLevelProps {
 export function BadgeLevel({ tingkat }: BadgeLevelProps) {
   if (tingkat === "tinggi") {
     return (
-      <span className="inline-flex items-center gap-1.5 rounded-[56px] bg-signal-yellow px-3.5 py-1.5 text-[12px] font-bold leading-none tracking-[0.01em] text-obsidian-shell">
+      <span className="inline-flex items-center gap-1.5 rounded-[56px] bg-alert-red px-3.5 py-1.5 text-[12px] font-bold leading-none tracking-[0.01em] text-pure-white">
         <svg
           aria-hidden="true"
           viewBox="0 0 24 24"
@@ -29,7 +29,7 @@ export function BadgeLevel({ tingkat }: BadgeLevelProps) {
 
   if (tingkat === "sedang") {
     return (
-      <span className="inline-flex items-center gap-1.5 rounded-[56px] bg-mint-whisper px-3.5 py-1.5 text-[12px] font-bold leading-none tracking-[0.01em] text-obsidian-shell">
+      <span className="inline-flex items-center gap-1.5 rounded-[56px] bg-signal-yellow px-3.5 py-1.5 text-[12px] font-bold leading-none tracking-[0.01em] text-obsidian-shell">
         <svg
           aria-hidden="true"
           viewBox="0 0 24 24"
@@ -51,7 +51,7 @@ export function BadgeLevel({ tingkat }: BadgeLevelProps) {
 
   if (tingkat === "rendah") {
     return (
-      <span className="inline-flex items-center gap-1.5 rounded-[56px] bg-graphite-fill px-3.5 py-1.5 text-[12px] font-bold leading-none tracking-[0.01em] text-pure-white">
+      <span className="inline-flex items-center gap-1.5 rounded-[56px] bg-calm-blue px-3.5 py-1.5 text-[12px] font-bold leading-none tracking-[0.01em] text-pure-white">
         <svg
           aria-hidden="true"
           viewBox="0 0 24 24"

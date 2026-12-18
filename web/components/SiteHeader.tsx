@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
 interface SiteHeaderProps {
   versiData: string;
@@ -10,10 +10,41 @@ interface SiteHeaderProps {
   isSample: boolean;
 }
 
+const BANNER_STORAGE_PREFIX = "bacapagu:banner-dismissed:";
+const bannerListeners = new Set<() => void>();
+
+function subscribeBanner(listener: () => void): () => void {
+  bannerListeners.add(listener);
+  const handleStorage = () => listener();
+  window.addEventListener("storage", handleStorage);
+  return () => {
+    bannerListeners.delete(listener);
+    window.removeEventListener("storage", handleStorage);
+  };
+}
+
+function readBannerDismissed(storageKey: string): boolean {
+  try {
+    return window.localStorage.getItem(storageKey) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function persistBannerDismissed(storageKey: string): void {
+  try {
+    window.localStorage.setItem(storageKey, "1");
+  } catch {
+    // Abaikan jika penyimpanan browser dibatasi (mode privat).
+  }
+  bannerListeners.forEach((listener) => listener());
+}
+
 const DESKTOP_NAV_ITEMS = [
   { href: "/", label: "Beranda" },
   { href: "/graf", label: "Peta Graf" },
   { href: "/instansi", label: "Peringkat" },
+  { href: "/bandingkan", label: "Bandingkan" },
   { href: "/vendor", label: "Penyedia" },
   { href: "/metodologi", label: "Metodologi" },
 ] as const;
@@ -22,6 +53,7 @@ const MOBILE_NAV_ITEMS = [
   { href: "/", label: "Beranda" },
   { href: "/graf", label: "Peta Graf" },
   { href: "/instansi", label: "Peringkat" },
+  { href: "/bandingkan", label: "Bandingkan" },
   { href: "/vendor", label: "Penyedia" },
   { href: "/metodologi", label: "Metodologi" },
   { href: "/permohonan", label: "Buat Draf PPID" },
@@ -29,9 +61,21 @@ const MOBILE_NAV_ITEMS = [
 
 export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
   const pathname = usePathname();
-  const [bannerOpen, setBannerOpen] = useState(true);
+  const storageKey = `${BANNER_STORAGE_PREFIX}${versiData}`;
+  const bannerDismissedInStorage = useSyncExternalStore(
+    subscribeBanner,
+    () => readBannerDismissed(storageKey),
+    () => false
+  );
+  const [bannerClosedLocal, setBannerClosedLocal] = useState(false);
+  const bannerOpen = !bannerClosedLocal && !bannerDismissedInStorage;
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const menuButtonRef = useRef<HTMLButtonElement | null>(null);
+
+  const handleCloseBanner = () => {
+    setBannerClosedLocal(true);
+    persistBannerDismissed(storageKey);
+  };
 
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/";
@@ -82,7 +126,7 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
             </div>
             <button
               type="button"
-              onClick={() => setBannerOpen(false)}
+              onClick={handleCloseBanner}
               aria-label="Tutup banner pengumuman"
               className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-transparent text-obsidian-shell transition-opacity hover:opacity-75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian-shell"
             >
@@ -136,13 +180,13 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
               </svg>
             </span>
             <span className="font-display text-[20px] font-extrabold tracking-[-0.03em] text-pure-white">
-              RadarPagu
+              BacaPagu
             </span>
           </Link>
 
           <nav
             aria-label="Navigasi utama"
-            className="hidden items-center gap-1 rounded-[56px] bg-deep-abyss p-1 md:flex"
+            className="hidden items-center gap-0.5 rounded-[56px] bg-deep-abyss p-1 md:flex lg:gap-1"
           >
             {DESKTOP_NAV_ITEMS.map((item) => {
               const active = isActive(item.href);
@@ -151,7 +195,7 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  className={`inline-flex min-h-[44px] items-center rounded-[56px] px-3 py-2 text-[14px] font-bold tracking-[-0.015em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse lg:px-4 ${
+                  className={`inline-flex min-h-[44px] items-center whitespace-nowrap rounded-[56px] px-2.5 py-2 text-[13px] font-bold tracking-[-0.015em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse lg:px-3.5 lg:text-[14px] ${
                     active
                       ? "bg-neon-pulse text-obsidian-shell"
                       : "text-fog-border hover:bg-obsidian-shell hover:text-pure-white"

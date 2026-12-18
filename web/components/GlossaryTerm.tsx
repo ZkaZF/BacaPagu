@@ -59,14 +59,21 @@ export function GlossaryTerm({ term, label, align }: GlossaryTermProps) {
         buttonRef.current?.focus();
       }
     };
-    const handlePointerDown = (event: PointerEvent) => {
-      if (!wrapperRef.current?.contains(event.target as Node)) setOpen(false);
+    const handleOutsideEvent = (event: Event) => {
+      const target = event.target;
+      if (target instanceof Node && !wrapperRef.current?.contains(target)) {
+        setOpen(false);
+      }
     };
     document.addEventListener("keydown", handleKeyDown);
-    document.addEventListener("pointerdown", handlePointerDown);
+    document.addEventListener("pointerdown", handleOutsideEvent);
+    document.addEventListener("mousedown", handleOutsideEvent);
+    document.addEventListener("focusin", handleOutsideEvent);
     return () => {
       document.removeEventListener("keydown", handleKeyDown);
-      document.removeEventListener("pointerdown", handlePointerDown);
+      document.removeEventListener("pointerdown", handleOutsideEvent);
+      document.removeEventListener("mousedown", handleOutsideEvent);
+      document.removeEventListener("focusin", handleOutsideEvent);
     };
   }, [open]);
 

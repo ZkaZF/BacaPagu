@@ -219,12 +219,13 @@ export function EntityEmblem({
     const spec = getAgencyEmblemSpec(name);
     const bgClass =
       tingkat === "tinggi"
-        ? "bg-signal-yellow"
+        ? "bg-alert-red"
         : tingkat === "sedang"
-          ? "bg-mint-whisper"
-          : "bg-graphite-fill";
-    const stroke =
-      tingkat === "tinggi" || tingkat === "sedang" ? "#132322" : "#edf7f5";
+          ? "bg-signal-yellow"
+          : tingkat === "rendah"
+            ? "bg-calm-blue"
+            : "bg-graphite-fill";
+    const stroke = tingkat === "sedang" ? "#132322" : "#ffffff";
 
     return (
       <span

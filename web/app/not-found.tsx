@@ -9,7 +9,7 @@ export default function NotFound() {
   return (
     <main className="mx-auto flex max-w-[1200px] flex-col items-center justify-center px-4 py-20 text-center sm:px-6">
       <div className="max-w-lg space-y-5 rounded-[28px] bg-mint-frost p-8 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-12 lg:rounded-[60px]">
-        <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-graphite-fill">
+        <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-graphite-fill">
           HALAMAN TIDAK DITEMUKAN · 404
         </p>
         <h1 className="font-display text-[28px] font-extrabold leading-[1.12] tracking-[-0.03em] text-obsidian-shell sm:text-[36px]">
