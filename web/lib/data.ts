@@ -14,6 +14,8 @@ import type {
   PenjelasanUmum,
   VendorDetail,
   VendorGraphNode,
+  VendorIndexItem,
+  AgencySimulationItem,
 } from "@/lib/types";
 
 export { formatRupiahPenuh, formatRupiahRingkas } from "@/lib/format";
@@ -506,6 +508,89 @@ export function getVendorNodes(): VendorGraphNode[] {
   return graph.nodes.filter(
     (node): node is VendorGraphNode => node.type === "vendor"
   );
+}
+
+/** Ringkasan seluruh penyedia untuk indeks /vendor, terurut dari instansi terbanyak. */
+export function getVendorSummaries(): VendorIndexItem[] {
+  const cacheKey = "__vendor_summaries__";
+  const cached = jsonCache.get(cacheKey);
+  if (cached !== undefined) {
+    return cached as VendorIndexItem[];
+  }
+
+  const graph = getGraphData();
+  const graphVendorMap = new Map<string, VendorGraphNode>(
+    graph.nodes
+      .filter((node): node is VendorGraphNode => node.type === "vendor")
+      .map((node) => [node.id, node])
+  );
+  const edgeStatsMap = new Map<string, { n_instansi: number; n_kontrak: number }>();
+  for (const edge of graph.edges) {
+    const vendorId = graphVendorMap.has(edge.source)
+      ? edge.source
+      : graphVendorMap.has(edge.target)
+        ? edge.target
+        : null;
+    if (!vendorId) continue;
+    const prev = edgeStatsMap.get(vendorId) ?? { n_instansi: 0, n_kontrak: 0 };
+    edgeStatsMap.set(vendorId, {
+      n_instansi: prev.n_instansi + 1,
+      n_kontrak: prev.n_kontrak + edge.count,
+    });
+  }
+
+  const items: VendorIndexItem[] = [];
+  for (const id of getAllVendorIds()) {
+    const detail = getVendorDetail(id);
+    const graphNode = graphVendorMap.get(id);
+    const edgeStats = edgeStatsMap.get(id);
+    if (!detail && !graphNode) continue;
+
+    items.push({
+      id,
+      nama: detail?.nama ?? graphNode?.label ?? id,
+      n_kontrak: detail?.n_kontrak ?? edgeStats?.n_kontrak ?? 0,
+      total_nilai: detail?.total_nilai ?? graphNode?.value ?? 0,
+      n_instansi: detail ? detail.instansi.length : (edgeStats?.n_instansi ?? 0),
+      rasio_rata_rata: detail?.rasio_rata_rata ?? null,
+      in_graph: Boolean(graphNode),
+    });
+  }
+
+  items.sort(
+    (a, b) =>
+      b.n_instansi - a.n_instansi ||
+      b.total_nilai - a.total_nilai ||
+      a.nama.localeCompare(b.nama, "id")
+  );
+
+  jsonCache.set(cacheKey, items);
+  return items;
+}
+
+/** Ringkasan indikator tiap instansi untuk simulator ambang peneliti di /metodologi. */
+export function getAgencySimulationItems(): AgencySimulationItem[] {
+  const cacheKey = "__agency_simulation_items__";
+  const cached = jsonCache.get(cacheKey);
+  if (cached !== undefined) {
+    return cached as AgencySimulationItem[];
+  }
+
+  const items: AgencySimulationItem[] = [];
+  for (const agency of getAgencies()) {
+    const detail = getAgencyDetail(agency.id);
+    if (!detail) continue;
+    items.push({
+      id: detail.id,
+      nama: detail.nama,
+      skor: detail.skor,
+      tingkat: detail.tingkat,
+      indikator: detail.indikator,
+    });
+  }
+
+  jsonCache.set(cacheKey, items);
+  return items;
 }
 
 export function getVendorById(id: string) {

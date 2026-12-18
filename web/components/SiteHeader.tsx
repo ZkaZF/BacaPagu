@@ -14,6 +14,7 @@ const DESKTOP_NAV_ITEMS = [
   { href: "/", label: "Beranda" },
   { href: "/graf", label: "Peta Graf" },
   { href: "/instansi", label: "Peringkat" },
+  { href: "/vendor", label: "Penyedia" },
   { href: "/metodologi", label: "Metodologi" },
 ] as const;
 
@@ -21,6 +22,7 @@ const MOBILE_NAV_ITEMS = [
   { href: "/", label: "Beranda" },
   { href: "/graf", label: "Peta Graf" },
   { href: "/instansi", label: "Peringkat" },
+  { href: "/vendor", label: "Penyedia" },
   { href: "/metodologi", label: "Metodologi" },
   { href: "/permohonan", label: "Buat Draf PPID" },
 ] as const;
@@ -149,7 +151,7 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  className={`inline-flex min-h-[44px] items-center rounded-[56px] px-4 py-2 text-[14px] font-bold tracking-[-0.015em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse ${
+                  className={`inline-flex min-h-[44px] items-center rounded-[56px] px-3 py-2 text-[14px] font-bold tracking-[-0.015em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse lg:px-4 ${
                     active
                       ? "bg-neon-pulse text-obsidian-shell"
                       : "text-fog-border hover:bg-obsidian-shell hover:text-pure-white"
