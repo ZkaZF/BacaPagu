@@ -48,8 +48,16 @@ def rasio_hps(tender: pd.DataFrame, aturan: dict) -> dict:
 
 def hitung_indikator(tender: pd.DataFrame, kontrak: pd.DataFrame, config: dict) -> dict:
     return {
-        "konsentrasi": konsentrasi(kontrak, config["konsentrasi"]),
-        "rasio_hps": rasio_hps(tender, config["rasio_hps"]),
+        "konsentrasi": (
+            konsentrasi(kontrak, config["konsentrasi"])
+            if config["konsentrasi"].get("aktif", True)
+            else tidak_tersedia()
+        ),
+        "rasio_hps": (
+            rasio_hps(tender, config["rasio_hps"])
+            if config["rasio_hps"].get("aktif", True)
+            else tidak_tersedia()
+        ),
         # Berkas OCDS tidak memuat jumlah peserta (lihat docs/DATA_NOTES.md)
         "peserta_tunggal": tidak_tersedia(),
         # I4 nonaktif: butuh data non-tender dan ambang yang terverifikasi
@@ -58,10 +66,10 @@ def hitung_indikator(tender: pd.DataFrame, kontrak: pd.DataFrame, config: dict) 
 
 
 def skor_instansi(indikator: dict, config: dict) -> tuple[int | None, str | None]:
-    """Rata-rata berbobot 0-100, hanya dari indikator berstatus ok."""
+    """Rata-rata berbobot 0-100, hanya dari indikator aktif dan berstatus ok."""
     total, total_bobot = 0.0, 0.0
     for nama, item in indikator.items():
-        if item["status"] == "ok":
+        if item["status"] == "ok" and config[nama].get("aktif", True):
             total += config[nama]["bobot"] * item["skor"]
             total_bobot += config[nama]["bobot"]
     if total_bobot == 0:

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { GlossaryTerm } from "@/components/GlossaryTerm";
 import { PermohonanForm } from "@/components/PermohonanForm";
-import { getAgencies, getIndikatorPromptOptions } from "@/lib/data";
+import { getAgencies, getIndikatorPromptOptions, getMeta } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Generator Draf PPID",
@@ -11,8 +11,11 @@ export const metadata: Metadata = {
 };
 
 export default function PermohonanPage() {
+  const meta = getMeta();
   const agencies = getAgencies();
   const indikatorOptions = getIndikatorPromptOptions();
+  const tahunFokus =
+    (meta as typeof meta & { tahun_fokus?: number | null }).tahun_fokus ?? 2023;
 
   return (
     <main className="mx-auto max-w-[1200px] space-y-5 px-4 pb-14 pt-4 sm:space-y-6 sm:px-6 sm:pt-6">
@@ -44,6 +47,7 @@ export default function PermohonanPage() {
         <PermohonanForm
           agencies={agencies}
           indikatorOptions={indikatorOptions}
+          tahunFokus={tahunFokus}
         />
       </Suspense>
     </main>

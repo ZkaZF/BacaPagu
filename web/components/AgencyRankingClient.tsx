@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { BadgeLevel } from "@/components/BadgeLevel";
 import { EntityEmblem } from "@/components/EntityEmblem";
 import { formatRupiahRingkas } from "@/lib/format";
+import { getTingkatBarClass } from "@/lib/tingkatCopy";
 import type { AgencySummary, TingkatPerhatian } from "@/lib/types";
 
 interface AgencyRankingClientProps {
@@ -14,12 +15,6 @@ interface AgencyRankingClientProps {
 
 type SortKey = "skor" | "total_nilai" | "n_paket";
 type FilterTingkat = "semua" | TingkatPerhatian;
-
-function getScoreBarClass(tingkat: TingkatPerhatian | null): string {
-  if (tingkat === "tinggi") return "bg-signal-yellow";
-  if (tingkat === "sedang") return "bg-mint-whisper";
-  return "bg-graphite-fill";
-}
 
 export function AgencyRankingClient({
   agencies,
@@ -55,18 +50,19 @@ export function AgencyRankingClient({
         return true;
       })
       .sort((a, b) => {
-        const valA =
-          sortBy === "skor"
-            ? (a.skor ?? -1)
-            : sortBy === "total_nilai"
-              ? a.total_nilai
-              : a.n_paket;
-        const valB =
-          sortBy === "skor"
-            ? (b.skor ?? -1)
-            : sortBy === "total_nilai"
-              ? b.total_nilai
-              : b.n_paket;
+        if (sortBy === "skor") {
+          if (a.skor === null && b.skor === null) {
+            return a.nama.localeCompare(b.nama, "id");
+          }
+          if (a.skor === null) return 1;
+          if (b.skor === null) return -1;
+          if (a.skor !== b.skor) {
+            return sortAsc ? a.skor - b.skor : b.skor - a.skor;
+          }
+          return b.total_nilai - a.total_nilai;
+        }
+        const valA = sortBy === "total_nilai" ? a.total_nilai : a.n_paket;
+        const valB = sortBy === "total_nilai" ? b.total_nilai : b.n_paket;
         return sortAsc ? valA - valB : valB - valA;
       });
   }, [agencies, filterTingkat, query, sortAsc, sortBy]);
@@ -75,7 +71,7 @@ export function AgencyRankingClient({
     <section className="rounded-[28px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-6 lg:rounded-[60px] lg:p-8">
       <div className="flex flex-col gap-3 border-b border-fog-border pb-4 lg:flex-row lg:items-end lg:justify-between">
         <div className="space-y-1.5">
-          <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+          <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
             Filter tingkat perhatian
           </p>
           <div
@@ -85,10 +81,10 @@ export function AgencyRankingClient({
           >
             {(
               [
-                { value: "semua", label: "Semua" },
-                { value: "tinggi", label: "Tinggi" },
-                { value: "sedang", label: "Sedang" },
-                { value: "rendah", label: "Rendah" },
+                { value: "semua", label: "Semua", dotClass: null },
+                { value: "tinggi", label: "Tinggi", dotClass: "bg-alert-red" },
+                { value: "sedang", label: "Sedang", dotClass: "bg-signal-yellow" },
+                { value: "rendah", label: "Rendah", dotClass: "bg-calm-blue" },
               ] as const
             ).map((item) => {
               const active = filterTingkat === item.value;
@@ -98,12 +94,18 @@ export function AgencyRankingClient({
                   type="button"
                   aria-pressed={active}
                   onClick={() => setFilterTingkat(item.value)}
-                  className={`min-h-[44px] rounded-[56px] px-4 py-2 text-[13px] font-bold transition-colors ${
+                  className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-[56px] px-4 py-2 text-[13px] font-bold transition-colors ${
                     active
                       ? "bg-obsidian-shell text-pure-white"
                       : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
                   }`}
                 >
+                  {item.dotClass && (
+                    <span
+                      aria-hidden="true"
+                      className={`h-2.5 w-2.5 rounded-full ${item.dotClass}`}
+                    />
+                  )}
                   {item.label}
                 </button>
               );
@@ -114,7 +116,7 @@ export function AgencyRankingClient({
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
           <div className="space-y-1.5">
             <label
-              className="block text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill"
+              className="block text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill"
               htmlFor="cari-instansi"
             >
               Cari nama instansi
@@ -134,7 +136,7 @@ export function AgencyRankingClient({
           </div>
 
           <div className="space-y-1.5">
-            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
               Urutkan daftar
             </p>
             <div
@@ -238,10 +240,11 @@ export function AgencyRankingClient({
                             {agency.nama}
                           </Link>
                         </h2>
-                        <p className="text-[12px] font-semibold text-graphite-fill">
-                          {agency.wilayah ? `${agency.wilayah} · ` : ""}
-                          {agency.id}
-                        </p>
+                        {agency.wilayah && (
+                          <p className="text-[12px] font-semibold text-graphite-fill">
+                            {agency.wilayah}
+                          </p>
+                        )}
                       </div>
                     </div>
                     <BadgeLevel tingkat={agency.tingkat} />
@@ -249,7 +252,7 @@ export function AgencyRankingClient({
 
                   <div className="mt-4 grid grid-cols-3 gap-2 rounded-[14px] bg-mint-frost p-3.5 text-[13px]">
                     <div>
-                      <p className="text-[11px] font-bold uppercase text-graphite-fill">
+                      <p className="text-[12px] font-bold uppercase text-graphite-fill">
                         Skor
                       </p>
                       <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
@@ -257,7 +260,7 @@ export function AgencyRankingClient({
                       </p>
                     </div>
                     <div>
-                      <p className="text-[11px] font-bold uppercase text-graphite-fill">
+                      <p className="text-[12px] font-bold uppercase text-graphite-fill">
                         Nilai
                       </p>
                       <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
@@ -265,7 +268,7 @@ export function AgencyRankingClient({
                       </p>
                     </div>
                     <div>
-                      <p className="text-[11px] font-bold uppercase text-graphite-fill">
+                      <p className="text-[12px] font-bold uppercase text-graphite-fill">
                         Paket
                       </p>
                       <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
@@ -280,9 +283,12 @@ export function AgencyRankingClient({
                       className="mt-3 h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
                     >
                       <div
-                        className={`h-full rounded-[56px] ${getScoreBarClass(agency.tingkat)}`}
+                        className={`h-full rounded-[56px] ${getTingkatBarClass(agency.tingkat)}`}
                         style={{
-                          width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
+                          width:
+                            skorVal === 0
+                              ? "0%"
+                              : `${Math.min(Math.max(skorVal, 2), 100)}%`,
                         }}
                       />
                     </div>
@@ -314,7 +320,7 @@ export function AgencyRankingClient({
                 Daftar peringkat pola pengadaan instansi pemerintah
               </caption>
               <thead>
-                <tr className="border-b border-fog-border bg-mint-frost/70 text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                <tr className="border-b border-fog-border bg-mint-frost/70 text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
                   <th scope="col" className="px-5 py-3">
                     Instansi
                   </th>
@@ -361,10 +367,11 @@ export function AgencyRankingClient({
                                 {agency.nama}
                               </Link>
                             </p>
-                            <p className="text-[12px] font-semibold text-graphite-fill">
-                              {agency.wilayah ? `${agency.wilayah} · ` : ""}
-                              {agency.id}
-                            </p>
+                            {agency.wilayah && (
+                              <p className="text-[12px] font-semibold text-graphite-fill">
+                                {agency.wilayah}
+                              </p>
+                            )}
                           </div>
                         </div>
                       </td>
@@ -384,9 +391,12 @@ export function AgencyRankingClient({
                               className="h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
                             >
                               <div
-                                className={`h-full rounded-[56px] ${getScoreBarClass(agency.tingkat)}`}
+                                className={`h-full rounded-[56px] ${getTingkatBarClass(agency.tingkat)}`}
                                 style={{
-                                  width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
+                                  width:
+                                    skorVal === 0
+                                      ? "0%"
+                                      : `${Math.min(Math.max(skorVal, 2), 100)}%`,
                                 }}
                               />
                             </div>

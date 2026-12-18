@@ -78,7 +78,7 @@ export default async function VendorDetailPage({
             </li>
             <li aria-hidden="true">/</li>
             <li aria-current="page" className="font-bold text-pure-white">
-              Profil Penyedia ({vendor.id})
+              {vendor.label}
             </li>
           </ol>
         </nav>
@@ -131,7 +131,7 @@ export default async function VendorDetailPage({
           }`}
         >
           <div className="rounded-[14px] bg-charcoal p-4">
-            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
               TOTAL NILAI KONTRAK{isSample ? " (CONTOH)" : ""}
             </p>
             <p className="mt-1 font-display text-[26px] font-extrabold tracking-[-0.025em] tabular-nums text-pure-white">
@@ -139,7 +139,7 @@ export default async function VendorDetailPage({
             </p>
           </div>
           <div className="rounded-[14px] bg-charcoal p-4">
-            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
               JUMLAH KONTRAK TERCATAT
             </p>
             <p className="mt-1 font-display text-[26px] font-extrabold tracking-[-0.025em] tabular-nums text-pure-white">
@@ -147,7 +147,7 @@ export default async function VendorDetailPage({
             </p>
           </div>
           <div className="rounded-[14px] bg-charcoal p-4">
-            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
               INSTANSI PEMBERI KERJA
             </p>
             <p className="mt-1 font-display text-[26px] font-extrabold tracking-[-0.025em] tabular-nums text-pure-white">
@@ -156,7 +156,7 @@ export default async function VendorDetailPage({
           </div>
           {hasRasio && detail && detail.rasio_rata_rata !== null && (
             <div className="rounded-[14px] bg-charcoal p-4">
-              <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
+              <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
                 RATA-RATA KONTRAK / HPS
               </p>
               <p className="mt-1 font-display text-[26px] font-extrabold tracking-[-0.025em] tabular-nums text-pure-white">
@@ -230,20 +230,51 @@ export default async function VendorDetailPage({
             ini secara deskriptif.
           </p>
           <ul className="mt-5 space-y-3">
-            {detail.paket_terbesar.map((paket, idx) => (
-              <li
-                key={`${paket.tahun}-${paket.agency_id}-${idx}`}
-                className="rounded-[14px] bg-charcoal p-4"
-              >
-                <p className="break-words font-display text-[15.5px] font-bold text-pure-white">
-                  {paket.nama}
-                </p>
-                <p className="mt-2 text-[13px] font-semibold text-fog-border">
-                  {namaInstansiMap.get(paket.agency_id) ?? paket.agency_id} ·
-                  Tahun {paket.tahun} · {formatRupiahPenuh(paket.nilai)}
-                </p>
-              </li>
-            ))}
+            {detail.paket_terbesar.map((paketRaw, idx) => {
+              const paket = paketRaw as typeof paketRaw & {
+                id_tender?: string | null;
+                url_sumber?: string | null;
+              };
+              const idTender = paket.id_tender?.trim() || null;
+              const urlSumber =
+                paket.url_sumber &&
+                /^https?:\/\//i.test(paket.url_sumber.trim())
+                  ? paket.url_sumber.trim()
+                  : null;
+              return (
+                <li
+                  key={`${paket.tahun}-${paket.agency_id}-${idx}`}
+                  className="rounded-[14px] bg-charcoal p-4"
+                >
+                  <p className="break-words font-display text-[15.5px] font-bold text-pure-white">
+                    {paket.nama}
+                  </p>
+                  <p className="mt-2 text-[13px] font-semibold text-fog-border">
+                    {namaInstansiMap.get(paket.agency_id) ?? paket.agency_id} ·
+                    Tahun {paket.tahun} · {formatRupiahPenuh(paket.nilai)}
+                  </p>
+                  {(idTender || urlSumber) && (
+                    <div className="mt-2 flex flex-wrap items-center gap-3">
+                      {idTender && (
+                        <span className="font-mono text-[12px] font-semibold text-fog-border">
+                          ID Tender: {idTender}
+                        </span>
+                      )}
+                      {urlSumber && (
+                        <a
+                          href={urlSumber}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex min-h-[44px] items-center rounded-[56px] border border-graphite-fill px-4 py-1.5 text-[12.5px] font-bold text-mint-whisper transition-colors hover:border-mint-whisper hover:text-pure-white"
+                        >
+                          Sumber tender
+                        </a>
+                      )}
+                    </div>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </section>
       )}

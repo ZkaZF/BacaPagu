@@ -15,14 +15,21 @@ import { BadgeLevel } from "@/components/BadgeLevel";
 import { EntityEmblem } from "@/components/EntityEmblem";
 import { GraphErrorBoundary } from "@/components/GraphErrorBoundary";
 import { GraphQuickPanel } from "@/components/GraphQuickPanel";
-import { buildEdgeKey, formatRupiahRingkas } from "@/lib/format";
+import { copyTextToClipboard } from "@/lib/clipboard";
+import { formatRupiahRingkas } from "@/lib/format";
+import {
+  filterGraphData,
+  sortAgenciesByScore,
+  type FilterTingkat,
+} from "@/lib/graphFilter";
+import { getTingkatBarClass } from "@/lib/tingkatCopy";
 import type {
+  AgencyGraphNode,
   AgencyQuickDetail,
   AgencySummary,
   GraphData,
   GraphNode,
   IndikatorConfigMap,
-  TingkatPerhatian,
 } from "@/lib/types";
 
 const NetworkGraphCanvas = dynamic(
@@ -53,17 +60,18 @@ const NetworkGraphCanvas = dynamic(
   }
 );
 
-interface HomeInteractiveSectionProps {
+export interface GraphConsoleProps {
   agencies: AgencySummary[];
   agencyQuickDetails: Record<string, AgencyQuickDetail>;
   graph: GraphData;
   availableYears: number[];
+  tahunFokus?: number;
   indikatorConfig: IndikatorConfigMap;
   isSample: boolean;
 }
 
 type ViewMode = "auto" | "graf" | "daftar";
-type FilterTingkat = "semua" | TingkatPerhatian;
+type GraphScopeMode = "instansi" | "semua";
 
 const FILTER_OPTIONS: { value: FilterTingkat; label: string }[] = [
   { value: "semua", label: "Semua" },
@@ -79,7 +87,28 @@ const MIN_VALUE_OPTIONS = [
   { value: 50_000_000_000, label: "≥ Rp50 M" },
 ] as const;
 
-const ONBOARDING_STORAGE_KEY = "radarpagu_onboarding_dismissed_v1";
+const ONBOARDING_STEPS = [
+  {
+    nomor: "1",
+    judul: "Pilih node instansi",
+    deskripsi:
+      "Klik persegi berwarna merah, kuning, atau biru di peta graf, atau gunakan pemilih node keyboard di bawah kanvas.",
+  },
+  {
+    nomor: "2",
+    judul: "Periksa penjelasan lain",
+    deskripsi:
+      "Buka panel ringkas atau detail instansi untuk melihat angka indikator, ambang, serta kemungkinan penjelasan wajar.",
+  },
+  {
+    nomor: "3",
+    judul: "Susun draf PPID",
+    deskripsi:
+      "Tindak lanjuti pola yang perlu dicek dengan membuat draf surat permohonan informasi publik langsung di browser.",
+  },
+] as const;
+
+const ONBOARDING_STORAGE_KEY = "bacapagu_onboarding_dismissed_v1";
 const onboardingListeners = new Set<() => void>();
 
 function subscribeOnboarding(callback: () => void) {
@@ -106,31 +135,27 @@ function parseFilterTingkat(raw: string | null): FilterTingkat {
   return "semua";
 }
 
-function getMeterColorClass(tingkat: TingkatPerhatian | null): string {
-  if (tingkat === "tinggi") return "bg-signal-yellow";
-  if (tingkat === "sedang") return "bg-mint-whisper";
-  return "bg-graphite-fill";
-}
-
 function getTipeLabel(tipe?: string): string {
   if (tipe === "provinsi") return "Pemerintah Provinsi";
   if (tipe === "kota") return "Pemerintah Kota";
+  if (tipe === "kabupaten") return "Pemerintah Kabupaten";
   return "Instansi Publik";
 }
 
-export function HomeInteractiveSection({
+export function GraphConsole({
   agencies,
   agencyQuickDetails,
   graph,
   availableYears,
+  tahunFokus = 2023,
   indikatorConfig,
   isSample,
-}: HomeInteractiveSectionProps) {
+}: GraphConsoleProps) {
   const pathname = usePathname();
   const searchParams = useSearchParams();
 
   const defaultSelectedId = useMemo(() => {
-    const sorted = [...agencies].sort((a, b) => (b.skor ?? -1) - (a.skor ?? -1));
+    const sorted = sortAgenciesByScore(agencies);
     return sorted[0]?.id ?? graph.nodes[0]?.id ?? null;
   }, [agencies, graph.nodes]);
 
@@ -146,8 +171,11 @@ export function HomeInteractiveSection({
   const urlTahunParam = searchParams.get("tahun");
   const urlMinParam = searchParams.get("min");
   const urlNodeParam = searchParams.get("node");
+  const urlModeParam = searchParams.get("mode");
 
   const filterTingkat = parseFilterTingkat(urlTingkatParam);
+  const graphScope: GraphScopeMode =
+    urlModeParam === "semua" ? "semua" : "instansi";
   const parsedTahun = Number(urlTahunParam ?? "0");
   const selectedYear =
     Number.isFinite(parsedTahun) && yearsList.includes(parsedTahun)
@@ -172,7 +200,11 @@ export function HomeInteractiveSection({
   const [searchText, setSearchText] = useState("");
   const [searchOpen, setSearchOpen] = useState(false);
   const [activeSuggestionIdx, setActiveSuggestionIdx] = useState(-1);
-  const [shareCopied, setShareCopied] = useState(false);
+  const [shareStatus, setShareStatus] = useState<"idle" | "copied" | "error">(
+    "idle"
+  );
+  const [shareError, setShareError] = useState<string | null>(null);
+  const [onboardingStep, setOnboardingStep] = useState(0);
   const showOnboarding = useSyncExternalStore(
     subscribeOnboarding,
     getOnboardingVisibleSnapshot,
@@ -228,8 +260,10 @@ export function HomeInteractiveSection({
       tahun: number;
       min: number;
       node: string | null;
+      mode?: GraphScopeMode;
     }) => {
       const params = new URLSearchParams();
+      if (next.mode === "semua") params.set("mode", "semua");
       if (next.tingkat !== "semua") params.set("tingkat", next.tingkat);
       if (next.tahun > 0) params.set("tahun", String(next.tahun));
       if (next.min > 0) params.set("min", String(next.min));
@@ -257,91 +291,56 @@ export function HomeInteractiveSection({
     [graph.nodes]
   );
 
-  const agencyYearsMap = useMemo(() => {
-    const map = new Map<string, Set<number>>();
-    for (const edge of graph.edges) {
-      for (const endpoint of [edge.source, edge.target]) {
-        const node = nodeMap.get(endpoint);
-        if (node?.type === "agency") {
-          let years = map.get(endpoint);
-          if (!years) {
-            years = new Set<number>();
-            map.set(endpoint, years);
-          }
-          for (const y of edge.tahun) years.add(y);
+  const sortedAllAgencies = useMemo(
+    () => sortAgenciesByScore(agencies),
+    [agencies]
+  );
+
+  const activeFocusAgencyId = useMemo(() => {
+    if (graphScope !== "instansi") return null;
+    if (selectedNodeId) {
+      const node = nodeMap.get(selectedNodeId);
+      if (node?.type === "agency") return node.id;
+      if (node?.type === "vendor") {
+        const edge = graph.edges.find(
+          (e) => e.source === node.id || e.target === node.id
+        );
+        if (edge) {
+          const otherId = edge.source === node.id ? edge.target : edge.source;
+          if (nodeMap.get(otherId)?.type === "agency") return otherId;
         }
       }
     }
-    return map;
-  }, [graph.edges, nodeMap]);
+    return defaultSelectedId;
+  }, [defaultSelectedId, graph.edges, graphScope, nodeMap, selectedNodeId]);
 
-  const filteredAgencies = useMemo(() => {
-    const base = agencies.filter((agency) => {
-      if (filterTingkat !== "semua" && agency.tingkat !== filterTingkat) {
-        return false;
-      }
-      if (minValue > 0 && agency.total_nilai < minValue) {
-        return false;
-      }
-      if (selectedYear > 0) {
-        const years = agencyYearsMap.get(agency.id);
-        if (years && !years.has(selectedYear)) {
-          return false;
-        }
-      }
-      return true;
-    });
-    return [...base].sort((a, b) => (b.skor ?? -1) - (a.skor ?? -1));
-  }, [agencies, agencyYearsMap, filterTingkat, minValue, selectedYear]);
-
-  const { visibleNodeIds, visibleEdgeKeys } = useMemo(() => {
-    const allowedAgencyIds = new Set(filteredAgencies.map((a) => a.id));
-    const nodeIds = new Set<string>();
-    const edgeKeys = new Set<string>();
-
-    for (const node of graph.nodes) {
-      if (node.type === "agency" && allowedAgencyIds.has(node.id)) {
-        nodeIds.add(node.id);
-      }
-    }
-
-    graph.edges.forEach((edge, idx) => {
-      const yearMatch =
-        selectedYear === 0 || edge.tahun.includes(selectedYear);
-      if (!yearMatch) return;
-      const sourceIn = allowedAgencyIds.has(edge.source);
-      const targetIn = allowedAgencyIds.has(edge.target);
-      if (sourceIn || targetIn) {
-        edgeKeys.add(buildEdgeKey(edge, idx));
-        nodeIds.add(edge.source);
-        nodeIds.add(edge.target);
-      }
-    });
-
-    if (selectedYear > 0) {
-      const connectedInYear = new Set<string>();
-      graph.edges.forEach((edge, idx) => {
-        if (edgeKeys.has(buildEdgeKey(edge, idx))) {
-          connectedInYear.add(edge.source);
-          connectedInYear.add(edge.target);
-        }
-      });
-      for (const id of [...nodeIds]) {
-        if (!connectedInYear.has(id)) {
-          nodeIds.delete(id);
-        }
-      }
-    }
-
-    return { visibleNodeIds: nodeIds, visibleEdgeKeys: edgeKeys };
-  }, [filteredAgencies, graph.edges, graph.nodes, selectedYear]);
+  const { filteredAgencies, visibleNodeIds, visibleEdgeKeys } = useMemo(
+    () =>
+      filterGraphData(agencies, graph, {
+        filterTingkat,
+        selectedYear,
+        minValue,
+        focusAgencyId: activeFocusAgencyId,
+      }),
+    [
+      activeFocusAgencyId,
+      agencies,
+      filterTingkat,
+      graph,
+      minValue,
+      selectedYear,
+    ]
+  );
 
   const effectiveSelectedNodeId = useMemo(() => {
     if (selectedNodeId && visibleNodeIds.has(selectedNodeId)) {
       return selectedNodeId;
     }
+    if (activeFocusAgencyId && visibleNodeIds.has(activeFocusAgencyId)) {
+      return activeFocusAgencyId;
+    }
     return filteredAgencies[0]?.id ?? null;
-  }, [filteredAgencies, selectedNodeId, visibleNodeIds]);
+  }, [activeFocusAgencyId, filteredAgencies, selectedNodeId, visibleNodeIds]);
 
   const selectedNode = effectiveSelectedNodeId
     ? (nodeMap.get(effectiveSelectedNodeId) ?? null)
@@ -365,24 +364,63 @@ export function HomeInteractiveSection({
     const q = searchText.trim().toLowerCase();
     if (q.length < 2) return [];
     return graph.nodes
-      .filter(
-        (node) =>
-          node.label.toLowerCase().includes(q) ||
-          node.id.toLowerCase().includes(q)
-      )
+      .filter((node) => node.label.toLowerCase().includes(q))
       .slice(0, 10);
   }, [graph.nodes, searchText]);
 
-  const keyboardSelectableNodes = useMemo(
-    () => graph.nodes.filter((node) => visibleNodeIds.has(node.id)).slice(0, 16),
+  const visibleAgencyNodes = useMemo(
+    () =>
+      graph.nodes
+        .filter(
+          (node): node is AgencyGraphNode =>
+            node.type === "agency" && visibleNodeIds.has(node.id)
+        )
+        .sort((a, b) => {
+          const skorA = agencyMap.get(a.id)?.skor ?? -1;
+          const skorB = agencyMap.get(b.id)?.skor ?? -1;
+          return skorB - skorA || a.label.localeCompare(b.label, "id");
+        }),
+    [agencyMap, graph.nodes, visibleNodeIds]
+  );
+
+  const visibleVendorNodes = useMemo(
+    () =>
+      graph.nodes
+        .filter(
+          (node) => node.type === "vendor" && visibleNodeIds.has(node.id)
+        )
+        .sort(
+          (a, b) => b.value - a.value || a.label.localeCompare(b.label, "id")
+        ),
     [graph.nodes, visibleNodeIds]
   );
+
+  const allVisibleNodesCount =
+    visibleAgencyNodes.length + visibleVendorNodes.length;
 
   const hasActiveFilter =
     filterTingkat !== "semua" || selectedYear > 0 || minValue > 0;
 
+  const handleScopeChange = (nextScope: GraphScopeMode) => {
+    setFocusNonce((n) => n + 1);
+    syncUrlParams({
+      mode: nextScope,
+      tingkat: filterTingkat,
+      tahun:
+        nextScope === "semua" && selectedYear === 0
+          ? tahunFokus
+          : selectedYear,
+      min: minValue,
+      node:
+        nextScope === "instansi"
+          ? (activeFocusAgencyId ?? defaultSelectedId)
+          : urlNodeParam,
+    });
+  };
+
   const handleFilterTingkatChange = (next: FilterTingkat) => {
     syncUrlParams({
+      mode: graphScope,
       tingkat: next,
       tahun: selectedYear,
       min: minValue,
@@ -392,6 +430,7 @@ export function HomeInteractiveSection({
 
   const handleYearChange = (nextYear: number) => {
     syncUrlParams({
+      mode: graphScope,
       tingkat: filterTingkat,
       tahun: nextYear,
       min: minValue,
@@ -401,6 +440,7 @@ export function HomeInteractiveSection({
 
   const handleMinValueChange = (nextMin: number) => {
     syncUrlParams({
+      mode: graphScope,
       tingkat: filterTingkat,
       tahun: selectedYear,
       min: nextMin,
@@ -409,10 +449,11 @@ export function HomeInteractiveSection({
   };
 
   const handleSelectNode = (nodeId: string, focusOnCanvas = false) => {
-    if (focusOnCanvas && nodeId === urlNodeParam) {
+    if (focusOnCanvas) {
       setFocusNonce((n) => n + 1);
     }
     syncUrlParams({
+      mode: graphScope,
       tingkat: filterTingkat,
       tahun: selectedYear,
       min: minValue,
@@ -428,10 +469,9 @@ export function HomeInteractiveSection({
     setViewMode("graf");
     scrollConsoleIntoView();
     const keepCurrentFilters = visibleNodeIds.has(node.id);
-    if (node.id === urlNodeParam) {
-      setFocusNonce((n) => n + 1);
-    }
+    setFocusNonce((n) => n + 1);
     syncUrlParams({
+      mode: graphScope,
       tingkat: keepCurrentFilters ? filterTingkat : "semua",
       tahun: keepCurrentFilters ? selectedYear : 0,
       min: keepCurrentFilters ? minValue : 0,
@@ -440,22 +480,29 @@ export function HomeInteractiveSection({
   };
 
   const handleResetFilter = () => {
+    setFocusNonce((n) => n + 1);
     syncUrlParams({
+      mode: graphScope,
       tingkat: "semua",
       tahun: 0,
       min: 0,
-      node: null,
+      node: graphScope === "instansi" ? defaultSelectedId : null,
     });
   };
 
   const handleCopyShareLink = async () => {
-    try {
-      await navigator.clipboard.writeText(window.location.href);
-      setShareCopied(true);
-      if (shareTimerRef.current) clearTimeout(shareTimerRef.current);
-      shareTimerRef.current = setTimeout(() => setShareCopied(false), 2500);
-    } catch {
-      setShareCopied(false);
+    const result = await copyTextToClipboard(window.location.href);
+    if (shareTimerRef.current) clearTimeout(shareTimerRef.current);
+    if (result.ok) {
+      setShareStatus("copied");
+      setShareError(null);
+      shareTimerRef.current = setTimeout(() => setShareStatus("idle"), 2500);
+    } else {
+      setShareStatus("error");
+      setShareError(
+        result.error ??
+          "Gagal menyalin tautan otomatis. Silakan salin alamat dari bilah browser."
+      );
     }
   };
 
@@ -463,7 +510,7 @@ export function HomeInteractiveSection({
     try {
       window.sessionStorage.setItem(ONBOARDING_STORAGE_KEY, "1");
     } catch {
-      // Ignore storage errors in restricted browsing modes
+      // Abaikan jika sessionStorage dibatasi.
     }
     for (const listener of onboardingListeners) {
       listener();
@@ -505,7 +552,7 @@ export function HomeInteractiveSection({
       {showMobileGraphCta && (
         <div className="flex flex-col gap-3 rounded-[20px] bg-deep-abyss p-5 text-pure-white md:hidden">
           <div className="space-y-1">
-            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
               TAMPILAN RINGKAS MOBILE
             </p>
             <p className="text-[13.5px] font-medium leading-[1.5] text-fog-border">
@@ -579,17 +626,18 @@ export function HomeInteractiveSection({
                         {agency.nama}
                       </Link>
                     </h3>
-                    <p className="text-[13px] font-semibold text-graphite-fill">
-                      {agency.wilayah ? `${agency.wilayah} · ` : ""}ID{" "}
-                      {agency.id}
-                    </p>
+                    {agency.wilayah && (
+                      <p className="text-[13px] font-semibold text-graphite-fill">
+                        {agency.wilayah}
+                      </p>
+                    )}
                   </div>
                 </div>
 
                 <div className="space-y-4">
                   <div className="grid grid-cols-2 gap-3 rounded-[14px] bg-mint-frost p-3.5">
                     <div className="space-y-0.5">
-                      <p className="text-[11px] font-bold uppercase tracking-[0.04em] text-graphite-fill">
+                      <p className="text-[12px] font-bold uppercase tracking-[0.04em] text-graphite-fill">
                         Total Nilai
                       </p>
                       <p className="font-display text-[16px] font-extrabold tabular-nums text-obsidian-shell">
@@ -597,7 +645,7 @@ export function HomeInteractiveSection({
                       </p>
                     </div>
                     <div className="space-y-0.5">
-                      <p className="text-[11px] font-bold uppercase tracking-[0.04em] text-graphite-fill">
+                      <p className="text-[12px] font-bold uppercase tracking-[0.04em] text-graphite-fill">
                         Jumlah Paket
                       </p>
                       <p className="font-display text-[16px] font-extrabold tabular-nums text-obsidian-shell">
@@ -623,9 +671,12 @@ export function HomeInteractiveSection({
                         className="h-2.5 w-full overflow-hidden rounded-[56px] bg-mint-frost"
                       >
                         <div
-                          className={`h-full rounded-[56px] ${getMeterColorClass(agency.tingkat)}`}
+                          className={`h-full rounded-[56px] ${getTingkatBarClass(agency.tingkat)}`}
                           style={{
-                            width: `${Math.min(Math.max(skor, 6), 100)}%`,
+                            width:
+                              skor === 0
+                                ? "0%"
+                                : `${Math.min(Math.max(skor, 2), 100)}%`,
                           }}
                         />
                       </div>
@@ -664,6 +715,7 @@ export function HomeInteractiveSection({
     viewMode === "graf" || (viewMode === "auto" && isDesktop);
   const showListPanel =
     viewMode === "daftar" || (viewMode === "auto" && !isDesktop);
+  const activeStep = ONBOARDING_STEPS[onboardingStep] ?? ONBOARDING_STEPS[0];
 
   return (
     <section
@@ -679,21 +731,8 @@ export function HomeInteractiveSection({
           <span className="text-[12px] font-bold text-graphite-fill">
             {isSample ? "Data contoh · " : ""}
             {filteredAgencies.length}/{agencies.length} instansi
-            {shareCopied ? " · Tautan disalin" : ""}
+            {shareStatus === "copied" ? " · Tautan disalin" : ""}
           </span>
-          {showOnboarding && (
-            <button
-              type="button"
-              onClick={handleDismissOnboarding}
-              title="Klik untuk menutup panduan singkat"
-              className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[56px] bg-pure-white px-3 py-1 text-[11px] font-bold text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white"
-            >
-              <span>Tip: Klik logo · Cek penjelasan · Draf PPID</span>
-              <span aria-hidden="true" className="text-[13px] leading-none">
-                ×
-              </span>
-            </button>
-          )}
         </div>
 
         <div
@@ -738,6 +777,144 @@ export function HomeInteractiveSection({
             Daftar ({agencies.length})
           </button>
         </div>
+      </div>
+
+      {showOnboarding && (
+        <div
+          role="region"
+          aria-label="Panduan singkat 3 langkah eksplorasi graf"
+          className="mt-2.5 rounded-[16px] border border-fog-border bg-pure-white p-3.5 sm:p-4"
+        >
+          <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+            <div className="space-y-1">
+              <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                PANDUAN CEPAT · LANGKAH {activeStep.nomor} DARI{" "}
+                {ONBOARDING_STEPS.length}
+              </p>
+              <p className="font-display text-[15px] font-extrabold text-obsidian-shell">
+                {activeStep.judul}
+              </p>
+              <p className="text-[13px] font-medium leading-[1.5] text-graphite-fill">
+                {activeStep.deskripsi}
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <div
+                role="group"
+                aria-label="Pilih langkah panduan"
+                className="inline-flex items-center gap-1 rounded-[56px] bg-mint-frost p-1"
+              >
+                {ONBOARDING_STEPS.map((step, idx) => (
+                  <button
+                    key={step.nomor}
+                    type="button"
+                    aria-pressed={idx === onboardingStep}
+                    onClick={() => setOnboardingStep(idx)}
+                    className={`min-h-[44px] min-w-[44px] rounded-[56px] px-3 text-[12px] font-bold transition-colors ${
+                      idx === onboardingStep
+                        ? "bg-obsidian-shell text-pure-white"
+                        : "text-graphite-fill hover:bg-pure-white hover:text-obsidian-shell"
+                    }`}
+                  >
+                    {step.nomor}
+                  </button>
+                ))}
+              </div>
+              {onboardingStep < ONBOARDING_STEPS.length - 1 ? (
+                <button
+                  type="button"
+                  onClick={() => setOnboardingStep((prev) => prev + 1)}
+                  className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                >
+                  Lanjut
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={handleDismissOnboarding}
+                  className="inline-flex min-h-[44px] items-center rounded-[56px] bg-neon-pulse px-4 py-2 text-[12.5px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+                >
+                  Selesai
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={handleDismissOnboarding}
+                className="inline-flex min-h-[44px] items-center rounded-[56px] bg-mint-frost px-3.5 py-2 text-[12.5px] font-bold text-obsidian-shell transition-colors hover:bg-fog-border"
+              >
+                Tutup
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      <div className="mt-2.5 flex flex-col gap-2 rounded-[16px] bg-pure-white p-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+            Tampilan Graf
+          </span>
+          <div
+            role="group"
+            aria-label="Mode tampilan graf"
+            className="inline-flex items-center gap-1 rounded-[56px] bg-mint-frost p-1"
+          >
+            <button
+              type="button"
+              aria-pressed={graphScope === "instansi"}
+              onClick={() => handleScopeChange("instansi")}
+              className={`min-h-[44px] rounded-[56px] px-4 py-1.5 text-[12.5px] font-bold transition-colors ${
+                graphScope === "instansi"
+                  ? "bg-obsidian-shell text-pure-white"
+                  : "text-graphite-fill hover:bg-pure-white hover:text-obsidian-shell"
+              }`}
+            >
+              Per Instansi (Ringkas)
+            </button>
+            <button
+              type="button"
+              aria-pressed={graphScope === "semua"}
+              onClick={() => handleScopeChange("semua")}
+              className={`min-h-[44px] rounded-[56px] px-4 py-1.5 text-[12.5px] font-bold transition-colors ${
+                graphScope === "semua"
+                  ? "bg-obsidian-shell text-pure-white"
+                  : "text-graphite-fill hover:bg-pure-white hover:text-obsidian-shell"
+              }`}
+            >
+              Semua Instansi (Per Tahun)
+            </button>
+          </div>
+        </div>
+
+        {graphScope === "instansi" ? (
+          <div className="flex flex-wrap items-center gap-2">
+            <label
+              htmlFor="pilih-instansi-graf"
+              className="text-[12px] font-bold text-graphite-fill"
+            >
+              Pilih instansi:
+            </label>
+            <select
+              id="pilih-instansi-graf"
+              value={activeFocusAgencyId ?? ""}
+              onChange={(e) => {
+                if (e.target.value) handleSelectNode(e.target.value, true);
+              }}
+              className="min-h-[44px] w-full rounded-[56px] bg-mint-frost px-4 py-2 text-[13px] font-bold text-obsidian-shell sm:w-72"
+            >
+              {sortedAllAgencies.map((ag) => (
+                <option key={ag.id} value={ag.id}>
+                  {ag.nama} ({ag.skor !== null ? `Skor ${ag.skor}` : "Belum cukup"})
+                </option>
+              ))}
+            </select>
+          </div>
+        ) : (
+          <p className="text-[12.5px] font-medium text-graphite-fill">
+            Menampilkan seluruh instansi sekaligus; gunakan filter tahun di bawah agar jaringan tetap mudah dibaca.
+          </p>
+        )}
       </div>
 
       <div className="mt-2.5 flex flex-col gap-2 xl:flex-row xl:items-center">
@@ -819,7 +996,7 @@ export function HomeInteractiveSection({
                   >
                     <span className="font-bold">{node.label}</span>
                     <span
-                      className={`shrink-0 text-[11.5px] font-semibold ${
+                      className={`shrink-0 text-[12px] font-semibold ${
                         idx === activeSuggestionIdx
                           ? "text-mint-whisper"
                           : "text-graphite-fill"
@@ -933,7 +1110,7 @@ export function HomeInteractiveSection({
             onClick={handleCopyShareLink}
             className="inline-flex min-h-[44px] items-center justify-center rounded-[56px] bg-pure-white px-4 py-2 text-[12.5px] font-bold text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white"
           >
-            {shareCopied ? "Tersalin" : "Salin Tautan"}
+            {shareStatus === "copied" ? "Tersalin" : "Salin Tautan"}
           </button>
 
           <Link
@@ -945,14 +1122,26 @@ export function HomeInteractiveSection({
         </div>
       </div>
 
+      {shareStatus === "error" && shareError && (
+        <p
+          role="status"
+          aria-live="polite"
+          className="mt-2 rounded-[10px] bg-pure-white px-3.5 py-2 text-[12.5px] font-semibold text-obsidian-shell"
+        >
+          {shareError}
+        </p>
+      )}
+
       <span aria-live="polite" className="sr-only">
         Menampilkan {filteredAgencies.length} dari {agencies.length} instansi
       </span>
 
       <p className="mt-2 text-[12px] font-medium leading-[1.45] text-graphite-fill">
-        {selectedYear > 0
-          ? `Menampilkan simpul dan relasi yang aktif pada tahun ${selectedYear}; nilai kontrak dan jumlah paket pada graf tetap memakai total gabungan periode data, sedangkan skor instansi dari tahun fokus 2023.`
-          : "Skor instansi dan penanda relasi dominan dihitung dari tahun fokus 2023; nilai kontrak dan jumlah paket pada graf mencakup seluruh rentang tahun aktif."}
+        {graphScope === "instansi"
+          ? `Mode Per Instansi menampilkan 1 pemda terpilih beserta penyedia yang terhubung${selectedYear > 0 ? ` pada tahun ${selectedYear}` : " di semua tahun"} agar hubungan lebih mudah dibaca. Pilih "Semua Instansi (Per Tahun)" di atas untuk melihat jaringan seluruh daerah.`
+          : selectedYear > 0
+            ? `Menampilkan seluruh instansi dan penyedia yang aktif pada tahun ${selectedYear}; skor instansi tetap dihitung dari tahun fokus ${tahunFokus}.`
+            : `Menampilkan seluruh jaringan instansi dan penyedia; pilih satu tahun di filter agar peta lebih ringkas. Skor instansi dihitung dari tahun fokus ${tahunFokus}.`}
       </p>
 
       <div className="mt-2.5">
@@ -990,103 +1179,143 @@ export function HomeInteractiveSection({
                     agencyMap={agencyMap}
                     agencyQuickDetails={agencyQuickDetails}
                     graph={graph}
+                    tahunFokus={tahunFokus}
                     isSample={isSample}
                   />
                 </div>
               </div>
 
-              {keyboardSelectableNodes.length > 0 && (
-                <div className="flex items-center gap-2 rounded-[16px] bg-pure-white px-3 py-1.5">
-                  <span className="shrink-0 pl-1 text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-                    Pilih cepat
-                  </span>
-
-                  <button
-                    type="button"
-                    onClick={() => scrollQuickStrip(-1)}
-                    aria-label="Geser daftar cepat ke kiri"
-                    className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-[56px] bg-mint-frost text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:inline-flex"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2.4"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      className="h-4 w-4"
+              {allVisibleNodesCount > 0 && (
+                <div className="space-y-2 rounded-[16px] bg-pure-white p-3">
+                  <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                    <label
+                      htmlFor="pilih-node-keyboard"
+                      className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill"
                     >
-                      <path d="m15 18-6-6 6-6" />
-                    </svg>
-                  </button>
-
-                  <div
-                    ref={quickStripRef}
-                    role="group"
-                    aria-label="Daftar cepat node graf"
-                    className="no-scrollbar flex flex-1 snap-x snap-mandatory items-center gap-1.5 overflow-x-auto py-0.5"
-                  >
-                    {keyboardSelectableNodes.map((node) => {
-                      const isSelected = node.id === effectiveSelectedNodeId;
-                      return (
-                        <button
-                          key={node.id}
-                          ref={(el) => {
-                            if (el) {
-                              chipRefs.current.set(node.id, el);
-                            } else {
-                              chipRefs.current.delete(node.id);
-                            }
-                          }}
-                          type="button"
-                          aria-pressed={isSelected}
-                          onClick={() => handleSelectNode(node.id, true)}
-                          className={`inline-flex min-h-[44px] shrink-0 snap-center items-center gap-2 rounded-[56px] px-3.5 py-1.5 text-[12px] font-bold whitespace-nowrap transition-colors ${
-                            isSelected
-                              ? "bg-obsidian-shell text-pure-white"
-                              : "bg-mint-frost text-obsidian-shell hover:bg-mint-whisper"
-                          }`}
+                      Pilih node via keyboard ({allVisibleNodesCount} tampil)
+                    </label>
+                    <select
+                      id="pilih-node-keyboard"
+                      value={effectiveSelectedNodeId ?? ""}
+                      onChange={(e) => {
+                        if (e.target.value) {
+                          handleSelectNode(e.target.value, true);
+                        }
+                      }}
+                      className="min-h-[44px] w-full rounded-[56px] bg-mint-frost px-4 py-2 text-[13px] font-bold text-obsidian-shell sm:w-80"
+                    >
+                      <optgroup
+                        label={`Instansi (${visibleAgencyNodes.length})`}
+                      >
+                        {visibleAgencyNodes.map((node) => (
+                          <option key={node.id} value={node.id}>
+                            {node.label}
+                          </option>
+                        ))}
+                      </optgroup>
+                      {visibleVendorNodes.length > 0 && (
+                        <optgroup
+                          label={`Penyedia (${visibleVendorNodes.length})`}
                         >
-                          <span
-                            aria-hidden="true"
-                            className={`inline-block h-2.5 w-2.5 shrink-0 ${
-                              node.type === "vendor"
-                                ? isSelected
-                                  ? "rounded-full bg-pure-white"
-                                  : "rounded-full bg-obsidian-shell"
-                                : node.tingkat === "tinggi"
-                                  ? "rounded-[3px] bg-signal-yellow"
-                                  : node.tingkat === "sedang"
-                                    ? "rounded-[3px] bg-mint-whisper"
-                                    : "rounded-[3px] bg-graphite-fill"
-                            }`}
-                          />
-                          <span>{node.label}</span>
-                        </button>
-                      );
-                    })}
+                          {visibleVendorNodes.map((node) => (
+                            <option key={node.id} value={node.id}>
+                              {node.label}
+                            </option>
+                          ))}
+                        </optgroup>
+                      )}
+                    </select>
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => scrollQuickStrip(1)}
-                    aria-label="Geser daftar cepat ke kanan"
-                    className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-[56px] bg-mint-frost text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:inline-flex"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2.4"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      className="h-4 w-4"
-                    >
-                      <path d="m9 18 6-6-6-6" />
-                    </svg>
-                  </button>
+                  {visibleAgencyNodes.length > 0 && (
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => scrollQuickStrip(-1)}
+                        aria-label="Geser daftar cepat instansi ke kiri"
+                        className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-[56px] bg-mint-frost text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:inline-flex"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2.4"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          className="h-4 w-4"
+                        >
+                          <path d="m15 18-6-6 6-6" />
+                        </svg>
+                      </button>
+
+                      <div
+                        ref={quickStripRef}
+                        role="group"
+                        aria-label="Daftar cepat seluruh instansi di graf"
+                        className="no-scrollbar flex flex-1 snap-x snap-mandatory items-center gap-1.5 overflow-x-auto py-0.5"
+                      >
+                        {visibleAgencyNodes.map((node) => {
+                          const isSelected =
+                            node.id === effectiveSelectedNodeId;
+                          return (
+                            <button
+                              key={node.id}
+                              ref={(el) => {
+                                if (el) {
+                                  chipRefs.current.set(node.id, el);
+                                } else {
+                                  chipRefs.current.delete(node.id);
+                                }
+                              }}
+                              type="button"
+                              aria-pressed={isSelected}
+                              onClick={() => handleSelectNode(node.id, true)}
+                              className={`inline-flex min-h-[44px] shrink-0 snap-center items-center gap-2 rounded-[56px] px-3.5 py-1.5 text-[12px] font-bold whitespace-nowrap transition-colors ${
+                                isSelected
+                                  ? "bg-obsidian-shell text-pure-white"
+                                  : "bg-mint-frost text-obsidian-shell hover:bg-mint-whisper"
+                              }`}
+                            >
+                              <span
+                                aria-hidden="true"
+                                className={`inline-block h-2.5 w-2.5 shrink-0 rounded-[3px] ${
+                                  node.tingkat === "tinggi"
+                                    ? "bg-alert-red"
+                                    : node.tingkat === "sedang"
+                                      ? "bg-signal-yellow"
+                                      : node.tingkat === "rendah"
+                                        ? "bg-calm-blue"
+                                        : "bg-graphite-fill"
+                                }`}
+                              />
+                              <span>{node.label}</span>
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      <button
+                        type="button"
+                        onClick={() => scrollQuickStrip(1)}
+                        aria-label="Geser daftar cepat instansi ke kanan"
+                        className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-[56px] bg-mint-frost text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:inline-flex"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2.4"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          className="h-4 w-4"
+                        >
+                          <path d="m9 18 6-6-6-6" />
+                        </svg>
+                      </button>
+                    </div>
+                  )}
                 </div>
               )}
             </>

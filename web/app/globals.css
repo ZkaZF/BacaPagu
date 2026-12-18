@@ -14,6 +14,8 @@
   --color-neon-pulse: #3ddc91;
   --color-mint-whisper: #97ddbc;
   --color-signal-yellow: #ffcd48;
+  --color-alert-red: #d92d20;
+  --color-calm-blue: #2563eb;
 
   /* Plus Jakarta Sans (Indonesian civic heritage, SIL OFL) + Archivo (neo-Swiss display, SIL OFL) + IBM Plex Mono */
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -279,14 +281,14 @@
     border-radius: 10px !important;
   }
 
-  /* Teks terang di latar gelap menjadi gelap, kecuali pada badge berlatar graphite. */
+  /* Teks terang di latar gelap menjadi gelap, kecuali pada badge berlatar berwarna. */
   .print-sheet
     :is(
       [class*="text-pure-white"],
       [class*="text-fog-border"],
       [class*="text-mint-whisper"],
       [class*="text-neon-pulse"]
-    ):not([class*="bg-graphite-fill"]) {
+    ):not([class*="bg-graphite-fill"]):not([class*="bg-alert-red"]):not([class*="bg-calm-blue"]) {
     color: var(--color-obsidian-shell) !important;
   }
 
@@ -295,7 +297,9 @@
   }
 
   /* Bilah dan penanda tingkat tetap berwarna saat dicetak. */
+  .print-sheet [class*="bg-alert-red"],
   .print-sheet [class*="bg-signal-yellow"],
+  .print-sheet [class*="bg-calm-blue"],
   .print-sheet [class*="bg-mint-whisper"],
   .print-sheet [class*="bg-graphite-fill"],
   .print-bar {

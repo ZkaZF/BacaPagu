@@ -45,6 +45,9 @@ function BandingkanFallback() {
 export default function BandingkanPage() {
   const meta = getMeta();
   const isSample = isSampleDataset(meta.versi_data, meta.sumber);
+  const tahunFokus =
+    (meta as typeof meta & { tahun_fokus?: number | null }).tahun_fokus ??
+    (meta.tahun.length > 0 ? Math.max(...meta.tahun) : 2023);
   const { agencies, vendorLabels } = getCompareData();
   const config = getIndikatorConfig();
 
@@ -100,16 +103,18 @@ export default function BandingkanPage() {
 
         <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl space-y-2">
-            <p className="text-[11.5px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
               BANDINGKAN INSTANSI{isSample ? " · DATA CONTOH" : ""}
             </p>
             <h1 className="font-display text-[30px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[38px]">
               Bandingkan {COMPARE_MIN}–{COMPARE_MAX} Instansi
             </h1>
             <p className="text-[14.5px] font-medium leading-[1.52] text-fog-border">
-              Lihat skor pola, indikator, dan penyedia teratas secara
-              berdampingan. Perbandingan ini menandai pola yang perlu dicek,
-              bukan tuduhan atau peringkat kesalahan.
+              Pilih {COMPARE_MIN} sampai {COMPARE_MAX} instansi untuk
+              membandingkan skor pola, warna tingkat perhatian (merah, kuning,
+              biru), dan penyedia teratas secara berdampingan. Tujuannya
+              membantu warga melihat konteks antarinstansi, bukan menuduh atau
+              membuat peringkat kesalahan.
             </p>
           </div>
           <ShareActions />
@@ -121,6 +126,7 @@ export default function BandingkanPage() {
           agencies={agencies}
           vendorLabels={vendorLabels}
           indikatorInfo={indikatorInfo}
+          tahunFokus={tahunFokus}
         />
       </Suspense>
     </main>

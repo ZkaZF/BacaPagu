@@ -4,25 +4,69 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { EntityEmblem } from "@/components/EntityEmblem";
 import { formatRupiahRingkas } from "@/lib/format";
-import type { VendorIndexItem } from "@/lib/types";
+
+/** Format ringkas baris penyedia agar payload HTML /vendor tetap kecil. */
+export type VendorRowTuple = [
+  id: string,
+  nama: string,
+  n_instansi: number,
+  n_kontrak: number,
+  total_nilai: number,
+  rasio_rata_rata: number | null,
+  in_graph: 0 | 1,
+];
+
+interface VendorRow {
+  id: string;
+  nama: string;
+  n_instansi: number;
+  n_kontrak: number;
+  total_nilai: number;
+  rasio_rata_rata: number | null;
+  in_graph: boolean;
+}
 
 interface VendorIndexClientProps {
-  vendors: VendorIndexItem[];
+  vendors: VendorRowTuple[];
   isSample: boolean;
 }
 
 type ScopeFilter = "semua" | "lintas" | "graf";
-type SortKey = "n_instansi" | "total_nilai" | "n_kontrak";
+type SortKey = "total_nilai" | "nama" | "n_instansi" | "n_kontrak";
 
 const PAGE_SIZE = 48;
 
 export function VendorIndexClient({
-  vendors,
+  vendors: vendorTuples,
   isSample,
 }: VendorIndexClientProps) {
+  const vendors = useMemo<VendorRow[]>(
+    () =>
+      vendorTuples.map(
+        ([
+          id,
+          nama,
+          n_instansi,
+          n_kontrak,
+          total_nilai,
+          rasio_rata_rata,
+          in_graph,
+        ]) => ({
+          id,
+          nama,
+          n_instansi,
+          n_kontrak,
+          total_nilai,
+          rasio_rata_rata,
+          in_graph: in_graph === 1,
+        })
+      ),
+    [vendorTuples]
+  );
+
   const [query, setQuery] = useState("");
   const [scope, setScope] = useState<ScopeFilter>("semua");
-  const [sortBy, setSortBy] = useState<SortKey>("n_instansi");
+  const [sortBy, setSortBy] = useState<SortKey>("total_nilai");
   const [sortAsc, setSortAsc] = useState(false);
   const [page, setPage] = useState(1);
 
@@ -46,7 +90,7 @@ export function VendorIndexClient({
       setSortAsc((prev) => !prev);
     } else {
       setSortBy(key);
-      setSortAsc(false);
+      setSortAsc(key === "nama");
     }
     setPage(1);
   };
@@ -54,7 +98,7 @@ export function VendorIndexClient({
   const handleReset = () => {
     setQuery("");
     setScope("semua");
-    setSortBy("n_instansi");
+    setSortBy("total_nilai");
     setSortAsc(false);
     setPage(1);
   };
@@ -66,25 +110,27 @@ export function VendorIndexClient({
         if (scope === "lintas" && vendor.n_instansi < 2) return false;
         if (scope === "graf" && !vendor.in_graph) return false;
         if (q.length > 0) {
-          return (
-            vendor.nama.toLowerCase().includes(q) ||
-            vendor.id.toLowerCase().includes(q)
-          );
+          return vendor.nama.toLowerCase().includes(q);
         }
         return true;
       })
       .sort((a, b) => {
+        if (sortBy === "nama") {
+          const cmp = a.nama.localeCompare(b.nama, "id");
+          if (cmp !== 0) return sortAsc ? cmp : -cmp;
+          return b.total_nilai - a.total_nilai;
+        }
         const primaryA =
-          sortBy === "n_instansi"
-            ? a.n_instansi
-            : sortBy === "total_nilai"
-              ? a.total_nilai
+          sortBy === "total_nilai"
+            ? a.total_nilai
+            : sortBy === "n_instansi"
+              ? a.n_instansi
               : a.n_kontrak;
         const primaryB =
-          sortBy === "n_instansi"
-            ? b.n_instansi
-            : sortBy === "total_nilai"
-              ? b.total_nilai
+          sortBy === "total_nilai"
+            ? b.total_nilai
+            : sortBy === "n_instansi"
+              ? b.n_instansi
               : b.n_kontrak;
 
         if (primaryA !== primaryB) {
@@ -110,7 +156,7 @@ export function VendorIndexClient({
     <section className="rounded-[28px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-6 lg:rounded-[60px] lg:p-8">
       <div className="flex flex-col gap-3 border-b border-fog-border pb-4 lg:flex-row lg:items-end lg:justify-between">
         <div className="space-y-1.5">
-          <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+          <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
             Saring daftar penyedia (deskriptif)
           </p>
           <div
@@ -157,10 +203,10 @@ export function VendorIndexClient({
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
           <div className="space-y-1.5">
             <label
-              className="block text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill"
+              className="block text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill"
               htmlFor="cari-vendor"
             >
-              Cari nama atau ID penyedia
+              Cari nama penyedia
             </label>
             <input
               id="cari-vendor"
@@ -173,14 +219,14 @@ export function VendorIndexClient({
               placeholder={
                 isSample
                   ? "Ketik nama penyedia contoh..."
-                  : "Mis. Kana Surya atau vd-1868..."
+                  : "Ketik nama penyedia..."
               }
               className="min-h-[46px] w-full rounded-[56px] bg-pure-white px-4 py-2 text-[14px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill sm:w-64"
             />
           </div>
 
           <div className="space-y-1.5">
-            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
               Urutkan daftar
             </p>
             <div
@@ -190,8 +236,9 @@ export function VendorIndexClient({
             >
               {(
                 [
-                  { key: "n_instansi", label: "Banyak Instansi" },
                   { key: "total_nilai", label: "Nilai" },
+                  { key: "nama", label: "Nama" },
+                  { key: "n_instansi", label: "Instansi" },
                   { key: "n_kontrak", label: "Kontrak" },
                 ] as const
               ).map((opt) => {
@@ -228,12 +275,22 @@ export function VendorIndexClient({
           {showingTo.toLocaleString("id-ID")} dari{" "}
           {rows.length.toLocaleString("id-ID")} penyedia (total{" "}
           {vendors.length.toLocaleString("id-ID")}), diurutkan menurut{" "}
-          {sortBy === "n_instansi"
-            ? "jumlah instansi pemberi kerja"
-            : sortBy === "total_nilai"
-              ? "total nilai kontrak"
-              : "jumlah kontrak"}{" "}
-          ({sortAsc ? "terendah ke tertinggi" : "tertinggi ke terendah"}).
+          {sortBy === "total_nilai"
+            ? "total nilai kontrak"
+            : sortBy === "nama"
+              ? "nama penyedia"
+              : sortBy === "n_instansi"
+                ? "jumlah instansi pemberi kerja"
+                : "jumlah kontrak"}{" "}
+          (
+          {sortBy === "nama"
+            ? sortAsc
+              ? "A ke Z"
+              : "Z ke A"
+            : sortAsc
+              ? "terendah ke tertinggi"
+              : "tertinggi ke terendah"}
+          ).
         </p>
 
         <span className="inline-flex w-fit items-center rounded-[56px] bg-pure-white px-3.5 py-1.5 text-[11.5px] font-bold text-obsidian-shell">
@@ -284,8 +341,9 @@ export function VendorIndexClient({
                         </Link>
                       </h2>
                       <p className="text-[12px] font-semibold text-graphite-fill">
-                        <span className="font-mono">{vendor.id}</span>
-                        {vendor.in_graph ? " · Masuk peta graf" : ""}
+                        {vendor.in_graph
+                          ? "Masuk peta graf"
+                          : "Di luar 400 node graf"}
                       </p>
                     </div>
                   </div>
@@ -293,7 +351,7 @@ export function VendorIndexClient({
 
                 <div className="mt-4 grid grid-cols-3 gap-2 rounded-[14px] bg-mint-frost p-3.5 text-[13px]">
                   <div>
-                    <p className="text-[10.5px] font-bold uppercase text-graphite-fill">
+                    <p className="text-[12px] font-bold uppercase text-graphite-fill">
                       Instansi
                     </p>
                     <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
@@ -301,7 +359,7 @@ export function VendorIndexClient({
                     </p>
                   </div>
                   <div>
-                    <p className="text-[10.5px] font-bold uppercase text-graphite-fill">
+                    <p className="text-[12px] font-bold uppercase text-graphite-fill">
                       Kontrak
                     </p>
                     <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
@@ -309,7 +367,7 @@ export function VendorIndexClient({
                     </p>
                   </div>
                   <div>
-                    <p className="text-[10.5px] font-bold uppercase text-graphite-fill">
+                    <p className="text-[12px] font-bold uppercase text-graphite-fill">
                       Total Nilai
                     </p>
                     <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
@@ -349,7 +407,7 @@ export function VendorIndexClient({
                 Daftar penyedia barang dan jasa secara deskriptif tanpa skor
               </caption>
               <thead>
-                <tr className="border-b border-fog-border bg-mint-frost/70 text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                <tr className="border-b border-fog-border bg-mint-frost/70 text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
                   <th scope="col" className="px-5 py-3">
                     Penyedia
                   </th>
@@ -394,8 +452,9 @@ export function VendorIndexClient({
                             </Link>
                           </p>
                           <p className="text-[12px] font-semibold text-graphite-fill">
-                            <span className="font-mono">{vendor.id}</span>
-                            {vendor.in_graph ? " · Masuk peta graf" : ""}
+                            {vendor.in_graph
+                              ? "Masuk peta graf"
+                              : "Di luar 400 node graf"}
                           </p>
                         </div>
                       </div>
@@ -414,7 +473,7 @@ export function VendorIndexClient({
                         ? `${(vendor.rasio_rata_rata * 100).toLocaleString("id-ID", {
                             maximumFractionDigits: 1,
                           })}%`
-                        : "—"}
+                        : "-"}
                     </td>
                     <td className="px-5 py-3 text-right">
                       <div className="inline-flex items-center gap-2">

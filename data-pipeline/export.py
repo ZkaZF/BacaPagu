@@ -76,6 +76,27 @@ def vendor_dominan_fokus(
     }
 
 
+def ambil_id_tender(baris) -> str | None:
+    """Ambil kode tender dari kolom kode atau bagian akhir ocid."""
+    kode = getattr(baris, "kode", None)
+    if kode is not None and not pd.isna(kode) and str(kode).strip():
+        return str(kode).strip()
+    ocid = getattr(baris, "ocid", None)
+    if ocid is not None and not pd.isna(ocid) and str(ocid).strip():
+        return str(ocid).strip().rsplit("-", 1)[-1]
+    return None
+
+
+def ambil_url_sumber(baris) -> str | None:
+    """Ambil URL sumber resmi bila tersedia dan berawalan http(s)."""
+    url = getattr(baris, "url_sumber", None)
+    if isinstance(url, str):
+        teks = url.strip()
+        if teks.startswith(("http://", "https://")):
+            return teks
+    return None
+
+
 def susun_instansi(data: DataBersih, config: dict, tahun_fokus: int = TAHUN_FOKUS):
     id_pemda, kontrak = beri_id(data)
     daftar, vendor_wajib = [], set()
@@ -109,14 +130,19 @@ def susun_instansi(data: DataBersih, config: dict, tahun_fokus: int = TAHUN_FOKU
         paket_terbesar = []
         for baris in terbesar.head(JUMLAH_PAKET).itertuples():
             pemenang = milik[milik["ocid"] == baris.ocid].sort_values("vendor_id")
-            paket_terbesar.append(
-                {
-                    "nama": baris.nama_paket,
-                    "vendor_id": pemenang["vendor_id"].iloc[0],
-                    "nilai": int(baris.nilai),
-                    "tahun": int(baris.tahun),
-                }
-            )
+            item_paket = {
+                "nama": baris.nama_paket,
+                "vendor_id": pemenang["vendor_id"].iloc[0],
+                "nilai": int(baris.nilai),
+                "tahun": int(baris.tahun),
+            }
+            id_tender = ambil_id_tender(baris)
+            if id_tender:
+                item_paket["id_tender"] = id_tender
+            url_sumber = ambil_url_sumber(baris)
+            if url_sumber:
+                item_paket["url_sumber"] = url_sumber
+            paket_terbesar.append(item_paket)
 
         vendor_wajib.update(item["vendor_id"] for item in top_vendor)
         vendor_wajib.update(item["vendor_id"] for item in paket_terbesar)
@@ -148,6 +174,10 @@ def susun_vendor(data: DataBersih, di_graf: set[str]) -> list[dict]:
     tender = data.tender.set_index("ocid")
     kontrak["nama_paket"] = kontrak["ocid"].map(tender["nama_paket"])
     kontrak["rasio"] = kontrak["ocid"].map(tender["nilai"] / tender["hps"])
+    if "kode" in tender.columns:
+        kontrak["kode"] = kontrak["ocid"].map(tender["kode"])
+    if "url_sumber" in tender.columns:
+        kontrak["url_sumber"] = kontrak["ocid"].map(tender["url_sumber"])
 
     daftar = []
     for vendor_id, milik in kontrak.groupby("vendor_id"):
@@ -163,6 +193,21 @@ def susun_vendor(data: DataBersih, di_graf: set[str]) -> list[dict]:
             }
             for agency_id, kelompok in milik.groupby("agency_id")
         ]
+        paket_terbesar = []
+        for baris in urut.head(JUMLAH_PAKET).itertuples():
+            item_paket = {
+                "nama": baris.nama_paket,
+                "agency_id": baris.agency_id,
+                "nilai": int(baris.nilai),
+                "tahun": int(baris.tahun),
+            }
+            id_tender = ambil_id_tender(baris)
+            if id_tender:
+                item_paket["id_tender"] = id_tender
+            url_sumber = ambil_url_sumber(baris)
+            if url_sumber:
+                item_paket["url_sumber"] = url_sumber
+            paket_terbesar.append(item_paket)
         daftar.append(
             {
                 "id": vendor_id,
@@ -171,15 +216,7 @@ def susun_vendor(data: DataBersih, di_graf: set[str]) -> list[dict]:
                 "total_nilai": int(milik["nilai"].sum()),
                 "rasio_rata_rata": round(float(milik["rasio"].mean()), 4),
                 "instansi": sorted(instansi, key=lambda i: (-i["nilai"], i["agency_id"])),
-                "paket_terbesar": [
-                    {
-                        "nama": baris.nama_paket,
-                        "agency_id": baris.agency_id,
-                        "nilai": int(baris.nilai),
-                        "tahun": int(baris.tahun),
-                    }
-                    for baris in urut.head(JUMLAH_PAKET).itertuples()
-                ],
+                "paket_terbesar": paket_terbesar,
             }
         )
     return daftar
@@ -191,6 +228,7 @@ def export(data: DataBersih, folder: Path, config: dict, tahun_fokus: int = TAHU
         "versi_data": VERSI_DATA,
         "sumber": "Opentender.net (ICW/LKPP) — OCDS, lisensi ODbL",
         "tahun": sorted(int(tahun) for tahun in data.tender["tahun"].unique()),
+        "tahun_fokus": int(tahun_fokus),
         "cakupan": "Jawa Tengah",
         "n_paket": len(data.tender),
         "total_nilai": int(data.tender["nilai"].sum()),

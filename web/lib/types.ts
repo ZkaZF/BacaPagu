@@ -9,6 +9,7 @@ export interface MetaData {
   versi_data: string;
   sumber: string;
   tahun: number[];
+  tahun_fokus?: number;
   cakupan: string;
   n_paket: number;
   total_nilai: number;
@@ -48,6 +49,8 @@ export interface PaketTerbesarItem {
   vendor_id: string;
   nilai: number;
   tahun: number;
+  id_tender?: string | null;
+  url_sumber?: string | null;
 }
 
 export interface AgencySummary {
@@ -80,6 +83,8 @@ export interface VendorDetail {
     agency_id: string;
     nilai: number;
     tahun: number;
+    id_tender?: string | null;
+    url_sumber?: string | null;
   }[];
 }
 

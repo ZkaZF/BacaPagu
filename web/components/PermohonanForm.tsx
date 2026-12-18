@@ -1,7 +1,14 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+} from "react";
+import { copyTextToClipboard } from "@/lib/clipboard";
 import {
   formatIndikatorQuestions,
   type IndikatorPromptOption,
@@ -11,6 +18,38 @@ import type { AgencySummary } from "@/lib/types";
 interface PermohonanFormProps {
   agencies: AgencySummary[];
   indikatorOptions: IndikatorPromptOption[];
+  tahunFokus?: number;
+}
+
+const CARA_MEMPEROLEH_OPTIONS = [
+  "Mendapatkan salinan elektronik (email / PDF)",
+  "Mendapatkan salinan cetak (fotokopi / diambil langsung)",
+  "Melihat, membaca, mendengarkan, atau mencatat di tempat",
+] as const;
+
+function subscribeNoop(): () => void {
+  return () => {};
+}
+
+function getTodayIsoLocal(): string {
+  const now = new Date();
+  const year = now.getFullYear();
+  const month = String(now.getMonth() + 1).padStart(2, "0");
+  const day = String(now.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
+function formatTanggalIndonesia(isoDate: string): string {
+  if (!isoDate) return "[Tanggal Surat]";
+  const match = isoDate.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!match) return isoDate;
+  const date = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+  if (Number.isNaN(date.getTime())) return isoDate;
+  return date.toLocaleDateString("id-ID", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
 }
 
 const TUJUAN_PRESETS = [
@@ -34,10 +73,12 @@ const TUJUAN_PRESETS = [
 export function PermohonanForm({
   agencies,
   indikatorOptions,
+  tahunFokus = 2023,
 }: PermohonanFormProps) {
   const searchParams = useSearchParams();
   const initialInstansiParam = searchParams.get("instansi");
   const initialPaketParam = searchParams.get("paket") ?? "";
+  const initialTenderParam = searchParams.get("tender") ?? "";
   const initialIndikatorParam = searchParams.get("indikator") ?? "";
 
   const resolvedInitialAgencyId = useMemo(() => {
@@ -47,7 +88,7 @@ export function PermohonanForm({
     ) {
       return initialInstansiParam;
     }
-    return agencies[0]?.id ?? "";
+    return "";
   }, [agencies, initialInstansiParam]);
 
   const resolvedInitialIndikator = useMemo(
@@ -62,20 +103,38 @@ export function PermohonanForm({
     ? formatIndikatorQuestions(resolvedInitialIndikator.pertanyaan)
     : "";
 
+  const defaultTanggal = useSyncExternalStore(
+    subscribeNoop,
+    getTodayIsoLocal,
+    () => ""
+  );
+
   const [namaPemohon, setNamaPemohon] = useState("");
+  const [nik, setNik] = useState("");
+  const [pekerjaan, setPekerjaan] = useState("");
+  const [kontak, setKontak] = useState("");
+  const [alamat, setAlamat] = useState("");
+  const [tempat, setTempat] = useState("");
+  const [tanggalOverride, setTanggalOverride] = useState<string | null>(null);
   const [instansiId, setInstansiId] = useState(resolvedInitialAgencyId);
   const [namaPaket, setNamaPaket] = useState(initialPaketParam);
+  const [nomorTender, setNomorTender] = useState(initialTenderParam);
   const [indikatorKey, setIndikatorKey] = useState(initialIndikatorKey);
   const [pertanyaan, setPertanyaan] = useState(initialPertanyaanText);
-  const paramKey = `${resolvedInitialAgencyId}::${initialPaketParam}::${initialIndikatorKey}`;
+  const [caraMemperoleh, setCaraMemperoleh] = useState<string>(
+    CARA_MEMPEROLEH_OPTIONS[0]
+  );
+  const paramKey = `${resolvedInitialAgencyId}::${initialPaketParam}::${initialTenderParam}::${initialIndikatorKey}`;
   const [syncedParamKey, setSyncedParamKey] = useState(paramKey);
   if (paramKey !== syncedParamKey) {
     setSyncedParamKey(paramKey);
     setInstansiId(resolvedInitialAgencyId);
     setNamaPaket(initialPaketParam);
+    setNomorTender(initialTenderParam);
     setIndikatorKey(initialIndikatorKey);
     setPertanyaan(initialPertanyaanText);
   }
+  const tanggal = tanggalOverride ?? defaultTanggal;
   const [alasan, setAlasan] = useState<string>(TUJUAN_PRESETS[0].text);
   const [copyStatus, setCopyStatus] = useState<"idle" | "copied" | "error">(
     "idle"
@@ -109,19 +168,26 @@ export function PermohonanForm({
 
   const drafTeks = useMemo(() => {
     const pemohon = namaPemohon.trim() || "[Nama Lengkap Pemohon]";
+    const nikTeks = nik.trim() || "[NIK / Nomor KTP]";
+    const pekerjaanTeks = pekerjaan.trim() || "[Pekerjaan]";
+    const kontakTeks = kontak.trim() || "[Nomor Telepon / Email]";
+    const alamatTeks = alamat.trim() || "[Alamat Lengkap]";
+    const tempatTeks = tempat.trim() || "[Kota/Kabupaten]";
+    const tanggalTeks = formatTanggalIndonesia(tanggal);
     const tujuan = selectedAgency?.nama ?? "[Nama Instansi Tujuan]";
     const paketTrimmed = namaPaket.trim();
+    const tenderTrimmed = nomorTender.trim();
     const pertanyaanTrimmed = pertanyaan.trim();
     const paket =
-      paketTrimmed || "[Nama Paket / Nomor Tender yang Ingin Ditanyakan]";
+      paketTrimmed || "[Nama Paket / Tahun Pengadaan yang Ingin Ditanyakan]";
     const fokusLabel = selectedIndikator
       ? ` (fokus indikator ${selectedIndikator.kode}: ${selectedIndikator.judul})`
       : "";
 
     const bagianIsi: string[] = [];
-    if (pertanyaanTrimmed && !paketTrimmed) {
+    if (pertanyaanTrimmed && !paketTrimmed && !tenderTrimmed) {
       bagianIsi.push(
-        `Bermaksud mengajukan permohonan informasi publik terkait dokumen perencanaan, metode pemilihan, dan hasil evaluasi pengadaan tahun fokus 2023 pada instansi Bapak/Ibu${fokusLabel}. Adapun hal yang ingin kami tanyakan adalah sebagai berikut:`,
+        `Bermaksud mengajukan permohonan informasi publik terkait dokumen perencanaan, metode pemilihan, dan hasil evaluasi pengadaan tahun fokus ${tahunFokus} pada instansi Bapak/Ibu${fokusLabel}. Adapun hal yang ingin kami tanyakan adalah sebagai berikut:`,
         pertanyaanTrimmed
       );
     } else {
@@ -129,6 +195,9 @@ export function PermohonanForm({
         `Bermaksud mengajukan permohonan informasi publik berupa salinan dokumen ringkasan perencanaan, jadwal, metode pemilihan, serta hasil evaluasi pengadaan untuk paket:`,
         paket
       );
+      if (tenderTrimmed) {
+        bagianIsi.push(`Nomor / ID Tender: ${tenderTrimmed}`);
+      }
       if (pertanyaanTrimmed) {
         bagianIsi.push(
           ``,
@@ -139,6 +208,8 @@ export function PermohonanForm({
     }
 
     return [
+      `${tempatTeks}, ${tanggalTeks}`,
+      ``,
       `Perihal: Permohonan Informasi Publik Terkait Pengadaan Barang/Jasa`,
       ``,
       `Kepada Yth.`,
@@ -150,32 +221,54 @@ export function PermohonanForm({
       ``,
       `Mengacu pada Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik, saya yang bertanda tangan di bawah ini:`,
       `Nama: ${pemohon}`,
+      `NIK / Nomor KTP: ${nikTeks}`,
+      `Pekerjaan: ${pekerjaanTeks}`,
+      `Alamat: ${alamatTeks}`,
+      `Telepon / Email: ${kontakTeks}`,
       ``,
       ...bagianIsi,
       ``,
       `Tujuan penggunaan informasi:`,
       `${alasan.trim() || "-"}`,
       ``,
+      `Cara memperoleh informasi:`,
+      `${caraMemperoleh}`,
+      ``,
       `Demikian permohonan ini disampaikan sebagai bentuk partisipasi warga. Atas perhatian dan kerja sama Bapak/Ibu, saya ucapkan terima kasih.`,
       ``,
+      `${tempatTeks}, ${tanggalTeks}`,
       `Hormat saya,`,
+      ``,
       `${pemohon}`,
       ``,
       `---`,
       `Catatan: Draf ini disusun di browser Anda tanpa menyimpan data pribadi dan bukan merupakan nasihat hukum.`,
     ].join("\n");
-  }, [alasan, namaPaket, namaPemohon, pertanyaan, selectedAgency, selectedIndikator]);
+  }, [
+    alamat,
+    alasan,
+    caraMemperoleh,
+    kontak,
+    namaPaket,
+    namaPemohon,
+    nik,
+    nomorTender,
+    pekerjaan,
+    pertanyaan,
+    selectedAgency,
+    selectedIndikator,
+    tahunFokus,
+    tanggal,
+    tempat,
+  ]);
 
   const handleCopy = async () => {
-    try {
-      if (!navigator.clipboard) {
-        throw new Error("Clipboard unavailable");
-      }
-      await navigator.clipboard.writeText(drafTeks);
+    const result = await copyTextToClipboard(drafTeks);
+    if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    if (result.ok) {
       setCopyStatus("copied");
-      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
       copyTimerRef.current = setTimeout(() => setCopyStatus("idle"), 2500);
-    } catch {
+    } else {
       setCopyStatus("error");
     }
   };
@@ -207,21 +300,129 @@ export function PermohonanForm({
             </p>
           </div>
 
+          <div className="grid gap-3 sm:grid-cols-2">
+            <div className="space-y-1">
+              <label
+                htmlFor="nama-pemohon"
+                className="block text-[12.5px] font-bold text-obsidian-shell"
+              >
+                Nama pemohon
+              </label>
+              <input
+                id="nama-pemohon"
+                type="text"
+                value={namaPemohon}
+                onChange={(e) => setNamaPemohon(e.target.value)}
+                placeholder="Nama lengkap Anda"
+                className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              />
+            </div>
+
+            <div className="space-y-1">
+              <label
+                htmlFor="nik-pemohon"
+                className="block text-[12.5px] font-bold text-obsidian-shell"
+              >
+                NIK / Nomor KTP
+              </label>
+              <input
+                id="nik-pemohon"
+                type="text"
+                inputMode="numeric"
+                value={nik}
+                onChange={(e) => setNik(e.target.value)}
+                placeholder="16 digit NIK (hanya di browser)"
+                className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              />
+            </div>
+          </div>
+
+          <div className="grid gap-3 sm:grid-cols-2">
+            <div className="space-y-1">
+              <label
+                htmlFor="pekerjaan-pemohon"
+                className="block text-[12.5px] font-bold text-obsidian-shell"
+              >
+                Pekerjaan
+              </label>
+              <input
+                id="pekerjaan-pemohon"
+                type="text"
+                value={pekerjaan}
+                onChange={(e) => setPekerjaan(e.target.value)}
+                placeholder="Mis. Mahasiswa, Jurnalis, Wiraswasta"
+                className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              />
+            </div>
+
+            <div className="space-y-1">
+              <label
+                htmlFor="kontak-pemohon"
+                className="block text-[12.5px] font-bold text-obsidian-shell"
+              >
+                Telepon / Email
+              </label>
+              <input
+                id="kontak-pemohon"
+                type="text"
+                value={kontak}
+                onChange={(e) => setKontak(e.target.value)}
+                placeholder="Nomor HP atau alamat email"
+                className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              />
+            </div>
+          </div>
+
           <div className="space-y-1">
             <label
-              htmlFor="nama-pemohon"
+              htmlFor="alamat-pemohon"
               className="block text-[12.5px] font-bold text-obsidian-shell"
             >
-              Nama pemohon
+              Alamat
             </label>
             <input
-              id="nama-pemohon"
+              id="alamat-pemohon"
               type="text"
-              value={namaPemohon}
-              onChange={(e) => setNamaPemohon(e.target.value)}
-              placeholder="Nama lengkap Anda"
+              value={alamat}
+              onChange={(e) => setAlamat(e.target.value)}
+              placeholder="Alamat domisili sesuai identitas"
               className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
             />
+          </div>
+
+          <div className="grid gap-3 sm:grid-cols-2">
+            <div className="space-y-1">
+              <label
+                htmlFor="tempat-surat"
+                className="block text-[12.5px] font-bold text-obsidian-shell"
+              >
+                Tempat penulisan surat
+              </label>
+              <input
+                id="tempat-surat"
+                type="text"
+                value={tempat}
+                onChange={(e) => setTempat(e.target.value)}
+                placeholder="Mis. Semarang"
+                className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              />
+            </div>
+
+            <div className="space-y-1">
+              <label
+                htmlFor="tanggal-surat"
+                className="block text-[12.5px] font-bold text-obsidian-shell"
+              >
+                Tanggal surat
+              </label>
+              <input
+                id="tanggal-surat"
+                type="date"
+                value={tanggal}
+                onChange={(e) => setTanggalOverride(e.target.value)}
+                className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell"
+              />
+            </div>
           </div>
 
           <div className="space-y-1">
@@ -237,6 +438,7 @@ export function PermohonanForm({
               onChange={(e) => setInstansiId(e.target.value)}
               className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell"
             >
+              <option value="">Pilih instansi tujuan…</option>
               {agencies.map((agency) => (
                 <option key={agency.id} value={agency.id}>
                   {agency.nama}
@@ -245,21 +447,40 @@ export function PermohonanForm({
             </select>
           </div>
 
-          <div className="space-y-1">
-            <label
-              htmlFor="nama-paket"
-              className="block text-[12.5px] font-bold text-obsidian-shell"
-            >
-              Nama paket / tahun pengadaan (opsional jika menanyakan indikator)
-            </label>
-            <input
-              id="nama-paket"
-              type="text"
-              value={namaPaket}
-              onChange={(e) => setNamaPaket(e.target.value)}
-              placeholder="Nama paket atau nomor tender yang ingin ditanyakan"
-              className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
-            />
+          <div className="grid gap-3 sm:grid-cols-2">
+            <div className="space-y-1">
+              <label
+                htmlFor="nama-paket"
+                className="block text-[12.5px] font-bold text-obsidian-shell"
+              >
+                Nama paket / tahun (opsional)
+              </label>
+              <input
+                id="nama-paket"
+                type="text"
+                value={namaPaket}
+                onChange={(e) => setNamaPaket(e.target.value)}
+                placeholder="Nama paket yang ingin ditanyakan"
+                className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              />
+            </div>
+
+            <div className="space-y-1">
+              <label
+                htmlFor="nomor-tender"
+                className="block text-[12.5px] font-bold text-obsidian-shell"
+              >
+                Nomor / ID tender (opsional)
+              </label>
+              <input
+                id="nomor-tender"
+                type="text"
+                value={nomorTender}
+                onChange={(e) => setNomorTender(e.target.value)}
+                placeholder="Nomor tender / kode RUP jika ada"
+                className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              />
+            </div>
           </div>
 
           <div className="space-y-1">
@@ -307,6 +528,27 @@ export function PermohonanForm({
             />
           </div>
 
+          <div className="space-y-1">
+            <label
+              htmlFor="cara-memperoleh"
+              className="block text-[12.5px] font-bold text-obsidian-shell"
+            >
+              Cara memperoleh informasi
+            </label>
+            <select
+              id="cara-memperoleh"
+              value={caraMemperoleh}
+              onChange={(e) => setCaraMemperoleh(e.target.value)}
+              className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell"
+            >
+              {CARA_MEMPEROLEH_OPTIONS.map((opsi) => (
+                <option key={opsi} value={opsi}>
+                  {opsi}
+                </option>
+              ))}
+            </select>
+          </div>
+
           <div className="space-y-1.5">
             <label
               htmlFor="alasan-permohonan"
@@ -328,7 +570,7 @@ export function PermohonanForm({
                     type="button"
                     aria-pressed={isSelected}
                     onClick={() => setAlasan(preset.text)}
-                    className={`min-h-[44px] rounded-[56px] px-3 py-1 text-[11.5px] font-bold transition-colors ${
+                    className={`min-h-[44px] rounded-[56px] px-3 py-1 text-[12px] font-bold transition-colors ${
                       isSelected
                         ? "bg-obsidian-shell text-pure-white"
                         : "bg-transparent text-graphite-fill hover:bg-pure-white hover:text-obsidian-shell"
@@ -366,12 +608,12 @@ export function PermohonanForm({
               <h2 className="font-display text-[19px] font-extrabold tracking-[-0.02em] text-pure-white">
                 Pratinjau Draf Surat
               </h2>
-              <span className="rounded-[56px] bg-charcoal px-3 py-1 text-[11px] font-bold text-mint-whisper">
+              <span className="rounded-[56px] bg-charcoal px-3 py-1 text-[12px] font-bold text-mint-whisper">
                 Otomatis diperbarui
               </span>
             </div>
 
-            <pre className="scroll-rail max-h-[420px] flex-1 overflow-auto whitespace-pre-wrap rounded-[14px] bg-charcoal p-4 font-sans text-[13px] font-medium leading-[1.55] text-fog-border">
+            <pre className="scroll-rail max-h-[640px] flex-1 overflow-auto whitespace-pre-wrap rounded-[14px] bg-charcoal p-4 font-sans text-[13px] font-medium leading-[1.55] text-fog-border">
               {drafTeks}
             </pre>
           </div>

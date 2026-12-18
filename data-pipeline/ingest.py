@@ -16,6 +16,7 @@ BATAS_MIRIP = 92
 TAHUN_MINIMAL = 2008
 # Bentuk badan usaha yang dipindahkan ke depan nama
 BENTUK_USAHA = ("PT", "CV", "UD", "PD", "FA")
+SINGKATAN_TETAP = {*BENTUK_USAHA, "I", "II", "III", "IV", "V", "VI"}
 
 KABUPATEN = """Cilacap Banyumas Purbalingga Banjarnegara Kebumen Purworejo Wonosobo Magelang
 Boyolali Klaten Sukoharjo Wonogiri Karanganyar Sragen Grobogan Blora Rembang Pati Kudus Jepara
@@ -94,14 +95,55 @@ def pagu_per_tender(main: pd.DataFrame, relasi: pd.DataFrame) -> pd.Series:
     return gabung.set_index("main_ocid")["planning_budget_amount_amount"]
 
 
+def rapikan_nama_vendor(nama: str) -> str:
+    """Samakan kapitalisasi nama tampilan vendor agar konsisten."""
+    teks = " ".join(nama.split())
+    teks = re.sub(r"\b(PT|CV|UD|PD|FA)\.(\s+|$)", r"\1\2", teks, flags=re.IGNORECASE)
+    hasil = []
+    for kata in teks.split():
+        bersih = kata.strip(".,")
+        atas = bersih.upper()
+        if atas in SINGKATAN_TETAP:
+            hasil.append(kata.upper().rstrip(".") if atas in BENTUK_USAHA else atas)
+        elif atas == "TBK":
+            hasil.append("Tbk")
+        elif kata.isupper() or kata.islower():
+            hasil.append(kata.capitalize())
+        else:
+            hasil.append(kata)
+    return " ".join(hasil)
+
+
+def cek_duplikat_nama_paket(tender: pd.DataFrame) -> list[dict]:
+    """Catat nama paket yang persis sama dalam (pemda, tahun) dengan ocid berbeda."""
+    if tender.empty or "nama_paket" not in tender.columns:
+        return []
+    df = tender[["ocid", "pemda", "tahun", "nama_paket"]].copy()
+    df["kunci_paket"] = df["nama_paket"].astype(str).str.strip().str.lower()
+    duplikat = []
+    for (pemda, tahun, _), kelompok in df.groupby(["pemda", "tahun", "kunci_paket"]):
+        ocids = sorted(kelompok["ocid"].astype(str).unique())
+        if len(ocids) > 1:
+            duplikat.append(
+                {
+                    "pemda": str(pemda),
+                    "tahun": int(tahun),
+                    "nama_paket": str(kelompok["nama_paket"].iloc[0]),
+                    "jumlah": len(ocids),
+                    "ocid": ocids,
+                }
+            )
+    return sorted(duplikat, key=lambda item: (item["pemda"], item["tahun"], item["nama_paket"]))
+
+
 def pilih_nama_tampilan(kontrak: pd.DataFrame) -> tuple[dict[str, str], dict[str, list[str]]]:
-    """Nama tampilan = penulisan yang paling sering (seri: urutan abjad)."""
+    """Nama tampilan = penulisan paling sering yang dirapikan kapitalisasinya."""
     nama_tampilan, digabung = {}, {}
     for kunci, kelompok in kontrak.groupby("vendor_kunci"):
         hitung = kelompok["nama_asli"].value_counts()
         # Penulisan huruf kecil semua hanya dipakai bila tidak ada pilihan lain
         terpilih = sorted(hitung.index, key=lambda nama: (nama.islower(), -hitung[nama], nama))[0]
-        nama_tampilan[kunci] = " ".join(terpilih.split())
+        nama_tampilan[kunci] = rapikan_nama_vendor(terpilih)
         if len(hitung) > 1:
             digabung[nama_tampilan[kunci]] = sorted(hitung.index)
     return nama_tampilan, digabung

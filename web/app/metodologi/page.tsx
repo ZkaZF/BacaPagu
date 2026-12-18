@@ -8,7 +8,8 @@ import {
   getMeta,
 } from "@/lib/data";
 import { formatRentangTahun, formatSumberPublik } from "@/lib/format";
-import type { IndikatorMap } from "@/lib/types";
+import { TINGKAT_COPY } from "@/lib/tingkatCopy";
+import type { IndikatorMap, TingkatPerhatian } from "@/lib/types";
 
 export const metadata: Metadata = {
   title: "Metodologi & Sumber Data",
@@ -95,6 +96,10 @@ export default function MetodologiPage() {
   const simulationAgencies = getAgencySimulationItems();
   const sumberPublik = formatSumberPublik(meta.sumber);
   const rentangTahun = formatRentangTahun(meta.tahun);
+  const tahunFokus =
+    meta.tahun_fokus ??
+    (meta.tahun.length > 0 ? Math.max(...meta.tahun) : 2023);
+  const jumlahInstansi = meta.n_instansi.toLocaleString("id-ID");
 
   const indikatorRows = INDIKATOR_DESCRIPTIONS.map((item) => {
     const cfg = indikatorConfig[item.key];
@@ -119,17 +124,17 @@ export default function MetodologiPage() {
     <main className="mx-auto max-w-[1200px] space-y-6 px-4 pb-16 pt-4 sm:space-y-8 sm:px-6 sm:pt-6">
       <section className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-2xl space-y-2">
-          <p className="text-[11.5px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+          <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
             METODOLOGI &amp; SUMBER DATA · VERSI {meta.versi_metodologi}
           </p>
           <h1 className="font-display text-[30px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[38px]">
             Cara Indikator Pola Dihitung dan Dibaca
           </h1>
           <p className="text-[14.5px] font-medium leading-[1.52] text-fog-border">
-            Radar Pola Pengadaan hanya menampilkan pola statistik yang perlu
-            dicek dan layak ditanyakan, bukan tuduhan. Ambang perhitungan
-            bersifat heuristik tim dan relatif terhadap cakupan data, bukan
-            standar hukum maupun kesimpulan pelanggaran.
+            Mulai dari versi ringkas untuk warga di bawah ini, lalu lanjut ke
+            rumus dan simulator bila ingin memeriksa detail teknisnya. Semua
+            angka hanya menandai pola yang perlu dicek dan layak ditanyakan,
+            bukan tuduhan maupun kesimpulan pelanggaran.
           </p>
         </div>
 
@@ -137,6 +142,12 @@ export default function MetodologiPage() {
           aria-label="Lompat ke bagian metodologi"
           className="no-scrollbar flex w-fit max-w-full shrink-0 items-center gap-1 overflow-x-auto rounded-[56px] bg-deep-abyss p-1"
         >
+          <a
+            href="#ringkas-warga"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-neon-pulse px-3.5 py-1.5 text-[12px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+          >
+            Versi Ringkas
+          </a>
           <a
             href="#indikator"
             className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-obsidian-shell px-3.5 py-1.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
@@ -165,6 +176,103 @@ export default function MetodologiPage() {
       </section>
 
       <section
+        id="ringkas-warga"
+        aria-labelledby="ringkas-warga-judul"
+        className="scroll-mt-24 space-y-5 rounded-[24px] bg-deep-abyss p-5 text-pure-white sm:p-7"
+      >
+        <div className="space-y-1.5 border-b border-graphite-fill/60 pb-4">
+          <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+            VERSI RINGKAS UNTUK WARGA
+          </p>
+          <h2
+            id="ringkas-warga-judul"
+            className="font-display text-[22px] font-extrabold tracking-[-0.025em] text-pure-white sm:text-[26px]"
+          >
+            Cara Cepat Memahami Skor dan Warna (Tanpa Rumus)
+          </h2>
+          <p className="max-w-3xl text-[14px] font-medium leading-[1.58] text-fog-border">
+            Untuk melihat apakah pengadaan di sebuah pemerintah daerah perlu
+            dicek lebih lanjut pada tahun {tahunFokus}, situs ini mengukur dua
+            hal sederhana lalu merangkumnya menjadi skor 0 sampai 100 dan tiga
+            warna tanda.
+          </p>
+        </div>
+
+        <div className="grid gap-4 md:grid-cols-2">
+          <div className="rounded-[18px] bg-charcoal p-4 sm:p-5">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+              1. KONSENTRASI PEMENANG (I1)
+            </p>
+            <h3 className="mt-1 font-display text-[17px] font-bold text-pure-white">
+              Apakah sebagian besar nilai tender masuk ke satu perusahaan?
+            </h3>
+            <p className="mt-2 text-[13.5px] font-medium leading-[1.58] text-fog-border">
+              Jika 1 penyedia memegang porsi nilai belanja yang sangat besar di
+              satu instansi, publik wajar mengecek apakah ada satu proyek besar
+              berkeahlian khusus atau memang persaingannya sempit.
+            </p>
+          </div>
+          <div className="rounded-[18px] bg-charcoal p-4 sm:p-5">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+              2. KONTRAK MENDEKATI HPS (I2)
+            </p>
+            <h3 className="mt-1 font-display text-[17px] font-bold text-pure-white">
+              Apakah harga kontrak berulang kali nyaris sama dengan pagu perkiraan?
+            </h3>
+            <p className="mt-2 text-[13.5px] font-medium leading-[1.58] text-fog-border">
+              Dalam lelang yang ramai peserta, harga biasanya turun bersaing.
+              Bila banyak kontrak hampir menyentuh batas HPS (99% ke atas),
+              warga patut menanyakan bagaimana HPS disusun dan berapa peserta
+              yang ikut menawar.
+            </p>
+          </div>
+        </div>
+
+        <div className="space-y-3">
+          <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+            ARTI WARNA TINGKAT PERHATIAN DAN ALASANNYA
+          </p>
+          <div className="grid gap-3 md:grid-cols-3">
+            {(["tinggi", "sedang", "rendah"] as TingkatPerhatian[]).map(
+              (level) => {
+                const info = TINGKAT_COPY[level];
+                return (
+                  <div
+                    key={level}
+                    className="flex flex-col gap-2.5 rounded-[18px] bg-charcoal p-4"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <BadgeLevel tingkat={level} />
+                      <span className="text-[12px] font-bold text-fog-border">
+                        Warna {info.warnaLabel}
+                      </span>
+                    </div>
+                    <p className="text-[13.5px] font-bold text-pure-white">
+                      {info.ringkas}
+                    </p>
+                    <p className="text-[13px] font-medium leading-[1.55] text-fog-border">
+                      {info.alasanAwam}
+                    </p>
+                  </div>
+                );
+              }
+            )}
+          </div>
+        </div>
+
+        <p className="rounded-[14px] bg-obsidian-shell px-4 py-3 text-[13px] font-medium leading-[1.55] text-fog-border">
+          <strong className="font-bold text-pure-white">Ingat:</strong> warna
+          merah atau skor tinggi adalah{" "}
+          <strong className="font-bold text-pure-white">
+            sinyal awal untuk bertanya
+          </strong>{" "}
+          (misalnya lewat surat PPID), bukan bukti adanya kesalahan. Kadang
+          sebuah daerah memang sedang membangun satu proyek besar seperti rumah
+          sakit atau jalan utama.
+        </p>
+      </section>
+
+      <section
         id="indikator"
         className="scroll-mt-24 rounded-[28px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-6 lg:rounded-[60px] lg:p-8"
       >
@@ -173,18 +281,22 @@ export default function MetodologiPage() {
             Tabel Indikator &amp; Rumus Skor
           </h2>
           <p className="text-[13px] font-semibold text-graphite-fill">
-            Parameter sinkron langsung dari konfigurasi pipeline (indikator
-            I1–I2 dan skor dihitung pada tahun fokus 2023).
+            Parameter sinkron langsung dari konfigurasi aplikasi (indikator
+            I1–I2 dan skor dihitung pada tahun fokus {tahunFokus}).
           </p>
         </div>
 
         <div className="mt-4 grid gap-3 md:grid-cols-2">
           <div className="rounded-[16px] bg-pure-white p-4">
-            <p className="text-[10.5px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
               NORMALISASI TIAP INDIKATOR (0 S.D. 1)
             </p>
             <p className="mt-1 font-mono text-[13.5px] font-semibold text-obsidian-shell">
               s_i = clamp((x_i - lo_i) / (hi_i - lo_i), 0, 1)
+            </p>
+            <p className="mt-1.5 text-[12.5px] font-semibold leading-[1.48] text-obsidian-shell">
+              Bahasa sederhana: mengubah persentase mentah menjadi skala 0
+              sampai 1 supaya tiap indikator bisa dibandingkan secara adil.
             </p>
             <p className="mt-1 text-[12.5px] font-medium leading-[1.48] text-graphite-fill">
               Jika paket kurang dari n min atau kolom kosong, indikator tidak
@@ -192,11 +304,15 @@ export default function MetodologiPage() {
             </p>
           </div>
           <div className="rounded-[16px] bg-pure-white p-4">
-            <p className="text-[10.5px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
               SKOR GABUNGAN INSTANSI (0 S.D. 100)
             </p>
             <p className="mt-1 font-mono text-[13.5px] font-semibold text-obsidian-shell">
               Skor = 100 × Σ(w_i · s_i) / Σ(w_i)
+            </p>
+            <p className="mt-1.5 text-[12.5px] font-semibold leading-[1.48] text-obsidian-shell">
+              Bahasa sederhana: rata-rata nilai indikator yang aktif, lalu
+              dikalikan 100 agar mudah dibaca dari 0 sampai 100.
             </p>
             <p className="mt-1 text-[12.5px] font-medium leading-[1.48] text-graphite-fill">
               Hanya atas indikator cukup sampel. Hanya instansi publik yang
@@ -210,7 +326,7 @@ export default function MetodologiPage() {
             <article key={row.kode} className="rounded-[20px] bg-pure-white p-5">
               <div className="flex items-start justify-between gap-3">
                 <div>
-                  <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
                     Indikator {row.kode}
                   </p>
                   <h3 className="font-display text-[18px] font-extrabold text-obsidian-shell">
@@ -218,7 +334,7 @@ export default function MetodologiPage() {
                   </h3>
                 </div>
                 <span
-                  className={`shrink-0 rounded-[56px] px-3 py-1 text-[11.5px] font-bold ${
+                  className={`shrink-0 rounded-[56px] px-3 py-1 text-[12px] font-bold ${
                     row.aktif
                       ? "bg-mint-whisper text-obsidian-shell"
                       : "bg-fog-border text-obsidian-shell"
@@ -232,7 +348,7 @@ export default function MetodologiPage() {
               </p>
               <div className="mt-3 grid grid-cols-3 gap-2 rounded-[12px] bg-mint-frost p-3 text-[12.5px]">
                 <div>
-                  <p className="text-[10.5px] font-bold uppercase text-graphite-fill">
+                  <p className="text-[12px] font-bold uppercase text-graphite-fill">
                     n min
                   </p>
                   <p className="font-display font-extrabold tabular-nums text-obsidian-shell">
@@ -240,7 +356,7 @@ export default function MetodologiPage() {
                   </p>
                 </div>
                 <div>
-                  <p className="text-[10.5px] font-bold uppercase text-graphite-fill">
+                  <p className="text-[12px] font-bold uppercase text-graphite-fill">
                     lo – hi
                   </p>
                   <p className="font-display font-extrabold tabular-nums text-obsidian-shell">
@@ -248,7 +364,7 @@ export default function MetodologiPage() {
                   </p>
                 </div>
                 <div>
-                  <p className="text-[10.5px] font-bold uppercase text-graphite-fill">
+                  <p className="text-[12px] font-bold uppercase text-graphite-fill">
                     Bobot
                   </p>
                   <p className="font-display font-extrabold tabular-nums text-obsidian-shell">
@@ -271,7 +387,7 @@ export default function MetodologiPage() {
               Tabel parameter indikator pola pengadaan I1 sampai I4
             </caption>
             <thead>
-              <tr className="border-b border-fog-border bg-mint-frost/70 text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+              <tr className="border-b border-fog-border bg-mint-frost/70 text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
                 <th scope="col" className="px-4 py-2.5">
                   Kode
                 </th>
@@ -397,10 +513,10 @@ export default function MetodologiPage() {
             <p className="text-[14px] font-medium leading-[1.6] text-fog-border">
               <span className="font-bold text-pure-white">Snapshot aktif:</span>{" "}
               {sumberPublik} · Versi data {meta.versi_data} · Cakupan{" "}
-              {meta.cakupan} ({meta.n_instansi} pemda,{" "}
+              {meta.cakupan} ({jumlahInstansi} pemda,{" "}
               {meta.n_paket.toLocaleString("id-ID")} paket
               {rentangTahun ? `, rentang ${rentangTahun}` : ""}; indikator &amp;
-              skor pada tahun fokus 2023).
+              skor pada tahun fokus {tahunFokus}).
             </p>
             <div className="rounded-[14px] bg-charcoal p-4 text-[13.5px] font-medium leading-[1.6] text-fog-border">
               <p className="font-display font-bold text-pure-white">
@@ -408,25 +524,26 @@ export default function MetodologiPage() {
               </p>
               <ul className="mt-2 list-disc space-y-1.5 pl-4">
                 <li>
-                  Data mencakup 36 pemerintah daerah di Jawa Tengah pada rentang
-                  2019–2023 (22.762 paket bersih; arsip 2024–2025 pada sumber
-                  yang diunduh tidak memuat tender pemda Jawa Tengah) dan tidak
-                  mencakup seluruh Indonesia. Indikator I1–I2, skor instansi,
+                  Data mencakup {jumlahInstansi} pemerintah daerah di{" "}
+                  {meta.cakupan}
+                  {rentangTahun ? ` pada rentang ${rentangTahun}` : ""} (
+                  {meta.n_paket.toLocaleString("id-ID")} paket bersih) dan tidak
+                  mencakup seluruh Indonesia. Indikator aktif, skor instansi,
                   tingkat perhatian, serta penanda hubungan dominan pada graf
-                  dihitung khusus dari tahun fokus 2023 (3.154 paket; satu-satunya
-                  tahun dengan pagu RUP lengkap dan telah diaudit), sedangkan
-                  total paket, nilai kontrak, tren tahunan, 5 penyedia teratas,
-                  dan nilai relasi graf mencakup gabungan 2019–2023.
+                  dihitung khusus dari tahun fokus {tahunFokus} (tahun dengan
+                  pagu RUP paling lengkap dan telah diaudit), sedangkan total
+                  paket, nilai kontrak, tren tahunan, 5 penyedia teratas, dan
+                  nilai relasi graf mencakup gabungan{" "}
+                  {rentangTahun ?? `tahun ${tahunFokus}`}.
                 </li>
                 <li>
-                  Kelengkapan arsip sumber antartahun tidak seragam: berkas 2019
+                  Kelengkapan arsip sumber antartahun tidak seragam: berkas awal
                   tidak memuat kolom pagu RUP (cek HPS melebihi pagu RUP
-                  dilewati), pagu RUP hanya terisi pada sekitar 10,5% baris 2020
-                  dan 45% baris 2021–2022, tahun 2020 tidak memuat paket Kab.
-                  Kebumen, serta 7 pemda memiliki jumlah paket 2023 jauh lebih
-                  sedikit dibanding 2019–2022. Perbedaan angka tren tahunan
-                  dapat dipengaruhi kelengkapan arsip sumber, bukan otomatis
-                  perubahan belanja nyata.
+                  dilewati), sebagian tahun hanya memiliki sebagian kecil pagu
+                  RUP, dan beberapa pemda memiliki jumlah paket tahun fokus{" "}
+                  {tahunFokus} jauh lebih sedikit dibanding tahun sebelumnya.
+                  Perbedaan angka tren tahunan dapat dipengaruhi kelengkapan
+                  arsip sumber, bukan otomatis perubahan belanja nyata.
                 </li>
                 <li>
                   Kolom jumlah peserta tidak tersedia pada arsip OCDS Opentender
@@ -442,12 +559,11 @@ export default function MetodologiPage() {
                     Pemenang Berkontrak
                   </span>{" "}
                   (Harga Negosiasi, hasil Reverse Auction, atau pergantian
-                  pemenang) di portal LPSE setempat. Audit dua putaran terhadap
-                  40 paket sampel acak 2023 menunjukkan selisih negosiasi hingga
-                  3,5% serta 1 perbedaan pemenang berkontrak; audit awal 12
-                  paket 2019–2022 mencatat selisih hingga 7,4% pada paket Reverse
-                  Auction serta 5 paket tanpa data Pemenang Berkontrak di LPSE.
-                  Seluruh nilai ditampilkan apa adanya dari sumber.
+                  pemenang) di portal LPSE setempat. Audit sampel acak terhadap
+                  paket tahun fokus {tahunFokus} dan tahun sebelumnya mencatat
+                  adanya selisih negosiasi maupun perbedaan pemenang berkontrak
+                  pada sebagian paket. Seluruh nilai ditampilkan apa adanya dari
+                  sumber.
                 </li>
                 <li>
                   Normalisasi nama penyedia hanya menyatukan variasi huruf
@@ -470,18 +586,25 @@ export default function MetodologiPage() {
             </div>
             <p className="text-[14px] font-medium leading-[1.6] text-fog-border">
               <span className="font-bold text-pure-white">Koreksi data:</span>{" "}
-              Bila terdapat ketidakcocokan angka dengan dokumen resmi instansi
-              atau LPSE, sampaikan laporan koreksi melalui{" "}
+              Bila terdapat perbedaan angka dengan dokumen resmi instansi atau
+              portal LPSE, silakan lakukan konfirmasi langsung ke instansi
+              terkait melalui{" "}
+              <Link
+                href="/permohonan"
+                className="font-bold text-mint-whisper underline underline-offset-4 hover:text-pure-white"
+              >
+                Generator Draf Permohonan PPID
+              </Link>{" "}
+              atau periksa arsip sumber terbuka di{" "}
               <a
-                href="https://github.com/ZkaZF/BacaPagu/issues"
+                href="https://data.open-contracting.org/en/publication/101"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-bold text-mint-whisper underline underline-offset-4 hover:text-pure-white"
               >
-                Issues repositori BacaPagu
+                publikasi OCDS Opentender
               </a>{" "}
-              dengan menyertakan kode tender dan tautan sumber resmi untuk
-              verifikasi ulang.
+              dengan menyertakan nomor tender dan dokumen resminya.
             </p>
             <div className="rounded-[14px] bg-charcoal p-4 text-[13px] text-fog-border">
               <p className="font-display font-bold text-pure-white">
@@ -533,6 +656,7 @@ export default function MetodologiPage() {
       <ThresholdSimulator
         agencies={simulationAgencies}
         indikatorConfig={indikatorConfig}
+        tahunFokus={tahunFokus}
       />
     </main>
   );

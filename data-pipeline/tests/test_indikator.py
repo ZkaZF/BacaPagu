@@ -56,3 +56,12 @@ def test_rasio_dekat_hps_dibaca_dari_config():
     assert hitung_indikator(tender, kontrak, CONFIG)["rasio_hps"]["nilai"] == 0.5
     longgar = {**CONFIG, "rasio_hps": {**CONFIG["rasio_hps"], "rasio_dekat": 0.98}}
     assert hitung_indikator(tender, kontrak, longgar)["rasio_hps"]["nilai"] == 1.0
+
+
+def test_flag_aktif_di_config_mematikan_indikator():
+    nonaktif_i2 = {**CONFIG, "rasio_hps": {**CONFIG["rasio_hps"], "aktif": False}}
+    hasil = hitung_indikator(*contoh(20, dekat=18, besar=6), nonaktif_i2)
+    assert hasil["rasio_hps"]["status"] == "data_tidak_tersedia"
+    assert hasil["konsentrasi"]["status"] == "ok"
+    skor, _ = skor_instansi(hasil, nonaktif_i2)
+    assert skor == 14
