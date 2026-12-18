@@ -236,9 +236,7 @@ def susun_graf(
     graf.add_nodes_from(node["id"] for node in nodes)
     graf.add_edges_from((edge["source"], edge["target"]) for edge in edges)
     posisi_spring = nx.spring_layout(graf, seed=SEED, iterations=100, scale=1000)
-    posisi_awal = {
-        nid: (float(coord[0]), float(coord[1])) for nid, coord in posisi_spring.items()
-    }
+    posisi_awal = {nid: (float(coord[0]), float(coord[1])) for nid, coord in posisi_spring.items()}
     posisi = hitung_posisi_terstruktur(nodes, edges, posisi_awal)
     for node in nodes:
         x, y = posisi[node["id"]]
