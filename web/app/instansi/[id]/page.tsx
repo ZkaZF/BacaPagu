@@ -30,7 +30,6 @@ import { INDIKATOR_META, INDIKATOR_ORDER } from "@/lib/indikatorMeta";
 import {
   getScorePctBarClass,
   getTingkatAlasanAwam,
-  getTingkatBarClass,
 } from "@/lib/tingkatCopy";
 
 export function generateStaticParams() {
@@ -99,23 +98,21 @@ export default async function InstansiDetailPage({
   const maxYearNilai = Math.max(...perTahunSorted.map((y) => y.nilai), 1);
 
   return (
-    <main className="print-sheet mx-auto max-w-[1200px] space-y-10 px-4 pb-20 pt-4 sm:space-y-12 sm:px-6 sm:pt-6">
+    <main className="print-sheet mx-auto max-w-[1200px] space-y-8 px-4 pb-16 pt-5 sm:space-y-10 sm:px-6 sm:pt-7">
       <PrintHeader
         judul={`Ringkasan ${agency.nama}`}
         sumber={formatSumberPublik(meta.sumber)}
         versiData={meta.versi_data}
         versiMetodologi={meta.versi_metodologi}
       />
-      <section
-        id="ringkasan"
-        className="flex scroll-mt-24 flex-col space-y-5"
-      >
+      {/* Ringkasan Instansi & Posisi Relatif */}
+      <section id="ringkasan" className="scroll-mt-24 space-y-5">
         <nav aria-label="Breadcrumb" className="no-print print:hidden">
-          <ol className="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-fog-border">
+          <ol className="flex flex-wrap items-center gap-2 text-[13px] font-medium text-graphite">
             <li>
               <Link
                 href="/"
-                className="inline-flex min-h-[44px] items-center hover:text-pure-white hover:underline"
+                className="inline-flex min-h-[44px] items-center hover:text-pure-black hover:underline"
               >
                 Beranda
               </Link>
@@ -124,13 +121,13 @@ export default async function InstansiDetailPage({
             <li>
               <Link
                 href="/instansi"
-                className="inline-flex min-h-[44px] items-center hover:text-pure-white hover:underline"
+                className="inline-flex min-h-[44px] items-center hover:text-pure-black hover:underline"
               >
                 Peringkat Instansi
               </Link>
             </li>
             <li aria-hidden="true">/</li>
-            <li aria-current="page" className="font-bold text-pure-white">
+            <li aria-current="page" className="font-semibold text-pure-black">
               {agency.nama}
             </li>
           </ol>
@@ -148,97 +145,102 @@ export default async function InstansiDetailPage({
             <div className="min-w-0 space-y-2.5">
               <div className="flex flex-wrap items-center gap-2.5">
                 <BadgeLevel tingkat={agency.tingkat} />
-                <span className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
-                  {isSample ? "DATA CONTOH · " : ""}
+                <span className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
+                  {isSample ? "DATA CONTOH / " : ""}
                   {agency.wilayah ?? meta.cakupan}
                 </span>
               </div>
-              <h1 className="break-words font-display text-[32px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[44px]">
+              <h1 className="break-words font-display text-[32px] font-normal leading-[1.16] tracking-[-0.02em] text-pure-black sm:text-[42px]">
                 {agency.nama}
               </h1>
             </div>
           </div>
 
-          <div className="no-print flex flex-wrap gap-2.5 print:hidden">
+          <div className="no-print flex flex-wrap gap-2 print:hidden">
             <Link
               href={`/permohonan?instansi=${encodeURIComponent(agency.id)}`}
-              className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[56px] bg-neon-pulse px-6 py-3 text-[14px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+              className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[2px] bg-pure-black px-5 py-2.5 text-[14px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
             >
               Buat Draf PPID
             </Link>
             <Link
               href={`/graf?node=${encodeURIComponent(agency.id)}`}
-              className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-5 py-3 text-[14px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+              className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[2px] border border-mist bg-white px-4 py-2.5 text-[14px] font-medium text-pure-black transition-colors hover:border-pure-black"
             >
               Lihat Graf Instansi
             </Link>
             <Link
               href={`/bandingkan?a=${encodeURIComponent(agency.id)}`}
-              className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-5 py-3 text-[14px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+              className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[2px] border border-mist bg-white px-4 py-2.5 text-[14px] font-medium text-pure-black transition-colors hover:border-pure-black"
             >
               Bandingkan
+            </Link>
+            <Link
+              href="/metodologi"
+              className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[2px] border border-mist bg-white px-4 py-2.5 text-[14px] font-medium text-pure-black transition-colors hover:border-pure-black"
+            >
+              Metodologi
             </Link>
           </div>
         </div>
 
-        <div className="no-print flex flex-wrap items-center justify-between gap-3 border-y border-graphite-fill/50 py-3 print:hidden">
+        <div className="no-print flex flex-col gap-3 border-y border-mist py-3 sm:flex-row sm:items-center sm:justify-between print:hidden">
           <nav
             aria-label="Lompat ke bagian halaman instansi"
-            className="scroll-rail flex items-center gap-1.5 overflow-x-auto"
+            className="grid grid-cols-2 gap-1 rounded-[2px] border border-mist bg-white p-1 sm:flex sm:flex-wrap sm:items-center"
           >
             <a
               href="#indikator-temuan"
-              className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-deep-abyss px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] px-3 py-2 text-center text-[12.5px] font-medium text-pure-black transition-colors hover:bg-glacier-tint sm:justify-start sm:text-[13px]"
             >
-              Indikator
+              Indikator I1-I4
             </a>
             <a
               href="#penyedia-teratas"
-              className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-deep-abyss px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] px-3 py-2 text-center text-[12.5px] font-medium text-pure-black transition-colors hover:bg-glacier-tint sm:justify-start sm:text-[13px]"
             >
-              5 Penyedia
+              5 Penyedia Teratas
             </a>
             <a
               href="#tren-tahunan"
-              className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-deep-abyss px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] px-3 py-2 text-center text-[12.5px] font-medium text-pure-black transition-colors hover:bg-glacier-tint sm:justify-start sm:text-[13px]"
             >
               Tren Tahunan
             </a>
             <a
               href="#paket-terbesar"
-              className="inline-flex min-h-[44px] shrink-0 items-center rounded-[56px] bg-deep-abyss px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-neon-pulse hover:text-obsidian-shell"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] px-3 py-2 text-center text-[12.5px] font-medium text-pure-black transition-colors hover:bg-glacier-tint sm:justify-start sm:text-[13px]"
             >
               Paket Terbesar
             </a>
           </nav>
-
           <ShareActions />
         </div>
 
         <div
           role="note"
-          className="rounded-[16px] bg-deep-abyss px-5 py-4 text-[14px] font-medium leading-[1.58] text-fog-border"
+          className="print-avoid-break rounded-[2px] border border-mist border-l-2 border-l-pure-black bg-white px-4 py-3 text-[13.5px] font-normal leading-[1.55] text-graphite"
         >
-          <p className="text-pure-white">
-            <span className="font-bold">
+          <p>
+            <span className="font-semibold text-pure-black">
               Mengapa instansi ini bertanda{" "}
               {agency.tingkat === "tinggi"
-                ? "Tinggi (Merah)"
+                ? "Tinggi"
                 : agency.tingkat === "sedang"
-                  ? "Sedang (Kuning)"
+                  ? "Sedang"
                   : agency.tingkat === "rendah"
-                    ? "Rendah (Biru)"
+                    ? "Rendah"
                     : "Data belum cukup"}
               ?
             </span>{" "}
             {getTingkatAlasanAwam(agency.tingkat)}
           </p>
-          <p className="mt-1.5 text-[13px] text-fog-border">
-            Catatan: Tanda ini hanya membantu warga memilih hal yang layak dicek
-            dan ditanyakan, bukan tuduhan pelanggaran.{" "}
+          <p className="mt-1 text-[13px] text-iron">
+            Catatan: Tanda ini hanya menunjukkan pola statistik yang perlu dicek
+            dan layak ditanyakan, bukan tuduhan pelanggaran.{" "}
             <Link
               href="/metodologi"
-              className="font-bold text-mint-whisper underline underline-offset-4 hover:text-pure-white"
+              className="font-semibold text-pure-black underline decoration-ash underline-offset-4 hover:decoration-pure-black"
             >
               Pelajari cara hitungnya di Metodologi
             </Link>
@@ -246,82 +248,83 @@ export default async function InstansiDetailPage({
           </p>
         </div>
 
-        <div className="space-y-4 rounded-[20px] bg-deep-abyss p-6">
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-            <div className="rounded-[14px] bg-charcoal p-4">
-              <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
+        {/* Panel Telemetri Gelap Obsidian */}
+        <div className="space-y-4 rounded-[2px] border border-graphite bg-obsidian p-5 text-white">
+          <div className="print-avoid-break grid grid-cols-2 gap-3 md:grid-cols-4">
+            <div className="rounded-[2px] border border-graphite bg-[#222222] p-4">
+              <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-mist">
                 SKOR POLA
               </p>
-              <p className="mt-1 font-display text-[30px] font-extrabold tracking-[-0.03em] tabular-nums text-neon-pulse">
+              <p className="mt-1 font-sans text-[28px] font-bold tracking-[-0.02em] tabular-nums text-white">
                 {agency.skor !== null ? agency.skor : "Belum cukup"}
                 {agency.skor !== null && (
-                  <span className="text-[14px] font-bold text-fog-border">
+                  <span className="text-[14px] font-medium text-mist">
                     {" "}
                     / 100
                   </span>
                 )}
               </p>
-              <p className="mt-1 text-[12px] font-semibold text-fog-border">
+              <p className="mt-1 text-[12px] font-normal text-mist">
                 Tahun fokus {tahunFokus}
               </p>
             </div>
-            <div className="rounded-[14px] bg-charcoal p-4">
-              <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
+            <div className="rounded-[2px] border border-graphite bg-[#222222] p-4">
+              <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-mist">
                 TOTAL NILAI KONTRAK
               </p>
-              <p className="mt-1 font-display text-[24px] font-extrabold tracking-[-0.02em] tabular-nums text-pure-white">
+              <p className="mt-1 whitespace-nowrap font-sans text-[17.5px] font-bold tracking-[-0.015em] tabular-nums text-white sm:text-[22px]">
                 {formatRupiahRingkas(agency.total_nilai)}
               </p>
               {rentangTahun && (
-                <p className="mt-1 text-[12px] font-semibold text-fog-border">
+                <p className="mt-1 text-[12px] font-normal text-mist">
                   Akumulasi {rentangTahun}
                 </p>
               )}
             </div>
-            <div className="rounded-[14px] bg-charcoal p-4">
-              <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
+            <div className="rounded-[2px] border border-graphite bg-[#222222] p-4">
+              <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-mist">
                 JUMLAH PAKET
               </p>
-              <p className="mt-1 font-display text-[24px] font-extrabold tracking-[-0.02em] tabular-nums text-pure-white">
+              <p className="mt-1 whitespace-nowrap font-sans text-[17.5px] font-bold tracking-[-0.015em] tabular-nums text-white sm:text-[22px]">
                 {agency.n_paket.toLocaleString("id-ID")}
               </p>
               {rentangTahun && (
-                <p className="mt-1 text-[12px] font-semibold text-fog-border">
+                <p className="mt-1 text-[12px] font-normal text-mist">
                   Akumulasi {rentangTahun}
                 </p>
               )}
             </div>
-            <div className="rounded-[14px] bg-charcoal p-4">
-              <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
+            <div className="rounded-[2px] border border-graphite bg-[#222222] p-4">
+              <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-mist">
                 PENYEDIA TERATAS
               </p>
-              <p className="mt-1 font-display text-[24px] font-extrabold tracking-[-0.02em] tabular-nums text-pure-white">
+              <p className="mt-1 whitespace-nowrap font-sans text-[17.5px] font-bold tracking-[-0.015em] tabular-nums text-white sm:text-[22px]">
                 {agency.top_vendor.length} penyedia
               </p>
               {rentangTahun && (
-                <p className="mt-1 text-[12px] font-semibold text-fog-border">
+                <p className="mt-1 text-[12px] font-normal text-mist">
                   Akumulasi {rentangTahun}
                 </p>
               )}
             </div>
           </div>
 
-          <div className="rounded-[14px] bg-charcoal px-4 py-3.5">
+          <div className="print-avoid-break rounded-[2px] border border-graphite bg-[#222222] px-4 py-4">
             <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
               <div className="min-w-0 space-y-1">
-                <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
+                <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-mist">
                   POSISI DIBANDING {scorePosition.entitasLabel.toUpperCase()}{" "}
                   LAIN
                 </p>
                 {scorePosition.skor !== null &&
                 scorePosition.otherScored > 0 ? (
-                  <p className="text-[14px] font-medium leading-[1.5] text-pure-white">
+                  <p className="text-[14px] font-normal leading-[1.55] text-white">
                     Skor{" "}
-                    <span className="font-display font-extrabold tabular-nums text-neon-pulse">
+                    <span className="font-sans font-bold tabular-nums text-glacier-tint">
                       {scorePosition.skor}
                     </span>
                     , lebih tinggi dari{" "}
-                    <span className="font-bold tabular-nums text-pure-white">
+                    <span className="font-semibold tabular-nums text-white">
                       {scorePosition.lowerCount} dari{" "}
                       {scorePosition.otherScored}
                     </span>{" "}
@@ -332,33 +335,33 @@ export default async function InstansiDetailPage({
                     {scorePosition.median !== null && (
                       <>
                         {" "}
-                        · Median cakupan:{" "}
-                        <span className="font-bold tabular-nums text-mint-whisper">
+                        | Median cakupan:{" "}
+                        <span className="font-semibold tabular-nums text-glacier-tint">
                           {formatSkorStat(scorePosition.median)}
                         </span>
                       </>
                     )}
                   </p>
                 ) : scorePosition.skor !== null ? (
-                  <p className="text-[14px] font-medium leading-[1.5] text-pure-white">
+                  <p className="text-[14px] font-normal leading-[1.55] text-white">
                     Skor{" "}
-                    <span className="font-display font-extrabold tabular-nums text-neon-pulse">
+                    <span className="font-sans font-bold tabular-nums text-glacier-tint">
                       {scorePosition.skor}
                     </span>{" "}
                     (satu-satunya {scorePosition.entitasLabel} berskor pada
                     cakupan ini).
                   </p>
                 ) : (
-                  <p className="text-[14px] font-medium leading-[1.5] text-fog-border">
+                  <p className="text-[14px] font-normal leading-[1.55] text-mist">
                     Skor belum dapat dibandingkan karena sampel tahun fokus{" "}
                     {tahunFokus} belum cukup
                     {scorePosition.median !== null &&
                     scorePosition.totalScored > 0 ? (
                       <>
                         {" "}
-                        · Median {scorePosition.totalScored}{" "}
+                        | Median {scorePosition.totalScored}{" "}
                         {scorePosition.entitasLabel} berskor:{" "}
-                        <span className="font-bold tabular-nums text-mint-whisper">
+                        <span className="font-semibold tabular-nums text-glacier-tint">
                           {formatSkorStat(scorePosition.median)}
                         </span>
                       </>
@@ -370,9 +373,9 @@ export default async function InstansiDetailPage({
               </div>
 
               {scorePosition.totalScored > 0 && (
-                <div className="shrink-0 text-[12px] font-semibold tabular-nums text-fog-border sm:text-right">
+                <div className="shrink-0 text-[12.5px] font-medium tabular-nums text-mist sm:text-right">
                   {scorePosition.rank !== null && (
-                    <p className="font-bold text-pure-white">
+                    <p className="font-semibold text-white">
                       Peringkat #{scorePosition.rank} dari{" "}
                       {scorePosition.totalScored} {scorePosition.entitasLabel}{" "}
                       berskor
@@ -381,10 +384,10 @@ export default async function InstansiDetailPage({
                   {scorePosition.minScore !== null &&
                     scorePosition.maxScore !== null && (
                       <p>
-                        Rentang {scorePosition.minScore}–
+                        Rentang {scorePosition.minScore}-
                         {scorePosition.maxScore}
                         {scorePosition.unscoredCount > 0
-                          ? ` · ${scorePosition.unscoredCount} belum cukup sampel`
+                          ? ` | ${scorePosition.unscoredCount} belum cukup sampel`
                           : ""}
                       </p>
                     )}
@@ -395,13 +398,19 @@ export default async function InstansiDetailPage({
             {scorePosition.skor !== null &&
               scorePosition.median !== null &&
               scorePosition.otherScored > 0 && (
-                <div className="mt-3 space-y-1">
+                <div className="mt-3 space-y-1.5">
                   <div
                     aria-hidden="true"
-                    className="relative h-2 w-full rounded-[56px] bg-deep-abyss"
+                    className="print-bar-track relative h-2.5 w-full rounded-[2px] border border-graphite bg-obsidian"
                   >
                     <div
-                      className={`print-bar h-full rounded-[56px] ${getTingkatBarClass(agency.tingkat)}`}
+                      className={`print-bar h-full rounded-[2px] ${
+                        agency.tingkat === "tinggi"
+                          ? "bg-white"
+                          : agency.tingkat === "sedang"
+                            ? "bg-signal-blue"
+                            : "bg-steel"
+                      }`}
                       style={{
                         width:
                           scorePosition.skor === 0
@@ -410,16 +419,16 @@ export default async function InstansiDetailPage({
                       }}
                     />
                     <span
-                      className="absolute -top-0.5 h-3 w-0.5 rounded-full bg-pure-white"
+                      className="print-median-marker absolute -top-0.5 h-3.5 w-0.5 bg-glacier-tint"
                       style={{
                         left: `${Math.min(Math.max(scorePosition.median, 1), 99)}%`,
                       }}
                     />
                   </div>
-                  <div className="flex flex-wrap items-center justify-between gap-2 text-[12px] font-semibold tabular-nums text-fog-border">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-[12px] font-medium tabular-nums text-mist">
                     <span>0</span>
                     <span>
-                      Garis putih: median (
+                      Penanda vertikal: median (
                       {formatSkorStat(scorePosition.median)})
                     </span>
                     <span>100</span>
@@ -430,22 +439,23 @@ export default async function InstansiDetailPage({
         </div>
       </section>
 
+      {/* Kartu Indikator Terang */}
       <section
         id="indikator-temuan"
-        className="scroll-mt-28 rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-10 lg:rounded-[60px]"
+        className="scroll-mt-24 rounded-[2px] border border-mist bg-white p-5 text-obsidian sm:p-7 print:p-4"
       >
-        <div className="space-y-2 border-b border-fog-border pb-6">
-          <h2 className="font-display text-[26px] font-extrabold leading-[1.12] tracking-[-0.03em] text-obsidian-shell sm:text-[34px]">
+        <div className="print-keep-with-next space-y-2 border-b border-mist pb-5 print:pb-3">
+          <h2 className="font-display text-[26px] font-normal leading-[1.2] tracking-[-0.015em] text-pure-black sm:text-[32px]">
             Ringkasan Indikator &amp; Kemungkinan Penjelasan Lain
           </h2>
-          <p className="text-[15px] font-medium leading-[1.58] text-graphite-fill">
+          <p className="text-[15px] font-normal leading-[1.55] text-iron">
             Setiap indikator (dihitung dari paket tahun fokus {tahunFokus})
             menampilkan angka statistik, ambang perhitungan, kemungkinan
             penjelasan lain yang wajar, serta pertanyaan tindak lanjut. Baca
             rumus lengkap di{" "}
             <Link
               href="/metodologi"
-              className="font-bold text-obsidian-shell underline decoration-graphite-fill underline-offset-4 hover:decoration-obsidian-shell"
+              className="font-semibold text-pure-black underline decoration-ash underline-offset-4 hover:decoration-pure-black"
             >
               halaman Metodologi
             </Link>
@@ -453,13 +463,13 @@ export default async function InstansiDetailPage({
           </p>
         </div>
 
-        <div className="mt-8 grid gap-6 md:grid-cols-2">
+        <div className="mt-6 grid gap-5 md:grid-cols-2 print:mt-3 print:block print:space-y-4">
           {activeIndikatorKeys.map((key) => {
             const item = agency.indikator[key];
             const info = INDIKATOR_META[key];
             const cfg = indikatorConfig[key];
             const copy = penjelasanConfig[key];
-            const ambangLabel = `ambang ${Math.round(cfg.lo * 100)}%–${Math.round(cfg.hi * 100)}%`;
+            const ambangLabel = `lo ${Math.round(cfg.lo * 100)}% - hi ${Math.round(cfg.hi * 100)}%`;
             const polaText = copy?.pola ?? info.pola;
             const mengapaText = copy?.mengapa ?? info.mengapa;
             const penjelasanLainList = copy?.penjelasan_lain ?? [
@@ -473,19 +483,20 @@ export default async function InstansiDetailPage({
             return (
               <article
                 key={key}
-                className="flex flex-col justify-between rounded-[20px] border border-fog-border bg-pure-white p-6"
+                className="flex flex-col justify-between rounded-[2px] border border-mist bg-white p-5 print:block print:p-3.5"
               >
-                <div className="space-y-4">
+                <div className="space-y-4 print:space-y-2.5">
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div className="min-w-0">
-                      <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-                        INDIKATOR {info.kode} · {item.n} paket ({ambangLabel})
+                      <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+                        INDIKATOR {info.kode} / n = {item.n} (min {cfg.n_min}),{" "}
+                        {ambangLabel}
                       </p>
-                      <h3 className="mt-1 font-display text-[21px] font-extrabold tracking-[-0.02em] text-obsidian-shell">
+                      <h3 className="mt-1 font-sans text-[19px] font-bold text-pure-black">
                         {info.judul}
                       </h3>
                       {key === "rasio_hps" && (
-                        <p className="text-[13px] font-medium text-graphite-fill">
+                        <p className="text-[13px] font-normal text-iron">
                           <GlossaryTerm
                             term="HPS"
                             label="Apa itu HPS?"
@@ -496,14 +507,14 @@ export default async function InstansiDetailPage({
                     </div>
 
                     <span
-                      className={`shrink-0 rounded-[56px] px-3.5 py-1.5 font-display text-[13.5px] font-extrabold tabular-nums ${
+                      className={`shrink-0 rounded-[2px] border px-3 py-1 font-sans text-[13.5px] font-bold tabular-nums ${
                         isOk
                           ? scorePct >= 67
-                            ? "bg-alert-red text-pure-white"
+                            ? "print-badge-dark border-pure-black bg-obsidian text-white"
                             : scorePct >= 34
-                              ? "bg-signal-yellow text-obsidian-shell"
-                              : "bg-calm-blue text-pure-white"
-                          : "bg-fog-border text-obsidian-shell"
+                              ? "border-signal-blue/45 bg-glacier-tint text-obsidian"
+                              : "border-mist bg-paper text-graphite"
+                          : "border-mist bg-cloud text-iron"
                       }`}
                     >
                       {isOk && item.nilai !== null
@@ -515,63 +526,69 @@ export default async function InstansiDetailPage({
                   </div>
 
                   {isOk && (
-                    <div className="space-y-1">
+                    <div
+                      aria-hidden="true"
+                      className="print-bar-track h-2 w-full overflow-hidden rounded-[2px] border border-mist bg-paper"
+                    >
                       <div
-                        aria-hidden="true"
-                        className="h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
-                      >
-                        <div
-                          className={`h-full rounded-[56px] ${getScorePctBarClass(scorePct)}`}
-                          style={{
-                            width:
-                              scorePct === 0
-                                ? "0%"
-                                : `${Math.min(Math.max(scorePct, 2), 100)}%`,
-                          }}
-                        />
-                      </div>
+                        className={`print-bar h-full rounded-[2px] ${getScorePctBarClass(scorePct)}`}
+                        style={{
+                          width:
+                            scorePct === 0
+                              ? "0%"
+                              : `${Math.min(Math.max(scorePct, 2), 100)}%`,
+                        }}
+                      />
                     </div>
                   )}
 
                   {isOk ? (
-                    <div className="space-y-3 text-[14px]">
-                      <div className="rounded-[12px] bg-mint-frost p-4 space-y-2">
-                        <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-                          APA POLANYA &amp; MENGAPA PERLU DICEK
+                    <div className="space-y-3 text-[14px] print:space-y-2 print:text-[13px]">
+                      <span className="inline-flex w-fit rounded-[2px] border border-signal-blue/40 bg-glacier-tint px-2.5 py-1 text-[12px] font-medium text-obsidian">
+                        {penjelasanUmum.label_temuan}
+                      </span>
+                      <div className="print-avoid-break rounded-[2px] border border-mist bg-paper p-3.5 print:p-2.5">
+                        <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+                          APA POLANYA
                         </p>
-                        <p className="font-medium leading-[1.58] text-obsidian-shell">
+                        <p className="mt-1 font-normal leading-[1.55] text-obsidian print:leading-[1.45]">
                           {polaText}
                         </p>
-                        <p className="font-medium leading-[1.58] text-graphite-fill">
+                      </div>
+                      <div className="print-avoid-break rounded-[2px] border border-mist bg-paper p-3.5 print:p-2.5">
+                        <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+                          MENGAPA DILIHAT
+                        </p>
+                        <p className="mt-1 font-normal leading-[1.55] text-obsidian print:leading-[1.45]">
                           {mengapaText}
                         </p>
                       </div>
-                      <div className="rounded-[12px] bg-mint-frost p-4">
-                        <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-                          KEMUNGKINAN PENJELASAN WAJAR
+                      <div className="print-avoid-break rounded-[2px] border border-mist bg-paper p-3.5 print:p-2.5">
+                        <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+                          KEMUNGKINAN PENJELASAN LAIN
                         </p>
                         {penjelasanLainList.length === 1 ? (
-                          <p className="mt-1 font-medium leading-[1.58] text-obsidian-shell">
+                          <p className="mt-1 font-normal leading-[1.55] text-obsidian print:leading-[1.45]">
                             {penjelasanLainList[0]}
                           </p>
                         ) : (
-                          <ul className="mt-1.5 list-disc space-y-1.5 pl-4 font-medium leading-[1.58] text-obsidian-shell">
+                          <ul className="mt-1 list-disc space-y-1.5 pl-4 font-normal leading-[1.55] text-obsidian print:space-y-1 print:leading-[1.42]">
                             {penjelasanLainList.map((teks, idx) => (
                               <li key={idx}>{teks}</li>
                             ))}
                           </ul>
                         )}
                       </div>
-                      <div className="rounded-[12px] bg-mint-frost p-4">
-                        <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                      <div className="print-avoid-break rounded-[2px] border border-mist bg-paper p-3.5 print:p-2.5">
+                        <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
                           HAL YANG BISA DITANYAKAN
                         </p>
                         {pertanyaanList.length === 1 ? (
-                          <p className="mt-1 font-medium leading-[1.58] text-obsidian-shell">
+                          <p className="mt-1 font-normal leading-[1.55] text-obsidian print:leading-[1.45]">
                             {pertanyaanList[0]}
                           </p>
                         ) : (
-                          <ul className="mt-1.5 list-disc space-y-1.5 pl-4 font-medium leading-[1.58] text-obsidian-shell">
+                          <ul className="mt-1 list-disc space-y-1.5 pl-4 font-normal leading-[1.55] text-obsidian print:space-y-1 print:leading-[1.42]">
                             {pertanyaanList.map((teks, idx) => (
                               <li key={idx}>{teks}</li>
                             ))}
@@ -581,7 +598,7 @@ export default async function InstansiDetailPage({
                           <Link
                             href={`/permohonan?instansi=${encodeURIComponent(agency.id)}&indikator=${encodeURIComponent(key)}`}
                             aria-label={`Tanyakan indikator ${info.judul} lewat generator draf PPID`}
-                            className="inline-flex min-h-[44px] items-center justify-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+                            className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] bg-pure-black px-4 py-2 text-[13px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
                           >
                             Tanyakan ini
                           </Link>
@@ -589,7 +606,7 @@ export default async function InstansiDetailPage({
                       </div>
                     </div>
                   ) : (
-                    <div className="rounded-[12px] bg-mint-frost p-4 text-[14px] font-medium leading-[1.6] text-graphite-fill">
+                    <div className="rounded-[2px] border border-mist bg-paper p-4 text-[14px] font-normal leading-[1.58] text-iron">
                       {item.status === "sampel_kurang"
                         ? penjelasanUmum.status_pesan.sampel_kurang
                         : penjelasanUmum.status_pesan.data_tidak_tersedia}
@@ -602,33 +619,36 @@ export default async function InstansiDetailPage({
         </div>
 
         {inactiveIndikatorKeys.length > 0 && (
-          <div className="mt-5 rounded-[16px] border border-fog-border bg-pure-white p-4 text-[13.5px]">
-            <p className="font-display text-[14px] font-extrabold text-obsidian-shell">
+          <div className="print-avoid-break mt-5 rounded-[2px] border border-mist bg-paper p-4 text-[13.5px] print:mt-3 print:p-3">
+            <p className="font-sans text-[14px] font-bold text-pure-black">
               Indikator belum diaktifkan pada snapshot ini:{" "}
               {inactiveIndikatorKeys
                 .map((k) => `${INDIKATOR_META[k].kode} (${INDIKATOR_META[k].judul})`)
-                .join(" · ")}
+                .join(" | ")}
             </p>
-            <p className="mt-1 font-medium leading-[1.55] text-graphite-fill">
+            <p className="mt-1 font-normal leading-[1.55] text-graphite">
               {penjelasanUmum.status_pesan.nonaktif}
             </p>
           </div>
         )}
       </section>
 
+      {/* Penyedia Teratas, Tren Tahunan & Paket Terbesar dalam Blok Gelap */}
       <section className="space-y-6">
-        <div className="grid items-stretch gap-6 lg:grid-cols-2">
+        <div className="grid items-start gap-6 lg:grid-cols-2">
           <div
             id="penyedia-teratas"
-            className="scroll-mt-28 rounded-[20px] bg-deep-abyss p-6"
+            className="print-avoid-break scroll-mt-24 rounded-[2px] border border-graphite bg-obsidian p-6 text-white"
           >
-            <h2 className="font-display text-[22px] font-extrabold tracking-[-0.02em] text-pure-white">
-              5 Penyedia Teratas (Deskriptif)
-            </h2>
-            <p className="mt-1 text-[13.5px] font-medium text-fog-border">
-              Perbandingan nilai kontrak penyedia di instansi ini. Klik nama
-              penyedia untuk melihat profil deskriptif tanpa skor.
-            </p>
+            <div className="print-keep-with-next">
+              <h2 className="font-display text-[24px] font-normal tracking-[-0.015em] text-white">
+                5 Penyedia Teratas (Deskriptif)
+              </h2>
+              <p className="mt-1 text-[13.5px] font-normal text-mist">
+                Perbandingan nilai kontrak penyedia di instansi ini. Klik nama
+                penyedia untuk melihat profil deskriptif tanpa skor.
+              </p>
+            </div>
             <div className="mt-5 space-y-3">
               {agency.top_vendor.slice(0, 5).map((vendor) => {
                 const vendorNama =
@@ -643,7 +663,7 @@ export default async function InstansiDetailPage({
                     key={vendor.vendor_id}
                     href={`/vendor/${vendor.vendor_id}`}
                     aria-label={`Lihat profil penyedia ${vendorNama}`}
-                    className="block rounded-[14px] bg-charcoal p-4 transition-colors hover:bg-obsidian-shell"
+                    className="print-avoid-break block rounded-[2px] border border-graphite bg-[#222222] p-4 transition-colors hover:border-ash"
                   >
                     <div className="flex flex-wrap items-center justify-between gap-3">
                       <div className="flex min-w-0 flex-1 items-center gap-3">
@@ -654,25 +674,25 @@ export default async function InstansiDetailPage({
                           size="sm"
                         />
                         <div className="min-w-0">
-                          <p className="font-display text-[15.5px] font-bold text-pure-white">
+                          <p className="font-sans text-[15px] font-semibold text-white">
                             {vendorNama}
                           </p>
-                          <p className="text-[12.5px] font-semibold text-fog-border">
-                            {vendor.n} kontrak · porsi{" "}
+                          <p className="text-[12.5px] font-normal text-mist">
+                            {vendor.n} kontrak | porsi{" "}
                             {Math.round(vendor.porsi * 100)}%
                           </p>
                         </div>
                       </div>
-                      <span className="shrink-0 font-display text-[15px] font-extrabold tabular-nums text-mint-whisper">
+                      <span className="shrink-0 font-sans text-[14.5px] font-bold tabular-nums text-glacier-tint">
                         {formatRupiahRingkas(vendor.nilai)}
                       </span>
                     </div>
                     <div
                       aria-hidden="true"
-                      className="mt-3 h-2 w-full overflow-hidden rounded-[56px] bg-deep-abyss"
+                      className="print-bar-track mt-3 h-1.5 w-full overflow-hidden rounded-[2px] border border-graphite bg-obsidian"
                     >
                       <div
-                        className="h-full rounded-[56px] bg-mint-whisper"
+                        className="print-bar h-full bg-signal-blue"
                         style={{ width: `${barPct}%` }}
                       />
                     </div>
@@ -684,20 +704,22 @@ export default async function InstansiDetailPage({
 
           <div
             id="tren-tahunan"
-            className="scroll-mt-28 rounded-[20px] bg-deep-abyss p-6"
+            className="print-avoid-break scroll-mt-24 rounded-[2px] border border-graphite bg-obsidian p-6 text-white"
           >
-            <h2 className="font-display text-[22px] font-extrabold tracking-[-0.02em] text-pure-white">
-              Tren Pengadaan per Tahun
-            </h2>
-            <p className="mt-1 text-[13.5px] font-medium text-fog-border">
-              Ringkasan jumlah paket dan total nilai kontrak per tahun pada
-              snapshot aktif{rentangTahun ? ` (${rentangTahun})` : ""}.
-            </p>
+            <div className="print-keep-with-next">
+              <h2 className="font-display text-[24px] font-normal tracking-[-0.015em] text-white">
+                Tren Pengadaan per Tahun
+              </h2>
+              <p className="mt-1 text-[13.5px] font-normal text-mist">
+                Ringkasan jumlah paket dan total nilai kontrak per tahun pada
+                snapshot aktif{rentangTahun ? ` (${rentangTahun})` : ""}.
+              </p>
+            </div>
             <p
               role="note"
-              className="mt-3 rounded-[12px] bg-charcoal px-4 py-3 text-[12.5px] font-medium leading-[1.55] text-fog-border"
+              className="print-avoid-break mt-3 rounded-[2px] border border-graphite bg-[#222222] px-4 py-3 text-[12.5px] font-normal leading-[1.55] text-mist"
             >
-              <span className="font-bold text-pure-white">
+              <span className="font-semibold text-white">
                 Catatan kelengkapan sumber:
               </span>{" "}
               Kelengkapan arsip OCDS antartahun tidak seragam (berkas awal tanpa
@@ -707,13 +729,13 @@ export default async function InstansiDetailPage({
               penurunan belanja nyata.{" "}
               <Link
                 href="/metodologi#sumber-data"
-                className="font-bold text-mint-whisper underline underline-offset-4 hover:text-pure-white"
+                className="font-semibold text-glacier-tint underline underline-offset-4 hover:text-white"
               >
                 Detail di Metodologi
               </Link>
             </p>
             {perTahunSorted.length === 0 ? (
-              <p className="mt-4 text-[14px] font-medium text-fog-border">
+              <p className="mt-4 text-[14px] font-normal text-mist">
                 Data ringkasan tahunan belum tersedia.
               </p>
             ) : (
@@ -726,23 +748,23 @@ export default async function InstansiDetailPage({
                   return (
                     <div
                       key={row.tahun}
-                      className="rounded-[14px] bg-charcoal p-4"
+                      className="print-avoid-break rounded-[2px] border border-graphite bg-[#222222] p-4"
                     >
-                      <div className="flex flex-wrap items-baseline justify-between gap-2 text-[14px]">
-                        <span className="font-display font-extrabold tabular-nums text-pure-white">
+                      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 text-[14px]">
+                        <span className="whitespace-nowrap font-sans font-bold tabular-nums text-white">
                           Tahun {row.tahun}
                         </span>
-                        <span className="font-bold tabular-nums text-mint-whisper">
-                          {formatRupiahRingkas(row.nilai)} ·{" "}
+                        <span className="whitespace-nowrap font-semibold tabular-nums text-glacier-tint">
+                          {formatRupiahRingkas(row.nilai)} |{" "}
                           {row.n.toLocaleString("id-ID")} paket
                         </span>
                       </div>
                       <div
                         aria-hidden="true"
-                        className="mt-2.5 h-2 w-full overflow-hidden rounded-[56px] bg-deep-abyss"
+                        className="print-bar-track mt-2.5 h-1.5 w-full overflow-hidden rounded-[2px] border border-graphite bg-obsidian"
                       >
                         <div
-                          className="h-full rounded-[56px] bg-mint-whisper"
+                          className="print-bar h-full bg-glacier-tint"
                           style={{ width: `${pct}%` }}
                         />
                       </div>
@@ -756,16 +778,18 @@ export default async function InstansiDetailPage({
 
         <div
           id="paket-terbesar"
-          className="scroll-mt-28 rounded-[20px] bg-deep-abyss p-6"
+          className="scroll-mt-24 rounded-[2px] border border-graphite bg-obsidian p-6 text-white"
         >
-          <h2 className="font-display text-[22px] font-extrabold tracking-[-0.02em] text-pure-white">
-            Paket Terbesar{isSample ? " (Contoh)" : ""}
-          </h2>
-          <p className="mt-1 text-[13.5px] font-medium text-fog-border">
-            Daftar 10 paket dengan nilai kontrak tertinggi pada instansi ini.
-            Pilih paket untuk menyusun draf permohonan ke{" "}
-            <GlossaryTerm term="PPID" />.
-          </p>
+          <div className="print-keep-with-next">
+            <h2 className="font-display text-[24px] font-normal tracking-[-0.015em] text-white">
+              Paket Terbesar{isSample ? " (Contoh)" : ""}
+            </h2>
+            <p className="mt-1 text-[13.5px] font-normal text-mist">
+              Daftar 10 paket dengan nilai kontrak tertinggi pada instansi ini.
+              Pilih paket untuk menyusun draf permohonan ke{" "}
+              <GlossaryTerm term="PPID" />.
+            </p>
+          </div>
           <div className="mt-5 grid gap-3.5 md:grid-cols-2">
             {agency.paket_terbesar.slice(0, 10).map((paketRaw, idx) => {
               const paket = paketRaw as typeof paketRaw & {
@@ -790,28 +814,28 @@ export default async function InstansiDetailPage({
               return (
                 <div
                   key={`${paket.tahun}-${paket.vendor_id}-${idx}`}
-                  className="flex flex-col justify-between rounded-[14px] bg-charcoal p-4"
+                  className="print-avoid-break flex flex-col justify-between rounded-[2px] border border-graphite bg-[#222222] p-4"
                 >
                   <div>
-                    <p className="break-words font-display text-[15px] font-bold text-pure-white">
+                    <p className="break-words font-sans text-[15px] font-semibold text-white">
                       {paket.nama}
                     </p>
-                    <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-[13px] font-semibold text-fog-border">
-                      <span>
-                        Tahun {paket.tahun} · Penyedia:{" "}
+                    <div className="mt-2 flex flex-col gap-1 text-[13px] font-normal text-mist sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+                      <span className="min-w-0">
+                        Tahun {paket.tahun} | Penyedia:{" "}
                         <Link
                           href={`/vendor/${paket.vendor_id}`}
-                          className="font-bold text-mint-whisper hover:underline"
+                          className="font-semibold text-glacier-tint hover:underline"
                         >
                           {vendorNama}
                         </Link>
                       </span>
-                      <span className="font-bold tabular-nums text-pure-white">
+                      <span className="shrink-0 font-semibold tabular-nums text-white sm:text-right">
                         {formatRupiahPenuh(paket.nilai)}
                       </span>
                     </div>
                     {idTender && (
-                      <p className="mt-1.5 font-mono text-[12px] font-semibold text-fog-border">
+                      <p className="mt-1.5 font-mono text-[12px] font-medium text-mist">
                         ID Tender: {idTender}
                       </p>
                     )}
@@ -819,7 +843,7 @@ export default async function InstansiDetailPage({
                   <div className="no-print mt-3 flex flex-wrap items-center gap-2 print:hidden">
                     <Link
                       href={`/permohonan?${ppidParams.toString()}`}
-                      className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+                      className="inline-flex min-h-[44px] items-center rounded-[2px] border border-ash bg-transparent px-4 py-2 text-[12.5px] font-medium text-white transition-colors hover:border-white hover:bg-white hover:text-pure-black"
                     >
                       Tanyakan via PPID
                     </Link>
@@ -828,7 +852,7 @@ export default async function InstansiDetailPage({
                         href={urlSumber}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex min-h-[44px] items-center rounded-[56px] border border-graphite-fill px-4 py-2 text-[12.5px] font-bold text-mint-whisper transition-colors hover:border-mint-whisper hover:text-pure-white"
+                        className="inline-flex min-h-[44px] items-center rounded-[2px] border border-ash px-4 py-2 text-[12.5px] font-medium text-white transition-colors hover:border-glacier-tint hover:text-glacier-tint"
                       >
                         Sumber tender
                       </a>
@@ -838,17 +862,17 @@ export default async function InstansiDetailPage({
               );
             })}
           </div>
-          <p className="mt-4 text-[12.5px] font-medium text-fog-border">
+          <p className="mt-4 text-[12.5px] font-normal text-mist">
             Sumber data terbuka:{" "}
             <a
               href="https://data.open-contracting.org/en/publication/101"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-bold text-mint-whisper underline underline-offset-4 hover:text-pure-white"
+              className="font-semibold text-glacier-tint underline underline-offset-4 hover:text-white"
             >
               Opentender.net (OCDS, lisensi ODbL)
             </a>{" "}
-            · Snapshot {meta.versi_data}.
+            | Snapshot {meta.versi_data}.
           </p>
         </div>
       </section>

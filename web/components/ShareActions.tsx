@@ -58,18 +58,18 @@ export function ShareActions() {
 
   return (
     <div className="no-print flex flex-col gap-2 print:hidden">
-      <div className="flex flex-wrap items-center gap-2.5">
+      <div className="flex flex-wrap items-center gap-2">
         <button
           type="button"
           onClick={handleCopy}
-          className="inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-[56px] bg-deep-abyss px-5 py-3 text-[14px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+          className="inline-flex min-h-[44px] items-center justify-center gap-1.5 whitespace-nowrap rounded-[2px] border border-mist bg-white px-3 py-2 text-[13px] font-medium text-pure-black transition-colors hover:border-pure-black sm:gap-2 sm:px-4 sm:text-[14px]"
         >
           <svg
             aria-hidden="true"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
-            strokeWidth="2.2"
+            strokeWidth="2"
             strokeLinecap="round"
             strokeLinejoin="round"
             className="h-4 w-4"
@@ -82,14 +82,14 @@ export function ShareActions() {
         <button
           type="button"
           onClick={() => window.print()}
-          className="inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-[56px] bg-deep-abyss px-5 py-3 text-[14px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+          className="inline-flex min-h-[44px] items-center justify-center gap-1.5 whitespace-nowrap rounded-[2px] border border-mist bg-white px-3 py-2 text-[13px] font-medium text-pure-black transition-colors hover:border-pure-black sm:gap-2 sm:px-4 sm:text-[14px]"
         >
           <svg
             aria-hidden="true"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
-            strokeWidth="2.2"
+            strokeWidth="2"
             strokeLinecap="round"
             strokeLinejoin="round"
             className="h-4 w-4"
@@ -103,7 +103,7 @@ export function ShareActions() {
         <span
           role="status"
           aria-live="polite"
-          className="text-[13px] font-bold text-mint-whisper"
+          className="text-[13px] font-medium text-pure-black"
         >
           {state === "ok" && "Tautan disalin."}
           {state === "error" &&

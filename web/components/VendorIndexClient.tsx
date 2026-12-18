@@ -153,16 +153,16 @@ export function VendorIndexClient({
   const showingTo = Math.min(startIdx + PAGE_SIZE, rows.length);
 
   return (
-    <section className="rounded-[28px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-6 lg:rounded-[60px] lg:p-8">
-      <div className="flex flex-col gap-3 border-b border-fog-border pb-4 lg:flex-row lg:items-end lg:justify-between">
-        <div className="space-y-1.5">
-          <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+    <section className="rounded-[2px] border border-mist bg-white p-4 text-obsidian sm:p-6">
+      <div className="flex flex-col gap-4 border-b border-mist pb-5 lg:flex-row lg:items-end lg:justify-between">
+        <div className="w-full space-y-1.5 lg:w-auto">
+          <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
             Saring daftar penyedia (deskriptif)
           </p>
           <div
             role="group"
             aria-label="Saring daftar penyedia"
-            className="inline-flex flex-wrap items-center gap-1 rounded-[56px] bg-pure-white p-1"
+            className="grid w-full grid-cols-3 gap-0.5 rounded-[2px] border border-mist bg-paper p-0.5 sm:inline-flex sm:w-fit"
           >
             {(
               [
@@ -187,10 +187,10 @@ export function VendorIndexClient({
                   type="button"
                   aria-pressed={active}
                   onClick={() => handleScopeChange(item.value)}
-                  className={`min-h-[44px] rounded-[56px] px-3.5 py-2 text-[12.5px] font-bold transition-colors sm:px-4 sm:text-[13px] ${
+                  className={`flex min-h-[44px] items-center justify-center rounded-[2px] px-1.5 py-1.5 text-center text-[11px] font-medium leading-[1.2] transition-colors sm:px-3.5 sm:text-[13px] ${
                     active
-                      ? "bg-obsidian-shell text-pure-white"
-                      : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
+                      ? "bg-pure-black text-white"
+                      : "bg-transparent text-graphite hover:bg-white hover:text-pure-black"
                   }`}
                 >
                   {item.label}
@@ -203,7 +203,7 @@ export function VendorIndexClient({
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
           <div className="space-y-1.5">
             <label
-              className="block text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill"
+              className="block text-[12px] font-medium uppercase tracking-[0.06em] text-iron"
               htmlFor="cari-vendor"
             >
               Cari nama penyedia
@@ -221,18 +221,18 @@ export function VendorIndexClient({
                   ? "Ketik nama penyedia contoh..."
                   : "Ketik nama penyedia..."
               }
-              className="min-h-[46px] w-full rounded-[56px] bg-pure-white px-4 py-2 text-[14px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill sm:w-64"
+              className="min-h-[44px] w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-normal text-pure-black placeholder:text-slate focus:border-pure-black sm:w-64"
             />
           </div>
 
           <div className="space-y-1.5">
-            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+            <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
               Urutkan daftar
             </p>
             <div
               role="group"
               aria-label="Urutkan daftar penyedia"
-              className="inline-flex w-fit flex-wrap items-center gap-1 rounded-[56px] bg-pure-white p-1"
+              className="grid w-full grid-cols-2 gap-0.5 rounded-[2px] border border-mist bg-paper p-0.5 sm:inline-flex sm:w-fit"
             >
               {(
                 [
@@ -249,10 +249,10 @@ export function VendorIndexClient({
                     type="button"
                     aria-pressed={active}
                     onClick={() => handleSort(opt.key)}
-                    className={`min-h-[44px] rounded-[56px] px-3.5 py-2 text-[12.5px] font-bold transition-colors sm:px-4 sm:text-[13px] ${
+                    className={`flex min-h-[44px] items-center justify-center rounded-[2px] px-1.5 py-1.5 text-center text-[11px] font-medium leading-[1.2] transition-colors sm:px-3.5 sm:text-[13px] ${
                       active
-                        ? "bg-neon-pulse text-obsidian-shell"
-                        : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
+                        ? "bg-pure-black text-white"
+                        : "bg-transparent text-graphite hover:bg-white hover:text-pure-black"
                     }`}
                   >
                     <span>{opt.label}</span>
@@ -270,8 +270,8 @@ export function VendorIndexClient({
       </div>
 
       <div className="mt-3 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-        <p aria-live="polite" className="text-[13px] font-semibold text-graphite-fill">
-          Menampilkan {showingFrom.toLocaleString("id-ID")}–
+        <p aria-live="polite" className="text-[13px] font-medium text-iron">
+          Menampilkan {showingFrom.toLocaleString("id-ID")}-
           {showingTo.toLocaleString("id-ID")} dari{" "}
           {rows.length.toLocaleString("id-ID")} penyedia (total{" "}
           {vendors.length.toLocaleString("id-ID")}), diurutkan menurut{" "}
@@ -293,24 +293,24 @@ export function VendorIndexClient({
           ).
         </p>
 
-        <span className="inline-flex w-fit items-center rounded-[56px] bg-pure-white px-3.5 py-1.5 text-[11.5px] font-bold text-obsidian-shell">
-          Deskriptif · Tanpa skor
+        <span className="inline-flex w-fit items-center rounded-[2px] border border-mist bg-paper px-3 py-1 text-[12px] font-medium text-graphite">
+          Deskriptif / Tanpa skor
         </span>
       </div>
 
       {pagedRows.length === 0 ? (
-        <div className="mt-6 rounded-[20px] bg-pure-white p-8 text-center">
-          <p className="font-display text-[17px] font-bold text-obsidian-shell">
+        <div className="mt-6 rounded-[2px] border border-mist bg-paper p-8 text-center">
+          <p className="font-sans text-[17px] font-bold text-pure-black">
             Tidak ada penyedia yang cocok dengan filter ini
           </p>
-          <p className="mt-1 text-[14px] font-medium text-graphite-fill">
+          <p className="mt-1 text-[14px] font-normal text-iron">
             Atur ulang kata kunci pencarian atau cakupan untuk melihat seluruh
             daftar penyedia.
           </p>
           <button
             type="button"
             onClick={handleReset}
-            className="mt-4 inline-flex min-h-[44px] items-center rounded-[56px] bg-neon-pulse px-6 py-2.5 text-[14px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+            className="mt-4 inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-5 py-2.5 text-[14px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
           >
             Reset filter
           </button>
@@ -321,7 +321,7 @@ export function VendorIndexClient({
             {pagedRows.map((vendor) => (
               <article
                 key={vendor.id}
-                className="rounded-[20px] bg-pure-white p-5"
+                className="rounded-[2px] border border-mist bg-white p-4"
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex min-w-0 flex-1 items-center gap-3">
@@ -332,7 +332,7 @@ export function VendorIndexClient({
                       size="md"
                     />
                     <div className="min-w-0">
-                      <h2 className="break-words font-display text-[16.5px] font-extrabold leading-[1.22] tracking-[-0.015em] text-obsidian-shell">
+                      <h2 className="break-words font-sans text-[16px] font-bold leading-[1.28] text-pure-black">
                         <Link
                           href={`/vendor/${vendor.id}`}
                           className="hover:underline"
@@ -340,7 +340,7 @@ export function VendorIndexClient({
                           {vendor.nama}
                         </Link>
                       </h2>
-                      <p className="text-[12px] font-semibold text-graphite-fill">
+                      <p className="text-[12px] font-medium text-iron">
                         {vendor.in_graph
                           ? "Masuk peta graf"
                           : "Di luar 400 node graf"}
@@ -349,28 +349,28 @@ export function VendorIndexClient({
                   </div>
                 </div>
 
-                <div className="mt-4 grid grid-cols-3 gap-2 rounded-[14px] bg-mint-frost p-3.5 text-[13px]">
+                <div className="mt-4 grid grid-cols-[minmax(0,1fr)_minmax(0,0.8fr)_minmax(0,1.25fr)] gap-2 rounded-[2px] border border-mist bg-paper p-2.5 text-[13px] sm:p-3">
                   <div>
-                    <p className="text-[12px] font-bold uppercase text-graphite-fill">
+                    <p className="text-[11.5px] font-medium uppercase text-iron">
                       Instansi
                     </p>
-                    <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                    <p className="whitespace-nowrap font-sans text-[13px] font-bold tabular-nums text-pure-black sm:text-[14.5px]">
                       {vendor.n_instansi} pemda
                     </p>
                   </div>
                   <div>
-                    <p className="text-[12px] font-bold uppercase text-graphite-fill">
+                    <p className="text-[11.5px] font-medium uppercase text-iron">
                       Kontrak
                     </p>
-                    <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                    <p className="whitespace-nowrap font-sans text-[13px] font-bold tabular-nums text-pure-black sm:text-[14.5px]">
                       {vendor.n_kontrak.toLocaleString("id-ID")}
                     </p>
                   </div>
                   <div>
-                    <p className="text-[12px] font-bold uppercase text-graphite-fill">
+                    <p className="text-[11.5px] font-medium uppercase text-iron">
                       Total Nilai
                     </p>
-                    <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                    <p className="whitespace-nowrap font-sans text-[13px] font-bold tabular-nums text-pure-black sm:text-[14.5px]">
                       {formatRupiahRingkas(vendor.total_nilai)}
                     </p>
                   </div>
@@ -380,19 +380,19 @@ export function VendorIndexClient({
                   {vendor.in_graph ? (
                     <Link
                       href={`/graf?node=${encodeURIComponent(vendor.id)}`}
-                      className="inline-flex min-h-[44px] items-center rounded-[56px] bg-mint-frost px-4 py-2 text-[13px] font-bold text-obsidian-shell transition-colors hover:bg-mint-whisper"
+                      className="inline-flex min-h-[44px] items-center rounded-[2px] border border-mist bg-white px-4 py-2 text-[13px] font-medium text-pure-black transition-colors hover:border-pure-black"
                     >
                       Fokus di Graf
                     </Link>
                   ) : (
-                    <span className="text-[12px] font-semibold text-graphite-fill">
+                    <span className="text-[12px] font-medium text-iron">
                       Di luar 400 node graf
                     </span>
                   )}
                   <Link
                     href={`/vendor/${vendor.id}`}
                     aria-label={`Lihat profil ${vendor.nama}`}
-                    className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-5 py-2 text-[13px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                    className="inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-5 py-2 text-[13px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
                   >
                     Buka Profil
                   </Link>
@@ -401,13 +401,13 @@ export function VendorIndexClient({
             ))}
           </div>
 
-          <div className="scroll-rail mt-4 hidden overflow-x-auto rounded-[18px] bg-pure-white lg:block">
+          <div className="scroll-rail mt-4 hidden overflow-x-auto rounded-[2px] border border-mist bg-white lg:block">
             <table className="w-full border-collapse text-left text-[13.5px]">
               <caption className="sr-only">
                 Daftar penyedia barang dan jasa secara deskriptif tanpa skor
               </caption>
               <thead>
-                <tr className="border-b border-fog-border bg-mint-frost/70 text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                <tr className="border-b border-mist bg-paper text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
                   <th scope="col" className="px-5 py-3">
                     Penyedia
                   </th>
@@ -428,11 +428,11 @@ export function VendorIndexClient({
                   </th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-fog-border">
+              <tbody className="divide-y divide-mist">
                 {pagedRows.map((vendor) => (
                   <tr
                     key={vendor.id}
-                    className="transition-colors hover:bg-mint-frost/60"
+                    className="transition-colors hover:bg-paper"
                   >
                     <td className="px-5 py-3">
                       <div className="flex items-center gap-3.5">
@@ -443,7 +443,7 @@ export function VendorIndexClient({
                           size="sm"
                         />
                         <div className="min-w-0">
-                          <p className="font-display text-[15px] font-extrabold tracking-[-0.015em] text-obsidian-shell">
+                          <p className="font-sans text-[14.5px] font-bold text-pure-black">
                             <Link
                               href={`/vendor/${vendor.id}`}
                               className="hover:underline"
@@ -451,7 +451,7 @@ export function VendorIndexClient({
                               {vendor.nama}
                             </Link>
                           </p>
-                          <p className="text-[12px] font-semibold text-graphite-fill">
+                          <p className="text-[12px] font-medium text-iron">
                             {vendor.in_graph
                               ? "Masuk peta graf"
                               : "Di luar 400 node graf"}
@@ -459,16 +459,16 @@ export function VendorIndexClient({
                         </div>
                       </div>
                     </td>
-                    <td className="px-4 py-3 font-display font-extrabold tabular-nums text-obsidian-shell">
+                    <td className="px-4 py-3 font-semibold tabular-nums text-pure-black">
                       {vendor.n_instansi} pemda
                     </td>
-                    <td className="px-4 py-3 font-bold tabular-nums text-obsidian-shell">
+                    <td className="px-4 py-3 font-semibold tabular-nums text-pure-black">
                       {vendor.n_kontrak.toLocaleString("id-ID")}
                     </td>
-                    <td className="px-4 py-3 font-bold tabular-nums text-obsidian-shell">
+                    <td className="px-4 py-3 font-semibold tabular-nums text-pure-black">
                       {formatRupiahRingkas(vendor.total_nilai)}
                     </td>
-                    <td className="px-4 py-3 font-semibold tabular-nums text-graphite-fill">
+                    <td className="px-4 py-3 font-medium tabular-nums text-graphite">
                       {vendor.rasio_rata_rata !== null
                         ? `${(vendor.rasio_rata_rata * 100).toLocaleString("id-ID", {
                             maximumFractionDigits: 1,
@@ -480,7 +480,7 @@ export function VendorIndexClient({
                         {vendor.in_graph && (
                           <Link
                             href={`/graf?node=${encodeURIComponent(vendor.id)}`}
-                            className="inline-flex min-h-[44px] items-center rounded-[56px] bg-mint-frost px-3.5 py-2 text-[12.5px] font-bold text-obsidian-shell transition-colors hover:bg-mint-whisper"
+                            className="inline-flex min-h-[44px] items-center rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[12.5px] font-medium text-pure-black transition-colors hover:border-pure-black"
                           >
                             Graf
                           </Link>
@@ -488,7 +488,7 @@ export function VendorIndexClient({
                         <Link
                           href={`/vendor/${vendor.id}`}
                           aria-label={`Lihat profil ${vendor.nama}`}
-                          className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                          className="inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-4 py-2 text-[12.5px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
                         >
                           Profil
                         </Link>
@@ -503,9 +503,9 @@ export function VendorIndexClient({
           {totalPages > 1 && (
             <nav
               aria-label="Navigasi halaman daftar penyedia"
-              className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-fog-border pt-4"
+              className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-mist pt-4"
             >
-              <p className="text-[13px] font-semibold text-graphite-fill">
+              <p className="text-[13px] font-medium text-iron">
                 Halaman {safePage} dari {totalPages}
               </p>
               <div className="flex flex-wrap items-center gap-2">
@@ -513,7 +513,7 @@ export function VendorIndexClient({
                   type="button"
                   disabled={safePage <= 1}
                   onClick={() => setPage((p) => Math.max(1, p - 1))}
-                  className="inline-flex min-h-[44px] items-center rounded-[56px] bg-pure-white px-4 py-2 text-[13px] font-bold text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white disabled:opacity-45 disabled:hover:bg-pure-white disabled:hover:text-obsidian-shell"
+                  className="inline-flex min-h-[44px] items-center rounded-[2px] border border-mist bg-white px-4 py-2 text-[13px] font-medium text-pure-black transition-colors hover:border-pure-black disabled:opacity-45 disabled:hover:border-mist"
                 >
                   Sebelumnya
                 </button>
@@ -521,7 +521,7 @@ export function VendorIndexClient({
                   type="button"
                   disabled={safePage >= totalPages}
                   onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-                  className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[13px] font-bold text-pure-white transition-opacity hover:opacity-90 disabled:opacity-45"
+                  className="inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-4 py-2 text-[13px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian disabled:opacity-45"
                 >
                   Berikutnya
                 </button>

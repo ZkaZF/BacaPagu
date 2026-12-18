@@ -40,21 +40,21 @@ const NetworkGraphCanvas = dynamic(
       <div
         role="status"
         aria-live="polite"
-        className="flex h-[480px] w-full flex-col justify-between overflow-hidden rounded-[20px] bg-charcoal p-5 text-fog-border sm:h-[540px]"
+        className="flex h-[480px] w-full flex-col justify-between overflow-hidden rounded-[2px] border border-mist bg-obsidian p-5 text-mist sm:h-[540px]"
       >
-        <div className="flex items-center justify-between border-b border-graphite-fill/40 pb-3">
-          <div className="h-3.5 w-44 animate-pulse rounded-[10px] bg-deep-abyss" />
-          <div className="h-8 w-28 animate-pulse rounded-[56px] bg-deep-abyss" />
+        <div className="flex items-center justify-between border-b border-graphite pb-3">
+          <div className="h-3.5 w-44 animate-pulse rounded-[2px] bg-graphite" />
+          <div className="h-8 w-28 animate-pulse rounded-[2px] bg-graphite" />
         </div>
         <div className="flex flex-1 flex-col items-center justify-center gap-2 text-center">
-          <p className="font-display text-[15px] font-bold text-pure-white">
+          <p className="font-sans text-[15px] font-bold text-white">
             Memuat peta jaringan interaktif…
           </p>
-          <p className="text-[13px] font-medium text-fog-border">
+          <p className="text-[13px] font-normal text-mist">
             Menyiapkan koordinat preset dan logo node instansi serta penyedia.
           </p>
         </div>
-        <div className="h-4 w-64 animate-pulse rounded-[10px] bg-deep-abyss" />
+        <div className="h-4 w-64 animate-pulse rounded-[2px] bg-graphite" />
       </div>
     ),
   }
@@ -92,7 +92,7 @@ const ONBOARDING_STEPS = [
     nomor: "1",
     judul: "Pilih node instansi",
     deskripsi:
-      "Klik persegi berwarna merah, kuning, atau biru di peta graf, atau gunakan pemilih node keyboard di bawah kanvas.",
+      "Klik persegi berlogo instansi berwarna putih atau biru muda di peta graf, atau gunakan pemilih node keyboard di bawah kanvas.",
   },
   {
     nomor: "2",
@@ -550,12 +550,12 @@ export function GraphConsole({
   const renderAgencyList = (showMobileGraphCta: boolean) => (
     <div className="space-y-5">
       {showMobileGraphCta && (
-        <div className="flex flex-col gap-3 rounded-[20px] bg-deep-abyss p-5 text-pure-white md:hidden">
+        <div className="flex flex-col gap-3 rounded-[2px] border border-graphite bg-obsidian p-5 text-white md:hidden">
           <div className="space-y-1">
-            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+            <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-glacier-tint">
               TAMPILAN RINGKAS MOBILE
             </p>
-            <p className="text-[13.5px] font-medium leading-[1.5] text-fog-border">
+            <p className="text-[14px] font-normal leading-[1.5] text-mist">
               Daftar instansi tampil lebih dulu agar nyaman dibaca di layar
               kecil. Ketuk tombol di bawah untuk membuka peta jaringan.
             </p>
@@ -566,7 +566,7 @@ export function GraphConsole({
               openGraphTab();
               scrollConsoleIntoView();
             }}
-            className="inline-flex min-h-[44px] w-full items-center justify-center rounded-[56px] bg-neon-pulse px-5 py-3 text-[14px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+            className="inline-flex min-h-[44px] w-full items-center justify-center rounded-[2px] bg-white px-5 py-3 text-[14px] font-medium text-pure-black transition-colors hover:bg-glacier-tint"
           >
             Lihat graf interaktif ({graph.nodes.length} node)
           </button>
@@ -574,34 +574,34 @@ export function GraphConsole({
       )}
 
       {filteredAgencies.length === 0 ? (
-        <div className="rounded-[20px] bg-pure-white p-8 text-center">
-          <p className="font-display text-[17px] font-bold text-obsidian-shell">
+        <div className="rounded-[2px] border border-mist bg-paper p-8 text-center">
+          <p className="font-sans text-[17px] font-bold text-pure-black">
             Tidak ada data untuk filter ini
           </p>
-          <p className="mt-1 text-[14px] font-medium text-graphite-fill">
+          <p className="mt-1 text-[14px] font-normal text-iron">
             Coba atur ulang filter untuk melihat seluruh instansi
             {isSample ? " pada data contoh" : ""}.
           </p>
           <button
             type="button"
             onClick={handleResetFilter}
-            className="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-[56px] bg-neon-pulse px-6 py-2.5 text-[14px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+            className="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-[2px] bg-pure-black px-5 py-2.5 text-[14px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
           >
             Reset filter
           </button>
         </div>
       ) : (
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {filteredAgencies.map((agency) => {
             const skor = agency.skor ?? 0;
 
             return (
               <article
                 key={agency.id}
-                className="flex h-full flex-col justify-between gap-5 rounded-[20px] bg-pure-white p-5 sm:p-6"
+                className="flex h-full flex-col justify-between gap-4 rounded-[2px] border border-mist bg-white p-5"
               >
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between gap-3">
+                <div className="space-y-3.5">
+                  <div className="flex flex-wrap items-center justify-between gap-2.5">
                     <div className="flex items-center gap-2.5">
                       <EntityEmblem
                         kind="agency"
@@ -610,7 +610,7 @@ export function GraphConsole({
                         tingkat={agency.tingkat}
                         size="md"
                       />
-                      <span className="text-[12px] font-bold text-graphite-fill">
+                      <span className="whitespace-nowrap text-[12px] font-medium text-iron">
                         {getTipeLabel(agency.tipe)}
                       </span>
                     </div>
@@ -618,7 +618,7 @@ export function GraphConsole({
                   </div>
 
                   <div className="space-y-1">
-                    <h3 className="font-display text-[20px] font-extrabold leading-[1.2] tracking-[-0.02em] text-obsidian-shell">
+                    <h3 className="font-sans text-[18px] font-bold leading-[1.25] text-pure-black">
                       <Link
                         href={`/instansi/${agency.id}`}
                         className="hover:underline"
@@ -627,7 +627,7 @@ export function GraphConsole({
                       </Link>
                     </h3>
                     {agency.wilayah && (
-                      <p className="text-[13px] font-semibold text-graphite-fill">
+                      <p className="text-[12.5px] font-medium text-iron">
                         {agency.wilayah}
                       </p>
                     )}
@@ -635,31 +635,31 @@ export function GraphConsole({
                 </div>
 
                 <div className="space-y-4">
-                  <div className="grid grid-cols-2 gap-3 rounded-[14px] bg-mint-frost p-3.5">
+                  <div className="grid grid-cols-2 gap-3 rounded-[2px] border border-mist bg-paper p-3">
                     <div className="space-y-0.5">
-                      <p className="text-[12px] font-bold uppercase tracking-[0.04em] text-graphite-fill">
+                      <p className="text-[11.5px] font-medium uppercase tracking-[0.04em] text-iron">
                         Total Nilai
                       </p>
-                      <p className="font-display text-[16px] font-extrabold tabular-nums text-obsidian-shell">
+                      <p className="font-sans text-[15.5px] font-bold tabular-nums text-pure-black">
                         {formatRupiahRingkas(agency.total_nilai)}
                       </p>
                     </div>
                     <div className="space-y-0.5">
-                      <p className="text-[12px] font-bold uppercase tracking-[0.04em] text-graphite-fill">
+                      <p className="text-[11.5px] font-medium uppercase tracking-[0.04em] text-iron">
                         Jumlah Paket
                       </p>
-                      <p className="font-display text-[16px] font-extrabold tabular-nums text-obsidian-shell">
+                      <p className="font-sans text-[15.5px] font-bold tabular-nums text-pure-black">
                         {agency.n_paket.toLocaleString("id-ID")} paket
                       </p>
                     </div>
                   </div>
 
-                  <div className="space-y-2.5 border-t border-fog-border pt-4">
-                    <div className="flex items-baseline justify-between text-[14px]">
-                      <span className="font-semibold text-graphite-fill">
+                  <div className="space-y-2.5 border-t border-mist pt-3.5">
+                    <div className="flex items-baseline justify-between text-[13.5px]">
+                      <span className="font-medium text-iron">
                         {isSample ? "Skor pola contoh" : "Skor pola"}
                       </span>
-                      <span className="font-display text-[16px] font-extrabold tabular-nums text-obsidian-shell">
+                      <span className="font-sans text-[15.5px] font-bold tabular-nums text-pure-black">
                         {agency.skor !== null
                           ? `${agency.skor} / 100`
                           : "Belum cukup"}
@@ -668,10 +668,10 @@ export function GraphConsole({
                     {agency.skor !== null && (
                       <div
                         aria-hidden="true"
-                        className="h-2.5 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                        className="h-2 w-full overflow-hidden rounded-[2px] border border-mist bg-paper"
                       >
                         <div
-                          className={`h-full rounded-[56px] ${getTingkatBarClass(agency.tingkat)}`}
+                          className={`h-full rounded-[2px] ${getTingkatBarClass(agency.tingkat)}`}
                           style={{
                             width:
                               skor === 0
@@ -685,7 +685,7 @@ export function GraphConsole({
                       <Link
                         href={`/instansi/${agency.id}`}
                         aria-label={`Lihat detail ${agency.nama}`}
-                        className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 font-bold text-pure-white transition-opacity hover:opacity-90"
+                        className="inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-4 py-2 font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
                       >
                         Lihat Detail
                       </Link>
@@ -696,7 +696,7 @@ export function GraphConsole({
                           handleSelectNode(agency.id, true);
                           scrollConsoleIntoView();
                         }}
-                        className="inline-flex min-h-[44px] items-center rounded-[56px] bg-mint-frost px-4 py-2 text-[13px] font-bold text-obsidian-shell transition-colors hover:bg-mint-whisper"
+                        className="inline-flex min-h-[44px] items-center rounded-[2px] border border-mist bg-white px-4 py-2 text-[13px] font-medium text-pure-black transition-colors hover:border-pure-black"
                       >
                         Fokus di Graf
                       </button>
@@ -721,24 +721,24 @@ export function GraphConsole({
     <section
       ref={sectionRef}
       id="konsol-graf"
-      className="scroll-mt-20 rounded-[28px] bg-mint-frost p-3.5 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-4 lg:rounded-[60px] lg:p-6"
+      className="scroll-mt-20 rounded-[2px] border border-mist bg-white p-3.5 text-obsidian sm:p-4 lg:p-4"
     >
-      <div className="flex flex-col gap-2 border-b border-fog-border pb-3 lg:flex-row lg:items-center lg:justify-between">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-          <h2 className="font-display text-[20px] font-extrabold leading-[1.12] tracking-[-0.03em] text-obsidian-shell sm:text-[22px]">
+      <div className="flex flex-col gap-2.5 border-b border-mist pb-2.5 lg:flex-row lg:items-center lg:justify-between">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+          <h2 className="font-display text-[24px] font-normal leading-[1.2] tracking-[-0.015em] text-pure-black sm:text-[28px]">
             Konsol Eksplorasi Jaringan
           </h2>
-          <span className="text-[12px] font-bold text-graphite-fill">
-            {isSample ? "Data contoh · " : ""}
+          <span className="text-[13px] font-medium text-iron">
+            {isSample ? "Data contoh | " : ""}
             {filteredAgencies.length}/{agencies.length} instansi
-            {shareStatus === "copied" ? " · Tautan disalin" : ""}
+            {shareStatus === "copied" ? " | Tautan disalin" : ""}
           </span>
         </div>
 
         <div
           role="tablist"
           aria-label="Mode tampilan konsol jaringan"
-          className="inline-flex w-fit max-w-full shrink-0 items-center gap-1 rounded-[56px] bg-pure-white p-0.5"
+          className="inline-flex w-fit max-w-full shrink-0 items-center gap-1 rounded-[2px] border border-mist bg-paper p-0.5"
         >
           <button
             ref={tabGrafRef}
@@ -750,10 +750,10 @@ export function GraphConsole({
             tabIndex={activeVisualTab === "graf" ? 0 : -1}
             onClick={openGraphTab}
             onKeyDown={handleTabKeyDown}
-            className={`min-h-[44px] rounded-[56px] px-3.5 py-1.5 text-[12.5px] font-bold tracking-[-0.01em] transition-colors ${
+            className={`min-h-[44px] rounded-[2px] px-3.5 py-1.5 text-[13px] font-medium transition-colors ${
               activeVisualTab === "graf"
-                ? "bg-neon-pulse text-obsidian-shell"
-                : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
+                ? "bg-pure-black text-white"
+                : "bg-transparent text-graphite hover:bg-white hover:text-pure-black"
             }`}
           >
             Peta Graf ({graph.nodes.length})
@@ -768,10 +768,10 @@ export function GraphConsole({
             tabIndex={activeVisualTab === "daftar" ? 0 : -1}
             onClick={() => setViewMode("daftar")}
             onKeyDown={handleTabKeyDown}
-            className={`min-h-[44px] rounded-[56px] px-3.5 py-1.5 text-[12.5px] font-bold tracking-[-0.01em] transition-colors ${
+            className={`min-h-[44px] rounded-[2px] px-3.5 py-1.5 text-[13px] font-medium transition-colors ${
               activeVisualTab === "daftar"
-                ? "bg-neon-pulse text-obsidian-shell"
-                : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
+                ? "bg-pure-black text-white"
+                : "bg-transparent text-graphite hover:bg-white hover:text-pure-black"
             }`}
           >
             Daftar ({agencies.length})
@@ -783,27 +783,27 @@ export function GraphConsole({
         <div
           role="region"
           aria-label="Panduan singkat 3 langkah eksplorasi graf"
-          className="mt-2.5 rounded-[16px] border border-fog-border bg-pure-white p-3.5 sm:p-4"
+          className="mt-2.5 rounded-[2px] border border-mist bg-paper p-3.5 sm:p-4"
         >
           <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
             <div className="space-y-1">
-              <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-                PANDUAN CEPAT · LANGKAH {activeStep.nomor} DARI{" "}
+              <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+                PANDUAN CEPAT / LANGKAH {activeStep.nomor} DARI{" "}
                 {ONBOARDING_STEPS.length}
               </p>
-              <p className="font-display text-[15px] font-extrabold text-obsidian-shell">
+              <p className="font-sans text-[15px] font-bold text-pure-black">
                 {activeStep.judul}
               </p>
-              <p className="text-[13px] font-medium leading-[1.5] text-graphite-fill">
+              <p className="text-[13px] font-normal leading-[1.5] text-graphite">
                 {activeStep.deskripsi}
               </p>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex flex-wrap items-center gap-1.5 sm:shrink-0 sm:flex-nowrap">
               <div
                 role="group"
                 aria-label="Pilih langkah panduan"
-                className="inline-flex items-center gap-1 rounded-[56px] bg-mint-frost p-1"
+                className="inline-flex items-center gap-0.5 rounded-[2px] border border-mist bg-white p-0.5"
               >
                 {ONBOARDING_STEPS.map((step, idx) => (
                   <button
@@ -811,10 +811,10 @@ export function GraphConsole({
                     type="button"
                     aria-pressed={idx === onboardingStep}
                     onClick={() => setOnboardingStep(idx)}
-                    className={`min-h-[44px] min-w-[44px] rounded-[56px] px-3 text-[12px] font-bold transition-colors ${
+                    className={`min-h-[44px] min-w-[44px] rounded-[2px] px-3 text-[12px] font-medium transition-colors ${
                       idx === onboardingStep
-                        ? "bg-obsidian-shell text-pure-white"
-                        : "text-graphite-fill hover:bg-pure-white hover:text-obsidian-shell"
+                        ? "bg-pure-black text-white"
+                        : "text-graphite hover:bg-paper hover:text-pure-black"
                     }`}
                   >
                     {step.nomor}
@@ -825,7 +825,7 @@ export function GraphConsole({
                 <button
                   type="button"
                   onClick={() => setOnboardingStep((prev) => prev + 1)}
-                  className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                  className="inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-4 py-2 text-[12.5px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
                 >
                   Lanjut
                 </button>
@@ -833,7 +833,7 @@ export function GraphConsole({
                 <button
                   type="button"
                   onClick={handleDismissOnboarding}
-                  className="inline-flex min-h-[44px] items-center rounded-[56px] bg-neon-pulse px-4 py-2 text-[12.5px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+                  className="inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-4 py-2 text-[12.5px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
                 >
                   Selesai
                 </button>
@@ -841,7 +841,7 @@ export function GraphConsole({
               <button
                 type="button"
                 onClick={handleDismissOnboarding}
-                className="inline-flex min-h-[44px] items-center rounded-[56px] bg-mint-frost px-3.5 py-2 text-[12.5px] font-bold text-obsidian-shell transition-colors hover:bg-fog-border"
+                className="inline-flex min-h-[44px] items-center rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[12.5px] font-medium text-pure-black transition-colors hover:border-pure-black"
               >
                 Tutup
               </button>
@@ -849,73 +849,6 @@ export function GraphConsole({
           </div>
         </div>
       )}
-
-      <div className="mt-2.5 flex flex-col gap-2 rounded-[16px] bg-pure-white p-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-            Tampilan Graf
-          </span>
-          <div
-            role="group"
-            aria-label="Mode tampilan graf"
-            className="inline-flex items-center gap-1 rounded-[56px] bg-mint-frost p-1"
-          >
-            <button
-              type="button"
-              aria-pressed={graphScope === "instansi"}
-              onClick={() => handleScopeChange("instansi")}
-              className={`min-h-[44px] rounded-[56px] px-4 py-1.5 text-[12.5px] font-bold transition-colors ${
-                graphScope === "instansi"
-                  ? "bg-obsidian-shell text-pure-white"
-                  : "text-graphite-fill hover:bg-pure-white hover:text-obsidian-shell"
-              }`}
-            >
-              Per Instansi (Ringkas)
-            </button>
-            <button
-              type="button"
-              aria-pressed={graphScope === "semua"}
-              onClick={() => handleScopeChange("semua")}
-              className={`min-h-[44px] rounded-[56px] px-4 py-1.5 text-[12.5px] font-bold transition-colors ${
-                graphScope === "semua"
-                  ? "bg-obsidian-shell text-pure-white"
-                  : "text-graphite-fill hover:bg-pure-white hover:text-obsidian-shell"
-              }`}
-            >
-              Semua Instansi (Per Tahun)
-            </button>
-          </div>
-        </div>
-
-        {graphScope === "instansi" ? (
-          <div className="flex flex-wrap items-center gap-2">
-            <label
-              htmlFor="pilih-instansi-graf"
-              className="text-[12px] font-bold text-graphite-fill"
-            >
-              Pilih instansi:
-            </label>
-            <select
-              id="pilih-instansi-graf"
-              value={activeFocusAgencyId ?? ""}
-              onChange={(e) => {
-                if (e.target.value) handleSelectNode(e.target.value, true);
-              }}
-              className="min-h-[44px] w-full rounded-[56px] bg-mint-frost px-4 py-2 text-[13px] font-bold text-obsidian-shell sm:w-72"
-            >
-              {sortedAllAgencies.map((ag) => (
-                <option key={ag.id} value={ag.id}>
-                  {ag.nama} ({ag.skor !== null ? `Skor ${ag.skor}` : "Belum cukup"})
-                </option>
-              ))}
-            </select>
-          </div>
-        ) : (
-          <p className="text-[12.5px] font-medium text-graphite-fill">
-            Menampilkan seluruh instansi sekaligus; gunakan filter tahun di bawah agar jaringan tetap mudah dibaca.
-          </p>
-        )}
-      </div>
 
       <div className="mt-2.5 flex flex-col gap-2 xl:flex-row xl:items-center">
         <div className="relative min-w-[220px] flex-1">
@@ -962,7 +895,7 @@ export function GraphConsole({
               }
             }}
             placeholder="Cari instansi atau penyedia..."
-            className="min-h-[44px] w-full rounded-[56px] bg-pure-white px-4 py-2 text-[14px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+            className="min-h-[44px] w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-normal text-pure-black placeholder:text-slate focus:border-pure-black"
           />
 
           {searchOpen && searchText.trim().length >= 2 && (
@@ -970,10 +903,10 @@ export function GraphConsole({
               id="saran-node-graf"
               role="listbox"
               aria-label="Saran pencarian instansi dan penyedia"
-              className="scroll-rail absolute left-0 right-0 top-full z-40 mt-1.5 max-h-64 overflow-y-auto rounded-[16px] bg-pure-white p-1.5 shadow-[var(--shadow-md)]"
+              className="scroll-rail absolute left-0 right-0 top-full z-40 mt-1 max-h-64 overflow-y-auto rounded-[2px] border border-pure-black bg-white p-1 shadow-[var(--shadow-sm-2)]"
             >
               {searchSuggestions.length === 0 ? (
-                <p className="px-3.5 py-2.5 text-[13px] font-medium text-graphite-fill">
+                <p className="px-3 py-2.5 text-[13px] font-normal text-iron">
                   Tidak ada instansi atau penyedia yang cocok.
                 </p>
               ) : (
@@ -988,22 +921,16 @@ export function GraphConsole({
                       e.preventDefault();
                       handlePickSearchNode(node);
                     }}
-                    className={`flex min-h-[44px] w-full items-center justify-between gap-2.5 rounded-[12px] px-3.5 py-2 text-left text-[13.5px] transition-colors ${
+                    className={`flex min-h-[44px] w-full items-center justify-between gap-2.5 rounded-[2px] px-3 py-2 text-left text-[13.5px] transition-colors ${
                       idx === activeSuggestionIdx
-                        ? "bg-obsidian-shell text-pure-white"
-                        : "text-obsidian-shell hover:bg-mint-frost"
+                        ? "bg-glacier-tint text-pure-black"
+                        : "text-obsidian hover:bg-paper"
                     }`}
                   >
-                    <span className="font-bold">{node.label}</span>
-                    <span
-                      className={`shrink-0 text-[12px] font-semibold ${
-                        idx === activeSuggestionIdx
-                          ? "text-mint-whisper"
-                          : "text-graphite-fill"
-                      }`}
-                    >
-                      {node.type === "agency" ? "Instansi" : "Penyedia"} ·{" "}
-                      {formatRupiahRingkas(node.value)}
+                    <span className="font-semibold">{node.label}</span>
+                    <span className="shrink-0 text-[12px] font-medium text-iron">
+                      {node.type === "agency" ? "Instansi" : "Penyedia"} (
+                      {formatRupiahRingkas(node.value)})
                     </span>
                   </button>
                 ))
@@ -1016,7 +943,7 @@ export function GraphConsole({
           <div
             role="group"
             aria-label="Filter tingkat perhatian"
-            className="inline-flex flex-wrap items-center gap-1 rounded-[56px] bg-pure-white p-1"
+            className="grid w-full grid-cols-4 gap-0.5 rounded-[2px] border border-mist bg-paper p-0.5 sm:inline-flex sm:w-fit"
           >
             {FILTER_OPTIONS.map((option) => {
               const selected = filterTingkat === option.value;
@@ -1026,10 +953,10 @@ export function GraphConsole({
                   type="button"
                   aria-pressed={selected}
                   onClick={() => handleFilterTingkatChange(option.value)}
-                  className={`min-h-[44px] rounded-[56px] px-3.5 py-1.5 text-[12.5px] font-bold transition-colors ${
+                  className={`min-h-[44px] rounded-[2px] px-2 py-1.5 text-center text-[12.5px] font-medium transition-colors sm:px-3 sm:text-[13px] ${
                     selected
-                      ? "bg-obsidian-shell text-pure-white"
-                      : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
+                      ? "bg-pure-black text-white"
+                      : "bg-transparent text-graphite hover:bg-white hover:text-pure-black"
                   }`}
                 >
                   {option.label}
@@ -1044,7 +971,7 @@ export function GraphConsole({
               aria-label="Filter tahun"
               value={selectedYear}
               onChange={(e) => handleYearChange(Number(e.target.value))}
-              className="min-h-[44px] appearance-none rounded-[56px] bg-pure-white py-2 pl-4 pr-9 text-[13px] font-bold text-obsidian-shell"
+              className="min-h-[44px] appearance-none rounded-[2px] border border-mist bg-white py-2 pl-3.5 pr-9 text-[13px] font-medium text-pure-black focus:border-pure-black"
             >
               <option value={0}>Semua tahun</option>
               {yearsList.map((yr) => (
@@ -1058,10 +985,10 @@ export function GraphConsole({
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              strokeWidth="2.4"
+              strokeWidth="2.2"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="pointer-events-none absolute right-3.5 h-3.5 w-3.5 text-obsidian-shell"
+              className="pointer-events-none absolute right-3 h-3.5 w-3.5 text-pure-black"
             >
               <path d="m6 9 6 6 6-6" />
             </svg>
@@ -1073,7 +1000,7 @@ export function GraphConsole({
               aria-label="Filter nilai minimum"
               value={minValue}
               onChange={(e) => handleMinValueChange(Number(e.target.value))}
-              className="min-h-[44px] appearance-none rounded-[56px] bg-pure-white py-2 pl-4 pr-9 text-[13px] font-bold text-obsidian-shell"
+              className="min-h-[44px] appearance-none rounded-[2px] border border-mist bg-white py-2 pl-3.5 pr-9 text-[13px] font-medium text-pure-black focus:border-pure-black"
             >
               {MIN_VALUE_OPTIONS.map((opt) => (
                 <option key={opt.value} value={opt.value}>
@@ -1086,10 +1013,10 @@ export function GraphConsole({
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              strokeWidth="2.4"
+              strokeWidth="2.2"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="pointer-events-none absolute right-3.5 h-3.5 w-3.5 text-obsidian-shell"
+              className="pointer-events-none absolute right-3 h-3.5 w-3.5 text-pure-black"
             >
               <path d="m6 9 6 6 6-6" />
             </svg>
@@ -1099,7 +1026,7 @@ export function GraphConsole({
             <button
               type="button"
               onClick={handleResetFilter}
-              className="min-h-[44px] rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-opacity hover:opacity-90"
+              className="min-h-[44px] rounded-[2px] bg-pure-black px-3.5 py-2 text-[13px] font-medium text-white transition-colors hover:bg-obsidian"
             >
               Reset
             </button>
@@ -1108,14 +1035,14 @@ export function GraphConsole({
           <button
             type="button"
             onClick={handleCopyShareLink}
-            className="inline-flex min-h-[44px] items-center justify-center rounded-[56px] bg-pure-white px-4 py-2 text-[12.5px] font-bold text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white"
+            className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[13px] font-medium text-pure-black transition-colors hover:border-pure-black"
           >
             {shareStatus === "copied" ? "Tersalin" : "Salin Tautan"}
           </button>
 
           <Link
             href="/instansi"
-            className="inline-flex min-h-[44px] items-center px-2 text-[13px] font-bold text-obsidian-shell underline decoration-graphite-fill underline-offset-4 transition-colors hover:decoration-obsidian-shell"
+            className="inline-flex min-h-[44px] items-center px-2 text-[13px] font-medium text-pure-black underline decoration-ash underline-offset-4 transition-colors hover:decoration-pure-black"
           >
             Tabel Peringkat
           </Link>
@@ -1126,7 +1053,7 @@ export function GraphConsole({
         <p
           role="status"
           aria-live="polite"
-          className="mt-2 rounded-[10px] bg-pure-white px-3.5 py-2 text-[12.5px] font-semibold text-obsidian-shell"
+          className="mt-2 rounded-[2px] border border-mist border-l-2 border-l-pure-black bg-paper px-3.5 py-2 text-[12.5px] font-medium text-obsidian"
         >
           {shareError}
         </p>
@@ -1136,14 +1063,6 @@ export function GraphConsole({
         Menampilkan {filteredAgencies.length} dari {agencies.length} instansi
       </span>
 
-      <p className="mt-2 text-[12px] font-medium leading-[1.45] text-graphite-fill">
-        {graphScope === "instansi"
-          ? `Mode Per Instansi menampilkan 1 pemda terpilih beserta penyedia yang terhubung${selectedYear > 0 ? ` pada tahun ${selectedYear}` : " di semua tahun"} agar hubungan lebih mudah dibaca. Pilih "Semua Instansi (Per Tahun)" di atas untuk melihat jaringan seluruh daerah.`
-          : selectedYear > 0
-            ? `Menampilkan seluruh instansi dan penyedia yang aktif pada tahun ${selectedYear}; skor instansi tetap dihitung dari tahun fokus ${tahunFokus}.`
-            : `Menampilkan seluruh jaringan instansi dan penyedia; pilih satu tahun di filter agar peta lebih ringkas. Skor instansi dihitung dari tahun fokus ${tahunFokus}.`}
-      </p>
-
       <div className="mt-2.5">
         <div
           id="panel-graf"
@@ -1152,6 +1071,81 @@ export function GraphConsole({
           hidden={!showGraphPanel}
           className="space-y-2.5"
         >
+          <div className="flex flex-col gap-2.5 rounded-[2px] border border-mist bg-paper p-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+                Tampilan Graf
+              </span>
+              <div
+                role="group"
+                aria-label="Mode tampilan graf"
+                className="inline-flex flex-wrap items-center gap-0.5 rounded-[2px] border border-mist bg-white p-0.5"
+              >
+                <button
+                  type="button"
+                  aria-pressed={graphScope === "instansi"}
+                  onClick={() => handleScopeChange("instansi")}
+                  className={`min-h-[44px] rounded-[2px] px-3 py-1.5 text-[12.5px] font-medium transition-colors ${
+                    graphScope === "instansi"
+                      ? "bg-pure-black text-white"
+                      : "text-graphite hover:bg-paper hover:text-pure-black"
+                  }`}
+                >
+                  Per Instansi (Ringkas)
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={graphScope === "semua"}
+                  onClick={() => handleScopeChange("semua")}
+                  className={`min-h-[44px] rounded-[2px] px-3 py-1.5 text-[12.5px] font-medium transition-colors ${
+                    graphScope === "semua"
+                      ? "bg-pure-black text-white"
+                      : "text-graphite hover:bg-paper hover:text-pure-black"
+                  }`}
+                >
+                  Semua Instansi (Per Tahun)
+                </button>
+              </div>
+            </div>
+
+            {graphScope === "instansi" ? (
+              <div className="flex flex-wrap items-center gap-2">
+                <label
+                  htmlFor="pilih-instansi-graf"
+                  className="text-[12px] font-medium text-iron"
+                >
+                  Pilih instansi:
+                </label>
+                <select
+                  id="pilih-instansi-graf"
+                  value={activeFocusAgencyId ?? ""}
+                  onChange={(e) => {
+                    if (e.target.value) handleSelectNode(e.target.value, true);
+                  }}
+                  className="min-h-[44px] w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[13px] font-medium text-pure-black focus:border-pure-black sm:w-72"
+                >
+                  {sortedAllAgencies.map((ag) => (
+                    <option key={ag.id} value={ag.id}>
+                      {ag.nama} ({ag.skor !== null ? `Skor ${ag.skor}` : "Belum cukup"})
+                    </option>
+                  ))}
+                </select>
+              </div>
+            ) : (
+              <p className="text-[12.5px] font-normal text-graphite">
+                Menampilkan seluruh instansi sekaligus; gunakan filter tahun di
+                bawah agar jaringan tetap mudah dibaca.
+              </p>
+            )}
+          </div>
+
+          <p className="text-[12px] font-normal leading-[1.45] text-iron">
+            {graphScope === "instansi"
+              ? `Mode Per Instansi menampilkan 1 pemda terpilih beserta penyedia yang terhubung${selectedYear > 0 ? ` pada tahun ${selectedYear}` : " di semua tahun"} agar hubungan lebih mudah dibaca. Pilih "Semua Instansi (Per Tahun)" di atas untuk melihat jaringan seluruh daerah.`
+              : selectedYear > 0
+                ? `Menampilkan seluruh instansi dan penyedia yang aktif pada tahun ${selectedYear}; skor instansi tetap dihitung dari tahun fokus ${tahunFokus}.`
+                : `Menampilkan seluruh jaringan instansi dan penyedia; pilih satu tahun di filter agar peta lebih ringkas. Skor instansi dihitung dari tahun fokus ${tahunFokus}.`}
+          </p>
           {graphEverMounted ? (
             <>
               <div className="grid gap-3 lg:grid-cols-12 lg:items-stretch">
@@ -1186,11 +1180,11 @@ export function GraphConsole({
               </div>
 
               {allVisibleNodesCount > 0 && (
-                <div className="space-y-2 rounded-[16px] bg-pure-white p-3">
+                <div className="space-y-2 rounded-[2px] border border-mist bg-paper p-3">
                   <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
                     <label
                       htmlFor="pilih-node-keyboard"
-                      className="text-[12px] font-bold uppercase tracking-[0.06em] text-graphite-fill"
+                      className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron"
                     >
                       Pilih node via keyboard ({allVisibleNodesCount} tampil)
                     </label>
@@ -1202,7 +1196,7 @@ export function GraphConsole({
                           handleSelectNode(e.target.value, true);
                         }
                       }}
-                      className="min-h-[44px] w-full rounded-[56px] bg-mint-frost px-4 py-2 text-[13px] font-bold text-obsidian-shell sm:w-80"
+                      className="min-h-[44px] w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[13px] font-medium text-pure-black focus:border-pure-black sm:w-80"
                     >
                       <optgroup
                         label={`Instansi (${visibleAgencyNodes.length})`}
@@ -1233,14 +1227,14 @@ export function GraphConsole({
                         type="button"
                         onClick={() => scrollQuickStrip(-1)}
                         aria-label="Geser daftar cepat instansi ke kiri"
-                        className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-[56px] bg-mint-frost text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:inline-flex"
+                        className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-[2px] border border-mist bg-white text-pure-black transition-colors hover:border-pure-black sm:inline-flex"
                       >
                         <svg
                           aria-hidden="true"
                           viewBox="0 0 24 24"
                           fill="none"
                           stroke="currentColor"
-                          strokeWidth="2.4"
+                          strokeWidth="2.2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                           className="h-4 w-4"
@@ -1271,22 +1265,22 @@ export function GraphConsole({
                               type="button"
                               aria-pressed={isSelected}
                               onClick={() => handleSelectNode(node.id, true)}
-                              className={`inline-flex min-h-[44px] shrink-0 snap-center items-center gap-2 rounded-[56px] px-3.5 py-1.5 text-[12px] font-bold whitespace-nowrap transition-colors ${
+                              className={`inline-flex min-h-[44px] shrink-0 snap-center items-center gap-2 rounded-[2px] border px-3 py-1.5 text-[12px] font-medium whitespace-nowrap transition-colors ${
                                 isSelected
-                                  ? "bg-obsidian-shell text-pure-white"
-                                  : "bg-mint-frost text-obsidian-shell hover:bg-mint-whisper"
+                                  ? "border-pure-black bg-pure-black text-white"
+                                  : "border-mist bg-white text-obsidian hover:border-pure-black"
                               }`}
                             >
                               <span
                                 aria-hidden="true"
-                                className={`inline-block h-2.5 w-2.5 shrink-0 rounded-[3px] ${
+                                className={`inline-block h-2.5 w-2.5 shrink-0 rounded-[2px] ${
                                   node.tingkat === "tinggi"
-                                    ? "bg-alert-red"
+                                    ? isSelected
+                                      ? "border border-signal-blue bg-white"
+                                      : "bg-pure-black"
                                     : node.tingkat === "sedang"
-                                      ? "bg-signal-yellow"
-                                      : node.tingkat === "rendah"
-                                        ? "bg-calm-blue"
-                                        : "bg-graphite-fill"
+                                      ? "border border-signal-blue bg-glacier-tint"
+                                      : "bg-steel"
                                 }`}
                               />
                               <span>{node.label}</span>
@@ -1299,14 +1293,14 @@ export function GraphConsole({
                         type="button"
                         onClick={() => scrollQuickStrip(1)}
                         aria-label="Geser daftar cepat instansi ke kanan"
-                        className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-[56px] bg-mint-frost text-obsidian-shell transition-colors hover:bg-obsidian-shell hover:text-pure-white sm:inline-flex"
+                        className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-[2px] border border-mist bg-white text-pure-black transition-colors hover:border-pure-black sm:inline-flex"
                       >
                         <svg
                           aria-hidden="true"
                           viewBox="0 0 24 24"
                           fill="none"
                           stroke="currentColor"
-                          strokeWidth="2.4"
+                          strokeWidth="2.2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                           className="h-4 w-4"
@@ -1323,7 +1317,7 @@ export function GraphConsole({
             <div
               role="status"
               aria-live="polite"
-              className="flex h-[480px] w-full items-center justify-center rounded-[20px] bg-deep-abyss p-6 text-center text-[14px] font-semibold text-fog-border"
+              className="flex h-[480px] w-full items-center justify-center rounded-[2px] border border-mist bg-paper p-6 text-center text-[14px] font-medium text-iron"
             >
               {hasHydratedMedia
                 ? "Pilih tab Peta Graf untuk memuat kanvas jaringan."

@@ -22,7 +22,7 @@ export function PrintHeader({
         BacaPagu · Radar Pola Pengadaan · {judul}
       </p>
       <p className="print-note">
-        Sumber: {sumber} · Snapshot data {versiData} · Metodologi v
+        Sumber: {sumber} | Snapshot data {versiData} | Metodologi v
         {versiMetodologi}. Angka hanya menunjukkan pola statistik yang perlu
         dicek dan layak ditanyakan, bukan tuduhan; kemungkinan penjelasan lain
         yang wajar selalu ada. Rumus lengkap ada di halaman Metodologi.

@@ -7,13 +7,13 @@ interface BadgeLevelProps {
 export function BadgeLevel({ tingkat }: BadgeLevelProps) {
   if (tingkat === "tinggi") {
     return (
-      <span className="inline-flex items-center gap-1.5 rounded-[56px] bg-alert-red px-3.5 py-1.5 text-[12px] font-bold leading-none tracking-[0.01em] text-pure-white">
+      <span className="print-badge-dark inline-flex items-center gap-1.5 rounded-[2px] border border-steel bg-obsidian px-2.5 py-1 text-[12px] font-medium leading-none text-white">
         <svg
           aria-hidden="true"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
-          strokeWidth="2.3"
+          strokeWidth="2.2"
           strokeLinecap="round"
           strokeLinejoin="round"
           className="h-3.5 w-3.5 shrink-0"
@@ -29,13 +29,13 @@ export function BadgeLevel({ tingkat }: BadgeLevelProps) {
 
   if (tingkat === "sedang") {
     return (
-      <span className="inline-flex items-center gap-1.5 rounded-[56px] bg-signal-yellow px-3.5 py-1.5 text-[12px] font-bold leading-none tracking-[0.01em] text-obsidian-shell">
+      <span className="inline-flex items-center gap-1.5 rounded-[2px] border border-signal-blue/45 bg-glacier-tint px-2.5 py-1 text-[12px] font-medium leading-none text-obsidian">
         <svg
           aria-hidden="true"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
-          strokeWidth="2.3"
+          strokeWidth="2.2"
           strokeLinecap="round"
           strokeLinejoin="round"
           className="h-3.5 w-3.5 shrink-0"
@@ -51,13 +51,13 @@ export function BadgeLevel({ tingkat }: BadgeLevelProps) {
 
   if (tingkat === "rendah") {
     return (
-      <span className="inline-flex items-center gap-1.5 rounded-[56px] bg-calm-blue px-3.5 py-1.5 text-[12px] font-bold leading-none tracking-[0.01em] text-pure-white">
+      <span className="inline-flex items-center gap-1.5 rounded-[2px] border border-mist bg-paper px-2.5 py-1 text-[12px] font-medium leading-none text-graphite">
         <svg
           aria-hidden="true"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
-          strokeWidth="2.3"
+          strokeWidth="2.2"
           strokeLinecap="round"
           strokeLinejoin="round"
           className="h-3.5 w-3.5 shrink-0"
@@ -71,13 +71,13 @@ export function BadgeLevel({ tingkat }: BadgeLevelProps) {
   }
 
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-[56px] bg-fog-border px-3.5 py-1.5 text-[12px] font-bold leading-none tracking-[0.01em] text-obsidian-shell">
+    <span className="inline-flex items-center gap-1.5 rounded-[2px] border border-mist bg-cloud px-2.5 py-1 text-[12px] font-medium leading-none text-obsidian">
       <svg
         aria-hidden="true"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
-        strokeWidth="2.3"
+        strokeWidth="2.2"
         strokeLinecap="round"
         strokeLinejoin="round"
         className="h-3.5 w-3.5 shrink-0"

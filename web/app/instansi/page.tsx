@@ -19,23 +19,23 @@ export default function InstansiPage() {
   const isSample = isSampleDataset(meta.versi_data, meta.sumber);
 
   return (
-    <main className="mx-auto max-w-[1200px] space-y-5 px-4 pb-14 pt-4 sm:space-y-6 sm:px-6 sm:pt-6">
-      <section className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+    <main className="mx-auto max-w-[1200px] space-y-6 px-4 pb-16 pt-6 sm:px-6 sm:pt-8">
+      <section className="flex flex-col gap-4 border-b border-mist pb-6 sm:flex-row sm:items-end sm:justify-between">
         <div className="max-w-2xl space-y-2">
-          <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
-            PERINGKAT INSTANSI{isSample ? " · DATA CONTOH" : ""}
+          <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
+            PERINGKAT INSTANSI{isSample ? " / DATA CONTOH" : ""}
           </p>
-          <h1 className="font-display text-[30px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[38px]">
+          <h1 className="font-display text-[32px] font-normal leading-[1.18] tracking-[-0.02em] text-pure-black sm:text-[42px]">
             Daftar Peringkat Pola Instansi
           </h1>
-          <p className="text-[14.5px] font-medium leading-[1.52] text-fog-border">
+          <p className="text-[15px] font-normal leading-[1.55] text-graphite">
             Cari atau urutkan pemerintah daerah menurut skor pola, total nilai
-            kontrak, atau jumlah paket. Warna merah, kuning, dan biru menandai
-            seberapa menonjol pola pengadaannya untuk dicek publik, bukan
-            tuduhan. Pelajari cara hitungnya di{" "}
+            kontrak, atau jumlah paket. Tingkat perhatian (Tinggi, Sedang,
+            Rendah) menandai seberapa menonjol pola pengadaannya untuk dicek
+            publik, bukan tuduhan. Pelajari cara hitungnya di{" "}
             <Link
               href="/metodologi#ringkas-warga"
-              className="font-bold text-pure-white underline decoration-graphite-fill underline-offset-4 hover:decoration-pure-white"
+              className="font-semibold text-pure-black underline decoration-ash underline-offset-4 hover:decoration-pure-black"
             >
               halaman Metodologi
             </Link>
@@ -46,13 +46,13 @@ export default function InstansiPage() {
         <div className="flex flex-wrap gap-2.5">
           <Link
             href="/bandingkan"
-            className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-5 py-2.5 text-[13.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+            className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[2px] border border-mist bg-white px-4 py-2 text-[14px] font-medium text-pure-black transition-colors hover:border-pure-black"
           >
             Bandingkan Instansi
           </Link>
           <Link
             href="/graf"
-            className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-5 py-2.5 text-[13.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+            className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[2px] bg-pure-black px-5 py-2 text-[14px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
           >
             Buka Peta Graf
           </Link>
@@ -60,23 +60,23 @@ export default function InstansiPage() {
       </section>
 
       <section
-        aria-label="Arti warna tingkat perhatian"
-        className="grid gap-3 rounded-[20px] bg-deep-abyss p-4 sm:p-5 md:grid-cols-3"
+        aria-label="Arti tingkat perhatian"
+        className="grid gap-3 rounded-[2px] border border-mist bg-white p-4 shadow-[var(--shadow-sm)] sm:p-5 md:grid-cols-3"
       >
         {(["tinggi", "sedang", "rendah"] as TingkatPerhatian[]).map((level) => {
           const info = TINGKAT_COPY[level];
           return (
             <div
               key={level}
-              className="space-y-1.5 rounded-[14px] bg-charcoal p-3.5"
+              className="space-y-2 rounded-[2px] border border-mist bg-paper p-3.5"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <BadgeLevel tingkat={level} />
-                <span className="text-[12px] font-bold text-fog-border">
+                <span className="text-[12px] font-medium text-iron">
                   {info.ringkas}
                 </span>
               </div>
-              <p className="text-[12.5px] font-medium leading-[1.5] text-fog-border">
+              <p className="text-[12.5px] font-normal leading-[1.55] text-graphite">
                 {info.alasanAwam}
               </p>
             </div>

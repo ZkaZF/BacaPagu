@@ -62,7 +62,7 @@
 |---|---|---|
 | Kesesuaian tema & solusi (25%) | Sub-tema 1, narasi SDG 16, masalah & dampak jelas di beranda dan video | Beranda, Metodologi, video |
 | Fungsionalitas & kinerja (30%) | Static export, data pra-komputasi, tanpa backend → minim bug; graf dengan layout preset | Staging, Lighthouse, 0 bug P0/P1 |
-| UI/UX & estetika (25%) | Konsol gelap obsidian (`#132322`) berseling kartu terang (`#edf7f5`), aksen sinyal tunggal `#3ddc91`, komponen pil 56px & radius 20/60px, navigasi ≤ 3 klik, responsif, a11y | Mockup Pencil (`mockupBacaPagu.pen`), tokens, screenshot |
+| UI/UX & estetika (25%) | Bahasa desain *Glassnode* (`#edeff2` Cloud, `#ffffff` + border `#dedfe1`, `#1a1a1a` Obsidian) + aksen lembut `#e2e7fc`/`#4a6cf7`, judul `Source Serif 4` 400 + `Inter` + `IBM Plex Mono`, radius seragam `2px`, navigasi ≤ 3 klik, responsif, a11y | [`docs/STYLE.md`](STYLE.md), tokens CSS, screenshot |
 | Demo video (20%) | Alur masalah → solusi → demo → dampak, subtitle | Video di Google Drive |
 
 ## 4. Kepatuhan rulebook
@@ -72,7 +72,7 @@
 | 1 | Karya orisinal, belum dipublikasikan, belum diikutkan lomba sejenis | Repo **private** sampai submit; tidak diunggah ke lomba lain | PM |
 | 2 | Sesuai salah satu sub-tema | Sub-tema 1; SDG 16 eksplisit | PM |
 | 3 | Framework bebas; **dilarang** website builder (Wix/WordPress) | Next.js + kode sendiri | FE |
-| 4 | Ikon, logo, font, aset disediakan peserta | Ikon SVG inline, font lokal SIL OFL (`Plus Jakarta Sans`, `Archivo`, `IBM Plex Mono`), logo dan lambang entitas SVG buatan sendiri; daftar lisensi di README | PM |
+| 4 | Ikon, logo, font, aset disediakan peserta | Ikon SVG inline, font lokal SIL OFL (`Source Serif 4`, `Inter`, `IBM Plex Mono`), logo dan lambang entitas SVG buatan sendiri; daftar lisensi di README | PM |
 | 5 | **Dilarang menggunakan template** | Desain sendiri di Pencil (`mockupBacaPagu.pen`) / Figma; boilerplate `create-next-app` dibersihkan; tidak memakai template dashboard | FE, PM |
 | 6 | Dilarang SARA, pornografi, promosi; patuh hukum RI | Copy-lint di CI; tanpa iklan; disclaimer; vendor hanya ditampilkan sebagai data publik | Semua |
 | 7 | AI boleh, dengan syarat paham kode dan bertanggung jawab atas keamanan data | Bagian "Transparansi AI" di tiap PR; tidak ada data pengguna; tidak ada secret | Semua |
@@ -317,7 +317,7 @@ Opentender OCDS ──► data-pipeline (Python) ──► web/public/data/*.jso
 | 06 | **Monorepo** | Disyaratkan rulebook bila ada lebih dari satu proyek |
 | 07 | **CI gate wajib hijau** sebelum merge | Menjaga `main` selalu bisa di-deploy |
 
-**Stack:** Next.js (App Router, TypeScript strict) · Tailwind CSS v4 · Cytoscape.js (client component, `dynamic(..., { ssr: false })`) · Komponen bar/ikon SVG inline (tanpa library chart/ikon eksternal saat runtime) · Plus Jakarta Sans, Archivo & IBM Plex Mono (OFL) via `next/font/local` (`.woff2`) · Python 3.12 + pandas + networkx + rapidfuzz + ruff + pytest · GitHub Actions · Nginx + Let's Encrypt.
+**Stack:** Next.js (App Router, TypeScript strict) · Tailwind CSS v4 · Cytoscape.js (client component, `dynamic(..., { ssr: false })`) · Komponen bar/ikon SVG inline (tanpa library chart/ikon eksternal saat runtime) · Source Serif 4, Inter & IBM Plex Mono (OFL) via `next/font/local` (`.woff2`) · Python 3.12 + pandas + networkx + rapidfuzz + ruff + pytest · GitHub Actions · Nginx + Let's Encrypt.
 
 **Batasan static export yang harus diingat:** semua route dinamis wajib `generateStaticParams`; tanpa route handler dinamis, cookies/headers, atau optimisasi gambar bawaan (`images.unoptimized: true`); `useSearchParams` harus dibungkus `Suspense`.
 
@@ -327,79 +327,81 @@ Opentender OCDS ──► data-pipeline (Python) ──► web/public/data/*.jso
 `/` Beranda (ringkasan & pratinjau graf) · `/graf` Peta graf jaringan penuh · `/instansi` Peringkat · `/instansi/[id]` Detail · `/bandingkan` Bandingkan instansi · `/vendor` Indeks penyedia · `/vendor/[id]` Detail vendor · `/metodologi` Metodologi & sumber · `/permohonan` Generator draf PPID · `404`.
 
 ### 13.2 Alur utama
-1. **Temukan:** Beranda → graf → klik node instansi berwarna kuning sinyal (`#ffcd48`) atau mint (`#97ddbc`) → panel ringkas → "Lihat detail".
+1. **Temukan:** Beranda → graf → klik node instansi persegi (putih berhalo untuk Tinggi, biru muda untuk Sedang) → panel ringkas → "Lihat detail".
 2. **Pahami:** Detail instansi → kartu temuan → baca penjelasan alternatif → baca "hal yang bisa ditanyakan".
 3. **Tindak lanjut:** "Buat draf permohonan informasi" → pilih paket → salin/unduh teks.
 
-### 13.3 Design System & Tokens (Obsidian Engineering Console; tidak boleh menambah warna di luar daftar tanpa persetujuan PM)
+### 13.3 Design System & Tokens (Glassnode × Steep Editorial Research Console; tidak boleh menambah warna di luar daftar tanpa persetujuan PM)
 
-**Arah visual:** *Neon-lit command center on obsidian glass* — kanvas gelap `#132322` dengan tipografi putih presisi dan satu aksen hijau elektrik (`#3ddc91`) yang dijatah khusus untuk sinyal interaktif. Halaman berseling antara pita struktural gelap (`#132322`) dan kartu konten terang (`#edf7f5`, radius `60px`) untuk menciptakan ritme lewat kontras luminans, tanpa gradien warna dan tanpa bayangan berat. Rujukan mockup: [`mockupBacaPagu.pen`](../mockupBacaPagu.pen) · Panduan style & komponen lengkap: [`docs/STYLE.md`](STYLE.md).
+**Arah visual:** *Monochrome institutional research console with editorial serif headings* — kanvas abu-abu dingin `#edeff2` (`Cloud`) dan kartu putih `#ffffff` berbingkai `1px solid #dedfe1` (`Mist`), berseling pita pernyataan gelap `#1a1a1a` (`Obsidian`), radius presisi **`2px`**, dan aksen tunggal lembut `#e2e7fc` (`Glacier Tint`) / garis `#4a6cf7` tanpa warna neon maupun gradien. Tipografi menggabungkan `Source Serif 4` bobot `400` (substitusi *Signifier* gaya Steep untuk `H1`/`H2`) dan `Inter` + `IBM Plex Mono` untuk antarmuka, tombol, dan angka tabular. Panduan lengkap: [`docs/STYLE.md`](STYLE.md).
 
 #### Palet Warna
 
 | Nama | Nilai | Token CSS | Peran |
 |---|---|---|---|
-| Obsidian Shell | `#132322` | `--color-obsidian-shell` | Latar halaman utama, navigasi gelap, teks gelap di atas permukaan terang |
-| Pure White | `#ffffff` | `--color-pure-white` | Teks utama di permukaan gelap, panel UI/surat/tabel putih |
-| Mint Frost | `#edf7f5` | `--color-mint-frost` | Permukaan kartu konten terang (`60px` radius) yang memutus pita gelap |
-| Deep Abyss | `#0e1a19` | `--color-deep-abyss` | Permukaan gelap bersarang, kartu KPI, frame konsol/graf |
-| Charcoal | `#070f0f` | `--color-charcoal` | Permukaan terdalam untuk kanvas graf, input gelap, overlay/modal |
-| Fog Border | `#d0d3d3` | `--color-fog-border` | Divider tipis & border kartu terang; teks sekunder ber-kontras tinggi di permukaan gelap |
-| Stone Border | `#b2b6b4` | `--color-stone-border` | Border medium pada input, kartu terang, dan badge netral |
-| Slate Text | `#828786` | `--color-slate-text` | Garis sekunder/non-teks; jangan dipakai untuk teks kecil di atas `#132322` atau `#edf7f5` |
-| Graphite Fill | `#424f4f` | `--color-graphite-fill` | Teks sekunder di atas kartu terang (`#edf7f5`/`#ffffff`), stroke di kanvas gelap |
-| Pure Black | `#000000` | `--color-pure-black` | Aset grafis/ikon kontras tinggi |
-| Neon Pulse | `#3ddc91` | `--color-neon-pulse` | **Dijatah eksklusif** untuk tombol CTA primer, tab aktif, banner pengumuman atas, sorotan angka statistik hero, dan ring seleksi aktif — jangan dipakai untuk dekorasi pasif |
-| Mint Whisper | `#97ddbc` | `--color-mint-whisper` | Latar lembut/penekanan konten, grafik batang sekunder, dan tingkat perhatian Sedang; **jangan** dipromosikan menjadi warna CTA primer |
-| Signal Yellow | `#ffcd48` | `--color-signal-yellow` | Aksentuasi hangat untuk node/badge tingkat perhatian Tinggi dan penanda modul |
+| Pure Black | `#000000` | `--color-pure-black` | CTA primer hitam solid, garis fokus di atas permukaan terang, teks judul utama |
+| Obsidian | `#1a1a1a` | `--color-obsidian` | Pita pernyataan gelap, announcement bar, KPI/graf panel, footer, badge tingkat *Tinggi* |
+| Graphite | `#333333` | `--color-graphite` | Teks navigasi, teks sekunder di atas `#edeff2`, garis batas pada pita gelap |
+| Iron | `#5a5a5a` | `--color-iron` | Deskripsi dan teks sekunder di atas `#ffffff` / `#f7f8fa` |
+| Slate | `#666666` | `--color-slate` | Placeholder input di atas putih & teks pelengkap ber-kontras sedang |
+| Steel | `#808080` | `--color-steel` | Garis edge non-dominan pada graf & bilah progres tingkat *Rendah* |
+| Fog | `#a0a0a0` | `--color-fog` | Border node non-dominan pada kanvas gelap |
+| Ash | `#bfbfbf` | `--color-ash` | Garis pemisah sekunder dan outline tombol di permukaan gelap |
+| Mist | `#dedfe1` | `--color-mist` | Border hairline `1px` antar permukaan terang; teks sekunder ber-kontras tinggi di atas `#1a1a1a` |
+| Cloud | `#edeff2` | `--color-cloud` | Latar kanvas utama (`body`) |
+| Paper | `#f7f8fa` | `--color-paper` | Panel bersarang terang, header tabel, kartu pengisian |
+| White | `#ffffff` | `--color-white` | Kartu utama, topbar navigasi, input formulir, teks & CTA pada pita gelap |
+| Glacier Tint | `#e2e7fc` | `--color-glacier-tint` | Latar wash lembut (sorotan judul, tab aktif, badge *Sedang*, area fill grafik, focus ring di gelap) |
+| Badge Slate | `#6f6f6f` | `--color-badge-slate` | Token penanda badge netral non-body |
+| Signal Blue | `#4a6cf7` | `--color-signal-blue` | Garis grafik hero di atas `#e2e7fc`, border badge *Sedang*, vektor dominan pada graf |
 
 #### Pemetaan Tingkat Perhatian & Aturan Kontras
-Penanda tingkat selalu **warna + ikon + teks** (tidak hanya warna), tanpa menambah hue baru di luar 13 token di atas:
-- **Rendah:** Latar `#424f4f` (`--color-graphite-fill`) + teks/ikon `#ffffff` (`circle-check`, teks `"Rendah"`). Di graf gelap: isi `#424f4f` + stroke `#b2b6b4`.
-- **Sedang:** Latar `#97ddbc` (`--color-mint-whisper`) + teks/ikon `#132322` (`info`, teks `"Sedang"`).
-- **Tinggi:** Latar `#ffcd48` (`--color-signal-yellow`) + teks/ikon `#132322` (`triangle-alert`, teks `"Tinggi"`).
-- **Kepatuhan kontras (teruji WCAG AA & APCA):** Di atas `#132322`/`#0e1a19` gunakan `#ffffff`, `#d0d3d3`, `#97ddbc`, `#3ddc91`, atau `#ffcd48`. Di atas `#edf7f5`/`#ffffff` gunakan `#132322` atau `#424f4f`.
+Penanda tingkat selalu **warna + ikon + teks** (tidak hanya warna):
+- **Rendah:** Latar `#f7f8fa` (`--color-paper`) + border `#dedfe1` + teks/ikon `#333333` (`circle-check`, teks `"Rendah"`). Di graf gelap: isi `#5a5a5a` + stroke `#dedfe1`.
+- **Sedang:** Latar `#e2e7fc` (`--color-glacier-tint`) + border `#4a6cf7/45` + teks/ikon `#1a1a1a` (`info`, teks `"Sedang"`). Di graf gelap: isi `#e2e7fc` + stroke `#4a6cf7`.
+- **Tinggi:** Latar `#1a1a1a` (`--color-obsidian`) + border `#000000` + teks/ikon `#ffffff` (`triangle-alert`, teks `"Tinggi"`). Di graf gelap: isi `#ffffff` + stroke `#4a6cf7` + halo `#e2e7fc`.
+- **Kepatuhan kontras (teruji WCAG AA & APCA):** Di atas `#1a1a1a` gunakan `#ffffff`, `#e2e7fc`, atau `#dedfe1` untuk teks body (`#a0a0a0` hanya non-teks). Di atas `#edeff2`/`#ffffff`/`#f7f8fa` gunakan `#000000`, `#1a1a1a`, `#333333`, atau `#5a5a5a` (`>= 15 px` di atas putih).
 
 #### Tipografi
-- **Body & UI (`--font-sans` / alias `--font-aeonik`):** `Plus Jakarta Sans` (OFL, berkas lokal `PlusJakartaSans-latin.woff2` via `next/font/local`). Bobot dasar **500** (`600–700` untuk label tombol/penekanan), tracking `-0.01em` pada `16px`, line-height `1.48`.
-- **Display, Heading & Mono (`--font-display` / alias `--font-aeonikfono`, `--font-mono`):** `Archivo` (`Archivo-latin.woff2`, bobot **700** untuk heading `h1–h3` dan **800** untuk display/judul utama) serta `IBM Plex Mono` (`IBMPlexMono-600-latin.woff2`, bobot **600**) untuk kode/ID.
-- **Skala:** `--text-body-sm` (`14px` / `1.45`), `--text-body` (`16px` / `1.5`, tracking `-0.01em`), `--text-body-lg` (`18px` / `1.45`), `--text-subheading` (`24px` / `1.3`, tracking `-0.02em`), `--text-heading-sm` (`32px` / `1.18`), `--text-heading` (`40px` / `1.14`), `--text-heading-lg` (`48px` / `1.08`), `--text-display` (`64px` / `1.04`).
+- **Display & Judul Utama (`--font-display`):** `Source Serif 4` (SIL OFL, berkas lokal `SourceSerif4-latin.woff2` + italic via `next/font/local`, bobot wajib **`400`** reguler pada seluruh `H1`/`H2`).
+- **Body, UI & Tabel (`--font-sans`):** `Inter` (SIL OFL, berkas lokal `Inter-latin.woff2` via `next/font/local`, bobot `400`, `500`, `700` dengan `tabular-nums`).
+- **Mono Teknis (`--font-mono`):** `IBM Plex Mono` (`IBMPlexMono-600-latin.woff2`, bobot `600`) khusus ID entitas dan rumus indikator.
 
 #### Spasi, Bentuk & Larangan Gaya
-- **Layout & Spasi:** unit dasar `8px` (`--spacing-8` s.d. `--spacing-96`), lebar maks kontainer `1200px`, jarak antar-section `80px`, padding kartu `24px` (`48px` untuk kartu konten besar), jarak elemen `24px`.
-- **Border Radius:** tombol & tab **wajib pil `56px`** (`--radius-buttons`, `--radius-tabs`), kartu konten besar `60px` (`--radius-largecards`), kartu bersarang `20px` (`--radius-cards`), elemen kecil/input/disclaimer `10px` (`--radius-smallelements`).
-- **Elevasi & Ritme:** bayangan maksimal `--shadow-md: rgba(0, 0, 0, 0.04) 1px 0px 9px 2px`. Selalu selingi pita `#132322` dan kartu `#edf7f5` (dilarang menaruh kartu terang langsung bersebelahan tanpa pemisah gelap). Dilarang memakai gradien warna, gelembung dekoratif, atau sudut tombol kotak.
+- **Layout & Spasi:** unit dasar `8px`, lebar maks kontainer `1200px`, jarak antar-section `80px`, padding kartu `16px-20px`.
+- **Border Radius:** seragam **`2px`** untuk seluruh komponen kotak (navigasi, tombol, tab, kartu, badge, input, progress bar). Lingkaran hanya dipakai untuk node/emblem penyedia (`rounded-full`).
+- **Elevasi & Ritme:** bayangan maksimal `--shadow-sm-2: rgba(0, 0, 0, 0.04) 0px 2px 4px 0px, rgba(0, 0, 0, 0.08) 0px 8px 32px 0px` (khusus Hero Widget & popover); seluruh kartu konten memakai border hairline `1px solid #dedfe1`. Dilarang memakai gradien warna, warna neon, atau tombol pil.
 
 ```css
 /* Rujukan token Tailwind v4 (@theme di web/app/globals.css) */
-@theme {
-  --color-obsidian-shell: #132322;
-  --color-pure-white: #ffffff;
-  --color-mint-frost: #edf7f5;
-  --color-deep-abyss: #0e1a19;
-  --color-charcoal: #070f0f;
-  --color-fog-border: #d0d3d3;
-  --color-stone-border: #b2b6b4;
-  --color-slate-text: #828786;
-  --color-graphite-fill: #424f4f;
+@theme inline {
   --color-pure-black: #000000;
-  --color-neon-pulse: #3ddc91;
-  --color-mint-whisper: #97ddbc;
-  --color-signal-yellow: #ffcd48;
+  --color-obsidian: #1a1a1a;
+  --color-graphite: #333333;
+  --color-iron: #5a5a5a;
+  --color-slate: #666666;
+  --color-steel: #808080;
+  --color-fog: #a0a0a0;
+  --color-ash: #bfbfbf;
+  --color-mist: #dedfe1;
+  --color-cloud: #edeff2;
+  --color-paper: #f7f8fa;
+  --color-white: #ffffff;
+  --color-glacier-tint: #e2e7fc;
+  --color-badge-slate: #6f6f6f;
+  --color-signal-blue: #4a6cf7;
 
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-archivo), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-source-serif), Georgia, "Times New Roman", serif;
   --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
-  --font-aeonik: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-aeonikfono: var(--font-archivo), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 
-  --radius-smallelements: 10px;
-  --radius-cards: 20px;
-  --radius-buttons: 56px;
-  --radius-tabs: 56px;
-  --radius-largecards: 60px;
+  --radius-sm: 2px;
+  --radius-cards: 2px;
+  --radius-buttons: 2px;
+  --radius-inputs: 2px;
 
-  --shadow-md: rgba(0, 0, 0, 0.04) 1px 0px 9px 2px;
+  --shadow-sm: rgba(0, 0, 0, 0.04) 0px 2px 4px 0px;
+  --shadow-sm-2: rgba(0, 0, 0, 0.04) 0px 2px 4px 0px, rgba(0, 0, 0, 0.08) 0px 8px 32px 0px;
 }
 ```
 

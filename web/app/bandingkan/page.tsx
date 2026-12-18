@@ -32,11 +32,11 @@ function BandingkanFallback() {
     <div
       role="status"
       aria-live="polite"
-      className="animate-pulse space-y-4 rounded-[20px] bg-deep-abyss p-6"
+      className="animate-pulse space-y-4 rounded-[2px] border border-mist bg-white p-6"
     >
-      <div className="h-5 w-40 rounded-[56px] bg-graphite-fill" />
-      <div className="h-11 w-full rounded-[56px] bg-charcoal" />
-      <div className="h-48 w-full rounded-[20px] bg-charcoal" />
+      <div className="h-5 w-40 rounded-[2px] bg-cloud" />
+      <div className="h-11 w-full rounded-[2px] bg-paper" />
+      <div className="h-48 w-full rounded-[2px] bg-paper" />
       <span className="sr-only">Memuat perbandingan instansi…</span>
     </div>
   );
@@ -61,12 +61,12 @@ export default function BandingkanPage() {
       judul: INDIKATOR_LABEL[key].judul,
       aktif: cfg.aktif,
       nMin: cfg.n_min,
-      ambang: `${Math.round(cfg.lo * 100)}% – ${Math.round(cfg.hi * 100)}%`,
+      ambang: `${Math.round(cfg.lo * 100)}% - ${Math.round(cfg.hi * 100)}%`,
     };
   });
 
   return (
-    <main className="print-sheet mx-auto max-w-[1200px] space-y-6 px-4 pb-16 pt-4 sm:px-6 sm:pt-6">
+    <main className="print-sheet mx-auto max-w-[1200px] space-y-6 px-4 pb-16 pt-5 sm:px-6 sm:pt-7">
       <PrintHeader
         judul="Bandingkan Instansi"
         sumber={formatSumberPublik(meta.sumber)}
@@ -74,13 +74,13 @@ export default function BandingkanPage() {
         versiMetodologi={meta.versi_metodologi}
       />
 
-      <section className="space-y-4">
+      <section className="space-y-4 border-b border-mist pb-6">
         <nav aria-label="Breadcrumb" className="no-print print:hidden">
-          <ol className="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-fog-border">
+          <ol className="flex flex-wrap items-center gap-2 text-[13px] font-medium text-graphite">
             <li>
               <Link
                 href="/"
-                className="inline-flex min-h-[44px] items-center hover:text-pure-white hover:underline"
+                className="inline-flex min-h-[44px] items-center hover:text-pure-black hover:underline"
               >
                 Beranda
               </Link>
@@ -89,13 +89,13 @@ export default function BandingkanPage() {
             <li>
               <Link
                 href="/instansi"
-                className="inline-flex min-h-[44px] items-center hover:text-pure-white hover:underline"
+                className="inline-flex min-h-[44px] items-center hover:text-pure-black hover:underline"
               >
                 Peringkat Instansi
               </Link>
             </li>
             <li aria-hidden="true">/</li>
-            <li aria-current="page" className="font-bold text-pure-white">
+            <li aria-current="page" className="font-semibold text-pure-black">
               Bandingkan
             </li>
           </ol>
@@ -103,16 +103,16 @@ export default function BandingkanPage() {
 
         <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl space-y-2">
-            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
-              BANDINGKAN INSTANSI{isSample ? " · DATA CONTOH" : ""}
+            <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
+              BANDINGKAN INSTANSI{isSample ? " / DATA CONTOH" : ""}
             </p>
-            <h1 className="font-display text-[30px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[38px]">
-              Bandingkan {COMPARE_MIN}–{COMPARE_MAX} Instansi
+            <h1 className="font-display text-[32px] font-normal leading-[1.18] tracking-[-0.02em] text-pure-black sm:text-[42px]">
+              Bandingkan {COMPARE_MIN}-{COMPARE_MAX} Instansi
             </h1>
-            <p className="text-[14.5px] font-medium leading-[1.52] text-fog-border">
+            <p className="text-[15px] font-normal leading-[1.55] text-graphite">
               Pilih {COMPARE_MIN} sampai {COMPARE_MAX} instansi untuk
-              membandingkan skor pola, warna tingkat perhatian (merah, kuning,
-              biru), dan penyedia teratas secara berdampingan. Tujuannya
+              membandingkan skor pola, tingkat perhatian (Tinggi, Sedang,
+              Rendah), dan penyedia teratas secara berdampingan. Tujuannya
               membantu warga melihat konteks antarinstansi, bukan menuduh atau
               membuat peringkat kesalahan.
             </p>

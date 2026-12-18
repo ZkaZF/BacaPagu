@@ -61,7 +61,7 @@ Opentender OCDS ──► data-pipeline/ (Python 3.12) ──► web/public/data
 | `web/` | Aplikasi Next.js (App Router, TypeScript strict, Tailwind CSS v4, Cytoscape.js) | Aktif (`output: 'export'`, `/graf`, `/instansi`, 2.888 halaman `/vendor/[id]`) |
 | `docs/` | [PRD](docs/PRD.md), [Style Guide](docs/STYLE.md), [Panduan Tim](docs/PANDUAN_TIM.md), [Progres Sprint](docs/PROGRESS.md) | Tersedia |
 | `.github/` | Workflow CI (`ci.yml`), script cek keamanan & `copy-lint` (`hygiene.py`), template Issue & PR | Aktif (`CI Gate` hijau) |
-| `mockupBacaPagu.pen` | Mockup desain UI 5 layar (Desktop `1440px` + Mobile `360px`) bergaya *Obsidian Engineering Console* | Tersedia (buka di Pencil / pen.dev) |
+| `mockupBacaPagu.pen` | Arsip wireframe awal 5 layar (Desktop `1440px` + Mobile `360px`); tampilan produksi mengikuti token *Glassnode* & tipografi *Steep* di [`docs/STYLE.md`](docs/STYLE.md) | Tersedia |
 
 ---
 
@@ -144,7 +144,7 @@ Seluruh tampilan antarmuka dirancang mandiri di [`mockupBacaPagu.pen`](mockupBac
 |---|---|---|
 | Desain UI, logo & tata letak layar | Karya tim sendiri (`mockupBacaPagu.pen`) | Milik tim (orisinal) |
 | Ikon antarmuka | Ikon SVG inline buatan/adaptasi internal (tanpa paket ikon eksternal) | Milik tim |
-| Tipografi (`Plus Jakarta Sans`, `Archivo`, `IBM Plex Mono`) | Berkas lokal `.woff2` via `next/font/local` | SIL Open Font License (OFL) |
+| Tipografi (`Source Serif 4`, `Inter`, `IBM Plex Mono`) | Berkas lokal `.woff2` via `next/font/local` | SIL Open Font License (OFL) |
 | Web framework & UI | Next.js, React, Tailwind CSS, Cytoscape.js | MIT |
 | Pipeline data | Python, pandas, PyYAML (BSD-3 / MIT), NetworkX (BSD-3), RapidFuzz, Ruff, pytest (MIT) | Open-source (BSD / MIT) |
 

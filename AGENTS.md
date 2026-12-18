@@ -35,8 +35,8 @@ Jika sebuah perintah tidak bisa dijalankan, katakan terus terang. Jangan mengaku
 - **Static export** (`output: 'export'`): tanpa API route dinamis, cookies/headers, atau optimisasi gambar (`images.unoptimized: true`).
 - Route dinamis wajib `generateStaticParams`; `useSearchParams` dibungkus `Suspense`.
 - Cytoscape hanya di client component, dimuat `dynamic(..., { ssr: false })`; posisi node dari `x,y` (layout `preset`).
-- Warna, tipografi (`Plus Jakarta Sans` untuk body bobot `500`, `Archivo` untuk display/judul bobot `700–800`, dan `IBM Plex Mono` bobot `600`, seluruhnya lokal `.woff2`), radius (tombol/tab pil `56px`, kartu `20px`/`60px`), dan ritme gelap/terang (`#132322` berseling `#edf7f5`) wajib mengikuti design token PRD §13.3. Tingkat perhatian = warna + ikon + teks.
-- `#3ddc91` hanya dipakai untuk CTA primer, tab aktif, banner pengumuman, sorotan angka statistik, dan penanda seleksi aktif; tanpa gradien warna dan tanpa bayangan lebih berat dari `--shadow-md`.
+- Warna, tipografi (`Source Serif 4` bobot `400` untuk judul H1/H2, `Inter` untuk body/UI/angka tabular, dan `IBM Plex Mono` bobot `600`, seluruhnya lokal `.woff2`), radius seragam (`2px`), border hairline `#dedfe1`, dan ritme kanvas `#edeff2`/`#ffffff` berseling `#1a1a1a` wajib mengikuti design token PRD §13.3 (`docs/STYLE.md`). Tingkat perhatian = warna + ikon + teks.
+- `#e2e7fc` (`Glacier Tint`) dan `#4a6cf7` dipakai hemat sebagai aksen lembut (sorotan judul, tab/status aktif, grafik hero); tanpa gradien warna dan tanpa bayangan lebih berat dari `--shadow-sm-2`.
 - Cek lebar 360 px dan ≥ 1280 px, keyboard, serta state loading/kosong/error.
 - Tidak ada request pihak ketiga saat runtime, tanpa analytics, tanpa template UI.
 

@@ -99,43 +99,41 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
   return (
     <>
       {bannerOpen && (
-        <div className="w-full bg-neon-pulse px-4 py-1.5 text-obsidian-shell sm:px-6 print:hidden">
+        <div className="w-full bg-obsidian px-4 py-1.5 text-white sm:px-6 print:hidden">
           <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-3">
-            <div className="flex items-center gap-2 text-[12.5px] font-bold leading-[1.35] tracking-[-0.01em] sm:text-[13px]">
+            <div className="flex items-center gap-2.5 text-[13px] font-medium leading-[1.35]">
               <svg
                 aria-hidden="true"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2.2"
+                strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="h-4 w-4 shrink-0"
+                className="h-4 w-4 shrink-0 text-glacier-tint"
               >
-                <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9" />
-                <path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5" />
-                <circle cx="12" cy="12" r="2" />
-                <path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5" />
-                <path d="M19.1 4.9C23 8.8 23 15.1 19.1 19" />
+                <rect x="3" y="3" width="18" height="18" rx="1" />
+                <circle cx="12" cy="12" r="3" />
+                <path d="M12 3v6M12 15v6M3 12h6M15 12h6" />
               </svg>
               <span>
-                {isSample ? "Data contoh · " : ""}
-                {cakupan} · Snapshot {versiData} · Menampilkan pola yang perlu
-                dicek, bukan tuduhan.
+                {isSample ? "Data contoh: " : ""}
+                {cakupan} (Snapshot {versiData}) - Menampilkan pola statistik
+                yang perlu dicek, bukan tuduhan.
               </span>
             </div>
             <button
               type="button"
               onClick={handleCloseBanner}
               aria-label="Tutup banner pengumuman"
-              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-transparent text-obsidian-shell transition-opacity hover:opacity-75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian-shell"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-[2px] bg-transparent text-mist transition-colors hover:bg-graphite hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-glacier-tint"
             >
               <svg
                 aria-hidden="true"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2.4"
+                strokeWidth="2.2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 className="h-4 w-4"
@@ -148,45 +146,39 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
         </div>
       )}
 
-      <header className="sticky top-0 z-40 w-full border-b border-graphite-fill/50 bg-obsidian-shell print:hidden">
-        <div className="mx-auto flex h-[62px] max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6">
+      <header className="sticky top-0 z-40 w-full border-b border-mist bg-white print:hidden">
+        <div className="mx-auto flex h-[64px] max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6">
           <Link
             href="/"
             onClick={() => setMobileMenuOpen(false)}
-            className="inline-flex min-h-[44px] items-center gap-2.5 rounded-[10px] py-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse"
+            className="inline-flex min-h-[44px] items-center gap-2.5 rounded-[2px] py-1"
           >
             <span
               aria-hidden="true"
-              className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-deep-abyss"
+              className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-[2px] border border-pure-black bg-pure-black text-white"
             >
-              <svg viewBox="0 0 28 28" className="h-7 w-7">
-                <circle
-                  cx="14"
-                  cy="14"
-                  r="11"
-                  fill="none"
-                  stroke="#3ddc91"
-                  strokeWidth="2"
+              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none">
+                <rect
+                  x="3"
+                  y="3"
+                  width="18"
+                  height="18"
+                  stroke="#ffffff"
+                  strokeWidth="1.75"
                 />
-                <circle
-                  cx="14"
-                  cy="14"
-                  r="6"
-                  fill="none"
-                  stroke="#97ddbc"
-                  strokeWidth="1.5"
-                />
-                <circle cx="14" cy="14" r="3.2" fill="#3ddc91" />
+                <circle cx="9" cy="15" r="2.2" fill="#ffffff" />
+                <circle cx="15" cy="9" r="2.2" fill="#e2e7fc" />
+                <path d="M10.5 13.5 13.5 10.5" stroke="#ffffff" strokeWidth="1.5" />
               </svg>
             </span>
-            <span className="font-display text-[20px] font-extrabold tracking-[-0.03em] text-pure-white">
+            <span className="font-sans text-[18px] font-bold tracking-[-0.02em] text-pure-black">
               BacaPagu
             </span>
           </Link>
 
           <nav
             aria-label="Navigasi utama"
-            className="hidden items-center gap-0.5 rounded-[56px] bg-deep-abyss p-1 md:flex lg:gap-1"
+            className="hidden items-center gap-1 md:flex lg:gap-2"
           >
             {DESKTOP_NAV_ITEMS.map((item) => {
               const active = isActive(item.href);
@@ -195,10 +187,10 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  className={`inline-flex min-h-[44px] items-center whitespace-nowrap rounded-[56px] px-2.5 py-2 text-[13px] font-bold tracking-[-0.015em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse lg:px-3.5 lg:text-[14px] ${
+                  className={`inline-flex min-h-[44px] items-center whitespace-nowrap rounded-[2px] px-2.5 py-2 text-[14px] font-medium transition-colors lg:px-3.5 ${
                     active
-                      ? "bg-neon-pulse text-obsidian-shell"
-                      : "text-fog-border hover:bg-obsidian-shell hover:text-pure-white"
+                      ? "bg-glacier-tint text-pure-black"
+                      : "text-graphite hover:bg-paper hover:text-pure-black"
                   }`}
                 >
                   {item.label}
@@ -207,14 +199,14 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
             })}
           </nav>
 
-          <div className="hidden items-center gap-3 md:flex">
+          <div className="hidden items-center gap-2.5 md:flex">
             <Link
               href="/permohonan"
               aria-current={isPermohonanActive ? "page" : undefined}
-              className={`inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[56px] px-5 py-2.5 text-[14px] font-bold tracking-[-0.015em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse ${
+              className={`inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[2px] px-5 py-2 text-[14px] font-medium transition-colors ${
                 isPermohonanActive
-                  ? "bg-mint-whisper text-obsidian-shell"
-                  : "bg-neon-pulse text-obsidian-shell hover:opacity-90"
+                  ? "border border-pure-black bg-glacier-tint text-pure-black"
+                  : "bg-pure-black text-white shadow-[var(--shadow-sm)] hover:bg-obsidian"
               }`}
             >
               Buat Draf PPID
@@ -230,10 +222,10 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
             aria-label={
               mobileMenuOpen ? "Tutup menu navigasi" : "Buka menu navigasi"
             }
-            className={`inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[56px] px-4 text-[14px] font-bold transition-colors md:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse ${
+            className={`inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[2px] border px-3.5 text-[14px] font-medium transition-colors md:hidden ${
               mobileMenuOpen
-                ? "bg-neon-pulse text-obsidian-shell"
-                : "bg-deep-abyss text-pure-white hover:bg-graphite-fill"
+                ? "border-pure-black bg-pure-black text-white"
+                : "border-mist bg-white text-pure-black hover:border-pure-black"
             }`}
           >
             {mobileMenuOpen ? (
@@ -242,7 +234,7 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2.4"
+                strokeWidth="2.2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 className="h-4 w-4"
@@ -256,7 +248,7 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2.4"
+                strokeWidth="2.2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 className="h-4 w-4"
@@ -274,9 +266,9 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
           <nav
             id="mobile-nav-menu"
             aria-label="Navigasi mobile"
-            className="border-t border-graphite-fill/60 bg-deep-abyss px-4 py-4 md:hidden"
+            className="border-t border-mist bg-white px-4 py-3 md:hidden"
           >
-            <div className="mx-auto flex max-w-[1200px] flex-col gap-1.5">
+            <div className="mx-auto flex max-w-[1200px] flex-col gap-1">
               {MOBILE_NAV_ITEMS.map((item) => {
                 const active = isActive(item.href);
                 return (
@@ -285,10 +277,10 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
                     href={item.href}
                     onClick={() => setMobileMenuOpen(false)}
                     aria-current={active ? "page" : undefined}
-                    className={`inline-flex min-h-[44px] items-center rounded-[56px] px-4 py-2.5 text-[14px] font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-pulse ${
+                    className={`inline-flex min-h-[44px] items-center rounded-[2px] px-3.5 py-2 text-[14px] font-medium transition-colors ${
                       active
-                        ? "bg-neon-pulse text-obsidian-shell"
-                        : "text-fog-border hover:bg-obsidian-shell hover:text-pure-white"
+                        ? "bg-pure-black text-white"
+                        : "text-graphite hover:bg-paper hover:text-pure-black"
                     }`}
                   >
                     {item.label}

@@ -55,227 +55,241 @@ export default async function VendorDetailPage({
     Number.isFinite(detail.rasio_rata_rata);
 
   return (
-    <main className="mx-auto max-w-[1200px] space-y-8 px-4 pb-16 pt-4 sm:px-6 sm:pt-6">
-      <section className="flex flex-col justify-center space-y-4 lg:min-h-[calc(100dvh-118px)]">
-        <nav aria-label="Breadcrumb">
-          <ol className="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-fog-border">
-            <li>
-              <Link
-                href="/"
-                className="inline-flex min-h-[44px] items-center hover:text-pure-white hover:underline"
-              >
-                Beranda
-              </Link>
-            </li>
-            <li aria-hidden="true">/</li>
-            <li>
-              <Link
-                href="/vendor"
-                className="inline-flex min-h-[44px] items-center hover:text-pure-white hover:underline"
-              >
-                Daftar Penyedia
-              </Link>
-            </li>
-            <li aria-hidden="true">/</li>
-            <li aria-current="page" className="font-bold text-pure-white">
-              {vendor.label}
-            </li>
-          </ol>
-        </nav>
-
-        <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
-          <div className="flex items-start gap-4">
-            <EntityEmblem
-              kind="vendor"
-              id={vendor.id}
-              name={vendor.label}
-              size="lg"
-            />
-            <div className="min-w-0 space-y-2">
-              <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
-                PROFIL DESKRIPTIF PENYEDIA · TANPA SKOR
-                {isSample ? " · DATA CONTOH" : ""}
-              </p>
-              <h1 className="break-words font-display text-[32px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[44px]">
+    <main className="flex flex-col">
+      {/* Pita Header & KPI Gelap/Terang */}
+      <section className="w-full bg-cloud px-4 pb-10 pt-5 sm:px-6 sm:pt-7">
+        <div className="mx-auto max-w-[1200px] space-y-5">
+          <nav aria-label="Breadcrumb">
+            <ol className="flex flex-wrap items-center gap-2 text-[13px] font-medium text-graphite">
+              <li>
+                <Link
+                  href="/"
+                  className="inline-flex min-h-[44px] items-center hover:text-pure-black hover:underline"
+                >
+                  Beranda
+                </Link>
+              </li>
+              <li aria-hidden="true">/</li>
+              <li>
+                <Link
+                  href="/vendor"
+                  className="inline-flex min-h-[44px] items-center hover:text-pure-black hover:underline"
+                >
+                  Daftar Penyedia
+                </Link>
+              </li>
+              <li aria-hidden="true">/</li>
+              <li aria-current="page" className="font-semibold text-pure-black">
                 {vendor.label}
-              </h1>
+              </li>
+            </ol>
+          </nav>
+
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+            <div className="flex items-start gap-4">
+              <EntityEmblem
+                kind="vendor"
+                id={vendor.id}
+                name={vendor.label}
+                size="lg"
+              />
+              <div className="min-w-0 space-y-2">
+                <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
+                  PROFIL DESKRIPTIF PENYEDIA / TANPA SKOR
+                  {isSample ? " / DATA CONTOH" : ""}
+                </p>
+                <h1 className="break-words font-display text-[32px] font-normal leading-[1.18] tracking-[-0.02em] text-pure-black sm:text-[42px]">
+                  {vendor.label}
+                </h1>
+              </div>
             </div>
+
+            {inGraph && (
+              <Link
+                href={`/graf?node=${encodeURIComponent(vendor.id)}`}
+                className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[2px] bg-pure-black px-5 py-2.5 text-[14px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
+              >
+                Fokus di Peta Graf
+              </Link>
+            )}
           </div>
 
-          {inGraph && (
+          <p className="max-w-3xl text-[15.5px] font-normal leading-[1.55] text-graphite">
+            Halaman ini hanya menyajikan ringkasan deskriptif kontrak penyedia
+            dari data pengadaan terbuka. Sesuai prinsip produk, penyedia tidak
+            diberi skor maupun label negatif. Pelajari dasar penilaian instansi
+            di{" "}
             <Link
-              href={`/graf?node=${encodeURIComponent(vendor.id)}`}
-              className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-6 py-3 text-[14px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+              href="/metodologi"
+              className="font-semibold text-pure-black underline decoration-ash underline-offset-4 hover:decoration-pure-black"
             >
-              Fokus di Peta Graf
+              halaman Metodologi
             </Link>
-          )}
-        </div>
+            .
+          </p>
 
-        <p className="max-w-3xl text-[16px] font-medium leading-[1.58] text-fog-border">
-          Halaman ini hanya menyajikan ringkasan deskriptif kontrak penyedia
-          dari data pengadaan terbuka. Sesuai prinsip produk, penyedia tidak
-          diberi skor maupun label negatif. Pelajari dasar penilaian instansi di{" "}
-          <Link
-            href="/metodologi"
-            className="font-bold text-pure-white underline decoration-graphite-fill underline-offset-4 hover:decoration-pure-white"
+          <div
+            className={`grid grid-cols-1 gap-3 rounded-[2px] border border-graphite bg-obsidian p-5 text-white sm:grid-cols-2 ${
+              hasRasio ? "lg:grid-cols-4" : "lg:grid-cols-3"
+            }`}
           >
-            halaman Metodologi
-          </Link>
-          .
-        </p>
-
-        <div
-          className={`grid grid-cols-1 gap-4 rounded-[20px] bg-deep-abyss p-6 sm:grid-cols-2 ${
-            hasRasio ? "lg:grid-cols-4" : "lg:grid-cols-3"
-          }`}
-        >
-          <div className="rounded-[14px] bg-charcoal p-4">
-            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
-              TOTAL NILAI KONTRAK{isSample ? " (CONTOH)" : ""}
-            </p>
-            <p className="mt-1 font-display text-[26px] font-extrabold tracking-[-0.025em] tabular-nums text-pure-white">
-              {formatRupiahRingkas(detail?.total_nilai ?? vendor.value)}
-            </p>
-          </div>
-          <div className="rounded-[14px] bg-charcoal p-4">
-            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
-              JUMLAH KONTRAK TERCATAT
-            </p>
-            <p className="mt-1 font-display text-[26px] font-extrabold tracking-[-0.025em] tabular-nums text-pure-white">
-              {totalKontrak.toLocaleString("id-ID")} kontrak
-            </p>
-          </div>
-          <div className="rounded-[14px] bg-charcoal p-4">
-            <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
-              INSTANSI PEMBERI KERJA
-            </p>
-            <p className="mt-1 font-display text-[26px] font-extrabold tracking-[-0.025em] tabular-nums text-pure-white">
-              {relasi.length} instansi
-            </p>
-          </div>
-          {hasRasio && detail && detail.rasio_rata_rata !== null && (
-            <div className="rounded-[14px] bg-charcoal p-4">
-              <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-fog-border">
-                RATA-RATA KONTRAK / HPS
+            <div className="rounded-[2px] border border-graphite bg-[#222222] p-4">
+              <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-mist">
+                TOTAL NILAI KONTRAK{isSample ? " (CONTOH)" : ""}
               </p>
-              <p className="mt-1 font-display text-[26px] font-extrabold tracking-[-0.025em] tabular-nums text-pure-white">
-                {(detail.rasio_rata_rata * 100).toLocaleString("id-ID", {
-                  maximumFractionDigits: 1,
-                })}
-                %
+              <p className="mt-1 font-sans text-[24px] font-bold tracking-[-0.015em] tabular-nums text-white">
+                {formatRupiahRingkas(detail?.total_nilai ?? vendor.value)}
               </p>
             </div>
-          )}
+            <div className="rounded-[2px] border border-graphite bg-[#222222] p-4">
+              <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-mist">
+                JUMLAH KONTRAK TERCATAT
+              </p>
+              <p className="mt-1 font-sans text-[24px] font-bold tracking-[-0.015em] tabular-nums text-white">
+                {totalKontrak.toLocaleString("id-ID")} kontrak
+              </p>
+            </div>
+            <div className="rounded-[2px] border border-graphite bg-[#222222] p-4">
+              <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-mist">
+                INSTANSI PEMBERI KERJA
+              </p>
+              <p className="mt-1 font-sans text-[24px] font-bold tracking-[-0.015em] tabular-nums text-white">
+                {relasi.length} instansi
+              </p>
+            </div>
+            {hasRasio && detail && detail.rasio_rata_rata !== null && (
+              <div className="rounded-[2px] border border-graphite bg-[#222222] p-4">
+                <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-mist">
+                  RATA-RATA KONTRAK / HPS
+                </p>
+                <p className="mt-1 font-sans text-[24px] font-bold tracking-[-0.015em] tabular-nums text-white">
+                  {(detail.rasio_rata_rata * 100).toLocaleString("id-ID", {
+                    maximumFractionDigits: 1,
+                  })}
+                  %
+                </p>
+              </div>
+            )}
+          </div>
         </div>
       </section>
 
-      <section className="rounded-[28px] bg-mint-frost p-6 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-10 lg:rounded-[60px]">
-        <div className="space-y-1.5 border-b border-fog-border pb-6">
-          <h2 className="font-display text-[24px] font-extrabold tracking-[-0.025em] text-obsidian-shell sm:text-[32px]">
-            Instansi Pemberi Kerja
-          </h2>
-          <p className="text-[14.5px] font-medium text-graphite-fill">
-            Daftar instansi pemerintah yang tercatat berkontrak dengan penyedia
-            ini pada snapshot aktif.
-          </p>
-        </div>
+      {/* Pita Terang: Instansi Pemberi Kerja */}
+      <section className="w-full border-y border-mist bg-paper px-4 py-12 sm:px-6">
+        <div className="mx-auto max-w-[1200px]">
+          <div className="space-y-1.5 border-b border-mist pb-5">
+            <h2 className="font-display text-[26px] font-normal tracking-[-0.015em] text-pure-black sm:text-[32px]">
+              Instansi Pemberi Kerja
+            </h2>
+            <p className="text-[14.5px] font-normal text-iron">
+              Daftar instansi pemerintah yang tercatat berkontrak dengan
+              penyedia ini pada snapshot aktif.
+            </p>
+          </div>
 
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
-          {relasi.map((item) => (
-            <Link
-              key={item.agencyId}
-              href={`/instansi/${item.agencyId}`}
-              aria-label={`Lihat detail instansi ${item.agencyNama}`}
-              className="flex flex-col justify-between gap-4 rounded-[20px] bg-pure-white p-6 transition-colors hover:bg-mint-whisper/30"
-            >
-              <div className="flex items-start gap-3">
-                <EntityEmblem
-                  kind="agency"
-                  id={item.agencyId}
-                  name={item.agencyNama}
-                  size="sm"
-                />
-                <div className="min-w-0">
-                  {item.tahun.length > 0 && (
-                    <p className="text-[12px] font-bold text-graphite-fill">
-                      Tahun {item.tahun.join(", ")}
-                    </p>
-                  )}
-                  <h3 className="mt-0.5 font-display text-[18px] font-extrabold text-obsidian-shell">
-                    {item.agencyNama}
-                  </h3>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            {relasi.map((item) => (
+              <Link
+                key={item.agencyId}
+                href={`/instansi/${item.agencyId}`}
+                aria-label={`Lihat detail instansi ${item.agencyNama}`}
+                className="flex flex-col justify-between gap-4 rounded-[2px] border border-mist bg-white p-5 transition-colors hover:border-pure-black"
+              >
+                <div className="flex items-start gap-3">
+                  <EntityEmblem
+                    kind="agency"
+                    id={item.agencyId}
+                    name={item.agencyNama}
+                    size="sm"
+                  />
+                  <div className="min-w-0">
+                    {item.tahun.length > 0 && (
+                      <p className="text-[12px] font-medium text-iron">
+                        Tahun {item.tahun.join(", ")}
+                      </p>
+                    )}
+                    <h3 className="mt-0.5 font-sans text-[17px] font-bold text-pure-black">
+                      {item.agencyNama}
+                    </h3>
+                  </div>
                 </div>
-              </div>
-              <div className="flex items-center justify-between border-t border-fog-border pt-4 text-[14px]">
-                <span className="font-bold tabular-nums text-graphite-fill">
-                  {item.count} kontrak · {formatRupiahPenuh(item.value)}
-                </span>
-                <span className="font-bold text-obsidian-shell">
-                  Lihat Instansi
-                </span>
-              </div>
-            </Link>
-          ))}
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-mist pt-3.5 text-[13.5px]">
+                  <span className="font-medium tabular-nums text-iron">
+                    {item.count} kontrak | {formatRupiahPenuh(item.value)}
+                  </span>
+                  <span className="shrink-0 font-semibold text-pure-black">
+                    Lihat Instansi
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 
       {detail && detail.paket_terbesar.length > 0 && (
-        <section className="rounded-[20px] bg-deep-abyss p-6 sm:p-8">
-          <h2 className="font-display text-[22px] font-extrabold tracking-[-0.02em] text-pure-white">
-            Paket Terbesar
-          </h2>
-          <p className="mt-1 text-[13.5px] font-medium text-fog-border">
-            Daftar paket dengan nilai kontrak tertinggi yang dikerjakan penyedia
-            ini secara deskriptif.
-          </p>
-          <ul className="mt-5 space-y-3">
-            {detail.paket_terbesar.map((paketRaw, idx) => {
-              const paket = paketRaw as typeof paketRaw & {
-                id_tender?: string | null;
-                url_sumber?: string | null;
-              };
-              const idTender = paket.id_tender?.trim() || null;
-              const urlSumber =
-                paket.url_sumber &&
-                /^https?:\/\//i.test(paket.url_sumber.trim())
-                  ? paket.url_sumber.trim()
-                  : null;
-              return (
-                <li
-                  key={`${paket.tahun}-${paket.agency_id}-${idx}`}
-                  className="rounded-[14px] bg-charcoal p-4"
-                >
-                  <p className="break-words font-display text-[15.5px] font-bold text-pure-white">
-                    {paket.nama}
-                  </p>
-                  <p className="mt-2 text-[13px] font-semibold text-fog-border">
-                    {namaInstansiMap.get(paket.agency_id) ?? paket.agency_id} ·
-                    Tahun {paket.tahun} · {formatRupiahPenuh(paket.nilai)}
-                  </p>
-                  {(idTender || urlSumber) && (
-                    <div className="mt-2 flex flex-wrap items-center gap-3">
-                      {idTender && (
-                        <span className="font-mono text-[12px] font-semibold text-fog-border">
-                          ID Tender: {idTender}
-                        </span>
-                      )}
-                      {urlSumber && (
-                        <a
-                          href={urlSumber}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex min-h-[44px] items-center rounded-[56px] border border-graphite-fill px-4 py-1.5 text-[12.5px] font-bold text-mint-whisper transition-colors hover:border-mint-whisper hover:text-pure-white"
-                        >
-                          Sumber tender
-                        </a>
-                      )}
+        <section className="w-full bg-obsidian px-4 py-12 text-white sm:px-6">
+          <div className="mx-auto max-w-[1200px]">
+            <h2 className="font-display text-[26px] font-normal tracking-[-0.015em] text-white sm:text-[30px]">
+              Paket Terbesar
+            </h2>
+            <p className="mt-1 text-[14px] font-normal text-mist">
+              Daftar paket dengan nilai kontrak tertinggi yang dikerjakan
+              penyedia ini secara deskriptif.
+            </p>
+            <ul className="mt-5 space-y-3">
+              {detail.paket_terbesar.map((paketRaw, idx) => {
+                const paket = paketRaw as typeof paketRaw & {
+                  id_tender?: string | null;
+                  url_sumber?: string | null;
+                };
+                const idTender = paket.id_tender?.trim() || null;
+                const urlSumber =
+                  paket.url_sumber &&
+                  /^https?:\/\//i.test(paket.url_sumber.trim())
+                    ? paket.url_sumber.trim()
+                    : null;
+                return (
+                  <li
+                    key={`${paket.tahun}-${paket.agency_id}-${idx}`}
+                    className="rounded-[2px] border border-graphite bg-[#222222] p-4"
+                  >
+                    <p className="break-words font-sans text-[15.5px] font-semibold text-white">
+                      {paket.nama}
+                    </p>
+                    <div className="mt-2 flex flex-col gap-1 text-[13px] font-normal text-mist sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+                      <span className="min-w-0">
+                        {namaInstansiMap.get(paket.agency_id) ?? paket.agency_id}{" "}
+                        | Tahun {paket.tahun}
+                      </span>
+                      <span className="shrink-0 font-semibold tabular-nums text-white sm:text-right">
+                        {formatRupiahPenuh(paket.nilai)}
+                      </span>
                     </div>
-                  )}
-                </li>
-              );
-            })}
-          </ul>
+                    {(idTender || urlSumber) && (
+                      <div className="mt-2.5 flex flex-wrap items-center gap-3">
+                        {idTender && (
+                          <span className="font-mono text-[12px] font-medium text-mist">
+                            ID Tender: {idTender}
+                          </span>
+                        )}
+                        {urlSumber && (
+                          <a
+                            href={urlSumber}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex min-h-[44px] items-center rounded-[2px] border border-ash px-3.5 py-1.5 text-[12.5px] font-medium text-white transition-colors hover:border-glacier-tint hover:text-glacier-tint"
+                          >
+                            Sumber tender
+                          </a>
+                        )}
+                      </div>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
         </section>
       )}
     </main>
