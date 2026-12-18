@@ -18,7 +18,6 @@ import type {
   AgencySummary,
   GraphData,
   GraphEdge,
-  GraphNode,
   TingkatPerhatian,
 } from "@/lib/types";
 
@@ -74,171 +73,6 @@ function formatTingkatLabel(tingkat: TingkatPerhatian | null): string {
   return "Belum cukup";
 }
 
-interface StructuredLayoutResult {
-  positions: Map<string, { x: number; y: number }>;
-  vendorDegree: Map<string, number>;
-}
-
-/** Arrange agency hubs in a staggered grid with exclusive vendors on radial rings and shared vendors at agency centroids. */
-function computeStructuredPositions(
-  nodes: GraphNode[],
-  edges: GraphEdge[]
-): StructuredLayoutResult {
-  const nodeById = new Map(nodes.map((n) => [n.id, n]));
-  const agencies = nodes.filter((n) => n.type === "agency");
-  const vendors = nodes.filter((n) => n.type === "vendor");
-
-  const agencyVendors = new Map<string, string[]>();
-  const vendorAgencies = new Map<string, string[]>();
-  const vendorDegree = new Map<string, number>();
-
-  for (const edge of edges) {
-    const src = nodeById.get(edge.source);
-    const dst = nodeById.get(edge.target);
-    if (!src || !dst) continue;
-    if (src.type === "agency" && dst.type === "vendor") {
-      const av = agencyVendors.get(src.id) ?? [];
-      if (!av.includes(dst.id)) av.push(dst.id);
-      agencyVendors.set(src.id, av);
-      const va = vendorAgencies.get(dst.id) ?? [];
-      if (!va.includes(src.id)) va.push(src.id);
-      vendorAgencies.set(dst.id, va);
-    } else if (src.type === "vendor" && dst.type === "agency") {
-      const av = agencyVendors.get(dst.id) ?? [];
-      if (!av.includes(src.id)) av.push(src.id);
-      agencyVendors.set(dst.id, av);
-      const va = vendorAgencies.get(src.id) ?? [];
-      if (!va.includes(dst.id)) va.push(dst.id);
-      vendorAgencies.set(src.id, va);
-    }
-  }
-
-  for (const v of vendors) {
-    vendorDegree.set(v.id, vendorAgencies.get(v.id)?.length ?? 0);
-  }
-
-  const pos = new Map<string, { x: number; y: number }>();
-  const sortedByY = [...agencies].sort((a, b) => a.y - b.y || a.x - b.x);
-  const cols = Math.max(2, Math.ceil(Math.sqrt(Math.max(agencies.length, 1) * 1.55)));
-  const rows = Math.max(1, Math.ceil(agencies.length / cols));
-  const cellX = 380;
-  const cellY = 340;
-
-  for (let r = 0; r < rows; r++) {
-    const band = sortedByY
-      .slice(r * cols, (r + 1) * cols)
-      .sort((a, b) => a.x - b.x);
-    const offsetX = r % 2 === 1 ? cellX * 0.35 : 0;
-    band.forEach((ag, c) => {
-      pos.set(ag.id, { x: c * cellX + offsetX, y: r * cellY });
-    });
-  }
-
-  for (const ag of agencies) {
-    const center = pos.get(ag.id) ?? { x: 0, y: 0 };
-    const exclusive = (agencyVendors.get(ag.id) ?? [])
-      .filter((vid) => (vendorDegree.get(vid) ?? 0) === 1)
-      .sort((a, b) => (nodeById.get(b)?.value ?? 0) - (nodeById.get(a)?.value ?? 0));
-
-    const rings = [exclusive.slice(0, 10), exclusive.slice(10, 26), exclusive.slice(26)];
-    rings.forEach((ring, ringIdx) => {
-      if (ring.length === 0) return;
-      const radius = 88 + ringIdx * 38;
-      const startAngle = -Math.PI / 2 + ringIdx * 0.3;
-      ring.forEach((vid, idx) => {
-        const angle = startAngle + (2 * Math.PI * idx) / ring.length;
-        pos.set(vid, {
-          x: center.x + Math.cos(angle) * radius,
-          y: center.y + Math.sin(angle) * radius,
-        });
-      });
-    });
-  }
-
-  let sharedIdx = 0;
-  let orphanIdx = 0;
-  for (const v of vendors) {
-    const connected = vendorAgencies.get(v.id) ?? [];
-    if (connected.length >= 2) {
-      let cx = 0;
-      let cy = 0;
-      for (const aid of connected) {
-        const ap = pos.get(aid) ?? { x: 0, y: 0 };
-        cx += ap.x;
-        cy += ap.y;
-      }
-      cx /= connected.length;
-      cy /= connected.length;
-      const angle = sharedIdx * 2.39996;
-      sharedIdx++;
-      pos.set(v.id, {
-        x: cx + Math.cos(angle) * 28,
-        y: cy + Math.sin(angle) * 28,
-      });
-    } else if (connected.length === 0) {
-      pos.set(v.id, {
-        x: orphanIdx * 60,
-        y: rows * cellY + 120,
-      });
-      orphanIdx++;
-    }
-  }
-
-  const radiusById = new Map<string, number>();
-  for (const n of nodes) {
-    if (n.type === "agency") {
-      radiusById.set(n.id, 32);
-    } else if ((vendorDegree.get(n.id) ?? 0) >= 2) {
-      radiusById.set(n.id, 17);
-    } else {
-      radiusById.set(n.id, 13);
-    }
-  }
-
-  const ids = nodes.map((n) => n.id);
-  for (let pass = 0; pass < 18; pass++) {
-    for (let i = 0; i < ids.length; i++) {
-      const id1 = ids[i];
-      const p1 = pos.get(id1);
-      if (!p1) continue;
-      const isAgency1 = nodeById.get(id1)?.type === "agency";
-      const r1 = radiusById.get(id1) ?? 14;
-
-      for (let j = i + 1; j < ids.length; j++) {
-        const id2 = ids[j];
-        const p2 = pos.get(id2);
-        if (!p2) continue;
-        const isAgency2 = nodeById.get(id2)?.type === "agency";
-        if (isAgency1 && isAgency2) continue;
-
-        const dx = p2.x - p1.x;
-        const dy = p2.y - p1.y;
-        const dist = Math.hypot(dx, dy) || 0.01;
-        const minDist = r1 + (radiusById.get(id2) ?? 14) + 6;
-        if (dist >= minDist) continue;
-
-        const push = (minDist - dist) * 0.55;
-        const ux = dx / dist;
-        const uy = dy / dist;
-        if (!isAgency1 && !isAgency2) {
-          p1.x -= ux * push;
-          p1.y -= uy * push;
-          p2.x += ux * push;
-          p2.y += uy * push;
-        } else if (isAgency1) {
-          p2.x += ux * push * 1.8;
-          p2.y += uy * push * 1.8;
-        } else {
-          p1.x -= ux * push * 1.8;
-          p1.y -= uy * push * 1.8;
-        }
-      }
-    }
-  }
-
-  return { positions: pos, vendorDegree };
-}
-
 export default function NetworkGraphCanvas({
   graph,
   agencies,
@@ -291,10 +125,26 @@ export default function NetworkGraphCanvas({
     [graph.nodes]
   );
 
-  const structuredLayout = useMemo(
-    () => computeStructuredPositions(graph.nodes, graph.edges),
-    [graph.edges, graph.nodes]
-  );
+  const vendorDegree = useMemo(() => {
+    const degree = new Map<string, Set<string>>();
+    for (const edge of graph.edges) {
+      const src = nodeMap.get(edge.source);
+      const dst = nodeMap.get(edge.target);
+      if (!src || !dst) continue;
+      if (src.type === "vendor" && dst.type === "agency") {
+        const set = degree.get(src.id) ?? new Set<string>();
+        set.add(dst.id);
+        degree.set(src.id, set);
+      } else if (dst.type === "vendor" && src.type === "agency") {
+        const set = degree.get(dst.id) ?? new Set<string>();
+        set.add(src.id);
+        degree.set(dst.id, set);
+      }
+    }
+    return new Map(
+      [...degree.entries()].map(([id, agenciesSet]) => [id, agenciesSet.size])
+    );
+  }, [graph.edges, nodeMap]);
 
   const elements = useMemo<ElementDefinition[]>(() => {
     const agencyValues = graph.nodes
@@ -313,7 +163,7 @@ export default function NetworkGraphCanvas({
     const maxEdge = edgeValues.length ? Math.max(...edgeValues) : 1;
 
     const nodeElements: ElementDefinition[] = graph.nodes.map((node) => {
-      const degree = structuredLayout.vendorDegree.get(node.id) ?? 0;
+      const degree = vendorDegree.get(node.id) ?? 0;
       const size =
         node.type === "agency"
           ? scaleValue(node.value, minAgency, maxAgency, 46, 62)
@@ -331,11 +181,6 @@ export default function NetworkGraphCanvas({
           ? buildAgencyNodeLogoUri(node.label, node.tingkat)
           : buildVendorNodeLogoUri(node.id, node.label);
 
-      const computedPos = structuredLayout.positions.get(node.id) ?? {
-        x: node.x,
-        y: node.y,
-      };
-
       return {
         group: "nodes",
         data: {
@@ -349,7 +194,7 @@ export default function NetworkGraphCanvas({
           size,
           logoUri,
         },
-        position: { x: computedPos.x, y: computedPos.y },
+        position: { x: node.x, y: node.y },
       };
     });
 
@@ -368,7 +213,7 @@ export default function NetworkGraphCanvas({
     }));
 
     return [...nodeElements, ...edgeElements];
-  }, [graph.edges, graph.nodes, structuredLayout]);
+  }, [graph.edges, graph.nodes, vendorDegree]);
 
   const focusOnElement = useCallback((cy: Core, el: NodeSingular) => {
     const targetZoom = Math.max(cy.zoom(), 1.05);
@@ -469,21 +314,29 @@ export default function NetworkGraphCanvas({
           },
         },
         {
+          selector: 'node[nodeType = "agency"][tingkat = "rendah"]',
+          style: {
+            "background-color": "#2563eb",
+            "border-color": "#60a5fa",
+            "border-width": 2,
+          },
+        },
+        {
           selector: 'node[nodeType = "agency"][tingkat = "sedang"]',
           style: {
-            "background-color": "#97ddbc",
-            "border-color": "#97ddbc",
+            "background-color": "#ffcd48",
+            "border-color": "#ffcd48",
             "border-width": 2,
           },
         },
         {
           selector: 'node[nodeType = "agency"][tingkat = "tinggi"]',
           style: {
-            "background-color": "#ffcd48",
-            "border-color": "#ffcd48",
+            "background-color": "#d92d20",
+            "border-color": "#ff6b6b",
             "border-width": 2,
-            "underlay-color": "#ffcd48",
-            "underlay-opacity": 0.16,
+            "underlay-color": "#d92d20",
+            "underlay-opacity": 0.22,
             "underlay-padding": 9,
           },
         },
@@ -860,12 +713,8 @@ export default function NetworkGraphCanvas({
     cy.batch(() => {
       for (const node of graph.nodes) {
         const el = cy.getElementById(node.id);
-        const computedPos = structuredLayout.positions.get(node.id) ?? {
-          x: node.x,
-          y: node.y,
-        };
         if (el.nonempty()) {
-          el.position(computedPos);
+          el.position({ x: node.x, y: node.y });
         }
       }
     });
@@ -873,7 +722,7 @@ export default function NetworkGraphCanvas({
     setFocusNeighborsOnly(false);
     const visible = cy.elements().not(".is-hidden");
     cy.fit(visible.nonempty() ? visible : cy.elements(), 36);
-  }, [graph.nodes, structuredLayout]);
+  }, [graph.nodes]);
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -1101,7 +950,7 @@ export default function NetworkGraphCanvas({
               {tooltip.meta}
             </p>
             {tooltip.badge && (
-              <span className="mt-2 inline-flex rounded-[56px] bg-signal-yellow px-2.5 py-0.5 text-[11px] font-bold text-obsidian-shell">
+              <span className="mt-2 inline-flex rounded-[56px] bg-signal-yellow px-2.5 py-0.5 text-[12px] font-bold text-obsidian-shell">
                 {tooltip.badge}
               </span>
             )}
@@ -1109,27 +958,27 @@ export default function NetworkGraphCanvas({
         )}
       </div>
 
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 bg-deep-abyss px-4 py-2 text-[11px] font-semibold text-fog-border">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 bg-deep-abyss px-4 py-2 text-[12px] font-semibold text-fog-border">
+        <span className="inline-flex items-center gap-1.5">
+          <span
+            aria-hidden="true"
+            className="inline-block h-3 w-3 rounded-[3px] bg-alert-red"
+          />
+          <span>Perhatian Tinggi (Merah)</span>
+        </span>
         <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
             className="inline-block h-3 w-3 rounded-[3px] bg-signal-yellow"
           />
-          <span>Instansi Tinggi</span>
+          <span>Perhatian Sedang (Kuning)</span>
         </span>
         <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
-            className="inline-block h-3 w-3 rounded-[3px] bg-mint-whisper"
+            className="inline-block h-3 w-3 rounded-[3px] bg-calm-blue"
           />
-          <span>Instansi Sedang</span>
-        </span>
-        <span className="inline-flex items-center gap-1.5">
-          <span
-            aria-hidden="true"
-            className="inline-block h-3 w-3 rounded-[3px] bg-graphite-fill"
-          />
-          <span>Instansi Rendah</span>
+          <span>Perhatian Rendah (Biru)</span>
         </span>
         <span className="inline-flex items-center gap-1.5">
           <span
