@@ -2,10 +2,15 @@
 
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  formatIndikatorQuestions,
+  type IndikatorPromptOption,
+} from "@/lib/indikatorMeta";
 import type { AgencySummary } from "@/lib/types";
 
 interface PermohonanFormProps {
   agencies: AgencySummary[];
+  indikatorOptions: IndikatorPromptOption[];
 }
 
 const TUJUAN_PRESETS = [
@@ -26,10 +31,14 @@ const TUJUAN_PRESETS = [
   },
 ] as const;
 
-export function PermohonanForm({ agencies }: PermohonanFormProps) {
+export function PermohonanForm({
+  agencies,
+  indikatorOptions,
+}: PermohonanFormProps) {
   const searchParams = useSearchParams();
   const initialInstansiParam = searchParams.get("instansi");
   const initialPaketParam = searchParams.get("paket") ?? "";
+  const initialIndikatorParam = searchParams.get("indikator") ?? "";
 
   const resolvedInitialAgencyId = useMemo(() => {
     if (
@@ -41,15 +50,31 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
     return agencies[0]?.id ?? "";
   }, [agencies, initialInstansiParam]);
 
+  const resolvedInitialIndikator = useMemo(
+    () =>
+      indikatorOptions.find((option) => option.key === initialIndikatorParam) ??
+      null,
+    [indikatorOptions, initialIndikatorParam]
+  );
+
+  const initialIndikatorKey = resolvedInitialIndikator?.key ?? "";
+  const initialPertanyaanText = resolvedInitialIndikator
+    ? formatIndikatorQuestions(resolvedInitialIndikator.pertanyaan)
+    : "";
+
   const [namaPemohon, setNamaPemohon] = useState("");
   const [instansiId, setInstansiId] = useState(resolvedInitialAgencyId);
   const [namaPaket, setNamaPaket] = useState(initialPaketParam);
-  const paramKey = `${resolvedInitialAgencyId}::${initialPaketParam}`;
+  const [indikatorKey, setIndikatorKey] = useState(initialIndikatorKey);
+  const [pertanyaan, setPertanyaan] = useState(initialPertanyaanText);
+  const paramKey = `${resolvedInitialAgencyId}::${initialPaketParam}::${initialIndikatorKey}`;
   const [syncedParamKey, setSyncedParamKey] = useState(paramKey);
   if (paramKey !== syncedParamKey) {
     setSyncedParamKey(paramKey);
     setInstansiId(resolvedInitialAgencyId);
     setNamaPaket(initialPaketParam);
+    setIndikatorKey(initialIndikatorKey);
+    setPertanyaan(initialPertanyaanText);
   }
   const [alasan, setAlasan] = useState<string>(TUJUAN_PRESETS[0].text);
   const [copyStatus, setCopyStatus] = useState<"idle" | "copied" | "error">(
@@ -68,11 +93,50 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
     [agencies, instansiId]
   );
 
+  const selectedIndikator = useMemo(
+    () =>
+      indikatorOptions.find((option) => option.key === indikatorKey) ?? null,
+    [indikatorKey, indikatorOptions]
+  );
+
+  const handleIndikatorChange = (nextKey: string) => {
+    setIndikatorKey(nextKey);
+    const matched = indikatorOptions.find((option) => option.key === nextKey);
+    setPertanyaan(
+      matched ? formatIndikatorQuestions(matched.pertanyaan) : ""
+    );
+  };
+
   const drafTeks = useMemo(() => {
     const pemohon = namaPemohon.trim() || "[Nama Lengkap Pemohon]";
     const tujuan = selectedAgency?.nama ?? "[Nama Instansi Tujuan]";
+    const paketTrimmed = namaPaket.trim();
+    const pertanyaanTrimmed = pertanyaan.trim();
     const paket =
-      namaPaket.trim() || "[Nama Paket / Nomor Tender yang Ingin Ditanyakan]";
+      paketTrimmed || "[Nama Paket / Nomor Tender yang Ingin Ditanyakan]";
+    const fokusLabel = selectedIndikator
+      ? ` (fokus indikator ${selectedIndikator.kode}: ${selectedIndikator.judul})`
+      : "";
+
+    const bagianIsi: string[] = [];
+    if (pertanyaanTrimmed && !paketTrimmed) {
+      bagianIsi.push(
+        `Bermaksud mengajukan permohonan informasi publik terkait dokumen perencanaan, metode pemilihan, dan hasil evaluasi pengadaan tahun fokus 2023 pada instansi Bapak/Ibu${fokusLabel}. Adapun hal yang ingin kami tanyakan adalah sebagai berikut:`,
+        pertanyaanTrimmed
+      );
+    } else {
+      bagianIsi.push(
+        `Bermaksud mengajukan permohonan informasi publik berupa salinan dokumen ringkasan perencanaan, jadwal, metode pemilihan, serta hasil evaluasi pengadaan untuk paket:`,
+        paket
+      );
+      if (pertanyaanTrimmed) {
+        bagianIsi.push(
+          ``,
+          `Adapun hal yang ingin kami tanyakan${fokusLabel} adalah sebagai berikut:`,
+          pertanyaanTrimmed
+        );
+      }
+    }
 
     return [
       `Perihal: Permohonan Informasi Publik Terkait Pengadaan Barang/Jasa`,
@@ -87,8 +151,7 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
       `Mengacu pada Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik, saya yang bertanda tangan di bawah ini:`,
       `Nama: ${pemohon}`,
       ``,
-      `Bermaksud mengajukan permohonan informasi publik berupa salinan dokumen ringkasan perencanaan, jadwal, metode pemilihan, serta hasil evaluasi pengadaan untuk paket:`,
-      `${paket}`,
+      ...bagianIsi,
       ``,
       `Tujuan penggunaan informasi:`,
       `${alasan.trim() || "-"}`,
@@ -101,7 +164,7 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
       `---`,
       `Catatan: Draf ini disusun di browser Anda tanpa menyimpan data pribadi dan bukan merupakan nasihat hukum.`,
     ].join("\n");
-  }, [alasan, namaPaket, namaPemohon, selectedAgency]);
+  }, [alasan, namaPaket, namaPemohon, pertanyaan, selectedAgency, selectedIndikator]);
 
   const handleCopy = async () => {
     try {
@@ -122,7 +185,7 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = `draf-ppid-${instansiId || "instansi"}.txt`;
+    link.download = `draf-ppid-${instansiId || "instansi"}${indikatorKey ? `-${indikatorKey}` : ""}.txt`;
     link.click();
     URL.revokeObjectURL(url);
   };
@@ -187,7 +250,7 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
               htmlFor="nama-paket"
               className="block text-[12.5px] font-bold text-obsidian-shell"
             >
-              Nama paket / tahun pengadaan
+              Nama paket / tahun pengadaan (opsional jika menanyakan indikator)
             </label>
             <input
               id="nama-paket"
@@ -196,6 +259,51 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
               onChange={(e) => setNamaPaket(e.target.value)}
               placeholder="Nama paket atau nomor tender yang ingin ditanyakan"
               className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+            />
+          </div>
+
+          <div className="space-y-1">
+            <label
+              htmlFor="indikator-temuan"
+              className="block text-[12.5px] font-bold text-obsidian-shell"
+            >
+              Fokus indikator temuan (opsional)
+            </label>
+            <select
+              id="indikator-temuan"
+              value={indikatorKey}
+              onChange={(e) => handleIndikatorChange(e.target.value)}
+              className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell"
+            >
+              <option value="">Tidak dipilih (pertanyaan umum paket)</option>
+              {indikatorOptions.map((option) => (
+                <option key={option.key} value={option.key}>
+                  {option.kode} · {option.judul}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div className="space-y-1">
+            <label
+              htmlFor="pertanyaan-indikator"
+              className="block text-[12.5px] font-bold text-obsidian-shell"
+            >
+              Pertanyaan yang dimasukkan ke draf (opsional)
+            </label>
+            {selectedIndikator && (
+              <p className="text-[12px] font-medium text-graphite-fill">
+                Otomatis diisi dari kartu indikator {selectedIndikator.kode} ·{" "}
+                {selectedIndikator.judul}. Anda dapat menyunting teks di bawah.
+              </p>
+            )}
+            <textarea
+              id="pertanyaan-indikator"
+              rows={4}
+              value={pertanyaan}
+              onChange={(e) => setPertanyaan(e.target.value)}
+              placeholder="Tulis pertanyaan spesifik atau pilih fokus indikator di atas agar terisi otomatis"
+              className="w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold leading-[1.5] text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
             />
           </div>
 
@@ -263,7 +371,7 @@ export function PermohonanForm({ agencies }: PermohonanFormProps) {
               </span>
             </div>
 
-            <pre className="scroll-rail max-h-[340px] flex-1 overflow-auto whitespace-pre-wrap rounded-[14px] bg-charcoal p-4 font-sans text-[13px] font-medium leading-[1.55] text-fog-border">
+            <pre className="scroll-rail max-h-[420px] flex-1 overflow-auto whitespace-pre-wrap rounded-[14px] bg-charcoal p-4 font-sans text-[13px] font-medium leading-[1.55] text-fog-border">
               {drafTeks}
             </pre>
           </div>
