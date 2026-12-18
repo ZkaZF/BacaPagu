@@ -949,6 +949,12 @@ export function HomeInteractiveSection({
         Menampilkan {filteredAgencies.length} dari {agencies.length} instansi
       </span>
 
+      <p className="mt-2 text-[12px] font-medium leading-[1.45] text-graphite-fill">
+        {selectedYear > 0
+          ? `Menampilkan simpul dan relasi yang aktif pada tahun ${selectedYear}; nilai kontrak dan jumlah paket pada graf tetap memakai total gabungan periode data, sedangkan skor instansi dari tahun fokus 2023.`
+          : "Skor instansi dan penanda relasi dominan dihitung dari tahun fokus 2023; nilai kontrak dan jumlah paket pada graf mencakup seluruh rentang tahun aktif."}
+      </p>
+
       <div className="mt-2.5">
         <div
           id="panel-graf"

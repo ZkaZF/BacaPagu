@@ -269,8 +269,8 @@ export default function HomePage() {
             </h2>
             <p className="text-[15px] font-medium leading-[1.55] text-graphite-fill">
               Pilih salah satu instansi di bawah untuk langsung membaca kartu
-              indikator, kemungkinan penjelasan lain, atau membuka posisinya di
-              peta graf.
+              indikator (tahun fokus 2023), kemungkinan penjelasan lain, atau
+              membuka posisinya di peta graf.
             </p>
           </div>
           <Link
