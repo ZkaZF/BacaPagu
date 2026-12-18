@@ -55,7 +55,7 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
   return (
     <>
       {bannerOpen && (
-        <div className="w-full bg-neon-pulse px-4 py-1.5 text-obsidian-shell sm:px-6">
+        <div className="w-full bg-neon-pulse px-4 py-1.5 text-obsidian-shell sm:px-6 print:hidden">
           <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-3">
             <div className="flex items-center gap-2 text-[12.5px] font-bold leading-[1.35] tracking-[-0.01em] sm:text-[13px]">
               <svg
@@ -104,7 +104,7 @@ export function SiteHeader({ versiData, cakupan, isSample }: SiteHeaderProps) {
         </div>
       )}
 
-      <header className="sticky top-0 z-40 w-full border-b border-graphite-fill/50 bg-obsidian-shell">
+      <header className="sticky top-0 z-40 w-full border-b border-graphite-fill/50 bg-obsidian-shell print:hidden">
         <div className="mx-auto flex h-[62px] max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6">
           <Link
             href="/"

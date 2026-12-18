@@ -26,7 +26,8 @@ Proyek ini dikembangkan oleh tim 3 orang untuk **Techcomfest 2027 — Web Applic
 | `/` | Beranda | Ringkasan statistik snapshot, disclaimer, pratinjau graf jaringan, dan panduan pembacaan tiga langkah |
 | `/graf` | Peta Graf Jaringan | Konsol graf jaringan interaktif instansi–vendor (`≤ 400` node, layout preset deterministik), filter URL, pencarian cepat, dan panel ringkas |
 | `/instansi` | Peringkat Instansi | Tabel peringkat instansi (*sortable* per skor, nilai, jumlah paket); menjadi tampilan default pada layar mobile `360 px` dengan tombol *"Lihat graf"* |
-| `/instansi/[id]` | Detail Instansi & Temuan | Skor (0–100), tingkat perhatian (*Rendah / Sedang / Tinggi*), kartu indikator I1–I4 lengkap dengan penjelasan alternatif, 5 vendor teratas, tren tahunan, dan 10 paket terbesar |
+| `/instansi/[id]` | Detail Instansi & Temuan | Skor (0–100), tingkat perhatian (*Rendah / Sedang / Tinggi*), kartu indikator I1–I4 lengkap dengan penjelasan alternatif, 5 vendor teratas, tren tahunan, dan 10 paket terbesar; tombol **Salin tautan**, tombol **Cetak / Simpan PDF** (atau `Ctrl+P`), dan gaya cetak yang rapi |
+| `/bandingkan?a=…&b=…&c=…` | Bandingkan Instansi | Tampilan berdampingan 2–3 instansi: skor, tingkat, indikator I1–I4, dan 5 penyedia teratas (deskriptif). Pilihan tersimpan di URL sehingga bisa dibagikan dan dicetak |
 | `/vendor/[id]` | Detail Vendor | Ringkasan deskriptif kontrak penyedia, instansi pemberi kerja, rasio rata-rata, dan paket terbesar (tanpa skor) |
 | `/metodologi` | Metodologi & Sumber | Atribusi sumber & lisensi ODbL, rumus indikator dari `indikator.yaml`, keterbatasan data, glosarium istilah pengadaan, dan kontak koreksi data |
 | `/permohonan` | Generator Draf PPID | Alat bantu penyusunan draf permohonan informasi publik (UU 14/2008) dengan pratinjau langsung serta tombol salin & unduh `.txt` (*bukan nasihat hukum*) |

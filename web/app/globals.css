@@ -196,3 +196,154 @@
     transform: none;
   }
 }
+
+/*
+ * Gaya cetak / simpan PDF (FR-14). Dipakai halaman dengan kelas .print-sheet
+ * (detail instansi dan bandingkan). Pengguna mencetak lewat Ctrl+P / Cmd+P.
+ * Hanya memakai token warna yang sudah ada; permukaan gelap menjadi putih
+ * agar hemat tinta dan terbaca di kertas.
+ */
+.print-only {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  html {
+    scroll-padding-top: 0;
+  }
+
+  html,
+  body {
+    background: var(--color-pure-white) !important;
+    color: var(--color-obsidian-shell) !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-only {
+    display: block;
+  }
+
+  .print-kicker {
+    font-family: var(--font-display);
+    font-size: 11pt;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--color-obsidian-shell);
+  }
+
+  .print-note {
+    margin-top: 4pt;
+    padding-bottom: 8pt;
+    border-bottom: 1px solid var(--color-fog-border);
+    font-size: 9pt;
+    line-height: 1.45;
+    color: var(--color-graphite-fill);
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-sheet {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .print-sheet,
+  .print-sheet section {
+    min-height: 0 !important;
+  }
+
+  /* Permukaan gelap dan terang menjadi putih berbingkai tipis. */
+  .print-sheet [class*="bg-deep-abyss"],
+  .print-sheet [class*="bg-charcoal"],
+  .print-sheet [class*="bg-obsidian-shell"],
+  .print-sheet [class*="bg-mint-frost"] {
+    background: var(--color-pure-white) !important;
+    box-shadow: none !important;
+  }
+
+  .print-sheet section[class*="bg-deep-abyss"],
+  .print-sheet section[class*="bg-mint-frost"],
+  .print-sheet div[class*="bg-deep-abyss"],
+  .print-sheet article,
+  .print-sheet div[class*="bg-charcoal"] {
+    border: 1px solid var(--color-fog-border);
+    border-radius: 10px !important;
+  }
+
+  /* Teks terang di latar gelap menjadi gelap, kecuali pada badge berlatar graphite. */
+  .print-sheet
+    :is(
+      [class*="text-pure-white"],
+      [class*="text-fog-border"],
+      [class*="text-mint-whisper"],
+      [class*="text-neon-pulse"]
+    ):not([class*="bg-graphite-fill"]) {
+    color: var(--color-obsidian-shell) !important;
+  }
+
+  .print-sheet [class*="text-fog-border"] {
+    color: var(--color-graphite-fill) !important;
+  }
+
+  /* Bilah dan penanda tingkat tetap berwarna saat dicetak. */
+  .print-sheet [class*="bg-signal-yellow"],
+  .print-sheet [class*="bg-mint-whisper"],
+  .print-sheet [class*="bg-graphite-fill"],
+  .print-bar {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-sheet [class*="bg-mint-frost"][class*="h-2"],
+  .print-sheet [class*="bg-mint-frost"][class*="h-1.5"],
+  .print-sheet [class*="bg-deep-abyss"][class*="h-2"] {
+    border: 1px solid var(--color-fog-border);
+  }
+
+  /* Hindari kartu terpotong di tengah halaman. */
+  .print-sheet article,
+  .print-sheet .compare-vendor,
+  .print-sheet .compare-table tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-sheet h1,
+  .print-sheet h2,
+  .print-sheet h3,
+  .print-sheet .compare-section {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* Tabel bandingkan tidak boleh menggulir saat dicetak. */
+  .print-sheet .compare-scroll {
+    overflow: visible !important;
+  }
+
+  .print-sheet .compare-table {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
+  .print-sheet .compare-table [class*="bg-mint-frost"] {
+    background: var(--color-mint-frost) !important;
+  }
+
+  .print-sheet .compare-table .compare-section th {
+    background: var(--color-mint-frost) !important;
+  }
+
+  .print-sheet a[href] {
+    text-decoration: none;
+  }
+}

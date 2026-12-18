@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import type { CompareData } from "@/lib/compare";
 import type {
   AgencyDetail,
   AgencyQuickDetail,
@@ -646,4 +647,33 @@ export function getVendorById(id: string) {
     detail,
     inGraph: Boolean(graphVendor),
   };
+}
+
+/** Data ringkas semua instansi untuk halaman /bandingkan (dibaca saat build). */
+export function getCompareData(): CompareData {
+  const vendorLabelMap = getVendorLabelMap();
+  const vendorLabels: Record<string, string> = {};
+  const agencies = getAgencies().flatMap((summary) => {
+    const detail = getAgencyDetail(summary.id);
+    if (!detail) return [];
+    for (const vendor of detail.top_vendor) {
+      vendorLabels[vendor.vendor_id] =
+        vendorLabelMap.get(vendor.vendor_id) ?? vendor.vendor_id;
+    }
+    return [
+      {
+        id: detail.id,
+        nama: detail.nama,
+        tipe: detail.tipe,
+        wilayah: detail.wilayah,
+        n_paket: detail.n_paket,
+        total_nilai: detail.total_nilai,
+        skor: detail.skor,
+        tingkat: detail.tingkat,
+        indikator: detail.indikator,
+        top_vendor: detail.top_vendor.slice(0, 5),
+      },
+    ];
+  });
+  return { agencies, vendorLabels };
 }

@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { BadgeLevel } from "@/components/BadgeLevel";
 import { EntityEmblem } from "@/components/EntityEmblem";
 import { GlossaryTerm } from "@/components/GlossaryTerm";
+import { PrintHeader } from "@/components/PrintHeader";
+import { ShareActions } from "@/components/ShareActions";
 import {
   getAgencies,
   getAgencyDetail,
@@ -15,6 +17,7 @@ import {
 } from "@/lib/data";
 import {
   formatRentangTahun,
+  formatSumberPublik,
   formatRupiahPenuh,
   formatRupiahRingkas,
   isSampleDataset,
@@ -139,12 +142,18 @@ export default async function InstansiDetailPage({
   const maxYearNilai = Math.max(...perTahunSorted.map((y) => y.nilai), 1);
 
   return (
-    <main className="mx-auto max-w-[1200px] space-y-10 px-4 pb-20 pt-4 sm:space-y-12 sm:px-6 sm:pt-6">
+    <main className="print-sheet mx-auto max-w-[1200px] space-y-10 px-4 pb-20 pt-4 sm:space-y-12 sm:px-6 sm:pt-6">
+      <PrintHeader
+        judul={`Ringkasan ${agency.nama}`}
+        sumber={formatSumberPublik(meta.sumber)}
+        versiData={meta.versi_data}
+        versiMetodologi={meta.versi_metodologi}
+      />
       <section
         id="ringkasan"
         className="flex scroll-mt-24 flex-col justify-center space-y-5 lg:min-h-[calc(100dvh-118px)]"
       >
-        <nav aria-label="Breadcrumb">
+        <nav aria-label="Breadcrumb" className="no-print print:hidden">
           <ol className="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-fog-border">
             <li>
               <Link
@@ -193,7 +202,7 @@ export default async function InstansiDetailPage({
             </div>
           </div>
 
-          <div className="flex flex-wrap gap-2.5">
+          <div className="no-print flex flex-wrap gap-2.5 print:hidden">
             <Link
               href={`/permohonan?instansi=${encodeURIComponent(agency.id)}`}
               className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[56px] bg-neon-pulse px-6 py-3 text-[14px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
@@ -207,6 +216,12 @@ export default async function InstansiDetailPage({
               Buka di Graf
             </Link>
             <Link
+              href={`/bandingkan?a=${encodeURIComponent(agency.id)}`}
+              className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-6 py-3 text-[14px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+            >
+              Bandingkan
+            </Link>
+            <Link
               href="/metodologi"
               className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-5 py-3 text-[14px] font-bold text-mint-whisper transition-colors hover:bg-graphite-fill hover:text-pure-white"
             >
@@ -215,9 +230,11 @@ export default async function InstansiDetailPage({
           </div>
         </div>
 
+        <ShareActions />
+
         <nav
           aria-label="Lompat ke bagian halaman instansi"
-          className="scroll-rail flex items-center gap-1.5 overflow-x-auto rounded-[56px] bg-deep-abyss p-1.5"
+          className="no-print scroll-rail flex items-center gap-1.5 overflow-x-auto rounded-[56px] bg-deep-abyss p-1.5"
         >
           <a
             href="#indikator-temuan"
@@ -670,7 +687,7 @@ export default async function InstansiDetailPage({
                     </div>
                     <Link
                       href={`/permohonan?instansi=${encodeURIComponent(agency.id)}&paket=${encodeURIComponent(`${paket.nama} (${paket.tahun})`)}`}
-                      className="mt-2 inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+                      className="no-print mt-2 inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill print:hidden"
                     >
                       Tanyakan via PPID
                     </Link>
