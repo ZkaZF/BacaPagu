@@ -130,7 +130,8 @@
 | FR-11 | **Generator draf permohonan informasi publik** untuk satu paket/instansi | Should | Berjalan di browser; salin/unduh `.txt`; tidak menyimpan data; mengacu pada UU 14/2008 tentang Keterbukaan Informasi Publik; ada catatan "bukan nasihat hukum" | FE+PM |
 | FR-12 | **Onboarding** 3 langkah "cara membaca graf" | Should | Dapat dilewati; tidak muncul lagi di sesi yang sama | FE |
 | FR-13 | **State loading/empty/error** dan halaman 404 | Must | Tidak ada layar kosong tanpa penjelasan | FE |
-| FR-14 | **Bagikan tautan** dan **unduh data olahan** | Could | URL membawa filter; unduhan sama dengan JSON publik | FE |
+| FR-14 | **Bagikan tautan** dan **unduh data olahan** | Could | URL membawa filter; unduhan sama dengan JSON publik. Implementasi bagikan/cetak: tombol "Salin tautan" + gaya `@media print` pada detail instansi dan `/bandingkan` (tombol "Cetak / Simpan PDF" atau `Ctrl+P`) | FE |
+| FR-16 | **Bandingkan 2–3 instansi** (`/bandingkan?a=&b=&c=`) | Could | Skor, tingkat, indikator I1–I4, dan 5 penyedia teratas berdampingan; angka sama dengan `agency/{id}.json`; pilihan tersimpan di query string; vendor tanpa skor; mobile 360 px tanpa scroll horizontal pada halaman | FE |
 | FR-15 | **Aksesibilitas dasar** | Must | Kontras ≥ 4,5:1; fokus terlihat; daftar/tabel bisa dioperasikan keyboard; warna tidak jadi satu-satunya penanda; alt text | FE |
 
 ## 9. Spesifikasi indikator dan skor
@@ -303,7 +304,7 @@ Opentender OCDS ──► data-pipeline (Python) ──► web/public/data/*.jso
 ## 13. UX/UI
 
 ### 13.1 Peta situs
-`/` Beranda (ringkasan & pratinjau graf) · `/graf` Peta graf jaringan penuh · `/instansi` Peringkat · `/instansi/[id]` Detail · `/vendor/[id]` Detail vendor · `/metodologi` Metodologi & sumber · `/permohonan` Generator draf PPID · `404`.
+`/` Beranda (ringkasan & pratinjau graf) · `/graf` Peta graf jaringan penuh · `/instansi` Peringkat · `/instansi/[id]` Detail · `/bandingkan` Bandingkan instansi · `/vendor/[id]` Detail vendor · `/metodologi` Metodologi & sumber · `/permohonan` Generator draf PPID · `404`.
 
 ### 13.2 Alur utama
 1. **Temukan:** Beranda → graf → klik node instansi berwarna kuning sinyal (`#ffcd48`) atau mint (`#97ddbc`) → panel ringkas → "Lihat detail".
