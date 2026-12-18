@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { GlossaryTerm } from "@/components/GlossaryTerm";
 import { PermohonanForm } from "@/components/PermohonanForm";
-import { getAgencies } from "@/lib/data";
+import { getAgencies, getIndikatorPromptOptions } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Generator Draf PPID",
@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 
 export default function PermohonanPage() {
   const agencies = getAgencies();
+  const indikatorOptions = getIndikatorPromptOptions();
 
   return (
     <main className="mx-auto max-w-[1200px] space-y-5 px-4 pb-14 pt-4 sm:space-y-6 sm:px-6 sm:pt-6">
@@ -40,7 +41,10 @@ export default function PermohonanPage() {
           </div>
         }
       >
-        <PermohonanForm agencies={agencies} />
+        <PermohonanForm
+          agencies={agencies}
+          indikatorOptions={indikatorOptions}
+        />
       </Suspense>
     </main>
   );
