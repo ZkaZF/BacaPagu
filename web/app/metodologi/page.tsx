@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BadgeLevel } from "@/components/BadgeLevel";
 import { getIndikatorConfig, getMeta } from "@/lib/data";
-import { formatSumberPublik } from "@/lib/format";
+import { formatRentangTahun, formatSumberPublik } from "@/lib/format";
 import type { IndikatorMap } from "@/lib/types";
 
 export const metadata: Metadata = {
@@ -88,6 +88,7 @@ export default function MetodologiPage() {
   const meta = getMeta();
   const indikatorConfig = getIndikatorConfig();
   const sumberPublik = formatSumberPublik(meta.sumber);
+  const rentangTahun = formatRentangTahun(meta.tahun);
 
   const indikatorRows = INDIKATOR_DESCRIPTIONS.map((item) => {
     const cfg = indikatorConfig[item.key];
@@ -160,7 +161,8 @@ export default function MetodologiPage() {
             Tabel Indikator &amp; Rumus Skor
           </h2>
           <p className="text-[13px] font-semibold text-graphite-fill">
-            Parameter sinkron langsung dari konfigurasi pipeline.
+            Parameter sinkron langsung dari konfigurasi pipeline (indikator
+            I1–I2 dan skor dihitung pada tahun fokus 2023).
           </p>
         </div>
 
@@ -384,7 +386,9 @@ export default function MetodologiPage() {
               <span className="font-bold text-pure-white">Snapshot aktif:</span>{" "}
               {sumberPublik} · Versi data {meta.versi_data} · Cakupan{" "}
               {meta.cakupan} ({meta.n_instansi} pemda,{" "}
-              {meta.n_paket.toLocaleString("id-ID")} paket).
+              {meta.n_paket.toLocaleString("id-ID")} paket
+              {rentangTahun ? `, rentang ${rentangTahun}` : ""}; indikator &amp;
+              skor pada tahun fokus 2023).
             </p>
             <div className="rounded-[14px] bg-charcoal p-4 text-[13.5px] font-medium leading-[1.6] text-fog-border">
               <p className="font-display font-bold text-pure-white">
@@ -392,10 +396,25 @@ export default function MetodologiPage() {
               </p>
               <ul className="mt-2 list-disc space-y-1.5 pl-4">
                 <li>
-                  Data berupa snapshot statis untuk 36 pemerintah daerah di Jawa
-                  Tengah tahun 2023 (data Jawa Tengah tahun 2024–2025 kosong
-                  pada arsip sumber yang diunduh) dan tidak mencakup seluruh
-                  Indonesia.
+                  Data mencakup 36 pemerintah daerah di Jawa Tengah pada rentang
+                  2019–2023 (22.762 paket bersih; arsip 2024–2025 pada sumber
+                  yang diunduh tidak memuat tender pemda Jawa Tengah) dan tidak
+                  mencakup seluruh Indonesia. Indikator I1–I2, skor instansi,
+                  tingkat perhatian, serta penanda hubungan dominan pada graf
+                  dihitung khusus dari tahun fokus 2023 (3.154 paket; satu-satunya
+                  tahun dengan pagu RUP lengkap dan telah diaudit), sedangkan
+                  total paket, nilai kontrak, tren tahunan, 5 penyedia teratas,
+                  dan nilai relasi graf mencakup gabungan 2019–2023.
+                </li>
+                <li>
+                  Kelengkapan arsip sumber antartahun tidak seragam: berkas 2019
+                  tidak memuat kolom pagu RUP (cek HPS melebihi pagu RUP
+                  dilewati), pagu RUP hanya terisi pada sekitar 10,5% baris 2020
+                  dan 45% baris 2021–2022, tahun 2020 tidak memuat paket Kab.
+                  Kebumen, serta 7 pemda memiliki jumlah paket 2023 jauh lebih
+                  sedikit dibanding 2019–2022. Perbedaan angka tren tahunan
+                  dapat dipengaruhi kelengkapan arsip sumber, bukan otomatis
+                  perubahan belanja nyata.
                 </li>
                 <li>
                   Kolom jumlah peserta tidak tersedia pada arsip OCDS Opentender
@@ -410,11 +429,13 @@ export default function MetodologiPage() {
                   <span className="font-bold text-pure-white">
                     Pemenang Berkontrak
                   </span>{" "}
-                  (Harga Negosiasi atau pergantian pemenang) di portal LPSE
-                  setempat. Audit dua putaran terhadap 40 paket sampel acak
-                  menunjukkan selisih nilai negosiasi hingga 3,5% serta 1
-                  perbedaan pemenang berkontrak; seluruh nilai ditampilkan apa
-                  adanya dari sumber.
+                  (Harga Negosiasi, hasil Reverse Auction, atau pergantian
+                  pemenang) di portal LPSE setempat. Audit dua putaran terhadap
+                  40 paket sampel acak 2023 menunjukkan selisih negosiasi hingga
+                  3,5% serta 1 perbedaan pemenang berkontrak; audit awal 12
+                  paket 2019–2022 mencatat selisih hingga 7,4% pada paket Reverse
+                  Auction serta 5 paket tanpa data Pemenang Berkontrak di LPSE.
+                  Seluruh nilai ditampilkan apa adanya dari sumber.
                 </li>
                 <li>
                   Normalisasi nama penyedia hanya menyatukan variasi huruf

@@ -14,6 +14,7 @@ import {
   getVendorLabelMap,
 } from "@/lib/data";
 import {
+  formatRentangTahun,
   formatRupiahPenuh,
   formatRupiahRingkas,
   isSampleDataset,
@@ -121,6 +122,7 @@ export default async function InstansiDetailPage({
 
   const meta = getMeta();
   const isSample = isSampleDataset(meta.versi_data, meta.sumber);
+  const rentangTahun = formatRentangTahun(meta.tahun);
   const vendorLabelMap = getVendorLabelMap();
   const indikatorConfig = getIndikatorConfig();
   const penjelasanConfig = getPenjelasanConfig();
@@ -266,6 +268,9 @@ export default async function InstansiDetailPage({
                 </span>
               )}
             </p>
+            <p className="mt-1 text-[11.5px] font-semibold text-fog-border">
+              Tahun fokus 2023
+            </p>
           </div>
           <div className="rounded-[14px] bg-charcoal p-4">
             <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
@@ -274,6 +279,11 @@ export default async function InstansiDetailPage({
             <p className="mt-1 font-display text-[24px] font-extrabold tracking-[-0.02em] tabular-nums text-pure-white">
               {formatRupiahRingkas(agency.total_nilai)}
             </p>
+            {rentangTahun && (
+              <p className="mt-1 text-[11.5px] font-semibold text-fog-border">
+                Akumulasi {rentangTahun}
+              </p>
+            )}
           </div>
           <div className="rounded-[14px] bg-charcoal p-4">
             <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
@@ -282,6 +292,11 @@ export default async function InstansiDetailPage({
             <p className="mt-1 font-display text-[24px] font-extrabold tracking-[-0.02em] tabular-nums text-pure-white">
               {agency.n_paket.toLocaleString("id-ID")}
             </p>
+            {rentangTahun && (
+              <p className="mt-1 text-[11.5px] font-semibold text-fog-border">
+                Akumulasi {rentangTahun}
+              </p>
+            )}
           </div>
           <div className="rounded-[14px] bg-charcoal p-4">
             <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border">
@@ -290,6 +305,11 @@ export default async function InstansiDetailPage({
             <p className="mt-1 font-display text-[24px] font-extrabold tracking-[-0.02em] tabular-nums text-pure-white">
               {agency.top_vendor.length} penyedia
             </p>
+            {rentangTahun && (
+              <p className="mt-1 text-[11.5px] font-semibold text-fog-border">
+                Akumulasi {rentangTahun}
+              </p>
+            )}
           </div>
         </div>
       </section>
@@ -303,9 +323,9 @@ export default async function InstansiDetailPage({
             Ringkasan Indikator &amp; Kemungkinan Penjelasan Lain
           </h2>
           <p className="text-[15px] font-medium leading-[1.58] text-graphite-fill">
-            Setiap indikator menampilkan angka statistik, ambang perhitungan,
-            kemungkinan penjelasan lain yang wajar, serta pertanyaan tindak
-            lanjut. Baca rumus lengkap di{" "}
+            Setiap indikator (dihitung dari paket tahun fokus 2023) menampilkan
+            angka statistik, ambang perhitungan, kemungkinan penjelasan lain yang
+            wajar, serta pertanyaan tindak lanjut. Baca rumus lengkap di{" "}
             <Link
               href="/metodologi"
               className="font-bold text-obsidian-shell underline decoration-graphite-fill underline-offset-4 hover:decoration-obsidian-shell"
@@ -549,7 +569,25 @@ export default async function InstansiDetailPage({
             </h2>
             <p className="mt-1 text-[13.5px] font-medium text-fog-border">
               Ringkasan jumlah paket dan total nilai kontrak per tahun pada
-              snapshot aktif.
+              snapshot aktif{rentangTahun ? ` (${rentangTahun})` : ""}.
+            </p>
+            <p
+              role="note"
+              className="mt-3 rounded-[12px] bg-charcoal px-4 py-3 text-[12.5px] font-medium leading-[1.55] text-fog-border"
+            >
+              <span className="font-bold text-pure-white">
+                Catatan kelengkapan sumber:
+              </span>{" "}
+              Kelengkapan arsip OCDS antartahun tidak seragam (berkas 2019 tanpa
+              pagu RUP, dan sebagian pemda memiliki jumlah paket 2023 jauh lebih
+              sedikit dibanding 2019–2022). Penurunan angka per tahun pada grafik
+              belum tentu menunjukkan penurunan belanja nyata.{" "}
+              <Link
+                href="/metodologi#sumber-data"
+                className="font-bold text-mint-whisper underline underline-offset-4 hover:text-pure-white"
+              >
+                Detail di Metodologi
+              </Link>
             </p>
             {perTahunSorted.length === 0 ? (
               <p className="mt-4 text-[14px] font-medium text-fog-border">

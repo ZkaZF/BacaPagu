@@ -38,3 +38,11 @@ export function formatSumberPublik(sumber: string): string {
     .replace(/\s*\(Fixture\s+T-\d+[^)]*\)/gi, " (bukan data rilis)")
     .replace(/\s+—\s+/g, ", ");
 }
+
+/** Format rentang tahun snapshot (mis. "2019–2023" atau "2023"). */
+export function formatRentangTahun(tahun: number[]): string | null {
+  if (tahun.length === 0) return null;
+  const tahunMin = Math.min(...tahun);
+  const tahunMax = Math.max(...tahun);
+  return tahunMin === tahunMax ? `${tahunMin}` : `${tahunMin}–${tahunMax}`;
+}

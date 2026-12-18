@@ -111,7 +111,7 @@ export function GraphQuickPanel({
           <div className="grid grid-cols-3 gap-1.5">
             <div className="rounded-[10px] bg-charcoal px-2.5 py-1.5">
               <p className="text-[9px] font-bold uppercase tracking-[0.05em] text-fog-border">
-                Skor
+                Skor (2023)
               </p>
               <p className="whitespace-nowrap font-display text-[13.5px] font-extrabold tabular-nums text-pure-white">
                 {skor !== null ? `${skor}/100` : "N/A"}
@@ -138,7 +138,7 @@ export function GraphQuickPanel({
           {detail && (
             <div className="space-y-1.5 rounded-[12px] bg-charcoal p-2.5">
               <p className="text-[9.5px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
-                Ringkasan Indikator
+                Ringkasan Indikator (2023)
               </p>
               <div className="space-y-1.5">
                 {INDICATOR_ROWS.map((row) => {
