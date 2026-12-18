@@ -17,16 +17,16 @@ export default function VendorIndexPage() {
   const rentangTahun = formatRentangTahun(meta.tahun);
 
   return (
-    <main className="mx-auto max-w-[1200px] space-y-5 px-4 pb-14 pt-4 sm:space-y-6 sm:px-6 sm:pt-6">
-      <section className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+    <main className="mx-auto max-w-[1200px] space-y-6 px-4 pb-16 pt-6 sm:px-6 sm:pt-8">
+      <section className="flex flex-col gap-4 border-b border-mist pb-6 sm:flex-row sm:items-end sm:justify-between">
         <div className="max-w-2xl space-y-2">
-          <p className="text-[11.5px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
-            INDEKS PENYEDIA · TANPA SKOR{isSample ? " · DATA CONTOH" : ""}
+          <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
+            INDEKS PENYEDIA / TANPA SKOR{isSample ? " / DATA CONTOH" : ""}
           </p>
-          <h1 className="font-display text-[30px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[38px]">
+          <h1 className="font-display text-[32px] font-normal leading-[1.18] tracking-[-0.02em] text-pure-black sm:text-[42px]">
             Daftar Penyedia Pengadaan
           </h1>
-          <p className="text-[14.5px] font-medium leading-[1.52] text-fog-border">
+          <p className="text-[15px] font-normal leading-[1.55] text-graphite">
             Seluruh {vendors.length.toLocaleString("id-ID")} penyedia pada arsip{" "}
             {rentangTahun ?? "snapshot aktif"} ditampilkan murni secara
             deskriptif tanpa skor maupun label negatif, sehingga penyedia di
@@ -35,7 +35,7 @@ export default function VendorIndexPage() {
             atau spesialis; baca{" "}
             <Link
               href="/metodologi"
-              className="font-bold text-pure-white underline decoration-graphite-fill underline-offset-4 hover:decoration-pure-white"
+              className="font-semibold text-pure-black underline decoration-ash underline-offset-4 hover:decoration-pure-black"
             >
               halaman Metodologi
             </Link>
@@ -45,7 +45,7 @@ export default function VendorIndexPage() {
 
         <Link
           href="/graf"
-          className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[56px] bg-deep-abyss px-5 py-2.5 text-[13.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+          className="inline-flex min-h-[44px] w-fit items-center justify-center whitespace-nowrap rounded-[2px] border border-mist bg-white px-5 py-2.5 text-[14px] font-medium text-pure-black transition-colors hover:border-pure-black"
         >
           Buka Peta Graf
         </Link>

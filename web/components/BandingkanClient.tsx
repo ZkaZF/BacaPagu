@@ -20,7 +20,7 @@ export interface IndikatorInfo {
   judul: string;
   aktif: boolean;
   nMin: number;
-  /** Teks ambang dari indikator.yaml, mis. "25% – 60%". */
+  /** Teks ambang dari indikator.yaml, mis. "25% - 60%". */
   ambang: string;
 }
 
@@ -33,15 +33,15 @@ interface BandingkanClientProps {
 const COL_MIN_PX = 136;
 
 function barClass(pct: number): string {
-  if (pct >= 67) return "bg-signal-yellow";
-  if (pct >= 34) return "bg-mint-whisper";
-  return "bg-graphite-fill";
+  if (pct >= 67) return "bg-pure-black";
+  if (pct >= 34) return "bg-signal-blue";
+  return "bg-steel";
 }
 
 function tingkatBarClass(tingkat: TingkatPerhatian | null): string {
-  if (tingkat === "tinggi") return "bg-signal-yellow";
-  if (tingkat === "sedang") return "bg-mint-whisper";
-  return "bg-graphite-fill";
+  if (tingkat === "tinggi") return "bg-pure-black";
+  if (tingkat === "sedang") return "bg-signal-blue";
+  return "bg-steel";
 }
 
 function LabelRow({
@@ -56,7 +56,7 @@ function LabelRow({
       <th
         colSpan={colSpan}
         scope="colgroup"
-        className="px-3 pb-1 pt-4 text-left text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill sm:px-5"
+        className="px-3 pb-1 pt-4 text-left text-[11px] font-medium uppercase tracking-[0.06em] text-iron sm:px-5"
       >
         {children}
       </th>
@@ -76,7 +76,7 @@ function SectionRow({
       <th
         colSpan={colSpan}
         scope="colgroup"
-        className="border-y border-fog-border bg-mint-frost px-3 py-2.5 text-left font-display text-[14px] font-extrabold tracking-[-0.015em] text-obsidian-shell sm:px-5"
+        className="border-y border-mist bg-paper px-3 py-2.5 text-left font-sans text-[13.5px] font-bold text-pure-black sm:px-5"
       >
         {children}
       </th>
@@ -86,7 +86,7 @@ function SectionRow({
 
 function Cell({ children }: { children: React.ReactNode }) {
   return (
-    <td className="align-top px-3 pb-4 pt-1 text-[13.5px] font-semibold text-obsidian-shell sm:px-5">
+    <td className="align-top px-3 pb-4 pt-1 text-[13.5px] font-medium text-obsidian sm:px-5">
       {children}
     </td>
   );
@@ -103,26 +103,26 @@ function IndikatorCell({
     const skorPct = item.skor !== null ? Math.round(item.skor * 100) : 0;
     return (
       <>
-        <p className="font-display text-[20px] font-extrabold tabular-nums tracking-[-0.02em] text-obsidian-shell">
+        <p className="font-sans text-[20px] font-bold tabular-nums text-pure-black">
           {Math.round(item.nilai * 100)}%
         </p>
         <div
           aria-hidden="true"
-          className="mt-1.5 h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+          className="print-bar-track mt-1.5 h-2 w-full overflow-hidden rounded-[2px] border border-mist bg-paper"
         >
           <div
-            className={`print-bar h-full rounded-[56px] ${barClass(skorPct)}`}
+            className={`print-bar h-full ${barClass(skorPct)}`}
             style={{ width: `${Math.max(skorPct, 6)}%` }}
           />
         </div>
-        <p className="mt-1.5 text-[12px] font-semibold text-graphite-fill">
+        <p className="mt-1.5 text-[12px] font-medium text-iron">
           n = {item.n.toLocaleString("id-ID")} (min {info.nMin})
         </p>
       </>
     );
   }
   return (
-    <p className="rounded-[10px] bg-mint-frost px-2.5 py-2 text-[12.5px] font-semibold leading-[1.45] text-graphite-fill">
+    <p className="rounded-[2px] border border-mist bg-paper px-2.5 py-2 text-[12.5px] font-normal leading-[1.45] text-iron">
       {!info.aktif
         ? "Nonaktif pada snapshot ini"
         : item.status === "sampel_kurang"
@@ -195,15 +195,15 @@ export function BandingkanClient({
     <div className="space-y-6">
       <section
         aria-labelledby="pilih-instansi"
-        className="no-print rounded-[20px] bg-deep-abyss p-5 sm:p-6 print:hidden"
+        className="no-print rounded-[2px] border border-graphite bg-obsidian p-5 text-white sm:p-6 print:hidden"
       >
         <h2
           id="pilih-instansi"
-          className="font-display text-[18px] font-extrabold tracking-[-0.02em] text-pure-white"
+          className="font-display text-[24px] font-normal tracking-[-0.015em] text-white"
         >
           Pilih instansi
         </h2>
-        <p className="mt-1 text-[13.5px] font-medium text-fog-border">
+        <p className="mt-1 text-[14px] font-normal text-mist">
           Pilih {COMPARE_MIN} sampai {COMPARE_MAX} instansi. Pilihan tersimpan
           di alamat halaman, jadi tautannya bisa dibagikan.
         </p>
@@ -215,7 +215,7 @@ export function BandingkanClient({
               <div key={param} className="space-y-1.5">
                 <label
                   htmlFor={id}
-                  className="block text-[11px] font-bold uppercase tracking-[0.06em] text-fog-border"
+                  className="block text-[11.5px] font-medium uppercase tracking-[0.06em] text-mist"
                 >
                   Instansi {param.toUpperCase()}
                   {optional ? " (opsional)" : ""}
@@ -224,7 +224,7 @@ export function BandingkanClient({
                   id={id}
                   value={slotValues[slot]}
                   onChange={(event) => handleChange(slot, event.target.value)}
-                  className="min-h-[46px] w-full rounded-[56px] border border-graphite-fill bg-charcoal px-4 py-2 text-[14px] font-semibold text-pure-white"
+                  className="min-h-[44px] w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-medium text-pure-black focus:border-glacier-tint"
                 >
                   <option value="">
                     {optional ? "Tanpa instansi ketiga" : "Pilih instansi…"}
@@ -251,7 +251,7 @@ export function BandingkanClient({
         {unknownCount > 0 && (
           <p
             role="note"
-            className="mt-4 rounded-[10px] bg-charcoal px-4 py-3 text-[13px] font-medium text-fog-border"
+            className="mt-4 rounded-[2px] border border-graphite bg-[#242424] px-4 py-3 text-[13px] font-normal text-mist"
           >
             {unknownCount} instansi pada tautan tidak ditemukan di data ini dan
             dilewati.
@@ -260,16 +260,16 @@ export function BandingkanClient({
       </section>
 
       {cols < COMPARE_MIN ? (
-        <section className="rounded-[20px] bg-deep-abyss p-8 text-center">
-          <p className="font-display text-[18px] font-extrabold text-pure-white">
+        <section className="rounded-[2px] border border-mist bg-white p-8 text-center">
+          <p className="font-display text-[22px] font-normal text-pure-black">
             Pilih minimal dua instansi untuk mulai membandingkan
           </p>
-          <p className="mx-auto mt-1 max-w-md text-[14px] font-medium text-fog-border">
+          <p className="mx-auto mt-2 max-w-md text-[14px] font-normal text-iron">
             Skor, indikator, dan penyedia teratas akan ditampilkan
             berdampingan.{" "}
             <Link
               href="/instansi"
-              className="font-bold text-mint-whisper underline underline-offset-4 hover:text-pure-white"
+              className="font-semibold text-pure-black underline decoration-ash underline-offset-4 hover:decoration-pure-black"
             >
               Lihat daftar peringkat
             </Link>{" "}
@@ -279,23 +279,23 @@ export function BandingkanClient({
       ) : (
         <section
           aria-labelledby="hasil-bandingkan"
-          className="rounded-[28px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-8 lg:rounded-[60px]"
+          className="rounded-[2px] border border-mist bg-white p-4 text-obsidian sm:p-6 lg:p-8"
         >
           <div className="space-y-2 pb-5">
             <h2
               id="hasil-bandingkan"
-              className="font-display text-[24px] font-extrabold leading-[1.12] tracking-[-0.03em] text-obsidian-shell sm:text-[30px]"
+              className="font-display text-[26px] font-normal leading-[1.2] tracking-[-0.015em] text-pure-black sm:text-[32px]"
             >
               Perbandingan {cols} instansi
             </h2>
-            <p className="text-[14.5px] font-medium leading-[1.58] text-graphite-fill">
+            <p className="text-[14.5px] font-normal leading-[1.58] text-iron">
               Skor dan indikator dihitung dari paket tahun fokus 2023 dan
               bersifat relatif terhadap cakupan data. Perhatikan juga jumlah
               paket (n) tiap instansi, karena sampel yang kecil membuat angka
               lebih mudah berubah. Baca dasar perhitungan di{" "}
               <Link
                 href="/metodologi"
-                className="font-bold text-obsidian-shell underline decoration-graphite-fill underline-offset-4 hover:decoration-obsidian-shell"
+                className="font-semibold text-pure-black underline decoration-ash underline-offset-4 hover:decoration-pure-black"
               >
                 halaman Metodologi
               </Link>
@@ -304,14 +304,14 @@ export function BandingkanClient({
             {cols >= COMPARE_MAX && (
               <p
                 aria-hidden="true"
-                className="no-print text-[12.5px] font-semibold text-graphite-fill sm:hidden print:hidden"
+                className="no-print text-[12.5px] font-medium text-iron sm:hidden print:hidden"
               >
                 Geser tabel ke samping bila kolom terpotong.
               </p>
             )}
           </div>
 
-          <div className="compare-scroll scroll-rail overflow-x-auto rounded-[20px] border border-fog-border bg-pure-white">
+          <div className="compare-scroll scroll-rail overflow-x-auto rounded-[2px] border border-mist bg-white">
             <table
               className="compare-table w-full table-fixed border-collapse text-left"
               style={{ minWidth: `${cols * COL_MIN_PX}px` }}
@@ -321,7 +321,7 @@ export function BandingkanClient({
                 antarinstansi
               </caption>
               <thead>
-                <tr>
+                <tr className="border-b border-mist">
                   {selected.map((agency) => (
                     <th
                       key={agency.id}
@@ -336,7 +336,7 @@ export function BandingkanClient({
                           tingkat={agency.tingkat}
                           size="md"
                         />
-                        <p className="break-words font-display text-[15px] font-extrabold leading-[1.2] tracking-[-0.015em] text-obsidian-shell sm:text-[17px]">
+                        <p className="break-words font-sans text-[15px] font-bold leading-[1.25] text-pure-black sm:text-[16.5px]">
                           <Link
                             href={`/instansi/${agency.id}`}
                             className="hover:underline"
@@ -344,7 +344,7 @@ export function BandingkanClient({
                             {agency.nama}
                           </Link>
                         </p>
-                        <p className="font-mono text-[11.5px] font-semibold text-graphite-fill">
+                        <p className="font-mono text-[11.5px] font-semibold text-iron">
                           {agency.id}
                         </p>
                       </div>
@@ -365,20 +365,20 @@ export function BandingkanClient({
                   ))}
                 </tr>
 
-                <LabelRow colSpan={cols}>Skor pola (0–100)</LabelRow>
+                <LabelRow colSpan={cols}>Skor pola (0-100)</LabelRow>
                 <tr>
                   {selected.map((agency) => (
                     <Cell key={agency.id}>
-                      <p className="font-display text-[24px] font-extrabold tabular-nums tracking-[-0.02em] text-obsidian-shell">
+                      <p className="font-sans text-[22px] font-bold tabular-nums text-pure-black">
                         {agency.skor !== null ? agency.skor : "Belum cukup"}
                       </p>
                       {agency.skor !== null && (
                         <div
                           aria-hidden="true"
-                          className="mt-1.5 h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                          className="print-bar-track mt-1.5 h-2 w-full overflow-hidden rounded-[2px] border border-mist bg-paper"
                         >
                           <div
-                            className={`print-bar h-full rounded-[56px] ${tingkatBarClass(agency.tingkat)}`}
+                            className={`print-bar h-full ${tingkatBarClass(agency.tingkat)}`}
                             style={{
                               width: `${Math.min(Math.max(agency.skor, 6), 100)}%`,
                             }}
@@ -393,10 +393,10 @@ export function BandingkanClient({
                 <tr>
                   {selected.map((agency) => (
                     <Cell key={agency.id}>
-                      <p className="font-display text-[18px] font-extrabold tabular-nums text-obsidian-shell">
+                      <p className="font-sans text-[17px] font-bold tabular-nums text-pure-black">
                         {formatRupiahRingkas(agency.total_nilai)}
                       </p>
-                      <p className="mt-0.5 break-words text-[11.5px] font-semibold tabular-nums text-graphite-fill">
+                      <p className="mt-0.5 break-words text-[11.5px] font-medium tabular-nums text-iron">
                         {formatRupiahPenuh(agency.total_nilai)}
                       </p>
                     </Cell>
@@ -407,7 +407,7 @@ export function BandingkanClient({
                 <tr>
                   {selected.map((agency) => (
                     <Cell key={agency.id}>
-                      <p className="font-display text-[18px] font-extrabold tabular-nums text-obsidian-shell">
+                      <p className="font-sans text-[17px] font-bold tabular-nums text-pure-black">
                         {agency.n_paket.toLocaleString("id-ID")}
                       </p>
                     </Cell>
@@ -420,8 +420,8 @@ export function BandingkanClient({
                 {indikatorInfo.map((info) => (
                   <Fragment key={info.key}>
                     <LabelRow colSpan={cols}>
-                      {info.kode} · {info.judul}
-                      {info.aktif ? ` · ambang ${info.ambang}` : ""}
+                      {info.kode} / {info.judul}
+                      {info.aktif ? ` (ambang ${info.ambang})` : ""}
                     </LabelRow>
                     <tr>
                       {selected.map((agency) => (
@@ -449,7 +449,7 @@ export function BandingkanClient({
                         className="align-top px-3 pb-5 pt-3 sm:px-5"
                       >
                         {top.length === 0 ? (
-                          <p className="text-[12.5px] font-semibold text-graphite-fill">
+                          <p className="text-[12.5px] font-normal text-iron">
                             Data penyedia belum tersedia.
                           </p>
                         ) : (
@@ -465,29 +465,32 @@ export function BandingkanClient({
                               const shared =
                                 (vendorCount.get(vendor.vendor_id) ?? 0) > 1;
                               return (
-                                <li key={vendor.vendor_id} className="compare-vendor">
+                                <li
+                                  key={vendor.vendor_id}
+                                  className="compare-vendor"
+                                >
                                   <Link
                                     href={`/vendor/${vendor.vendor_id}`}
-                                    className="break-words text-[13px] font-bold leading-[1.3] text-obsidian-shell hover:underline"
+                                    className="break-words text-[13px] font-semibold leading-[1.3] text-pure-black hover:underline"
                                   >
                                     {nama}
                                   </Link>
-                                  <p className="mt-0.5 text-[12px] font-semibold tabular-nums text-graphite-fill">
-                                    {formatRupiahRingkas(vendor.nilai)} ·{" "}
-                                    {vendor.n} kontrak · porsi{" "}
+                                  <p className="mt-0.5 text-[12px] font-medium tabular-nums text-iron">
+                                    {formatRupiahRingkas(vendor.nilai)} |{" "}
+                                    {vendor.n} kontrak | porsi{" "}
                                     {Math.round(vendor.porsi * 100)}%
                                   </p>
                                   <div
                                     aria-hidden="true"
-                                    className="mt-1 h-1.5 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                                    className="print-bar-track mt-1 h-1.5 w-full overflow-hidden rounded-[2px] border border-mist bg-paper"
                                   >
                                     <div
-                                      className="print-bar h-full rounded-[56px] bg-mint-whisper"
+                                      className="print-bar h-full bg-signal-blue"
                                       style={{ width: `${pct}%` }}
                                     />
                                   </div>
                                   {shared && (
-                                    <span className="mt-1.5 inline-flex rounded-[56px] border border-stone-border px-2 py-0.5 text-[11px] font-bold text-graphite-fill">
+                                    <span className="mt-1.5 inline-flex rounded-[2px] border border-signal-blue/45 bg-glacier-tint px-2 py-0.5 text-[11px] font-medium text-obsidian">
                                       Juga di instansi lain di tabel ini
                                     </span>
                                   )}
@@ -507,7 +510,7 @@ export function BandingkanClient({
                       <Link
                         href={`/instansi/${agency.id}`}
                         aria-label={`Lihat detail ${agency.nama}`}
-                        className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                        className="inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-4 py-2 text-[13px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
                       >
                         Buka detail
                       </Link>
@@ -518,7 +521,7 @@ export function BandingkanClient({
             </table>
           </div>
 
-          <p className="mt-4 text-[12.5px] font-medium leading-[1.55] text-graphite-fill">
+          <p className="mt-4 text-[13px] font-normal leading-[1.55] text-iron">
             Penyedia yang tampil di lebih dari satu instansi hanya ditandai
             sebagai informasi deskriptif. Hal itu bisa terjadi karena banyak
             alasan yang wajar, misalnya penyedia memang bekerja di beberapa

@@ -7,17 +7,27 @@ import { getMeta } from "@/lib/data";
 import { formatSumberPublik, isSampleDataset } from "@/lib/format";
 import "./globals.css";
 
-const jakarta = localFont({
-  src: "./fonts/PlusJakartaSans-latin.woff2",
-  variable: "--font-jakarta",
-  weight: "200 800",
+const inter = localFont({
+  src: "./fonts/Inter-latin.woff2",
+  variable: "--font-inter",
+  weight: "100 900",
   display: "swap",
 });
 
-const archivo = localFont({
-  src: "./fonts/Archivo-latin.woff2",
-  variable: "--font-archivo",
-  weight: "100 900",
+const sourceSerif = localFont({
+  src: [
+    {
+      path: "./fonts/SourceSerif4-latin.woff2",
+      weight: "200 700",
+      style: "normal",
+    },
+    {
+      path: "./fonts/SourceSerif4-latin-italic.woff2",
+      weight: "200 700",
+      style: "italic",
+    },
+  ],
+  variable: "--font-source-serif",
   display: "swap",
 });
 
@@ -49,12 +59,12 @@ export default function RootLayout({
   return (
     <html
       lang="id"
-      className={`${jakarta.variable} ${archivo.variable} ${ibmPlexMono.variable} h-full antialiased`}
+      className={`${inter.variable} ${sourceSerif.variable} ${ibmPlexMono.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col overflow-x-clip bg-obsidian-shell font-sans text-pure-white">
+      <body className="flex min-h-full flex-col overflow-x-clip bg-cloud font-sans text-obsidian">
         <a
           href="#konten-utama"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[56px] focus:bg-neon-pulse focus:px-5 focus:py-3 focus:text-[14px] focus:font-bold focus:text-obsidian-shell"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[2px] focus:bg-pure-black focus:px-5 focus:py-3 focus:text-[14px] focus:font-medium focus:text-white"
         >
           Lewati ke konten utama
         </a>

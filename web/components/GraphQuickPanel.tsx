@@ -43,23 +43,23 @@ export function GraphQuickPanel({
     return (
       <aside
         aria-label="Panel ringkasan node"
-        className="flex flex-col justify-between gap-5 rounded-[20px] bg-deep-abyss p-6 text-pure-white lg:sticky lg:top-[84px] lg:self-start"
+        className="flex flex-col justify-between gap-5 rounded-[2px] border border-mist bg-white p-5 text-obsidian lg:sticky lg:top-[84px] lg:self-start"
       >
-        <div className="space-y-3">
-          <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
-            PANEL RINGKASAN{isSample ? " · CONTOH DATA" : ""}
+        <div className="space-y-2.5">
+          <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
+            PANEL RINGKASAN{isSample ? " (CONTOH DATA)" : ""}
           </p>
-          <h3 className="font-display text-[20px] font-bold leading-[1.2] tracking-[-0.02em] text-pure-white">
+          <h3 className="font-sans text-[18px] font-bold leading-[1.3] text-pure-black">
             Pilih instansi atau penyedia pada peta graf
           </h3>
-          <p className="text-[14px] font-medium leading-[1.55] text-fog-border">
-            Klik persegi berlogo instansi untuk melihat skor pola dan indikator,
-            atau klik lingkaran berlogo perusahaan untuk melihat profil penyedia
-            secara deskriptif tanpa skor.
+          <p className="text-[14px] font-normal leading-[1.55] text-iron">
+            Klik persegi berlogo instansi untuk membaca skor pola dan indikator,
+            atau klik lingkaran perusahaan untuk melihat profil penyedia secara
+            deskriptif tanpa skor.
           </p>
         </div>
 
-        <div className="rounded-[12px] bg-charcoal p-4 text-[13px] font-medium text-fog-border">
+        <div className="rounded-[2px] border border-mist bg-paper p-3.5 text-[13px] font-normal leading-[1.5] text-graphite">
           Temuan hanya menampilkan pola statistik yang layak ditanyakan, bukan
           tuduhan.
         </div>
@@ -77,13 +77,13 @@ export function GraphQuickPanel({
     return (
       <aside
         aria-label="Ringkasan instansi terpilih"
-        className="scroll-rail flex h-full flex-col justify-between gap-2 rounded-[20px] bg-deep-abyss p-3.5 text-pure-white lg:overflow-y-auto"
+        className="scroll-rail flex h-full flex-col justify-between gap-2.5 rounded-[2px] border border-mist bg-white p-3.5 text-obsidian lg:max-h-[470px] lg:overflow-y-auto"
       >
-        <div className="space-y-2">
-          <div className="space-y-1.5">
+        <div className="space-y-2.5">
+          <div className="space-y-1.5 border-b border-mist pb-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <p className="text-[10px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
-                INSTANSI TERPILIH{isSample ? " · CONTOH" : ""}
+              <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
+                INSTANSI TERPILIH{isSample ? " (CONTOH)" : ""}
               </p>
               <BadgeLevel tingkat={tingkat} />
             </div>
@@ -97,47 +97,47 @@ export function GraphQuickPanel({
                 size="sm"
               />
               <div className="min-w-0 flex-1">
-                <h3 className="font-display text-[15.5px] font-extrabold leading-[1.15] tracking-[-0.02em] text-pure-white">
+                <h3 className="font-sans text-[15.5px] font-bold leading-[1.25] text-pure-black">
                   {displayName}
                 </h3>
-                <p className="text-[11px] font-semibold text-fog-border">
-                  {agency?.wilayah ? `${agency.wilayah} · ` : ""}ID{" "}
-                  {selectedNode.id}
+                <p className="text-[12px] font-medium text-iron">
+                  {agency?.wilayah ? `${agency.wilayah} | ` : ""}
+                  <span className="font-mono">{selectedNode.id}</span>
                 </p>
               </div>
             </div>
           </div>
 
-          <div className="grid grid-cols-3 gap-1.5">
-            <div className="rounded-[10px] bg-charcoal px-2.5 py-1.5">
-              <p className="text-[9px] font-bold uppercase tracking-[0.05em] text-fog-border">
-                Skor (2023)
+          <div className="grid grid-cols-3 gap-2">
+            <div className="rounded-[2px] border border-mist bg-paper px-2 py-1.5">
+              <p className="text-[10.5px] font-medium uppercase tracking-[0.04em] text-iron">
+                Skor 2023
               </p>
-              <p className="whitespace-nowrap font-display text-[13.5px] font-extrabold tabular-nums text-pure-white">
+              <p className="whitespace-nowrap font-sans text-[14px] font-bold tabular-nums text-pure-black">
                 {skor !== null ? `${skor}/100` : "N/A"}
               </p>
             </div>
-            <div className="rounded-[10px] bg-charcoal px-2.5 py-1.5">
-              <p className="text-[9px] font-bold uppercase tracking-[0.05em] text-fog-border">
+            <div className="rounded-[2px] border border-mist bg-paper px-2 py-1.5">
+              <p className="text-[10.5px] font-medium uppercase tracking-[0.04em] text-iron">
                 Paket
               </p>
-              <p className="whitespace-nowrap font-display text-[13.5px] font-extrabold tabular-nums text-pure-white">
+              <p className="whitespace-nowrap font-sans text-[14px] font-bold tabular-nums text-pure-black">
                 {(agency?.n_paket ?? 0).toLocaleString("id-ID")}
               </p>
             </div>
-            <div className="rounded-[10px] bg-charcoal px-2.5 py-1.5">
-              <p className="text-[9px] font-bold uppercase tracking-[0.05em] text-fog-border">
+            <div className="rounded-[2px] border border-mist bg-paper px-2 py-1.5">
+              <p className="text-[10.5px] font-medium uppercase tracking-[0.04em] text-iron">
                 Nilai
               </p>
-              <p className="whitespace-nowrap font-display text-[13.5px] font-extrabold tabular-nums text-pure-white">
+              <p className="whitespace-nowrap font-sans text-[14px] font-bold tabular-nums text-pure-black">
                 {formatRupiahRingkas(agency?.total_nilai ?? selectedNode.value)}
               </p>
             </div>
           </div>
 
           {detail && (
-            <div className="space-y-1.5 rounded-[12px] bg-charcoal p-2.5">
-              <p className="text-[9.5px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+            <div className="space-y-1.5 rounded-[2px] border border-mist bg-paper p-2.5">
+              <p className="text-[10.5px] font-medium uppercase tracking-[0.06em] text-iron">
                 Ringkasan Indikator (2023)
               </p>
               <div className="space-y-1.5">
@@ -148,33 +148,33 @@ export function GraphQuickPanel({
                   const pct = isOk ? Math.round((item.skor ?? 0) * 100) : 0;
 
                   return (
-                    <div key={row.key} className="space-y-0.5">
-                      <div className="flex items-center justify-between gap-2 text-[11.5px]">
-                        <span className="font-semibold text-fog-border">
+                    <div key={row.key} className="space-y-1">
+                      <div className="flex items-center justify-between gap-2 text-[12px]">
+                        <span className="font-medium text-graphite">
                           {row.label}
                         </span>
-                        <span className="font-bold tabular-nums text-pure-white">
+                        <span className="font-semibold tabular-nums text-pure-black">
                           {!isActive
                             ? "Nonaktif"
                             : isOk && item.nilai !== null
-                            ? formatPersen(item.nilai)
-                            : item.status === "sampel_kurang"
-                              ? "Belum cukup"
-                              : "Belum tersedia"}
+                              ? formatPersen(item.nilai)
+                              : item.status === "sampel_kurang"
+                                ? "Belum cukup"
+                                : "Belum tersedia"}
                         </span>
                       </div>
                       <div
                         aria-hidden="true"
-                        className="h-1.5 w-full overflow-hidden rounded-[56px] bg-deep-abyss"
+                        className="h-1.5 w-full overflow-hidden rounded-[2px] border border-mist bg-white"
                       >
                         {isOk && (
                           <div
-                            className={`h-full rounded-[56px] ${
+                            className={`h-full ${
                               pct >= 67
-                                ? "bg-signal-yellow"
+                                ? "bg-pure-black"
                                 : pct >= 34
-                                  ? "bg-mint-whisper"
-                                  : "bg-stone-border"
+                                  ? "bg-signal-blue"
+                                  : "bg-steel"
                             }`}
                             style={{ width: `${Math.max(pct, 6)}%` }}
                           />
@@ -188,11 +188,11 @@ export function GraphQuickPanel({
           )}
 
           {detail?.topVendor && (
-            <div className="rounded-[12px] bg-charcoal px-2.5 py-2">
-              <p className="text-[9px] font-bold uppercase tracking-[0.05em] text-fog-border">
+            <div className="rounded-[2px] border border-mist bg-paper px-2.5 py-2">
+              <p className="text-[10.5px] font-medium uppercase tracking-[0.05em] text-iron">
                 Penyedia Teratas (Deskriptif)
               </p>
-              <div className="mt-1 flex items-center gap-2">
+              <div className="mt-1.5 flex items-center gap-2.5">
                 <EntityEmblem
                   kind="vendor"
                   id={detail.topVendor.vendorId}
@@ -202,11 +202,11 @@ export function GraphQuickPanel({
                 <div className="min-w-0 flex-1">
                   <Link
                     href={`/vendor/${detail.topVendor.vendorId}`}
-                    className="block truncate text-[12px] font-bold text-mint-whisper hover:underline"
+                    className="block truncate text-[12.5px] font-semibold text-pure-black hover:underline"
                   >
                     {detail.topVendor.vendorNama}
                   </Link>
-                  <p className="text-[11px] font-semibold tabular-nums text-fog-border">
+                  <p className="text-[11.5px] font-medium tabular-nums text-iron">
                     {formatRupiahRingkas(detail.topVendor.nilai)} (
                     {formatPersen(detail.topVendor.porsi)})
                   </p>
@@ -216,16 +216,16 @@ export function GraphQuickPanel({
           )}
         </div>
 
-        <div className="space-y-1 border-t border-graphite-fill/60 pt-2">
+        <div className="space-y-0.5 border-t border-mist pt-2.5">
           <Link
             href={`/instansi/${selectedNode.id}`}
-            className="inline-flex min-h-[44px] w-full items-center justify-center rounded-[56px] bg-neon-pulse px-4 py-1.5 text-[12.5px] font-bold tracking-[-0.01em] text-obsidian-shell transition-opacity hover:opacity-90"
+            className="inline-flex min-h-[44px] w-full items-center justify-center rounded-[2px] bg-pure-black px-4 py-2 text-[13.5px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
           >
             Buka Detail &amp; Kartu Temuan
           </Link>
           <Link
             href="/metodologi"
-            className="inline-flex min-h-[44px] w-full items-center justify-center text-center text-[11px] font-semibold text-fog-border underline decoration-graphite-fill underline-offset-4 transition-colors hover:text-pure-white hover:decoration-pure-white"
+            className="inline-flex min-h-[44px] w-full items-center justify-center text-center text-[12px] font-medium text-graphite underline decoration-ash underline-offset-4 transition-colors hover:text-pure-black hover:decoration-pure-black"
           >
             Mengapa skor ini muncul? Baca Metodologi
           </Link>
@@ -243,15 +243,15 @@ export function GraphQuickPanel({
   return (
     <aside
       aria-label="Ringkasan penyedia terpilih"
-      className="scroll-rail flex h-full flex-col justify-between gap-3 rounded-[20px] bg-deep-abyss p-4 text-pure-white lg:max-h-[calc(100dvh-180px)] lg:overflow-y-auto"
+      className="scroll-rail flex h-full flex-col justify-between gap-3 rounded-[2px] border border-mist bg-white p-4 text-obsidian lg:max-h-[calc(100dvh-180px)] lg:overflow-y-auto"
     >
       <div className="space-y-4">
-        <div className="space-y-2.5">
+        <div className="space-y-2.5 border-b border-mist pb-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <p className="text-[10.5px] font-bold uppercase tracking-[0.06em] text-fog-border">
-              PENYEDIA TERPILIH · DESKRIPTIF
+            <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
+              PENYEDIA TERPILIH (DESKRIPTIF)
             </p>
-            <span className="inline-flex items-center rounded-[56px] bg-charcoal px-3 py-1 text-[11px] font-bold text-fog-border">
+            <span className="inline-flex items-center rounded-[2px] border border-mist bg-paper px-2.5 py-1 text-[11px] font-medium text-graphite">
               Tanpa skor
             </span>
           </div>
@@ -264,46 +264,46 @@ export function GraphQuickPanel({
               size="md"
             />
             <div className="min-w-0 flex-1">
-              <h3 className="font-display text-[18px] font-extrabold leading-[1.2] tracking-[-0.02em] text-pure-white">
+              <h3 className="font-sans text-[17px] font-bold leading-[1.25] text-pure-black">
                 {selectedNode.label}
               </h3>
-              <p className="mt-0.5 text-[12px] font-semibold text-fog-border">
-                ID {selectedNode.id}
-                {isSample ? " · Data contoh" : ""}
+              <p className="mt-0.5 text-[12px] font-medium text-iron">
+                ID <span className="font-mono">{selectedNode.id}</span>
+                {isSample ? " (Data contoh)" : ""}
               </p>
             </div>
           </div>
         </div>
 
         <div className="grid grid-cols-3 gap-2">
-          <div className="rounded-[12px] bg-charcoal px-3 py-2.5">
-            <p className="text-[10px] font-bold uppercase tracking-[0.05em] text-fog-border">
+          <div className="rounded-[2px] border border-mist bg-paper px-3 py-2">
+            <p className="text-[10.5px] font-medium uppercase tracking-[0.04em] text-iron">
               Nilai
             </p>
-            <p className="mt-0.5 whitespace-nowrap font-display text-[15px] font-extrabold tabular-nums text-pure-white">
+            <p className="mt-0.5 whitespace-nowrap font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
               {formatRupiahRingkas(selectedNode.value)}
             </p>
           </div>
-          <div className="rounded-[12px] bg-charcoal px-3 py-2.5">
-            <p className="text-[10px] font-bold uppercase tracking-[0.05em] text-fog-border">
+          <div className="rounded-[2px] border border-mist bg-paper px-3 py-2">
+            <p className="text-[10.5px] font-medium uppercase tracking-[0.04em] text-iron">
               Instansi
             </p>
-            <p className="mt-0.5 whitespace-nowrap font-display text-[15px] font-extrabold tabular-nums text-pure-white">
+            <p className="mt-0.5 whitespace-nowrap font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
               {relatedEdges.length}
             </p>
           </div>
-          <div className="rounded-[12px] bg-charcoal px-3 py-2.5">
-            <p className="text-[10px] font-bold uppercase tracking-[0.05em] text-fog-border">
+          <div className="rounded-[2px] border border-mist bg-paper px-3 py-2">
+            <p className="text-[10.5px] font-medium uppercase tracking-[0.04em] text-iron">
               Kontrak
             </p>
-            <p className="mt-0.5 whitespace-nowrap font-display text-[15px] font-extrabold tabular-nums text-pure-white">
+            <p className="mt-0.5 whitespace-nowrap font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
               {totalContracts}
             </p>
           </div>
         </div>
 
-        <div className="space-y-2.5">
-          <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+        <div className="space-y-2">
+          <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
             Instansi Pemberi Kerja
           </p>
           <ul className="space-y-2">
@@ -314,16 +314,16 @@ export function GraphQuickPanel({
               return (
                 <li
                   key={`${edge.source}-${edge.target}`}
-                  className="flex flex-wrap items-center justify-between gap-2 rounded-[12px] bg-charcoal px-3.5 py-2.5 text-[13px]"
+                  className="flex flex-wrap items-center justify-between gap-2 rounded-[2px] border border-mist bg-paper px-3 py-2 text-[13px]"
                 >
                   <Link
                     href={`/instansi/${agencyId}`}
-                    className="min-w-0 font-bold text-pure-white hover:text-mint-whisper hover:underline"
+                    className="min-w-0 font-semibold text-pure-black hover:underline"
                   >
                     {agency?.nama ?? agencyId}
                   </Link>
-                  <span className="shrink-0 text-[12px] font-semibold tabular-nums text-fog-border">
-                    {formatRupiahRingkas(edge.value)} · {edge.count} paket
+                  <span className="shrink-0 text-[12px] font-medium tabular-nums text-iron">
+                    {formatRupiahRingkas(edge.value)} ({edge.count} paket)
                   </span>
                 </li>
               );
@@ -331,16 +331,16 @@ export function GraphQuickPanel({
           </ul>
         </div>
 
-        <p className="rounded-[12px] bg-charcoal p-3.5 text-[12.5px] font-medium leading-[1.55] text-fog-border">
+        <p className="rounded-[2px] border border-mist bg-paper p-3 text-[12.5px] font-normal leading-[1.5] text-graphite">
           Hanya instansi publik yang diberi skor pola. Penyedia ditampilkan
           secara deskriptif berdasarkan data kontrak terbuka.
         </p>
       </div>
 
-      <div className="border-t border-graphite-fill/60 pt-4">
+      <div className="border-t border-mist pt-3">
         <Link
           href={`/vendor/${selectedNode.id}`}
-          className="inline-flex min-h-[44px] w-full items-center justify-center rounded-[56px] bg-neon-pulse px-5 py-2.5 text-[13.5px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+          className="inline-flex min-h-[44px] w-full items-center justify-center rounded-[2px] bg-pure-black px-5 py-2.5 text-[14px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
         >
           Lihat Profil Penyedia
         </Link>

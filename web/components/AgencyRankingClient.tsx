@@ -16,9 +16,9 @@ type SortKey = "skor" | "total_nilai" | "n_paket";
 type FilterTingkat = "semua" | TingkatPerhatian;
 
 function getScoreBarClass(tingkat: TingkatPerhatian | null): string {
-  if (tingkat === "tinggi") return "bg-signal-yellow";
-  if (tingkat === "sedang") return "bg-mint-whisper";
-  return "bg-graphite-fill";
+  if (tingkat === "tinggi") return "bg-pure-black";
+  if (tingkat === "sedang") return "bg-signal-blue";
+  return "bg-steel";
 }
 
 export function AgencyRankingClient({
@@ -72,16 +72,16 @@ export function AgencyRankingClient({
   }, [agencies, filterTingkat, query, sortAsc, sortBy]);
 
   return (
-    <section className="rounded-[28px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-6 lg:rounded-[60px] lg:p-8">
-      <div className="flex flex-col gap-3 border-b border-fog-border pb-4 lg:flex-row lg:items-end lg:justify-between">
+    <section className="rounded-[2px] border border-mist bg-white p-4 text-obsidian sm:p-6">
+      <div className="flex flex-col gap-4 border-b border-mist pb-5 lg:flex-row lg:items-end lg:justify-between">
         <div className="space-y-1.5">
-          <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+          <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
             Filter tingkat perhatian
           </p>
           <div
             role="group"
             aria-label="Filter tingkat perhatian"
-            className="inline-flex flex-wrap items-center gap-1 rounded-[56px] bg-pure-white p-1"
+            className="grid w-full grid-cols-4 gap-0.5 rounded-[2px] border border-mist bg-paper p-0.5 sm:inline-flex sm:w-fit"
           >
             {(
               [
@@ -98,10 +98,10 @@ export function AgencyRankingClient({
                   type="button"
                   aria-pressed={active}
                   onClick={() => setFilterTingkat(item.value)}
-                  className={`min-h-[44px] rounded-[56px] px-4 py-2 text-[13px] font-bold transition-colors ${
+                  className={`min-h-[44px] rounded-[2px] px-2 py-2 text-center text-[12.5px] font-medium transition-colors sm:px-3.5 sm:text-[13px] ${
                     active
-                      ? "bg-obsidian-shell text-pure-white"
-                      : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
+                      ? "bg-pure-black text-white"
+                      : "bg-transparent text-graphite hover:bg-white hover:text-pure-black"
                   }`}
                 >
                   {item.label}
@@ -114,7 +114,7 @@ export function AgencyRankingClient({
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
           <div className="space-y-1.5">
             <label
-              className="block text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill"
+              className="block text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron"
               htmlFor="cari-instansi"
             >
               Cari nama instansi
@@ -129,18 +129,18 @@ export function AgencyRankingClient({
                   ? "Ketik nama instansi contoh..."
                   : "Ketik nama instansi..."
               }
-              className="min-h-[46px] w-full rounded-[56px] bg-pure-white px-4 py-2 text-[14px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill sm:w-64"
+              className="min-h-[44px] w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-normal text-pure-black placeholder:text-slate focus:border-pure-black sm:w-64"
             />
           </div>
 
           <div className="space-y-1.5">
-            <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+            <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
               Urutkan daftar
             </p>
             <div
               role="group"
               aria-label="Urutkan daftar"
-              className="inline-flex w-fit flex-wrap items-center gap-1 rounded-[56px] bg-pure-white p-1"
+              className="grid w-full grid-cols-3 gap-0.5 rounded-[2px] border border-mist bg-paper p-0.5 sm:inline-flex sm:w-fit"
             >
               {(
                 [
@@ -156,10 +156,10 @@ export function AgencyRankingClient({
                     type="button"
                     aria-pressed={active}
                     onClick={() => handleSort(opt.key)}
-                    className={`min-h-[44px] rounded-[56px] px-4 py-2 text-[13px] font-bold transition-colors ${
+                    className={`min-h-[44px] rounded-[2px] px-3.5 py-2 text-[13px] font-medium transition-colors ${
                       active
-                        ? "bg-neon-pulse text-obsidian-shell"
-                        : "bg-transparent text-graphite-fill hover:bg-mint-frost hover:text-obsidian-shell"
+                        ? "bg-pure-black text-white"
+                        : "bg-transparent text-graphite hover:bg-white hover:text-pure-black"
                     }`}
                   >
                     <span>{opt.label}</span>
@@ -178,7 +178,7 @@ export function AgencyRankingClient({
 
       <p
         aria-live="polite"
-        className="mt-3 text-[13px] font-semibold text-graphite-fill"
+        className="mt-3 text-[13px] font-medium text-iron"
       >
         Menampilkan {rows.length} dari {agencies.length} instansi, diurutkan
         berdasarkan{" "}
@@ -191,11 +191,11 @@ export function AgencyRankingClient({
       </p>
 
       {rows.length === 0 ? (
-        <div className="mt-6 rounded-[20px] bg-pure-white p-8 text-center">
-          <p className="font-display text-[17px] font-bold text-obsidian-shell">
+        <div className="mt-6 rounded-[2px] border border-mist bg-paper p-8 text-center">
+          <p className="font-sans text-[17px] font-bold text-pure-black">
             Tidak ada data untuk filter ini
           </p>
-          <p className="mt-1 text-[14px] font-medium text-graphite-fill">
+          <p className="mt-1 text-[14px] font-normal text-iron">
             Atur ulang pencarian atau tingkat perhatian untuk melihat seluruh
             daftar instansi.
           </p>
@@ -205,7 +205,7 @@ export function AgencyRankingClient({
               setQuery("");
               setFilterTingkat("semua");
             }}
-            className="mt-4 inline-flex min-h-[44px] items-center rounded-[56px] bg-neon-pulse px-6 py-2.5 text-[14px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+            className="mt-4 inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-5 py-2.5 text-[14px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
           >
             Reset filter
           </button>
@@ -218,7 +218,7 @@ export function AgencyRankingClient({
               return (
                 <article
                   key={agency.id}
-                  className="rounded-[20px] bg-pure-white p-5"
+                  className="rounded-[2px] border border-mist bg-white p-4"
                 >
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div className="flex min-w-0 flex-1 items-center gap-3">
@@ -230,7 +230,7 @@ export function AgencyRankingClient({
                         size="md"
                       />
                       <div className="min-w-0">
-                        <h2 className="font-display text-[17px] font-extrabold leading-[1.2] tracking-[-0.015em] text-obsidian-shell">
+                        <h2 className="font-sans text-[16px] font-bold leading-[1.25] text-pure-black">
                           <Link
                             href={`/instansi/${agency.id}`}
                             className="hover:underline"
@@ -238,37 +238,37 @@ export function AgencyRankingClient({
                             {agency.nama}
                           </Link>
                         </h2>
-                        <p className="text-[12px] font-semibold text-graphite-fill">
-                          {agency.wilayah ? `${agency.wilayah} · ` : ""}
-                          {agency.id}
+                        <p className="text-[12px] font-medium text-iron">
+                          {agency.wilayah ? `${agency.wilayah} | ` : ""}
+                          <span className="font-mono">{agency.id}</span>
                         </p>
                       </div>
                     </div>
                     <BadgeLevel tingkat={agency.tingkat} />
                   </div>
 
-                  <div className="mt-4 grid grid-cols-3 gap-2 rounded-[14px] bg-mint-frost p-3.5 text-[13px]">
+                  <div className="mt-4 grid grid-cols-3 gap-2 rounded-[2px] border border-mist bg-paper p-3 text-[13px]">
                     <div>
-                      <p className="text-[11px] font-bold uppercase text-graphite-fill">
+                      <p className="text-[11px] font-medium uppercase text-iron">
                         Skor
                       </p>
-                      <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                      <p className="font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
                         {agency.skor !== null ? `${agency.skor}/100` : "N/A"}
                       </p>
                     </div>
                     <div>
-                      <p className="text-[11px] font-bold uppercase text-graphite-fill">
+                      <p className="text-[11px] font-medium uppercase text-iron">
                         Nilai
                       </p>
-                      <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                      <p className="font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
                         {formatRupiahRingkas(agency.total_nilai)}
                       </p>
                     </div>
                     <div>
-                      <p className="text-[11px] font-bold uppercase text-graphite-fill">
+                      <p className="text-[11px] font-medium uppercase text-iron">
                         Paket
                       </p>
-                      <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                      <p className="font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
                         {agency.n_paket}
                       </p>
                     </div>
@@ -277,10 +277,10 @@ export function AgencyRankingClient({
                   {agency.skor !== null && (
                     <div
                       aria-hidden="true"
-                      className="mt-3 h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                      className="mt-3 h-2 w-full overflow-hidden rounded-[2px] border border-mist bg-paper"
                     >
                       <div
-                        className={`h-full rounded-[56px] ${getScoreBarClass(agency.tingkat)}`}
+                        className={`h-full ${getScoreBarClass(agency.tingkat)}`}
                         style={{
                           width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
                         }}
@@ -291,14 +291,14 @@ export function AgencyRankingClient({
                   <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
                     <Link
                       href={`/graf?node=${encodeURIComponent(agency.id)}`}
-                      className="inline-flex min-h-[44px] items-center rounded-[56px] bg-mint-frost px-4 py-2 text-[13px] font-bold text-obsidian-shell transition-colors hover:bg-mint-whisper"
+                      className="inline-flex min-h-[44px] items-center rounded-[2px] border border-mist bg-white px-4 py-2 text-[13px] font-medium text-pure-black transition-colors hover:border-pure-black"
                     >
                       Fokus di Graf
                     </Link>
                     <Link
                       href={`/instansi/${agency.id}`}
                       aria-label={`Lihat detail ${agency.nama}`}
-                      className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-5 py-2 text-[13px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                      className="inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-5 py-2 text-[13px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
                     >
                       Buka Detail
                     </Link>
@@ -308,13 +308,13 @@ export function AgencyRankingClient({
             })}
           </div>
 
-          <div className="scroll-rail mt-3.5 hidden overflow-x-auto rounded-[18px] bg-pure-white lg:block">
+          <div className="scroll-rail mt-4 hidden overflow-x-auto rounded-[2px] border border-mist bg-white lg:block">
             <table className="w-full border-collapse text-left text-[13.5px]">
               <caption className="sr-only">
                 Daftar peringkat pola pengadaan instansi pemerintah
               </caption>
               <thead>
-                <tr className="border-b border-fog-border bg-mint-frost/70 text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+                <tr className="border-b border-mist bg-paper text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
                   <th scope="col" className="px-5 py-3">
                     Instansi
                   </th>
@@ -335,15 +335,15 @@ export function AgencyRankingClient({
                   </th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-fog-border">
+              <tbody className="divide-y divide-mist">
                 {rows.map((agency) => {
                   const skorVal = agency.skor ?? 0;
                   return (
                     <tr
                       key={agency.id}
-                      className="transition-colors hover:bg-mint-frost/60"
+                      className="transition-colors hover:bg-paper"
                     >
-                      <td className="px-5 py-3">
+                      <td className="px-5 py-3.5">
                         <div className="flex items-center gap-3.5">
                           <EntityEmblem
                             kind="agency"
@@ -353,7 +353,7 @@ export function AgencyRankingClient({
                             size="sm"
                           />
                           <div>
-                            <p className="font-display text-[15.5px] font-extrabold tracking-[-0.015em] text-obsidian-shell">
+                            <p className="font-sans text-[15px] font-bold text-pure-black">
                               <Link
                                 href={`/instansi/${agency.id}`}
                                 className="hover:underline"
@@ -361,19 +361,19 @@ export function AgencyRankingClient({
                                 {agency.nama}
                               </Link>
                             </p>
-                            <p className="text-[12px] font-semibold text-graphite-fill">
-                              {agency.wilayah ? `${agency.wilayah} · ` : ""}
-                              {agency.id}
+                            <p className="text-[12px] font-medium text-iron">
+                              {agency.wilayah ? `${agency.wilayah} | ` : ""}
+                              <span className="font-mono">{agency.id}</span>
                             </p>
                           </div>
                         </div>
                       </td>
-                      <td className="px-5 py-4">
+                      <td className="px-4 py-3.5">
                         <BadgeLevel tingkat={agency.tingkat} />
                       </td>
-                      <td className="px-5 py-4">
+                      <td className="px-4 py-3.5">
                         <div className="w-28 space-y-1.5">
-                          <p className="font-display text-[15px] font-extrabold tabular-nums text-obsidian-shell">
+                          <p className="font-sans text-[14.5px] font-bold tabular-nums text-pure-black">
                             {agency.skor !== null
                               ? `${agency.skor} / 100`
                               : "Belum cukup"}
@@ -381,10 +381,10 @@ export function AgencyRankingClient({
                           {agency.skor !== null && (
                             <div
                               aria-hidden="true"
-                              className="h-2 w-full overflow-hidden rounded-[56px] bg-mint-frost"
+                              className="h-1.5 w-full overflow-hidden rounded-[2px] border border-mist bg-paper"
                             >
                               <div
-                                className={`h-full rounded-[56px] ${getScoreBarClass(agency.tingkat)}`}
+                                className={`h-full ${getScoreBarClass(agency.tingkat)}`}
                                 style={{
                                   width: `${Math.min(Math.max(skorVal, 6), 100)}%`,
                                 }}
@@ -393,24 +393,24 @@ export function AgencyRankingClient({
                           )}
                         </div>
                       </td>
-                      <td className="px-5 py-4 font-bold tabular-nums text-obsidian-shell">
+                      <td className="px-4 py-3.5 font-semibold tabular-nums text-pure-black">
                         {formatRupiahRingkas(agency.total_nilai)}
                       </td>
-                      <td className="px-5 py-4 font-bold tabular-nums text-obsidian-shell">
+                      <td className="px-4 py-3.5 font-semibold tabular-nums text-pure-black">
                         {agency.n_paket.toLocaleString("id-ID")}
                       </td>
-                      <td className="px-6 py-4 text-right">
+                      <td className="px-5 py-3.5 text-right">
                         <div className="inline-flex items-center gap-2">
                           <Link
                             href={`/graf?node=${encodeURIComponent(agency.id)}`}
-                            className="inline-flex min-h-[44px] items-center rounded-[56px] bg-mint-frost px-3.5 py-2 text-[12.5px] font-bold text-obsidian-shell transition-colors hover:bg-mint-whisper"
+                            className="inline-flex min-h-[44px] items-center rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[12.5px] font-medium text-pure-black transition-colors hover:border-pure-black"
                           >
                             Graf
                           </Link>
                           <Link
                             href={`/instansi/${agency.id}`}
                             aria-label={`Lihat detail ${agency.nama}`}
-                            className="inline-flex min-h-[44px] items-center rounded-[56px] bg-obsidian-shell px-4 py-2 text-[12.5px] font-bold text-pure-white transition-opacity hover:opacity-90"
+                            className="inline-flex min-h-[44px] items-center rounded-[2px] bg-pure-black px-4 py-2 text-[12.5px] font-medium text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian"
                           >
                             Detail
                           </Link>

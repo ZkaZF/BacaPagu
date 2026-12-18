@@ -115,7 +115,7 @@ function AgencyVector({
 }
 
 function VendorVector({ motif }: { motif: VendorMotif }) {
-  const ink = "#132322";
+  const ink = "#1a1a1a";
   switch (motif) {
     case "arch":
       return (
@@ -217,20 +217,20 @@ export function EntityEmblem({
 
   if (kind === "agency") {
     const spec = getAgencyEmblemSpec(name);
-    const bgClass =
+    const boxClass =
       tingkat === "tinggi"
-        ? "bg-signal-yellow"
+        ? "border-pure-black bg-obsidian"
         : tingkat === "sedang"
-          ? "bg-mint-whisper"
-          : "bg-graphite-fill";
+          ? "border-signal-blue/45 bg-glacier-tint"
+          : "border-mist bg-paper";
     const stroke =
-      tingkat === "tinggi" || tingkat === "sedang" ? "#132322" : "#edf7f5";
+      tingkat === "tinggi" ? "#ffffff" : "#1a1a1a";
 
     return (
       <span
         aria-hidden="true"
         title={`Emblem ilustratif ${spec.sectorLabel}`}
-        className={`inline-flex shrink-0 items-center justify-center rounded-[12px] ${bgClass} ${sizeClass}`}
+        className={`inline-flex shrink-0 items-center justify-center rounded-[2px] border ${boxClass} ${sizeClass}`}
       >
         <svg viewBox="0 0 56 56" className="h-[84%] w-[84%]">
           <path
@@ -245,9 +245,9 @@ export function EntityEmblem({
             x="28"
             y="45.5"
             textAnchor="middle"
-            fontFamily="var(--font-display), sans-serif"
+            fontFamily="var(--font-sans), sans-serif"
             fontSize="10"
-            fontWeight="800"
+            fontWeight="700"
             letterSpacing="0.5"
             fill={stroke}
           >
@@ -263,18 +263,18 @@ export function EntityEmblem({
     <span
       aria-hidden="true"
       title={`Logo ilustratif penyedia (${spec.entityType})`}
-      className={`inline-flex shrink-0 items-center justify-center rounded-full bg-pure-white ${sizeClass}`}
+      className={`inline-flex shrink-0 items-center justify-center rounded-full border border-mist bg-white ${sizeClass}`}
     >
       <svg viewBox="0 0 56 56" className="h-[88%] w-[88%]">
         <VendorVector motif={spec.motif} />
-        <rect x="16" y="38" width="24" height="11.5" rx="5.75" fill="#132322" />
+        <rect x="16" y="38" width="24" height="11.5" rx="2" fill="#1a1a1a" />
         <text
           x="28"
           y="46.4"
           textAnchor="middle"
-          fontFamily="var(--font-display), sans-serif"
+          fontFamily="var(--font-sans), sans-serif"
           fontSize="9"
-          fontWeight="800"
+          fontWeight="700"
           letterSpacing="0.7"
           fill="#ffffff"
         >

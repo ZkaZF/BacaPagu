@@ -23,7 +23,7 @@ const ALUR_LANGKAH = [
     label: "TEMUKAN",
     judul: "Sorot hubungan dominan pada graf",
     deskripsi:
-      "Klik persegi berlogo instansi berwarna kuning sinyal atau mint untuk membaca pola pengadaan tanpa mengubah tata letak jaringan.",
+      "Klik persegi berlogo instansi berwarna putih atau biru muda untuk membaca pola pengadaan tanpa mengubah tata letak jaringan.",
   },
   {
     nomor: "02",
@@ -50,80 +50,84 @@ export default function GrafPage() {
   const isSample = isSampleDataset(meta.versi_data, meta.sumber);
 
   return (
-    <main className="mx-auto max-w-[1200px] space-y-12 px-4 pb-16 pt-3 sm:space-y-14 sm:px-6 sm:pt-4">
-      <h1 className="sr-only">
-        Peta Graf Jaringan Instansi dan Penyedia Pengadaan
-      </h1>
+    <main className="flex flex-col">
+      <div className="mx-auto w-full max-w-[1200px] px-4 pb-8 pt-3 sm:px-6 sm:pt-4">
+        <h1 className="sr-only">
+          Peta Graf Jaringan Instansi dan Penyedia Pengadaan
+        </h1>
 
-      <Suspense
-        fallback={
-          <div
-            role="status"
-            aria-live="polite"
-            className="flex min-h-[480px] items-center justify-center rounded-[28px] bg-mint-frost p-8 font-display text-[16px] font-bold text-obsidian-shell lg:rounded-[60px]"
-          >
-            Memuat konsol eksplorasi jaringan…
-          </div>
-        }
-      >
-        <HomeInteractiveSection
-          agencies={agencies}
-          agencyQuickDetails={agencyQuickDetails}
-          graph={graph}
-          availableYears={meta.tahun}
-          indikatorConfig={indikatorConfig}
-          isSample={isSample}
-        />
-      </Suspense>
-
-      <section className="space-y-6">
-        <div className="max-w-2xl space-y-2">
-          <h2 className="font-display text-[26px] font-extrabold leading-[1.12] tracking-[-0.03em] text-pure-white sm:text-[36px]">
-            Dari pola statistik menjadi pertanyaan publik yang terarah
-          </h2>
-          <p className="text-[15px] font-medium leading-[1.55] text-fog-border">
-            Ikuti tiga langkah ini agar pembacaan jaringan tetap proporsional
-            dan berfokus pada fakta pengadaan terbuka.
-          </p>
-        </div>
-
-        <div className="grid gap-5 md:grid-cols-3">
-          {ALUR_LANGKAH.map((step) => (
+        <Suspense
+          fallback={
             <div
-              key={step.nomor}
-              className="flex flex-col justify-between gap-4 rounded-[20px] bg-deep-abyss p-6"
+              role="status"
+              aria-live="polite"
+              className="flex min-h-[480px] items-center justify-center rounded-[2px] border border-mist bg-white p-8 font-sans text-[15px] font-medium text-pure-black"
             >
-              <div className="space-y-3">
-                <span className="inline-block text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
-                  {step.nomor} · {step.label}
-                </span>
-                <h3 className="font-display text-[20px] font-bold leading-[1.22] tracking-[-0.02em] text-pure-white">
-                  {step.judul}
+              Memuat konsol eksplorasi jaringan…
+            </div>
+          }
+        >
+          <HomeInteractiveSection
+            agencies={agencies}
+            agencyQuickDetails={agencyQuickDetails}
+            graph={graph}
+            availableYears={meta.tahun}
+            indikatorConfig={indikatorConfig}
+            isSample={isSample}
+          />
+        </Suspense>
+      </div>
+
+      <section className="w-full border-t border-graphite bg-obsidian px-4 py-12 text-white sm:px-6 lg:py-14">
+        <div className="mx-auto max-w-[1200px] space-y-8">
+          <div className="max-w-2xl space-y-2">
+            <h2 className="font-display text-[28px] font-normal leading-[1.2] tracking-[-0.015em] text-white sm:text-[34px]">
+              Dari pola statistik menjadi pertanyaan publik yang terarah
+            </h2>
+            <p className="text-[15px] font-normal leading-[1.55] text-mist">
+              Ikuti tiga langkah ini agar pembacaan jaringan tetap proporsional
+              dan berfokus pada fakta pengadaan terbuka.
+            </p>
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-3">
+            {ALUR_LANGKAH.map((step) => (
+              <div
+                key={step.nomor}
+                className="flex flex-col justify-between gap-3 rounded-[2px] border border-graphite bg-[#222222] p-5"
+              >
+                <div className="space-y-2.5">
+                  <span className="inline-block text-[11.5px] font-medium uppercase tracking-[0.06em] text-glacier-tint">
+                    {step.nomor} / {step.label}
+                  </span>
+                  <h3 className="font-sans text-[18px] font-bold leading-[1.28] text-white">
+                    {step.judul}
+                  </h3>
+                  <p className="text-[14px] font-normal leading-[1.55] text-mist">
+                    {step.deskripsi}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="rounded-[2px] border border-graphite bg-[#222222] p-5 sm:p-6">
+            <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+              <div className="max-w-2xl space-y-1.5">
+                <h3 className="font-sans text-[20px] font-bold leading-[1.25] text-white">
+                  Skor hanya untuk instansi, penyedia ditampilkan deskriptif
                 </h3>
-                <p className="text-[14px] font-medium leading-[1.55] text-fog-border">
-                  {step.deskripsi}
+                <p className="text-[14px] font-normal leading-[1.55] text-mist">
+                  Setiap tingkat perhatian selalu memakai kombinasi warna, ikon,
+                  dan teks agar mudah dibaca semua pengguna.
                 </p>
               </div>
-            </div>
-          ))}
-        </div>
 
-        <div className="rounded-[20px] bg-deep-abyss p-6 sm:p-8">
-          <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
-            <div className="max-w-2xl space-y-2">
-              <h3 className="font-display text-[22px] font-bold leading-[1.2] tracking-[-0.02em] text-pure-white sm:text-[24px]">
-                Skor hanya untuk instansi, penyedia ditampilkan deskriptif
-              </h3>
-              <p className="text-[14px] font-medium leading-[1.55] text-fog-border">
-                Setiap tingkat perhatian selalu memakai kombinasi warna, ikon,
-                dan teks agar mudah dibaca semua pengguna.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-3">
-              <BadgeLevel tingkat="rendah" />
-              <BadgeLevel tingkat="sedang" />
-              <BadgeLevel tingkat="tinggi" />
+              <div className="flex flex-wrap items-center gap-3">
+                <BadgeLevel tingkat="rendah" />
+                <BadgeLevel tingkat="sedang" />
+                <BadgeLevel tingkat="tinggi" />
+              </div>
             </div>
           </div>
         </div>

@@ -18,9 +18,9 @@ export function PrintHeader({
 }: PrintHeaderProps) {
   return (
     <div className="print-only hidden print:block">
-      <p className="print-kicker">Radar Pola Pengadaan · {judul}</p>
+      <p className="print-kicker">Radar Pola Pengadaan / {judul}</p>
       <p className="print-note">
-        Sumber: {sumber} · Snapshot data {versiData} · Metodologi v
+        Sumber: {sumber} | Snapshot data {versiData} | Metodologi v
         {versiMetodologi}. Angka hanya menunjukkan pola statistik yang perlu
         dicek dan layak ditanyakan, bukan tuduhan; kemungkinan penjelasan lain
         yang wajar selalu ada. Rumus lengkap ada di halaman Metodologi.

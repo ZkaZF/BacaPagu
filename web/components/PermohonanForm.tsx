@@ -191,26 +191,26 @@ export function PermohonanForm({
   };
 
   return (
-    <section className="rounded-[28px] bg-mint-frost p-4 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-6 lg:rounded-[60px] lg:p-8">
+    <section className="rounded-[2px] border border-mist bg-white p-4 text-obsidian sm:p-6">
       <div className="grid gap-5 lg:grid-cols-2 lg:items-stretch lg:gap-6">
         <form
           onSubmit={(e) => e.preventDefault()}
-          className="space-y-3.5 rounded-[20px] bg-pure-white p-5"
+          className="space-y-4 rounded-[2px] border border-mist bg-paper p-5"
         >
-          <div className="space-y-0.5">
-            <h2 className="font-display text-[20px] font-extrabold tracking-[-0.02em] text-obsidian-shell">
+          <div className="space-y-1 border-b border-mist pb-3">
+            <h2 className="font-display text-[24px] font-normal tracking-[-0.015em] text-pure-black">
               Isian Draf Permohonan
             </h2>
-            <p className="text-[13px] font-medium text-graphite-fill">
-              Diproses 100% di browser. Data yang Anda ketik tidak dikirim ke
-              server mana pun.
+            <p className="text-[13.5px] font-normal text-iron">
+              Diproses langsung di browser Anda; tidak ada data yang dikirim ke
+              server.
             </p>
           </div>
 
-          <div className="space-y-1">
+          <div className="space-y-1.5">
             <label
               htmlFor="nama-pemohon"
-              className="block text-[12.5px] font-bold text-obsidian-shell"
+              className="block text-[13px] font-medium text-pure-black"
             >
               Nama pemohon
             </label>
@@ -220,14 +220,14 @@ export function PermohonanForm({
               value={namaPemohon}
               onChange={(e) => setNamaPemohon(e.target.value)}
               placeholder="Nama lengkap Anda"
-              className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              className="min-h-[44px] w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-normal text-pure-black placeholder:text-slate focus:border-pure-black"
             />
           </div>
 
-          <div className="space-y-1">
+          <div className="space-y-1.5">
             <label
               htmlFor="instansi-tujuan"
-              className="block text-[12.5px] font-bold text-obsidian-shell"
+              className="block text-[13px] font-medium text-pure-black"
             >
               Instansi tujuan
             </label>
@@ -235,7 +235,7 @@ export function PermohonanForm({
               id="instansi-tujuan"
               value={instansiId}
               onChange={(e) => setInstansiId(e.target.value)}
-              className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell"
+              className="min-h-[44px] w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-medium text-pure-black focus:border-pure-black"
             >
               {agencies.map((agency) => (
                 <option key={agency.id} value={agency.id}>
@@ -245,10 +245,10 @@ export function PermohonanForm({
             </select>
           </div>
 
-          <div className="space-y-1">
+          <div className="space-y-1.5">
             <label
               htmlFor="nama-paket"
-              className="block text-[12.5px] font-bold text-obsidian-shell"
+              className="block text-[13px] font-medium text-pure-black"
             >
               Nama paket / tahun pengadaan (opsional jika menanyakan indikator)
             </label>
@@ -258,14 +258,14 @@ export function PermohonanForm({
               value={namaPaket}
               onChange={(e) => setNamaPaket(e.target.value)}
               placeholder="Nama paket atau nomor tender yang ingin ditanyakan"
-              className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              className="min-h-[44px] w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-normal text-pure-black placeholder:text-slate focus:border-pure-black"
             />
           </div>
 
-          <div className="space-y-1">
+          <div className="space-y-1.5">
             <label
               htmlFor="indikator-temuan"
-              className="block text-[12.5px] font-bold text-obsidian-shell"
+              className="block text-[13px] font-medium text-pure-black"
             >
               Fokus indikator temuan (opsional)
             </label>
@@ -273,28 +273,28 @@ export function PermohonanForm({
               id="indikator-temuan"
               value={indikatorKey}
               onChange={(e) => handleIndikatorChange(e.target.value)}
-              className="min-h-[44px] w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell"
+              className="min-h-[44px] w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-medium text-pure-black focus:border-pure-black"
             >
               <option value="">Tidak dipilih (pertanyaan umum paket)</option>
               {indikatorOptions.map((option) => (
                 <option key={option.key} value={option.key}>
-                  {option.kode} · {option.judul}
+                  {option.kode} / {option.judul}
                 </option>
               ))}
             </select>
           </div>
 
-          <div className="space-y-1">
+          <div className="space-y-1.5">
             <label
               htmlFor="pertanyaan-indikator"
-              className="block text-[12.5px] font-bold text-obsidian-shell"
+              className="block text-[13px] font-medium text-pure-black"
             >
               Pertanyaan yang dimasukkan ke draf (opsional)
             </label>
             {selectedIndikator && (
-              <p className="text-[12px] font-medium text-graphite-fill">
-                Otomatis diisi dari kartu indikator {selectedIndikator.kode} ·{" "}
-                {selectedIndikator.judul}. Anda dapat menyunting teks di bawah.
+              <p className="text-[12.5px] font-normal text-iron">
+                Otomatis diisi dari kartu indikator {selectedIndikator.kode} (
+                {selectedIndikator.judul}). Anda dapat menyunting teks di bawah.
               </p>
             )}
             <textarea
@@ -303,14 +303,14 @@ export function PermohonanForm({
               value={pertanyaan}
               onChange={(e) => setPertanyaan(e.target.value)}
               placeholder="Tulis pertanyaan spesifik atau pilih fokus indikator di atas agar terisi otomatis"
-              className="w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold leading-[1.5] text-obsidian-shell placeholder:font-medium placeholder:text-graphite-fill"
+              className="w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-normal leading-[1.5] text-pure-black placeholder:text-slate focus:border-pure-black"
             />
           </div>
 
-          <div className="space-y-1.5">
+          <div className="space-y-2">
             <label
               htmlFor="alasan-permohonan"
-              className="block text-[12.5px] font-bold text-obsidian-shell"
+              className="block text-[13px] font-medium text-pure-black"
             >
               Tujuan penggunaan informasi
             </label>
@@ -318,7 +318,7 @@ export function PermohonanForm({
             <div
               role="group"
               aria-label="Template tujuan penggunaan informasi"
-              className="inline-flex flex-wrap items-center gap-1 rounded-[56px] bg-mint-frost p-1"
+              className="inline-flex flex-wrap items-center gap-0.5 rounded-[2px] border border-mist bg-white p-0.5"
             >
               {TUJUAN_PRESETS.map((preset) => {
                 const isSelected = alasan === preset.text;
@@ -328,10 +328,10 @@ export function PermohonanForm({
                     type="button"
                     aria-pressed={isSelected}
                     onClick={() => setAlasan(preset.text)}
-                    className={`min-h-[44px] rounded-[56px] px-3 py-1 text-[11.5px] font-bold transition-colors ${
+                    className={`min-h-[44px] rounded-[2px] px-3 py-1 text-[12px] font-medium transition-colors ${
                       isSelected
-                        ? "bg-obsidian-shell text-pure-white"
-                        : "bg-transparent text-graphite-fill hover:bg-pure-white hover:text-obsidian-shell"
+                        ? "bg-pure-black text-white"
+                        : "bg-transparent text-graphite hover:bg-paper hover:text-pure-black"
                     }`}
                   >
                     {preset.label}
@@ -345,50 +345,50 @@ export function PermohonanForm({
               rows={2}
               value={alasan}
               onChange={(e) => setAlasan(e.target.value)}
-              className="w-full rounded-[12px] bg-mint-frost px-3.5 py-2 text-[13.5px] font-semibold text-obsidian-shell"
+              className="w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-normal text-pure-black focus:border-pure-black"
             />
           </div>
 
-          <div className="rounded-[12px] bg-mint-frost px-3.5 py-2.5 text-[12px] font-medium leading-[1.48] text-graphite-fill">
-            <span className="font-bold text-obsidian-shell">Catatan:</span> Alat
-            ini hanya membantu menyusun draf surat berdasarkan UU No. 14 Tahun
-            2008 dan{" "}
-            <span className="font-bold text-obsidian-shell">
+          <div className="rounded-[2px] border border-mist bg-white px-3.5 py-2.5 text-[12.5px] font-normal leading-[1.5] text-graphite">
+            <span className="font-semibold text-pure-black">Catatan:</span>{" "}
+            Alat ini hanya membantu menyusun draf surat berdasarkan UU No. 14
+            Tahun 2008 dan{" "}
+            <span className="font-semibold text-pure-black">
               bukan nasihat hukum
             </span>
             .
           </div>
         </form>
 
-        <div className="flex h-full flex-col justify-between gap-4 rounded-[20px] bg-deep-abyss p-5 text-pure-white">
-          <div className="flex flex-1 flex-col space-y-2.5">
-            <div className="flex items-center justify-between gap-2">
-              <h2 className="font-display text-[19px] font-extrabold tracking-[-0.02em] text-pure-white">
+        <div className="flex h-full flex-col justify-between gap-4 rounded-[2px] border border-graphite bg-obsidian p-5 text-white">
+          <div className="flex flex-1 flex-col space-y-3">
+            <div className="flex items-center justify-between gap-2 border-b border-graphite pb-3">
+              <h2 className="font-display text-[22px] font-normal tracking-[-0.015em] text-white">
                 Pratinjau Draf Surat
               </h2>
-              <span className="rounded-[56px] bg-charcoal px-3 py-1 text-[11px] font-bold text-mint-whisper">
+              <span className="rounded-[2px] border border-signal-blue/40 bg-glacier-tint px-2.5 py-1 text-[11px] font-medium text-pure-black">
                 Otomatis diperbarui
               </span>
             </div>
 
-            <pre className="scroll-rail max-h-[420px] flex-1 overflow-auto whitespace-pre-wrap rounded-[14px] bg-charcoal p-4 font-sans text-[13px] font-medium leading-[1.55] text-fog-border">
+            <pre className="scroll-rail max-h-[440px] flex-1 overflow-auto whitespace-pre-wrap rounded-[2px] border border-graphite bg-[#222222] p-4 font-sans text-[13.5px] font-normal leading-[1.55] text-mist">
               {drafTeks}
             </pre>
           </div>
 
-          <div className="space-y-1.5">
+          <div className="space-y-2 border-t border-graphite pt-3">
             <div className="flex flex-wrap gap-2.5">
               <button
                 type="button"
                 onClick={handleCopy}
-                className="inline-flex min-h-[44px] items-center justify-center rounded-[56px] bg-neon-pulse px-6 py-2.5 text-[13.5px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] bg-white px-5 py-2.5 text-[14px] font-medium text-pure-black transition-colors hover:bg-glacier-tint"
               >
                 {copyStatus === "copied" ? "Draf Tersalin" : "Salin Draf"}
               </button>
               <button
                 type="button"
                 onClick={handleDownload}
-                className="inline-flex min-h-[44px] items-center justify-center rounded-[56px] bg-obsidian-shell px-6 py-2.5 text-[13.5px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] border border-ash bg-transparent px-5 py-2.5 text-[14px] font-medium text-white transition-colors hover:border-white"
               >
                 Unduh .txt
               </button>
@@ -397,7 +397,7 @@ export function PermohonanForm({
               <p
                 role="status"
                 aria-live="polite"
-                className="text-[12px] font-semibold text-mint-whisper"
+                className="text-[12.5px] font-medium text-glacier-tint"
               >
                 {copyStatus === "copied"
                   ? "Draf surat berhasil disalin ke papan klip."

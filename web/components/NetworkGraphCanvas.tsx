@@ -406,13 +406,13 @@ export default function NetworkGraphCanvas({
 
     const baseEdgeStyle: Css.Edge = {
       width: "data(width)",
-      "line-color": "#828786",
+      "line-color": "#808080",
       "curve-style": "bezier",
       "control-point-step-size": 20,
       "line-style": "solid",
       "line-dash-offset": 0,
       "target-arrow-shape": "none",
-      opacity: 0.28,
+      opacity: 0.34,
       "overlay-opacity": 0,
     };
 
@@ -436,23 +436,24 @@ export default function NetworkGraphCanvas({
             label: "data(label)",
             color: "#ffffff",
             "font-size": 11,
-            "font-weight": 700,
+            "font-weight": 600,
             "text-valign": "bottom",
             "text-halign": "center",
             "text-margin-y": 8,
-            "text-background-color": "#070f0f",
-            "text-background-opacity": 0.92,
+            "text-background-color": "#1a1a1a",
+            "text-background-opacity": 0.94,
             "text-background-padding": "4px",
-            "text-background-shape": "roundrectangle",
+            "text-background-shape": "rectangle",
             "text-max-width": "136px",
             "text-wrap": "ellipsis",
+            "text-opacity": 0,
             width: "data(size)",
             height: "data(size)",
             "background-image": "data(logoUri)",
             "background-fit": "contain",
             "background-clip": "node",
             "overlay-opacity": 0,
-            "transition-property": "border-color, border-width, opacity",
+            "transition-property": "border-color, border-width, opacity, text-opacity",
             "transition-duration": 140,
           },
         },
@@ -460,10 +461,10 @@ export default function NetworkGraphCanvas({
           selector: 'node[nodeType = "agency"]',
           style: {
             shape: "round-rectangle",
-            "background-color": "#424f4f",
+            "background-color": "#5a5a5a",
             "background-width": "84%",
             "background-height": "84%",
-            "border-color": "#b2b6b4",
+            "border-color": "#dedfe1",
             "border-width": 2,
             "z-index": 12,
           },
@@ -471,40 +472,41 @@ export default function NetworkGraphCanvas({
         {
           selector: 'node[nodeType = "agency"][tingkat = "sedang"]',
           style: {
-            "background-color": "#97ddbc",
-            "border-color": "#97ddbc",
-            "border-width": 2,
+            "background-color": "#e2e7fc",
+            "border-color": "#4a6cf7",
+            "border-width": 2.5,
+            "z-index": 15,
           },
         },
         {
           selector: 'node[nodeType = "agency"][tingkat = "tinggi"]',
           style: {
-            "background-color": "#ffcd48",
-            "border-color": "#ffcd48",
-            "border-width": 2,
-            "underlay-color": "#ffcd48",
-            "underlay-opacity": 0.16,
-            "underlay-padding": 9,
+            "background-color": "#ffffff",
+            "border-color": "#4a6cf7",
+            "border-width": 3,
+            "underlay-color": "#e2e7fc",
+            "underlay-opacity": 0.34,
+            "underlay-padding": 12,
+            "z-index": 18,
           },
         },
         {
           selector: 'node[nodeType = "vendor"]',
           style: {
             shape: "ellipse",
-            "background-color": "#ffffff",
+            "background-color": "#2b2e35",
             "background-width": "94%",
             "background-height": "94%",
-            "border-color": "#d0d3d3",
+            "border-color": "#808080",
             "border-width": 1.5,
             "font-size": 10,
             "text-margin-y": 6,
-            "text-opacity": 0,
             "z-index": 8,
           },
         },
         {
           selector:
-            'node[nodeType = "vendor"].is-selected, node[nodeType = "vendor"].is-neighbor, node[nodeType = "vendor"].is-hovered, node[nodeType = "vendor"].is-zoomed',
+            'node[nodeType = "agency"][tingkat = "tinggi"], node.is-selected, node.is-hovered, node.is-zoomed',
           style: {
             "text-opacity": 1,
           },
@@ -512,15 +514,18 @@ export default function NetworkGraphCanvas({
         {
           selector: "node.is-selected",
           style: {
-            "border-color": "#3ddc91",
+            "border-color": "#4a6cf7",
             "border-width": 4,
+            "underlay-color": "#e2e7fc",
+            "underlay-opacity": 0.28,
+            "underlay-padding": 10,
             "z-index": 30,
           },
         },
         {
           selector: "node.is-neighbor",
           style: {
-            "border-color": "#97ddbc",
+            "border-color": "#e2e7fc",
             "border-width": 2.5,
             "z-index": 24,
           },
@@ -532,12 +537,12 @@ export default function NetworkGraphCanvas({
         {
           selector: 'edge[dominan = "true"]',
           style: {
-            "line-color": "#ffcd48",
+            "line-color": "#4a6cf7",
             "line-style": "dashed",
             "line-dash-pattern": [10, 5],
             width: 3.2,
             "target-arrow-shape": "triangle",
-            "target-arrow-color": "#ffcd48",
+            "target-arrow-color": "#4a6cf7",
             "arrow-scale": 0.85,
             opacity: 0.94,
             "z-index": 15,
@@ -546,12 +551,12 @@ export default function NetworkGraphCanvas({
         {
           selector: 'edge.is-connected[dominan = "false"]',
           style: {
-            "line-color": "#97ddbc",
+            "line-color": "#e2e7fc",
             "line-style": "dashed",
             "line-dash-pattern": [8, 5],
             width: 2.6,
             "target-arrow-shape": "triangle",
-            "target-arrow-color": "#97ddbc",
+            "target-arrow-color": "#e2e7fc",
             "arrow-scale": 0.85,
             opacity: 1,
             "z-index": 20,
@@ -671,17 +676,17 @@ export default function NetworkGraphCanvas({
     cy.on("mouseout", "edge", hideTooltip);
     cy.on("pan drag", hideTooltip);
 
-    isZoomedLabelsRef.current = cy.zoom() >= 0.75;
+    isZoomedLabelsRef.current = cy.zoom() >= 0.85;
     if (isZoomedLabelsRef.current) {
-      cy.nodes('[nodeType = "vendor"]').addClass("is-zoomed");
+      cy.nodes().addClass("is-zoomed");
     }
     cy.on("zoom", () => {
-      const zoomed = cy.zoom() >= 0.75;
+      const zoomed = cy.zoom() >= 0.85;
       if (zoomed !== isZoomedLabelsRef.current) {
         isZoomedLabelsRef.current = zoomed;
-        const vendors = cy.nodes('[nodeType = "vendor"]');
-        if (zoomed) vendors.addClass("is-zoomed");
-        else vendors.removeClass("is-zoomed");
+        const allNodes = cy.nodes();
+        if (zoomed) allNodes.addClass("is-zoomed");
+        else allNodes.removeClass("is-zoomed");
       }
     });
 
@@ -918,22 +923,22 @@ export default function NetworkGraphCanvas({
   }, [handleResetView, handleZoomStep]);
 
   return (
-    <div className="relative flex h-full flex-col justify-between overflow-hidden rounded-[20px] bg-charcoal">
-      <div className="flex flex-wrap items-center justify-between gap-2 bg-deep-abyss px-4 py-2 text-[12px] text-fog-border">
+    <div className="relative flex h-full flex-col justify-between overflow-hidden rounded-[2px] border border-mist bg-obsidian">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-mist bg-white px-3.5 py-2 text-[12px] text-obsidian">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="font-display text-[12px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
+          <span className="font-sans text-[12px] font-bold uppercase tracking-[0.06em] text-pure-black">
             Peta Jaringan
           </span>
-          <span aria-hidden="true" className="text-graphite-fill">
-            ·
+          <span aria-hidden="true" className="text-ash">
+            |
           </span>
-          <span className="font-semibold tabular-nums text-fog-border">
-            {visibleNodeIds.size} node · {visibleEdgeKeys.size} relasi
+          <span className="font-medium tabular-nums text-iron">
+            {visibleNodeIds.size} node, {visibleEdgeKeys.size} relasi
           </span>
         </div>
 
         <div
-          className="flex flex-wrap items-center gap-1.5 rounded-[56px] bg-charcoal p-1"
+          className="flex flex-wrap items-center gap-1"
           role="group"
           aria-label="Kontrol peta jaringan"
         >
@@ -942,10 +947,10 @@ export default function NetworkGraphCanvas({
             onClick={() => setFocusNeighborsOnly((prev) => !prev)}
             aria-pressed={focusNeighborsOnly}
             title="Sorot hanya instansi dan penyedia yang terhubung dengan node terpilih"
-            className={`inline-flex min-h-[44px] items-center rounded-[56px] px-3.5 text-[12px] font-bold transition-colors ${
+            className={`inline-flex min-h-[44px] items-center rounded-[2px] border px-3 text-[12px] font-medium transition-colors ${
               focusNeighborsOnly
-                ? "bg-neon-pulse text-obsidian-shell hover:opacity-90"
-                : "bg-obsidian-shell text-fog-border hover:bg-graphite-fill hover:text-pure-white"
+                ? "border-pure-black bg-pure-black text-white hover:bg-obsidian"
+                : "border-mist bg-white text-pure-black hover:border-pure-black"
             }`}
           >
             Fokus Relasi
@@ -956,10 +961,10 @@ export default function NetworkGraphCanvas({
             onClick={() => setIsAnimated((prev) => !prev)}
             aria-pressed={isAnimated}
             title={isAnimated ? "Jeda animasi garis" : "Putar animasi garis"}
-            className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-[56px] px-3.5 text-[12px] font-bold transition-colors ${
+            className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-[2px] border px-3 text-[12px] font-medium transition-colors ${
               isAnimated
-                ? "bg-neon-pulse text-obsidian-shell hover:opacity-90"
-                : "bg-obsidian-shell text-fog-border hover:bg-graphite-fill hover:text-pure-white"
+                ? "border-pure-black bg-pure-black text-white hover:bg-obsidian"
+                : "border-mist bg-white text-pure-black hover:border-pure-black"
             }`}
           >
             {isAnimated ? (
@@ -968,7 +973,7 @@ export default function NetworkGraphCanvas({
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2.4"
+                strokeWidth="2.2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 className="h-3.5 w-3.5"
@@ -982,7 +987,7 @@ export default function NetworkGraphCanvas({
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2.4"
+                strokeWidth="2.2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 className="h-3.5 w-3.5"
@@ -998,7 +1003,7 @@ export default function NetworkGraphCanvas({
             onClick={() => handleZoomStep(1.25)}
             aria-label="Perbesar peta graf"
             title="Perbesar peta graf"
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[56px] bg-obsidian-shell px-3 text-[13px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[2px] border border-mist bg-white px-3 text-[14px] font-medium text-pure-black transition-colors hover:border-pure-black"
           >
             +
           </button>
@@ -1008,22 +1013,22 @@ export default function NetworkGraphCanvas({
             onClick={() => handleZoomStep(0.8)}
             aria-label="Perkecil peta graf"
             title="Perkecil peta graf"
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[56px] bg-obsidian-shell px-3 text-[13px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[2px] border border-mist bg-white px-3 text-[14px] font-medium text-pure-black transition-colors hover:border-pure-black"
           >
-            −
+            -
           </button>
 
           <button
             type="button"
             onClick={handleResetView}
-            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[56px] bg-obsidian-shell px-3.5 text-[12px] font-bold text-pure-white transition-colors hover:bg-graphite-fill"
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[2px] border border-mist bg-white px-3 text-[12px] font-medium text-pure-black transition-colors hover:border-pure-black"
           >
             <svg
               aria-hidden="true"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              strokeWidth="2.2"
+              strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
               className="h-3.5 w-3.5"
@@ -1048,24 +1053,24 @@ export default function NetworkGraphCanvas({
         }}
         className="graph-stage relative w-full"
         style={{
-          height: "clamp(320px, calc(100dvh - 340px), 520px)",
-          minHeight: "320px",
+          height: "clamp(270px, calc(100dvh - 440px), 420px)",
+          minHeight: "270px",
         }}
       >
         <div
           ref={containerRef}
           aria-label="Peta jaringan interaktif instansi dan penyedia"
           role="img"
-          style={{ width: "100%", height: "100%", minHeight: "320px" }}
+          style={{ width: "100%", height: "100%", minHeight: "270px" }}
           className="h-full w-full cursor-grab active:cursor-grabbing"
         />
 
         {visibleNodeIds.size === 0 && (
-          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-charcoal/95 p-6 text-center">
-            <p className="font-display text-[18px] font-bold text-pure-white">
+          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-obsidian/95 p-6 text-center">
+            <p className="font-sans text-[17px] font-bold text-white">
               Tidak ada data untuk filter ini
             </p>
-            <p className="mt-1.5 max-w-sm text-[13.5px] font-medium text-fog-border">
+            <p className="mt-1.5 max-w-sm text-[14px] font-normal text-mist">
               Tidak ditemukan instansi yang cocok dengan kombinasi filter
               {isSample ? " pada dataset contoh ini" : " saat ini"}.
             </p>
@@ -1073,7 +1078,7 @@ export default function NetworkGraphCanvas({
               <button
                 type="button"
                 onClick={onResetFilter}
-                className="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-[56px] bg-neon-pulse px-6 py-2.5 text-[13.5px] font-bold text-obsidian-shell transition-opacity hover:opacity-90"
+                className="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-[2px] bg-white px-5 py-2.5 text-[14px] font-medium text-pure-black transition-colors hover:bg-glacier-tint"
               >
                 Reset filter
               </button>
@@ -1089,19 +1094,19 @@ export default function NetworkGraphCanvas({
               top: `${tooltip.y}px`,
               transform: "translate(-50%, -100%)",
             }}
-            className="pointer-events-none absolute z-30 w-64 max-w-[calc(100%-1.5rem)] rounded-[14px] bg-deep-abyss px-4 py-3 text-left shadow-[var(--shadow-md)]"
+            className="pointer-events-none absolute z-30 w-64 max-w-[calc(100%-1.5rem)] rounded-[2px] border border-pure-black bg-white px-3.5 py-2.5 text-left text-obsidian shadow-[var(--shadow-sm-2)]"
           >
-            <p className="font-display text-[13.5px] font-bold leading-[1.3] text-pure-white">
+            <p className="font-sans text-[13px] font-bold leading-[1.3] text-pure-black">
               {tooltip.title}
             </p>
-            <p className="mt-1 text-[12px] font-semibold text-mint-whisper">
+            <p className="mt-1 text-[12px] font-medium text-graphite">
               {tooltip.subtitle}
             </p>
-            <p className="mt-0.5 text-[11.5px] font-medium text-fog-border">
+            <p className="mt-0.5 text-[11.5px] font-normal text-iron">
               {tooltip.meta}
             </p>
             {tooltip.badge && (
-              <span className="mt-2 inline-flex rounded-[56px] bg-signal-yellow px-2.5 py-0.5 text-[11px] font-bold text-obsidian-shell">
+              <span className="mt-1.5 inline-flex rounded-[2px] border border-signal-blue/45 bg-glacier-tint px-2 py-0.5 text-[11px] font-medium text-obsidian">
                 {tooltip.badge}
               </span>
             )}
@@ -1109,39 +1114,39 @@ export default function NetworkGraphCanvas({
         )}
       </div>
 
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 bg-deep-abyss px-4 py-2 text-[11px] font-semibold text-fog-border">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 border-t border-mist bg-white px-3.5 py-2 text-[11.5px] font-medium text-graphite">
         <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
-            className="inline-block h-3 w-3 rounded-[3px] bg-signal-yellow"
+            className="inline-block h-3 w-3 rounded-[2px] border border-signal-blue bg-white"
           />
           <span>Instansi Tinggi</span>
         </span>
         <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
-            className="inline-block h-3 w-3 rounded-[3px] bg-mint-whisper"
+            className="inline-block h-3 w-3 rounded-[2px] border border-signal-blue bg-glacier-tint"
           />
           <span>Instansi Sedang</span>
         </span>
         <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
-            className="inline-block h-3 w-3 rounded-[3px] bg-graphite-fill"
+            className="inline-block h-3 w-3 rounded-[2px] border border-mist bg-iron"
           />
           <span>Instansi Rendah</span>
         </span>
         <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
-            className="inline-block h-3 w-3 rounded-full bg-pure-white"
+            className="inline-block h-3 w-3 rounded-full border border-steel bg-[#2b2e35]"
           />
           <span>Penyedia (tanpa skor)</span>
         </span>
         <span className="inline-flex items-center gap-1.5">
           <span
             aria-hidden="true"
-            className="inline-block h-0.5 w-4 border-t-2 border-dashed border-signal-yellow"
+            className="inline-block h-0.5 w-4 border-t-2 border-dashed border-signal-blue"
           />
           <span>Relasi dominan</span>
         </span>

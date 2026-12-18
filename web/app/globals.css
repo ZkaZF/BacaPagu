@@ -1,117 +1,115 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-obsidian-shell: #132322;
-  --color-pure-white: #ffffff;
-  --color-mint-frost: #edf7f5;
-  --color-deep-abyss: #0e1a19;
-  --color-charcoal: #070f0f;
-  --color-fog-border: #d0d3d3;
-  --color-stone-border: #b2b6b4;
-  --color-slate-text: #828786;
-  --color-graphite-fill: #424f4f;
+  /* Glassnode institutional monochrome palette + Glacier Tint accent */
   --color-pure-black: #000000;
-  --color-neon-pulse: #3ddc91;
-  --color-mint-whisper: #97ddbc;
-  --color-signal-yellow: #ffcd48;
+  --color-obsidian: #1a1a1a;
+  --color-graphite: #333333;
+  --color-iron: #5a5a5a;
+  --color-slate: #666666;
+  --color-steel: #808080;
+  --color-fog: #a0a0a0;
+  --color-ash: #bfbfbf;
+  --color-mist: #dedfe1;
+  --color-cloud: #edeff2;
+  --color-paper: #f7f8fa;
+  --color-white: #ffffff;
+  --color-glacier-tint: #e2e7fc;
+  --color-badge-slate: #6f6f6f;
+  --color-signal-blue: #4a6cf7;
 
-  /* Plus Jakarta Sans (Indonesian civic heritage, SIL OFL) + Archivo (neo-Swiss display, SIL OFL) + IBM Plex Mono */
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-display: var(--font-archivo), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  /* Steep editorial typography (Source Serif 4 weight 400 + Inter + IBM Plex Mono) */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: var(--font-source-serif), Georgia, "Times New Roman", serif;
   --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
-  --font-aeonik: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-aeonikfono: var(--font-archivo), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 
+  /* Type scale */
+  --text-caption: 12px;
+  --leading-caption: 1.4;
   --text-body-sm: 14px;
-  --leading-body-sm: 1.45;
+  --leading-body-sm: 1.5;
   --text-body: 16px;
   --leading-body: 1.5;
-  --tracking-body: -0.01em;
-  --text-body-lg: 18px;
-  --leading-body-lg: 1.45;
-  --text-subheading: 24px;
-  --leading-subheading: 1.3;
-  --tracking-subheading: -0.02em;
-  --text-heading-sm: 32px;
-  --leading-heading-sm: 1.18;
-  --text-heading: 40px;
-  --leading-heading: 1.14;
-  --text-heading-lg: 48px;
-  --leading-heading-lg: 1.08;
-  --text-display: 64px;
-  --leading-display: 1.04;
+  --text-subheading: 20px;
+  --leading-subheading: 1.4;
+  --text-heading-sm: 24px;
+  --leading-heading-sm: 1.3;
+  --text-heading: 32px;
+  --leading-heading: 1.2;
+  --text-display: 56px;
+  --leading-display: 1.2;
 
-  --radius-smallelements: 10px;
-  --radius-cards: 20px;
-  --radius-buttons: 56px;
-  --radius-tabs: 56px;
-  --radius-largecards: 60px;
+  /* Near-rectangular 2px radii */
+  --radius-sm: 2px;
+  --radius-nav: 2px;
+  --radius-tags: 2px;
+  --radius-cards: 2px;
+  --radius-inputs: 2px;
+  --radius-buttons: 2px;
 
-  --shadow-md: rgba(0, 0, 0, 0.04) 1px 0px 9px 2px;
+  /* Glassnode restrained elevation */
+  --shadow-sm: rgba(0, 0, 0, 0.04) 0px 2px 4px 0px;
+  --shadow-sm-2: rgba(0, 0, 0, 0.04) 0px 2px 4px 0px, rgba(0, 0, 0, 0.08) 0px 8px 32px 0px;
 }
 
 :root {
   --page-max-width: 1200px;
   --section-gap: 80px;
-  --card-padding: 24px;
-  --element-gap: 24px;
-  --focus-ring-color: var(--color-neon-pulse);
+  --card-padding: 16px;
+  --element-gap: 16px;
+  --focus-ring-color: var(--color-pure-black);
 }
 
-:is(.bg-mint-frost, .bg-pure-white, .bg-neon-pulse):not(
+:is(.bg-cloud, .bg-paper, .bg-white, .bg-glacier-tint):not(
     a,
     button,
     input,
     select,
     textarea
   ) {
-  --focus-ring-color: var(--color-obsidian-shell);
+  --focus-ring-color: var(--color-pure-black);
 }
 
-:is(.bg-obsidian-shell, .bg-deep-abyss, .bg-charcoal):not(
+:is(.bg-obsidian, .bg-pure-black, .bg-graphite):not(
     a,
     button,
     input,
     select,
     textarea
   ) {
-  --focus-ring-color: var(--color-neon-pulse);
+  --focus-ring-color: var(--color-glacier-tint);
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;
-    scroll-padding-top: 96px;
+    scroll-padding-top: 88px;
   }
 
   body {
-    background-color: var(--color-obsidian-shell);
-    color: var(--color-pure-white);
+    background-color: var(--color-cloud);
+    color: var(--color-obsidian);
     font-family: var(--font-sans);
-    font-weight: 500;
-    letter-spacing: -0.01em;
-    line-height: 1.48;
+    font-weight: 400;
+    line-height: 1.5;
     font-optical-sizing: auto;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   h1,
-  h2,
-  h3 {
-    font-family: var(--font-display);
-    font-weight: 700;
-  }
-
-  h1,
   h2 {
-    letter-spacing: -0.028em;
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.018em;
   }
 
   h3,
   h4 {
-    letter-spacing: -0.02em;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    letter-spacing: -0.01em;
   }
 
   a[href],
@@ -134,7 +132,8 @@
   button:focus-visible,
   input:focus-visible,
   select:focus-visible,
-  textarea:focus-visible {
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
     outline: 2px solid var(--focus-ring-color);
     outline-offset: 2px;
   }
@@ -147,11 +146,12 @@
 
 .font-display {
   font-family: var(--font-display);
+  font-weight: 400;
 }
 
 .scroll-rail {
   scrollbar-width: thin;
-  scrollbar-color: var(--color-graphite-fill) transparent;
+  scrollbar-color: var(--color-ash) transparent;
 }
 
 .scroll-rail::-webkit-scrollbar {
@@ -164,8 +164,8 @@
 }
 
 .scroll-rail::-webkit-scrollbar-thumb {
-  background-color: var(--color-graphite-fill);
-  border-radius: 9999px;
+  background-color: var(--color-ash);
+  border-radius: 2px;
 }
 
 .no-scrollbar {
@@ -178,8 +178,8 @@
 }
 
 .graph-stage {
-  height: clamp(320px, calc(100dvh - 340px), 520px);
-  min-height: 320px;
+  height: clamp(270px, calc(100dvh - 440px), 420px);
+  min-height: 270px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -199,9 +199,8 @@
 
 /*
  * Gaya cetak / simpan PDF (FR-14). Dipakai halaman dengan kelas .print-sheet
- * (detail instansi dan bandingkan). Pengguna mencetak lewat Ctrl+P / Cmd+P.
- * Hanya memakai token warna yang sudah ada; permukaan gelap menjadi putih
- * agar hemat tinta dan terbaca di kertas.
+ * (detail instansi dan bandingkan). Permukaan gelap berubah menjadi putih
+ * berbingkai #dedfe1 agar hemat tinta dan terbaca di kertas.
  */
 .print-only {
   display: none;
@@ -219,8 +218,8 @@
 
   html,
   body {
-    background: var(--color-pure-white) !important;
-    color: var(--color-obsidian-shell) !important;
+    background: var(--color-white) !important;
+    color: var(--color-pure-black) !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -230,21 +229,21 @@
   }
 
   .print-kicker {
-    font-family: var(--font-display);
+    font-family: var(--font-sans);
     font-size: 11pt;
-    font-weight: 800;
-    letter-spacing: 0.02em;
+    font-weight: 700;
+    letter-spacing: 0.03em;
     text-transform: uppercase;
-    color: var(--color-obsidian-shell);
+    color: var(--color-pure-black);
   }
 
   .print-note {
     margin-top: 4pt;
     padding-bottom: 8pt;
-    border-bottom: 1px solid var(--color-fog-border);
+    border-bottom: 1px solid var(--color-mist);
     font-size: 9pt;
     line-height: 1.45;
-    color: var(--color-graphite-fill);
+    color: var(--color-iron);
   }
 
   .no-print {
@@ -261,55 +260,57 @@
     min-height: 0 !important;
   }
 
-  /* Permukaan gelap dan terang menjadi putih berbingkai tipis. */
-  .print-sheet [class*="bg-deep-abyss"],
-  .print-sheet [class*="bg-charcoal"],
-  .print-sheet [class*="bg-obsidian-shell"],
-  .print-sheet [class*="bg-mint-frost"] {
-    background: var(--color-pure-white) !important;
+  .print-sheet [class*="bg-obsidian"],
+  .print-sheet [class*="bg-cloud"],
+  .print-sheet [class*="bg-paper"] {
+    background: var(--color-white) !important;
     box-shadow: none !important;
   }
 
-  .print-sheet section[class*="bg-deep-abyss"],
-  .print-sheet section[class*="bg-mint-frost"],
-  .print-sheet div[class*="bg-deep-abyss"],
-  .print-sheet article,
-  .print-sheet div[class*="bg-charcoal"] {
-    border: 1px solid var(--color-fog-border);
-    border-radius: 10px !important;
+  .print-sheet section[class*="bg-obsidian"],
+  .print-sheet section[class*="bg-paper"],
+  .print-sheet div[class*="bg-obsidian"],
+  .print-sheet article {
+    border: 1px solid var(--color-mist);
+    border-radius: 2px !important;
   }
 
-  /* Teks terang di latar gelap menjadi gelap, kecuali pada badge berlatar graphite. */
   .print-sheet
     :is(
-      [class*="text-pure-white"],
-      [class*="text-fog-border"],
-      [class*="text-mint-whisper"],
-      [class*="text-neon-pulse"]
-    ):not([class*="bg-graphite-fill"]) {
-    color: var(--color-obsidian-shell) !important;
+      [class*="text-white"],
+      [class*="text-mist"],
+      [class*="text-ash"],
+      [class*="text-glacier-tint"]
+    ):not(.print-badge-dark) {
+    color: var(--color-pure-black) !important;
   }
 
-  .print-sheet [class*="text-fog-border"] {
-    color: var(--color-graphite-fill) !important;
+  .print-sheet [class*="text-ash"] {
+    color: var(--color-iron) !important;
   }
 
-  /* Bilah dan penanda tingkat tetap berwarna saat dicetak. */
-  .print-sheet [class*="bg-signal-yellow"],
-  .print-sheet [class*="bg-mint-whisper"],
-  .print-sheet [class*="bg-graphite-fill"],
+  .print-sheet .print-badge-dark {
+    background: var(--color-obsidian) !important;
+    color: var(--color-white) !important;
+  }
+
+  .print-sheet [class*="bg-glacier-tint"],
+  .print-sheet [class*="bg-signal-blue"],
+  .print-sheet [class*="bg-obsidian"],
   .print-bar {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
 
-  .print-sheet [class*="bg-mint-frost"][class*="h-2"],
-  .print-sheet [class*="bg-mint-frost"][class*="h-1.5"],
-  .print-sheet [class*="bg-deep-abyss"][class*="h-2"] {
-    border: 1px solid var(--color-fog-border);
+  .print-sheet .print-bar-track {
+    background: var(--color-paper) !important;
+    border: 1px solid var(--color-mist) !important;
   }
 
-  /* Hindari kartu terpotong di tengah halaman. */
+  .print-sheet .print-median-marker {
+    background: var(--color-pure-black) !important;
+  }
+
   .print-sheet article,
   .print-sheet .compare-vendor,
   .print-sheet .compare-table tr {
@@ -325,7 +326,6 @@
     page-break-after: avoid;
   }
 
-  /* Tabel bandingkan tidak boleh menggulir saat dicetak. */
   .print-sheet .compare-scroll {
     overflow: visible !important;
   }
@@ -335,12 +335,8 @@
     width: 100% !important;
   }
 
-  .print-sheet .compare-table [class*="bg-mint-frost"] {
-    background: var(--color-mint-frost) !important;
-  }
-
   .print-sheet .compare-table .compare-section th {
-    background: var(--color-mint-frost) !important;
+    background: var(--color-paper) !important;
   }
 
   .print-sheet a[href] {

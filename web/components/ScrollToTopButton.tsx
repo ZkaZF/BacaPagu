@@ -32,14 +32,14 @@ export function ScrollToTopButton() {
       onClick={handleScrollTop}
       aria-label="Kembali ke atas halaman"
       title="Kembali ke atas"
-      className="fixed bottom-5 right-5 z-40 print:hidden inline-flex h-11 w-11 items-center justify-center rounded-[56px] bg-neon-pulse text-obsidian-shell shadow-[var(--shadow-md)] transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pure-white"
+      className="fixed bottom-5 right-5 z-40 inline-flex h-11 w-11 items-center justify-center rounded-[2px] border border-mist bg-pure-black text-white shadow-[var(--shadow-sm)] transition-colors hover:bg-obsidian print:hidden"
     >
       <svg
         aria-hidden="true"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
-        strokeWidth="2.5"
+        strokeWidth="2.2"
         strokeLinecap="round"
         strokeLinejoin="round"
         className="h-4 w-4"

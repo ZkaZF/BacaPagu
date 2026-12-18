@@ -15,15 +15,15 @@ export default function PermohonanPage() {
   const indikatorOptions = getIndikatorPromptOptions();
 
   return (
-    <main className="mx-auto max-w-[1200px] space-y-5 px-4 pb-14 pt-4 sm:space-y-6 sm:px-6 sm:pt-6">
-      <section className="space-y-2">
-        <p className="text-[11.5px] font-bold uppercase tracking-[0.06em] text-mint-whisper">
-          TINDAK LANJUT WARGA · UU NO. 14 TAHUN 2008
+    <main className="mx-auto max-w-[1200px] space-y-6 px-4 pb-16 pt-6 sm:px-6 sm:pt-8">
+      <section className="space-y-2 border-b border-mist pb-6">
+        <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-iron">
+          TINDAK LANJUT WARGA / UU NO. 14 TAHUN 2008
         </p>
-        <h1 className="font-display text-[30px] font-extrabold leading-[1.08] tracking-[-0.03em] text-pure-white sm:text-[38px]">
+        <h1 className="font-display text-[32px] font-normal leading-[1.18] tracking-[-0.02em] text-pure-black sm:text-[42px]">
           Generator Draf Permohonan Informasi Publik
         </h1>
-        <p className="max-w-3xl text-[14.5px] font-medium leading-[1.52] text-fog-border">
+        <p className="max-w-3xl text-[15px] font-normal leading-[1.55] text-graphite">
           Susun draf surat pertanyaan resmi ke <GlossaryTerm term="PPID" />{" "}
           instansi terkait secara langsung di browser tanpa login dan tanpa
           penyimpanan data.
@@ -35,7 +35,7 @@ export default function PermohonanPage() {
           <div
             role="status"
             aria-live="polite"
-            className="flex min-h-[360px] items-center justify-center rounded-[28px] bg-mint-frost p-8 font-display text-[16px] font-bold text-obsidian-shell lg:rounded-[60px]"
+            className="flex min-h-[360px] items-center justify-center rounded-[2px] border border-mist bg-white p-8 font-sans text-[15px] font-medium text-pure-black"
           >
             Memuat formulir draf permohonan…
           </div>

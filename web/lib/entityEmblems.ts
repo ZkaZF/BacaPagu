@@ -227,12 +227,12 @@ function getAgencyGlyphPaths(sector: AgencySector, stroke: string): string {
 
 function getStatusCornerBadgeSvg(tingkat: TingkatPerhatian | null): string {
   if (tingkat === "tinggi") {
-    return `<circle cx="51" cy="13" r="9.5" fill="#132322"/><path d="M51 8.4l4.6 8.2h-9.2L51 8.4Z" fill="none" stroke="#ffcd48" stroke-width="1.8" stroke-linejoin="round"/><path d="M51 11.4v2.3M51 15.2h.01" stroke="#ffcd48" stroke-width="1.8" stroke-linecap="round"/>`;
+    return `<circle cx="51" cy="13" r="9.5" fill="#000000"/><path d="M51 8.4l4.6 8.2h-9.2L51 8.4Z" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/><path d="M51 11.4v2.3M51 15.2h.01" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>`;
   }
   if (tingkat === "sedang") {
-    return `<circle cx="51" cy="13" r="9.5" fill="#132322"/><circle cx="51" cy="13" r="5" fill="none" stroke="#97ddbc" stroke-width="1.8"/><path d="M51 12.2v3M51 10.2h.01" stroke="#97ddbc" stroke-width="1.8" stroke-linecap="round"/>`;
+    return `<circle cx="51" cy="13" r="9.5" fill="#1a1a1a"/><circle cx="51" cy="13" r="5" fill="none" stroke="#e2e7fc" stroke-width="1.8"/><path d="M51 12.2v3M51 10.2h.01" stroke="#e2e7fc" stroke-width="1.8" stroke-linecap="round"/>`;
   }
-  return `<circle cx="51" cy="13" r="9.5" fill="#edf7f5"/><path d="m47.4 13.2 2.4 2.4 4.8-4.8" fill="none" stroke="#132322" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return `<circle cx="51" cy="13" r="9.5" fill="#f7f8fa" stroke="#dedfe1" stroke-width="1.2"/><path d="m47.4 13.2 2.4 2.4 4.8-4.8" fill="none" stroke="#1a1a1a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>`;
 }
 
 /**
@@ -245,16 +245,23 @@ export function buildAgencyNodeLogoUri(
   tingkat: TingkatPerhatian | null
 ): string {
   const spec = getAgencyEmblemSpec(name);
-  const ink = tingkat === "rendah" || tingkat === null ? "#edf7f5" : "#132322";
+  const ink =
+    tingkat === "tinggi"
+      ? "#000000"
+      : tingkat === "sedang"
+        ? "#1a1a1a"
+        : "#ffffff";
   const shieldFill =
-    tingkat === "rendah" || tingkat === null
-      ? "rgba(7,15,15,0.32)"
-      : "rgba(19,35,34,0.10)";
+    tingkat === "tinggi"
+      ? "rgba(0,0,0,0.06)"
+      : tingkat === "sedang"
+        ? "rgba(26,26,26,0.08)"
+        : "rgba(255,255,255,0.08)";
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
     <path d="M32 6L52 13v17c0 12.5-8.5 22.4-20 27C20.5 52.4 12 42.5 12 30V13L32 6Z" fill="${shieldFill}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round"/>
     ${getAgencyGlyphPaths(spec.sector, ink)}
-    <text x="32" y="49.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.6" fill="${ink}">${spec.monogram}</text>
+    <text x="32" y="49.5" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="${ink}">${spec.monogram}</text>
     ${getStatusCornerBadgeSvg(tingkat)}
   </svg>`;
 
@@ -286,17 +293,18 @@ function getVendorGlyphPaths(motif: VendorMotif, ink: string): string {
 
 /**
  * Generates a crisp neutral corporate logo SVG data URI for Vendor nodes on Cytoscape.
- * Strictly monochrome (#132322 on #ffffff) to preserve vendor neutrality without scores.
+ * Muted obsidian-slate circle so 364 vendor circles stay visually subordinate to agency tiers
+ * while preserving readable vector glyphs and monograms without scores.
  */
 export function buildVendorNodeLogoUri(id: string, name: string): string {
   const spec = getVendorEmblemSpec(id, name);
-  const ink = "#132322";
+  const ink = "#dedfe1";
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-    <circle cx="32" cy="32" r="28" fill="#ffffff" stroke="#d0d3d3" stroke-width="2"/>
+    <circle cx="32" cy="32" r="28" fill="#2b2e35" stroke="#808080" stroke-width="2"/>
     ${getVendorGlyphPaths(spec.motif, ink)}
-    <rect x="19" y="42" width="26" height="12.5" rx="6.25" fill="#132322"/>
-    <text x="32" y="51.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.8" fill="#ffffff">${spec.monogram}</text>
+    <rect x="19" y="42" width="26" height="12.5" rx="2" fill="#1a1a1a"/>
+    <text x="32" y="51.2" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#ffffff">${spec.monogram}</text>
   </svg>`;
 
   return makeSvgDataUri(svg);

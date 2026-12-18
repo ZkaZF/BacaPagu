@@ -57,7 +57,8 @@ export function ThresholdSimulator({
   const sortedAgencies = useMemo(
     () =>
       [...agencies].sort(
-        (a, b) => (b.skor ?? -1) - (a.skor ?? -1) || a.nama.localeCompare(b.nama, "id")
+        (a, b) =>
+          (b.skor ?? -1) - (a.skor ?? -1) || a.nama.localeCompare(b.nama, "id")
       ),
     [agencies]
   );
@@ -174,20 +175,23 @@ export function ThresholdSimulator({
     <section
       id="simulasi-peneliti"
       aria-labelledby="simulasi-peneliti-judul"
-      className="scroll-mt-24 rounded-[28px] bg-mint-frost p-5 text-obsidian-shell shadow-[var(--shadow-md)] sm:p-7 lg:rounded-[60px] lg:p-9"
+      className="scroll-mt-24 rounded-[2px] border border-mist bg-white p-5 text-obsidian sm:p-7"
     >
-      <div className="flex flex-col gap-3 border-b border-fog-border pb-4 lg:flex-row lg:items-end lg:justify-between">
+      <div className="flex flex-col gap-4 border-b border-mist pb-5 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-2xl space-y-1.5">
-          <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-            UNTUK PENELITI · UJI KEPEKAAN AMBANG HEURISTIK
+          <p className="text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+            UNTUK PENELITI / UJI KEPEKAAN AMBANG HEURISTIK
           </p>
           <h2
             id="simulasi-peneliti-judul"
-            className="font-display text-[22px] font-extrabold leading-[1.14] tracking-[-0.03em] text-obsidian-shell sm:text-[28px]"
+            className="font-display text-[26px] font-normal leading-[1.2] tracking-[-0.015em] text-pure-black sm:text-[32px]"
           >
-            Simulasi Ambang <span className="font-mono">lo / hi</span>
+            Simulasi Ambang{" "}
+            <span className="font-mono text-[22px] sm:text-[26px]">
+              lo / hi
+            </span>
           </h2>
-          <p className="text-[13.5px] font-medium leading-[1.55] text-graphite-fill">
+          <p className="text-[14px] font-normal leading-[1.55] text-iron">
             Geser batas bawah (<span className="font-mono font-semibold">lo</span>)
             dan batas atas (<span className="font-mono font-semibold">hi</span>)
             untuk menguji bagaimana sebaran skor dan tingkat perhatian 36 pemda
@@ -202,10 +206,10 @@ export function ThresholdSimulator({
               applyPreset(defaultI1Lo, defaultI1Hi, defaultI2Lo, defaultI2Hi)
             }
             aria-pressed={isDefault}
-            className={`min-h-[44px] rounded-[56px] px-4 py-2 text-[12.5px] font-bold transition-colors ${
+            className={`min-h-[44px] rounded-[2px] border px-4 py-2 text-[13px] font-medium transition-colors ${
               isDefault
-                ? "bg-neon-pulse text-obsidian-shell"
-                : "bg-pure-white text-obsidian-shell hover:bg-obsidian-shell hover:text-pure-white"
+                ? "border-pure-black bg-pure-black text-white"
+                : "border-mist bg-white text-pure-black hover:border-pure-black"
             }`}
           >
             Ambang Baku
@@ -214,65 +218,65 @@ export function ThresholdSimulator({
             type="button"
             onClick={() => applyPreset(0.15, 0.5, 0.15, 0.5)}
             aria-pressed={isStrictPreset}
-            className={`min-h-[44px] rounded-[56px] px-4 py-2 text-[12.5px] font-bold transition-colors ${
+            className={`min-h-[44px] rounded-[2px] border px-4 py-2 text-[13px] font-medium transition-colors ${
               isStrictPreset
-                ? "bg-neon-pulse text-obsidian-shell"
-                : "bg-pure-white text-obsidian-shell hover:bg-obsidian-shell hover:text-pure-white"
+                ? "border-pure-black bg-pure-black text-white"
+                : "border-mist bg-white text-pure-black hover:border-pure-black"
             }`}
           >
-            Ketat (15%–50%)
+            Ketat (15%-50%)
           </button>
           <button
             type="button"
             onClick={() => applyPreset(0.35, 0.75, 0.3, 0.75)}
             aria-pressed={isLoosePreset}
-            className={`min-h-[44px] rounded-[56px] px-4 py-2 text-[12.5px] font-bold transition-colors ${
+            className={`min-h-[44px] rounded-[2px] border px-4 py-2 text-[13px] font-medium transition-colors ${
               isLoosePreset
-                ? "bg-neon-pulse text-obsidian-shell"
-                : "bg-pure-white text-obsidian-shell hover:bg-obsidian-shell hover:text-pure-white"
+                ? "border-pure-black bg-pure-black text-white"
+                : "border-mist bg-white text-pure-black hover:border-pure-black"
             }`}
           >
-            Longgar (35%/30%–75%)
+            Longgar (35%/30%-75%)
           </button>
         </div>
       </div>
 
       <div
         role="note"
-        className="mt-4 rounded-[14px] bg-pure-white px-4 py-3 text-[13px] font-medium leading-[1.52] text-graphite-fill"
+        className="mt-4 rounded-[2px] border border-mist border-l-2 border-l-pure-black bg-paper px-4 py-3 text-[13.5px] font-normal leading-[1.52] text-graphite"
       >
-        <span className="font-bold text-obsidian-shell">
+        <span className="font-semibold text-pure-black">
           Catatan untuk pembaca umum:
         </span>{" "}
         Simulasi ini berjalan lokal di browser khusus untuk keperluan uji
         sensitivitas metodologi. Angka resmi pada halaman Peringkat, Peta Graf,
         dan Detail Instansi tetap mengikuti konfigurasi{" "}
-        <span className="font-mono font-semibold text-obsidian-shell">
+        <span className="font-mono font-semibold text-pure-black">
           indikator.yaml
         </span>{" "}
         (tahun fokus 2023).
       </div>
 
       <div className="mt-5 grid gap-4 md:grid-cols-2">
-        <div className="space-y-4 rounded-[20px] bg-pure-white p-5">
+        <div className="space-y-4 rounded-[2px] border border-mist bg-paper p-5">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-                INDIKATOR I1 · BOBOT{" "}
+              <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
+                INDIKATOR I1 / BOBOT{" "}
                 {indikatorConfig.konsentrasi.bobot.toFixed(2).replace(".", ",")}
               </p>
-              <h3 className="font-display text-[17px] font-extrabold text-obsidian-shell">
+              <h3 className="font-sans text-[17px] font-bold text-pure-black">
                 Konsentrasi Pemenang
               </h3>
             </div>
-            <span className="rounded-[56px] bg-mint-frost px-3 py-1 font-mono text-[12px] font-semibold text-obsidian-shell">
-              {formatPct(i1Lo)} – {formatPct(i1Hi)}
+            <span className="rounded-[2px] border border-mist bg-white px-3 py-1 font-mono text-[12px] font-semibold text-pure-black">
+              {formatPct(i1Lo)} - {formatPct(i1Hi)}
             </span>
           </div>
 
           <div className="space-y-3">
             <div>
-              <div className="flex items-center justify-between text-[12.5px] font-bold text-obsidian-shell">
+              <div className="flex items-center justify-between text-[13px] font-medium text-pure-black">
                 <label htmlFor="sim-i1-lo">Batas bawah (lo)</label>
                 <span className="font-mono tabular-nums">{formatPct(i1Lo)}</span>
               </div>
@@ -284,12 +288,12 @@ export function ThresholdSimulator({
                 step={0.01}
                 value={i1Lo}
                 onChange={(e) => setI1Lo(round2(Number(e.target.value)))}
-                className="mt-1.5 h-8 w-full cursor-pointer accent-obsidian-shell"
+                className="mt-1.5 h-8 w-full cursor-pointer accent-pure-black"
               />
             </div>
 
             <div>
-              <div className="flex items-center justify-between text-[12.5px] font-bold text-obsidian-shell">
+              <div className="flex items-center justify-between text-[13px] font-medium text-pure-black">
                 <label htmlFor="sim-i1-hi">Batas atas (hi)</label>
                 <span className="font-mono tabular-nums">{formatPct(i1Hi)}</span>
               </div>
@@ -301,31 +305,31 @@ export function ThresholdSimulator({
                 step={0.01}
                 value={i1Hi}
                 onChange={(e) => setI1Hi(round2(Number(e.target.value)))}
-                className="mt-1.5 h-8 w-full cursor-pointer accent-obsidian-shell"
+                className="mt-1.5 h-8 w-full cursor-pointer accent-pure-black"
               />
             </div>
           </div>
         </div>
 
-        <div className="space-y-4 rounded-[20px] bg-pure-white p-5">
+        <div className="space-y-4 rounded-[2px] border border-mist bg-paper p-5">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-                INDIKATOR I2 · BOBOT{" "}
+              <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
+                INDIKATOR I2 / BOBOT{" "}
                 {indikatorConfig.rasio_hps.bobot.toFixed(2).replace(".", ",")}
               </p>
-              <h3 className="font-display text-[17px] font-extrabold text-obsidian-shell">
+              <h3 className="font-sans text-[17px] font-bold text-pure-black">
                 Kontrak Mendekati HPS
               </h3>
             </div>
-            <span className="rounded-[56px] bg-mint-frost px-3 py-1 font-mono text-[12px] font-semibold text-obsidian-shell">
-              {formatPct(i2Lo)} – {formatPct(i2Hi)}
+            <span className="rounded-[2px] border border-mist bg-white px-3 py-1 font-mono text-[12px] font-semibold text-pure-black">
+              {formatPct(i2Lo)} - {formatPct(i2Hi)}
             </span>
           </div>
 
           <div className="space-y-3">
             <div>
-              <div className="flex items-center justify-between text-[12.5px] font-bold text-obsidian-shell">
+              <div className="flex items-center justify-between text-[13px] font-medium text-pure-black">
                 <label htmlFor="sim-i2-lo">Batas bawah (lo)</label>
                 <span className="font-mono tabular-nums">{formatPct(i2Lo)}</span>
               </div>
@@ -337,12 +341,12 @@ export function ThresholdSimulator({
                 step={0.01}
                 value={i2Lo}
                 onChange={(e) => setI2Lo(round2(Number(e.target.value)))}
-                className="mt-1.5 h-8 w-full cursor-pointer accent-obsidian-shell"
+                className="mt-1.5 h-8 w-full cursor-pointer accent-pure-black"
               />
             </div>
 
             <div>
-              <div className="flex items-center justify-between text-[12.5px] font-bold text-obsidian-shell">
+              <div className="flex items-center justify-between text-[13px] font-medium text-pure-black">
                 <label htmlFor="sim-i2-hi">Batas atas (hi)</label>
                 <span className="font-mono tabular-nums">{formatPct(i2Hi)}</span>
               </div>
@@ -354,7 +358,7 @@ export function ThresholdSimulator({
                 step={0.01}
                 value={i2Hi}
                 onChange={(e) => setI2Hi(round2(Number(e.target.value)))}
-                className="mt-1.5 h-8 w-full cursor-pointer accent-obsidian-shell"
+                className="mt-1.5 h-8 w-full cursor-pointer accent-pure-black"
               />
             </div>
           </div>
@@ -362,59 +366,59 @@ export function ThresholdSimulator({
       </div>
 
       <div className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <div className="rounded-[16px] bg-pure-white p-4">
-          <p className="text-[10.5px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+        <div className="rounded-[2px] border border-mist bg-paper p-4">
+          <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
             TINGGI (≥ 67)
           </p>
-          <p className="mt-1 font-display text-[22px] font-extrabold tabular-nums text-obsidian-shell">
+          <p className="mt-1 font-sans text-[22px] font-bold tabular-nums text-pure-black">
             {summary.sim.tinggi} pemda
           </p>
-          <p className="mt-0.5 text-[12px] font-semibold text-graphite-fill">
+          <p className="mt-0.5 text-[12px] font-medium text-iron">
             Baku: {summary.base.tinggi}
           </p>
         </div>
-        <div className="rounded-[16px] bg-pure-white p-4">
-          <p className="text-[10.5px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-            SEDANG (34–66)
+        <div className="rounded-[2px] border border-mist bg-paper p-4">
+          <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
+            SEDANG (34-66)
           </p>
-          <p className="mt-1 font-display text-[22px] font-extrabold tabular-nums text-obsidian-shell">
+          <p className="mt-1 font-sans text-[22px] font-bold tabular-nums text-pure-black">
             {summary.sim.sedang} pemda
           </p>
-          <p className="mt-0.5 text-[12px] font-semibold text-graphite-fill">
+          <p className="mt-0.5 text-[12px] font-medium text-iron">
             Baku: {summary.base.sedang}
           </p>
         </div>
-        <div className="rounded-[16px] bg-pure-white p-4">
-          <p className="text-[10.5px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
+        <div className="rounded-[2px] border border-mist bg-paper p-4">
+          <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-iron">
             RENDAH (&lt; 34)
           </p>
-          <p className="mt-1 font-display text-[22px] font-extrabold tabular-nums text-obsidian-shell">
+          <p className="mt-1 font-sans text-[22px] font-bold tabular-nums text-pure-black">
             {summary.sim.rendah} pemda
           </p>
-          <p className="mt-0.5 text-[12px] font-semibold text-graphite-fill">
+          <p className="mt-0.5 text-[12px] font-medium text-iron">
             Baku: {summary.base.rendah}
           </p>
         </div>
-        <div className="rounded-[16px] bg-deep-abyss p-4 text-pure-white">
-          <p className="text-[10.5px] font-bold uppercase tracking-[0.06em] text-fog-border">
+        <div className="rounded-[2px] border border-graphite bg-obsidian p-4 text-white">
+          <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-mist">
             BERGESER KATEGORI
           </p>
-          <p className="mt-1 font-display text-[22px] font-extrabold tabular-nums text-neon-pulse">
+          <p className="mt-1 font-sans text-[22px] font-bold tabular-nums text-glacier-tint">
             {summary.changedCount} / {agencies.length}
           </p>
-          <p className="mt-0.5 text-[12px] font-semibold text-fog-border">
+          <p className="mt-0.5 text-[12px] font-normal text-mist">
             {summary.sim.kurang} pemda sampel kurang
           </p>
         </div>
       </div>
 
       {focusedRow && (
-        <div className="mt-5 rounded-[20px] bg-deep-abyss p-5 text-pure-white">
+        <div className="mt-5 rounded-[2px] border border-graphite bg-obsidian p-5 text-white">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div className="space-y-1.5">
               <label
                 htmlFor="sim-fokus-instansi"
-                className="block text-[11px] font-bold uppercase tracking-[0.06em] text-mint-whisper"
+                className="block text-[11px] font-medium uppercase tracking-[0.06em] text-glacier-tint"
               >
                 SOROTAN SATU INSTANSI
               </label>
@@ -422,7 +426,7 @@ export function ThresholdSimulator({
                 id="sim-fokus-instansi"
                 value={focusedRow.agency.id}
                 onChange={(e) => setFocusAgencyId(e.target.value)}
-                className="min-h-[44px] w-full max-w-full rounded-[56px] bg-charcoal px-4 py-2 text-[14px] font-bold text-pure-white sm:w-80"
+                className="min-h-[44px] w-full max-w-full rounded-[2px] border border-mist bg-white px-3.5 py-2 text-[14px] font-medium text-pure-black focus:border-glacier-tint sm:w-80"
               >
                 {sortedAgencies.map((ag) => (
                   <option key={ag.id} value={ag.id}>
@@ -433,44 +437,44 @@ export function ThresholdSimulator({
             </div>
 
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-              <div className="rounded-[12px] bg-charcoal px-3.5 py-2.5">
-                <p className="text-[10px] font-bold uppercase text-fog-border">
+              <div className="rounded-[2px] border border-graphite bg-[#222222] px-3.5 py-2.5">
+                <p className="text-[10.5px] font-medium uppercase text-mist">
                   I1 (s1 simulasi)
                 </p>
-                <p className="mt-0.5 font-mono text-[13.5px] font-semibold text-pure-white">
+                <p className="mt-0.5 font-mono text-[13.5px] font-semibold text-white">
                   {focusedRow.i1Nilai !== null
                     ? `${formatPct(focusedRow.i1Nilai)} (${focusedRow.s1?.toFixed(2) ?? "-"})`
                     : "Sampel kurang"}
                 </p>
               </div>
-              <div className="rounded-[12px] bg-charcoal px-3.5 py-2.5">
-                <p className="text-[10px] font-bold uppercase text-fog-border">
+              <div className="rounded-[2px] border border-graphite bg-[#222222] px-3.5 py-2.5">
+                <p className="text-[10.5px] font-medium uppercase text-mist">
                   I2 (s2 simulasi)
                 </p>
-                <p className="mt-0.5 font-mono text-[13.5px] font-semibold text-pure-white">
+                <p className="mt-0.5 font-mono text-[13.5px] font-semibold text-white">
                   {focusedRow.i2Nilai !== null
                     ? `${formatPct(focusedRow.i2Nilai)} (${focusedRow.s2?.toFixed(2) ?? "-"})`
                     : "Sampel kurang"}
                 </p>
               </div>
-              <div className="rounded-[12px] bg-charcoal px-3.5 py-2.5">
-                <p className="text-[10px] font-bold uppercase text-fog-border">
+              <div className="rounded-[2px] border border-graphite bg-[#222222] px-3.5 py-2.5">
+                <p className="text-[10.5px] font-medium uppercase text-mist">
                   Resmi (Baku)
                 </p>
                 <div className="mt-1 flex flex-wrap items-center gap-2">
-                  <span className="font-display text-[15px] font-extrabold tabular-nums text-pure-white">
-                    {focusedRow.agency.skor ?? "—"}
+                  <span className="font-sans text-[15px] font-bold tabular-nums text-white">
+                    {focusedRow.agency.skor ?? "-"}
                   </span>
                   <BadgeLevel tingkat={focusedRow.agency.tingkat} />
                 </div>
               </div>
-              <div className="rounded-[12px] bg-charcoal px-3.5 py-2.5">
-                <p className="text-[10px] font-bold uppercase text-mint-whisper">
+              <div className="rounded-[2px] border border-graphite bg-[#222222] px-3.5 py-2.5">
+                <p className="text-[10.5px] font-medium uppercase text-glacier-tint">
                   Hasil Simulasi
                 </p>
                 <div className="mt-1 flex flex-wrap items-center gap-2">
-                  <span className="font-display text-[15px] font-extrabold tabular-nums text-neon-pulse">
-                    {focusedRow.simSkor ?? "—"}
+                  <span className="font-sans text-[15px] font-bold tabular-nums text-glacier-tint">
+                    {focusedRow.simSkor ?? "-"}
                   </span>
                   <BadgeLevel tingkat={focusedRow.simTingkat} />
                 </div>
@@ -482,18 +486,18 @@ export function ThresholdSimulator({
 
       <div className="mt-5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="text-[13px] font-bold text-obsidian-shell">
+          <p className="text-[13.5px] font-medium text-pure-black">
             Perbandingan 36 pemda ({displayedRows.length} ditampilkan)
           </p>
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap items-center gap-1.5">
             <button
               type="button"
               aria-pressed={!onlyChanged}
               onClick={() => setOnlyChanged(false)}
-              className={`min-h-[44px] rounded-[56px] px-4 py-1.5 text-[12.5px] font-bold transition-colors ${
+              className={`min-h-[44px] rounded-[2px] border px-4 py-1.5 text-[13px] font-medium transition-colors ${
                 !onlyChanged
-                  ? "bg-obsidian-shell text-pure-white"
-                  : "bg-pure-white text-graphite-fill hover:text-obsidian-shell"
+                  ? "border-pure-black bg-pure-black text-white"
+                  : "border-mist bg-white text-graphite hover:border-pure-black hover:text-pure-black"
               }`}
             >
               Semua ({simulatedRows.length})
@@ -502,10 +506,10 @@ export function ThresholdSimulator({
               type="button"
               aria-pressed={onlyChanged}
               onClick={() => setOnlyChanged(true)}
-              className={`min-h-[44px] rounded-[56px] px-4 py-1.5 text-[12.5px] font-bold transition-colors ${
+              className={`min-h-[44px] rounded-[2px] border px-4 py-1.5 text-[13px] font-medium transition-colors ${
                 onlyChanged
-                  ? "bg-obsidian-shell text-pure-white"
-                  : "bg-pure-white text-graphite-fill hover:text-obsidian-shell"
+                  ? "border-pure-black bg-pure-black text-white"
+                  : "border-mist bg-white text-graphite hover:border-pure-black hover:text-pure-black"
               }`}
             >
               Berubah Tingkat ({summary.changedCount})
@@ -514,10 +518,10 @@ export function ThresholdSimulator({
         </div>
 
         {displayedRows.length === 0 ? (
-          <div className="rounded-[18px] bg-pure-white p-6 text-center text-[13.5px] font-semibold text-graphite-fill">
+          <div className="rounded-[2px] border border-mist bg-paper p-6 text-center text-[13.5px] font-normal text-iron">
             Belum ada pemda yang berpindah kategori pada kombinasi ambang ini.
             Geser slider atau pilih preset{" "}
-            <span className="font-bold text-obsidian-shell">Ketat</span> untuk
+            <span className="font-semibold text-pure-black">Ketat</span> untuk
             melihat perubahan kategori.
           </div>
         ) : (
@@ -526,35 +530,35 @@ export function ThresholdSimulator({
               {displayedRows.map((row) => (
                 <div
                   key={row.agency.id}
-                  className="rounded-[16px] bg-pure-white p-4"
+                  className="rounded-[2px] border border-mist bg-white p-4"
                 >
                   <div className="flex items-start justify-between gap-2">
                     <Link
                       href={`/instansi/${row.agency.id}`}
-                      className="font-display text-[14.5px] font-extrabold text-obsidian-shell hover:underline"
+                      className="font-sans text-[14.5px] font-bold text-pure-black hover:underline"
                     >
                       {row.agency.nama}
                     </Link>
                     {row.levelChanged && (
-                      <span className="shrink-0 rounded-[56px] bg-mint-frost px-2.5 py-0.5 text-[11px] font-bold text-obsidian-shell">
+                      <span className="shrink-0 rounded-[2px] border border-signal-blue/45 bg-glacier-tint px-2 py-0.5 text-[11px] font-medium text-obsidian">
                         Berubah
                       </span>
                     )}
                   </div>
-                  <p className="mt-1 font-mono text-[12px] font-semibold text-graphite-fill">
-                    I1: {row.i1Nilai !== null ? formatPct(row.i1Nilai) : "—"} ·
-                    I2: {row.i2Nilai !== null ? formatPct(row.i2Nilai) : "—"}
+                  <p className="mt-1 font-mono text-[12px] font-semibold text-iron">
+                    I1: {row.i1Nilai !== null ? formatPct(row.i1Nilai) : "-"} |{" "}
+                    I2: {row.i2Nilai !== null ? formatPct(row.i2Nilai) : "-"}
                   </p>
                   <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[12.5px]">
                     <div className="flex items-center gap-1.5">
-                      <span className="font-bold text-graphite-fill">
-                        Baku ({row.agency.skor ?? "—"}):
+                      <span className="font-medium text-iron">
+                        Baku ({row.agency.skor ?? "-"}):
                       </span>
                       <BadgeLevel tingkat={row.agency.tingkat} />
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <span className="font-bold text-obsidian-shell">
-                        Sim ({row.simSkor ?? "—"}):
+                      <span className="font-semibold text-pure-black">
+                        Sim ({row.simSkor ?? "-"}):
                       </span>
                       <BadgeLevel tingkat={row.simTingkat} />
                     </div>
@@ -563,13 +567,13 @@ export function ThresholdSimulator({
               ))}
             </div>
 
-            <div className="scroll-rail hidden max-h-[380px] overflow-auto rounded-[18px] bg-pure-white md:block">
+            <div className="scroll-rail hidden max-h-[380px] overflow-auto rounded-[2px] border border-mist bg-white md:block">
               <table className="w-full border-collapse text-left text-[13px]">
                 <caption className="sr-only">
                   Simulasi perbandingan skor dan tingkat perhatian instansi
                 </caption>
-                <thead className="sticky top-0 z-10 bg-mint-frost text-[11px] font-bold uppercase tracking-[0.06em] text-graphite-fill">
-                  <tr className="border-b border-fog-border">
+                <thead className="sticky top-0 z-10 border-b border-mist bg-paper text-[11.5px] font-medium uppercase tracking-[0.06em] text-iron">
+                  <tr>
                     <th scope="col" className="px-4 py-2.5">
                       Instansi
                     </th>
@@ -587,15 +591,15 @@ export function ThresholdSimulator({
                     </th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-fog-border">
+                <tbody className="divide-y divide-mist">
                   {displayedRows.map((row) => (
                     <tr
                       key={row.agency.id}
                       className={
-                        row.levelChanged ? "bg-mint-frost/50" : undefined
+                        row.levelChanged ? "bg-glacier-tint/35" : undefined
                       }
                     >
-                      <td className="px-4 py-2.5 font-bold text-obsidian-shell">
+                      <td className="px-4 py-2.5 font-semibold text-pure-black">
                         <Link
                           href={`/instansi/${row.agency.id}`}
                           className="hover:underline"
@@ -603,24 +607,24 @@ export function ThresholdSimulator({
                           {row.agency.nama}
                         </Link>
                       </td>
-                      <td className="px-3 py-2.5 font-mono font-semibold tabular-nums text-graphite-fill">
-                        {row.i1Nilai !== null ? formatPct(row.i1Nilai) : "—"}
+                      <td className="px-3 py-2.5 font-mono font-semibold tabular-nums text-graphite">
+                        {row.i1Nilai !== null ? formatPct(row.i1Nilai) : "-"}
                       </td>
-                      <td className="px-3 py-2.5 font-mono font-semibold tabular-nums text-graphite-fill">
-                        {row.i2Nilai !== null ? formatPct(row.i2Nilai) : "—"}
+                      <td className="px-3 py-2.5 font-mono font-semibold tabular-nums text-graphite">
+                        {row.i2Nilai !== null ? formatPct(row.i2Nilai) : "-"}
                       </td>
                       <td className="px-4 py-2.5">
                         <div className="inline-flex items-center gap-2">
-                          <span className="w-7 font-display font-extrabold tabular-nums text-obsidian-shell">
-                            {row.agency.skor ?? "—"}
+                          <span className="w-7 font-sans font-bold tabular-nums text-pure-black">
+                            {row.agency.skor ?? "-"}
                           </span>
                           <BadgeLevel tingkat={row.agency.tingkat} />
                         </div>
                       </td>
                       <td className="px-4 py-2.5">
                         <div className="inline-flex items-center gap-2">
-                          <span className="w-7 font-display font-extrabold tabular-nums text-obsidian-shell">
-                            {row.simSkor ?? "—"}
+                          <span className="w-7 font-sans font-bold tabular-nums text-pure-black">
+                            {row.simSkor ?? "-"}
                           </span>
                           <BadgeLevel tingkat={row.simTingkat} />
                         </div>
