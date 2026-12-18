@@ -1,6 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { CompareData } from "@/lib/compare";
+import {
+  INDIKATOR_META,
+  INDIKATOR_ORDER,
+  type IndikatorPromptOption,
+} from "@/lib/indikatorMeta";
 import type {
   AgencyDetail,
   AgencyQuickDetail,
@@ -676,4 +681,19 @@ export function getCompareData(): CompareData {
     ];
   });
   return { agencies, vendorLabels };
+}
+
+/** Daftar indikator beserta pertanyaan tindak lanjut untuk generator draf PPID. */
+export function getIndikatorPromptOptions(): IndikatorPromptOption[] {
+  const penjelasan = getPenjelasanConfig();
+  return INDIKATOR_ORDER.map((key) => {
+    const meta = INDIKATOR_META[key];
+    const copy = penjelasan[key];
+    return {
+      key,
+      kode: meta.kode,
+      judul: meta.judul,
+      pertanyaan: copy?.pertanyaan ?? [meta.pertanyaan],
+    };
+  });
 }
