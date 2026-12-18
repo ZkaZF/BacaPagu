@@ -1,0 +1,131 @@
+name: Deploy to VPS
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-vps
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Build & Deploy BacaPagu
+    runs-on: ubuntu-24.04
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Cek hygiene dan copy-lint
+        run: python3 .github/scripts/hygiene.py
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install, uji, dan build static export (web/out)
+        working-directory: web
+        run: |
+          npm ci
+          npm run lint
+          npm run typecheck
+          npm run build
+
+      - name: Cek hasil build dan anggaran aset (maks 4 MB)
+        working-directory: web
+        run: |
+          test -f out/index.html || { echo "::error::out/index.html tidak ada"; exit 1; }
+          test -f out/data/meta.json || { echo "::error::out/data/meta.json tidak ada"; exit 1; }
+          size=$(find out/_next/static -type f -printf '%s\n' | awk '{s+=$1} END {print s+0}')
+          echo "out/_next/static = $size byte"
+          (( size <= 4 * 1024 * 1024 )) || { echo "::error::Aset melebihi 4 MB"; exit 1; }
+
+      - name: Siapkan SSH untuk deploy
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_USERNAME: ${{ secrets.VPS_USERNAME }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_PORT: ${{ secrets.VPS_PORT }}
+        run: |
+          test -n "${VPS_HOST:-}" || { echo "::error::Secret VPS_HOST belum diisi"; exit 1; }
+          test -n "${VPS_USERNAME:-}" || { echo "::error::Secret VPS_USERNAME belum diisi"; exit 1; }
+          test -n "${VPS_SSH_KEY:-}" || { echo "::error::Secret VPS_SSH_KEY belum diisi"; exit 1; }
+          PORT="${VPS_PORT:-22}"
+          install -m 700 -d "$HOME/.ssh"
+          printf '%s\n' "$VPS_SSH_KEY" | tr -d '\r' > "$HOME/.ssh/deploy_key"
+          chmod 600 "$HOME/.ssh/deploy_key"
+          ssh-keyscan -T 15 -p "$PORT" -H "$VPS_HOST" > "$HOME/.ssh/known_hosts"
+          test -s "$HOME/.ssh/known_hosts" || { echo "::error::Gagal memverifikasi host key VPS"; exit 1; }
+
+      - name: Upload web/out dan switch rilis atomik di VPS
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_USERNAME: ${{ secrets.VPS_USERNAME }}
+          VPS_PORT: ${{ secrets.VPS_PORT }}
+        run: |
+          PORT="${VPS_PORT:-22}"
+          REMOTE="${VPS_USERNAME}@${VPS_HOST}"
+          RELEASE_ID="$(date -u +%Y%m%d-%H%M%S)-${GITHUB_SHA::7}"
+          RELEASE_DIR="/var/www/bacapagu/releases/${RELEASE_ID}"
+          SSH_OPTS=(-i "$HOME/.ssh/deploy_key" -p "$PORT" -o BatchMode=yes -o ConnectTimeout=15 -o UserKnownHostsFile="$HOME/.ssh/known_hosts")
+
+          ssh "${SSH_OPTS[@]}" "$REMOTE" "mkdir -p '${RELEASE_DIR}'"
+          rsync -az --delete --no-o --no-g --chmod=D755,F644 -e "ssh -i $HOME/.ssh/deploy_key -p ${PORT} -o BatchMode=yes -o ConnectTimeout=15 -o UserKnownHostsFile=$HOME/.ssh/known_hosts" web/out/ "${REMOTE}:${RELEASE_DIR}/"
+
+          ssh "${SSH_OPTS[@]}" "$REMOTE" bash -s -- "${RELEASE_ID}" <<'REMOTE_SCRIPT'
+          set -euo pipefail
+          RELEASE_ID="$1"
+          BASE="/var/www/bacapagu"
+          RELEASE_DIR="${BASE}/releases/${RELEASE_ID}"
+
+          test -f "${RELEASE_DIR}/index.html"
+          test -f "${RELEASE_DIR}/graf.html"
+          test -f "${RELEASE_DIR}/404.html"
+          test -f "${RELEASE_DIR}/data/meta.json"
+
+          ln -sfn "${RELEASE_DIR}" "${BASE}/current"
+          sudo /usr/sbin/nginx -t
+          sudo /usr/bin/systemctl reload nginx
+          systemctl is-active --quiet nginx
+
+          home_html=$(curl -fsSL -H "Host: bacapagu.my.id" http://127.0.0.1/)
+          grep -qi "Radar Pola Pengadaan" <<< "$home_html"
+
+          ls -1dt "${BASE}/releases"/*/ | tail -n +6 | xargs -r rm -rf
+          REMOTE_SCRIPT
+
+      - name: Smoke test publik (https://bacapagu.my.id)
+        run: |
+          sleep 2
+          public_html=$(curl -fsSL --retry 2 --retry-delay 2 https://bacapagu.my.id/)
+          grep -qi "Radar Pola Pengadaan" <<< "$public_html"
+
+          for path in "/" "/graf" "/instansi" "/instansi/ag-0008" "/metodologi" "/permohonan" "/data/meta.json" "/data/graph.json"; do
+            code=$(curl -sS --retry 2 --retry-delay 1 -o /dev/null -w "%{http_code}" "https://bacapagu.my.id${path}")
+            echo "GET ${path} -> ${code}"
+            [ "$code" = "200" ] || { echo "::error::Route ${path} mengembalikan HTTP ${code}"; exit 1; }
+          done
+
+          not_found=$(curl -sS -o /dev/null -w "%{http_code}" "https://bacapagu.my.id/halaman-tidak-ada-cek-404")
+          echo "GET /halaman-tidak-ada-cek-404 -> ${not_found}"
+          [ "$not_found" = "404" ] || { echo "::error::Route 404 mengembalikan HTTP ${not_found}"; exit 1; }
+
+          asset_path=$(find web/out/_next/static -type f \( -name '*.js' -o -name '*.css' \) -print -quit | sed 's|^web/out||')
+          if [ -n "$asset_path" ]; then
+            asset_code=$(curl -sS -o /dev/null -w "%{http_code}" "https://bacapagu.my.id${asset_path}")
+            echo "GET ${asset_path} -> ${asset_code}"
+            [ "$asset_code" = "200" ] || { echo "::error::Aset ${asset_path} mengembalikan HTTP ${asset_code}"; exit 1; }
+          fi
+
+      - name: Bersihkan kunci SSH sementara
+        if: always()
+        run: rm -f "$HOME/.ssh/deploy_key" "$HOME/.ssh/known_hosts"
